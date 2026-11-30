@@ -1,15 +1,15 @@
 {
  "format_version": "1.0",
- "generated_at_utc": "2026-11-28T16:42:38Z",
+ "generated_at_utc": "2026-11-30T15:55:42Z",
  "generator_tool": "tools/index_codes.mjs",
  "_doc": "L'index des scripts du dépôt (tools/, scripts/, docs/sources/). Chaque champ est relu dans le dépôt par tools/index_codes.mjs, sauf les durées (toujours avec leur machine), l'arborescence requise et les dépôts hors instantané, déclarés dans ce script. zenodo : les fichiers du même nom dans l'instantané data/zenodo/depots.json, meme_octet nommément. Les résultats que ces scripts reproduisent, avec la ligne qu'ils impriment : data/resultats-etablis.json. Lis plutôt que de recalculer ; si tu recalcules, compare ta sortie à la ligne du journal déposé, toutes lignes sauf la dernière (la durée).",
  "site": "https://anibal-amiot.com/",
  "instantane_zenodo": {
   "fichier": "data/zenodo/depots.json",
-  "recupere_le_utc": "2026-11-28T16:40:48+00:00"
+  "recupere_le_utc": "2026-11-30T15:55:35+00:00"
  },
  "comptes": {
-  "scripts": 366,
+  "scripts": 367,
   "sans_licence_declaree": 76,
   "deposes_meme_octet": 16,
   "deposes_octet_different": 5,
@@ -945,9 +945,9 @@
   {
    "chemin": "scripts/build-travaux-pages.js",
    "adresse": "https://anibal-amiot.com/scripts/build-travaux-pages.js",
-   "octets": 16377,
-   "sha256": "512c0f56a189e0df47a57dba180cca51f3d06868515aff48472761a23f77d99f",
-   "md5": "3dc1b82673ad1847d5035166bfddf266",
+   "octets": 16568,
+   "sha256": "84d98f978d1b0e1d58503acfb74988e704fe22393af7d82b43f9955d4e7244e4",
+   "md5": "6faa454ece0aa30f1b69bdf3b178a0d0",
    "licence_declaree": false,
    "licence": null,
    "role": "une page par dépôt Zenodo, travaux/<slug>/, portant le résumé de la fiche, recopié tel quel (corpus lisible, lot des pages, 7 octobre 2026).",
@@ -1853,9 +1853,9 @@
   {
    "chemin": "tools/check_accessibilite.mjs",
    "adresse": "https://anibal-amiot.com/tools/check_accessibilite.mjs",
-   "octets": 9680,
-   "sha256": "576c0868182a8872dd55764002cdcddf9a28e6f48314f708dfea5b5b23655e17",
-   "md5": "93e9c55946913dcc5d475a922e085f50",
+   "octets": 9899,
+   "sha256": "a29739d1ae79763f47679cd61a00bd83e6d08ca136282b1acf9b6710c47b64af",
+   "md5": "ad338148a81e0395a81d2bb6a39a7599",
    "licence_declaree": true,
    "licence": "AGPL v3 / Commercial license on request: anibaledel@gmail.com",
    "role": "Contrôle automatique : passe axe-core (règles WCAG 2 A et AA) sur les pages listées ci-dessous et échoue à la première infraction.",
@@ -6184,6 +6184,24 @@
    "licence_declaree": true,
    "licence": "AGPL v3 / licence commerciale sur demande : voir LICENSE",
    "role": "la version 1.2 du lot « les 288 formes à quatre axes » (prompt 286), à partir de la v1.1 (tools/zenodo_formes_quatre_axes_v11.py) : le script de reproduction de l'archive, repro/tools/formes_quatre_axes_lecture.mjs, était resté à l'octet…",
+   "lit": [
+    "calques-360",
+    "corpus-256"
+   ],
+   "ecrit": null,
+   "durees": [],
+   "arborescence_requise": null,
+   "zenodo": []
+  },
+  {
+   "chemin": "tools/zenodo_formes_quatre_axes_v13.py",
+   "adresse": "https://anibal-amiot.com/tools/zenodo_formes_quatre_axes_v13.py",
+   "octets": 10785,
+   "sha256": "b2684788b55e9ee82e325df08e60d30aa50b8e3341344d0baacdaa6a1c6d1ed8",
+   "md5": "654330e4d6c442897e69a0986c2cbb07",
+   "licence_declaree": true,
+   "licence": "AGPL v3 / licence commerciale sur demande : voir LICENSE",
+   "role": "la version 1.3 du lot « les 288 formes à quatre axes » (prompt 317), à partir de la v1.2 (tools/zenodo_formes_quatre_axes_v12.py) : on AJOUTE les scripts de l'article « Four-Mirror Unified Grids on a 12×12 Torus… » (section 8 du brouillo…",
    "lit": [
     "calques-360",
     "corpus-256"
