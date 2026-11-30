@@ -1,0 +1,80 @@
+Spectres d'abord : signatures des grilles unifiées, puis ce que le corpus contient (prompt 326)
+
+== Critère exact « unified » : énoncé et vérification ==
+Énoncé. Sur Z12², σ = (6, 6) multiplie le coefficient ĥ(k1, k2) d'un champ h par ω^(−6(k1+k2)) = (−1)^(k1+k2). g∘σ = π∘g (π fixe f et échange a, b)
+  ⇔ 1_f∘σ = 1_f et 1_a∘σ = 1_b ⇔ ĥ_f = 0 hors k1+k2 pair, et (1_a − 1_b)^ = 0 hors k1+k2 impair.
+Preuve. (⇒) ĥ_f(−1)^k = ĥ_f donne ĥ_f = 0 aux k impairs ; ĥ_b = (−1)^k ĥ_a donne (ĥ_a − ĥ_b) = ĥ_a(1 − (−1)^k) = 0 aux k pairs.
+  (⇐) 1_a + 1_b = 1 − 1_f : sa transformée est −ĥ_f aux k ≠ 0 donc nulle aux k impairs ; avec le contraste nul aux k pairs, ĥ_a = (somme + contraste)/2 et ĥ_b = (somme − contraste)/2
+  vérifient ĥ_b = (−1)^k ĥ_a (aux k pairs ĥ_a = ĥ_b ; aux impairs ĥ_a = −ĥ_b), c'est-à-dire 1_a∘σ = 1_b ; au k = 0 les effectifs de a et b sont égaux.
+   unifiée aléatoire                  :  400 grilles ; direct et Fourier donnent la même liste de teintes fixes :  400 ; unifiées :  400
+   unifiée perturbée d'une case       :  400 grilles ; direct et Fourier donnent la même liste de teintes fixes :  400 ; unifiées :    0
+   aléatoire                          :  400 grilles ; direct et Fourier donnent la même liste de teintes fixes :  400 ; unifiées :    0
+   corpus                             :  512 grilles ; direct et Fourier donnent la même liste de teintes fixes :  512 ; unifiées :  512
+   quatre miroirs, entre les cases    :  288 grilles ; direct et Fourier donnent la même liste de teintes fixes :  288 ; unifiées :  288
+   quatre miroirs, par les centres    :  400 grilles ; direct et Fourier donnent la même liste de teintes fixes :  400 ; unifiées :  400
+   64 carrés                          :   64 grilles ; direct et Fourier donnent la même liste de teintes fixes :   64 ; unifiées :   16
+   total : 2464 accords sur 2464 grilles (équivalence vérifiée)
+   Conséquence sur les poids (DCT-II, grilles à symétrie centrale, observée au 324 et ici) : D_mn(σM) = ε(m, n) D_mn(M), avec ε = +1 si m, n pairs et m + n ≡ 0 (mod 4),
+   ε = −1 si m, n pairs et m + n ≡ 2 (mod 4), ε = −1 si m, n impairs, et D_mn = 0 si m + n est impair. Pour une grille unifiée (D_a = ε D_b avec a, b échangés par σ),
+   le champ de la teinte fixe n'a de poids que sur K ≡ 0 (mod 8) et le contraste que sur K ≡ 2 ou 4 (mod 8) : les deux spectres n'ont aucune coque K commune. Contrôle par jeu ci-dessous.
+
+== Étape 1 — spectres des jeux de grilles unifiées (signature = spectres de la teinte fixe, d'une teinte mobile, du contraste des deux mobiles) ==
+corpus (512 grilles)               :   512 grilles (spectres des deux teintes mobiles différents : 0) ; teinte fixe {'M': 256, 'O': 256} ; spectres distincts : fixe 1, mobile 96, contraste 96, triplet 96 ; ensembles de K dominants distincts : fixe 1, mobile 93, contraste 90
+motifs (corpus modulo σ et teintes) :   128 grilles (spectres des deux teintes mobiles différents : 0) ; teinte fixe {'O': 128} ; spectres distincts : fixe 1, mobile 96, contraste 96, triplet 96 ; ensembles de K dominants distincts : fixe 1, mobile 93, contraste 90
+habillables sur un cube            :   256 grilles (spectres des deux teintes mobiles différents : 0) ; teinte fixe {'M': 128, 'O': 128} ; spectres distincts : fixe 1, mobile 64, contraste 64, triplet 64 ; ensembles de K dominants distincts : fixe 1, mobile 61, contraste 58
+quatre miroirs entre les cases     :   288 grilles (spectres des deux teintes mobiles différents : 0) ; teinte fixe {'O': 288} ; spectres distincts : fixe 5, mobile 285, contraste 285, triplet 285 ; ensembles de K dominants distincts : fixe 5, mobile 237, contraste 133
+quatre miroirs par les centres     :  3200 grilles (spectres des deux teintes mobiles différents : 3200) ; teinte fixe {'O': 3200} ; spectres distincts : fixe 15, mobile 3200, contraste 3200, triplet 3200 ; ensembles de K dominants distincts : fixe 15, mobile 3200, contraste 3200
+   (quand les deux teintes mobiles ont des spectres différents, le représentant est celui de plus petite clé ; le champ de contraste est 1_a − 1_b)
+forme spectrale sur les K, par jeu (teinte fixe : K ≡ 0 mod 8 ; contraste : K ≡ 2 ou 4 mod 8 ; supports disjoints) :
+   corpus (512 grilles)               : fixe ⊂ {K ≡ 0 mod 8} : 512/512 ; contraste ⊂ {K ≡ 2, 4 mod 8} : 512/512 ; supports fixe et contraste disjoints : 512/512
+   motifs (corpus modulo σ et teintes) : fixe ⊂ {K ≡ 0 mod 8} : 128/128 ; contraste ⊂ {K ≡ 2, 4 mod 8} : 128/128 ; supports fixe et contraste disjoints : 128/128
+   habillables sur un cube            : fixe ⊂ {K ≡ 0 mod 8} : 256/256 ; contraste ⊂ {K ≡ 2, 4 mod 8} : 256/256 ; supports fixe et contraste disjoints : 256/256
+   quatre miroirs entre les cases     : fixe ⊂ {K ≡ 0 mod 8} : 288/288 ; contraste ⊂ {K ≡ 2, 4 mod 8} : 288/288 ; supports fixe et contraste disjoints : 288/288
+   quatre miroirs par les centres     : fixe ⊂ {K ≡ 0 mod 8} : 0/3200 ; contraste ⊂ {K ≡ 2, 4 mod 8} : 0/3200 ; supports fixe et contraste disjoints : 0/3200
+   (les grilles « par les centres » ne sont pas symétriques par rapport au centre de la plaque : la DCT-II y garde des coefficients de parité mixte et la règle ne s'y applique pas)
+
+== Étape 2 — signatures réalisées par le corpus, les quatre miroirs, les habillables ==
+spectre de la teinte fixe            : corpus 1 ; habillables 1 ; quatre miroirs 20 ; union 20 ; corpus∩quatre miroirs 1 ; corpus seul 0 ; quatre miroirs seul 19 ; habillables∩quatre miroirs 1 ; habillables hors corpus 0
+spectre d'une teinte mobile          : corpus 96 ; habillables 64 ; quatre miroirs 3485 ; union 3549 ; corpus∩quatre miroirs 32 ; corpus seul 64 ; quatre miroirs seul 3453 ; habillables∩quatre miroirs 32 ; habillables hors corpus 0
+spectre du contraste                 : corpus 96 ; habillables 64 ; quatre miroirs 3485 ; union 3549 ; corpus∩quatre miroirs 32 ; corpus seul 64 ; quatre miroirs seul 3453 ; habillables∩quatre miroirs 32 ; habillables hors corpus 0
+triplet (fixe, mobile, contraste)    : corpus 96 ; habillables 64 ; quatre miroirs 3485 ; union 3549 ; corpus∩quatre miroirs 32 ; corpus seul 64 ; quatre miroirs seul 3453 ; habillables∩quatre miroirs 32 ; habillables hors corpus 0
+K dominants de la teinte fixe        : corpus 1 ; habillables 1 ; quatre miroirs 20 ; union 20 ; corpus∩quatre miroirs 1 ; corpus seul 0 ; quatre miroirs seul 19 ; habillables∩quatre miroirs 1 ; habillables hors corpus 0
+K dominants du contraste             : corpus 90 ; habillables 58 ; quatre miroirs 3333 ; union 3397 ; corpus∩quatre miroirs 26 ; corpus seul 64 ; quatre miroirs seul 3307 ; habillables∩quatre miroirs 26 ; habillables hors corpus 0
+
+== Étape 3 — retour aux 64 carrés : les trois formes de chaque carré face aux signatures réalisées ==
+carrés dont le 3-teintes (jaune, gris, jonction) est une grille unifiée (critère exact, une teinte fixe) : 16 sur 64 ; teinte fixe : {'G': 8, 'J': 8}
+(a) spectre d'une forme appartenant à l'ensemble des signatures réalisées par une grille unifiée (tous jeux : corpus, quatre miroirs, habillables) :
+    jaune    : vecteur de poids identique à celui d'une teinte fixe 8, d'une teinte mobile 8, de l'une ou l'autre 16 ; mêmes K dominants (90 %) qu'un champ réalisé 16 ; support compatible K ≡ 0 (mod 8) : 8 (sur 64)
+    gris     : vecteur de poids identique à celui d'une teinte fixe 8, d'une teinte mobile 8, de l'une ou l'autre 16 ; mêmes K dominants (90 %) qu'un champ réalisé 16 ; support compatible K ≡ 0 (mod 8) : 8 (sur 64)
+    jonction : vecteur de poids identique à celui d'une teinte fixe 0, d'une teinte mobile 64, de l'une ou l'autre 64 ; mêmes K dominants (90 %) qu'un champ réalisé 64 ; support compatible K ≡ 0 (mod 8) : 0 (sur 64)
+(b) teinte fixe : pour chaque forme dont le vecteur est celui d'un champ de grille unifiée, le rôle de ce champ dans la grille et le jeu :
+    jaune    : fixe dans corpus (512 grilles) : 8; fixe dans habillables sur un cube : 8; fixe dans motifs (corpus modulo σ et teintes) : 8; fixe dans quatre miroirs entre les cases : 8; mobile dans corpus (512 grilles) : 8; mobile dans habillables sur un cube : 8; mobile dans motifs (corpus modulo σ et teintes) : 8; mobile dans quatre miroirs entre les cases : 8
+    gris     : fixe dans corpus (512 grilles) : 8; fixe dans habillables sur un cube : 8; fixe dans motifs (corpus modulo σ et teintes) : 8; fixe dans quatre miroirs entre les cases : 8; mobile dans corpus (512 grilles) : 8; mobile dans habillables sur un cube : 8; mobile dans motifs (corpus modulo σ et teintes) : 8; mobile dans quatre miroirs entre les cases : 8
+    jonction : mobile dans corpus (512 grilles) : 64; mobile dans habillables sur un cube : 64; mobile dans motifs (corpus modulo σ et teintes) : 64; mobile dans quatre miroirs entre les cases : 64
+(c) formes dont l'accord à 90 % est {K = 32, K = 128} : 16 (carré, forme)
+    corpus                   : vecteur de poids identique à celui d'une teinte fixe 16/16 ; d'une teinte mobile 0/16 ; accord {32, 128} présent comme accord d'un champ (fixe ou mobile) : oui
+    habillables              : vecteur de poids identique à celui d'une teinte fixe 16/16 ; d'une teinte mobile 0/16 ; accord {32, 128} présent comme accord d'un champ (fixe ou mobile) : oui
+    288 entre les cases      : vecteur de poids identique à celui d'une teinte fixe 16/16 ; d'une teinte mobile 0/16 ; accord {32, 128} présent comme accord d'un champ (fixe ou mobile) : oui
+    3 200 par les centres    : vecteur de poids identique à celui d'une teinte fixe 0/16 ; d'une teinte mobile 0/16 ; accord {32, 128} présent comme accord d'un champ (fixe ou mobile) : non
+    distance minimale (norme L2 sur le vecteur W_K) au spectre d'une teinte fixe du jeu, pour les 16 formes à {32, 128} :
+      corpus                   : min 0.0000 ; max 0.0000
+      habillables              : min 0.0000 ; max 0.0000
+      288 entre les cases      : min 0.0000 ; max 0.0000
+      3 200 par les centres    : min 0.6915 ; max 0.6915
+    distance minimale à l'ensemble des champs fixes réalisés (tous jeux), pour les 192 formes : 
+      jaune    : à un champ fixe : distance nulle 8 ; médiane 0.4054 ; maximum 0.5478 ; à un champ fixe ou mobile : nulle 16, médiane 0.3210
+      gris     : à un champ fixe : distance nulle 8 ; médiane 0.4054 ; maximum 0.5478 ; à un champ fixe ou mobile : nulle 16, médiane 0.3210
+      jonction : à un champ fixe : distance nulle 0 ; médiane 0.4492 ; maximum 0.5478 ; à un champ fixe ou mobile : nulle 64, médiane 0.0000
+liste des carrés dont une forme a un vecteur de poids réalisé par une grille unifiée (champ fixe ou mobile), forme(s) concernée(s) :
+   (0,0) jaune+gris+jonction ; (0,1) jonction ; (0,2) jonction ; (0,3) jonction ; (0,4) jonction ; (0,5) jonction ; (0,6) jonction ; (0,7) jaune+gris+jonction ; (1,0) jaune+gris+jonction ; (1,1) jonction ; (1,2) jonction ; (1,3) jonction ; (1,4) jonction ; (1,5) jonction ; (1,6) jonction ; (1,7) jaune+gris+jonction ; (2,0) jaune+gris+jonction ; (2,1) jonction ; (2,2) jonction ; (2,3) jonction ; (2,4) jonction ; (2,5) jonction ; (2,6) jonction ; (2,7) jaune+gris+jonction ; (3,0) jaune+gris+jonction ; (3,1) jonction ; (3,2) jonction ; (3,3) jonction ; (3,4) jonction ; (3,5) jonction ; (3,6) jonction ; (3,7) jaune+gris+jonction ; (4,0) jaune+gris+jonction ; (4,1) jonction ; (4,2) jonction ; (4,3) jonction ; (4,4) jonction ; (4,5) jonction ; (4,6) jonction ; (4,7) jaune+gris+jonction ; (5,0) jaune+gris+jonction ; (5,1) jonction ; (5,2) jonction ; (5,3) jonction ; (5,4) jonction ; (5,5) jonction ; (5,6) jonction ; (5,7) jaune+gris+jonction ; (6,0) jaune+gris+jonction ; (6,1) jonction ; (6,2) jonction ; (6,3) jonction ; (6,4) jonction ; (6,5) jonction ; (6,6) jonction ; (6,7) jaune+gris+jonction ; (7,0) jaune+gris+jonction ; (7,1) jonction ; (7,2) jonction ; (7,3) jonction ; (7,4) jonction ; (7,5) jonction ; (7,6) jonction ; (7,7) jaune+gris+jonction
+   nombre de carrés : 64 sur 64
+
+== Étape 4 — collisions : grilles du corpus qui partagent un spectre pondéré avec une grille non unifiée ==
+population de grilles non unifiées : parmi les 4688 grilles distinctes Φ(n, A, B) de tous les couples ordonnés des familles du référent 360, 4176 ne sont unifiées pour aucune teinte fixe ; plus les 48 carrés non unifiés ; total 4224
+lecture A (mêmes spectres pondérés des trois teintes, à permutation des teintes près) : 0 grilles du corpus sur 512 partagent leur triplet de spectres avec au moins une grille non unifiée (0 triplets sur 96 distincts) ; nombre de grilles non unifiées concernées : 0
+lecture B (même spectre pondéré du champ de contraste, la teinte nulle étant la fixe pour le corpus, l'une des trois pour la grille non unifiée) : 0 grilles du corpus sur 512 ; grilles non unifiées concernées : 0
+dans le corpus lui-même : 512 grilles, 96 spectres pondérés (triplets) distincts ; grilles par spectre : {4: 64, 8: 32}
+                          128 motifs (modulo σ et teintes), 96 spectres distincts ; motifs par spectre : {1: 64, 2: 32} (collisions entre grilles toutes deux unifiées)
+habillables et non habillables du corpus : 64 spectres portés par des grilles habillables, 64 par des grilles non habillables ; communs aux deux : 32 ; spectres du corpus sans aucune grille habillable : 32
+exemples de la lecture A (indices dans le corpus ; la planche les dessine) : []
+
