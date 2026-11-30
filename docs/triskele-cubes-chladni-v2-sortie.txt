@@ -1,0 +1,160 @@
+Aplats de la note Chladni v2.16 contre les trois formes des 64 carrés (prompt 323)
+
+Deux échantillonnages. C8 (principal) : les 1152 barycentres de triangles de la note (8 par case), sans point sur une ligne ;
+une forme (masque de cases) est relevée sur ses 8 triangles par case ; une coïncidence exacte exige l'égalité des 1152 signes.
+C1 (secondaire) : les 144 centres de cases, où beaucoup de lignes passent (cases nodales) ; les jokers sont donnés à titre indicatif.
+
+##### Échantillonnage C1 : centres des cases
+cibles : 768 = 64 carrés × 3 formes × 4 relations ('F', '~F', 'σF', 'σ~F'), chaque case relevée sur 1 point(s) d'échantillon
+-- contrôle interne : motif de signe du mode de la table = figure de parité de l'accord (centres des cases, ± complément)
+   ya        K=  4 : cases nodales  24 ; écart 0 case(s) sur 120
+   ay        K=  4 : cases nodales  24 ; écart 0 case(s) sur 120
+   yi        K=  8 : cases nodales   0 ; écart 0 case(s) sur 144
+   iy        K=  8 : cases nodales   0 ; écart 0 case(s) sur 144
+   yaay      K= 16 : cases nodales  48 ; écart 0 case(s) sur 96
+   yayi      K= 20 : cases nodales  24 ; écart 0 case(s) sur 120
+   yaiy      : pas de mode dans la table (accord exclu par le Théorème 6)
+   ayyi      K= 20 : cases nodales  24 ; écart 0 case(s) sur 120
+   ayiy      : pas de mode dans la table (accord exclu par le Théorème 6)
+   yiiy      K= 32 : cases nodales   0 ; écart 0 case(s) sur 144
+   yaayyi    K= 40 : cases nodales  48 ; écart 0 case(s) sur 96
+   yaayiy    K= 40 : cases nodales  48 ; écart 0 case(s) sur 96
+   yayiiy    : pas de mode dans la table (accord exclu par le Théorème 6)
+   ayyiiy    : pas de mode dans la table (accord exclu par le Théorème 6)
+   yaayyiiy  K= 80 : cases nodales  48 ; écart 0 case(s) sur 96
+
+== (a) 127 unions de niveaux diagonaux complets (parité) : 127 aplats ; sans point nodal : 0 ; points nodaux par aplat : min 24, max 144
+   jaune    : coïncidences exactes 0 (carrés sur 64 ayant un aplat exact, par relation : F 0, ~F 0, σF 0, σ~F 0) ; à ≤ 6 point(s) 0 ; aucun aplat sans point nodal
+            avec cases nodales comme jokers, aplats à ≤ 0 case(s) nodale(s) : coïncidences exactes 0
+            avec cases nodales comme jokers, aplats à ≤ 24 case(s) nodale(s) : coïncidences exactes 0
+            avec cases nodales comme jokers, aplats à ≤ 48 case(s) nodale(s) : coïncidences exactes 0
+            avec cases nodales comme jokers, aplats à ≤ 96 case(s) nodale(s) : coïncidences exactes 64
+   gris     : coïncidences exactes 0 (carrés sur 64 ayant un aplat exact, par relation : F 0, ~F 0, σF 0, σ~F 0) ; à ≤ 6 point(s) 0 ; aucun aplat sans point nodal
+            avec cases nodales comme jokers, aplats à ≤ 0 case(s) nodale(s) : coïncidences exactes 0
+            avec cases nodales comme jokers, aplats à ≤ 24 case(s) nodale(s) : coïncidences exactes 0
+            avec cases nodales comme jokers, aplats à ≤ 48 case(s) nodale(s) : coïncidences exactes 0
+            avec cases nodales comme jokers, aplats à ≤ 96 case(s) nodale(s) : coïncidences exactes 64
+   jonction : coïncidences exactes 0 (carrés sur 64 ayant un aplat exact, par relation : F 0, ~F 0, σF 0, σ~F 0) ; à ≤ 6 point(s) 0 ; aucun aplat sans point nodal
+            avec cases nodales comme jokers, aplats à ≤ 0 case(s) nodale(s) : coïncidences exactes 0
+            avec cases nodales comme jokers, aplats à ≤ 24 case(s) nodale(s) : coïncidences exactes 0
+            avec cases nodales comme jokers, aplats à ≤ 48 case(s) nodale(s) : coïncidences exactes 0
+            avec cases nodales comme jokers, aplats à ≤ 96 case(s) nodale(s) : coïncidences exactes 0
+
+== (b) les onze accords T0 (Théorème 5, signes des modes de la table) : 11 aplats ; sans point nodal : 3 ; points nodaux par aplat : min 0, max 48
+   jaune    : coïncidences exactes 0 (carrés sur 64 ayant un aplat exact, par relation : F 0, ~F 0, σF 0, σ~F 0) ; à ≤ 6 point(s) 0 ; distance minimale 72 point(s) (carré (0,0), relation F, aplat « yi : appuyé SS(2,2) K=8 »)
+            avec cases nodales comme jokers, aplats à ≤ 0 case(s) nodale(s) : coïncidences exactes 0
+            avec cases nodales comme jokers, aplats à ≤ 24 case(s) nodale(s) : coïncidences exactes 0
+            avec cases nodales comme jokers, aplats à ≤ 48 case(s) nodale(s) : coïncidences exactes 0
+            avec cases nodales comme jokers, aplats à ≤ 96 case(s) nodale(s) : coïncidences exactes 0
+   gris     : coïncidences exactes 0 (carrés sur 64 ayant un aplat exact, par relation : F 0, ~F 0, σF 0, σ~F 0) ; à ≤ 6 point(s) 0 ; distance minimale 72 point(s) (carré (0,0), relation F, aplat « yi : appuyé SS(2,2) K=8 »)
+            avec cases nodales comme jokers, aplats à ≤ 0 case(s) nodale(s) : coïncidences exactes 0
+            avec cases nodales comme jokers, aplats à ≤ 24 case(s) nodale(s) : coïncidences exactes 0
+            avec cases nodales comme jokers, aplats à ≤ 48 case(s) nodale(s) : coïncidences exactes 0
+            avec cases nodales comme jokers, aplats à ≤ 96 case(s) nodale(s) : coïncidences exactes 0
+   jonction : coïncidences exactes 0 (carrés sur 64 ayant un aplat exact, par relation : F 0, ~F 0, σF 0, σ~F 0) ; à ≤ 6 point(s) 0 ; distance minimale 72 point(s) (carré (0,0), relation F, aplat « yi : appuyé SS(2,2) K=8 »)
+            avec cases nodales comme jokers, aplats à ≤ 0 case(s) nodale(s) : coïncidences exactes 0
+            avec cases nodales comme jokers, aplats à ≤ 24 case(s) nodale(s) : coïncidences exactes 0
+            avec cases nodales comme jokers, aplats à ≤ 48 case(s) nodale(s) : coïncidences exactes 0
+            avec cases nodales comme jokers, aplats à ≤ 96 case(s) nodale(s) : coïncidences exactes 0
+
+== (c) sous-espaces propres K ≤ 40, guidé (coefficients 0/±1) : 104 aplats ; sans point nodal : 49 ; points nodaux par aplat : min 0, max 80
+   jaune    : coïncidences exactes 0 (carrés sur 64 ayant un aplat exact, par relation : F 0, ~F 0, σF 0, σ~F 0) ; à ≤ 6 point(s) 0 ; distance minimale 48 point(s) (carré (0,7), relation ~F, aplat « guidé K=4 +c20 »)
+            avec cases nodales comme jokers, aplats à ≤ 0 case(s) nodale(s) : coïncidences exactes 0
+            avec cases nodales comme jokers, aplats à ≤ 24 case(s) nodale(s) : coïncidences exactes 0
+            avec cases nodales comme jokers, aplats à ≤ 48 case(s) nodale(s) : coïncidences exactes 0
+            avec cases nodales comme jokers, aplats à ≤ 96 case(s) nodale(s) : coïncidences exactes 32
+   gris     : coïncidences exactes 0 (carrés sur 64 ayant un aplat exact, par relation : F 0, ~F 0, σF 0, σ~F 0) ; à ≤ 6 point(s) 0 ; distance minimale 48 point(s) (carré (0,0), relation ~F, aplat « guidé K=4 +c20 »)
+            avec cases nodales comme jokers, aplats à ≤ 0 case(s) nodale(s) : coïncidences exactes 0
+            avec cases nodales comme jokers, aplats à ≤ 24 case(s) nodale(s) : coïncidences exactes 0
+            avec cases nodales comme jokers, aplats à ≤ 48 case(s) nodale(s) : coïncidences exactes 0
+            avec cases nodales comme jokers, aplats à ≤ 96 case(s) nodale(s) : coïncidences exactes 32
+   jonction : coïncidences exactes 0 (carrés sur 64 ayant un aplat exact, par relation : F 0, ~F 0, σF 0, σ~F 0) ; à ≤ 6 point(s) 0 ; distance minimale 48 point(s) (carré (0,0), relation F, aplat « guidé K=4 +c20 »)
+            avec cases nodales comme jokers, aplats à ≤ 0 case(s) nodale(s) : coïncidences exactes 0
+            avec cases nodales comme jokers, aplats à ≤ 24 case(s) nodale(s) : coïncidences exactes 0
+            avec cases nodales comme jokers, aplats à ≤ 48 case(s) nodale(s) : coïncidences exactes 0
+            avec cases nodales comme jokers, aplats à ≤ 96 case(s) nodale(s) : coïncidences exactes 0
+
+== (c) sous-espaces propres K ≤ 40, appuyé (coefficients 0/±1) : 48 aplats ; sans point nodal : 30 ; points nodaux par aplat : min 0, max 48
+   jaune    : coïncidences exactes 0 (carrés sur 64 ayant un aplat exact, par relation : F 0, ~F 0, σF 0, σ~F 0) ; à ≤ 6 point(s) 0 ; distance minimale 28 point(s) (carré (4,4), relation F, aplat « appuyé K=26 +s15 +s51 »)
+            avec cases nodales comme jokers, aplats à ≤ 0 case(s) nodale(s) : coïncidences exactes 0
+            avec cases nodales comme jokers, aplats à ≤ 24 case(s) nodale(s) : coïncidences exactes 0
+            avec cases nodales comme jokers, aplats à ≤ 48 case(s) nodale(s) : coïncidences exactes 0
+            avec cases nodales comme jokers, aplats à ≤ 96 case(s) nodale(s) : coïncidences exactes 0
+   gris     : coïncidences exactes 0 (carrés sur 64 ayant un aplat exact, par relation : F 0, ~F 0, σF 0, σ~F 0) ; à ≤ 6 point(s) 0 ; distance minimale 28 point(s) (carré (4,1), relation F, aplat « appuyé K=26 +s15 +s51 »)
+            avec cases nodales comme jokers, aplats à ≤ 0 case(s) nodale(s) : coïncidences exactes 0
+            avec cases nodales comme jokers, aplats à ≤ 24 case(s) nodale(s) : coïncidences exactes 0
+            avec cases nodales comme jokers, aplats à ≤ 48 case(s) nodale(s) : coïncidences exactes 0
+            avec cases nodales comme jokers, aplats à ≤ 96 case(s) nodale(s) : coïncidences exactes 0
+   jonction : coïncidences exactes 0 (carrés sur 64 ayant un aplat exact, par relation : F 0, ~F 0, σF 0, σ~F 0) ; à ≤ 6 point(s) 0 ; distance minimale 40 point(s) (carré (0,0), relation F, aplat « appuyé K=10 +s13 +s31 »)
+            avec cases nodales comme jokers, aplats à ≤ 0 case(s) nodale(s) : coïncidences exactes 0
+            avec cases nodales comme jokers, aplats à ≤ 24 case(s) nodale(s) : coïncidences exactes 0
+            avec cases nodales comme jokers, aplats à ≤ 48 case(s) nodale(s) : coïncidences exactes 0
+            avec cases nodales comme jokers, aplats à ≤ 96 case(s) nodale(s) : coïncidences exactes 0
+
+== (d) 32 767 unions des 15 générateurs (seconde découpe, parité) : 32767 aplats ; sans point nodal : 15 ; points nodaux par aplat : min 0, max 144
+   jaune    : coïncidences exactes 0 (carrés sur 64 ayant un aplat exact, par relation : F 0, ~F 0, σF 0, σ~F 0) ; à ≤ 6 point(s) 0 ; distance minimale 32 point(s) (carré (0,0), relation ~F, aplat « YI4 »)
+            avec cases nodales comme jokers, aplats à ≤ 0 case(s) nodale(s) : coïncidences exactes 0
+            avec cases nodales comme jokers, aplats à ≤ 24 case(s) nodale(s) : coïncidences exactes 0
+            avec cases nodales comme jokers, aplats à ≤ 48 case(s) nodale(s) : coïncidences exactes 16
+            avec cases nodales comme jokers, aplats à ≤ 96 case(s) nodale(s) : coïncidences exactes 1152
+   gris     : coïncidences exactes 0 (carrés sur 64 ayant un aplat exact, par relation : F 0, ~F 0, σF 0, σ~F 0) ; à ≤ 6 point(s) 0 ; distance minimale 32 point(s) (carré (0,6), relation ~F, aplat « YI4 »)
+            avec cases nodales comme jokers, aplats à ≤ 0 case(s) nodale(s) : coïncidences exactes 0
+            avec cases nodales comme jokers, aplats à ≤ 24 case(s) nodale(s) : coïncidences exactes 0
+            avec cases nodales comme jokers, aplats à ≤ 48 case(s) nodale(s) : coïncidences exactes 16
+            avec cases nodales comme jokers, aplats à ≤ 96 case(s) nodale(s) : coïncidences exactes 1152
+   jonction : coïncidences exactes 0 (carrés sur 64 ayant un aplat exact, par relation : F 0, ~F 0, σF 0, σ~F 0) ; à ≤ 6 point(s) 0 ; distance minimale 48 point(s) (carré (0,0), relation F, aplat « YI4 »)
+            avec cases nodales comme jokers, aplats à ≤ 0 case(s) nodale(s) : coïncidences exactes 0
+            avec cases nodales comme jokers, aplats à ≤ 24 case(s) nodale(s) : coïncidences exactes 0
+            avec cases nodales comme jokers, aplats à ≤ 48 case(s) nodale(s) : coïncidences exactes 0
+            avec cases nodales comme jokers, aplats à ≤ 96 case(s) nodale(s) : coïncidences exactes 128
+
+== (e) 65 535 unions des 16 familles (première découpe, parité) : 65535 aplats ; sans point nodal : 15 ; points nodaux par aplat : min 0, max 144
+   jaune    : coïncidences exactes 0 (carrés sur 64 ayant un aplat exact, par relation : F 0, ~F 0, σF 0, σ~F 0) ; à ≤ 6 point(s) 0 ; distance minimale 32 point(s) (carré (0,0), relation ~F, aplat « T2 YIN »)
+            avec cases nodales comme jokers, aplats à ≤ 0 case(s) nodale(s) : coïncidences exactes 0
+            avec cases nodales comme jokers, aplats à ≤ 24 case(s) nodale(s) : coïncidences exactes 0
+            avec cases nodales comme jokers, aplats à ≤ 48 case(s) nodale(s) : coïncidences exactes 16
+            avec cases nodales comme jokers, aplats à ≤ 96 case(s) nodale(s) : coïncidences exactes 1232
+   gris     : coïncidences exactes 0 (carrés sur 64 ayant un aplat exact, par relation : F 0, ~F 0, σF 0, σ~F 0) ; à ≤ 6 point(s) 0 ; distance minimale 32 point(s) (carré (0,6), relation ~F, aplat « T2 YIN »)
+            avec cases nodales comme jokers, aplats à ≤ 0 case(s) nodale(s) : coïncidences exactes 0
+            avec cases nodales comme jokers, aplats à ≤ 24 case(s) nodale(s) : coïncidences exactes 0
+            avec cases nodales comme jokers, aplats à ≤ 48 case(s) nodale(s) : coïncidences exactes 16
+            avec cases nodales comme jokers, aplats à ≤ 96 case(s) nodale(s) : coïncidences exactes 1232
+   jonction : coïncidences exactes 0 (carrés sur 64 ayant un aplat exact, par relation : F 0, ~F 0, σF 0, σ~F 0) ; à ≤ 6 point(s) 0 ; distance minimale 48 point(s) (carré (0,0), relation F, aplat « T2 YIN »)
+            avec cases nodales comme jokers, aplats à ≤ 0 case(s) nodale(s) : coïncidences exactes 0
+            avec cases nodales comme jokers, aplats à ≤ 24 case(s) nodale(s) : coïncidences exactes 0
+            avec cases nodales comme jokers, aplats à ≤ 48 case(s) nodale(s) : coïncidences exactes 0
+            avec cases nodales comme jokers, aplats à ≤ 96 case(s) nodale(s) : coïncidences exactes 0
+
+##### Échantillonnage C8 : barycentres des 8 triangles par case
+cibles : 768 = 64 carrés × 3 formes × 4 relations ('F', '~F', 'σF', 'σ~F'), chaque case relevée sur 8 point(s) d'échantillon
+
+== (a) 127 unions de niveaux diagonaux complets (parité) : 127 aplats ; sans point nodal : 127 ; constants sur chaque case : 0 ; points nodaux par aplat : min 0, max 0
+   jaune    : coïncidences exactes 0 (carrés sur 64 ayant un aplat exact, par relation : F 0, ~F 0, σF 0, σ~F 0) ; à ≤ 48 point(s) 0 ; distance minimale 320 point(s) (carré (0,0), relation F, aplat « L150 »)
+   gris     : coïncidences exactes 0 (carrés sur 64 ayant un aplat exact, par relation : F 0, ~F 0, σF 0, σ~F 0) ; à ≤ 48 point(s) 0 ; distance minimale 320 point(s) (carré (0,7), relation F, aplat « L150 »)
+   jonction : coïncidences exactes 0 (carrés sur 64 ayant un aplat exact, par relation : F 0, ~F 0, σF 0, σ~F 0) ; à ≤ 48 point(s) 0 ; distance minimale 320 point(s) (carré (6,0), relation F, aplat « L180 »)
+
+== (b) les onze accords T0 (Théorème 5, signes des modes de la table) : 11 aplats ; sans point nodal : 11 ; constants sur chaque case : 3 ; points nodaux par aplat : min 0, max 0
+   jaune    : coïncidences exactes 0 (carrés sur 64 ayant un aplat exact, par relation : F 0, ~F 0, σF 0, σ~F 0) ; à ≤ 48 point(s) 0 ; distance minimale 320 point(s) (carré (6,0), relation ~F, aplat « ay : guidé GS(0,2) K=4 »)
+   gris     : coïncidences exactes 0 (carrés sur 64 ayant un aplat exact, par relation : F 0, ~F 0, σF 0, σ~F 0) ; à ≤ 48 point(s) 0 ; distance minimale 320 point(s) (carré (6,3), relation ~F, aplat « ay : guidé GS(0,2) K=4 »)
+   jonction : coïncidences exactes 0 (carrés sur 64 ayant un aplat exact, par relation : F 0, ~F 0, σF 0, σ~F 0) ; à ≤ 48 point(s) 0 ; distance minimale 320 point(s) (carré (6,0), relation F, aplat « ay : guidé GS(0,2) K=4 »)
+
+== (c) sous-espaces propres K ≤ 40, guidé (coefficients 0/±1) : 104 aplats ; sans point nodal : 104 ; constants sur chaque case : 21 ; points nodaux par aplat : min 0, max 0
+   jaune    : coïncidences exactes 0 (carrés sur 64 ayant un aplat exact, par relation : F 0, ~F 0, σF 0, σ~F 0) ; à ≤ 48 point(s) 0 ; distance minimale 320 point(s) (carré (6,0), relation ~F, aplat « guidé K=4 +c02 +c20 »)
+   gris     : coïncidences exactes 0 (carrés sur 64 ayant un aplat exact, par relation : F 0, ~F 0, σF 0, σ~F 0) ; à ≤ 48 point(s) 0 ; distance minimale 320 point(s) (carré (6,3), relation ~F, aplat « guidé K=4 +c02 +c20 »)
+   jonction : coïncidences exactes 0 (carrés sur 64 ayant un aplat exact, par relation : F 0, ~F 0, σF 0, σ~F 0) ; à ≤ 48 point(s) 0 ; distance minimale 320 point(s) (carré (6,0), relation F, aplat « guidé K=4 +c02 +c20 »)
+
+== (c) sous-espaces propres K ≤ 40, appuyé (coefficients 0/±1) : 48 aplats ; sans point nodal : 48 ; constants sur chaque case : 20 ; points nodaux par aplat : min 0, max 0
+   jaune    : coïncidences exactes 0 (carrés sur 64 ayant un aplat exact, par relation : F 0, ~F 0, σF 0, σ~F 0) ; à ≤ 48 point(s) 0 ; distance minimale 256 point(s) (carré (6,4), relation σF, aplat « appuyé K=26 +s15 +s51 »)
+   gris     : coïncidences exactes 0 (carrés sur 64 ayant un aplat exact, par relation : F 0, ~F 0, σF 0, σ~F 0) ; à ≤ 48 point(s) 0 ; distance minimale 256 point(s) (carré (6,3), relation σF, aplat « appuyé K=26 +s15 +s51 »)
+   jonction : coïncidences exactes 0 (carrés sur 64 ayant un aplat exact, par relation : F 0, ~F 0, σF 0, σ~F 0) ; à ≤ 48 point(s) 0 ; distance minimale 296 point(s) (carré (0,0), relation F, aplat « appuyé K=10 +s13 +s31 »)
+
+== (d) 32 767 unions des 15 générateurs (seconde découpe, parité) : 32767 aplats ; sans point nodal : 32767 ; constants sur chaque case : 15 ; points nodaux par aplat : min 0, max 0
+   jaune    : coïncidences exactes 0 (carrés sur 64 ayant un aplat exact, par relation : F 0, ~F 0, σF 0, σ~F 0) ; à ≤ 48 point(s) 0 ; distance minimale 192 point(s) (carré (4,3), relation ~F, aplat « L90 + YI4 »)
+   gris     : coïncidences exactes 0 (carrés sur 64 ayant un aplat exact, par relation : F 0, ~F 0, σF 0, σ~F 0) ; à ≤ 48 point(s) 0 ; distance minimale 192 point(s) (carré (4,4), relation ~F, aplat « L90 + YI4 »)
+   jonction : coïncidences exactes 0 (carrés sur 64 ayant un aplat exact, par relation : F 0, ~F 0, σF 0, σ~F 0) ; à ≤ 48 point(s) 0 ; distance minimale 320 point(s) (carré (6,0), relation F, aplat « L180 »)
+
+== (e) 65 535 unions des 16 familles (première découpe, parité) : 65535 aplats ; sans point nodal : 65535 ; constants sur chaque case : 15 ; points nodaux par aplat : min 0, max 0
+   jaune    : coïncidences exactes 0 (carrés sur 64 ayant un aplat exact, par relation : F 0, ~F 0, σF 0, σ~F 0) ; à ≤ 48 point(s) 0 ; distance minimale 192 point(s) (carré (4,3), relation ~F, aplat « T1 YANG MUT + T2 YIN »)
+   gris     : coïncidences exactes 0 (carrés sur 64 ayant un aplat exact, par relation : F 0, ~F 0, σF 0, σ~F 0) ; à ≤ 48 point(s) 0 ; distance minimale 192 point(s) (carré (4,4), relation ~F, aplat « T1 YANG MUT + T2 YIN »)
+   jonction : coïncidences exactes 0 (carrés sur 64 ayant un aplat exact, par relation : F 0, ~F 0, σF 0, σ~F 0) ; à ≤ 48 point(s) 0 ; distance minimale 320 point(s) (carré (6,0), relation F, aplat « T0 YANG MUT »)
+
