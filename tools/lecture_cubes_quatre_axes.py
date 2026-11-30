@@ -14,7 +14,7 @@ basculer une unité échange les deux teintes mobiles sur ses cases), la lecture
    la lecture est définie pour une grille d'un cube si et seulement si elle l'est pour toutes les grilles de ce cube. Information complémentaire, HORS ARTICLE : aux trois teintes fixes possibles, 7 104 = 3 × 2 368 et 69 888 = 3 × 23 296 grilles admissibles (tools/formes_quatre_axes_enum.py), et plus de grilles à lecture définie que de parfaites.
 4. LECTURE COMMUNE. Pour chaque placement, l'intersection des ensembles de lectures des cubes ; la lecture commune à tous les cubes des DEUX placements ; les multiplicités des lectures (nombre de cubes où une lecture apparaît) ; le nombre de lectures distinctes.
 5. LE LOSANGE. x = r − 5,5, y = c − 5,5 (a = 11) ou x = r − 6, y = c − 6 (a = 0) ; D = {|x| + |y| < 6} (pour a = 0 sans la case (6, 6)) ; σD son image par le demi-décalage (r + 6, c + 6) ; Z le complément de D ∪ σD. (a) |D| = |σD| = 60, |Z| = 24 ;
-   (b) Z est contenu dans chaque support parfait et dans chaque support admissible ; (c) dans chaque cube, la grille d_S (V sur D \\ S, M sur σD \\ S, O sur S) existe, est dans le cube, et sa lecture est la même δ pour tous les supports du placement ; aucune case n'est V dans un cube et M
+   (a bis) Z est l'anneau |x| + |y| = 6 pour a = 11, et les 22 cases à |x| + |y| = 6 plus (6, 6) et (0, 0) pour a = 0 ; (b) Z est contenu dans chaque support parfait et dans chaque support admissible ; (c) dans chaque cube, la grille d_S (V sur D \\ S, M sur σD \\ S, O sur S) existe, est dans le cube, et sa lecture est la même δ pour tous les supports du placement ; aucune case n'est V dans un cube et M
    dans un autre pour les grilles de lecture δ. δ est dessinée en 12 × 12 (4 bits par case) pour chaque placement (option --delta).
 
 Nombres attendus : lus dans data/resultats-etablis.json (résultats « formes-quatre-axes-lecture-copie-unite », « …-cases-quatre-voisins-jaunes », « …-denombrements-teinte-o-fixee », « …-lecture-commune », « …-losange »), pas recopiés ici.
@@ -199,6 +199,10 @@ def dessin(nom, b):
 def le_losange(nom, a, cubes, supports_admissibles, P, lectures_cubes):
     D, sD, Z = losange(a)
     o = {'D': len(D), 'sD': len(sD), 'Z': len(Z), 'D_sD_disjoints': not (D & sD)}
+    # la composition de Z (prompt 305) : a = 11, l'anneau |x| + |y| = 6 (24 cases) ; a = 0, les 22 cases à |x| + |y| = 6 (distance 6 de (6, 6)) plus (6, 6) et (0, 0)
+    cx = 5.5 if a == 11 else 6
+    anneau = {(r, c) for r in range(N) for c in range(N) if abs(r - cx) + abs(c - cx) == 6}
+    o['Z_est_la_composition_annoncee'] = Z == (anneau if a == 11 else anneau | {(6, 6), (0, 0)}) and len(anneau) == (24 if a == 11 else 22)
     o['Z_dans_les_supports_parfaits'] = sum(1 for c in cubes if Z <= c['socle'])
     o['supports_parfaits'] = len(cubes)
     o['Z_dans_les_supports_admissibles'] = sum(1 for s in supports_admissibles if Z <= s)
@@ -291,7 +295,7 @@ def lignes(o):
     r = o[IDS[4]]
     for nom, t in (('entre', 'entre les cases (a = 11)'), ('milieu', 'par les centres (a = 0)')):
         x = r[nom]
-        out.append(f'OK    losange {t} : |D| = {x["D"]}, |σD| = {x["sD"]} (disjoints : {"oui" if x["D_sD_disjoints"] else "non"}), |Z| = {x["Z"]} ; Z dans {x["Z_dans_les_supports_parfaits"]} supports parfaits sur {x["supports_parfaits"]} et dans {x["Z_dans_les_supports_admissibles"]} supports admissibles sur {x["supports_admissibles"]} ; '
+        out.append(f'OK    losange {t} : |D| = {x["D"]}, |σD| = {x["sD"]} (disjoints : {"oui" if x["D_sD_disjoints"] else "non"}), |Z| = {x["Z"]} ({"l\'anneau |x| + |y| = 6" if nom == "entre" else "les 22 cases à |x| + |y| = 6, plus (6, 6) et (0, 0)"} : {"oui" if x["Z_est_la_composition_annoncee"] else "NON"}) ; Z dans {x["Z_dans_les_supports_parfaits"]} supports parfaits sur {x["supports_parfaits"]} et dans {x["Z_dans_les_supports_admissibles"]} supports admissibles sur {x["supports_admissibles"]} ; '
                    f'd_S existe pour {x["d_S_existe"]} cubes et est dans le cube pour {x["d_S_dans_le_cube"]} ; lecture δ unique : {"oui" if x["lecture_delta_unique"] else "non"}, présente dans tous les cubes : {"oui" if x["delta_commune_a_tous_les_cubes"] else "non"} ; cases V dans un cube et M dans un autre pour la lecture δ : {x["cases_V_dans_un_cube_et_M_dans_un_autre"]}.')
     return out
 
