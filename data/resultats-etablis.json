@@ -4984,9 +4984,9 @@
       "id": "formes-quatre-axes-losange",
       "intitule": "Le losange : D, σD et l'anneau Z ; Z est dans tous les supports, d_S existe dans chaque cube et sa lecture est δ",
       "enonce": {
-        "texte": "Avec x = r − 5,5, y = c − 5,5 (a = 11) ou x = r − 6, y = c − 6 (a = 0), D = {|x| + |y| < 6} (sans la case (6, 6) pour a = 0), σD son image par la demi-translation et Z le complément de D ∪ σD : |D| = |σD| = 60, |Z| = 24 ; Z est contenu dans chacun des 20 supports parfaits et dans chacun des supports admissibles (19 entre les cases, 63 par les centres) ; dans chaque cube, la grille d_S (V sur D \\ S, M sur σD \\ S, O sur S) existe, appartient au cube et sa lecture est δ, la même pour tous les supports du placement ; aucune case n'est V dans un cube et M dans un autre pour les grilles de lecture δ.",
+        "texte": "Avec x = r − 5,5, y = c − 5,5 (a = 11) ou x = r − 6, y = c − 6 (a = 0), D = {|x| + |y| < 6} (sans la case (6, 6) pour a = 0), σD son image par la demi-translation et Z le complément de D ∪ σD : |D| = |σD| = 60, |Z| = 24 ; Z est l'anneau |x| + |y| = 6 pour a = 11, et les 22 cases à |x| + |y| = 6 (distance 6 de (6, 6)) plus (6, 6) et (0, 0) pour a = 0 ; Z est contenu dans chacun des 20 supports parfaits et dans chacun des supports admissibles (19 entre les cases, 63 par les centres) ; dans chaque cube, la grille d_S (V sur D \\ S, M sur σD \\ S, O sur S) existe, appartient au cube et sa lecture est δ, la même pour tous les supports du placement ; aucune case n'est V dans un cube et M dans un autre pour les grilles de lecture δ. Les points (b) et (c) sont démontrés à la main dans le brouillon de l'article ; ce calcul en est le contrôle.",
         "langue": "fr",
-        "source": "prompt 303 (calcul indépendant d'Anibal, recalculé ici sans reprendre ses nombres) ; tools/lecture_cubes_quatre_axes.py"
+        "source": "prompts 303 et 305 (calcul indépendant d'Anibal, recalculé ici sans reprendre ses nombres) ; tools/lecture_cubes_quatre_axes.py"
       },
       "valeur": {
         "entre": {
@@ -4994,6 +4994,7 @@
           "sD": 60,
           "Z": 24,
           "D_sD_disjoints": true,
+          "Z_est_la_composition_annoncee": true,
           "Z_dans_les_supports_parfaits": 5,
           "supports_parfaits": 5,
           "Z_dans_les_supports_admissibles": 19,
@@ -5009,6 +5010,7 @@
           "sD": 60,
           "Z": 24,
           "D_sD_disjoints": true,
+          "Z_est_la_composition_annoncee": true,
           "Z_dans_les_supports_parfaits": 15,
           "supports_parfaits": 15,
           "Z_dans_les_supports_admissibles": 63,
@@ -5038,13 +5040,13 @@
         {
           "ci": ".github/workflows/check-referents.yml",
           "lignes": [
-            "OK    losange entre les cases (a = 11) : |D| = 60, |σD| = 60 (disjoints : oui), |Z| = 24 ; Z dans 5 supports parfaits sur 5 et dans 19 supports admissibles sur 19 ; d_S existe pour 5 cubes et est dans le cube pour 5 ; lecture δ unique : oui, présente dans tous les cubes : oui ; cases V dans un cube et M dans un autre pour la lecture δ : 0.",
-            "OK    losange par les centres (a = 0) : |D| = 60, |σD| = 60 (disjoints : oui), |Z| = 24 ; Z dans 15 supports parfaits sur 15 et dans 63 supports admissibles sur 63 ; d_S existe pour 15 cubes et est dans le cube pour 15 ; lecture δ unique : oui, présente dans tous les cubes : oui ; cases V dans un cube et M dans un autre pour la lecture δ : 0."
+            "OK    losange entre les cases (a = 11) : |D| = 60, |σD| = 60 (disjoints : oui), |Z| = 24 (l'anneau |x| + |y| = 6 : oui) ; Z dans 5 supports parfaits sur 5 et dans 19 supports admissibles sur 19 ; d_S existe pour 5 cubes et est dans le cube pour 5 ; lecture δ unique : oui, présente dans tous les cubes : oui ; cases V dans un cube et M dans un autre pour la lecture δ : 0.",
+            "OK    losange par les centres (a = 0) : |D| = 60, |σD| = 60 (disjoints : oui), |Z| = 24 (les 22 cases à |x| + |y| = 6, plus (6, 6) et (0, 0) : oui) ; Z dans 15 supports parfaits sur 15 et dans 63 supports admissibles sur 63 ; d_S existe pour 15 cubes et est dans le cube pour 15 ; lecture δ unique : oui, présente dans tous les cubes : oui ; cases V dans un cube et M dans un autre pour la lecture δ : 0."
           ]
         }
       ],
       "statut": "verifie_ci",
-      "note": "Aucun sens n'est attribué aux motifs. Lecture binaire de assets/lecture-binaire.js, non modifiée. Les valeurs sont celles que le prompt 303 attendait : aucun écart. Aucun journal déposé sur Zenodo."
+      "note": "Aucun sens n'est attribué aux motifs. Lecture binaire de assets/lecture-binaire.js, non modifiée. Les valeurs sont celles que les prompts 303 et 305 attendaient : aucun écart. Aucun journal déposé sur Zenodo."
     }
   ]
 }
