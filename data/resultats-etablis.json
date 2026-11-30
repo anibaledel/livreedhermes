@@ -4918,9 +4918,9 @@
       "id": "formes-quatre-axes-lecture-commune",
       "intitule": "Lecture commune : deux lectures (δ et son complément) dans tous les cubes de chaque placement, aucune commune aux deux placements",
       "enonce": {
-        "texte": "Pour chaque placement, l'intersection des ensembles de lectures des cubes compte exactement deux lectures, δ et son complément (entre les cases : présentes dans les 5 cubes ; par les centres : dans les 15) ; aucune lecture n'est commune aux deux placements. Multiplicités des lectures (nombre de cubes où une lecture apparaît) : {1: 470, 2: 36, 3: 8, 5: 2} entre les cases, {1: 5198, 2: 392, 3: 78, 4: 20, 5: 2, 6: 6, 7: 4, 15: 2} par les centres ; 516 et 5 702 lectures distinctes.",
+        "texte": "Pour chaque placement, l'intersection des ensembles de lectures des cubes compte exactement deux lectures, δ et son complément (entre les cases : présentes dans les 5 cubes ; par les centres : dans les 15) ; aucune lecture n'est commune aux deux placements. Multiplicités des lectures (nombre de cubes où une lecture apparaît) : {1: 470, 2: 36, 3: 8, 5: 2} entre les cases, {1: 5198, 2: 392, 3: 78, 4: 20, 5: 2, 6: 6, 7: 4, 15: 2} par les centres ; 516 et 5 702 lectures distinctes. Contrôle facultatif du certificat à deux cubes (la paire {δ, δ̄} est démontrée dans le brouillon, annexe A) : les paires de cubes dont l'intersection des lectures est exactement {δ, δ̄} sont 2 entre les cases et 23 par les centres ; le graphe de ces paires (sommets : les cubes) est connexe par les centres (15 cubes) et ne l'est pas entre les cases (2 cubes sans paire). C'est notre lecture de « le graphe de connexité de ces paires » : le brouillon ne la définit pas ici ; les triangles témoins de l'annexe A ne sont pas contrôlés.",
         "langue": "fr",
-        "source": "prompt 303 (calcul indépendant d'Anibal, recalculé ici sans reprendre ses nombres) ; tools/lecture_cubes_quatre_axes.py"
+        "source": "prompts 303, 305 et 307 (calcul indépendant d'Anibal, recalculé ici sans reprendre ses nombres) ; tools/lecture_cubes_quatre_axes.py"
       },
       "valeur": {
         "entre": {
@@ -4933,7 +4933,10 @@
             "3": 8,
             "5": 2
           },
-          "lectures_distinctes": 516
+          "lectures_distinctes": 516,
+          "paires_de_cubes_a_deux_lectures": 2,
+          "graphe_de_ces_paires_connexe": false,
+          "sommets_isoles": 2
         },
         "milieu": {
           "cubes": 15,
@@ -4949,7 +4952,10 @@
             "7": 4,
             "15": 2
           },
-          "lectures_distinctes": 5702
+          "lectures_distinctes": 5702,
+          "paires_de_cubes_a_deux_lectures": 23,
+          "graphe_de_ces_paires_connexe": true,
+          "sommets_isoles": 0
         },
         "communes_aux_deux_placements": 0
       },
@@ -4971,14 +4977,14 @@
         {
           "ci": ".github/workflows/check-referents.yml",
           "lignes": [
-            "OK    lecture commune entre les cases : 2 lectures présentes dans les 5 cubes (complémentaires l'une de l'autre : oui) ; 516 lectures distinctes ; multiplicités {\"1\": 470, \"2\": 36, \"3\": 8, \"5\": 2}.",
-            "OK    lecture commune sur le milieu des cases : 2 lectures présentes dans les 15 cubes (complémentaires l'une de l'autre : oui) ; 5702 lectures distinctes ; multiplicités {\"1\": 5198, \"2\": 392, \"3\": 78, \"4\": 20, \"5\": 2, \"6\": 6, \"7\": 4, \"15\": 2}.",
+            "OK    lecture commune entre les cases : 2 lectures présentes dans les 5 cubes (complémentaires l'une de l'autre : oui) ; 516 lectures distinctes ; multiplicités {\"1\": 470, \"2\": 36, \"3\": 8, \"5\": 2} ; 2 paires de cubes dont l'intersection est exactement cette paire de lectures, graphe de ces paires sur les 5 cubes connexe : NON (2 cube(s) sans paire).",
+            "OK    lecture commune sur le milieu des cases : 2 lectures présentes dans les 15 cubes (complémentaires l'une de l'autre : oui) ; 5702 lectures distinctes ; multiplicités {\"1\": 5198, \"2\": 392, \"3\": 78, \"4\": 20, \"5\": 2, \"6\": 6, \"7\": 4, \"15\": 2} ; 23 paires de cubes dont l'intersection est exactement cette paire de lectures, graphe de ces paires sur les 15 cubes connexe : oui (0 cube(s) sans paire).",
             "OK    lecture commune aux deux placements : 0."
           ]
         }
       ],
       "statut": "verifie_ci",
-      "note": "Aucun sens n'est attribué aux motifs. Lecture binaire de assets/lecture-binaire.js, non modifiée. Les valeurs sont celles que le prompt 303 attendait : aucun écart. Aucun journal déposé sur Zenodo."
+      "note": "Aucun sens n'est attribué aux motifs. Lecture binaire de assets/lecture-binaire.js, non modifiée. Les nombres de la lecture commune sont ceux que les prompts attendaient : aucun écart. Le graphe des paires est un contrôle facultatif, sous la définition donnée dans l'énoncé. Aucun journal déposé sur Zenodo."
     },
     {
       "id": "formes-quatre-axes-losange",
