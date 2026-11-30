@@ -156,8 +156,9 @@
   .travail-meta dd{ margin:0; }
   .travail-resume{ max-width:72ch; line-height:1.6; }
   .travail-zenodo, .travail-source{ opacity:.75; font-size:.92em; }
-  .profile-body a{ color:var(--gold); text-decoration:none; }
-  .profile-body a:hover{ text-decoration:underline; }
+  /* un lien dans un bloc de texte se distingue autrement que par la couleur (WCAG 1.4.1, axe link-in-text-block) : souligné ; plus épais au survol */
+  .profile-body a{ color:var(--gold); text-decoration:underline; text-underline-offset:.16em; }
+  .profile-body a:hover{ text-decoration-thickness:2px; }
   .travail-resume code{ font-size:.92em; }
 </style>
 <link rel="stylesheet" href="/assets/fonts/barlow-semi-condensed/barlow-semi-condensed.css">
