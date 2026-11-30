@@ -1,6 +1,6 @@
 {
  "format_version": "referents-v1",
- "generated_at_utc": "2026-11-28T13:42:02Z",
+ "generated_at_utc": "2026-11-30T14:50:40Z",
  "generator_tool": "tools/index_referents.mjs",
  "_doc": "Index des référents de données de La Livrée d'Hermès : une entrée par référent, avec son adresse, son empreinte SHA-256, ses clés de version, le script qui l'écrit, ceux qui le vérifient, et les pages qui s'en servent. Écrit par tools/index_referents.mjs ; --verifie (en CI) échoue dès qu'un référent diverge de son entrée. Les empreintes sont aussi dans data/SHA256SUMS.txt (cd data && sha256sum -c SHA256SUMS.txt).",
  "site": "https://anibal-amiot.com/",
@@ -132,7 +132,12 @@
      "formes-quatre-axes-fermeture-cube",
      "formes-quatre-axes-orbites-produits",
      "formes-quatre-axes-codage-six-traits",
-     "formes-quatre-axes-grammaire-six-niveaux"
+     "formes-quatre-axes-grammaire-six-niveaux",
+     "formes-quatre-axes-lecture-copie-unite",
+     "formes-quatre-axes-cases-quatre-voisins-jaunes",
+     "formes-quatre-axes-denombrements-teinte-o-fixee",
+     "formes-quatre-axes-lecture-commune",
+     "formes-quatre-axes-losange"
     ]
    },
    "sources": [
@@ -259,7 +264,12 @@
      "formes-quatre-axes-fermeture-cube",
      "formes-quatre-axes-orbites-produits",
      "formes-quatre-axes-codage-six-traits",
-     "formes-quatre-axes-grammaire-six-niveaux"
+     "formes-quatre-axes-grammaire-six-niveaux",
+     "formes-quatre-axes-lecture-copie-unite",
+     "formes-quatre-axes-cases-quatre-voisins-jaunes",
+     "formes-quatre-axes-denombrements-teinte-o-fixee",
+     "formes-quatre-axes-lecture-commune",
+     "formes-quatre-axes-losange"
     ]
    },
    "sources": [

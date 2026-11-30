@@ -4,7 +4,7 @@
   "statuts": {
     "verifie_journal_depose": 13,
     "verifie_journal_local": 27,
-    "verifie_ci": 48,
+    "verifie_ci": 53,
     "releve_journal_depose": 0,
     "affirme": 2
   },
@@ -4476,6 +4476,575 @@
       ],
       "statut": "verifie_ci",
       "note": "Suite de formes-quatre-axes-codage-six-traits. Les nombres sont ceux que les prompts 281 et 283 attendaient : aucun écart. Le critère ne cite pas le corpus historique : le cube « historique » est celui que le critère retient entre les cases. Aucun sens n'est attribué aux motifs. Les 3 200 formes sur le milieu des cases ne sont pas engendrées par la carte des six niveaux actuelle. Aucun journal déposé sur Zenodo."
+    },
+    {
+      "id": "formes-quatre-axes-lecture-copie-unite",
+      "intitule": "Dans chacun des 20 cubes à quatre axes, chaque coordonnée de la lecture binaire recopie exactement une unité",
+      "enonce": {
+        "texte": "Dans chacun des 20 cubes (5 entre les cases, 15 par les centres), chacune des 576 coordonnées de la lecture binaire vaut, sur les 2^U grilles du cube, u_i ⊕ constante pour exactement une unité i ; aucune coordonnée n'est constante ; chaque unité en recopie au moins une ; les classes de coordonnées par unité partitionnent les 576. Tailles des classes par cube, par exemple 32, 64, 64, 80, 96, 112, 128 pour un cube entre les cases de profil (8×2, 16×5).",
+        "langue": "fr",
+        "source": "prompt 303 (calcul indépendant d'Anibal, recalculé ici sans reprendre ses nombres) ; tools/lecture_cubes_quatre_axes.py"
+      },
+      "valeur": {
+        "entre": {
+          "cubes": 5,
+          "toutes_proprietes": true,
+          "repartitions": [
+            {
+              "profil": "16×6",
+              "classes": [
+                64,
+                64,
+                112,
+                112,
+                112,
+                112
+              ],
+              "cubes": 1
+            },
+            {
+              "profil": "8×2, 16×5",
+              "classes": [
+                32,
+                64,
+                64,
+                80,
+                96,
+                112,
+                128
+              ],
+              "cubes": 1
+            },
+            {
+              "profil": "8×2, 16×5",
+              "classes": [
+                32,
+                64,
+                64,
+                96,
+                96,
+                96,
+                128
+              ],
+              "cubes": 1
+            },
+            {
+              "profil": "8×2, 16×5",
+              "classes": [
+                48,
+                64,
+                64,
+                80,
+                96,
+                112,
+                112
+              ],
+              "cubes": 1
+            },
+            {
+              "profil": "8×2, 16×5",
+              "classes": [
+                48,
+                64,
+                64,
+                96,
+                96,
+                96,
+                112
+              ],
+              "cubes": 1
+            }
+          ]
+        },
+        "milieu": {
+          "cubes": 15,
+          "toutes_proprietes": true,
+          "repartitions": [
+            {
+              "profil": "8×4, 16×4",
+              "classes": [
+                32,
+                40,
+                56,
+                64,
+                64,
+                96,
+                112,
+                112
+              ],
+              "cubes": 2
+            },
+            {
+              "profil": "8×4, 16×4",
+              "classes": [
+                32,
+                48,
+                48,
+                64,
+                64,
+                96,
+                112,
+                112
+              ],
+              "cubes": 1
+            },
+            {
+              "profil": "8×4, 16×4",
+              "classes": [
+                32,
+                48,
+                64,
+                64,
+                64,
+                96,
+                96,
+                112
+              ],
+              "cubes": 1
+            },
+            {
+              "profil": "8×4, 16×4",
+              "classes": [
+                40,
+                40,
+                56,
+                56,
+                80,
+                96,
+                96,
+                112
+              ],
+              "cubes": 1
+            },
+            {
+              "profil": "8×6, 16×3",
+              "classes": [
+                32,
+                32,
+                32,
+                40,
+                48,
+                56,
+                96,
+                112,
+                128
+              ],
+              "cubes": 1
+            },
+            {
+              "profil": "8×6, 16×3",
+              "classes": [
+                32,
+                32,
+                32,
+                40,
+                56,
+                64,
+                80,
+                112,
+                128
+              ],
+              "cubes": 1
+            },
+            {
+              "profil": "8×6, 16×3",
+              "classes": [
+                32,
+                32,
+                32,
+                40,
+                64,
+                72,
+                80,
+                96,
+                128
+              ],
+              "cubes": 1
+            },
+            {
+              "profil": "8×6, 16×3",
+              "classes": [
+                32,
+                32,
+                32,
+                48,
+                56,
+                56,
+                96,
+                112,
+                112
+              ],
+              "cubes": 2
+            },
+            {
+              "profil": "8×6, 16×3",
+              "classes": [
+                32,
+                32,
+                32,
+                56,
+                64,
+                72,
+                80,
+                96,
+                112
+              ],
+              "cubes": 1
+            },
+            {
+              "profil": "8×6, 16×3",
+              "classes": [
+                32,
+                32,
+                40,
+                40,
+                64,
+                72,
+                72,
+                112,
+                112
+              ],
+              "cubes": 1
+            },
+            {
+              "profil": "8×6, 16×3",
+              "classes": [
+                32,
+                32,
+                40,
+                48,
+                64,
+                72,
+                80,
+                96,
+                112
+              ],
+              "cubes": 1
+            },
+            {
+              "profil": "8×6, 16×3",
+              "classes": [
+                40,
+                40,
+                48,
+                48,
+                48,
+                64,
+                80,
+                96,
+                112
+              ],
+              "cubes": 1
+            },
+            {
+              "profil": "8×6, 16×3",
+              "classes": [
+                40,
+                40,
+                48,
+                48,
+                56,
+                56,
+                96,
+                96,
+                96
+              ],
+              "cubes": 1
+            }
+          ]
+        }
+      },
+      "conditionnel": false,
+      "referents": [
+        "calques-360",
+        "corpus-256"
+      ],
+      "donnees": [
+        "data/couches-quatre-axes.json",
+        "data/referent_360_v3.json"
+      ],
+      "script": {
+        "chemin": "tools/lecture_cubes_quatre_axes.py",
+        "adresse": "https://anibal-amiot.com/tools/lecture_cubes_quatre_axes.py",
+        "depose": null
+      },
+      "preuves": [
+        {
+          "ci": ".github/workflows/check-referents.yml",
+          "lignes": [
+            "OK    lecture = recopie d'une unité entre les cases : 5 cubes, chaque coordonnée recopie exactement une unité (aucune constante, chaque unité en recopie au moins une, partition des 576) : oui.",
+            "OK    tailles des classes (entre les cases) : 1 cube de profil (16×6) : 64, 64, 112, 112, 112, 112.",
+            "OK    tailles des classes (entre les cases) : 1 cube de profil (8×2, 16×5) : 32, 64, 64, 80, 96, 112, 128.",
+            "OK    tailles des classes (entre les cases) : 1 cube de profil (8×2, 16×5) : 32, 64, 64, 96, 96, 96, 128.",
+            "OK    tailles des classes (entre les cases) : 1 cube de profil (8×2, 16×5) : 48, 64, 64, 80, 96, 112, 112.",
+            "OK    tailles des classes (entre les cases) : 1 cube de profil (8×2, 16×5) : 48, 64, 64, 96, 96, 96, 112.",
+            "OK    lecture = recopie d'une unité sur le milieu des cases : 15 cubes, chaque coordonnée recopie exactement une unité (aucune constante, chaque unité en recopie au moins une, partition des 576) : oui.",
+            "OK    tailles des classes (sur le milieu des cases) : 2 cubes de profil (8×4, 16×4) : 32, 40, 56, 64, 64, 96, 112, 112.",
+            "OK    tailles des classes (sur le milieu des cases) : 1 cube de profil (8×4, 16×4) : 32, 48, 48, 64, 64, 96, 112, 112.",
+            "OK    tailles des classes (sur le milieu des cases) : 1 cube de profil (8×4, 16×4) : 32, 48, 64, 64, 64, 96, 96, 112.",
+            "OK    tailles des classes (sur le milieu des cases) : 1 cube de profil (8×4, 16×4) : 40, 40, 56, 56, 80, 96, 96, 112.",
+            "OK    tailles des classes (sur le milieu des cases) : 1 cube de profil (8×6, 16×3) : 32, 32, 32, 40, 48, 56, 96, 112, 128.",
+            "OK    tailles des classes (sur le milieu des cases) : 1 cube de profil (8×6, 16×3) : 32, 32, 32, 40, 56, 64, 80, 112, 128.",
+            "OK    tailles des classes (sur le milieu des cases) : 1 cube de profil (8×6, 16×3) : 32, 32, 32, 40, 64, 72, 80, 96, 128.",
+            "OK    tailles des classes (sur le milieu des cases) : 2 cubes de profil (8×6, 16×3) : 32, 32, 32, 48, 56, 56, 96, 112, 112.",
+            "OK    tailles des classes (sur le milieu des cases) : 1 cube de profil (8×6, 16×3) : 32, 32, 32, 56, 64, 72, 80, 96, 112.",
+            "OK    tailles des classes (sur le milieu des cases) : 1 cube de profil (8×6, 16×3) : 32, 32, 40, 40, 64, 72, 72, 112, 112.",
+            "OK    tailles des classes (sur le milieu des cases) : 1 cube de profil (8×6, 16×3) : 32, 32, 40, 48, 64, 72, 80, 96, 112.",
+            "OK    tailles des classes (sur le milieu des cases) : 1 cube de profil (8×6, 16×3) : 40, 40, 48, 48, 48, 64, 80, 96, 112.",
+            "OK    tailles des classes (sur le milieu des cases) : 1 cube de profil (8×6, 16×3) : 40, 40, 48, 48, 56, 56, 96, 96, 96."
+          ]
+        }
+      ],
+      "statut": "verifie_ci",
+      "note": "Aucun sens n'est attribué aux motifs. Lecture binaire de assets/lecture-binaire.js, non modifiée. Les valeurs sont celles que le prompt 303 attendait : aucun écart. Aucun journal déposé sur Zenodo."
+    },
+    {
+      "id": "formes-quatre-axes-cases-quatre-voisins-jaunes",
+      "intitule": "Cases à quatre voisins jaunes : un seul cube, entre les cases ; leurs voisins diagonaux colorés sont dans une seule unité",
+      "enonce": {
+        "texte": "Entre les cases, un seul cube (7 unités, profil (8×2, 16×5)) a des cases O dont les quatre voisins sont O : 8 cases ; par les centres, aucun. Pour chacune de ces cases, les voisins diagonaux colorés sont dans une seule unité et basculent ensemble sur tout le cube.",
+        "langue": "fr",
+        "source": "prompt 303 (calcul indépendant d'Anibal, recalculé ici sans reprendre ses nombres) ; tools/lecture_cubes_quatre_axes.py"
+      },
+      "valeur": {
+        "entre": {
+          "cubes_concernes": 1,
+          "detail": [
+            {
+              "profil": "8×2, 16×5",
+              "cases": 8,
+              "unites": 7,
+              "unites_des_voisins_diagonaux": 1,
+              "une_seule_unite_et_ensemble": true
+            }
+          ]
+        },
+        "milieu": {
+          "cubes_concernes": 0,
+          "detail": []
+        }
+      },
+      "conditionnel": false,
+      "referents": [
+        "calques-360",
+        "corpus-256"
+      ],
+      "donnees": [
+        "data/couches-quatre-axes.json",
+        "data/referent_360_v3.json"
+      ],
+      "script": {
+        "chemin": "tools/lecture_cubes_quatre_axes.py",
+        "adresse": "https://anibal-amiot.com/tools/lecture_cubes_quatre_axes.py",
+        "depose": null
+      },
+      "preuves": [
+        {
+          "ci": ".github/workflows/check-referents.yml",
+          "lignes": [
+            "OK    cases à quatre voisins jaunes entre les cases : 1 cube concerné ; profil (8×2, 16×5), 7 unités, 8 cases, voisins diagonaux dans 1 unité, une seule unité et ensemble sur tout le cube : oui.",
+            "OK    cases à quatre voisins jaunes sur le milieu des cases : 0 cube concerné."
+          ]
+        }
+      ],
+      "statut": "verifie_ci",
+      "note": "Aucun sens n'est attribué aux motifs. Lecture binaire de assets/lecture-binaire.js, non modifiée. Les valeurs sont celles que le prompt 303 attendait : aucun écart. Aucun journal déposé sur Zenodo."
+    },
+    {
+      "id": "formes-quatre-axes-denombrements-teinte-o-fixee",
+      "intitule": "Dénombrements avec la teinte O fixée : 2 368 et 23 296 grilles admissibles, 576 et 6 400 à lecture définie (= parfaites), 19 et 63 supports",
+      "enonce": {
+        "texte": "Avec la teinte O fixée (π = échange de V et M) : 2 368 grilles admissibles entre les cases et 23 296 par les centres, dont 576 et 6 400 à lecture définie ; « définie » égale « parfaite » grille pour grille ; 19 et 63 supports admissibles ; la lecture est définie pour une grille d'un cube si et seulement si elle l'est pour toutes les grilles de ce cube. Information complémentaire, hors article : aux trois teintes fixes possibles, 7 104 = 3 × 2 368 et 69 888 = 3 × 23 296 grilles admissibles, dont 624 et 6 836 à lecture définie.",
+        "langue": "fr",
+        "source": "prompt 303 (calcul indépendant d'Anibal, recalculé ici sans reprendre ses nombres) ; tools/lecture_cubes_quatre_axes.py"
+      },
+      "valeur": {
+        "entre": {
+          "admissibles_O_fixee": 2368,
+          "definies": 576,
+          "parfaites": 576,
+          "definie_egale_parfaite": true,
+          "supports": 19,
+          "definie_ssi_pour_tout_le_cube": true,
+          "complement_trois_teintes": {
+            "admissibles": 7104,
+            "triple_de_O_fixee": true,
+            "definies": 624
+          }
+        },
+        "milieu": {
+          "admissibles_O_fixee": 23296,
+          "definies": 6400,
+          "parfaites": 6400,
+          "definie_egale_parfaite": true,
+          "supports": 63,
+          "definie_ssi_pour_tout_le_cube": true,
+          "complement_trois_teintes": {
+            "admissibles": 69888,
+            "triple_de_O_fixee": true,
+            "definies": 6836
+          }
+        }
+      },
+      "conditionnel": false,
+      "referents": [
+        "calques-360",
+        "corpus-256"
+      ],
+      "donnees": [
+        "data/couches-quatre-axes.json",
+        "data/referent_360_v3.json"
+      ],
+      "script": {
+        "chemin": "tools/lecture_cubes_quatre_axes.py",
+        "adresse": "https://anibal-amiot.com/tools/lecture_cubes_quatre_axes.py",
+        "depose": null
+      },
+      "preuves": [
+        {
+          "ci": ".github/workflows/check-referents.yml",
+          "lignes": [
+            "OK    dénombrements, teinte O fixée, entre les cases : 2368 grilles admissibles, 576 à lecture définie, 576 parfaites, « définie » égale « parfaite » grille pour grille : oui ; 19 supports admissibles ; lecture définie pour une grille d'un cube si et seulement si pour toutes celles du cube : oui.",
+            "OK    information complémentaire, hors article (entre les cases) : aux trois teintes fixes possibles, 7104 grilles admissibles (3 fois celles de la teinte O fixée), dont 624 à lecture définie.",
+            "OK    dénombrements, teinte O fixée, sur le milieu des cases : 23296 grilles admissibles, 6400 à lecture définie, 6400 parfaites, « définie » égale « parfaite » grille pour grille : oui ; 63 supports admissibles ; lecture définie pour une grille d'un cube si et seulement si pour toutes celles du cube : oui.",
+            "OK    information complémentaire, hors article (sur le milieu des cases) : aux trois teintes fixes possibles, 69888 grilles admissibles (3 fois celles de la teinte O fixée), dont 6836 à lecture définie."
+          ]
+        }
+      ],
+      "statut": "verifie_ci",
+      "note": "Le décompte aux trois teintes est une information complémentaire, non attribuée à l'article (décision d'Anibal). Aucun sens n'est attribué aux motifs. Lecture binaire de assets/lecture-binaire.js, non modifiée. Les valeurs sont celles que le prompt 303 attendait : aucun écart. Aucun journal déposé sur Zenodo."
+    },
+    {
+      "id": "formes-quatre-axes-lecture-commune",
+      "intitule": "Lecture commune : deux lectures (δ et son complément) dans tous les cubes de chaque placement, aucune commune aux deux placements",
+      "enonce": {
+        "texte": "Pour chaque placement, l'intersection des ensembles de lectures des cubes compte exactement deux lectures, δ et son complément (entre les cases : présentes dans les 5 cubes ; par les centres : dans les 15) ; aucune lecture n'est commune aux deux placements. Multiplicités des lectures (nombre de cubes où une lecture apparaît) : {1: 470, 2: 36, 3: 8, 5: 2} entre les cases, {1: 5198, 2: 392, 3: 78, 4: 20, 5: 2, 6: 6, 7: 4, 15: 2} par les centres ; 516 et 5 702 lectures distinctes.",
+        "langue": "fr",
+        "source": "prompt 303 (calcul indépendant d'Anibal, recalculé ici sans reprendre ses nombres) ; tools/lecture_cubes_quatre_axes.py"
+      },
+      "valeur": {
+        "entre": {
+          "cubes": 5,
+          "communes": 2,
+          "complementaires": true,
+          "multiplicites": {
+            "1": 470,
+            "2": 36,
+            "3": 8,
+            "5": 2
+          },
+          "lectures_distinctes": 516
+        },
+        "milieu": {
+          "cubes": 15,
+          "communes": 2,
+          "complementaires": true,
+          "multiplicites": {
+            "1": 5198,
+            "2": 392,
+            "3": 78,
+            "4": 20,
+            "5": 2,
+            "6": 6,
+            "7": 4,
+            "15": 2
+          },
+          "lectures_distinctes": 5702
+        },
+        "communes_aux_deux_placements": 0
+      },
+      "conditionnel": false,
+      "referents": [
+        "calques-360",
+        "corpus-256"
+      ],
+      "donnees": [
+        "data/couches-quatre-axes.json",
+        "data/referent_360_v3.json"
+      ],
+      "script": {
+        "chemin": "tools/lecture_cubes_quatre_axes.py",
+        "adresse": "https://anibal-amiot.com/tools/lecture_cubes_quatre_axes.py",
+        "depose": null
+      },
+      "preuves": [
+        {
+          "ci": ".github/workflows/check-referents.yml",
+          "lignes": [
+            "OK    lecture commune entre les cases : 2 lectures présentes dans les 5 cubes (complémentaires l'une de l'autre : oui) ; 516 lectures distinctes ; multiplicités {\"1\": 470, \"2\": 36, \"3\": 8, \"5\": 2}.",
+            "OK    lecture commune sur le milieu des cases : 2 lectures présentes dans les 15 cubes (complémentaires l'une de l'autre : oui) ; 5702 lectures distinctes ; multiplicités {\"1\": 5198, \"2\": 392, \"3\": 78, \"4\": 20, \"5\": 2, \"6\": 6, \"7\": 4, \"15\": 2}.",
+            "OK    lecture commune aux deux placements : 0."
+          ]
+        }
+      ],
+      "statut": "verifie_ci",
+      "note": "Aucun sens n'est attribué aux motifs. Lecture binaire de assets/lecture-binaire.js, non modifiée. Les valeurs sont celles que le prompt 303 attendait : aucun écart. Aucun journal déposé sur Zenodo."
+    },
+    {
+      "id": "formes-quatre-axes-losange",
+      "intitule": "Le losange : D, σD et l'anneau Z ; Z est dans tous les supports, d_S existe dans chaque cube et sa lecture est δ",
+      "enonce": {
+        "texte": "Avec x = r − 5,5, y = c − 5,5 (a = 11) ou x = r − 6, y = c − 6 (a = 0), D = {|x| + |y| < 6} (sans la case (6, 6) pour a = 0), σD son image par la demi-translation et Z le complément de D ∪ σD : |D| = |σD| = 60, |Z| = 24 ; Z est contenu dans chacun des 20 supports parfaits et dans chacun des supports admissibles (19 entre les cases, 63 par les centres) ; dans chaque cube, la grille d_S (V sur D \\ S, M sur σD \\ S, O sur S) existe, appartient au cube et sa lecture est δ, la même pour tous les supports du placement ; aucune case n'est V dans un cube et M dans un autre pour les grilles de lecture δ.",
+        "langue": "fr",
+        "source": "prompt 303 (calcul indépendant d'Anibal, recalculé ici sans reprendre ses nombres) ; tools/lecture_cubes_quatre_axes.py"
+      },
+      "valeur": {
+        "entre": {
+          "D": 60,
+          "sD": 60,
+          "Z": 24,
+          "D_sD_disjoints": true,
+          "Z_dans_les_supports_parfaits": 5,
+          "supports_parfaits": 5,
+          "Z_dans_les_supports_admissibles": 19,
+          "supports_admissibles": 19,
+          "d_S_existe": 5,
+          "d_S_dans_le_cube": 5,
+          "lecture_delta_unique": true,
+          "delta_commune_a_tous_les_cubes": true,
+          "cases_V_dans_un_cube_et_M_dans_un_autre": 0
+        },
+        "milieu": {
+          "D": 60,
+          "sD": 60,
+          "Z": 24,
+          "D_sD_disjoints": true,
+          "Z_dans_les_supports_parfaits": 15,
+          "supports_parfaits": 15,
+          "Z_dans_les_supports_admissibles": 63,
+          "supports_admissibles": 63,
+          "d_S_existe": 15,
+          "d_S_dans_le_cube": 15,
+          "lecture_delta_unique": true,
+          "delta_commune_a_tous_les_cubes": true,
+          "cases_V_dans_un_cube_et_M_dans_un_autre": 0
+        }
+      },
+      "conditionnel": false,
+      "referents": [
+        "calques-360",
+        "corpus-256"
+      ],
+      "donnees": [
+        "data/couches-quatre-axes.json",
+        "data/referent_360_v3.json"
+      ],
+      "script": {
+        "chemin": "tools/lecture_cubes_quatre_axes.py",
+        "adresse": "https://anibal-amiot.com/tools/lecture_cubes_quatre_axes.py",
+        "depose": null
+      },
+      "preuves": [
+        {
+          "ci": ".github/workflows/check-referents.yml",
+          "lignes": [
+            "OK    losange entre les cases (a = 11) : |D| = 60, |σD| = 60 (disjoints : oui), |Z| = 24 ; Z dans 5 supports parfaits sur 5 et dans 19 supports admissibles sur 19 ; d_S existe pour 5 cubes et est dans le cube pour 5 ; lecture δ unique : oui, présente dans tous les cubes : oui ; cases V dans un cube et M dans un autre pour la lecture δ : 0.",
+            "OK    losange par les centres (a = 0) : |D| = 60, |σD| = 60 (disjoints : oui), |Z| = 24 ; Z dans 15 supports parfaits sur 15 et dans 63 supports admissibles sur 63 ; d_S existe pour 15 cubes et est dans le cube pour 15 ; lecture δ unique : oui, présente dans tous les cubes : oui ; cases V dans un cube et M dans un autre pour la lecture δ : 0."
+          ]
+        }
+      ],
+      "statut": "verifie_ci",
+      "note": "Aucun sens n'est attribué aux motifs. Lecture binaire de assets/lecture-binaire.js, non modifiée. Les valeurs sont celles que le prompt 303 attendait : aucun écart. Aucun journal déposé sur Zenodo."
     }
   ]
 }

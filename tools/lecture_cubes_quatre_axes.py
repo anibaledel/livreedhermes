@@ -113,7 +113,6 @@ def quatre_voisins_jaunes(cube):
     for (r, c) in cases:
         # sur tout le cube : les voisins diagonaux colorés (dans la grille de base) restent les mêmes cases ; leurs couleurs basculent ensemble
         rel = None
-        coul0 = [(rr, cc) for rr, cc in ((r + dr) % N, (c + dc) % N) for dr, dc in [(0, 0)]]  # inutile, gardé simple
         voisins = [((r + dr) % N, (c + dc) % N) for dr, dc in diag]
         base = cube['grilles'][0]
         colores = [p for p in voisins if base[p[0]][p[1]] != 'O']

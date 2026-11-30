@@ -1,6 +1,6 @@
 {
  "format_version": "1.0",
- "generated_at_utc": "2026-11-28T16:42:38Z",
+ "generated_at_utc": "2026-11-30T14:50:39Z",
  "generator_tool": "tools/index_codes.mjs",
  "_doc": "L'index des scripts du dépôt (tools/, scripts/, docs/sources/). Chaque champ est relu dans le dépôt par tools/index_codes.mjs, sauf les durées (toujours avec leur machine), l'arborescence requise et les dépôts hors instantané, déclarés dans ce script. zenodo : les fichiers du même nom dans l'instantané data/zenodo/depots.json, meme_octet nommément. Les résultats que ces scripts reproduisent, avec la ligne qu'ils impriment : data/resultats-etablis.json. Lis plutôt que de recalculer ; si tu recalcules, compare ta sortie à la ligne du journal déposé, toutes lignes sauf la dernière (la durée).",
  "site": "https://anibal-amiot.com/",
@@ -9,7 +9,7 @@
   "recupere_le_utc": "2026-11-28T16:40:48+00:00"
  },
  "comptes": {
-  "scripts": 366,
+  "scripts": 367,
   "sans_licence_declaree": 76,
   "deposes_meme_octet": 16,
   "deposes_octet_different": 5,
@@ -945,9 +945,9 @@
   {
    "chemin": "scripts/build-travaux-pages.js",
    "adresse": "https://anibal-amiot.com/scripts/build-travaux-pages.js",
-   "octets": 16377,
-   "sha256": "512c0f56a189e0df47a57dba180cca51f3d06868515aff48472761a23f77d99f",
-   "md5": "3dc1b82673ad1847d5035166bfddf266",
+   "octets": 16568,
+   "sha256": "84d98f978d1b0e1d58503acfb74988e704fe22393af7d82b43f9955d4e7244e4",
+   "md5": "6faa454ece0aa30f1b69bdf3b178a0d0",
    "licence_declaree": false,
    "licence": null,
    "role": "une page par dépôt Zenodo, travaux/<slug>/, portant le résumé de la fiche, recopié tel quel (corpus lisible, lot des pages, 7 octobre 2026).",
@@ -4192,9 +4192,9 @@
   {
    "chemin": "tools/formes_quatre_axes_milieu_lecture.mjs",
    "adresse": "https://anibal-amiot.com/tools/formes_quatre_axes_milieu_lecture.mjs",
-   "octets": 6639,
-   "sha256": "9abbb6d12dd554e68096db3f0dd94ebbc40cb01c52751c531a4f8b62d11fb793",
-   "md5": "fa487b2eef2ebf055035800ab23e1cfa",
+   "octets": 7135,
+   "sha256": "182e5cace8715d6b1283625525f4036235d567fbf49aa42b8c6a7807b28cd8fb",
+   "md5": "056aee2d06ebb700544d7639b0665a5b",
    "licence_declaree": true,
    "licence": "© Anibal Edelberto Amiot 2026 — La Livrée d'Hermès — AGPL v3 / licence commerciale sur demande : voir LICENSE",
    "role": "la lecture binaire du corpus (assets/lecture-binaire.js, non modifiée) appliquée à TOUTES les grilles à quatre axes que tools/formes_quatre_axes_enum.py énumère (7 104 entre les cases, 69 888 sur le milieu des cases) : prompt 271.",
@@ -4526,6 +4526,21 @@
    "role": "data/jeu-unifie-noms.json : le numéro King Wen et le nom (pinyin, nom) de chacun des 64 hexagrammes en fr, en, es et th, pour le tirage du jeu unifié (prompt 257).",
    "lit": [],
    "ecrit": [],
+   "durees": [],
+   "arborescence_requise": null,
+   "zenodo": []
+  },
+  {
+   "chemin": "tools/lecture_cubes_quatre_axes.py",
+   "adresse": "https://anibal-amiot.com/tools/lecture_cubes_quatre_axes.py",
+   "octets": 20751,
+   "sha256": "97b4aff296e552f3e3c160f16f74c620d90cad023184025d4620ed55e36b4a02",
+   "md5": "bcf25d688d58c767a9b320f07004aaa0",
+   "licence_declaree": true,
+   "licence": "AGPL v3 / licence commerciale sur demande : voir LICENSE",
+   "role": "cinq vérifications sur la lecture binaire des cubes à quatre axes, pour l'article « Unified Patterns » (prompt 303, qui remplace les 298 et 301 ; suite de tools/orbites_produits_quatre_axes.py).",
+   "lit": [],
+   "ecrit": null,
    "durees": [],
    "arborescence_requise": null,
    "zenodo": []

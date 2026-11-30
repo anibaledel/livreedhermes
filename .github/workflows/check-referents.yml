@@ -93,6 +93,9 @@ jobs:
       - run: python3 tools/codage_six_traits_quatre_axes.py --essai
       - run: python3 tools/grammaire_six_niveaux_quatre_axes.py --verifie
       - run: python3 tools/grammaire_six_niveaux_quatre_axes.py --essai
+      # prompt 303 : la lecture recopie une unité, cases à quatre voisins jaunes, dénombrements teinte O fixée, lecture commune, losange (pour l'article « Unified Patterns »)
+      - run: python3 tools/lecture_cubes_quatre_axes.py --verifie
+      - run: python3 tools/lecture_cubes_quatre_axes.py --essai
       - run: node tools/check_fiches_formes.mjs
       - run: node tools/check_fiches_formes.mjs --essai
       - run: python3 tools/pavage_miroirs.py --exhaustif --echantillons
