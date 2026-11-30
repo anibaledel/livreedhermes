@@ -1,0 +1,123 @@
+Spectre des trois formes de 48 cases des 64 carrés d'ordre 12 et de leurs accords (prompt 324)
+
+== Étape 1 — spectre d'une forme (DCT-II orthonormée, moyenne retirée, w_K = Σ|D_mn|² sur m²+n²=K / énergie) ==
+énergie totale de chaque indicatrice moyenne retirée : [32.0] (= 48 − 48²/144)
+poids : somme sur K = 1 ; contrôle max |Σ_K W_K − 1| = 2.22e-16
+nombre de K non nuls (poids > 1e-12) par forme : min 2, max 13
+Exemples détaillés (carrés (0,0), (1,3), (7,7)) : K, W_K, f_K = 128√K Hz, f_K = 64K Hz, pour les K de l'accord à 90 %
+  carré (0,0) jaune    (2 K non nuls, accord : 2 K, énergie portée 1.0000)
+     K=32 W=0.5000 f=724.1|2048 Hz ; K=128 W=0.5000 f=1448.2|8192 Hz
+  carré (0,0) gris     (10 K non nuls, accord : 7 K, énergie portée 0.9296)
+     K=4 W=0.2073 f=256.0|256 Hz ; K=32 W=0.1250 f=724.1|2048 Hz ; K=52 W=0.1667 f=923.0|3328 Hz ; K=100 W=0.0704 f=1280.0|6400 Hz ; K=116 W=0.0778 f=1378.6|7424 Hz ; K=128 W=0.1250 f=1448.2|8192 Hz ; K=164 W=0.1574 f=1639.2|10496 Hz
+  carré (0,0) jonction (10 K non nuls, accord : 7 K, énergie portée 0.9296)
+     K=4 W=0.2073 f=256.0|256 Hz ; K=32 W=0.1250 f=724.1|2048 Hz ; K=52 W=0.1667 f=923.0|3328 Hz ; K=100 W=0.0704 f=1280.0|6400 Hz ; K=116 W=0.0778 f=1378.6|7424 Hz ; K=128 W=0.1250 f=1448.2|8192 Hz ; K=164 W=0.1574 f=1639.2|10496 Hz
+  carré (1,3) jaune    (11 K non nuls, accord : 10 K, énergie portée 0.9888)
+     K=16 W=0.1667 f=512.0|1024 Hz ; K=20 W=0.0417 f=572.4|1280 Hz ; K=32 W=0.1250 f=724.1|2048 Hz ; K=52 W=0.0417 f=923.0|3328 Hz ; K=68 W=0.0417 f=1055.5|4352 Hz ; K=80 W=0.0833 f=1144.9|5120 Hz ; K=100 W=0.2805 f=1280.0|6400 Hz ; K=116 W=0.0417 f=1378.6|7424 Hz ; K=128 W=0.1250 f=1448.2|8192 Hz ; K=164 W=0.0417 f=1639.2|10496 Hz
+  carré (1,3) gris     (11 K non nuls, accord : 6 K, énergie portée 0.9213)
+     K=4 W=0.0518 f=256.0|256 Hz ; K=16 W=0.1667 f=512.0|1024 Hz ; K=20 W=0.0778 f=572.4|1280 Hz ; K=52 W=0.0417 f=923.0|3328 Hz ; K=80 W=0.0833 f=1144.9|5120 Hz ; K=128 W=0.5000 f=1448.2|8192 Hz
+  carré (1,3) jonction (10 K non nuls, accord : 7 K, énergie portée 0.9055)
+     K=4 W=0.1111 f=256.0|256 Hz ; K=32 W=0.1250 f=724.1|2048 Hz ; K=52 W=0.1667 f=923.0|3328 Hz ; K=68 W=0.1333 f=1055.5|4352 Hz ; K=100 W=0.1667 f=1280.0|6400 Hz ; K=116 W=0.0778 f=1378.6|7424 Hz ; K=128 W=0.1250 f=1448.2|8192 Hz
+  carré (7,7) jaune    (2 K non nuls, accord : 2 K, énergie portée 1.0000)
+     K=32 W=0.5000 f=724.1|2048 Hz ; K=128 W=0.5000 f=1448.2|8192 Hz
+  carré (7,7) gris     (9 K non nuls, accord : 5 K, énergie portée 0.9277)
+     K=4 W=0.2073 f=256.0|256 Hz ; K=32 W=0.1250 f=724.1|2048 Hz ; K=100 W=0.2371 f=1280.0|6400 Hz ; K=116 W=0.2333 f=1378.6|7424 Hz ; K=128 W=0.1250 f=1448.2|8192 Hz
+  carré (7,7) jonction (9 K non nuls, accord : 5 K, énergie portée 0.9277)
+     K=4 W=0.2073 f=256.0|256 Hz ; K=32 W=0.1250 f=724.1|2048 Hz ; K=100 W=0.2371 f=1280.0|6400 Hz ; K=116 W=0.2333 f=1378.6|7424 Hz ; K=128 W=0.1250 f=1448.2|8192 Hz
+-- contrôle (§4.28) : pic dominant du spectre de Fourier du pavage (DFT sur Z12², spectre à trois teintes, classes repliées) :
+   ((0, 1),) : 2 ; ((0, 3),) : 4 ; ((0, 5),) : 2 ; ((2, 2),) : 16 ; ((2, 2), (4, 4)) : 16 ; ((2, 4),) : 8 ; ((4, 4),) : 16
+   forme seule jaune    : ((0, 1),) : 2 ; ((0, 2),) : 8 ; ((0, 3),) : 2 ; ((0, 4), (2, 2), (4, 4)) : 8 ; ((0, 5),) : 2 ; ((2, 2),) : 8 ; ((2, 2), (4, 4)) : 10 ; ((2, 4),) : 16 ; ((4, 4),) : 8
+   forme seule gris     : ((0, 1),) : 2 ; ((0, 2),) : 8 ; ((0, 3),) : 2 ; ((0, 4), (2, 2), (4, 4)) : 8 ; ((0, 5),) : 2 ; ((2, 2),) : 8 ; ((2, 2), (4, 4)) : 10 ; ((2, 4),) : 16 ; ((4, 4),) : 8
+   forme seule jonction : ((0, 1),) : 16 ; ((0, 3),) : 16 ; ((0, 5),) : 16 ; ((2, 2), (4, 4)) : 16
+
+== Étape 2 — accord d'une forme : les K de plus grand poids jusqu'à 90 % de l'énergie (K de poids égal au dernier gardés) ; fondamentale = plus petite fréquence retenue ==
+   jaune    : nombre de K de l'accord, distribution {2: 8, 4: 1, 5: 5, 6: 19, 7: 7, 8: 12, 10: 6, 11: 6}
+   gris     : nombre de K de l'accord, distribution {2: 8, 4: 1, 5: 5, 6: 19, 7: 7, 8: 12, 10: 6, 11: 6}
+   jonction : nombre de K de l'accord, distribution {4: 8, 5: 24, 6: 8, 7: 24}
+   jaune    : fondamentale (K le plus bas de l'accord), distribution {4: 24, 16: 20, 20: 7, 32: 13}
+   gris     : fondamentale (K le plus bas de l'accord), distribution {4: 24, 16: 20, 20: 7, 32: 13}
+   jonction : fondamentale (K le plus bas de l'accord), distribution {4: 32, 20: 24, 32: 8}
+
+== Étape 3 — accords entre les trois formes d'un même carré ==
+(a) K communs aux trois formes : nombre par carré, distribution {0: 8, 1: 6, 2: 34, 3: 16}
+    K communs à exactement deux formes : {2: 2, 3: 8, 4: 4, 5: 14, 6: 4, 7: 14, 8: 12, 9: 6}
+    K propres à une seule forme (jaune, gris, jonction) : {(0, 0, 0): 20, (0, 1, 0): 9, (0, 1, 1): 1, (0, 2, 1): 2, (0, 3, 0): 1, (1, 0, 0): 9, (1, 0, 1): 1, (1, 1, 0): 12, (1, 3, 0): 2, (2, 0, 1): 2, (2, 3, 0): 1, (3, 0, 0): 1, (3, 1, 0): 2, (3, 2, 0): 1}
+(b) identité de complément 1_J + 1_G + 1_B = 1 : D_J + D_G + D_B = 0 pour (m, n) ≠ (0, 0) ; écart maximal sur les 64 carrés : 1.60e-15 (zéro machine)
+    conséquence sur les poids : W_Z(K) = W_X(K) + W_Y(K) + 2⟨D_X, D_Y⟩_K / E, avec ⟨⟩_K = produit scalaire des coefficients de la coque K ; vérifié à 8.33e-16
+    Σ_K ⟨D_X, D_Y⟩_K / E = [np.float64(-0.5)] (= −16/32 : les supports sont disjoints, la moyenne retirée donne −16)
+    additivité coque par coque (⟨D_X, D_Y⟩_K = 0 pour tout K) : 0 sur 192 (carré, forme complément) ; inégalité √W_Z ≤ √W_X + √W_Y : 192 sur 192
+(c) W_J + W_G + W_B par K, sur les K non nuls des 64 carrés : minimum 0.0037, maximum 0.8591 ; la somme sur K vaut 3 (un par forme) ; elle n'est pas constante en K
+    carrés dont les trois formes ont le même spectre complet : 0 ; deux formes sur trois : 16
+(d) spectre de σ(M) contre celui de M (σ = translation (6, 6) ; la DCT n'est pas invariante par translation) :
+    jaune    : même accord à 90 % 64 ; même pondération Σ_K K·W_K 64 ; même spectre complet 64 ; même support K 64 ; même énergie 64
+    gris     : même accord à 90 % 64 ; même pondération Σ_K K·W_K 64 ; même spectre complet 64 ; même support K 64 ; même énergie 64
+    jonction : même accord à 90 % 64 ; même pondération Σ_K K·W_K 64 ; même spectre complet 64 ; même support K 64 ; même énergie 64
+    |D_mn(σM)| = |D_mn(M)| pour tous (m, n) : 192 sur 192
+    loi observée : D_mn(σM) = (−1)^((m+n)/2) D_mn(M) pour m, n pairs, et D_mn = 0 si m + n est impair : 192 sur 192 ; D_mn = 0 pour m + n impair : 192 sur 192
+    donc : le spectre (les poids W_K, les accords) ne change pas ; ce qui change, ce sont les signes des coefficients (phases), non les modules
+
+== Étape 4 — sur les 64 carrés ==
+ensembles de K dominants (accords à 90 %) : mêmes pour les trois formes : 0 ; pour deux formes sur trois : 16 ; trois ensembles distincts : 48
+   jaune = gris : 0 carrés
+   jaune = jonction : 8 carrés
+   gris = jonction : 8 carrés
+nombre de spectres distincts (vecteur W_K complet, arrondi 1e-9) par forme : jaune 26, gris 26, jonction 8
+K dominants, jaune (tous fonds) : K4:24 K16:28 K20:32 K32:48 K36:14 K52:36 K64:32 K68:21 K80:48 K100:46 K116:32 K128:48 K164:21
+      fond bleu foncé (16 carrés) : K4:5 K16:3 K20:9 K32:14 K36:1 K52:8 K64:8 K68:5 K80:8 K100:12 K116:3 K128:12 K164:5
+      fond ciel       (16 carrés) : K4:5 K16:11 K20:9 K32:10 K36:3 K52:12 K64:8 K68:7 K80:16 K100:13 K116:11 K128:12 K164:6
+      fond gris       (16 carrés) : K4:7 K16:3 K20:5 K32:14 K36:5 K52:4 K64:8 K68:4 K80:8 K100:10 K116:7 K128:12 K164:4
+      fond nuit       (16 carrés) : K4:7 K16:11 K20:9 K32:10 K36:5 K52:12 K64:8 K68:5 K80:16 K100:11 K116:11 K128:12 K164:6
+K dominants, gris (tous fonds) : K4:24 K16:28 K20:32 K32:48 K36:14 K52:36 K64:32 K68:21 K80:48 K100:46 K116:32 K128:48 K164:21
+      fond bleu foncé (16 carrés) : K4:5 K16:3 K20:9 K32:14 K36:1 K52:8 K64:8 K68:5 K80:8 K100:12 K116:3 K128:12 K164:5
+      fond ciel       (16 carrés) : K4:5 K16:11 K20:9 K32:10 K36:3 K52:12 K64:8 K68:7 K80:16 K100:13 K116:11 K128:12 K164:6
+      fond gris       (16 carrés) : K4:7 K16:3 K20:5 K32:14 K36:5 K52:4 K64:8 K68:4 K80:8 K100:10 K116:7 K128:12 K164:4
+      fond nuit       (16 carrés) : K4:7 K16:11 K20:9 K32:10 K36:5 K52:12 K64:8 K68:5 K80:16 K100:11 K116:11 K128:12 K164:6
+K dominants, jonction (tous fonds) : K4:32 K20:32 K32:64 K36:16 K52:32 K68:24 K100:48 K116:32 K128:64 K164:24
+      fond bleu foncé (16 carrés) : K4:8 K20:12 K32:16 K52:12 K68:8 K100:16 K116:4 K128:16 K164:4
+      fond ciel       (16 carrés) : K4:8 K20:12 K32:16 K52:12 K68:8 K100:16 K116:4 K128:16 K164:4
+      fond gris       (16 carrés) : K4:8 K20:4 K32:16 K36:8 K52:4 K68:4 K100:8 K116:12 K128:16 K164:8
+      fond nuit       (16 carrés) : K4:8 K20:4 K32:16 K36:8 K52:4 K68:4 K100:8 K116:12 K128:16 K164:8
+-- lien avec la symétrie de la forme (étape 4 du prompt 322) :
+   σM = M : 16 (carré, forme) ; taille de l'accord, distribution {2: 16} ; fondamentale K {32: 16}
+   σM = une autre forme du carré : 32 (carré, forme) ; taille de l'accord, distribution {4: 4, 5: 12, 6: 4, 7: 12} ; fondamentale K {4: 16, 20: 12, 32: 4}
+   σM n'est aucune des trois formes : 144 (carré, forme) ; taille de l'accord, distribution {4: 6, 5: 22, 6: 42, 7: 26, 8: 24, 10: 12, 11: 12} ; fondamentale K {4: 64, 16: 40, 20: 26, 32: 14}
+   quand σ échange deux formes X et Y du carré : spectres de X et de Y identiques dans 16 cas sur 16
+
+-- accords des 192 (carré, forme) : 1228 lignes dans docs/triskele-cubes-spectre-accords.csv ; sha256 80e8df52e306807d
+
+== Étape 5 — lien avec le triskèle : spectres des teintes sur les faces et les quadrants d'un sommet ==
+Définition : pour un triplet habillable, un habillage (k_0..k_5), un sommet v et une teinte t, M_t(face) = indicatrice de la teinte t sur la face ;
+   quadrant = le bloc 6×6 de la face au coin v ; W_K de M_t par la DCT-II orthonormée de la taille du bloc (12 ou 6), moyenne retirée.
+   Comme les poids W_K sont invariants par D4 (une réflexion ou une rotation du bloc ne fait que permuter ou changer le signe des D_mn),
+   l'orientation donnée à une face par l'habillage est sans effet sur les spectres. π(t) = la teinte échangée par π (π(fixe) = fixe).
+   (S1) W(M_t, quadrant de la face i) = W(M_t, quadrant de la face j) ;  (S2) W(M_t, quadrant i) = W(M_π(t), quadrant j) ;
+   (S3) même énoncés sur les faces entières ;  (S4) W(M_t) = W(M_π(t)) sur une même face (σ(M_t) = M_π(t) : spectre de la translation).
+triplets habillables : 512 ; deux habillages admissibles par triplet, 8 sommets, 3 paires de faces ; contrôle : deux habillages tirés au hasard (graine 0), mêmes comptes
+famille BASE-YANG :
+   quadrant teinte fixe     : S1 6144/6144 (contrôle 6144/6144) ; S2 6144/6144 (contrôle 6144/6144) ; S4 6144/6144 (contrôle 6144/6144)
+   quadrant teinte mobile1  : S1 6144/6144 (contrôle 6144/6144) ; S2 6144/6144 (contrôle 6144/6144) ; S4 6144/6144 (contrôle 6144/6144)
+   quadrant teinte mobile2  : S1 6144/6144 (contrôle 6144/6144) ; S2 6144/6144 (contrôle 6144/6144) ; S4 6144/6144 (contrôle 6144/6144)
+   face     teinte fixe     : S3a 6144/6144 (contrôle 6144/6144) ; S3b 6144/6144 (contrôle 6144/6144) ; S4 6144/6144 (contrôle 6144/6144)
+   face     teinte mobile1  : S3a 6144/6144 (contrôle 6144/6144) ; S3b 6144/6144 (contrôle 6144/6144) ; S4 6144/6144 (contrôle 6144/6144)
+   face     teinte mobile2  : S3a 6144/6144 (contrôle 6144/6144) ; S3b 6144/6144 (contrôle 6144/6144) ; S4 6144/6144 (contrôle 6144/6144)
+famille PAR2-YANG-YIN-MUT :
+   quadrant teinte fixe     : S1 6144/6144 (contrôle 6144/6144) ; S2 6144/6144 (contrôle 6144/6144) ; S4 6144/6144 (contrôle 6144/6144)
+   quadrant teinte mobile1  : S1 6144/6144 (contrôle 6144/6144) ; S2 6144/6144 (contrôle 6144/6144) ; S4 6144/6144 (contrôle 6144/6144)
+   quadrant teinte mobile2  : S1 6144/6144 (contrôle 6144/6144) ; S2 6144/6144 (contrôle 6144/6144) ; S4 6144/6144 (contrôle 6144/6144)
+   face     teinte fixe     : S3a 6144/6144 (contrôle 6144/6144) ; S3b 6144/6144 (contrôle 6144/6144) ; S4 6144/6144 (contrôle 6144/6144)
+   face     teinte mobile1  : S3a 6144/6144 (contrôle 6144/6144) ; S3b 6144/6144 (contrôle 6144/6144) ; S4 6144/6144 (contrôle 6144/6144)
+   face     teinte mobile2  : S3a 6144/6144 (contrôle 6144/6144) ; S3b 6144/6144 (contrôle 6144/6144) ; S4 6144/6144 (contrôle 6144/6144)
+famille PAR2-YIN-YANG :
+   quadrant teinte fixe     : S1 6144/6144 (contrôle 6144/6144) ; S2 6144/6144 (contrôle 6144/6144) ; S4 6144/6144 (contrôle 6144/6144)
+   quadrant teinte mobile1  : S1 6144/6144 (contrôle 6144/6144) ; S2 6144/6144 (contrôle 6144/6144) ; S4 6144/6144 (contrôle 6144/6144)
+   quadrant teinte mobile2  : S1 6144/6144 (contrôle 6144/6144) ; S2 6144/6144 (contrôle 6144/6144) ; S4 6144/6144 (contrôle 6144/6144)
+   face     teinte fixe     : S3a 6144/6144 (contrôle 6144/6144) ; S3b 6144/6144 (contrôle 6144/6144) ; S4 6144/6144 (contrôle 6144/6144)
+   face     teinte mobile1  : S3a 6144/6144 (contrôle 6144/6144) ; S3b 6144/6144 (contrôle 6144/6144) ; S4 6144/6144 (contrôle 6144/6144)
+   face     teinte mobile2  : S3a 6144/6144 (contrôle 6144/6144) ; S3b 6144/6144 (contrôle 6144/6144) ; S4 6144/6144 (contrôle 6144/6144)
+famille PAR3-SANS-YANG-MUT :
+   quadrant teinte fixe     : S1 6144/6144 (contrôle 6144/6144) ; S2 6144/6144 (contrôle 6144/6144) ; S4 6144/6144 (contrôle 6144/6144)
+   quadrant teinte mobile1  : S1 6144/6144 (contrôle 6144/6144) ; S2 6144/6144 (contrôle 6144/6144) ; S4 6144/6144 (contrôle 6144/6144)
+   quadrant teinte mobile2  : S1 6144/6144 (contrôle 6144/6144) ; S2 6144/6144 (contrôle 6144/6144) ; S4 6144/6144 (contrôle 6144/6144)
+   face     teinte fixe     : S3a 6144/6144 (contrôle 6144/6144) ; S3b 6144/6144 (contrôle 6144/6144) ; S4 6144/6144 (contrôle 6144/6144)
+   face     teinte mobile1  : S3a 6144/6144 (contrôle 6144/6144) ; S3b 6144/6144 (contrôle 6144/6144) ; S4 6144/6144 (contrôle 6144/6144)
+   face     teinte mobile2  : S3a 6144/6144 (contrôle 6144/6144) ; S3b 6144/6144 (contrôle 6144/6144) ; S4 6144/6144 (contrôle 6144/6144)
+
