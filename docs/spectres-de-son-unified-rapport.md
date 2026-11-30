@@ -1,6 +1,6 @@
 # Spectres de son et critère « unified » (prompt 327)
 
-Branche `claude/triskele-cubes` : rien sur `main`, rien de publié ni déposé. Aucun fichier son d'Anibal n'a été utilisé ni inventé ; aucun sens n'est attribué aux sons ni aux motifs. Script : `tools/spectres_de_son_unified.py` (`--verifie` recompare à `docs/spectres-de-son-unified-sortie.txt`, 201 lignes, environ 95 s). Il réutilise `tools/spectre_d_abord.py` (326) pour les spectres de référence.
+Branche `claude/triskele-cubes` : rien sur `main`, rien de publié ni déposé. Aucun fichier son d'Anibal n'a été utilisé ni inventé ; aucun sens n'est attribué aux sons ni aux motifs. Script : `tools/spectres_de_son_unified.py` (`--verifie` recompare à `docs/spectres-de-son-unified-sortie.txt`, 200 lignes, environ 95 s). Il réutilise `tools/spectre_d_abord.py` (326) pour les spectres de référence.
 
 ## Le passage son → coques (écrit avant tout calcul)
 - **Loi** (note Chladni v2.16, §4.4, §4.17, §4.26) : f_K = 128·√K Hz (acoustique), variante f_K = 64·K Hz (plaque) ; K = m² + n² de la DCT-II 12×12, donc 1 ≤ K ≤ 242 (de 128 à 1 991 Hz en acoustique, de 64 à 15 488 Hz en plaque).
