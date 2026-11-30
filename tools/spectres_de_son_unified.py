@@ -15,7 +15,7 @@ PASSAGE SON → COQUES (écrit d'abord, tolérance explicite)
   (14 et 16 cents), mais pas la septième harmonique (31 cents) ; au-dessus de la sensibilité de hauteur (5 à 10 cents).
   Limite explicite : l'écart entre deux coques voisines est 865/K cents (acoustique) : dès K ≥ 35 il est inférieur à 2τ, toute fréquence
   trouve alors une coque à ±25 cents et l'affectation n'est plus sélective. D'où un contrôle nul : le même spectre transposé par les
-  23 rapports 2^(j/24), j = 1..23, ramené par la même règle ; un taux n'est cité comme sélectif que s'il dépasse nettement ce contrôle.
+  23 rapports 2^((2j+1)/48), j = 0..22 (la transposition d'un demi-octave exact envoie K sur 2K et conserve les classes : elle est écartée), ramené par la même règle ; un taux n'est cité comme sélectif que s'il dépasse nettement ce contrôle.
   Le passage existant du site (assets/musique-chladni-moteur.js, bandesDuSon, f = fref·√K/2, fref = 220) n'est pas repris tel quel : ses
   cercles sont les K du TORE (DFT, K_dct = 4·K_DFT, anchre 220 Hz à K_DFT = 4), il prend le maximum de trois cases en amplitude avec une pente
   de compensation des graves et un seuil de silence, et il perd les coques K ≡ 2 (mod 8) (K_DFT non entier). Voir le rapport.
@@ -55,10 +55,12 @@ SEUIL = 0.95
 LOIS = ('acoustique', 'plaque')
 AUDIO56 = os.path.join(RACINE, 'data', 'chladni-v2.16', 'audio56')
 MP3 = os.path.join(RACINE, 'assets', 'musiques-chladni')
-CONTROLE = [2.0 ** (j / 24.0) for j in range(1, 24)]
+CONTROLE = [2.0 ** ((2 * j + 1) / 48.0) for j in range(23)]   # décalages de 1/48 d'octave : jamais √2 ni une puissance de 2 (K → 2K ou 4K respecte les classes)
 
 
 def fK(K, loi):
+    if loi == 'site220':
+        return 110.0 * np.sqrt(K)
     return 128.0 * np.sqrt(K) if loi == 'acoustique' else 64.0 * np.asarray(K, float)
 
 
@@ -79,7 +81,7 @@ def passage(f, p, loi, tau=TAU):
     p = np.asarray(p, float)
     ok = (f > 0) & (p > 0)
     f, p = f[ok], p[ok]
-    Kf = (f / 128.0) ** 2 if loi == 'acoustique' else f / 64.0
+    Kf = (f / 128.0) ** 2 if loi == 'acoustique' else ((f / 110.0) ** 2 if loi == 'site220' else f / 64.0)
     Kr = np.rint(Kf).astype(int)
     meilleur = np.full(len(f), 1, int)
     dev = np.full(len(f), np.inf)
@@ -118,7 +120,8 @@ def controle_nul(f, p, loi):
 
 def parties(r):
     """Parties fixe (K ≡ 0) et contraste (K ≡ 2, 4), normalisées à somme 1 (vecteurs sur K = 0..242)."""
-    E = r['E']
+    E = r['E'].copy()
+    E[E < 1e-3 * E.sum()] = 0.0                     # les fuites spectrales de la fenêtre (< 0,1 % de l'énergie ramenée) ne sont pas des coques
     F = np.where(ISF, E, 0.0)
     C = np.where(ISC, E, 0.0)
     return (F / F.sum() if F.sum() > 0 else None), (C / C.sum() if C.sum() > 0 else None)
@@ -267,7 +270,7 @@ def ligne(nom, loi, r, f=None, p=None, controle=True):
 def rapport():
     print('Spectres de son et critère « unified » (prompt 327)\n')
     print(f'Passage : f_K = 128·√K Hz (acoustique) ou 64·K Hz (plaque), 1 ≤ K ≤ 242, tolérance ±{TAU:.0f} cents, seuil {SEUIL * 100:.0f} % ; énergie hors grille et hors tolérance comptée à part.')
-    print(f'Contrôle nul : le même spectre transposé par 2^(j/24), j = 1..23 ({len(CONTROLE)} transpositions).')
+    print(f'Contrôle nul : le même spectre transposé par 2^((2j+1)/48), j = 0..22 ({len(CONTROLE)} transpositions ; K → 2K, transposition de √2, envoie les classes sur elles-mêmes et est donc écarté).')
     print('Écart entre coques voisines (acoustique) : 865/K cents ; il passe sous 2τ = 50 cents à K ≥ 18 et sous τ à K ≥ 35.\n')
     ref = references()
     corp = ref['corpus']
@@ -307,9 +310,9 @@ def rapport():
                 b = traiter(f'{nom} (f0 = {f0:.0f} Hz)', loi, f, p, controle=True, detail=detail)
                 resume[(loi, b['taux'] >= SEUIL)] += 1
         print(f'   f0 = {f0:.0f} Hz : {len(ac)} accords ; taux ≥ {SEUIL * 100:.0f} % : acoustique {resume[("acoustique", True)]}, plaque {resume[("plaque", True)]} ; en dessous : acoustique {resume[("acoustique", False)]}, plaque {resume[("plaque", False)]}')
-    print('(c) les sept fichiers MP3 du site (assets/musiques-chladni/, 60 s, mono, 32 kHz ; FFT du fichier entier, Hann) :')
+    print('(c) les sept fichiers MP3 du site (assets/musiques-chladni/, 60 s, mono, 32 kHz ; FFT du fichier entier, Hann) ; troisième loi « site220 » : f_K = 110·√K Hz (fref = 220 du moteur du site, K = 4 à 220 Hz) :')
     for nom, f, p in sources_mp3():
-        for loi in LOIS:
+        for loi in LOIS + ('site220',):
             traiter(nom, loi, f, p)
     print('(d) instruments synthétiques calculés par le code (f0 = 256 Hz, puis 220 Hz) :')
     for f0 in (256.0, 220.0):
@@ -335,24 +338,21 @@ def rapport():
     comp = []
     for nom, loi, F, C, b, cm, cx in sel:
         marque = 'sélectif' if (cm is None or b['taux'] - cx >= 0.10) else 'non sélectif (contrôle nul proche)'
-        print(f'- {nom} [{loi}] : taux {b["taux"] * 100:.2f} %, contrôle max {cx * 100:.1f} % : {marque}')
-        if F is not None:
-            for cible, L in (('corpus', corp), ('288', ref['entre']), ('3 200', ref['milieu'])):
-                i, d = plus_proche(F, L, 'Wf')
-                print(f'     partie fixe (K {[K for K in range(KMAX + 1) if F[K] > 1e-9]}) ; plus proche teinte fixe du jeu {cible} : distance L2 {d:.4f}')
-        else:
-            print('     pas de partie fixe')
-        if C is not None:
-            for cible, L in (('corpus', corp), ('288', ref['entre']), ('3 200', ref['milieu'])):
-                i, d = plus_proche(C, L, 'Wc')
-                print(f'     partie contraste (K {[K for K in range(KMAX + 1) if C[K] > 1e-9]}) ; plus proche contraste du jeu {cible} : distance L2 {d:.4f}')
-        else:
-            print('     pas de partie contraste')
+        kf = [K for K in range(KMAX + 1) if F is not None and F[K] > 1e-9]
+        kc = [K for K in range(KMAX + 1) if C is not None and C[K] > 1e-9]
+        print(f'- {nom} [{loi}] : taux {b["taux"] * 100:.2f} %, contrôle nul max {cx * 100:.1f} % : {marque}')
+        print(f'     partie fixe : K {kf if len(kf) <= 12 else str(kf[:6]) + " … " + str(kf[-3:]) + " (" + str(len(kf)) + " coques)"} ; partie contraste : K {kc if len(kc) <= 14 else str(kc[:7]) + " … " + str(kc[-3:]) + " (" + str(len(kc)) + " coques)"}')
+        dist = []
+        for cible, L in (('corpus', corp), ('288', ref['entre']), ('3 200', ref['milieu'])):
+            df = plus_proche(F, L, 'Wf')[1] if F is not None else None
+            dc = plus_proche(C, L, 'Wc')[1] if C is not None else None
+            dist.append(f'{cible} : fixe {"—" if df is None else f"{df:.4f}"}, contraste {"—" if dc is None else f"{dc:.4f}"}')
+        print('     distance L2 à la teinte fixe / au contraste le plus proche : ' + ' ; '.join(dist))
         if F is not None and C is not None:
             d = [np.sqrt(((c['Wf'] - F) ** 2).sum() + ((c['Wc'] - C) ** 2).sum()) for c in corp]
             i = int(np.argmin(d))
             c = corp[i]
-            print(f'     grille du corpus portant à la fois partie fixe et contraste (distance combinée la plus petite) : {c["famille"]} ({c["couple"]}) n = {c["n"]}, ' +
+            print(f'     grille du corpus portant à la fois partie fixe et contraste (distance combinée minimale) : {c["famille"]} ({c["couple"]}) n = {c["n"]}, ' +
                   f'{"habillable" if c["hab"] else "non habillable"}, distance {d[i]:.4f}' + (' : exacte' if d[i] < 1e-6 else ''))
             comp.append((nom, loi, i, d[i]))
     print()
