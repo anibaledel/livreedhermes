@@ -12,7 +12,7 @@ basculer une unité échange les deux teintes mobiles sur ses cases), la lecture
 2. CASES À QUATRE VOISINS JAUNES. Les cubes où une case O a ses quatre voisins O (sur le tore) ; pour chacune de ces cases, ses voisins diagonaux colorés (non O) sont dans UNE seule unité et basculent ensemble sur tout le cube.
 3. DÉNOMBREMENTS, teinte O FIXÉE (π = échange de V et M, images (M, V, O)) : grilles admissibles, dont à lecture définie (la lecture binaire ne lève pas d'erreur), et « définie » égale « parfaite » grille pour grille avec ce choix ; supports admissibles (les ensembles de cases O) ;
    la lecture est définie pour une grille d'un cube si et seulement si elle l'est pour toutes les grilles de ce cube. Information complémentaire, HORS ARTICLE : aux trois teintes fixes possibles, 7 104 = 3 × 2 368 et 69 888 = 3 × 23 296 grilles admissibles (tools/formes_quatre_axes_enum.py), et plus de grilles à lecture définie que de parfaites.
-4. LECTURE COMMUNE. Pour chaque placement, l'intersection des ensembles de lectures des cubes ; la lecture commune à tous les cubes des DEUX placements ; les multiplicités des lectures (nombre de cubes où une lecture apparaît) ; le nombre de lectures distinctes.
+4. LECTURE COMMUNE (la paire {δ, δ̄} est démontrée dans le brouillon par un certificat à deux cubes par placement, annexe A ; ce calcul est un contrôle). Pour chaque placement, l'intersection des ensembles de lectures des cubes ; la lecture commune à tous les cubes des DEUX placements ; les multiplicités des lectures (nombre de cubes où une lecture apparaît) ; le nombre de lectures distinctes.
 5. LE LOSANGE. x = r − 5,5, y = c − 5,5 (a = 11) ou x = r − 6, y = c − 6 (a = 0) ; D = {|x| + |y| < 6} (pour a = 0 sans la case (6, 6)) ; σD son image par le demi-décalage (r + 6, c + 6) ; Z le complément de D ∪ σD. (a) |D| = |σD| = 60, |Z| = 24 ;
    (a bis) Z est l'anneau |x| + |y| = 6 pour a = 11, et les 22 cases à |x| + |y| = 6 plus (6, 6) et (0, 0) pour a = 0 ; (b) Z est contenu dans chaque support parfait et dans chaque support admissible ; (c) dans chaque cube, la grille d_S (V sur D \\ S, M sur σD \\ S, O sur S) existe, est dans le cube, et sa lecture est la même δ pour tous les supports du placement ; aucune case n'est V dans un cube et M
    dans un autre pour les grilles de lecture δ. δ est dessinée en 12 × 12 (4 bits par case) pour chaque placement (option --delta).
@@ -170,6 +170,19 @@ def lecture_commune(cubes_par_placement):
         mult = Counter(v for s in lectures for v in s)
         o[nom] = {'cubes': len(cubes), 'communes': len(commun), 'complementaires': len(commun) == 2 and all((v ^ PLEIN) in commun for v in commun),
                   'multiplicites': {str(k): n for k, n in sorted(Counter(mult.values()).items())}, 'lectures_distinctes': len(mult)}
+        # les certificats à deux cubes (prompt 307, facultatif) : les paires de cubes dont l'intersection des ensembles de lectures est EXACTEMENT la lecture commune {δ, δ̄} ; le graphe dont les sommets sont les cubes et les arêtes ces paires
+        # (notre lecture de « le graphe de connexité de ces paires » : le prompt ne le définit pas) ; les « triangles témoins » de l'annexe A du brouillon ne sont pas contrôlés ici (non définis dans le prompt)
+        paires = [(i, j) for i in range(len(lectures)) for j in range(i + 1, len(lectures)) if (lectures[i] & lectures[j]) == commun]
+        parent = list(range(len(lectures)))
+        def racine(x):
+            while parent[x] != x:
+                parent[x] = parent[parent[x]]; x = parent[x]
+            return x
+        for i, j in paires:
+            parent[racine(i)] = racine(j)
+        o[nom]['paires_de_cubes_a_deux_lectures'] = len(paires)
+        o[nom]['graphe_de_ces_paires_connexe'] = len({racine(i) for i in range(len(lectures))}) == 1
+        o[nom]['sommets_isoles'] = sum(1 for i in range(len(lectures)) if not any(i in e for e in paires))
     commun_les_deux = set.intersection(*ens['entre'], *ens['milieu'])
     o['communes_aux_deux_placements'] = len(commun_les_deux)
     return o, ens
@@ -290,7 +303,7 @@ def lignes(o):
     r = o[IDS[3]]
     for nom, t in (('entre', 'entre les cases'), ('milieu', 'sur le milieu des cases')):
         x = r[nom]
-        out.append(f'OK    lecture commune {t} : {x["communes"]} lecture{"s" if x["communes"] > 1 else ""} présente{"s" if x["communes"] > 1 else ""} dans les {x["cubes"]} cubes (complémentaires l\'une de l\'autre : {"oui" if x["complementaires"] else "non"}) ; {x["lectures_distinctes"]} lectures distinctes ; multiplicités {json.dumps(x["multiplicites"])}.')
+        out.append(f'OK    lecture commune {t} : {x["communes"]} lecture{"s" if x["communes"] > 1 else ""} présente{"s" if x["communes"] > 1 else ""} dans les {x["cubes"]} cubes (complémentaires l\'une de l\'autre : {"oui" if x["complementaires"] else "non"}) ; {x["lectures_distinctes"]} lectures distinctes ; multiplicités {json.dumps(x["multiplicites"])} ; {x["paires_de_cubes_a_deux_lectures"]} paires de cubes dont l\'intersection est exactement cette paire de lectures, graphe de ces paires sur les {x["cubes"]} cubes connexe : {"oui" if x["graphe_de_ces_paires_connexe"] else "NON"} ({x["sommets_isoles"]} cube(s) sans paire).')
     out.append(f'OK    lecture commune aux deux placements : {r["communes_aux_deux_placements"]}.')
     r = o[IDS[4]]
     for nom, t in (('entre', 'entre les cases (a = 11)'), ('milieu', 'par les centres (a = 0)')):
