@@ -1,0 +1,223 @@
+Triskèle de compléments aux angles — 64 carrés (assemblages d'ordre 12 de data/transcription-64.json)
+
+== Étape 2 — les trois masques de chacun des 64 carrés ==
+tailles (jaune, gris, jonction) : {(48, 48, 48): 64}
+les trois masques partitionnent la grille 12×12 : oui, 64 carrés sur 64
+fonds (familles retenues pour l'étape 3) : {'gris': 16, 'nuit': 16, 'bleu foncé': 16, 'ciel': 16}
+cases des quatre couleurs avant fusion (jaune, vert, rouge, bleu) : {(('bleu', 24), ('jaune', 48), ('rouge', 24), ('vert', 48)): 64}
+
+== Étape 3 — superpositions deux à deux ==
+Dans un même carré : pour deux formes distinctes, ∩ = 0, ∪ = 96, Δ = 96 (partition) ; 64 carrés sur 64.
+Entre deux carrés a < b (X dans a, Y dans b) : |X∪Y| = 96 − |X∩Y| et |XΔY| = 96 − 2|X∩Y|, donc ∩ suffit.
+-- toutes les paires de carrés : 2016 paires
+   X dans a, Y dans b : min / moyenne / max de |X∩Y| ; nombre de paires à masques identiques (∩ = 48) ; à masques disjoints (∩ = 0)
+   jaune    ∩ jaune    :   0 /  18.54 /  48 ; ∩=48 : 56 ; ∩=0 : 232
+   jaune    ∩ gris     :   0 /  19.30 /  48 ; ∩=48 : 176 ; ∩=0 : 400
+   jaune    ∩ jonction :   0 /  10.16 /  32 ; ∩=48 : 0 ; ∩=0 : 1344
+   gris     ∩ jaune    :   0 /  19.30 /  48 ; ∩=48 : 176 ; ∩=0 : 400
+   gris     ∩ gris     :   0 /  18.54 /  48 ; ∩=48 : 56 ; ∩=0 : 232
+   gris     ∩ jonction :   0 /  10.16 /  32 ; ∩=48 : 0 ; ∩=0 : 1344
+   jonction ∩ jaune    :   0 /  10.16 /  32 ; ∩=48 : 0 ; ∩=0 : 1344
+   jonction ∩ gris     :   0 /  10.16 /  32 ; ∩=48 : 0 ; ∩=0 : 1344
+   jonction ∩ jonction :  16 /  27.68 /  48 ; ∩=48 : 224 ; ∩=0 : 0
+-- paires d'un même fond : 480 paires
+   X dans a, Y dans b : min / moyenne / max de |X∩Y| ; nombre de paires à masques identiques (∩ = 48) ; à masques disjoints (∩ = 0)
+   jaune    ∩ jaune    :   0 /  17.07 /  48 ; ∩=48 : 16 ; ∩=0 : 92
+   jaune    ∩ gris     :   0 /  20.27 /  48 ; ∩=48 : 96 ; ∩=0 : 120
+   jaune    ∩ jonction :   0 /  10.67 /  32 ; ∩=48 : 0 ; ∩=0 : 320
+   gris     ∩ jaune    :   0 /  20.27 /  48 ; ∩=48 : 96 ; ∩=0 : 120
+   gris     ∩ gris     :   0 /  17.07 /  48 ; ∩=48 : 16 ; ∩=0 : 92
+   gris     ∩ jonction :   0 /  10.67 /  32 ; ∩=48 : 0 ; ∩=0 : 320
+   jonction ∩ jaune    :   0 /  10.67 /  32 ; ∩=48 : 0 ; ∩=0 : 320
+   jonction ∩ gris     :   0 /  10.67 /  32 ; ∩=48 : 0 ; ∩=0 : 320
+   jonction ∩ jonction :  16 /  26.67 /  48 ; ∩=48 : 96 ; ∩=0 : 0
+
+== Étape 4 — demi-période : M, σM, complément de M ==
+Le complément de M dans la grille a 96 cases, M en a 48 : σM = complément(M) est impossible par la taille (σ est une bijection).
+jaune    : aucun des deux (ni une autre forme) : 48 ; σM = M : 8 ; σM = jonction : 8
+gris     : aucun des deux (ni une autre forme) : 48 ; σM = M : 8 ; σM = jonction : 8
+jonction : aucun des deux (ni une autre forme) : 48 ; σM = gris : 8 ; σM = jaune : 8
+image de (jaune, gris, jonction) par σ, forme par forme (? = pas une des trois formes) : ('?', '?', '?') : 48 ; ('B', 'G', 'J') : 8 ; ('J', 'B', 'G') : 8
+  fond bleu foncé (16 carrés) : jaune fixé 4, gris fixé 4, jonction fixée 0
+  fond ciel (16 carrés) : jaune fixé 0, gris fixé 0, jonction fixée 0
+  fond gris (16 carrés) : jaune fixé 4, gris fixé 4, jonction fixée 0
+  fond nuit (16 carrés) : jaune fixé 0, gris fixé 0, jonction fixée 0
+
+== Étape 5 — forme × mode de plaque carrée ==
+Définition retenue (le texte de la note Chladni n'est pas dans le dépôt, seule sa fiche Zenodo l'est) :
+  mode ψ± = cos(mπx)cos(nπy) ± cos(nπx)cos(mπy) échantillonné au centre des 144 cases (x=(c+½)/12), 0≤m≤n≤6 ;
+  aplats = régions de signe {ψ>0} et {ψ<0} (les cases où |ψ|<1e-9 ne sont dans aucun aplat) ;
+  distance d(forme, mode) = min sur les 64 carrés, les 2 aplats, la forme et son complément, de |forme Δ aplat|.
+  49 modes ; seuil « à n cases près » : n = 6
+  mode      jaune(d,exact,≤n)   gris(d,exact,≤n)   jonction(d,exact,≤n)   [d = distance minimale ; exact = nombre de (carré, aplat, forme ou complément) à 0 ; ≤n = à ≤ 6 cases]
+  (0,0)      48,  0,  0    48,  0,  0    48,  0,  0
+  (0,1)+     66,  0,  0    66,  0,  0    66,  0,  0
+  (0,1)−     66,  0,  0    66,  0,  0    66,  0,  0
+  (0,2)+     28,  0,  0    28,  0,  0    28,  0,  0
+  (0,2)−     60,  0,  0    60,  0,  0    60,  0,  0
+  (0,3)+     66,  0,  0    66,  0,  0    66,  0,  0
+  (0,3)−     66,  0,  0    66,  0,  0    66,  0,  0
+  (0,4)+     32,  0,  0    32,  0,  0    64,  0,  0
+  (0,4)−     48,  0,  0    48,  0,  0    48,  0,  0
+  (0,5)+     66,  0,  0    66,  0,  0    66,  0,  0
+  (0,5)−     66,  0,  0    66,  0,  0    66,  0,  0
+  (0,6)+     36,  0,  0    36,  0,  0    36,  0,  0
+  (0,6)−     60,  0,  0    60,  0,  0    60,  0,  0
+  (1,1)      72,  0,  0    72,  0,  0    72,  0,  0
+  (1,2)+     66,  0,  0    66,  0,  0    66,  0,  0
+  (1,2)−     66,  0,  0    66,  0,  0    66,  0,  0
+  (1,3)+     72,  0,  0    72,  0,  0    72,  0,  0
+  (1,3)−     60,  0,  0    60,  0,  0    60,  0,  0
+  (1,4)+     60,  0,  0    60,  0,  0    60,  0,  0
+  (1,4)−     60,  0,  0    60,  0,  0    60,  0,  0
+  (1,5)+     72,  0,  0    72,  0,  0    72,  0,  0
+  (1,5)−     60,  0,  0    60,  0,  0    60,  0,  0
+  (1,6)+     66,  0,  0    66,  0,  0    66,  0,  0
+  (1,6)−     66,  0,  0    66,  0,  0    66,  0,  0
+  (2,2)      72,  0,  0    72,  0,  0    72,  0,  0
+  (2,3)+     66,  0,  0    66,  0,  0    66,  0,  0
+  (2,3)−     66,  0,  0    66,  0,  0    66,  0,  0
+  (2,4)+     24,  0,  0    24,  0,  0    24,  0,  0
+  (2,4)−     56,  0,  0    56,  0,  0    56,  0,  0
+  (2,5)+     66,  0,  0    66,  0,  0    66,  0,  0
+  (2,5)−     66,  0,  0    66,  0,  0    66,  0,  0
+  (2,6)+     72,  0,  0    72,  0,  0    72,  0,  0
+  (2,6)−     48,  0,  0    48,  0,  0    48,  0,  0
+  (3,3)      72,  0,  0    72,  0,  0    72,  0,  0
+  (3,4)+     60,  0,  0    60,  0,  0    60,  0,  0
+  (3,4)−     60,  0,  0    60,  0,  0    60,  0,  0
+  (3,5)+     72,  0,  0    72,  0,  0    72,  0,  0
+  (3,5)−     56,  0,  0    56,  0,  0    56,  0,  0
+  (3,6)+     66,  0,  0    66,  0,  0    66,  0,  0
+  (3,6)−     66,  0,  0    66,  0,  0    66,  0,  0
+  (4,4)      16,  0,  0    16,  0,  0    48,  0,  0
+  (4,5)+     60,  0,  0    60,  0,  0    60,  0,  0
+  (4,5)−     60,  0,  0    60,  0,  0    60,  0,  0
+  (4,6)+     32,  0,  0    32,  0,  0    32,  0,  0
+  (4,6)−     56,  0,  0    56,  0,  0    56,  0,  0
+  (5,5)      72,  0,  0    72,  0,  0    72,  0,  0
+  (5,6)+     66,  0,  0    66,  0,  0    66,  0,  0
+  (5,6)−     66,  0,  0    66,  0,  0    66,  0,  0
+  (6,6)      72,  0,  0    72,  0,  0    72,  0,  0
+  Inclusion (forme ⊂ aplat, sans complément, mode (0,0) exclu car constant) : minimum de |forme \ aplat| sur les 64 carrés, 49 modes, 2 aplats ; nombre de cas où la forme est entièrement dans un aplat
+  jaune    : minimum 8 ; formes entièrement incluses dans un aplat : 0 cas
+  gris     : minimum 8 ; formes entièrement incluses dans un aplat : 0 cas
+  jonction : minimum 8 ; formes entièrement incluses dans un aplat : 0 cas
+jaune    : distance minimale 16 (mode (4,4)) ; coïncidences exactes 0 ; à ≤ 6 cases 0
+gris     : distance minimale 16 (mode (4,4)) ; coïncidences exactes 0 ; à ≤ 6 cases 0
+jonction : distance minimale 24 (mode (2,4)+) ; coïncidences exactes 0 ; à ≤ 6 cases 0
+
+== Étape 6 — angles des cubes ==
+triplets du corpus : 1024 ; grilles distinctes : 512
+triplets habillables : 512 ; grilles distinctes : 256 ; familles : ['BASE-YANG', 'PAR2-YANG-YIN-MUT', 'PAR2-YIN-YANG', 'PAR3-SANS-YANG-MUT']
+nombre d'habillages (éléments (k_0..k_5) de D4^6 respectant la règle d'arête) par triplet habillable : {8192: 512}
+carrés (sur 64) qui sont une grille du corpus (à renommage de teintes près) : 16 ; habillables : 0
+  carré (0,0) fond gris : jaune=M, gris=V, jonction=O ; BASE-YANG-MUT (yin,yin_mut) n=48 ; habillable : non
+  carré (0,7) fond gris : jaune=V, gris=M, jonction=O ; BASE-YANG-MUT (yin,yin_mut) n=48 ; habillable : non
+  carré (1,0) fond bleu foncé : jaune=M, gris=V, jonction=O ; BASE-YANG-MUT (yin,yin_mut) n=34 ; habillable : non
+  carré (1,7) fond bleu foncé : jaune=V, gris=M, jonction=O ; BASE-YANG-MUT (yin,yin_mut) n=34 ; habillable : non
+  carré (2,0) fond gris : jaune=M, gris=V, jonction=O ; BASE-YANG-MUT (yin,yin_mut) n=3 ; habillable : non
+  carré (2,7) fond gris : jaune=V, gris=M, jonction=O ; BASE-YANG-MUT (yin,yin_mut) n=3 ; habillable : non
+  carré (3,0) fond bleu foncé : jaune=M, gris=V, jonction=O ; BASE-YANG-MUT (yin,yin_mut) n=17 ; habillable : non
+  carré (3,7) fond bleu foncé : jaune=V, gris=M, jonction=O ; BASE-YANG-MUT (yin,yin_mut) n=17 ; habillable : non
+  carré (4,0) fond bleu foncé : jaune=V, gris=M, jonction=O ; BASE-YANG-MUT (yin,yin_mut) n=26 ; habillable : non
+  carré (4,7) fond bleu foncé : jaune=M, gris=V, jonction=O ; BASE-YANG-MUT (yin,yin_mut) n=26 ; habillable : non
+  carré (5,0) fond gris : jaune=V, gris=M, jonction=O ; BASE-YANG-MUT (yin,yin_mut) n=22 ; habillable : non
+  carré (5,7) fond gris : jaune=M, gris=V, jonction=O ; BASE-YANG-MUT (yin,yin_mut) n=22 ; habillable : non
+  carré (6,0) fond bleu foncé : jaune=V, gris=M, jonction=O ; BASE-YANG-MUT (yin,yin_mut) n=4 ; habillable : non
+  carré (6,7) fond bleu foncé : jaune=M, gris=V, jonction=O ; BASE-YANG-MUT (yin,yin_mut) n=4 ; habillable : non
+  carré (7,0) fond gris : jaune=V, gris=M, jonction=O ; BASE-YANG-MUT (yin,yin_mut) n=8 ; habillable : non
+  carré (7,7) fond gris : jaune=M, gris=V, jonction=O ; BASE-YANG-MUT (yin,yin_mut) n=8 ; habillable : non
+
+-- Définition : sommet v (8), trois faces qui s'y rejoignent, rotation r d'ordre 3 autour de la diagonale du cube passant par v ;
+   case p du voisinage (blocs k×k des trois faces ; k = 1 : les trois cases d'angle ; k = 6 : trois quadrants), r(p) sa case image sur la face suivante.
+   (T0) angle : les trois cases d'angle portent la teinte fixée par π (Proposition 1).
+   (T1) invariance : la forme X vue autour du sommet est invariante par r : X(r(p)) = X(p) pour toute case p du voisinage.
+   (T2) complément : sur la face suivante la forme est son complément par la demi-période : teinte(r(p)) = π(teinte(p)) pour toute case p.
+   π échange les deux teintes mobiles et fixe la troisième ; g∘σ = π∘g sur les 512 triplets habillables : oui
+   (T3) triskèle : chacune des trois réflexions s_ij (plan contenant la diagonale, échangeant les faces i et j) envoie la forme sur son complément :
+        teinte(s_ij(p)) = π(teinte(p)) pour toute case p des faces i et j (à k = 1 c'est la règle d'arête elle-même) ; (T3) = les trois réflexions ensemble.
+   Remarque : (T1) et (T2) ensemble donnent teinte = π³(teinte) = π(teinte) : elles ne peuvent tenir ensemble que sur la teinte fixée par π.
+-- Résultats par famille : « (habillage, sommet) » = un sommet d'un habillage ; « grilles » = grilles dont au moins un habillage vérifie l'énoncé aux 8 sommets.
+famille BASE-YANG : 128 triplets habillables, 1048576 habillages
+   T0 (angles sur la teinte fixée par π) : 8388608 / 8388608 (habillage, sommet) ; 128 / 128 grilles
+   k=1 teinte fixe     T1 invariance : 8388608 / 8388608 (habillage, sommet) ; 128 / 128 grilles
+   k=1 teinte fixe     T2 complément : 8388608 / 8388608 (habillage, sommet) ; 128 / 128 grilles
+   k=1 teinte fixe     T3 triskèle   : 8388608 / 8388608 (habillage, sommet) ; 128 / 128 grilles
+   k=1 teinte mobile1  T1 invariance : 8388608 / 8388608 (habillage, sommet) ; 128 / 128 grilles
+   k=1 teinte mobile1  T2 complément : 8388608 / 8388608 (habillage, sommet) ; 128 / 128 grilles
+   k=1 teinte mobile1  T3 triskèle   : 8388608 / 8388608 (habillage, sommet) ; 128 / 128 grilles
+   k=1 teinte mobile2  T1 invariance : 8388608 / 8388608 (habillage, sommet) ; 128 / 128 grilles
+   k=1 teinte mobile2  T2 complément : 8388608 / 8388608 (habillage, sommet) ; 128 / 128 grilles
+   k=1 teinte mobile2  T3 triskèle   : 8388608 / 8388608 (habillage, sommet) ; 128 / 128 grilles
+   k=6 teinte fixe     T1 invariance : 8388608 / 8388608 (habillage, sommet) ; 128 / 128 grilles
+   k=6 teinte fixe     T2 complément : 8388608 / 8388608 (habillage, sommet) ; 128 / 128 grilles
+   k=6 teinte fixe     T3 triskèle   : 8388608 / 8388608 (habillage, sommet) ; 128 / 128 grilles
+   k=6 teinte mobile1  T1 invariance : 8388608 / 8388608 (habillage, sommet) ; 128 / 128 grilles
+   k=6 teinte mobile1  T2 complément :       0 / 8388608 (habillage, sommet) ;   0 / 128 grilles
+   k=6 teinte mobile1  T3 triskèle   : 8388608 / 8388608 (habillage, sommet) ; 128 / 128 grilles
+   k=6 teinte mobile2  T1 invariance : 8388608 / 8388608 (habillage, sommet) ; 128 / 128 grilles
+   k=6 teinte mobile2  T2 complément :       0 / 8388608 (habillage, sommet) ;   0 / 128 grilles
+   k=6 teinte mobile2  T3 triskèle   : 8388608 / 8388608 (habillage, sommet) ; 128 / 128 grilles
+famille PAR2-YANG-YIN-MUT : 128 triplets habillables, 1048576 habillages
+   T0 (angles sur la teinte fixée par π) : 8388608 / 8388608 (habillage, sommet) ; 128 / 128 grilles
+   k=1 teinte fixe     T1 invariance : 8388608 / 8388608 (habillage, sommet) ; 128 / 128 grilles
+   k=1 teinte fixe     T2 complément : 8388608 / 8388608 (habillage, sommet) ; 128 / 128 grilles
+   k=1 teinte fixe     T3 triskèle   : 8388608 / 8388608 (habillage, sommet) ; 128 / 128 grilles
+   k=1 teinte mobile1  T1 invariance : 8388608 / 8388608 (habillage, sommet) ; 128 / 128 grilles
+   k=1 teinte mobile1  T2 complément : 8388608 / 8388608 (habillage, sommet) ; 128 / 128 grilles
+   k=1 teinte mobile1  T3 triskèle   : 8388608 / 8388608 (habillage, sommet) ; 128 / 128 grilles
+   k=1 teinte mobile2  T1 invariance : 8388608 / 8388608 (habillage, sommet) ; 128 / 128 grilles
+   k=1 teinte mobile2  T2 complément : 8388608 / 8388608 (habillage, sommet) ; 128 / 128 grilles
+   k=1 teinte mobile2  T3 triskèle   : 8388608 / 8388608 (habillage, sommet) ; 128 / 128 grilles
+   k=6 teinte fixe     T1 invariance : 8388608 / 8388608 (habillage, sommet) ; 128 / 128 grilles
+   k=6 teinte fixe     T2 complément : 8388608 / 8388608 (habillage, sommet) ; 128 / 128 grilles
+   k=6 teinte fixe     T3 triskèle   : 8388608 / 8388608 (habillage, sommet) ; 128 / 128 grilles
+   k=6 teinte mobile1  T1 invariance : 8388608 / 8388608 (habillage, sommet) ; 128 / 128 grilles
+   k=6 teinte mobile1  T2 complément :       0 / 8388608 (habillage, sommet) ;   0 / 128 grilles
+   k=6 teinte mobile1  T3 triskèle   : 8388608 / 8388608 (habillage, sommet) ; 128 / 128 grilles
+   k=6 teinte mobile2  T1 invariance : 8388608 / 8388608 (habillage, sommet) ; 128 / 128 grilles
+   k=6 teinte mobile2  T2 complément :       0 / 8388608 (habillage, sommet) ;   0 / 128 grilles
+   k=6 teinte mobile2  T3 triskèle   : 8388608 / 8388608 (habillage, sommet) ; 128 / 128 grilles
+famille PAR2-YIN-YANG : 128 triplets habillables, 1048576 habillages
+   T0 (angles sur la teinte fixée par π) : 8388608 / 8388608 (habillage, sommet) ; 128 / 128 grilles
+   k=1 teinte fixe     T1 invariance : 8388608 / 8388608 (habillage, sommet) ; 128 / 128 grilles
+   k=1 teinte fixe     T2 complément : 8388608 / 8388608 (habillage, sommet) ; 128 / 128 grilles
+   k=1 teinte fixe     T3 triskèle   : 8388608 / 8388608 (habillage, sommet) ; 128 / 128 grilles
+   k=1 teinte mobile1  T1 invariance : 8388608 / 8388608 (habillage, sommet) ; 128 / 128 grilles
+   k=1 teinte mobile1  T2 complément : 8388608 / 8388608 (habillage, sommet) ; 128 / 128 grilles
+   k=1 teinte mobile1  T3 triskèle   : 8388608 / 8388608 (habillage, sommet) ; 128 / 128 grilles
+   k=1 teinte mobile2  T1 invariance : 8388608 / 8388608 (habillage, sommet) ; 128 / 128 grilles
+   k=1 teinte mobile2  T2 complément : 8388608 / 8388608 (habillage, sommet) ; 128 / 128 grilles
+   k=1 teinte mobile2  T3 triskèle   : 8388608 / 8388608 (habillage, sommet) ; 128 / 128 grilles
+   k=6 teinte fixe     T1 invariance : 8388608 / 8388608 (habillage, sommet) ; 128 / 128 grilles
+   k=6 teinte fixe     T2 complément : 8388608 / 8388608 (habillage, sommet) ; 128 / 128 grilles
+   k=6 teinte fixe     T3 triskèle   : 8388608 / 8388608 (habillage, sommet) ; 128 / 128 grilles
+   k=6 teinte mobile1  T1 invariance : 8388608 / 8388608 (habillage, sommet) ; 128 / 128 grilles
+   k=6 teinte mobile1  T2 complément :       0 / 8388608 (habillage, sommet) ;   0 / 128 grilles
+   k=6 teinte mobile1  T3 triskèle   : 8388608 / 8388608 (habillage, sommet) ; 128 / 128 grilles
+   k=6 teinte mobile2  T1 invariance : 8388608 / 8388608 (habillage, sommet) ; 128 / 128 grilles
+   k=6 teinte mobile2  T2 complément :       0 / 8388608 (habillage, sommet) ;   0 / 128 grilles
+   k=6 teinte mobile2  T3 triskèle   : 8388608 / 8388608 (habillage, sommet) ; 128 / 128 grilles
+famille PAR3-SANS-YANG-MUT : 128 triplets habillables, 1048576 habillages
+   T0 (angles sur la teinte fixée par π) : 8388608 / 8388608 (habillage, sommet) ; 128 / 128 grilles
+   k=1 teinte fixe     T1 invariance : 8388608 / 8388608 (habillage, sommet) ; 128 / 128 grilles
+   k=1 teinte fixe     T2 complément : 8388608 / 8388608 (habillage, sommet) ; 128 / 128 grilles
+   k=1 teinte fixe     T3 triskèle   : 8388608 / 8388608 (habillage, sommet) ; 128 / 128 grilles
+   k=1 teinte mobile1  T1 invariance : 8388608 / 8388608 (habillage, sommet) ; 128 / 128 grilles
+   k=1 teinte mobile1  T2 complément : 8388608 / 8388608 (habillage, sommet) ; 128 / 128 grilles
+   k=1 teinte mobile1  T3 triskèle   : 8388608 / 8388608 (habillage, sommet) ; 128 / 128 grilles
+   k=1 teinte mobile2  T1 invariance : 8388608 / 8388608 (habillage, sommet) ; 128 / 128 grilles
+   k=1 teinte mobile2  T2 complément : 8388608 / 8388608 (habillage, sommet) ; 128 / 128 grilles
+   k=1 teinte mobile2  T3 triskèle   : 8388608 / 8388608 (habillage, sommet) ; 128 / 128 grilles
+   k=6 teinte fixe     T1 invariance : 8388608 / 8388608 (habillage, sommet) ; 128 / 128 grilles
+   k=6 teinte fixe     T2 complément : 8388608 / 8388608 (habillage, sommet) ; 128 / 128 grilles
+   k=6 teinte fixe     T3 triskèle   : 8388608 / 8388608 (habillage, sommet) ; 128 / 128 grilles
+   k=6 teinte mobile1  T1 invariance : 8388608 / 8388608 (habillage, sommet) ; 128 / 128 grilles
+   k=6 teinte mobile1  T2 complément :       0 / 8388608 (habillage, sommet) ;   0 / 128 grilles
+   k=6 teinte mobile1  T3 triskèle   : 8388608 / 8388608 (habillage, sommet) ; 128 / 128 grilles
+   k=6 teinte mobile2  T1 invariance : 8388608 / 8388608 (habillage, sommet) ; 128 / 128 grilles
+   k=6 teinte mobile2  T2 complément :       0 / 8388608 (habillage, sommet) ;   0 / 128 grilles
+   k=6 teinte mobile2  T3 triskèle   : 8388608 / 8388608 (habillage, sommet) ; 128 / 128 grilles
+-- Les carrés ci-dessus qui sont habillables, forme par forme (au moins un habillage dont les 8 sommets vérifient, k = 6) :
+

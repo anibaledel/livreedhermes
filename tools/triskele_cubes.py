@@ -172,6 +172,18 @@ def etape5(C):
     print('  mode      jaune(d,exact,≤n)   gris(d,exact,≤n)   jonction(d,exact,≤n)   [d = distance minimale ; exact = nombre de (carré, aplat, forme ou complément) à 0 ; ≤n = à ≤ 6 cases]')
     for nom, row in lignes:
         print(f'  {nom:9s} ' + '   '.join(f'{d:3d},{e:3d},{p:3d}' for d, e, p in row))
+    print('  Inclusion (forme ⊂ aplat, sans complément, mode (0,0) exclu car constant) : minimum de |forme \\ aplat| sur les 64 carrés, 49 modes, 2 aplats ; nombre de cas où la forme est entièrement dans un aplat')
+    for X in FORMES:
+        dm, nb = 10 ** 9, 0
+        for nom, psi in modes:
+            if nom == '(0,0)':
+                continue          # ψ constant : l'aplat est la grille entière, inclusion triviale
+            for c in C:
+                for r in (psi > 1e-9, psi < -1e-9):
+                    d = int((c['M'][X] & ~r).sum())
+                    dm = min(dm, d)
+                    nb += d == 0
+        print(f'  {NOM[X]:8s} : minimum {dm} ; formes entièrement incluses dans un aplat : {nb} cas')
     for X in FORMES:
         print(f'{NOM[X]:8s} : distance minimale {meilleur[X][0]} (mode {meilleur[X][1]}) ; coïncidences exactes {ex[X]} ; à ≤ {NSEUIL} cases {pres[X]}')
     print()
@@ -191,20 +203,40 @@ INV_CENTRES = {v: k for k, v in CENTRES.items()}
 SOMMETS = list(itertools.product((0, 24), repeat=3))        # coordonnées ×2 : 0 ou 24
 
 
-def voisinage(v, k):
-    """Cases de surface à distance ≤ k du sommet v dans chaque coordonnée (3 blocs k×k), avec leur image par la rotation d'ordre 3."""
+PERMS = {'r': (2, 0, 1), 's01': (1, 0, 2), 's02': (2, 1, 0), 's12': (0, 2, 1)}
+
+
+def voisinage(v, k, perm='r'):
+    """Cases de surface à distance ≤ k du sommet v dans chaque coordonnée (3 blocs k×k), avec leur image par la
+    rotation d'ordre 3 ('r') ou par la réflexion échangeant deux des trois faces ('sij' : seules les cases des
+    faces i et j sont gardées ; la case image est sur l'autre face)."""
     sgn = [1 if v[i] == 0 else -1 for i in range(3)]
+    pm = PERMS[perm]
     cases = []
     for (f, r, c), p in CENTRES.items():
         q = [abs(p[i] - v[i]) for i in range(3)]
         if all(x <= 2 * k for x in q) and min(q) == 0:
-            qp = (q[2], q[0], q[1])
+            if perm != 'r':
+                i, j = int(perm[1]), int(perm[2])
+                if q[i] != 0 and q[j] != 0:
+                    continue
+            qp = (q[pm[0]], q[pm[1]], q[pm[2]])
             pp = tuple(v[i] + sgn[i] * qp[i] for i in range(3))
             cases.append(((f, r, c), INV_CENTRES[pp]))
     return cases
 
 
-VOIS = {(v, k): voisinage(v, k) for v in SOMMETS for k in (1, 6)}
+VOIS = {}
+for _v in SOMMETS:
+    for _k in (1, 6):
+        _c = voisinage(_v, _k)
+        P = np.array([p for p, q in _c])
+        Q = np.array([q for p, q in _c])
+        VOIS[(_v, _k)] = (P, Q, sorted(set(P[:, 0].tolist())))
+        for _s in ('s01', 's02', 's12'):
+            _c = voisinage(_v, _k, _s)
+            VOIS[(_v, _k, _s)] = (np.array([p for p, q in _c]), np.array([q for p, q in _c]), sorted(set(np.array([p for p, q in _c])[:, 0].tolist())))
+COMBOS = np.array(list(itertools.product(range(8), repeat=3)))
 
 
 def habillages(g, pi):
@@ -230,6 +262,37 @@ def habillages(g, pi):
     return R, sol
 
 
+def tests_sommets(R, sol, pi):
+    """Pour chaque sommet v, k ∈ {1, 6} et teinte t (0..2 = V, M, O) : tableaux booléens (un par habillage) de
+    T1 (invariance par r) et T2 (complément : teinte(r(p)) = π(teinte(p))) ; T0 (angles sur la teinte fixée)."""
+    Ra = np.array([[['VMO'.index(x) for x in r] for r in m] for m in R])           # (8, 12, 12)
+    pia = [('VMO'.index(pi[t])) for t in 'VMO']
+    D = np.array(sol)
+    res = {}
+    for v in SOMMETS:
+        for k in (1, 6):
+            P, Q, faces = VOIS[(v, k)]
+            pos = {f: i for i, f in enumerate(faces)}
+            TP = Ra[COMBOS[:, [pos[f] for f in P[:, 0]]], P[:, 1], P[:, 2]]
+            TQ = Ra[COMBOS[:, [pos[f] for f in Q[:, 0]]], Q[:, 1], Q[:, 2]]
+            idx = (D[:, faces[0]], D[:, faces[1]], D[:, faces[2]])
+            for t in range(3):
+                inv = ((TP == t) == (TQ == t)).all(1).reshape(8, 8, 8)
+                comp = ((TQ == t) == (TP == pia[t])).all(1).reshape(8, 8, 8)
+                res[(v, k, t, 'T1')] = inv[idx]
+                res[(v, k, t, 'T2')] = comp[idx]
+            for sg in ('s01', 's02', 's12'):
+                P3, Q3, _ = VOIS[(v, k, sg)]
+                TP3 = Ra[COMBOS[:, [pos[f] for f in P3[:, 0]]], P3[:, 1], P3[:, 2]]
+                TQ3 = Ra[COMBOS[:, [pos[f] for f in Q3[:, 0]]], Q3[:, 1], Q3[:, 2]]
+                for t in range(3):
+                    res[(v, k, t, sg)] = ((TQ3 == t) == (TP3 == pia[t])).all(1).reshape(8, 8, 8)[idx]
+            if k == 1:
+                fixe = [t for t in range(3) if pia[t] == t][0]
+                res[(v, 'T0')] = (TP == fixe).all(1).reshape(8, 8, 8)[idx]
+    return res
+
+
 def etape6(C):
     print('== Étape 6 — angles des cubes ==')
     doc = json.load(open(CE.DATA, encoding='utf-8'))
@@ -250,8 +313,7 @@ def etape6(C):
     print(f'triplets du corpus : {sum(len(v) for v in corpus.values())} ; grilles distinctes : {len(corpus)}')
     print(f'triplets habillables : {len(retenus)} ; grilles distinctes : {len(grilles_retenues)} ; familles : {fam_ret}')
     nd = Counter(len(x[7]) for x in retenus)
-    print(f'nombre d\'habillages (d\'éléments (k_0..k_5) de D4^6) par triplet habillable : {dict(sorted(nd.items()))}')
-    # lien avec les 64 carrés : un carré est une grille du corpus à renommage de teintes près
+    print(f"nombre d'habillages (éléments (k_0..k_5) de D4^6 respectant la règle d'arête) par triplet habillable : {dict(sorted(nd.items()))}")
     lien = {}
     for i, c in enumerate(C):
         for p in itertools.permutations('VMO'):
@@ -263,88 +325,66 @@ def etape6(C):
     for i, (rename, ts, ok) in sorted(lien.items()):
         print(f'  carré ({C[i]["rang"]},{C[i]["col"]}) fond {C[i]["fond"]} : jaune={rename["J"]}, gris={rename["G"]}, jonction={rename["B"]} ; {ts[0][0]} ({ts[0][1]},{ts[0][2]}) n={ts[0][3]} ; habillable : {"oui" if ok else "non"}')
     print()
-    # le triskèle, sur tous les triplets habillables, par rôle de teinte (fixe par π, mobile 1, mobile 2)
-    print('-- Définition : sommet v (8), trois faces qui s\'y rejoignent, rotation r d\'ordre 3 autour de la diagonale du cube passant par v ;')
-    print('   case p du voisinage (blocs k×k des trois faces, k = 1 : les trois cases d\'angle ; k = 6 : trois quadrants), r(p) sa case image sur la face suivante.')
-    print('   (T0) angle : les trois cases d\'angle portent la teinte fixée par π (Proposition 1).')
-    print('   (T1) invariance : la forme X vue autour du sommet est invariante par r : X(r(p)) = X(p) pour toute case p du voisinage.')
-    print('   (T2) complément : sur la face suivante la forme est son complément par la demi-période : teinte(r(p)) = π(teinte(p)) pour toute case p.')
-    print('   π échange les deux teintes mobiles (c\'est l\'effet de σ : g∘σ = π∘g, vérifié ci-dessous) et fixe la troisième.')
+    print("-- Définition : sommet v (8), trois faces qui s'y rejoignent, rotation r d'ordre 3 autour de la diagonale du cube passant par v ;")
+    print("   case p du voisinage (blocs k×k des trois faces ; k = 1 : les trois cases d'angle ; k = 6 : trois quadrants), r(p) sa case image sur la face suivante.")
+    print("   (T0) angle : les trois cases d'angle portent la teinte fixée par π (Proposition 1).")
+    print("   (T1) invariance : la forme X vue autour du sommet est invariante par r : X(r(p)) = X(p) pour toute case p du voisinage.")
+    print("   (T2) complément : sur la face suivante la forme est son complément par la demi-période : teinte(r(p)) = π(teinte(p)) pour toute case p.")
     sig_ok = all(np.array_equal(sigma(np.array(x[4])), np.vectorize(lambda t, pi=x[5]: pi[t])(np.array(x[4]))) for x in retenus)
-    print(f'   g∘σ = π∘g sur les {len(retenus)} triplets habillables : {"oui" if sig_ok else "NON"}')
+    print(f'   π échange les deux teintes mobiles et fixe la troisième ; g∘σ = π∘g sur les {len(retenus)} triplets habillables : {"oui" if sig_ok else "NON"}')
+    print("   (T3) triskèle : chacune des trois réflexions s_ij (plan contenant la diagonale, échangeant les faces i et j) envoie la forme sur son complément :")
+    print("        teinte(s_ij(p)) = π(teinte(p)) pour toute case p des faces i et j (à k = 1 c'est la règle d'arête elle-même) ; (T3) = les trois réflexions ensemble.")
     print('   Remarque : (T1) et (T2) ensemble donnent teinte = π³(teinte) = π(teinte) : elles ne peuvent tenir ensemble que sur la teinte fixée par π.')
-    stats = defaultdict(Counter)
-    par_grille = defaultdict(lambda: defaultdict(int))
-    for (f, a, b, n, g, pi, R, sol) in retenus:
-        fixe = next(t for t in 'VMO' if pi[t] == t)
-        roles = {fixe: 'fixe'}
-        mob = sorted(t for t in 'VMO' if t != fixe)
-        roles[mob[0]] = 'mobile1'
-        roles[mob[1]] = 'mobile2'
-        for ks in sol:
-            def tint(case):
-                fc, r, c = case
-                return R[ks[fc]][r][c]
-            for v in SOMMETS:
-                t0 = all(tint(case) == fixe for case, _ in VOIS[(v, 1)])
-                stats[(f, 'T0')]['vrai' if t0 else 'faux'] += 1
-                for k in (1, 6):
-                    cases = VOIS[(v, k)]
-                    for t in 'VMO':
-                        inv = all((tint(p) == t) == (tint(q) == t) for p, q in cases)
-                        comp = all((tint(q) == t) == (tint(p) == pi[t]) for p, q in cases)
-                        stats[(f, f'T1 k={k} {roles[t]}')]['vrai' if inv else 'faux'] += 1
-                        stats[(f, f'T2 k={k} {roles[t]}')]['vrai' if comp else 'faux'] += 1
-                        if inv:
-                            par_grille[(f, f'T1 k={k} {roles[t]}')][(a, b, n)] += 1
-    tot_sommets = {f: sum(len(x[7]) for x in retenus if x[0] == f) * 8 for f in fam_ret}
-    print('-- Résultats par famille (sommets × habillages, chaque habillage comptant ses 8 sommets) :')
+    tests = {}
+    stats = defaultdict(Counter)       # (famille, clé) → compteurs sur (habillage, sommet)
+    grilles = defaultdict(Counter)     # (famille, clé) → compteurs sur grilles (≥ 1 habillage dont les 8 sommets vérifient)
+    for x in retenus:
+        f, a, b, n, g, pi, R, sol = x
+        res = tests_sommets(R, sol, pi)
+        tests[(f, a, b, n)] = res
+        fixe = 'VMO'.index(next(t for t in 'VMO' if pi[t] == t))
+        mob = [t for t in range(3) if t != fixe]
+        roles = {fixe: 'fixe', mob[0]: 'mobile1', mob[1]: 'mobile2'}
+        t0 = np.array([res[(v, 'T0')] for v in SOMMETS])
+        stats[(f, 'T0')]['vrai'] += int(t0.sum())
+        stats[(f, 'T0')]['total'] += t0.size
+        grilles[(f, 'T0')]['vrai'] += int(t0.all(0).any())
+        grilles[(f, 'T0')]['total'] += 1
+        for k in (1, 6):
+            for t in range(3):
+                for T in ('T1', 'T2', 'T3'):
+                    if T == 'T3':
+                        arr = np.array([res[(v, k, t, 's01')] & res[(v, k, t, 's02')] & res[(v, k, t, 's12')] for v in SOMMETS])
+                    else:
+                        arr = np.array([res[(v, k, t, T)] for v in SOMMETS])
+                    cle = (f, f'{T} k={k} {roles[t]}')
+                    stats[cle]['vrai'] += int(arr.sum())
+                    stats[cle]['total'] += arr.size
+                    grilles[cle]['vrai'] += int(arr.all(0).any())
+                    grilles[cle]['total'] += 1
+    print('-- Résultats par famille : « (habillage, sommet) » = un sommet d\'un habillage ; « grilles » = grilles dont au moins un habillage vérifie l\'énoncé aux 8 sommets.')
     for f in fam_ret:
         nt = sum(1 for x in retenus if x[0] == f)
-        print(f'famille {f} : {nt} triplets habillables, {tot_sommets[f] // 8} habillages, {tot_sommets[f]} sommets')
-        print(f'   T0 (angles sur la teinte fixée par π) : {stats[(f, "T0")]["vrai"]} / {tot_sommets[f]}')
+        print(f'famille {f} : {nt} triplets habillables, {sum(len(x[7]) for x in retenus if x[0] == f)} habillages')
+        s, g_ = stats[(f, 'T0')], grilles[(f, 'T0')]
+        print(f'   T0 (angles sur la teinte fixée par π) : {s["vrai"]} / {s["total"]} (habillage, sommet) ; {g_["vrai"]} / {g_["total"]} grilles')
         for k in (1, 6):
             for role in ('fixe', 'mobile1', 'mobile2'):
-                s1 = stats[(f, f'T1 k={k} {role}')]
-                s2 = stats[(f, f'T2 k={k} {role}')]
-                # une teinte par rôle et par sommet : les comptes ci-dessus sont par (sommet, teinte)
-                print(f'   k={k} teinte {role:8s} : T1 invariance {s1["vrai"]:6d} / {s1["vrai"] + s1["faux"]:6d} ; T2 complément {s2["vrai"]:6d} / {s2["vrai"] + s2["faux"]:6d}')
-    # grilles : une grille « vérifie » si au moins un habillage a ses 8 sommets en T1 (resp. T2) pour la forme
-    print('-- Grilles vérifiant l\'énoncé sur LEURS 8 sommets, pour au moins un habillage (k = 6) :')
-    res_gr = defaultdict(Counter)
-    for (f, a, b, n, g, pi, R, sol) in retenus:
-        fixe = next(t for t in 'VMO' if pi[t] == t)
-        mob = sorted(t for t in 'VMO' if t != fixe)
-        for role, t in (('fixe', fixe), ('mobile1', mob[0]), ('mobile2', mob[1])):
-            ok1 = ok2 = False
-            for ks in sol:
-                tint = lambda case, ks=ks, R=R: R[ks[case[0]]][case[1]][case[2]]
-                a1 = all(all((tint(p) == t) == (tint(q) == t) for p, q in VOIS[(v, 6)]) for v in SOMMETS)
-                a2 = all(all((tint(q) == t) == (tint(p) == pi[t]) for p, q in VOIS[(v, 6)]) for v in SOMMETS)
-                ok1 |= a1
-                ok2 |= a2
-            res_gr[(f, role)]['T1'] += ok1
-            res_gr[(f, role)]['T2'] += ok2
-            res_gr[(f, role)]['total'] += 1
-    for f in fam_ret:
-        for role in ('fixe', 'mobile1', 'mobile2'):
-            r = res_gr[(f, role)]
-            print(f'   {f} teinte {role:8s} : invariance (T1) {r["T1"]} / {r["total"]} grilles ; complément (T2) {r["T2"]} / {r["total"]} grilles')
-    print('-- Même test sur les carrés de la liste ci-dessus qui sont habillables (jaune, gris, jonction) :')
+                for T, nom in (('T1', 'invariance'), ('T2', 'complément'), ('T3', 'triskèle')):
+                    s, g_ = stats[(f, f'{T} k={k} {role}')], grilles[(f, f'{T} k={k} {role}')]
+                    print(f'   k={k} teinte {role:8s} {T} {nom:10s} : {s["vrai"]:7d} / {s["total"]:7d} (habillage, sommet) ; {g_["vrai"]:3d} / {g_["total"]:3d} grilles')
+    print("-- Les carrés ci-dessus qui sont habillables, forme par forme (au moins un habillage dont les 8 sommets vérifient, k = 6) :")
     for i, (rename, ts, ok) in sorted(lien.items()):
         if not ok:
             continue
-        x = retenus_par(retenus, ts[0])
-        g, pi, R, sol = x[4], x[5], x[6], x[7]
+        res = tests[ts[0]]
         ligne = []
         for forme in FORMES:
-            t = rename[forme]
-            ok1 = ok2 = False
-            for ks in sol:
-                tint = lambda case, ks=ks, R=R: R[ks[case[0]]][case[1]][case[2]]
-                ok1 |= all(all((tint(p) == t) == (tint(q) == t) for p, q in VOIS[(v, 6)]) for v in SOMMETS)
-                ok2 |= all(all((tint(q) == t) == (tint(p) == pi[t]) for p, q in VOIS[(v, 6)]) for v in SOMMETS)
-            ligne.append(f'{NOM[forme]} T1 {"oui" if ok1 else "non"} T2 {"oui" if ok2 else "non"}')
+            t = 'VMO'.index(rename[forme])
+            o1 = bool(np.array([res[(v, 6, t, 'T1')] for v in SOMMETS]).all(0).any())
+            o2 = bool(np.array([res[(v, 6, t, 'T2')] for v in SOMMETS]).all(0).any())
+            o3 = bool(np.array([res[(v, 6, t, 's01')] & res[(v, 6, t, 's02')] & res[(v, 6, t, 's12')] for v in SOMMETS]).all(0).any())
+            ligne.append(f'{NOM[forme]} T1 {"oui" if o1 else "non"} T2 {"oui" if o2 else "non"} T3 {"oui" if o3 else "non"}')
         print(f'   carré ({C[i]["rang"]},{C[i]["col"]}) : ' + ' ; '.join(ligne))
     print()
     return retenus, lien
