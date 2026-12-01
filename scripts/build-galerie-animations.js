@@ -128,7 +128,7 @@ async function main() {
   const vignette = (code, p, T, taille) => `${p}assets/animations/vignettes/${code}-${taille}.webp`;
   const image = (code, p, T, l) => {
     if (!VIGNETTES[code]) return '';
-    return `<img src="${vignette(code, p, T, 360)}" srcset="${vignette(code, p, T, 360)} 360w, ${vignette(code, p, T, 720)} 720w" sizes="(max-width: 420px) 88vw, 360px" width="360" height="640" loading="lazy" alt="${esc(decomposer(code).superposition ? remplir(T.altAssemblage, { code, libelle: libelle(code, l, T) }) : remplir(T.altVignette, { code }))}">`;
+    return `<img src="${vignette(code, p, T, 360)}" srcset="${vignette(code, p, T, 360)} 360w, ${vignette(code, p, T, 720)} 720w" sizes="(max-width: 420px) 88vw, 360px" width="360" height="640" loading="lazy" alt="${esc((decomposer(code).superposition ? remplir(T.altAssemblage, { code, libelle: libelle(code, l, T) }) : remplir(T.altVignette, { code }) + (nomFond(code, l) ? ` — ${nomFond(code, l)}` : '')) + ` — ${T.altMots}`)}">`;
   };
   const meta = (code, l, T) => {
     const col = REGISTRE[code];
