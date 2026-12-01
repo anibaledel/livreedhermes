@@ -6,7 +6,7 @@
   "verifie_journal_local": 32,
   "verifie_ci": 48,
   "releve_journal_depose": 0,
-  "affirme": 2
+  "affirme": 4
  },
  "resultats": [
   {
@@ -4680,6 +4680,56 @@
    "donnees": [],
    "page": "chiffres-et-sources.html",
    "note": "Sortie de couverture_quatre_axes.py --verifie, exécuté le 2026-12-01 depuis l'archive Zenodo 10.5281/zenodo.24689476 (v1.3, MD5 2703838552e5fe923d0be0f29012fead) ; la ligne imprime aussi le nombre de spectres distincts, qui est un autre comptage que celui de spectres_de_son_unified.py. Commande : cd scripts-article && python3 tools/couverture_quatre_axes.py --verifie."
+  },
+  {
+   "id": "spectre-fixe-corpus-K32",
+   "intitule": "Teinte fixe du corpus : coque K = 32, poids 0,5",
+   "enonce": {
+    "texte": "spectres : coque K = 32 de la teinte fixe du corpus (poids 0,5) — affirmé, sans ligne imprimée ici",
+    "langue": "fr",
+    "source": "archive Zenodo v2.16, doi:10.5281/zenodo.24631961 (source désignée par l'auteur, 2026-12-01)"
+   },
+   "valeur": {
+    "K": 32,
+    "poids": 0.5
+   },
+   "conditionnel": false,
+   "referents": [],
+   "donnees": [],
+   "script": {
+    "chemin": null,
+    "adresse": null,
+    "depose": null
+   },
+   "preuves": [],
+   "statut": "affirme",
+   "page": "chiffres-et-sources.html",
+   "note": "Affirmé, source : archive Zenodo v2.16 (10.5281/zenodo.24631961), décision de l'auteur du 2026-12-01. Le script qui imprime ce relevé n'est pas intégré à ce dépôt (il dépend de tools/spectre_d_abord.py, des audios de la note et des MP3 de l'œuvre) ; sa sortie y est versionnée (docs/spectres-de-son-unified-sortie.txt) sur la branche claude/triskele-cubes."
+  },
+  {
+   "id": "spectre-fixe-corpus-K128",
+   "intitule": "Teinte fixe du corpus : coque K = 128, poids 0,5",
+   "enonce": {
+    "texte": "spectres : coque K = 128 de la teinte fixe du corpus (poids 0,5) — affirmé, sans ligne imprimée ici",
+    "langue": "fr",
+    "source": "archive Zenodo v2.16, doi:10.5281/zenodo.24631961 (source désignée par l'auteur, 2026-12-01)"
+   },
+   "valeur": {
+    "K": 128,
+    "poids": 0.5
+   },
+   "conditionnel": false,
+   "referents": [],
+   "donnees": [],
+   "script": {
+    "chemin": null,
+    "adresse": null,
+    "depose": null
+   },
+   "preuves": [],
+   "statut": "affirme",
+   "page": "chiffres-et-sources.html",
+   "note": "Affirmé, source : archive Zenodo v2.16 (10.5281/zenodo.24631961), décision de l'auteur du 2026-12-01. Le script qui imprime ce relevé n'est pas intégré à ce dépôt (il dépend de tools/spectre_d_abord.py, des audios de la note et des MP3 de l'œuvre) ; sa sortie y est versionnée (docs/spectres-de-son-unified-sortie.txt) sur la branche claude/triskele-cubes."
   }
  ]
 }
