@@ -345,5 +345,27 @@
     "son et fréquences": 4
    }
   }
+ },
+ "termes_communs_a_toutes_les_images": {
+  "decision": "Anibal, 2026-12-01 : chaque image est issue d'un carré magique et relève du codage binaire en six niveaux ; ces termes sont donc vrais pour toute image du site.",
+  "termes": [
+   "carré magique",
+   "codage binaire en six niveaux",
+   "Yi King",
+   "arts divinatoires",
+   "design",
+   "art génératif",
+   "art géométrique",
+   "pattern équilibré unifié",
+   "demi-période",
+   "tissage",
+   "tuilage"
+  ],
+  "champs_a_ajouter_au_niveau_du_site": [
+   "mathématiques",
+   "hermétisme",
+   "maïeutique"
+  ],
+  "usage": "alt = description de l'image + 3 à 5 de ces termes (≤ 150 caractères) ; légende : jusqu'à 8 mots-clés ; ImageObject.keywords : la liste entière. Les termes de champs (mathématiques, hermétisme, maïeutique) vont au site, pas à chaque image."
  }
 }
