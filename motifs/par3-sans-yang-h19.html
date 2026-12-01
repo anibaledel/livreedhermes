@@ -39,7 +39,23 @@
   "inLanguage": "en",
   "author": { "@type": "Person", "name": "Anibal Edelberto Amiot", "url": "https://anibal-amiot.com/a-propos.html" },
   "isPartOf": { "@type": "CreativeWorkSeries", "name": "Unified Patterns", "url": "https://anibal-amiot.com/galerie-patterns-unifies.html" },
+  "keywords": ["unified pattern","Jacquard weaving","generative art","pattern design","magic square","Yi King (divinatory art)","tiling","six-level binary coding"],
+  "about": [{ "@type": "Thing", "name": "magic square" }, { "@type": "Thing", "name": "Yi King" }, { "@type": "Thing", "name": "Jacquard weaving" }],
   "license": "https://creativecommons.org/licenses/by-nc/4.0/"
+}
+</script>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "ImageObject",
+  "name": "Jie, Limitation — without Yang pattern | La Livrée d'Hermès",
+  "description": "12×12 Jacquard pattern: triple — without yang, hexagram 19 (Jie, Limitation, King Wen no. 60). Cell, tiling, recolourings, data. — unified 12×12 pattern, Jacquard weaving, generative art, magic square, Yi King",
+  "keywords": ["unified pattern","Jacquard weaving","generative art","pattern design","magic square","Yi King (divinatory art)","tiling","six-level binary coding"],
+  "contentUrl": "https://anibal-amiot.com/assets/motifs-preview/par3-sans-yang-h19.png",
+  "creator": { "@type": "Person", "name": "Anibal Edelberto Amiot", "url": "https://anibal-amiot.com/a-propos.html" },
+  "license": "https://creativecommons.org/licenses/by-nc/4.0/",
+  "representativeOfPage": true,
+  "inLanguage": "en"
 }
 </script>
 <style>
@@ -57,6 +73,7 @@
   .article-sub{ max-width:64ch; margin:12px auto 26px; color:var(--dim); font-size:calc(13px + var(--fs-bump)); text-align:center; line-height:1.7; }
   .article-sub a{ color:var(--gold); text-decoration:underline; text-decoration-color:rgba(201,161,90,.45); text-underline-offset:3px; }
   .article-sub a:hover{ text-decoration-color:currentColor; }
+  .article-terms, .render-keys{ max-width:64ch; margin:0 auto 18px; color:var(--dim); font-size:calc(12px + var(--fs-bump)); line-height:1.7; text-align:center; }
 
   .views-block{ margin:0 0 32px; }
   .color-tool{ text-align:center; margin:0 0 16px; }
@@ -153,6 +170,8 @@
   One of 256 distinct Unified Patterns — a 12×12 Jacquard construction where every cell's colour is read off a single hexagram of the <em>Yi King</em>, hexagram <a href="../en/hexagrams/19-jie-limitation.html">Jie, Limitation</a>. <span class="convention-hex">Binary numbering 0–63; in brackets, the traditional King Wen number.</span>
 </p>
 
+<p class="article-terms">This unified 12×12 pattern is generative, geometric design: drawn by code from a magic square and from the six-level binary coding of Yi King hexagram 19 (a divinatory art), it repeats as a tiling (tessellation) for Jacquard weaving, with three colours and the symmetries listed below.</p>
+
 <p class="classification">
   Family <strong>Triple — without YANG</strong>, one of the 8 admissible families (out of 15) in the system's classification — see the <a href="../en/lexicon/">lexicon</a> for how families are built and admitted.
 </p>
@@ -171,12 +190,12 @@
   <div class="renders">
     <div class="render-box">
       <div class="render-label">Cell</div>
-      <canvas id="cellTriCanvas" width="320" height="320" role="img" aria-label="Cell — Tricolour — three independent colours"></canvas>
+      <canvas id="cellTriCanvas" width="320" height="320" role="img" aria-label="Cell — Tricolour — three independent colours : unified 12×12 pattern, Jacquard weaving, generative art, magic square, Yi King"></canvas>
       <button type="button" id="btnDlCellTri" class="cta-like">Download PNG</button>
     </div>
     <div class="render-box">
       <div class="render-label">Tiling</div>
-      <canvas id="pavedTriCanvas" width="320" height="480" role="img" aria-label="Tiling — Tricolour — three independent colours"></canvas>
+      <canvas id="pavedTriCanvas" width="320" height="480" role="img" aria-label="Tiling — Tricolour — three independent colours : unified 12×12 pattern, Jacquard weaving, generative art, magic square, Yi King"></canvas>
       <button type="button" id="btnDlPavedTri" class="cta-like">Download PNG</button>
     </div>
   </div>
@@ -194,16 +213,18 @@
   <div class="renders">
     <div class="render-box">
       <div class="render-label">Cell</div>
-      <canvas id="cellMonoCanvas" width="320" height="320" role="img" aria-label="Cell — Monochrome — one tint"></canvas>
+      <canvas id="cellMonoCanvas" width="320" height="320" role="img" aria-label="Cell — Monochrome — one tint : unified 12×12 pattern, Jacquard weaving, generative art, magic square, Yi King"></canvas>
       <button type="button" id="btnDlCellMono" class="cta-like">Download PNG</button>
     </div>
     <div class="render-box">
       <div class="render-label">Tiling</div>
-      <canvas id="pavedMonoCanvas" width="320" height="480" role="img" aria-label="Tiling — Monochrome — one tint"></canvas>
+      <canvas id="pavedMonoCanvas" width="320" height="480" role="img" aria-label="Tiling — Monochrome — one tint : unified 12×12 pattern, Jacquard weaving, generative art, magic square, Yi King"></canvas>
       <button type="button" id="btnDlPavedMono" class="cta-like">Download PNG</button>
     </div>
   </div>
 </div>
+
+<p class="render-keys"><strong>Keywords :</strong> unified pattern, Jacquard weaving, generative art, pattern design, magic square, Yi King (divinatory art), tiling, six-level binary coding.</p>
 
 <section class="views-block vue-fond" id="vueFond"></section>
 
@@ -246,7 +267,7 @@
     <button type="button" id="btnEquivComplement">Binary complement (h44)</button>
   </div>
   <div class="equiv-canvas-wrap">
-    <canvas id="equivCanvas" width="280" height="280" role="img" aria-label="Same shape, other colourings"></canvas>
+    <canvas id="equivCanvas" width="280" height="280" role="img" aria-label="Same shape, other colourings : unified 12×12 pattern, Jacquard weaving, generative art, magic square, Yi King"></canvas>
   </div>
 </section>
 

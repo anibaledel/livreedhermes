@@ -217,6 +217,11 @@ const STR = {
     articleSub: (hexHref, hexName) => `One of 256 distinct Unified Patterns — a 12×12 Jacquard construction where every cell's colour is read off a single hexagram of the <em>Yi King</em>, hexagram <a href="${hexHref}">${escapeHtml(hexName)}</a>. <span class="convention-hex">Binary numbering 0–63; in brackets, the traditional King Wen number.</span>`,
     classification: (familyLabel, lexiqueHref) => `Family <strong>${escapeHtml(familyLabel)}</strong>, one of the 8 admissible families (out of 15) in the system's classification — see the <a href="${lexiqueHref}">lexicon</a> for how families are built and admitted.`,
     cell: 'Cell', tiling: 'Tiling',
+    // prompt 332 : termes vrais pour toute image de motif (carré magique, codage binaire en six niveaux, Yi King, Jacquard) — vocabulaire validé par l'auteur, 2026-12-01
+    altTerms: 'unified 12×12 pattern, Jacquard weaving, generative art, magic square, Yi King',
+    keyTerms: ['unified pattern', 'Jacquard weaving', 'generative art', 'pattern design', 'magic square', 'Yi King (divinatory art)', 'tiling', 'six-level binary coding'],
+    termsPara: (n) => `This unified 12×12 pattern is generative, geometric design: drawn by code from a magic square and from the six-level binary coding of Yi King hexagram ${n} (a divinatory art), it repeats as a tiling (tessellation) for Jacquard weaving, with three colours and the symmetries listed below.`,
+    keysLabel: 'Keywords',
     triHeading: 'Tricolour — three independent colours',
     triCaption: "The pattern's three colour classes, set independently — change one, the other two stay put.",
     monoHeading: 'Monochrome — one tint',
@@ -277,6 +282,11 @@ const STR = {
     articleSub: (hexHref, hexName) => `Un des 256 patterns unifiés distincts — une construction Jacquard 12×12 où la couleur de chaque cellule se lit sur un seul hexagramme du <em>Yi King</em>, l'hexagramme <a href="${hexHref}">${escapeHtml(hexName)}</a>. <span class="convention-hex">Numérotation binaire 0–63 ; entre parenthèses, n° traditionnel King Wen.</span>`,
     classification: (familyLabel, lexiqueHref) => `Famille <strong>${escapeHtml(familyLabel)}</strong>, une des 8 familles admissibles (sur 15) dans la classification du système — voir le <a href="${lexiqueHref}">lexique</a> pour la construction et l'admission des familles.`,
     cell: 'Cellule', tiling: 'Pavage',
+    // prompt 332 : termes vrais pour toute image de motif (carré magique, codage binaire en six niveaux, Yi King, Jacquard) — vocabulaire validé par l'auteur, 2026-12-01
+    altTerms: 'motif unifié 12×12, tissage Jacquard, art génératif, carré magique, Yi King',
+    keyTerms: ['motif unifié', 'tissage Jacquard', 'art génératif', 'design de motifs', 'carré magique', 'Yi King (art divinatoire)', 'tuilage (pavage)', 'codage binaire en six niveaux'],
+    termsPara: (n) => `Ce motif unifié 12×12 relève du design géométrique et de l'art génératif : dessiné par code à partir d'un carré magique et du codage binaire en six niveaux de l'hexagramme ${n} du Yi King (un art divinatoire), il se répète en tuilage (pavage) pour le tissage Jacquard, avec trois couleurs et les symétries indiquées plus bas.`,
+    keysLabel: 'Mots-clés',
     triHeading: 'Tricolore — trois couleurs indépendantes',
     triCaption: "Les trois classes de couleur du motif, réglées indépendamment — changer l'une ne déplace pas les deux autres.",
     monoHeading: 'Monochrome — une teinte',
@@ -443,7 +453,23 @@ ${ICONES[lang]}
   "inLanguage": "${s.htmlLang}",
   "author": { "@type": "Person", "name": "Anibal Edelberto Amiot", "url": "${BASE_URL}/a-propos.html" },
   "isPartOf": { "@type": "CreativeWorkSeries", "name": "Unified Patterns", "url": "${BASE_URL}/galerie-patterns-unifies.html" },
+  "keywords": ${JSON.stringify(s.keyTerms)},
+  "about": [{ "@type": "Thing", "name": ${JSON.stringify(s.keyTerms[4])} }, { "@type": "Thing", "name": "Yi King" }, { "@type": "Thing", "name": ${JSON.stringify(s.keyTerms[1])} }],
   "license": "https://creativecommons.org/licenses/by-nc/4.0/"
+}
+</script>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "ImageObject",
+  "name": "${escapeHtml(title)}",
+  "description": "${escapeHtml(description)} — ${s.altTerms}",
+  "keywords": ${JSON.stringify(s.keyTerms)},
+  "contentUrl": "${ogImage}",
+  "creator": { "@type": "Person", "name": "Anibal Edelberto Amiot", "url": "${BASE_URL}/a-propos.html" },
+  "license": "https://creativecommons.org/licenses/by-nc/4.0/",
+  "representativeOfPage": true,
+  "inLanguage": "${s.htmlLang}"
 }
 </script>
 <style>
@@ -461,6 +487,7 @@ ${ICONES[lang]}
   .article-sub{ max-width:64ch; margin:12px auto 26px; color:var(--dim); font-size:calc(13px + var(--fs-bump)); text-align:center; line-height:1.7; }
   .article-sub a{ color:var(--gold); text-decoration:underline; text-decoration-color:rgba(201,161,90,.45); text-underline-offset:3px; }
   .article-sub a:hover{ text-decoration-color:currentColor; }
+  .article-terms, .render-keys{ max-width:64ch; margin:0 auto 18px; color:var(--dim); font-size:calc(12px + var(--fs-bump)); line-height:1.7; text-align:center; }
 
   .views-block{ margin:0 0 32px; }
   .color-tool{ text-align:center; margin:0 0 16px; }
@@ -552,6 +579,8 @@ ${EN_TETE[lang]}
   ${s.articleSub(hexHref, hexName)}
 </p>
 
+<p class="article-terms">${s.termsPara(n)}</p>
+
 <p class="classification">
   ${s.classification(familyLabel, s.lexiconHref(prefixe))}
 </p>
@@ -570,12 +599,12 @@ ${EN_TETE[lang]}
   <div class="renders">
     <div class="render-box">
       <div class="render-label">${s.cell}</div>
-      <canvas id="cellTriCanvas" width="320" height="320" role="img" aria-label="${s.cell} — ${s.triHeading}"></canvas>
+      <canvas id="cellTriCanvas" width="320" height="320" role="img" aria-label="${s.cell} — ${s.triHeading} : ${s.altTerms}"></canvas>
       <button type="button" id="btnDlCellTri" class="cta-like">${s.dl}</button>
     </div>
     <div class="render-box">
       <div class="render-label">${s.tiling}</div>
-      <canvas id="pavedTriCanvas" width="320" height="480" role="img" aria-label="${s.tiling} — ${s.triHeading}"></canvas>
+      <canvas id="pavedTriCanvas" width="320" height="480" role="img" aria-label="${s.tiling} — ${s.triHeading} : ${s.altTerms}"></canvas>
       <button type="button" id="btnDlPavedTri" class="cta-like">${s.dl}</button>
     </div>
   </div>
@@ -593,16 +622,18 @@ ${EN_TETE[lang]}
   <div class="renders">
     <div class="render-box">
       <div class="render-label">${s.cell}</div>
-      <canvas id="cellMonoCanvas" width="320" height="320" role="img" aria-label="${s.cell} — ${s.monoHeading}"></canvas>
+      <canvas id="cellMonoCanvas" width="320" height="320" role="img" aria-label="${s.cell} — ${s.monoHeading} : ${s.altTerms}"></canvas>
       <button type="button" id="btnDlCellMono" class="cta-like">${s.dl}</button>
     </div>
     <div class="render-box">
       <div class="render-label">${s.tiling}</div>
-      <canvas id="pavedMonoCanvas" width="320" height="480" role="img" aria-label="${s.tiling} — ${s.monoHeading}"></canvas>
+      <canvas id="pavedMonoCanvas" width="320" height="480" role="img" aria-label="${s.tiling} — ${s.monoHeading} : ${s.altTerms}"></canvas>
       <button type="button" id="btnDlPavedMono" class="cta-like">${s.dl}</button>
     </div>
   </div>
 </div>
+
+<p class="render-keys"><strong>${s.keysLabel} :</strong> ${s.keyTerms.join(', ')}.</p>
 
 <section class="views-block vue-fond" id="vueFond"></section>
 
@@ -621,7 +652,7 @@ ${hexagrammeHtml}
     <button type="button" id="btnEquivComplement">${s.btnComplement(63 - n)}</button>
   </div>
   <div class="equiv-canvas-wrap">
-    <canvas id="equivCanvas" width="280" height="280" role="img" aria-label="${s.equivHeading}"></canvas>
+    <canvas id="equivCanvas" width="280" height="280" role="img" aria-label="${s.equivHeading} : ${s.altTerms}"></canvas>
   </div>
 </section>
 

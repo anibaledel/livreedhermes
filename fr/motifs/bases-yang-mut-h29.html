@@ -39,7 +39,23 @@
   "inLanguage": "fr",
   "author": { "@type": "Person", "name": "Anibal Edelberto Amiot", "url": "https://anibal-amiot.com/a-propos.html" },
   "isPartOf": { "@type": "CreativeWorkSeries", "name": "Unified Patterns", "url": "https://anibal-amiot.com/galerie-patterns-unifies.html" },
+  "keywords": ["motif unifié","tissage Jacquard","art génératif","design de motifs","carré magique","Yi King (art divinatoire)","tuilage (pavage)","codage binaire en six niveaux"],
+  "about": [{ "@type": "Thing", "name": "carré magique" }, { "@type": "Thing", "name": "Yi King" }, { "@type": "Thing", "name": "tissage Jacquard" }],
   "license": "https://creativecommons.org/licenses/by-nc/4.0/"
+}
+</script>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "ImageObject",
+  "name": "Ge, La Révolution — motif Yang mut | La Livrée d'Hermès",
+  "description": "Motif Jacquard 12×12 : bases — yang mut, hexagramme 29 (Ge, La Révolution, n° King Wen 49). Cellule, pavage, recoloriages, données. — motif unifié 12×12, tissage Jacquard, art génératif, carré magique, Yi King",
+  "keywords": ["motif unifié","tissage Jacquard","art génératif","design de motifs","carré magique","Yi King (art divinatoire)","tuilage (pavage)","codage binaire en six niveaux"],
+  "contentUrl": "https://anibal-amiot.com/assets/motifs-preview/bases-yang-mut-h29.png",
+  "creator": { "@type": "Person", "name": "Anibal Edelberto Amiot", "url": "https://anibal-amiot.com/a-propos.html" },
+  "license": "https://creativecommons.org/licenses/by-nc/4.0/",
+  "representativeOfPage": true,
+  "inLanguage": "fr"
 }
 </script>
 <style>
@@ -57,6 +73,7 @@
   .article-sub{ max-width:64ch; margin:12px auto 26px; color:var(--dim); font-size:calc(13px + var(--fs-bump)); text-align:center; line-height:1.7; }
   .article-sub a{ color:var(--gold); text-decoration:underline; text-decoration-color:rgba(201,161,90,.45); text-underline-offset:3px; }
   .article-sub a:hover{ text-decoration-color:currentColor; }
+  .article-terms, .render-keys{ max-width:64ch; margin:0 auto 18px; color:var(--dim); font-size:calc(12px + var(--fs-bump)); line-height:1.7; text-align:center; }
 
   .views-block{ margin:0 0 32px; }
   .color-tool{ text-align:center; margin:0 0 16px; }
@@ -153,6 +170,8 @@
   Un des 256 patterns unifiés distincts — une construction Jacquard 12×12 où la couleur de chaque cellule se lit sur un seul hexagramme du <em>Yi King</em>, l'hexagramme <a href="../../hexagrammes/29-ge-la-revolution.html">Ge, La Révolution</a>. <span class="convention-hex">Numérotation binaire 0–63 ; entre parenthèses, n° traditionnel King Wen.</span>
 </p>
 
+<p class="article-terms">Ce motif unifié 12×12 relève du design géométrique et de l'art génératif : dessiné par code à partir d'un carré magique et du codage binaire en six niveaux de l'hexagramme 29 du Yi King (un art divinatoire), il se répète en tuilage (pavage) pour le tissage Jacquard, avec trois couleurs et les symétries indiquées plus bas.</p>
+
 <p class="classification">
   Famille <strong>Bases — Yang mut</strong>, une des 8 familles admissibles (sur 15) dans la classification du système — voir le <a href="../../lexique.html">lexique</a> pour la construction et l'admission des familles.
 </p>
@@ -171,12 +190,12 @@
   <div class="renders">
     <div class="render-box">
       <div class="render-label">Cellule</div>
-      <canvas id="cellTriCanvas" width="320" height="320" role="img" aria-label="Cellule — Tricolore — trois couleurs indépendantes"></canvas>
+      <canvas id="cellTriCanvas" width="320" height="320" role="img" aria-label="Cellule — Tricolore — trois couleurs indépendantes : motif unifié 12×12, tissage Jacquard, art génératif, carré magique, Yi King"></canvas>
       <button type="button" id="btnDlCellTri" class="cta-like">Télécharger le PNG</button>
     </div>
     <div class="render-box">
       <div class="render-label">Pavage</div>
-      <canvas id="pavedTriCanvas" width="320" height="480" role="img" aria-label="Pavage — Tricolore — trois couleurs indépendantes"></canvas>
+      <canvas id="pavedTriCanvas" width="320" height="480" role="img" aria-label="Pavage — Tricolore — trois couleurs indépendantes : motif unifié 12×12, tissage Jacquard, art génératif, carré magique, Yi King"></canvas>
       <button type="button" id="btnDlPavedTri" class="cta-like">Télécharger le PNG</button>
     </div>
   </div>
@@ -194,16 +213,18 @@
   <div class="renders">
     <div class="render-box">
       <div class="render-label">Cellule</div>
-      <canvas id="cellMonoCanvas" width="320" height="320" role="img" aria-label="Cellule — Monochrome — une teinte"></canvas>
+      <canvas id="cellMonoCanvas" width="320" height="320" role="img" aria-label="Cellule — Monochrome — une teinte : motif unifié 12×12, tissage Jacquard, art génératif, carré magique, Yi King"></canvas>
       <button type="button" id="btnDlCellMono" class="cta-like">Télécharger le PNG</button>
     </div>
     <div class="render-box">
       <div class="render-label">Pavage</div>
-      <canvas id="pavedMonoCanvas" width="320" height="480" role="img" aria-label="Pavage — Monochrome — une teinte"></canvas>
+      <canvas id="pavedMonoCanvas" width="320" height="480" role="img" aria-label="Pavage — Monochrome — une teinte : motif unifié 12×12, tissage Jacquard, art génératif, carré magique, Yi King"></canvas>
       <button type="button" id="btnDlPavedMono" class="cta-like">Télécharger le PNG</button>
     </div>
   </div>
 </div>
+
+<p class="render-keys"><strong>Mots-clés :</strong> motif unifié, tissage Jacquard, art génératif, design de motifs, carré magique, Yi King (art divinatoire), tuilage (pavage), codage binaire en six niveaux.</p>
 
 <section class="views-block vue-fond" id="vueFond"></section>
 
@@ -246,7 +267,7 @@
     <button type="button" id="btnEquivComplement">Complément binaire (h34)</button>
   </div>
   <div class="equiv-canvas-wrap">
-    <canvas id="equivCanvas" width="280" height="280" role="img" aria-label="Même forme, autres coloriages"></canvas>
+    <canvas id="equivCanvas" width="280" height="280" role="img" aria-label="Même forme, autres coloriages : motif unifié 12×12, tissage Jacquard, art génératif, carré magique, Yi King"></canvas>
   </div>
 </section>
 
