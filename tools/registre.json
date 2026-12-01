@@ -1989,7 +1989,10 @@
     "tools/make_figures.py",
     "tools/make_patron.py",
     "tools/make_pavage.py",
-    "tools/rotations_orientees.py"
+    "tools/rotations_orientees.py",
+    "tools/spectre_d_abord.py",
+    "tools/spectres_de_son_unified.py",
+    "tools/triskele_cubes.py"
    ],
    "etat": "ponctuel",
    "sait_echouer": false
@@ -2786,6 +2789,7 @@
     "tools/pavage_miroirs.py",
     "tools/protocole_general.py",
     "tools/transcription.py",
+    "tools/triskele_cubes.py",
     "tools/verify_cle_damier.py",
     "tools/verify_cle_pied.py",
     "tools/verify_invariants.py",
@@ -3522,8 +3526,32 @@
    "sait_echouer": false
   },
   {
+   "fichier": "tools/spectre_d_abord.py",
+   "role": "partir des spectres qui répondent au critère « unified », puis regarder ce que le corpus contient (prompt 326, qui remplace le 325).",
+   "lit": [
+    "tools/formes_quatre_axes_milieu_lecture.mjs"
+   ],
+   "ecrit": [],
+   "appele_par": [],
+   "utilise_par": [
+    "tools/spectres_de_son_unified.py"
+   ],
+   "etat": "ponctuel",
+   "sait_echouer": false
+  },
+  {
    "fichier": "tools/spectre_et_cube.py",
    "role": "La fermeture sur le cube a-t-elle une signature spectrale ?",
+   "lit": [],
+   "ecrit": [],
+   "appele_par": [],
+   "utilise_par": [],
+   "etat": "ponctuel",
+   "sait_echouer": false
+  },
+  {
+   "fichier": "tools/spectres_de_son_unified.py",
+   "role": "parmi des spectres de sons (réels ou synthétiques), lesquels répondent au critère « unified », et que valent-ils face au corpus (prompt 327).",
    "lit": [],
    "ecrit": [],
    "appele_par": [],
@@ -3633,6 +3661,18 @@
    ],
    "utilise_par": [],
    "etat": "actif",
+   "sait_echouer": false
+  },
+  {
+   "fichier": "tools/triskele_cubes.py",
+   "role": "test de l'intuition « triskèle de compléments aux angles » des cubes (prompt 322).",
+   "lit": [],
+   "ecrit": [],
+   "appele_par": [],
+   "utilise_par": [
+    "tools/spectre_d_abord.py"
+   ],
+   "etat": "ponctuel",
    "sait_echouer": false
   },
   {

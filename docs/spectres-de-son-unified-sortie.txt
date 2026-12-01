@@ -1,0 +1,200 @@
+Spectres de son et critère « unified » (prompt 327)
+
+Passage : f_K = 128·√K Hz (acoustique) ou 64·K Hz (plaque), 1 ≤ K ≤ 242, tolérance ±25 cents, seuil 95 % ; énergie hors grille et hors tolérance comptée à part.
+Contrôle nul : le même spectre transposé par 2^((2j+1)/48), j = 0..22 (23 transpositions ; K → 2K, transposition de √2, envoie les classes sur elles-mêmes et est donc écarté).
+Écart entre coques voisines (acoustique) : 865/K cents ; il passe sous 2τ = 50 cents à K ≥ 18 et sous τ à K ≥ 35.
+
+référence : corpus 512 grilles ; spectres de teinte fixe distincts 1 ; spectres de contraste distincts 96 ; 288 : fixes 5, contrastes 285 ; 3 200 : fixes 15, contrastes 3200
+
+== Étape 1-2 — sources et isolement ==
+(a) les dix sonifications additives de la note (data/chladni-v2.16/audio56/, 48 kHz, 3 s ; FFT d'une seconde, Hann) :
+   sonification acoustique classe 36 [acoustique] : taux 100.00 % (fixe   0.0, contraste 100.0, autres coques   0.0, hors tolérance   0.0 ; hors grille   0.0 % de l'énergie totale) ; contrôle nul moyen  37.1 % max  73.8 % (loi de la source) ; K utilisés (≥ 1 %) [4, 20, 36, 52, 68, 100, 164]
+   sonification acoustique classe 36 [plaque] : taux  40.75 % (fixe   0.0, contraste  40.7, autres coques  10.4, hors tolérance  48.9 ; hors grille   0.0 % de l'énergie totale) ; contrôle nul moyen  24.5 % max  67.6 % (autre loi)
+   sonification acoustique classe 72 [acoustique] : taux 100.00 % (fixe   0.0, contraste 100.0, autres coques   0.0, hors tolérance   0.0 ; hors grille   0.0 % de l'énergie totale) ; contrôle nul moyen  37.1 % max  73.8 % (loi de la source) ; K utilisés (≥ 1 %) [4, 20, 36, 52, 68, 100, 164]
+   sonification acoustique classe 72 [plaque] : taux  40.75 % (fixe   0.0, contraste  40.7, autres coques  10.4, hors tolérance  48.9 ; hors grille   0.0 % de l'énergie totale) ; contrôle nul moyen  24.5 % max  67.6 % (autre loi)
+   sonification acoustique classe 68 [acoustique] : taux 100.00 % (fixe   0.0, contraste 100.0, autres coques   0.0, hors tolérance   0.0 ; hors grille   0.0 % de l'énergie totale) ; contrôle nul moyen  28.2 % max  96.6 % (loi de la source) ; K utilisés (≥ 1 %) [20, 36, 68, 116, 164]
+   sonification acoustique classe 68 [plaque] : taux  33.34 % (fixe   0.0, contraste  33.3, autres coques   2.2, hors tolérance  64.4 ; hors grille   0.0 % de l'énergie totale) ; contrôle nul moyen  23.3 % max  66.7 % (autre loi)
+   sonification acoustique classe 9 [acoustique] : taux 100.00 % (fixe   0.0, contraste 100.0, autres coques   0.0, hors tolérance   0.0 ; hors grille   0.0 % de l'énergie totale) ; contrôle nul moyen  29.1 % max  58.9 % (loi de la source) ; K utilisés (≥ 1 %) [2, 10, 18, 26, 50, 58, 74, 82, 90, 98, 122, 130, 146, 202]
+   sonification acoustique classe 9 [plaque] : taux  10.75 % (fixe   1.2, contraste   9.6, autres coques  21.1, hors tolérance  68.1 ; hors grille   0.0 % de l'énergie totale) ; contrôle nul moyen  16.8 % max  59.3 % (autre loi)
+   sonification acoustique classe 24 [acoustique] : taux 100.00 % (fixe   0.0, contraste 100.0, autres coques   0.0, hors tolérance   0.0 ; hors grille   0.0 % de l'énergie totale) ; contrôle nul moyen  42.6 % max  73.9 % (loi de la source) ; K utilisés (≥ 1 %) [26, 50, 58, 74, 82, 90, 106, 122, 130, 170, 202]
+   sonification acoustique classe 24 [plaque] : taux   8.94 % (fixe   0.2, contraste   8.7, autres coques  51.0, hors tolérance  40.0 ; hors grille   0.0 % de l'énergie totale) ; contrôle nul moyen  28.2 % max  57.1 % (autre loi)
+   sonification plaque classe 36 [acoustique] : taux 100.00 % (fixe   0.0, contraste 100.0, autres coques   0.0, hors tolérance   0.0 ; hors grille  87.6 % de l'énergie totale) ; contrôle nul moyen  34.3 % max 100.0 % (autre loi)
+   sonification plaque classe 36 [plaque] : taux 100.00 % (fixe   0.0, contraste 100.0, autres coques   0.0, hors tolérance   0.0 ; hors grille   0.0 % de l'énergie totale) ; contrôle nul moyen  38.2 % max  76.2 % (loi de la source) ; K utilisés (≥ 1 %) [4, 20, 36, 52, 68, 100, 164]
+   sonification plaque classe 72 [acoustique] : taux 100.00 % (fixe   0.0, contraste 100.0, autres coques   0.0, hors tolérance   0.0 ; hors grille  87.6 % de l'énergie totale) ; contrôle nul moyen  34.3 % max 100.0 % (autre loi)
+   sonification plaque classe 72 [plaque] : taux 100.00 % (fixe   0.0, contraste 100.0, autres coques   0.0, hors tolérance   0.0 ; hors grille   0.0 % de l'énergie totale) ; contrôle nul moyen  38.2 % max  76.2 % (loi de la source) ; K utilisés (≥ 1 %) [4, 20, 36, 52, 68, 100, 164]
+   sonification plaque classe 68 [acoustique] : taux 100.00 % (fixe   0.0, contraste 100.0, autres coques   0.0, hors tolérance  -0.0 ; hors grille  97.8 % de l'énergie totale) ; contrôle nul moyen  40.9 % max 100.0 % (autre loi)
+   sonification plaque classe 68 [plaque] : taux 100.00 % (fixe   0.0, contraste 100.0, autres coques   0.0, hors tolérance   0.0 ; hors grille   0.0 % de l'énergie totale) ; contrôle nul moyen  40.1 % max  97.8 % (loi de la source) ; K utilisés (≥ 1 %) [20, 36, 68, 116, 164]
+   sonification plaque classe 9 [acoustique] : taux   0.00 % (fixe   0.0, contraste   0.0, autres coques 100.0, hors tolérance   0.0 ; hors grille  36.6 % de l'énergie totale) ; contrôle nul moyen  20.8 % max  56.9 % (autre loi)
+   sonification plaque classe 9 [plaque] : taux 100.00 % (fixe   0.0, contraste 100.0, autres coques   0.0, hors tolérance   0.0 ; hors grille   0.0 % de l'énergie totale) ; contrôle nul moyen  26.9 % max  61.8 % (loi de la source) ; K utilisés (≥ 1 %) [2, 10, 18, 26, 50, 58, 74, 82, 90, 98, 122, 130, 146, 202]
+   sonification plaque classe 24 [acoustique] : taux   0.00 % (fixe   0.0, contraste   0.0, autres coques 100.0, hors tolérance   0.0 ; hors grille  79.2 % de l'énergie totale) ; contrôle nul moyen  26.2 % max 100.0 % (autre loi)
+   sonification plaque classe 24 [plaque] : taux 100.00 % (fixe   0.0, contraste 100.0, autres coques   0.0, hors tolérance   0.0 ; hors grille   0.0 % de l'énergie totale) ; contrôle nul moyen  40.9 % max  75.6 % (loi de la source) ; K utilisés (≥ 1 %) [26, 50, 58, 74, 82, 90, 106, 122, 130, 170, 202]
+(b) accords synthétiques sur le fondamental f0 = 256 Hz (K = 4, ancre de la loi), harmoniques entières, amplitude 1/n, n·f ≤ 16 kHz :
+   unisson (f0 = 256 Hz) [acoustique] : taux 100.00 % (fixe  22.5, contraste  77.5, autres coques  -0.0, hors tolérance   0.0 ; hors grille   6.3 % de l'énergie totale) ; contrôle nul moyen  22.8 % max  80.2 %
+   unisson (f0 = 256 Hz) [plaque] : taux 100.00 % (fixe  24.5, contraste  75.5, autres coques   0.0, hors tolérance   0.0 ; hors grille   0.0 % de l'énergie totale) ; contrôle nul moyen   7.0 % max  29.1 %
+   dyade 9/8 (f0 = 256 Hz) [acoustique] : taux  58.94 % (fixe  11.3, contraste  47.7, autres coques  41.1, hors tolérance   0.0 ; hors grille   6.3 % de l'énergie totale) ; contrôle nul moyen  24.1 % max  73.2 %
+   dyade 9/8 (f0 = 256 Hz) [plaque] : taux  53.23 % (fixe  12.5, contraste  40.8, autres coques  10.5, hors tolérance  36.3 ; hors grille   0.0 % de l'énergie totale) ; contrôle nul moyen   9.2 % max  49.4 %
+   dyade 8/7 (f0 = 256 Hz) [acoustique] : taux  53.35 % (fixe  11.3, contraste  42.0, autres coques  13.4, hors tolérance  33.3 ; hors grille   7.0 % de l'énergie totale) ; contrôle nul moyen  24.3 % max  80.8 %
+   dyade 8/7 (f0 = 256 Hz) [plaque] : taux  51.33 % (fixe  13.2, contraste  38.2, autres coques   3.7, hors tolérance  45.0 ; hors grille   0.0 % de l'énergie totale) ; contrôle nul moyen   9.4 % max  53.2 %
+   dyade 7/6 (f0 = 256 Hz) [acoustique] : taux  52.60 % (fixe  12.7, contraste  39.9, autres coques  14.1, hors tolérance  33.3 ; hors grille   7.0 % de l'énergie totale) ; contrôle nul moyen  27.6 % max  53.2 %
+   dyade 7/6 (f0 = 256 Hz) [plaque] : taux  51.71 % (fixe  12.5, contraste  39.2, autres coques   7.6, hors tolérance  40.7 ; hors grille   0.0 % de l'énergie totale) ; contrôle nul moyen   9.7 % max  51.6 %
+   dyade 6/5 (f0 = 256 Hz) [acoustique] : taux  57.45 % (fixe  12.7, contraste  44.8, autres coques   9.2, hors tolérance  33.3 ; hors grille   7.0 % de l'énergie totale) ; contrôle nul moyen  26.3 % max  75.8 %
+   dyade 6/5 (f0 = 256 Hz) [plaque] : taux  52.94 % (fixe  14.1, contraste  38.8, autres coques   4.9, hors tolérance  42.2 ; hors grille   0.0 % de l'énergie totale) ; contrôle nul moyen   9.7 % max  53.8 %
+   dyade 5/4 (f0 = 256 Hz) [acoustique] : taux  57.45 % (fixe  15.0, contraste  42.4, autres coques   9.2, hors tolérance  33.3 ; hors grille   7.0 % de l'énergie totale) ; contrôle nul moyen  25.8 % max  75.0 %
+   dyade 5/4 (f0 = 256 Hz) [plaque] : taux  61.15 % (fixe  13.0, contraste  48.2, autres coques  38.8, hors tolérance   0.0 ; hors grille   0.0 % de l'énergie totale) ; contrôle nul moyen   9.4 % max  52.8 %
+   dyade 9/7 (f0 = 256 Hz) [acoustique] : taux  64.45 % (fixe  11.3, contraste  53.1, autres coques   2.3, hors tolérance  33.3 ; hors grille   7.0 % de l'énergie totale) ; contrôle nul moyen  27.2 % max  84.8 %
+   dyade 9/7 (f0 = 256 Hz) [plaque] : taux  52.38 % (fixe  12.5, contraste  39.9, autres coques   3.5, hors tolérance  44.1 ; hors grille   0.0 % de l'énergie totale) ; contrôle nul moyen   9.4 % max  50.2 %
+   dyade 4/3 (f0 = 256 Hz) [acoustique] : taux  66.39 % (fixe  15.2, contraste  51.2, autres coques  33.6, hors tolérance  -0.0 ; hors grille   7.8 % de l'énergie totale) ; contrôle nul moyen  27.2 % max  53.9 %
+   dyade 4/3 (f0 = 256 Hz) [plaque] : taux  55.33 % (fixe  17.6, contraste  37.7, autres coques   4.0, hors tolérance  40.7 ; hors grille   0.0 % de l'énergie totale) ; contrôle nul moyen  10.9 % max  59.7 %
+   dyade 7/5 (f0 = 256 Hz) [acoustique] : taux  85.76 % (fixe  45.0, contraste  40.7, autres coques  14.2, hors tolérance  -0.0 ; hors grille   7.8 % de l'énergie totale) ; contrôle nul moyen  28.2 % max  76.9 %
+   dyade 7/5 (f0 = 256 Hz) [plaque] : taux  53.38 % (fixe  12.7, contraste  40.7, autres coques   6.0, hors tolérance  40.7 ; hors grille   0.0 % de l'énergie totale) ; contrôle nul moyen  11.2 % max  51.3 %
+   dyade 3/2 (f0 = 256 Hz) [acoustique] : taux  61.31 % (fixe  13.5, contraste  47.8, autres coques  38.7, hors tolérance  -0.0 ; hors grille   7.8 % de l'énergie totale) ; contrôle nul moyen  25.3 % max  74.8 %
+   dyade 3/2 (f0 = 256 Hz) [plaque] : taux  66.96 % (fixe  15.2, contraste  51.7, autres coques  33.0, hors tolérance  -0.0 ; hors grille   0.0 % de l'énergie totale) ; contrôle nul moyen  10.8 % max  51.1 %
+   dyade 8/5 (f0 = 256 Hz) [acoustique] : taux  91.48 % (fixe  11.6, contraste  79.9, autres coques   8.5, hors tolérance  -0.0 ; hors grille   9.1 % de l'énergie totale) ; contrôle nul moyen  26.5 % max  83.3 %
+   dyade 8/5 (f0 = 256 Hz) [plaque] : taux  52.56 % (fixe  14.1, contraste  38.4, autres coques   6.8, hors tolérance  40.7 ; hors grille   0.0 % de l'énergie totale) ; contrôle nul moyen  13.0 % max  58.8 %
+   dyade 5/3 (f0 = 256 Hz) [acoustique] : taux  65.93 % (fixe  11.6, contraste  54.3, autres coques  34.1, hors tolérance  -0.0 ; hors grille   9.1 % de l'énergie totale) ; contrôle nul moyen  29.5 % max  74.8 %
+   dyade 5/3 (f0 = 256 Hz) [plaque] : taux  55.33 % (fixe  13.5, contraste  41.8, autres coques   5.9, hors tolérance  38.7 ; hors grille   0.0 % de l'énergie totale) ; contrôle nul moyen  12.6 % max  54.2 %
+   dyade 7/4 (f0 = 256 Hz) [acoustique] : taux  87.70 % (fixe  11.6, contraste  76.1, autres coques  12.3, hors tolérance  -0.0 ; hors grille   9.1 % de l'énergie totale) ; contrôle nul moyen  33.0 % max  74.4 %
+   dyade 7/4 (f0 = 256 Hz) [plaque] : taux  54.07 % (fixe  13.0, contraste  41.1, autres coques  45.9, hors tolérance   0.0 ; hors grille   0.0 % de l'énergie totale) ; contrôle nul moyen  13.2 % max  53.2 %
+   dyade 9/5 (f0 = 256 Hz) [acoustique] : taux  60.02 % (fixe  11.6, contraste  48.4, autres coques  40.0, hors tolérance  -0.0 ; hors grille   9.1 % de l'énergie totale) ; contrôle nul moyen  32.6 % max  84.2 %
+   dyade 9/5 (f0 = 256 Hz) [plaque] : taux  53.25 % (fixe  12.7, contraste  40.6, autres coques   4.6, hors tolérance  42.2 ; hors grille   0.0 % de l'énergie totale) ; contrôle nul moyen  13.2 % max  52.7 %
+   dyade 2/1 (f0 = 256 Hz) [acoustique] : taux 100.00 % (fixe  59.2, contraste  40.8, autres coques   0.0, hors tolérance   0.0 ; hors grille  11.0 % de l'énergie totale) ; contrôle nul moyen  27.3 % max  60.4 %
+   dyade 2/1 (f0 = 256 Hz) [plaque] : taux 100.00 % (fixe  62.2, contraste  37.8, autres coques   0.0, hors tolérance   0.0 ; hors grille   0.0 % de l'énergie totale) ; contrôle nul moyen  11.9 % max  57.8 %
+   triade majeur 4:5:6 (f0 = 256 Hz) [acoustique] : taux  45.62 % (fixe  11.5, contraste  34.1, autres coques  32.0, hors tolérance  22.4 ; hors grille   7.8 % de l'énergie totale) ; contrôle nul moyen  26.5 % max  55.1 %
+   triade majeur 4:5:6 (f0 = 256 Hz) [plaque] : taux  52.07 % (fixe  10.6, contraste  41.5, autres coques  47.9, hors tolérance  -0.0 ; hors grille   0.0 % de l'énergie totale) ; contrôle nul moyen  11.1 % max  38.4 %
+   triade mineur 10:12:15 (f0 = 256 Hz) [acoustique] : taux  45.62 % (fixe   9.9, contraste  35.7, autres coques  32.0, hors tolérance  22.4 ; hors grille   7.8 % de l'énergie totale) ; contrôle nul moyen  26.9 % max  77.1 %
+   triade mineur 10:12:15 (f0 = 256 Hz) [plaque] : taux  46.60 % (fixe  11.4, contraste  35.2, autres coques  25.3, hors tolérance  28.1 ; hors grille   0.0 % de l'énergie totale) ; contrôle nul moyen  11.3 % max  65.1 %
+   triade sus4 6:8:9 (f0 = 256 Hz) [acoustique] : taux  51.54 % (fixe  11.6, contraste  40.0, autres coques  48.5, hors tolérance   0.0 ; hors grille   8.3 % de l'énergie totale) ; contrôle nul moyen  27.5 % max  55.8 %
+   triade sus4 6:8:9 (f0 = 256 Hz) [plaque] : taux  48.19 % (fixe  13.7, contraste  34.5, autres coques  24.7, hors tolérance  27.1 ; hors grille   0.0 % de l'énergie totale) ; contrôle nul moyen  12.1 % max  47.5 %
+   triade sus2 (f0 = 256 Hz) [acoustique] : taux  46.68 % (fixe   9.0, contraste  37.7, autres coques  53.3, hors tolérance  -0.0 ; hors grille   7.3 % de l'énergie totale) ; contrôle nul moyen  25.4 % max  74.4 %
+   triade sus2 (f0 = 256 Hz) [plaque] : taux  46.79 % (fixe  10.3, contraste  36.5, autres coques  29.0, hors tolérance  24.2 ; hors grille   0.0 % de l'énergie totale) ; contrôle nul moyen  11.0 % max  43.7 %
+   triade augmenté (f0 = 256 Hz) [acoustique] : taux  65.49 % (fixe  10.2, contraste  55.3, autres coques  11.9, hors tolérance  22.6 ; hors grille   8.6 % de l'énergie totale) ; contrôle nul moyen  27.3 % max  80.4 %
+   triade augmenté (f0 = 256 Hz) [plaque] : taux  42.48 % (fixe   9.9, contraste  32.6, autres coques  30.4, hors tolérance  27.1 ; hors grille   0.0 % de l'énergie totale) ; contrôle nul moyen  12.6 % max  40.3 %
+   triade quarte-sixte (f0 = 256 Hz) [acoustique] : taux  54.54 % (fixe  10.3, contraste  44.3, autres coques  45.5, hors tolérance   0.0 ; hors grille   9.2 % de l'énergie totale) ; contrôle nul moyen  30.3 % max  57.9 %
+   triade quarte-sixte (f0 = 256 Hz) [plaque] : taux  40.45 % (fixe  12.6, contraste  27.9, autres coques   6.6, hors tolérance  52.9 ; hors grille   0.0 % de l'énergie totale) ; contrôle nul moyen  13.3 % max  66.3 %
+   triade sixte (f0 = 256 Hz) [acoustique] : taux  48.55 % (fixe  10.2, contraste  38.3, autres coques  28.9, hors tolérance  22.6 ; hors grille   8.6 % de l'énergie totale) ; contrôle nul moyen  29.3 % max  64.7 %
+   triade sixte (f0 = 256 Hz) [plaque] : taux  44.32 % (fixe   9.5, contraste  34.8, autres coques  29.9, hors tolérance  25.8 ; hors grille   0.0 % de l'énergie totale) ; contrôle nul moyen  12.3 % max  45.1 %
+   triade harmonique 4:6:7 (f0 = 256 Hz) [acoustique] : taux  65.62 % (fixe   9.2, contraste  56.5, autres coques  34.4, hors tolérance   0.0 ; hors grille   9.2 % de l'énergie totale) ; contrôle nul moyen  31.3 % max  53.9 %
+   triade harmonique 4:6:7 (f0 = 256 Hz) [plaque] : taux  47.35 % (fixe  10.6, contraste  36.7, autres coques  52.6, hors tolérance  -0.0 ; hors grille   0.0 % de l'énergie totale) ; contrôle nul moyen  13.7 % max  37.7 %
+   tétrade septième de dominante harmonique 4:5:6:7 (f0 = 256 Hz) [acoustique] : taux  52.63 % (fixe   8.7, contraste  43.9, autres coques  30.4, hors tolérance  17.0 ; hors grille   8.8 % de l'énergie totale) ; contrôle nul moyen  30.7 % max  62.8 %
+   tétrade septième de dominante harmonique 4:5:6:7 (f0 = 256 Hz) [plaque] : taux  41.09 % (fixe   8.3, contraste  32.8, autres coques  58.9, hors tolérance  -0.0 ; hors grille   0.0 % de l'énergie totale) ; contrôle nul moyen  13.2 % max  31.5 %
+   tétrade septième majeure (f0 = 256 Hz) [acoustique] : taux  38.84 % (fixe  13.0, contraste  25.9, autres coques  44.2, hors tolérance  17.0 ; hors grille   8.8 % de l'énergie totale) ; contrôle nul moyen  29.7 % max  60.3 %
+   tétrade septième majeure (f0 = 256 Hz) [plaque] : taux  39.91 % (fixe   8.1, contraste  31.8, autres coques  42.9, hors tolérance  17.2 ; hors grille   0.0 % de l'énergie totale) ; contrôle nul moyen  13.3 % max  51.5 %
+   tétrade septième mineure (f0 = 256 Hz) [acoustique] : taux  38.84 % (fixe   7.5, contraste  31.3, autres coques  44.2, hors tolérance  17.0 ; hors grille   8.8 % de l'énergie totale) ; contrôle nul moyen  30.8 % max  82.5 %
+   tétrade septième mineure (f0 = 256 Hz) [plaque] : taux  36.57 % (fixe   8.7, contraste  27.8, autres coques  21.3, hors tolérance  42.2 ; hors grille   0.0 % de l'énergie totale) ; contrôle nul moyen  13.3 % max  72.5 %
+   tétrade neuvième ajoutée (f0 = 256 Hz) [acoustique] : taux  52.13 % (fixe   8.8, contraste  43.3, autres coques  30.7, hors tolérance  17.2 ; hors grille   9.7 % de l'énergie totale) ; contrôle nul moyen  28.1 % max  60.3 %
+   tétrade neuvième ajoutée (f0 = 256 Hz) [plaque] : taux  44.66 % (fixe   8.3, contraste  36.4, autres coques  55.3, hors tolérance   0.0 ; hors grille   0.0 % de l'énergie totale) ; contrôle nul moyen  13.3 % max  50.3 %
+   tétrade majeur avec octave (f0 = 256 Hz) [acoustique] : taux  58.32 % (fixe  32.2, contraste  26.2, autres coques  24.5, hors tolérance  17.2 ; hors grille   9.7 % de l'énergie totale) ; contrôle nul moyen  27.8 % max  49.4 %
+   tétrade majeur avec octave (f0 = 256 Hz) [plaque] : taux  64.04 % (fixe  32.9, contraste  31.1, autres coques  36.0, hors tolérance  -0.0 ; hors grille   0.0 % de l'énergie totale) ; contrôle nul moyen  12.5 % max  35.5 %
+   tétrade quarte-quinte-octave (f0 = 256 Hz) [acoustique] : taux  62.91 % (fixe  32.3, contraste  30.6, autres coques  37.1, hors tolérance  -0.0 ; hors grille  10.2 % de l'énergie totale) ; contrôle nul moyen  28.6 % max  61.1 %
+   tétrade quarte-quinte-octave (f0 = 256 Hz) [plaque] : taux  61.13 % (fixe  35.3, contraste  25.9, autres coques  18.5, hors tolérance  20.3 ; hors grille   0.0 % de l'énergie totale) ; contrôle nul moyen  13.3 % max  57.3 %
+   f0 = 256 Hz : 29 accords ; taux ≥ 95 % : acoustique 2, plaque 2 ; en dessous : acoustique 27, plaque 27
+   f0 = 220 Hz : 29 accords ; taux ≥ 95 % : acoustique 0, plaque 0 ; en dessous : acoustique 29, plaque 29
+(c) les sept fichiers MP3 du site (assets/musiques-chladni/, 60 s, mono, 32 kHz ; FFT du fichier entier, Hann) ; troisième loi « site220 » : f_K = 110·√K Hz (fref = 220 du moteur du site, K = 4 à 220 Hz) :
+   site j1-do-diese.mp3 [acoustique] : taux  11.02 % (fixe   1.5, contraste   9.5, autres coques  15.0, hors tolérance  74.0 ; hors grille  63.1 % de l'énergie totale) ; contrôle nul moyen  16.2 % max  44.3 %
+   site j1-do-diese.mp3 [plaque] : taux   0.28 % (fixe   0.0, contraste   0.2, autres coques   2.3, hors tolérance  97.4 ; hors grille  28.5 % de l'énergie totale) ; contrôle nul moyen   4.9 % max  32.5 %
+   site j1-do-diese.mp3 [site220] : taux  15.28 % (fixe   7.9, contraste   7.4, autres coques  39.4, hors tolérance  45.3 ; hors grille  53.8 % de l'énergie totale) ; contrôle nul moyen  15.2 % max  23.6 %
+   site j2-la.mp3 [acoustique] : taux   5.04 % (fixe   0.5, contraste   4.5, autres coques  17.5, hors tolérance  77.4 ; hors grille  69.5 % de l'énergie totale) ; contrôle nul moyen  11.4 % max  33.7 %
+   site j2-la.mp3 [plaque] : taux   0.24 % (fixe   0.0, contraste   0.2, autres coques   2.2, hors tolérance  97.5 ; hors grille  27.2 % de l'énergie totale) ; contrôle nul moyen   3.0 % max  22.5 %
+   site j2-la.mp3 [site220] : taux  14.81 % (fixe   4.7, contraste  10.1, autres coques  31.4, hors tolérance  53.8 ; hors grille  61.9 % de l'énergie totale) ; contrôle nul moyen  11.2 % max  22.5 %
+   site j3-re.mp3 [acoustique] : taux   4.99 % (fixe   0.8, contraste   4.2, autres coques  25.0, hors tolérance  70.0 ; hors grille  69.5 % de l'énergie totale) ; contrôle nul moyen  14.9 % max  35.2 %
+   site j3-re.mp3 [plaque] : taux   0.28 % (fixe   0.1, contraste   0.2, autres coques   2.6, hors tolérance  97.1 ; hors grille  29.6 % de l'énergie totale) ; contrôle nul moyen   3.5 % max  23.1 %
+   site j3-re.mp3 [site220] : taux  17.31 % (fixe   4.9, contraste  12.4, autres coques  32.2, hors tolérance  50.4 ; hors grille  58.3 % de l'énergie totale) ; contrôle nul moyen  13.7 % max  22.1 %
+   site j4-mi.mp3 [acoustique] : taux   6.07 % (fixe   0.6, contraste   5.4, autres coques  17.6, hors tolérance  76.4 ; hors grille  54.7 % de l'énergie totale) ; contrôle nul moyen  13.8 % max  34.6 %
+   site j4-mi.mp3 [plaque] : taux   0.35 % (fixe   0.1, contraste   0.3, autres coques   1.4, hors tolérance  98.2 ; hors grille   0.0 % de l'énergie totale) ; contrôle nul moyen   4.8 % max  27.8 %
+   site j4-mi.mp3 [site220] : taux  10.89 % (fixe   2.8, contraste   8.1, autres coques  30.7, hors tolérance  58.4 ; hors grille  54.9 % de l'énergie totale) ; contrôle nul moyen  13.8 % max  22.8 %
+   site j5-sol.mp3 [acoustique] : taux   3.17 % (fixe   0.6, contraste   2.5, autres coques  17.5, hors tolérance  79.3 ; hors grille  79.0 % de l'énergie totale) ; contrôle nul moyen  10.5 % max  33.2 %
+   site j5-sol.mp3 [plaque] : taux   0.22 % (fixe   0.0, contraste   0.2, autres coques   1.2, hors tolérance  98.6 ; hors grille  53.2 % de l'énergie totale) ; contrôle nul moyen   3.5 % max  21.1 %
+   site j5-sol.mp3 [site220] : taux  18.96 % (fixe   3.0, contraste  15.9, autres coques  14.5, hors tolérance  66.5 ; hors grille  71.8 % de l'énergie totale) ; contrôle nul moyen  11.3 % max  24.2 %
+   site j6-si.mp3 [acoustique] : taux   7.54 % (fixe   0.8, contraste   6.8, autres coques  15.8, hors tolérance  76.6 ; hors grille  66.8 % de l'énergie totale) ; contrôle nul moyen  13.7 % max  40.6 %
+   site j6-si.mp3 [plaque] : taux   0.25 % (fixe   0.0, contraste   0.2, autres coques   1.8, hors tolérance  98.0 ; hors grille  42.4 % de l'énergie totale) ; contrôle nul moyen   3.9 % max  18.9 %
+   site j6-si.mp3 [site220] : taux   9.43 % (fixe   3.3, contraste   6.1, autres coques  30.5, hors tolérance  60.1 ; hors grille  57.2 % de l'énergie totale) ; contrôle nul moyen  15.0 % max  27.8 %
+   site j7-do.mp3 [acoustique] : taux   3.65 % (fixe   2.3, contraste   1.4, autres coques  21.6, hors tolérance  74.7 ; hors grille  68.7 % de l'énergie totale) ; contrôle nul moyen  15.2 % max  39.6 %
+   site j7-do.mp3 [plaque] : taux   0.33 % (fixe   0.0, contraste   0.3, autres coques   2.5, hors tolérance  97.1 ; hors grille  35.0 % de l'énergie totale) ; contrôle nul moyen   3.0 % max  15.2 %
+   site j7-do.mp3 [site220] : taux  27.48 % (fixe   7.6, contraste  19.9, autres coques  19.1, hors tolérance  53.5 ; hors grille  62.9 % de l'énergie totale) ; contrôle nul moyen  14.7 % max  22.1 %
+(d) instruments synthétiques calculés par le code (f0 = 256 Hz, puis 220 Hz) :
+   corde idéale (harmoniques n·f0, amplitude 1/n) f0 = 256 [acoustique] : taux 100.00 % (fixe  22.5, contraste  77.5, autres coques  -0.0, hors tolérance   0.0 ; hors grille   6.3 % de l'énergie totale) ; contrôle nul moyen  22.8 % max  80.2 %
+   corde idéale (harmoniques n·f0, amplitude 1/n) f0 = 256 [plaque] : taux 100.00 % (fixe  24.5, contraste  75.5, autres coques   0.0, hors tolérance   0.0 ; hors grille   0.0 % de l'énergie totale) ; contrôle nul moyen   7.0 % max  29.1 %
+   corde raide, B = 4e-4 (f_n = n·f0·√(1+B·n²), amplitude 1/n) f0 = 256 [acoustique] : taux  97.35 % (fixe  22.0, contraste  75.3, autres coques   2.6, hors tolérance   0.0 ; hors grille   6.3 % de l'énergie totale) ; contrôle nul moyen  18.2 % max  78.6 %
+   corde raide, B = 4e-4 (f_n = n·f0·√(1+B·n²), amplitude 1/n) f0 = 256 [plaque] : taux  95.76 % (fixe  22.6, contraste  73.1, autres coques   4.2, hors tolérance   0.0 ; hors grille   0.0 % de l'énergie totale) ; contrôle nul moyen   7.0 % max  21.4 %
+   cloche idéale à tierce mineure (0,5 ; 1 ; 1,2 ; 1,5 ; 2 ; 2,5 ; 3 ; 4)·f0, amplitude 1/(i+1) f0 = 256 [acoustique] : taux  21.35 % (fixe   3.6, contraste  17.7, autres coques  71.4, hors tolérance   7.3 ; hors grille   0.0 % de l'énergie totale) ; contrôle nul moyen  13.7 % max  91.5 %
+   cloche idéale à tierce mineure (0,5 ; 1 ; 1,2 ; 1,5 ; 2 ; 2,5 ; 3 ; 4)·f0, amplitude 1/(i+1) f0 = 256 [plaque] : taux  88.63 % (fixe   3.6, contraste  85.0, autres coques   4.1, hors tolérance   7.3 ; hors grille   0.0 % de l'énergie totale) ; contrôle nul moyen   1.5 % max  12.7 %
+(e) contrôles négatifs : sinus de 1 000 Hz ; bruit blanc de 3 s (graine 327) :
+   sinus 1 000 Hz [acoustique] : taux   0.00 % (fixe   0.0, contraste   0.0, autres coques 100.0, hors tolérance   0.0 ; hors grille   0.0 % de l'énergie totale) ; contrôle nul moyen  34.8 % max 100.0 %
+   sinus 1 000 Hz [plaque] : taux   0.00 % (fixe   0.0, contraste   0.0, autres coques   0.0, hors tolérance 100.0 ; hors grille   0.0 % de l'énergie totale) ; contrôle nul moyen  26.1 % max 100.0 %
+   bruit blanc [acoustique] : taux  33.94 % (fixe  10.8, contraste  23.1, autres coques  54.2, hors tolérance  11.9 ; hors grille  92.1 % de l'énergie totale) ; contrôle nul moyen  34.2 % max  36.6 %
+   bruit blanc [plaque] : taux  35.89 % (fixe  11.5, contraste  24.3, autres coques  57.5, hors tolérance   6.7 ; hors grille  34.6 % de l'énergie totale) ; contrôle nul moyen  35.8 % max  36.8 %
+
+== Spectres qui passent le seuil (18) : comparaison au corpus (étape 3) ==
+passent 95 % : 18 ; dont au-dessus du maximum du contrôle nul d'au moins 10 points : 16
+- sonification acoustique classe 36 [acoustique] : taux 100.00 %, contrôle nul max 73.8 % : sélectif
+     partie fixe : K [] ; partie contraste : K [4, 20, 36, 52, 68, 100, 116, 164]
+     distance L2 à la teinte fixe / au contraste le plus proche : corpus : fixe —, contraste 0.0000 ; 288 : fixe —, contraste 0.0000 ; 3 200 : fixe —, contraste 0.4293
+- sonification acoustique classe 72 [acoustique] : taux 100.00 %, contrôle nul max 73.8 % : sélectif
+     partie fixe : K [] ; partie contraste : K [4, 20, 36, 52, 68, 100, 116, 164]
+     distance L2 à la teinte fixe / au contraste le plus proche : corpus : fixe —, contraste 0.0000 ; 288 : fixe —, contraste 0.0000 ; 3 200 : fixe —, contraste 0.4293
+- sonification acoustique classe 68 [acoustique] : taux 100.00 %, contrôle nul max 96.6 % : non sélectif (contrôle nul proche)
+     partie fixe : K [] ; partie contraste : K [20, 36, 68, 116, 164]
+     distance L2 à la teinte fixe / au contraste le plus proche : corpus : fixe —, contraste 0.0000 ; 288 : fixe —, contraste 0.0000 ; 3 200 : fixe —, contraste 0.4587
+- sonification acoustique classe 9 [acoustique] : taux 100.00 %, contrôle nul max 58.9 % : sélectif
+     partie fixe : K [] ; partie contraste : K [2, 10, 18, 26, 34, 50, 58] … [170, 202, 242] (17 coques)
+     distance L2 à la teinte fixe / au contraste le plus proche : corpus : fixe —, contraste 0.0003 ; 288 : fixe —, contraste 0.5479 ; 3 200 : fixe —, contraste 0.4253
+- sonification acoustique classe 24 [acoustique] : taux 100.00 %, contrôle nul max 73.9 % : sélectif
+     partie fixe : K [] ; partie contraste : K [10, 26, 34, 50, 58, 74, 82, 90, 106, 122, 130, 146, 170, 202]
+     distance L2 à la teinte fixe / au contraste le plus proche : corpus : fixe —, contraste 0.0000 ; 288 : fixe —, contraste 0.5165 ; 3 200 : fixe —, contraste 0.3379
+- sonification plaque classe 36 [plaque] : taux 100.00 %, contrôle nul max 76.2 % : sélectif
+     partie fixe : K [] ; partie contraste : K [4, 20, 36, 52, 68, 100, 116, 164]
+     distance L2 à la teinte fixe / au contraste le plus proche : corpus : fixe —, contraste 0.0000 ; 288 : fixe —, contraste 0.0000 ; 3 200 : fixe —, contraste 0.4293
+- sonification plaque classe 72 [plaque] : taux 100.00 %, contrôle nul max 76.2 % : sélectif
+     partie fixe : K [] ; partie contraste : K [4, 20, 36, 52, 68, 100, 116, 164]
+     distance L2 à la teinte fixe / au contraste le plus proche : corpus : fixe —, contraste 0.0000 ; 288 : fixe —, contraste 0.0000 ; 3 200 : fixe —, contraste 0.4293
+- sonification plaque classe 68 [plaque] : taux 100.00 %, contrôle nul max 97.8 % : non sélectif (contrôle nul proche)
+     partie fixe : K [] ; partie contraste : K [20, 36, 68, 116, 164]
+     distance L2 à la teinte fixe / au contraste le plus proche : corpus : fixe —, contraste 0.0000 ; 288 : fixe —, contraste 0.0000 ; 3 200 : fixe —, contraste 0.4587
+- sonification plaque classe 9 [plaque] : taux 100.00 %, contrôle nul max 61.8 % : sélectif
+     partie fixe : K [] ; partie contraste : K [2, 10, 18, 26, 34, 50, 58] … [170, 202, 242] (17 coques)
+     distance L2 à la teinte fixe / au contraste le plus proche : corpus : fixe —, contraste 0.0003 ; 288 : fixe —, contraste 0.5479 ; 3 200 : fixe —, contraste 0.4253
+- sonification plaque classe 24 [plaque] : taux 100.00 %, contrôle nul max 75.6 % : sélectif
+     partie fixe : K [] ; partie contraste : K [10, 26, 34, 50, 58, 74, 82, 90, 106, 122, 130, 146, 170, 202]
+     distance L2 à la teinte fixe / au contraste le plus proche : corpus : fixe —, contraste 0.0000 ; 288 : fixe —, contraste 0.5165 ; 3 200 : fixe —, contraste 0.3379
+- unisson (f0 = 256 Hz) [acoustique] : taux 100.00 %, contrôle nul max 80.2 % : sélectif
+     partie fixe : K [16, 64, 144] ; partie contraste : K [4, 36, 100, 196]
+     distance L2 à la teinte fixe / au contraste le plus proche : corpus : fixe 1.0393, contraste 0.4668 ; 288 : fixe 0.7267, contraste 0.2327 ; 3 200 : fixe 0.7733, contraste 0.2440
+     grille du corpus portant à la fois partie fixe et contraste (distance combinée minimale) : BASE-YANG-MUT (yang/yang_mut) n = 0, non habillable, distance 1.1394
+- unisson (f0 = 256 Hz) [plaque] : taux 100.00 %, contrôle nul max 29.1 % : sélectif
+     partie fixe : K [8, 16, 24, 32, 40, 48, 56, 64, 72, 80, 88, 96] ; partie contraste : K [4, 12, 20, 28, 36, 44, 52, 60, 68, 76, 84, 92]
+     distance L2 à la teinte fixe / au contraste le plus proche : corpus : fixe 0.9497, contraste 0.4355 ; 288 : fixe 0.6400, contraste 0.2279 ; 3 200 : fixe 0.5453, contraste 0.2149
+     grille du corpus portant à la fois partie fixe et contraste (distance combinée minimale) : BASE-YANG-MUT (yang/yang_mut) n = 0, non habillable, distance 1.0448
+- dyade 2/1 (f0 = 256 Hz) [acoustique] : taux 100.00 %, contrôle nul max 60.4 % : sélectif
+     partie fixe : K [16, 64, 144] ; partie contraste : K [4, 36, 100, 196]
+     distance L2 à la teinte fixe / au contraste le plus proche : corpus : fixe 1.0393, contraste 0.4668 ; 288 : fixe 0.7267, contraste 0.2327 ; 3 200 : fixe 0.7733, contraste 0.2440
+     grille du corpus portant à la fois partie fixe et contraste (distance combinée minimale) : BASE-YANG-MUT (yang/yang_mut) n = 0, non habillable, distance 1.1394
+- dyade 2/1 (f0 = 256 Hz) [plaque] : taux 100.00 %, contrôle nul max 57.8 % : sélectif
+     partie fixe : K [8, 16, 24, 32, 40, 48] … [120, 128, 136] (17 coques) ; partie contraste : K [4, 12, 20, 28, 36, 44, 52, 60, 68]
+     distance L2 à la teinte fixe / au contraste le plus proche : corpus : fixe 0.9422, contraste 0.4388 ; 288 : fixe 0.6309, contraste 0.2311 ; 3 200 : fixe 0.5367, contraste 0.2191
+     grille du corpus portant à la fois partie fixe et contraste (distance combinée minimale) : BASE-YANG-MUT (yang/yang_mut) n = 0, non habillable, distance 1.0394
+- corde idéale (harmoniques n·f0, amplitude 1/n) f0 = 256 [acoustique] : taux 100.00 %, contrôle nul max 80.2 % : sélectif
+     partie fixe : K [16, 64, 144] ; partie contraste : K [4, 36, 100, 196]
+     distance L2 à la teinte fixe / au contraste le plus proche : corpus : fixe 1.0393, contraste 0.4668 ; 288 : fixe 0.7267, contraste 0.2327 ; 3 200 : fixe 0.7733, contraste 0.2440
+     grille du corpus portant à la fois partie fixe et contraste (distance combinée minimale) : BASE-YANG-MUT (yang/yang_mut) n = 0, non habillable, distance 1.1394
+- corde idéale (harmoniques n·f0, amplitude 1/n) f0 = 256 [plaque] : taux 100.00 %, contrôle nul max 29.1 % : sélectif
+     partie fixe : K [8, 16, 24, 32, 40, 48, 56, 64, 72, 80, 88, 96] ; partie contraste : K [4, 12, 20, 28, 36, 44, 52, 60, 68, 76, 84, 92]
+     distance L2 à la teinte fixe / au contraste le plus proche : corpus : fixe 0.9497, contraste 0.4355 ; 288 : fixe 0.6400, contraste 0.2279 ; 3 200 : fixe 0.5453, contraste 0.2149
+     grille du corpus portant à la fois partie fixe et contraste (distance combinée minimale) : BASE-YANG-MUT (yang/yang_mut) n = 0, non habillable, distance 1.0448
+- corde raide, B = 4e-4 (f_n = n·f0·√(1+B·n²), amplitude 1/n) f0 = 256 [acoustique] : taux 97.35 %, contrôle nul max 78.6 % : sélectif
+     partie fixe : K [16, 64, 200] ; partie contraste : K [4, 36, 146]
+     distance L2 à la teinte fixe / au contraste le plus proche : corpus : fixe 1.0502, contraste 0.4896 ; 288 : fixe 0.7235, contraste 0.2666 ; 3 200 : fixe 0.7875, contraste 0.2643
+     grille du corpus portant à la fois partie fixe et contraste (distance combinée minimale) : BASE-YANG-MUT (yang/yang_mut) n = 0, non habillable, distance 1.1587
+- corde raide, B = 4e-4 (f_n = n·f0·√(1+B·n²), amplitude 1/n) f0 = 256 [plaque] : taux 95.76 %, contrôle nul max 21.4 % : sélectif
+     partie fixe : K [8, 16, 24, 32, 72, 96] ; partie contraste : K [4, 12, 20, 28, 58, 106]
+     distance L2 à la teinte fixe / au contraste le plus proche : corpus : fixe 0.9864, contraste 0.4535 ; 288 : fixe 0.6886, contraste 0.2463 ; 3 200 : fixe 0.5991, contraste 0.2371
+     grille du corpus portant à la fois partie fixe et contraste (distance combinée minimale) : BASE-YANG-MUT (yang/yang_mut) n = 0, non habillable, distance 1.0857
+
+== Étape 4 — sens inverse : les 96 spectres du corpus, synthétisés (f_K avec amplitude √W_K, phases nulles, 3 s à 48 kHz) ==
+   teinte fixe    [acoustique] : 96 spectres ; énergie sur K ≡ 0, 2, 4 (mod 8) : minimum 100.00 %, moyenne 100.00 %, 100 % pour 96
+   teinte fixe    [plaque    ] : 96 spectres ; énergie sur K ≡ 0, 2, 4 (mod 8) : minimum 100.00 %, moyenne 100.00 %, 100 % pour 96
+   teinte mobile  [acoustique] : 96 spectres ; énergie sur K ≡ 0, 2, 4 (mod 8) : minimum 100.00 %, moyenne 100.00 %, 100 % pour 96
+   teinte mobile  [plaque    ] : 96 spectres ; énergie sur K ≡ 0, 2, 4 (mod 8) : minimum 100.00 %, moyenne 100.00 %, 100 % pour 96
+   contraste      [acoustique] : 96 spectres ; énergie sur K ≡ 0, 2, 4 (mod 8) : minimum 100.00 %, moyenne 100.00 %, 100 % pour 96
+   contraste      [plaque    ] : 96 spectres ; énergie sur K ≡ 0, 2, 4 (mod 8) : minimum 100.00 %, moyenne 100.00 %, 100 % pour 96
+   répartition de l'énergie de la teinte mobile (poids W_K) sur les 96 spectres : K ≡ 0 : 25.00 %, K ≡ 2, 4 : 75.00 %, autres : 0.00 %
+

@@ -3,7 +3,7 @@
  "_doc": "Les résultats établis du projet : l'énoncé tel qu'il est écrit (ou SANS SOURCE), la valeur lisible par une machine, le référent (id de data/referents.json), le script qui le reproduit, et la ligne exacte qu'il imprime dans un journal déposé sur Zenodo. Lis-les plutôt que de les recalculer ; si tu les recalcules, compare ta sortie à la ligne du journal déposé, toutes lignes sauf la dernière (la durée). statut : verifie_journal_depose = la ligne est dans un journal déposé dont une copie, à l'empreinte déposée, est dans ce dépôt (tools/check_resultats_etablis.mjs la relit à chaque CI) ; verifie_journal_local = pas de journal déposé, mais un journal d'exécution est versé dans docs/journaux/ avec l'empreinte du script qui l'a produit ; le contrôle relit les lignes et échoue si le script a changé depuis ; verifie_ci = pas de journal déposé, mais le script du dépôt qui imprime la ligne échoue si le résultat ne tient pas, et la CI le lance à chaque passage ; releve_journal_depose = la ligne est dans un journal déposé, relevée par Anibal, mais le journal n'est pas encore dans ce dépôt ; affirme = aucune ligne imprimée dans un journal déposé. Un résultat conditionnel porte ses branches, chacune avec sa condition et ses preuves.",
  "statuts": {
   "verifie_journal_depose": 13,
-  "verifie_journal_local": 32,
+  "verifie_journal_local": 33,
   "verifie_ci": 48,
   "releve_journal_depose": 0,
   "affirme": 4
@@ -4704,7 +4704,7 @@
    "preuves": [],
    "statut": "affirme",
    "page": "chiffres-et-sources.html",
-   "note": "Affirmé, source : archive Zenodo v2.16 (10.5281/zenodo.24631961), décision de l'auteur du 2026-12-01. Le script qui imprime ce relevé n'est pas intégré à ce dépôt (il dépend de tools/spectre_d_abord.py, des audios de la note et des MP3 de l'œuvre) ; sa sortie y est versionnée (docs/spectres-de-son-unified-sortie.txt) sur la branche claude/triskele-cubes."
+   "note": "Affirmé, source : archive Zenodo v2.16 (10.5281/zenodo.24631961) et docs/spectres-de-son-unified-rapport.md, étape 3 (i), qui écrit l'accord du corpus K = 32 et 128, poids 0,5 chacun. Le script est maintenant intégré (tools/spectres_de_son_unified.py) mais sa sortie n'imprime pas ces deux coques : elle imprime « spectres de teinte fixe distincts 1 » (voir spectres-contrastes-distincts-corpus). Décision de l'auteur du 2026-12-01."
   },
   {
    "id": "spectre-fixe-corpus-K128",
@@ -4729,7 +4729,50 @@
    "preuves": [],
    "statut": "affirme",
    "page": "chiffres-et-sources.html",
-   "note": "Affirmé, source : archive Zenodo v2.16 (10.5281/zenodo.24631961), décision de l'auteur du 2026-12-01. Le script qui imprime ce relevé n'est pas intégré à ce dépôt (il dépend de tools/spectre_d_abord.py, des audios de la note et des MP3 de l'œuvre) ; sa sortie y est versionnée (docs/spectres-de-son-unified-sortie.txt) sur la branche claude/triskele-cubes."
+   "note": "Affirmé, source : archive Zenodo v2.16 (10.5281/zenodo.24631961) et docs/spectres-de-son-unified-rapport.md, étape 3 (i), qui écrit l'accord du corpus K = 32 et 128, poids 0,5 chacun. Le script est maintenant intégré (tools/spectres_de_son_unified.py) mais sa sortie n'imprime pas ces deux coques : elle imprime « spectres de teinte fixe distincts 1 » (voir spectres-contrastes-distincts-corpus). Décision de l'auteur du 2026-12-01."
+  },
+  {
+   "id": "spectres-contrastes-distincts-corpus",
+   "intitule": "Spectres du corpus : 96, 285 et 3 200 contrastes distincts",
+   "enonce": {
+    "texte": "spectres de contraste distincts : 96 pour le corpus de 512 grilles, 285 pour les 288 formes, 3 200 pour les 3 200 formes ; teintes fixes distinctes : 1, 5 et 15",
+    "langue": "fr",
+    "source": "ligne « référence » de la sortie de tools/spectres_de_son_unified.py"
+   },
+   "valeur": {
+    "corpus_contrastes": 96,
+    "corpus_fixes": 1,
+    "formes_288_contrastes": 285,
+    "formes_288_fixes": 5,
+    "formes_3200_contrastes": 3200,
+    "formes_3200_fixes": 15
+   },
+   "script": {
+    "chemin": "tools/spectres_de_son_unified.py",
+    "adresse": "https://anibal-amiot.com/tools/spectres_de_son_unified.py",
+    "depose": null
+   },
+   "preuves": [
+    {
+     "journal_local": {
+      "fichier": "docs/journaux/2026-12-01/spectres_de_son_unified.log",
+      "sha256": "162609dd4f028649d0ee783481409c8f023cf65b5067312afb7fc81a1dcf1e06",
+      "script": "tools/spectres_de_son_unified.py",
+      "script_sha256": "91bd99b3514b2082bb5412f223a8f451c23de27703de2df725f0946ad5610d10",
+      "machine": "conteneur de session Claude Code : Intel Xeon @ 2,10 GHz, 4 processeurs (2 min 01)",
+      "le": "2026-12-01"
+     },
+     "lignes": [
+      "référence : corpus 512 grilles ; spectres de teinte fixe distincts 1 ; spectres de contraste distincts 96 ; 288 : fixes 5, contrastes 285 ; 3 200 : fixes 15, contrastes 3200"
+     ]
+    }
+   ],
+   "statut": "verifie_journal_local",
+   "conditionnel": false,
+   "referents": [],
+   "donnees": [],
+   "page": "chiffres-et-sources.html",
+   "note": "Sortie de tools/spectres_de_son_unified.py (archive de la note Chladni v2.16, dépendances intégrées : tools/spectre_d_abord.py, tools/triskele_cubes.py, data/chladni-v2.16/audio56, assets/musiques-chladni). La sortie rejouée ce jour est identique octet pour octet à docs/spectres-de-son-unified-sortie.txt. Ce sont des comptes de spectres distincts, pas les coques K = 32 et K = 128."
   }
  ]
 }

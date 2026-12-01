@@ -1,6 +1,6 @@
 {
  "format_version": "1.0",
- "generated_at_utc": "2026-12-01T16:02:51Z",
+ "generated_at_utc": "2026-12-01T16:07:00Z",
  "generator_tool": "tools/index_codes.mjs",
  "_doc": "L'index des scripts du dépôt (tools/, scripts/, docs/sources/). Chaque champ est relu dans le dépôt par tools/index_codes.mjs, sauf les durées (toujours avec leur machine), l'arborescence requise et les dépôts hors instantané, déclarés dans ce script. zenodo : les fichiers du même nom dans l'instantané data/zenodo/depots.json, meme_octet nommément. Les résultats que ces scripts reproduisent, avec la ligne qu'ils impriment : data/resultats-etablis.json. Lis plutôt que de recalculer ; si tu recalcules, compare ta sortie à la ligne du journal déposé, toutes lignes sauf la dernière (la durée).",
  "site": "https://anibal-amiot.com/",
@@ -9,7 +9,7 @@
   "recupere_le_utc": "2026-12-01T16:00:00+00:00"
  },
  "comptes": {
-  "scripts": 404,
+  "scripts": 407,
   "sans_licence_declaree": 77,
   "deposes_meme_octet": 16,
   "deposes_octet_different": 5,
@@ -6007,6 +6007,21 @@
    "zenodo": []
   },
   {
+   "chemin": "tools/spectre_d_abord.py",
+   "adresse": "https://anibal-amiot.com/tools/spectre_d_abord.py",
+   "octets": 28073,
+   "sha256": "6630f20b041f1511b6996f6b3a31be98312366d31426dd7a0d2956a1754810dd",
+   "md5": "636db70a6bbec402614a786210a006e1",
+   "licence_declaree": true,
+   "licence": "AGPL v3 / licence commerciale sur demande : anibaledel@gmail.com",
+   "role": "partir des spectres qui répondent au critère « unified », puis regarder ce que le corpus contient (prompt 326, qui remplace le 325).",
+   "lit": [],
+   "ecrit": [],
+   "durees": [],
+   "arborescence_requise": null,
+   "zenodo": []
+  },
+  {
    "chemin": "tools/spectre_et_cube.py",
    "adresse": "https://anibal-amiot.com/tools/spectre_et_cube.py",
    "octets": 24178,
@@ -6019,6 +6034,21 @@
     "calques-360",
     "constructions-1024"
    ],
+   "ecrit": [],
+   "durees": [],
+   "arborescence_requise": null,
+   "zenodo": []
+  },
+  {
+   "chemin": "tools/spectres_de_son_unified.py",
+   "adresse": "https://anibal-amiot.com/tools/spectres_de_son_unified.py",
+   "octets": 23720,
+   "sha256": "91bd99b3514b2082bb5412f223a8f451c23de27703de2df725f0946ad5610d10",
+   "md5": "be1a8e97b029d88568ddc74357e7ea1f",
+   "licence_declaree": true,
+   "licence": "AGPL v3 / licence commerciale sur demande : anibaledel@gmail.com",
+   "role": "parmi des spectres de sons (réels ou synthétiques), lesquels répondent au critère « unified », et que valent-ils face au corpus (prompt 327).",
+   "lit": [],
    "ecrit": [],
    "durees": [],
    "arborescence_requise": null,
@@ -6151,6 +6181,23 @@
    "licence_declaree": true,
    "licence": "AGPL v3 / licence commerciale sur demande : anibaledel@gmail.com",
    "role": "la transcription entre les 64 assemblages d'ordre 12 et les 64 hexagrammes, par LECTURE des formes et non par leur position.",
+   "lit": [
+    "carres-ordre-6"
+   ],
+   "ecrit": [],
+   "durees": [],
+   "arborescence_requise": null,
+   "zenodo": []
+  },
+  {
+   "chemin": "tools/triskele_cubes.py",
+   "adresse": "https://anibal-amiot.com/tools/triskele_cubes.py",
+   "octets": 26370,
+   "sha256": "e129041e1103890dacd43e7f2eb456c1501bc581f39850c0171b8ded6447861c",
+   "md5": "613e5a9ba99ebca61be02e2ad8337e4c",
+   "licence_declaree": true,
+   "licence": "AGPL v3 / licence commerciale sur demande : anibaledel@gmail.com",
+   "role": "test de l'intuition « triskèle de compléments aux angles » des cubes (prompt 322).",
    "lit": [
     "carres-ordre-6"
    ],
