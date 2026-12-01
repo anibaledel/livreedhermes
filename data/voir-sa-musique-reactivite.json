@@ -1,0 +1,105 @@
+{
+ "_doc": "Mesures du moteur de « Voir sa musique » rejoué sans navigateur (tools/voir_sa_musique_simulation.mjs ; décodage ffmpeg, analyseur à fenêtre de Blackman comme WebAudio) : nombre de changements de motif en 30 s, mode image, à 0, −30, −50 et −60 dB d'atténuation. « directe » : le fichier tel quel (gain 1, seuil absolu 1e-4) ; « micro » : gain automatique et seuil de silence relatif au bruit de fond. tools/check_reactivite_voir_sa_musique.mjs exige au moins la moitié (arrondie à l'entier inférieur) de chaque valeur ; « bruit_micro » : changements sur un bruit blanc (silence réel : au plus 2) ; « apres_bruit » : 3 s de bruit à −90 dBFS puis j1 à −60 dB. Réécrit par --ecrit ; à relire avant de commiter.",
+ "niveaux_db": [
+  0,
+  -30,
+  -50,
+  -60
+ ],
+ "directe": {
+  "j1": {
+   "0": 72,
+   "-30": 72,
+   "-50": 26,
+   "-60": 0
+  },
+  "j2": {
+   "0": 51,
+   "-30": 51,
+   "-50": 20,
+   "-60": 0
+  },
+  "j3": {
+   "0": 57,
+   "-30": 56,
+   "-50": 36,
+   "-60": 0
+  },
+  "j4": {
+   "0": 62,
+   "-30": 62,
+   "-50": 26,
+   "-60": 0
+  },
+  "j5": {
+   "0": 50,
+   "-30": 50,
+   "-50": 3,
+   "-60": 0
+  },
+  "j6": {
+   "0": 79,
+   "-30": 79,
+   "-50": 31,
+   "-60": 0
+  },
+  "j7": {
+   "0": 59,
+   "-30": 59,
+   "-50": 17,
+   "-60": 0
+  }
+ },
+ "micro": {
+  "j1": {
+   "0": 72,
+   "-30": 72,
+   "-50": 69,
+   "-60": 65
+  },
+  "j2": {
+   "0": 51,
+   "-30": 51,
+   "-50": 49,
+   "-60": 47
+  },
+  "j3": {
+   "0": 57,
+   "-30": 56,
+   "-50": 54,
+   "-60": 51
+  },
+  "j4": {
+   "0": 62,
+   "-30": 62,
+   "-50": 58,
+   "-60": 54
+  },
+  "j5": {
+   "0": 50,
+   "-30": 49,
+   "-50": 46,
+   "-60": 44
+  },
+  "j6": {
+   "0": 79,
+   "-30": 79,
+   "-50": 74,
+   "-60": 72
+  },
+  "j7": {
+   "0": 59,
+   "-30": 59,
+   "-50": 50,
+   "-60": 51
+  }
+ },
+ "bruit_micro": {
+  "-90": 0,
+  "-80": 0,
+  "-70": 0,
+  "-60": 0
+ },
+ "apres_bruit": 63,
+ "bruit_max_tolere": 2
+}

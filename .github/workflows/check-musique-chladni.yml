@@ -44,6 +44,10 @@ jobs:
       # la photosensibilité des trois modes (prompt 226) : changements par seconde et flashs WCAG sur un signal nerveux simulé ; le Défilé et le plafond de « Mouvement réduit » font échouer, le Spectre sans réduction est rapporté (DÉPASSE)
       - run: node tools/check_pavane_photosensible.mjs
       - run: node tools/check_pavane_photosensible.mjs --essai
+      # la réactivité sur les sept morceaux à 0, −30, −50 et −60 dB (prompt 328), sans navigateur : au moins la moitié des changements de motif mesurés, le silence réel reste du silence ; ffmpeg décode les MP3
+      - run: command -v ffmpeg || (sudo apt-get update && sudo apt-get install -y ffmpeg)
+      - run: node tools/check_reactivite_voir_sa_musique.mjs
+      - run: node tools/check_reactivite_voir_sa_musique.mjs --essai
   page:
     runs-on: ubuntu-latest
     steps:

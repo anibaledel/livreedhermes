@@ -381,8 +381,9 @@ try {
       // au clavier : on atteint le bouton par Tab, son focus se voit, et l'ordre de tabulation suit l'écran (bouton, morceau, plein écran, plus d'options)
       let ordre = []; await pg.focus('#vmLecture'); await pg.keyboard.press('Shift+Tab'); await pg.keyboard.press('Tab'); // le focus revient sur le bouton PAR LE CLAVIER (seul cas où :focus-visible s'applique)
       ok(await pg.evaluate(() => { const b = document.getElementById('vmLecture'); return document.activeElement === b && b.matches(':focus-visible') && b.textContent.trim().length > 0 && getComputedStyle(b).outlineStyle !== 'none'; }), `${w} px : le bouton doit avoir un nom et un focus visible au clavier`);
-      ordre = []; for (let k = 0; k < 4; k++) { await pg.keyboard.press('Tab'); ordre.push(await pg.evaluate(() => document.activeElement.id)); }
-      ok(ordre.join() === 'vmSource,vmAvertLien,vmPleinBtn,vmPlus', `${w} px, Simple : ordre de tabulation attendu vmSource, vmAvertLien (l'avertissement, replié après « Écouter »), vmPleinBtn, vmPlus (obtenu ${ordre.join()})`);
+      // la ligne d'état (prompt 328, repliable, toujours visible) ajoute UN arrêt, son titre vmEtatTitre, entre le nom du motif et Plein écran
+      ordre = []; for (let k = 0; k < 5; k++) { await pg.keyboard.press('Tab'); ordre.push(await pg.evaluate(() => document.activeElement.id)); }
+      ok(ordre.join() === 'vmSource,vmAvertLien,vmEtatTitre,vmPleinBtn,vmPlus', `${w} px, Simple : ordre de tabulation attendu vmSource, vmAvertLien (l'avertissement, replié après « Écouter »), vmEtatTitre (la ligne d'état), vmPleinBtn, vmPlus (obtenu ${ordre.join()})`);
       ok(errs.length === 0, `${w} px, Simple : erreurs ${errs.slice(0, 2).join(' | ')}`);
       if (process.env.CAPTURE_SIMPLE) await pg.screenshot({ path: `${process.env.CAPTURE_SIMPLE}-simple-${w}.png` });
       await c.close();

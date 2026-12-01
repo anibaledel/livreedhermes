@@ -1361,6 +1361,20 @@
    "sait_echouer": false
   },
   {
+   "fichier": "tools/check_reactivite_voir_sa_musique.mjs",
+   "role": "test de non-régression de la réactivité de « Voir sa musique » (prompt 328), SANS navigateur : le moteur (assets/musique-chladni-moteur.js) est rejoué sur les sept morceaux du site (tools/voir_sa_musique_simulation.mjs ; ffmpeg décode le…",
+   "lit": [
+    "data/voir-sa-musique-reactivite.json"
+   ],
+   "ecrit": [],
+   "appele_par": [
+    "check-musique-chladni.yml"
+   ],
+   "utilise_par": [],
+   "etat": "actif",
+   "sait_echouer": true
+  },
+  {
    "fichier": "tools/check_recette_32.mjs",
    "role": "chaque animation à la recette 32 enchaîne réellement les 32 hexagrammes, une fois chacun, au plus proche voisin.",
    "lit": [
@@ -2828,6 +2842,16 @@
    "sait_echouer": false
   },
   {
+   "fichier": "tools/mesure_latence_voir_sa_musique.mjs",
+   "role": "le délai entre le DÉBUT d'une note et le premier changement que le MOTEUR de « Voir sa musique » décide (prompt 328, mode VJ).",
+   "lit": [],
+   "ecrit": [],
+   "appele_par": [],
+   "utilise_par": [],
+   "etat": "ponctuel",
+   "sait_echouer": false
+  },
+  {
    "fichier": "tools/miroir_autres_couches.py",
    "role": "garder le miroir sur d'autres jeux de couches (suite de tools/corpus_miroir.py).",
    "lit": [],
@@ -3901,6 +3925,21 @@
    "utilise_par": [],
    "etat": "actif",
    "sait_echouer": true
+  },
+  {
+   "fichier": "tools/voir_sa_musique_simulation.mjs",
+   "role": "le moteur de « Voir sa musique » (assets/musique-chladni-moteur.js) rejoué SANS navigateur sur les sept morceaux du site, pour mesurer sa réactivité (prompt 328).",
+   "lit": [
+    "data/musique-chladni-12.json"
+   ],
+   "ecrit": [],
+   "appele_par": [],
+   "utilise_par": [
+    "tools/check_reactivite_voir_sa_musique.mjs",
+    "tools/mesure_latence_voir_sa_musique.mjs"
+   ],
+   "etat": "actif",
+   "sait_echouer": false
   },
   {
    "fichier": "tools/zenodo_formes_quatre_axes.py",
