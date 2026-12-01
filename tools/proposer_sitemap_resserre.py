@@ -30,10 +30,10 @@ PAGES = [
     ('galerie-bicolore.html', "la galerie bicolore"), ('creation-bicolore-v2.html', "motifs bicolores v2"),
 ]
 
-# les gabarits engendrés : (nom, motif de chemin, action proposée, raison)
+# les gabarits engendrés : (nom, motif de chemin, action proposée, raison). Décision d'Anibal (1er décembre) : seul includes/ passe en noindex ; les motifs restent indexables.
 GABARITS = [
-    ('motifs (français)', r'^motifs/', 'noindex', "257 pages au même gabarit : environ 84 % du texte est commun (tools/inventaire_urls.py) ; la page d'ensemble motifs/ reste dans le sitemap"),
-    ('motifs (fr/motifs/…)', r'^fr/motifs/', 'noindex', "copie du même gabarit : environ 85 % du texte commun"),
+    ('motifs (français)', r'^motifs/', 'garder', "257 pages au même gabarit (environ 84 % du texte commun, tools/inventaire_urls.py) : décision d'Anibal du 1er décembre, elles restent indexables"),
+    ('motifs (fr/motifs/…)', r'^fr/motifs/', 'garder', "même décision : elles restent indexables"),
     ('formes à quatre axes (forms/)', r'^forms/', 'retrait du sitemap', "129 fiches au gabarit commun (environ 73 % du texte) ; elles gardent leur valeur de référence et restent indexables par lien"),
     ('formes à quatre axes (fr/formes/)', r'^fr/formes/', 'retrait du sitemap', "même gabarit, environ 75 % du texte commun"),
     ('hexagrammes (français)', r'^hexagrammes/', 'garder', "65 pages au texte propre (jugement, trigrammes, carré magique) : l'une des questions les plus tapées ; à garder dans le sitemap"),
