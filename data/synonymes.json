@@ -1,5 +1,5 @@
 {
- "_doc": "Synonymes et équivalents vrais (333 §7, validés par l'auteur le 2026-12-01), par concept et par langue. scripts/synonymes.js en tire, pour chaque image, UNE variante par concept, choisie de façon déterministe par hachage (SHA-1) de la clé de l'image (nom de fichier, numéro) : deux images voisines n'ont pas le même alt, le résultat est stable d'une construction à l'autre, et l'ensemble des variantes est couvert sur le site. Une seule variante dans une langue = pas de variation dans cette langue (les variantes th, es, de, it, ja sont à ajouter par un lecteur de la langue). « Yi King (art divinatoire) » n'est réservé qu'aux images liées au Yi King.",
+ "_doc": "Synonymes et équivalents vrais (333 §7, validés par l'auteur le 2026-12-01), par concept et par langue. scripts/synonymes.js en tire, pour chaque image, UNE variante par concept, choisie de façon déterministe par hachage (SHA-1) de la clé de l'image (nom de fichier, numéro) : deux images voisines n'ont pas le même alt, le résultat est stable d'une construction à l'autre, et l'ensemble des variantes est couvert sur le site. Une seule variante dans une langue = pas de variation dans cette langue (les variantes th, es, de, it, ja sont à ajouter par un lecteur de la langue). « Yi King (art divinatoire) » n'est réservé qu'aux images liées au Yi King. Stéganographie et cryptologie (décision de l'auteur, 2026-12-01) : vraies pour toutes les grilles et formes ; elles tournent dans le dernier terme de l'alt avec « Yi King » (yi_secret), figurent dans les mots-clés JSON-LD et dans une phrase visible qui cite, d'après data/travaux.json, la note et le code du masque à usage unique géométrique.",
  "concepts": {
   "motif": {
    "fr": [
@@ -213,17 +213,82 @@
    "ja": [
     "六段階の二進符号化"
    ]
+  },
+  "yi_secret": {
+   "fr": [
+    "Yi King",
+    "stéganographie",
+    "cryptologie"
+   ],
+   "en": [
+    "Yi King",
+    "steganography",
+    "cryptology"
+   ],
+   "es": [
+    "Yi King",
+    "esteganografía",
+    "criptología"
+   ],
+   "th": [
+    "อี้จิง"
+   ],
+   "de": [
+    "Yi King",
+    "Steganographie",
+    "Kryptologie"
+   ],
+   "it": [
+    "Yi King",
+    "steganografia",
+    "crittologia"
+   ],
+   "ja": [
+    "易経",
+    "ステガノグラフィー",
+    "暗号学"
+   ]
+  },
+  "secret_liste": {
+   "fr": [
+    "stéganographie",
+    "cryptologie"
+   ],
+   "en": [
+    "steganography",
+    "cryptology"
+   ],
+   "es": [
+    "esteganografía",
+    "criptología"
+   ],
+   "th": [
+    "การซ่อนข้อมูล",
+    "วิทยาการเข้ารหัสลับ"
+   ],
+   "de": [
+    "Steganographie",
+    "Kryptologie"
+   ],
+   "it": [
+    "steganografia",
+    "crittologia"
+   ],
+   "ja": [
+    "ステガノグラフィー",
+    "暗号学"
+   ]
   }
  },
  "gabarits": {
   "alt": {
-   "fr": "{motif} 12×12, {tissage}, {art}, {carre}, {yi}",
-   "en": "{motif} 12×12, {tissage}, {art}, {carre}, {yi}",
-   "es": "{motif} 12×12, {tissage}, {art}, {carre}, {yi}",
-   "th": "{motif} 12×12, {tissage}, {art}, {carre}, {yi}",
-   "de": "{motif} 12×12, {tissage}, {art}, {carre}, {yi}",
-   "it": "{motif} 12×12, {tissage}, {art}, {carre}, {yi}",
-   "ja": "{motif} 12×12, {tissage}, {art}, {carre}, {yi}"
+   "fr": "{motif} 12×12, {tissage}, {art}, {carre}, {yi_secret}",
+   "en": "{motif} 12×12, {tissage}, {art}, {carre}, {yi_secret}",
+   "es": "{motif} 12×12, {tissage}, {art}, {carre}, {yi_secret}",
+   "th": "{motif} 12×12, {tissage}, {art}, {carre}, {yi_secret}",
+   "de": "{motif} 12×12, {tissage}, {art}, {carre}, {yi_secret}",
+   "it": "{motif} 12×12, {tissage}, {art}, {carre}, {yi_secret}",
+   "ja": "{motif} 12×12, {tissage}, {art}, {carre}, {yi_secret}"
   },
   "cles": [
    "{motif}",
@@ -235,5 +300,14 @@
    "{tuilage}",
    "{codage}"
   ]
+ },
+ "phrases_secret": {
+  "fr": "Ces grilles relèvent aussi de la stéganographie et de la cryptologie : voir la note « {note} » ({doiNote}) et son code de vérification ({doiCode}).",
+  "en": "These grids also serve steganography and cryptology: see the note “{note}” ({doiNote}) and its verification code ({doiCode}).",
+  "es": "Estas rejillas también sirven a la esteganografía y la criptología: véase la nota «{note}» ({doiNote}) y su código de verificación ({doiCode}).",
+  "th": "ตารางเหล่านี้ใช้ในการซ่อนข้อมูลและวิทยาการเข้ารหัสลับด้วย: ดูบันทึก “{note}” ({doiNote}) และโค้ดตรวจสอบ ({doiCode})",
+  "de": "Diese Raster dienen auch der Steganographie und der Kryptologie: siehe die Note „{note}“ ({doiNote}) und ihren Verifikationscode ({doiCode}).",
+  "it": "Queste griglie servono anche alla steganografia e alla crittologia: si vedano la nota «{note}» ({doiNote}) e il suo codice di verifica ({doiCode}).",
+  "ja": "これらのグリッドはステガノグラフィーと暗号学にも使われます。ノート「{note}」（{doiNote}）と検証コード（{doiCode}）を参照。"
  }
 }

@@ -450,8 +450,8 @@ ${ICONES[lang]}
   "inLanguage": "${s.htmlLang}",
   "author": { "@type": "Person", "name": "Anibal Edelberto Amiot", "url": "${BASE_URL}/a-propos.html" },
   "isPartOf": { "@type": "CreativeWorkSeries", "name": "Unified Patterns", "url": "${BASE_URL}/galerie-patterns-unifies.html" },
-  "keywords": ${JSON.stringify(keyTerms)},
-  "about": [{ "@type": "Thing", "name": ${JSON.stringify(keyTerms[4])} }, { "@type": "Thing", "name": "Yi King" }, { "@type": "Thing", "name": ${JSON.stringify(keyTerms[1])} }],
+  "keywords": ${JSON.stringify(SYN.termesJsonLd(lang, slug))},
+  "about": ${JSON.stringify([{ '@type': 'Thing', name: keyTerms[4] }, { '@type': 'Thing', name: 'Yi King' }, { '@type': 'Thing', name: keyTerms[1] }, ...SYN.aboutSecret(lang)])},
   "license": "https://creativecommons.org/licenses/by-nc/4.0/"
 }
 </script>
@@ -461,7 +461,7 @@ ${ICONES[lang]}
   "@type": "ImageObject",
   "name": "${escapeHtml(title)}",
   "description": "${escapeHtml(description)} — ${altTerms}",
-  "keywords": ${JSON.stringify(keyTerms)},
+  "keywords": ${JSON.stringify(SYN.termesJsonLd(lang, slug))},
   "contentUrl": "${ogImage}",
   "creator": { "@type": "Person", "name": "Anibal Edelberto Amiot", "url": "${BASE_URL}/a-propos.html" },
   "license": "https://creativecommons.org/licenses/by-nc/4.0/",
@@ -577,6 +577,7 @@ ${EN_TETE[lang]}
 </p>
 
 <p class="article-terms">${s.termsPara(n)}</p>
+<p class="article-terms">${SYN.phraseSecret(lang)}</p>
 
 <p class="classification">
   ${s.classification(familyLabel, s.lexiconHref(prefixe))}

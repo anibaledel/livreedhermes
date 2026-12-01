@@ -39,8 +39,8 @@
   "inLanguage": "fr",
   "author": { "@type": "Person", "name": "Anibal Edelberto Amiot", "url": "https://anibal-amiot.com/a-propos.html" },
   "isPartOf": { "@type": "CreativeWorkSeries", "name": "Unified Patterns", "url": "https://anibal-amiot.com/galerie-patterns-unifies.html" },
-  "keywords": ["motif unifié","tissage Jacquard","art algorithmique","design de motifs","carré magique","Yi King (art divinatoire)","tuilage (pavage)","codage binaire en six niveaux"],
-  "about": [{ "@type": "Thing", "name": "carré magique" }, { "@type": "Thing", "name": "Yi King" }, { "@type": "Thing", "name": "tissage Jacquard" }],
+  "keywords": ["motif unifié","tissage Jacquard","art algorithmique","design de motifs","carré magique","Yi King (art divinatoire)","tuilage (pavage)","codage binaire en six niveaux","stéganographie","cryptologie"],
+  "about": [{"@type":"Thing","name":"carré magique"},{"@type":"Thing","name":"Yi King"},{"@type":"Thing","name":"tissage Jacquard"},{"@type":"Thing","name":"stéganographie","url":"https://doi.org/10.5281/zenodo.24708406"},{"@type":"Thing","name":"cryptologie","url":"https://doi.org/10.5281/zenodo.24708069"}],
   "license": "https://creativecommons.org/licenses/by-nc/4.0/"
 }
 </script>
@@ -49,8 +49,8 @@
   "@context": "https://schema.org",
   "@type": "ImageObject",
   "name": "Kun, Le Réceptif — motif Yin + Yang mut | La Livrée d'Hermès",
-  "description": "Motif Jacquard 12×12 : par 2 — yin + yang mut, hexagramme 0 (Kun, Le Réceptif, n° King Wen 2). Cellule, pavage, recoloriages, données. — motif unifié 12×12, tissage Jacquard, art algorithmique, carré magique, Yi King",
-  "keywords": ["motif unifié","tissage Jacquard","art algorithmique","design de motifs","carré magique","Yi King (art divinatoire)","tuilage (pavage)","codage binaire en six niveaux"],
+  "description": "Motif Jacquard 12×12 : par 2 — yin + yang mut, hexagramme 0 (Kun, Le Réceptif, n° King Wen 2). Cellule, pavage, recoloriages, données. — motif unifié 12×12, tissage Jacquard, art algorithmique, carré magique, cryptologie",
+  "keywords": ["motif unifié","tissage Jacquard","art algorithmique","design de motifs","carré magique","Yi King (art divinatoire)","tuilage (pavage)","codage binaire en six niveaux","stéganographie","cryptologie"],
   "contentUrl": "https://anibal-amiot.com/assets/motifs-preview/par2-yin-yang-mut-h0.png",
   "creator": { "@type": "Person", "name": "Anibal Edelberto Amiot", "url": "https://anibal-amiot.com/a-propos.html" },
   "license": "https://creativecommons.org/licenses/by-nc/4.0/",
@@ -171,6 +171,7 @@
 </p>
 
 <p class="article-terms">Ce motif unifié 12×12 relève du design géométrique et de l'art génératif : dessiné par code à partir d'un carré magique et du codage binaire en six niveaux de l'hexagramme 0 du Yi King (un art divinatoire), il se répète en tuilage (pavage) pour le tissage Jacquard, avec trois couleurs et les symétries indiquées plus bas.</p>
+<p class="article-terms">Ces grilles relèvent aussi de la stéganographie et de la cryptologie : voir la note « A Geometric One-Time Pad on Unified Grids » (<a href="https://doi.org/10.5281/zenodo.24708406">doi:10.5281/zenodo.24708406</a>) et son code de vérification (<a href="https://doi.org/10.5281/zenodo.24708069">doi:10.5281/zenodo.24708069</a>).</p>
 
 <p class="classification">
   Famille <strong>Par 2 — Yin + Yang mut</strong>, une des 8 familles admissibles (sur 15) dans la classification du système — voir le <a href="../../lexique.html">lexique</a> pour la construction et l'admission des familles.
@@ -190,12 +191,12 @@
   <div class="renders">
     <div class="render-box">
       <div class="render-label">Cellule</div>
-      <canvas id="cellTriCanvas" width="320" height="320" role="img" aria-label="Cellule — Tricolore — Par 2 — Yin + Yang mut, h0 : motif unifié 12×12, tissage Jacquard, art algorithmique, carré magique, Yi King"></canvas>
+      <canvas id="cellTriCanvas" width="320" height="320" role="img" aria-label="Cellule — Tricolore — Par 2 — Yin + Yang mut, h0 : motif unifié 12×12, tissage Jacquard, art algorithmique, carré magique, cryptologie"></canvas>
       <button type="button" id="btnDlCellTri" class="cta-like">Télécharger le PNG</button>
     </div>
     <div class="render-box">
       <div class="render-label">Pavage</div>
-      <canvas id="pavedTriCanvas" width="320" height="480" role="img" aria-label="Pavage — Tricolore — Par 2 — Yin + Yang mut, h0 : motif unifié 12×12, tissage Jacquard, art algorithmique, carré magique, Yi King"></canvas>
+      <canvas id="pavedTriCanvas" width="320" height="480" role="img" aria-label="Pavage — Tricolore — Par 2 — Yin + Yang mut, h0 : motif unifié 12×12, tissage Jacquard, art algorithmique, carré magique, cryptologie"></canvas>
       <button type="button" id="btnDlPavedTri" class="cta-like">Télécharger le PNG</button>
     </div>
   </div>
@@ -213,12 +214,12 @@
   <div class="renders">
     <div class="render-box">
       <div class="render-label">Cellule</div>
-      <canvas id="cellMonoCanvas" width="320" height="320" role="img" aria-label="Cellule — Monochrome — Par 2 — Yin + Yang mut, h0 : motif unifié 12×12, tissage Jacquard, art algorithmique, carré magique, Yi King"></canvas>
+      <canvas id="cellMonoCanvas" width="320" height="320" role="img" aria-label="Cellule — Monochrome — Par 2 — Yin + Yang mut, h0 : motif unifié 12×12, tissage Jacquard, art algorithmique, carré magique, cryptologie"></canvas>
       <button type="button" id="btnDlCellMono" class="cta-like">Télécharger le PNG</button>
     </div>
     <div class="render-box">
       <div class="render-label">Pavage</div>
-      <canvas id="pavedMonoCanvas" width="320" height="480" role="img" aria-label="Pavage — Monochrome — Par 2 — Yin + Yang mut, h0 : motif unifié 12×12, tissage Jacquard, art algorithmique, carré magique, Yi King"></canvas>
+      <canvas id="pavedMonoCanvas" width="320" height="480" role="img" aria-label="Pavage — Monochrome — Par 2 — Yin + Yang mut, h0 : motif unifié 12×12, tissage Jacquard, art algorithmique, carré magique, cryptologie"></canvas>
       <button type="button" id="btnDlPavedMono" class="cta-like">Télécharger le PNG</button>
     </div>
   </div>
@@ -267,7 +268,7 @@
     <button type="button" id="btnEquivComplement">Complément binaire (h63)</button>
   </div>
   <div class="equiv-canvas-wrap">
-    <canvas id="equivCanvas" width="280" height="280" role="img" aria-label="Même forme, autres coloriages — Par 2 — Yin + Yang mut, h0 : motif unifié 12×12, tissage Jacquard, art algorithmique, carré magique, Yi King"></canvas>
+    <canvas id="equivCanvas" width="280" height="280" role="img" aria-label="Même forme, autres coloriages — Par 2 — Yin + Yang mut, h0 : motif unifié 12×12, tissage Jacquard, art algorithmique, carré magique, cryptologie"></canvas>
   </div>
 </section>
 

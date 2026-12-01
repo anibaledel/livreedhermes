@@ -263,7 +263,7 @@ for(let chrono = 0; chrono < 64; chrono++){
   "@type": "ImageObject",
   "name": ${JSON.stringify("Carré magique / pavage associé à l'hexagramme " + chrono + " (n° King Wen " + kwNum + ", " + nameFr + ")")},
   "description": ${JSON.stringify("Carré magique / pavage associé à l'hexagramme " + chrono + " (n° King Wen " + kwNum + ", " + nameFr + ") — ${SYN.termesAlt('fr', 'hex' + chrono)}")},
-  "keywords": ${JSON.stringify(SYN.termesCles('fr', 'hex' + chrono))},
+  "keywords": ${JSON.stringify(SYN.termesJsonLd('fr', 'hex' + chrono))},
   "contentUrl": "https://anibal-amiot.com/assets/hexagrammes/${chrono}.png",
   "creator": { "@type": "Person", "name": "Anibal Edelberto Amiot", "url": "https://anibal-amiot.com/a-propos.html" },
   "license": "https://creativecommons.org/licenses/by-nc/4.0/",
@@ -321,6 +321,7 @@ for(let chrono = 0; chrono < 64; chrono++){
   .article-title{ max-width:64ch; margin:0 auto 4px; font-size:calc(26px + var(--fs-bump)); font-weight:400; line-height:1.35; text-align:center; }
   .article-sub{ max-width:64ch; margin:0 auto 12px; color:var(--dim); font-size:calc(12.5px + var(--fs-bump)); text-align:center; }
   .article-sub b{ color:var(--gold); font-weight:400; }
+  .article-terms{ max-width:64ch; margin:14px auto; color:var(--dim); font-size:calc(12px + var(--fs-bump)); line-height:1.7; text-align:center; }
   .fig-keys{ display:block; margin-top:4px; color:var(--dim); font-size:calc(10px + var(--fs-bump)); line-height:1.4; }
   .article-date{ max-width:64ch; margin:0 auto 26px; color:var(--dim); font-size:calc(11.5px + var(--fs-bump)); font-style:italic; text-align:center; }
   .article-date a{ color:var(--dim); }
@@ -423,6 +424,7 @@ ${hexColumn}
           <figcaption>Pavage du carré magique associé à cet hexagramme, La Livrée d'Hermès.<br><span class="fig-keys">${SYN.termesCles('fr', 'hex' + chrono).join(', ')}</span></figcaption>
         </figure>
       </div>
+      <p class="article-terms">${SYN.phraseSecret('fr')}</p>
 
       <div class="trigram-row">
         <div class="trigram-card">

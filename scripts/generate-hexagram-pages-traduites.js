@@ -436,7 +436,7 @@ const SYN = require('./synonymes.js');
   "@type": "ImageObject",
   "name": ${JSON.stringify(l.alt(chrono, name, kw))},
   "description": ${JSON.stringify(l.alt(chrono, name, kw) + ' — ' + SYN.termesAlt(lang, 'hex' + chrono))},
-  "keywords": ${JSON.stringify(SYN.termesCles(lang, 'hex' + chrono))},
+  "keywords": ${JSON.stringify(SYN.termesJsonLd(lang, 'hex' + chrono))},
   "contentUrl": "${SITE}/assets/hexagrammes/${chrono}.png",
   "creator": { "@type": "Person", "name": "Anibal Edelberto Amiot", "url": "${SITE}/a-propos.html" },
   "license": "https://creativecommons.org/licenses/by-nc/4.0/",
@@ -507,6 +507,7 @@ ${column}
           <figcaption>${escapeHtml(l.figcaption)}<br><span class="fig-keys">${escapeHtml(SYN.termesCles(lang, 'hex' + chrono).join(', '))}</span></figcaption>
         </figure>
       </div>
+      <p class="article-terms">${SYN.phraseSecret(lang)}</p>
 
       <div class="trigram-row">
 ${trigramCard(upper, l.upper)}

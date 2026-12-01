@@ -160,7 +160,7 @@ ${rendre('head-icons', p)}
 <link rel="alternate" hreflang="fr" href="${hreflang[1]}">
 <link rel="alternate" hreflang="x-default" href="${hreflang[0]}">
 <script type="application/ld+json">
-${JSON.stringify({ '@context': 'https://schema.org', '@type': 'CreativeWork', name: titre, description: desc, url: canon, inLanguage: t.html, author: { '@type': 'Person', name: 'Anibal Edelberto Amiot', url: `${BASE}/a-propos.html` }, isPartOf: { '@type': 'CreativeWorkSeries', name: 'Unified Patterns', url: `${BASE}/galerie-patterns-unifies.html` }, license: 'https://creativecommons.org/licenses/by-nc/4.0/', keywords: SYN.termesCles(lang, 'forme-' + k), about: [{ '@type': 'Thing', name: SYN.termesCles(lang, 'forme-' + k)[4] }, { '@type': 'Thing', name: 'Yi King' }, { '@type': 'Thing', name: SYN.termesCles(lang, 'forme-' + k)[1] }], ...schema }, null, 1)}
+${JSON.stringify({ '@context': 'https://schema.org', '@type': 'CreativeWork', name: titre, description: desc, url: canon, inLanguage: t.html, author: { '@type': 'Person', name: 'Anibal Edelberto Amiot', url: `${BASE}/a-propos.html` }, isPartOf: { '@type': 'CreativeWorkSeries', name: 'Unified Patterns', url: `${BASE}/galerie-patterns-unifies.html` }, license: 'https://creativecommons.org/licenses/by-nc/4.0/', keywords: SYN.termesJsonLd(lang, 'forme-' + k), about: [{ '@type': 'Thing', name: SYN.termesCles(lang, 'forme-' + k)[4] }, { '@type': 'Thing', name: 'Yi King' }, { '@type': 'Thing', name: SYN.termesCles(lang, 'forme-' + k)[1] }, ...SYN.aboutSecret(lang)], ...schema }, null, 1)}
 </script>
 ${CSS}
 <link rel="stylesheet" href="${p}style.css">
@@ -232,6 +232,7 @@ ${fil(lang, `${lang === 'fr' ? 'Forme' : 'Form'} ${k}`)}
 <h1 class="article-title">${esc(t.h1(k, A, B))}</h1>
 <p class="article-sub">${esc(t.intro(A, B))}</p>
 <p class="article-terms">${esc(t.termsPara)}</p>
+<p class="article-terms">${SYN.phraseSecret(lang)}</p>
 
 <section class="fiche-bloc" id="quatre">
 <h2>${t.quatre}</h2>
