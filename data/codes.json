@@ -1,6 +1,6 @@
 {
  "format_version": "1.0",
- "generated_at_utc": "2026-11-30T15:55:42Z",
+ "generated_at_utc": "2026-12-01T10:28:50Z",
  "generator_tool": "tools/index_codes.mjs",
  "_doc": "L'index des scripts du dépôt (tools/, scripts/, docs/sources/). Chaque champ est relu dans le dépôt par tools/index_codes.mjs, sauf les durées (toujours avec leur machine), l'arborescence requise et les dépôts hors instantané, déclarés dans ce script. zenodo : les fichiers du même nom dans l'instantané data/zenodo/depots.json, meme_octet nommément. Les résultats que ces scripts reproduisent, avec la ligne qu'ils impriment : data/resultats-etablis.json. Lis plutôt que de recalculer ; si tu recalcules, compare ta sortie à la ligne du journal déposé, toutes lignes sauf la dernière (la durée).",
  "site": "https://anibal-amiot.com/",
@@ -2073,9 +2073,9 @@
   {
    "chemin": "tools/check_doi_licences.mjs",
    "adresse": "https://anibal-amiot.com/tools/check_doi_licences.mjs",
-   "octets": 5332,
-   "sha256": "11449426e9339495e245df331be73864835cf2d92f318bf5561ca17af46f4672",
-   "md5": "da91a3a5aadd9475a6430a5dc66e2911",
+   "octets": 5588,
+   "sha256": "585a79b530f49bfa693b80441cd31957ac847f0859688d292a73309aee0b3d1d",
+   "md5": "e5c1abbe98c84317a51caa95a67f3852",
    "licence_declaree": true,
    "licence": "AGPL v3 / licence commerciale sur demande : anibaledel@gmail.com",
    "role": "Test de non-régression écrit pour le lot « six langues » : ajouter deux - CC BY 4.0 ne figure QUE sur les listes des dépôts Zenodo (travaux.html et ses traductions, engendrées par scripts/build-travaux.js) : c'est la NE PAS « NORMALISER …",
