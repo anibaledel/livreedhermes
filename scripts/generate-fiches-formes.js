@@ -44,7 +44,7 @@ function svg(id, libelle) {
   const g = grille(id);
   let r = '';
   for (let y = 0; y < 12; y++) for (let x = 0; x < 12; x++) r += `<rect x="${x}" y="${y}" width="1.02" height="1.02" fill="${COULEUR[g[y][x]]}"/>`;
-  return `<svg viewBox="0 0 12 12" width="132" height="132" role="img" aria-label="${esc(libelle)}" shape-rendering="crispEdges">${r}</svg>`;
+  return `<svg viewBox="0 0 12 12" width="132" height="132" role="img" aria-label="${esc(libelle)}" shape-rendering="crispEdges"><title>${esc(libelle)}</title>${r}</svg>`;
 }
 const esc = (s) => String(s).replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;').replace(/"/g, '&quot;');
 const num3 = (k) => String(k).padStart(3, '0');
@@ -60,6 +60,10 @@ const nomDe = (lang, kw) => (lang === 'en' ? HEX.HEX_KW_EN : HEX.HEX_KW)[kw];
 const T = {
   fr: {
     html: 'fr', accueil: 'Accueil', galerie: 'Patterns unifiés', fil: "Fil d'Ariane",
+    // prompt 332 : termes vrais pour toute grille de forme (carré magique, codage binaire en six niveaux, Yi King, Jacquard) — vocabulaire validé par l'auteur, 2026-12-01
+    altTerms: 'motif unifié 12×12, tissage Jacquard, art génératif, carré magique, Yi King',
+    keyTerms: ['motif unifié', 'tissage Jacquard', 'art génératif', 'design de motifs', 'carré magique', 'Yi King (art divinatoire)', 'tuilage (pavage)', 'codage binaire en six niveaux'],
+    termsPara: "Ces quatre grilles sont des motifs unifiés 12×12 : du design géométrique et de l'art génératif, dessinés par code à partir d'un carré magique et du codage binaire en six niveaux de deux hexagrammes du Yi King (un art divinatoire), prêts pour le tuilage (pavage) et le tissage Jacquard.",
     titre: (k, a, b) => `Forme ${k} sur 128 : ${a} et ${b} | ${SITE}`,
     titreBis: (k, a, b) => `Forme ${k}/128 — ${a}, ${b} | ${SITE}`,
     h1: (k, a, b) => `Forme ${k} sur 128 — ${a} et son complément ${b}`,
@@ -85,6 +89,10 @@ const T = {
   },
   en: {
     html: 'en', accueil: 'Home', galerie: 'Unified Patterns', fil: 'Breadcrumb',
+    // prompt 332 : termes vrais pour toute grille de forme — vocabulaire validé par l'auteur, 2026-12-01
+    altTerms: 'unified 12×12 pattern, Jacquard weaving, generative art, magic square, Yi King',
+    keyTerms: ['unified pattern', 'Jacquard weaving', 'generative art', 'pattern design', 'magic square', 'Yi King (divinatory art)', 'tiling', 'six-level binary coding'],
+    termsPara: 'These four grids are unified 12×12 patterns: geometric design and generative art, drawn by code from a magic square and from the six-level binary coding of two Yi King hexagrams (a divinatory art), ready for tiling (tessellation) and Jacquard weaving.',
     titre: (k, a, b) => `Form ${k} of 128: ${a} and ${b} | ${SITE}`,
     titreBis: (k, a, b) => `Form ${k}/128 — ${a}, ${b} | ${SITE}`,
     h1: (k, a, b) => `Form ${k} of 128 — ${a} and its complement ${b}`,
@@ -117,6 +125,8 @@ const CSS = `<style>
   .breadcrumb a{color:var(--dim);text-decoration:none;} .breadcrumb a:hover{color:var(--gold);} .breadcrumb .sep{margin:0 6px;opacity:.5;}
   .article-title{max-width:64ch;margin:0 auto 12px;font-size:calc(24px + var(--fs-bump));font-weight:400;line-height:1.35;text-align:center;}
   .article-sub{max-width:64ch;margin:12px auto 26px;color:var(--dim);font-size:calc(13px + var(--fs-bump));text-align:center;line-height:1.7;}
+  .article-terms{max-width:64ch;margin:0 auto 18px;color:var(--dim);font-size:calc(12px + var(--fs-bump));line-height:1.7;text-align:center;}
+  .fig-keys{display:block;margin-top:4px;color:var(--dim);font-size:calc(10px + var(--fs-bump));line-height:1.4;}
   .fiche-bloc{margin:34px auto;padding-top:22px;border-top:1px solid var(--line);max-width:80ch;}
   .fiche-bloc h2{color:var(--gold);font-size:calc(15px + var(--fs-bump));font-weight:400;letter-spacing:.02em;margin:0 0 12px;text-align:center;}
   .fiche-bloc h3{font-weight:400;font-size:calc(13px + var(--fs-bump));letter-spacing:.06em;text-transform:uppercase;color:var(--gold);margin:18px 0 6px;}
@@ -155,7 +165,7 @@ ${rendre('head-icons', p)}
 <link rel="alternate" hreflang="fr" href="${hreflang[1]}">
 <link rel="alternate" hreflang="x-default" href="${hreflang[0]}">
 <script type="application/ld+json">
-${JSON.stringify({ '@context': 'https://schema.org', '@type': 'CreativeWork', name: titre, description: desc, url: canon, inLanguage: t.html, author: { '@type': 'Person', name: 'Anibal Edelberto Amiot', url: `${BASE}/a-propos.html` }, isPartOf: { '@type': 'CreativeWorkSeries', name: 'Unified Patterns', url: `${BASE}/galerie-patterns-unifies.html` }, license: 'https://creativecommons.org/licenses/by-nc/4.0/', ...schema }, null, 1)}
+${JSON.stringify({ '@context': 'https://schema.org', '@type': 'CreativeWork', name: titre, description: desc, url: canon, inLanguage: t.html, author: { '@type': 'Person', name: 'Anibal Edelberto Amiot', url: `${BASE}/a-propos.html` }, isPartOf: { '@type': 'CreativeWorkSeries', name: 'Unified Patterns', url: `${BASE}/galerie-patterns-unifies.html` }, license: 'https://creativecommons.org/licenses/by-nc/4.0/', keywords: t.keyTerms, about: [{ '@type': 'Thing', name: t.keyTerms[4] }, { '@type': 'Thing', name: 'Yi King' }, { '@type': 'Thing', name: t.keyTerms[1] }], ...schema }, null, 1)}
 </script>
 ${CSS}
 <link rel="stylesheet" href="${p}style.css">
@@ -202,7 +212,7 @@ function page(lang, forme) {
   const desc = t.desc(k, A, B);
   const sources = 'scripts/extract-hexagram-data.js (tirage-livree-hermes.html)';
   const lib = (p) => `${p.famille} · ${t.cols[1]} ${p.couple} · ${deux(lang, p.n, p.king_wen)}`;
-  const grilles = ps.map((p) => `<figure>${svg(p.id, lib(p))}<figcaption>${esc(`${p.couple} · ${p.n} (${p.king_wen})`)}</figcaption></figure>`).join('\n    ');
+  const grilles = ps.map((p) => `<figure>${svg(p.id, `${lib(p)} — ${t.altTerms}`)}<figcaption>${esc(`${p.couple} · ${p.n} (${p.king_wen})`)}<br><span class="fig-keys">${esc(t.keyTerms.join(', '))}</span></figcaption></figure>`).join('\n    ');
   const lignesQuatre = ps.map((p, i) => `<tr><td>${esc(p.id)}</td><td>${p.couple}</td><td>${t.role[p.n === y1.n ? 0 : 1]}</td><td>${esc(deux(lang, p.n, p.king_wen))} — ${esc(nomDe(lang, p.king_wen)[1])}</td><td><code>${p.code9}</code></td></tr>`).join('\n      ');
   const lignesCalc = ps.map((p) => `<tr><td>${esc(p.id)}</td><td><code>${p.lignes_bas_haut}</code></td><td>${t.teinte[p.teinte_fixe]}</td><td>${p.ordre_symetrie_gamma}</td><td>${p.centroide_spectral}</td><td>${p.pic.join(', ')}</td><td>${p.domaines.V} / ${p.domaines.M} / ${p.domaines.O}</td></tr>`).join('\n      ');
   const trad = [y1, y2].map((p) => {
@@ -226,6 +236,7 @@ ${fil(lang, `${lang === 'fr' ? 'Forme' : 'Form'} ${k}`)}
 <p class="other-langs"><a href="${autre}" hreflang="${t.autreLang}" lang="${t.autreLang}">${t.autre}</a></p>
 <h1 class="article-title">${esc(t.h1(k, A, B))}</h1>
 <p class="article-sub">${esc(t.intro(A, B))}</p>
+<p class="article-terms">${esc(t.termsPara)}</p>
 
 <section class="fiche-bloc" id="quatre">
 <h2>${t.quatre}</h2>
