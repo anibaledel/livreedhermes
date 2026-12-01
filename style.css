@@ -145,6 +145,16 @@
 }
 .site-footer-licence a { color: var(--dim); }
 .site-footer-licence a:hover { color: var(--gold); }
+/* les liens absolus pour les lecteurs automatiques (prompt 330) : llms.txt, sitemap.xml, robots.txt, chiffres-et-sources.html, travaux.html, pour-les-agents.html */
+.site-footer-agents {
+  margin: 14px auto 0;
+  max-width: 64ch;
+  color: var(--dim);
+  font-size: calc(10px + var(--fs-bump));
+  line-height: 1.7;
+}
+.site-footer-agents a { color: var(--dim); }
+.site-footer-agents a:hover { color: var(--gold); }
 
 /* ============================================================
    BAS DE PAGE EN TUILES — fragment scripts/nav-tiles.js

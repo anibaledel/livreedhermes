@@ -28,6 +28,10 @@ jobs:
       # les pages des dépôts (travaux/<slug>/), engendrées depuis le registre et l'instantané Zenodo
       - run: node scripts/build-travaux-pages.js --verifie
       - run: node tools/check_doi_perimes.mjs
+      # pour-les-agents.html, engendrée depuis data/travaux.json et data/resultats-etablis.json (prompt 330)
+      - run: node scripts/build-pour-les-agents.js --verifie
+      # le lecteur sans JavaScript : un simple GET de chaque page clé (en local : le dépôt servi tel quel)
+      - run: node tools/test_lisibilite_agents.mjs --essai
       # le registre dit-il ce que Zenodo enregistre ? (instantané data/zenodo/, récupéré hors CI)
       - run: node tools/check_zenodo_registre.mjs
       - run: node tools/check_zenodo_registre.mjs --essai

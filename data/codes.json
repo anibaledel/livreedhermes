@@ -1,6 +1,6 @@
 {
  "format_version": "1.0",
- "generated_at_utc": "2026-12-01T12:27:55Z",
+ "generated_at_utc": "2026-12-01T14:23:59Z",
  "generator_tool": "tools/index_codes.mjs",
  "_doc": "L'index des scripts du dépôt (tools/, scripts/, docs/sources/). Chaque champ est relu dans le dépôt par tools/index_codes.mjs, sauf les durées (toujours avec leur machine), l'arborescence requise et les dépôts hors instantané, déclarés dans ce script. zenodo : les fichiers du même nom dans l'instantané data/zenodo/depots.json, meme_octet nommément. Les résultats que ces scripts reproduisent, avec la ligne qu'ils impriment : data/resultats-etablis.json. Lis plutôt que de recalculer ; si tu recalcules, compare ta sortie à la ligne du journal déposé, toutes lignes sauf la dernière (la durée).",
  "site": "https://anibal-amiot.com/",
@@ -9,7 +9,7 @@
   "recupere_le_utc": "2026-11-30T15:55:35+00:00"
  },
  "comptes": {
-  "scripts": 370,
+  "scripts": 372,
   "sans_licence_declaree": 76,
   "deposes_meme_octet": 16,
   "deposes_octet_different": 5,
@@ -898,6 +898,21 @@
    "zenodo": []
   },
   {
+   "chemin": "scripts/build-pour-les-agents.js",
+   "adresse": "https://anibal-amiot.com/scripts/build-pour-les-agents.js",
+   "octets": 12798,
+   "sha256": "d2c4daf17578821ebe6c59428b2dea1e32b07a07322c03b246e36f9e742395c6",
+   "md5": "ec058dc38f2fa7bc7fe6c3f983108a9e",
+   "licence_declaree": true,
+   "licence": "AGPL v3 / licence commerciale sur demande : voir LICENSE",
+   "role": "engendre pour-les-agents.html (prompt 330) : UNE page statique, sans JavaScript, qui donne à un lecteur automatique les URL absolues des pages clés, les DOI, le dépôt, et la manière de vérifier un chiffre.",
+   "lit": [],
+   "ecrit": null,
+   "durees": [],
+   "arborescence_requise": null,
+   "zenodo": []
+  },
+  {
    "chemin": "scripts/build-recherche.mjs",
    "adresse": "https://anibal-amiot.com/scripts/build-recherche.mjs",
    "octets": 3213,
@@ -1385,9 +1400,9 @@
   {
    "chemin": "scripts/generate-sitemap.js",
    "adresse": "https://anibal-amiot.com/scripts/generate-sitemap.js",
-   "octets": 14312,
-   "sha256": "d927be9b4484fcce8860744924499f0cd1ea5ac5c2cc7025015efa441f23f54b",
-   "md5": "53f10200c46abe6e806333db218f4f54",
+   "octets": 14539,
+   "sha256": "c0922d8beaa24f9b718cc3ec59c010cc7cc036016f90eae62192b2ac26ca27ff",
+   "md5": "99408fe66c802273dd4b73667175ea6c",
    "licence_declaree": false,
    "licence": null,
    "role": "Génère sitemap.xml à partir des pages réellement présentes dans le dépôt, plutôt que de maintenir une liste figée à la main.",
@@ -5610,6 +5625,21 @@
    "licence_declaree": true,
    "licence": "AGPL v3 / licence commerciale sur demande : anibaledel@gmail.com",
    "role": "fabrique le fichier de témoins du dépôt.",
+   "lit": [],
+   "ecrit": [],
+   "durees": [],
+   "arborescence_requise": null,
+   "zenodo": []
+  },
+  {
+   "chemin": "tools/test_lisibilite_agents.mjs",
+   "adresse": "https://anibal-amiot.com/tools/test_lisibilite_agents.mjs",
+   "octets": 7859,
+   "sha256": "c8e8c6cd3dc67c20b7ccc057423259c1ad906326eb96f225d7f05fc25c6dafc8",
+   "md5": "b30a78c365c10c283edab5eddf10d0f0",
+   "licence_declaree": true,
+   "licence": "AGPL v3 / licence commerciale sur demande : voir LICENSE",
+   "role": "« lecteur sans JavaScript » (prompt 330) : chaque page clé est récupérée par un simple GET, sans exécuter de JavaScript, et le texte servi est compté tel qu'un lecteur automatique le voit.",
    "lit": [],
    "ecrit": [],
    "durees": [],

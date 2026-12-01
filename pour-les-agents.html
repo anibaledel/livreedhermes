@@ -1,0 +1,375 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Pour les lecteurs automatiques — URL, DOI, scripts et vérification des chiffres</title>
+<meta name="description" content="Les URL absolues des pages clés du site, les DOI des dépôts Zenodo, le dépôt GitHub et la manière de vérifier un chiffre, en HTML simple sans JavaScript.">
+<meta property="og:title" content="Pour les lecteurs automatiques — URL, DOI, scripts et vérification des chiffres">
+<meta property="og:description" content="Les URL absolues des pages clés du site, les DOI des dépôts Zenodo, le dépôt GitHub et la manière de vérifier un chiffre, en HTML simple sans JavaScript.">
+<meta property="og:image" content="https://anibal-amiot.com/assets/title-logo-footer-og.png">
+<meta property="og:url" content="https://anibal-amiot.com/pour-les-agents.html">
+<meta property="og:type" content="website">
+<link rel="canonical" href="https://anibal-amiot.com/pour-les-agents.html">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Pour les lecteurs automatiques — URL, DOI, scripts et vérification des chiffres">
+<meta name="twitter:description" content="Les URL absolues des pages clés du site, les DOI des dépôts Zenodo, le dépôt GitHub et la manière de vérifier un chiffre, en HTML simple sans JavaScript.">
+<meta name="twitter:image" content="https://anibal-amiot.com/assets/title-logo-footer-og.png">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "Person",
+      "@id": "https://anibal-amiot.com/a-propos.html#anibal-amiot",
+      "name": "Anibal Edelberto Amiot",
+      "sameAs": [
+        "https://www.wikidata.org/wiki/Q141191562",
+        "https://orcid.org/0009-0002-6414-9448"
+      ]
+    },
+    {
+      "@type": "WebSite",
+      "@id": "https://anibal-amiot.com/#website",
+      "name": "La Livrée d'Hermès",
+      "url": "https://anibal-amiot.com/"
+    },
+    {
+      "@type": "WebPage",
+      "@id": "https://anibal-amiot.com/pour-les-agents.html#page",
+      "name": "Pour les lecteurs automatiques",
+      "url": "https://anibal-amiot.com/pour-les-agents.html",
+      "inLanguage": "fr",
+      "description": "Les URL absolues des pages clés, les DOI, le dépôt et la manière de vérifier un chiffre du site, en HTML simple sans JavaScript.",
+      "isPartOf": {
+        "@id": "https://anibal-amiot.com/#website"
+      },
+      "about": {
+        "@id": "https://anibal-amiot.com/a-propos.html#anibal-amiot"
+      }
+    },
+    {
+      "@type": "Dataset",
+      "@id": "https://anibal-amiot.com/data/resultats-etablis.json#dataset",
+      "name": "Résultats établis de La Livrée d'Hermès",
+      "url": "https://anibal-amiot.com/data/resultats-etablis.json",
+      "description": "Les 90 résultats établis du projet : l'énoncé, la valeur, le script qui le reproduit, la ligne qu'il imprime et le statut de la preuve.",
+      "creator": {
+        "@type": "Person",
+        "name": "Anibal Edelberto Amiot",
+        "sameAs": [
+          "https://orcid.org/0009-0002-6414-9448",
+          "https://www.wikidata.org/wiki/Q141191562"
+        ]
+      },
+      "license": "https://creativecommons.org/licenses/by-nc/4.0/",
+      "inLanguage": "fr",
+      "isBasedOn": "https://github.com/anibaledel/livreedhermes"
+    }
+  ]
+}
+</script>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "BreadcrumbList",
+  "itemListElement": [
+    {
+      "@type": "ListItem",
+      "position": 1,
+      "name": "Accueil",
+      "item": "https://anibal-amiot.com/"
+    },
+    {
+      "@type": "ListItem",
+      "position": 2,
+      "name": "Pour les lecteurs automatiques",
+      "item": "https://anibal-amiot.com/pour-les-agents.html"
+    }
+  ]
+}
+</script>
+<style>
+  *{box-sizing:border-box;}
+  html{ overflow-x:hidden; }
+  body{ margin:0; background:var(--bg); color:var(--white); min-height:100vh; overflow-x:hidden; }
+  .wrap{ max-width:1120px; margin:0 auto; padding:32px 24px 64px; }
+  .pro-title{ max-width:64ch; margin:6px auto 12px; font-size:26px; font-weight:400; line-height:1.35; text-align:center; }
+  .pro-intro{ max-width:64ch; margin:0 auto 22px; color:var(--dim); font-size:15px; line-height:1.8; text-align:center; }
+  main h2{ color:var(--gold); font-size:16px; font-weight:400; letter-spacing:.04em; margin:34px 0 12px; }
+  main p, main li{ color:var(--dim); font-size:14px; line-height:1.7; overflow-wrap:anywhere; }
+  main a{ color:var(--gold); }
+  main code{ color:var(--white); font-size:13px; }
+  .agents-liste{ padding-left:1.2em; }
+  .agents-table{ width:100%; border-collapse:collapse; font-size:13px; }
+  .agents-table th, .agents-table td{ border:1px solid var(--line); padding:6px 8px; text-align:left; vertical-align:top; overflow-wrap:anywhere; }
+  .agents-table th{ color:var(--white); font-weight:400; }
+  @media (max-width:768px){ .wrap{ padding:20px 16px 48px; } .agents-table{ font-size:12px; } }
+</style>
+<link rel="stylesheet" href="assets/fonts/barlow-semi-condensed/barlow-semi-condensed.css">
+<link rel="stylesheet" href="style.css">
+<link rel="stylesheet" href="assets/fonts.css">
+<!-- @head-icons:start — engendré depuis includes/, ne pas éditer ici (voir scripts/build-header.js) -->
+<link rel="icon" href="favicon.ico" sizes="32x32">
+<link rel="icon" type="image/png" href="assets/favicon-32.png" sizes="32x32">
+<link rel="apple-touch-icon" href="assets/apple-touch-icon.png">
+<link rel="preload" href="assets/fonts/barlow-semi-condensed/barlow-semi-condensed-latin-300-normal.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="assets/fonts/barlow-semi-condensed/barlow-semi-condensed-latin-400-normal.woff2" as="font" type="font/woff2" crossorigin>
+<!-- @head-icons:end -->
+</head>
+<body>
+<div class="wrap">
+<!-- @header:start — engendré depuis includes/, ne pas éditer ici (voir scripts/build-header.js) -->
+<a class="skip-link" href="#contenu" style="position:absolute;left:-9999px;">Aller au contenu</a>
+<header class="site-header">
+  <img src="assets/title-logo-footer.png" alt="La Livrée d'Hermès" width="264" height="65" style="width:264px;max-width:80%;height:auto;display:block;margin:0 auto 10px;">
+</header>
+<!-- @header:end -->
+<!-- @main:start -->
+<main id="contenu">
+  <h1 class="pro-title">Pour les lecteurs automatiques</h1>
+  <p class="pro-intro">Cette page est écrite en HTML simple, sans JavaScript : tout ce qu'elle dit est dans le texte servi. Elle rassemble, en URL absolues, les pages à lire pour vérifier les chiffres et les travaux du site <a href="https://anibal-amiot.com/">https://anibal-amiot.com</a>.</p>
+  <h2>Pages et fichiers à lire</h2>
+  <ul class="agents-liste">
+    <li><a href="https://anibal-amiot.com/">https://anibal-amiot.com/</a> — Accueil</li>
+    <li><a href="https://anibal-amiot.com/llms.txt">https://anibal-amiot.com/llms.txt</a> — llms.txt : présentation et liste des dépôts, pour les modèles de langage</li>
+    <li><a href="https://anibal-amiot.com/sitemap.xml">https://anibal-amiot.com/sitemap.xml</a> — sitemap.xml : toutes les pages</li>
+    <li><a href="https://anibal-amiot.com/robots.txt">https://anibal-amiot.com/robots.txt</a> — robots.txt : ce que les robots peuvent lire</li>
+    <li><a href="https://anibal-amiot.com/chiffres-et-sources.html">https://anibal-amiot.com/chiffres-et-sources.html</a> — Chiffres et sources : chaque nombre du site, le script qui le reproduit, la ligne qu'il imprime</li>
+    <li><a href="https://anibal-amiot.com/travaux.html">https://anibal-amiot.com/travaux.html</a> — Travaux : les dépôts Zenodo, leurs DOI, leurs scripts</li>
+    <li><a href="https://anibal-amiot.com/data/resultats-etablis.json">https://anibal-amiot.com/data/resultats-etablis.json</a> — Résultats établis (JSON) : énoncé, valeur, script, ligne imprimée, statut</li>
+    <li><a href="https://anibal-amiot.com/data/referents.json">https://anibal-amiot.com/data/referents.json</a> — Index des référents de données : adresse, empreinte, générateur, vérificateurs</li>
+    <li><a href="https://anibal-amiot.com/data/codes.json">https://anibal-amiot.com/data/codes.json</a> — Index des scripts : adresse, empreinte, licence, durées, même octet que Zenodo ou non</li>
+    <li><a href="https://anibal-amiot.com/data/SHA256SUMS.txt">https://anibal-amiot.com/data/SHA256SUMS.txt</a> — Empreintes SHA-256 des référents</li>
+    <li><a href="https://anibal-amiot.com/unified-patterns.html">https://anibal-amiot.com/unified-patterns.html</a> — Unified Patterns : définition, critère du demi-décalage</li>
+    <li><a href="https://anibal-amiot.com/lexique.html">https://anibal-amiot.com/lexique.html</a> — Lexique : dix notions clés</li>
+    <li><a href="https://anibal-amiot.com/a-propos.html">https://anibal-amiot.com/a-propos.html</a> — À propos de l'auteur</li>
+    <li><a href="https://anibal-amiot.com/research/" hreflang="en">https://anibal-amiot.com/research/</a> (en) — État des travaux</li>
+  </ul>
+  <h2>Le dépôt</h2>
+  <p>Code, données et journaux : <a href="https://github.com/anibaledel/livreedhermes">https://github.com/anibaledel/livreedhermes</a> (code sous AGPL v3, contenus sous CC BY-NC 4.0 ; licence commerciale sur demande). Les scripts cités ci-dessous sont à la racine de ce dépôt, sous <code>tools/</code>, <code>scripts/</code> ou <code>docs/sources/</code> ; chacun porte une adresse absolue dans <a href="https://anibal-amiot.com/data/resultats-etablis.json">https://anibal-amiot.com/data/resultats-etablis.json</a>.</p>
+  <h2>Comment vérifier un chiffre</h2>
+  <ol>
+    <li>Ouvrir <a href="https://anibal-amiot.com/chiffres-et-sources.html">https://anibal-amiot.com/chiffres-et-sources.html</a> : la ligne du chiffre donne le script, la commande et la ligne qu'il imprime.</li>
+    <li>Cloner le dépôt (<code>git clone https://github.com/anibaledel/livreedhermes.git</code>) et lancer la commande depuis la racine (<code>python3 tools/croix_ansee.py</code>, <code>node tools/corpus_256.mjs --verifie</code>, …).</li>
+    <li>Comparer la sortie à la ligne imprimée du journal déposé, toutes lignes sauf la dernière (la durée, qui dépend de la machine).</li>
+    <li>Pour tout relire d'un coup : <code>node tools/check_resultats_etablis.mjs</code> (journaux déposés) et <code>node tools/check_sorties_ci.mjs .github/workflows/check-referents.yml</code> (scripts lancés par la CI).</li>
+  </ol>
+  <h2>Les dépôts Zenodo (DOI « toutes versions »)</h2>
+  <ul class="agents-liste">
+
+  </ul>
+  <h2>Résultats établis : 90 (89 avec un script)</h2>
+  <p>Chaque ligne : le résultat, le script (chemin dans le dépôt et adresse absolue), le statut de la preuve, et la première ligne imprimée. Le détail, avec les journaux, est dans <a href="https://anibal-amiot.com/data/resultats-etablis.json">https://anibal-amiot.com/data/resultats-etablis.json</a>.</p>
+  <table class="agents-table"><thead><tr><th>Résultat</th><th>Script</th><th>Statut</th><th>Ligne imprimée</th></tr></thead><tbody>
+    <tr><td>C₈ : 1152 régions, code [1152, 13, 288]</td><td><a href="https://anibal-amiot.com/docs/sources/2026-10-01/axes-niveaux-archive-v1.1/scripts/verif_paper1.py">docs/sources/2026-10-01/axes-niveaux-archive-v1.1/scripts/verif_paper1.py</a></td><td>vérifié sur un journal déposé sur Zenodo</td><td><code class="sortie">       rang des familles 13 ; [1152, 13] dmin 288 ; mots de poids min 1</code></td></tr>
+    <tr><td>C₁ : longueur 144, distance minimale 36 ; dimension 12 ou 11 selon la convention de parité</td><td><a href="https://anibal-amiot.com/docs/sources/2026-10-01/axes-niveaux-archive-v1.1/scripts/verif_paper1.py">docs/sources/2026-10-01/axes-niveaux-archive-v1.1/scripts/verif_paper1.py</a></td><td>vérifié sur un journal déposé sur Zenodo</td><td>—</td></tr>
+    <tr><td>48 / 48 / 48 par identité sur les 360 calques</td><td><a href="https://anibal-amiot.com/tools/verify_comptes_couleurs.mjs">tools/verify_comptes_couleurs.mjs</a></td><td>vérifié par la CI (le script échoue si le résultat ne tient plus)</td><td><code class="sortie">identités à 48/48/48 (violet/magenta/orange sur 6 niveaux) : 60/60</code></td></tr>
+    <tr><td>1770 paires de couches, 113 280 constructions</td><td><a href="https://anibal-amiot.com/docs/sources/2026-10-08/half-shift-cube-v3/tools/croisements.py">docs/sources/2026-10-08/half-shift-cube-v3/tools/croisements.py</a></td><td>vérifié sur un journal déposé sur Zenodo</td><td><code class="sortie">paires non ordonnées : 1770 ; constructions : 113280</code></td></tr>
+    <tr><td>16 768 constructions conformes, 9 824 grilles distinctes</td><td><a href="https://anibal-amiot.com/docs/sources/2026-10-08/half-shift-cube-v3/tools/croisements.py">docs/sources/2026-10-08/half-shift-cube-v3/tools/croisements.py</a></td><td>vérifié sur un journal déposé sur Zenodo</td><td><code class="sortie">constructions qui pavent simplement : 16768 ; grilles distinctes : 9824</code></td></tr>
+    <tr><td>1292 orbites de Γ, dont 128 du corpus</td><td><a href="https://anibal-amiot.com/docs/sources/2026-10-08/half-shift-cube-v3/tools/croisements.py">docs/sources/2026-10-08/half-shift-cube-v3/tools/croisements.py</a></td><td>vérifié sur un journal déposé sur Zenodo</td><td><code class="sortie">orbites de Γ : 1292 ; dont corpus : 128</code></td></tr>
+    <tr><td>2064 grilles admissibles sur 9 824, soit 21,0 %</td><td><a href="https://anibal-amiot.com/docs/sources/2026-10-08/half-shift-cube-v3/tools/croisements.py">docs/sources/2026-10-08/half-shift-cube-v3/tools/croisements.py</a></td><td>vérifié sur un journal déposé sur Zenodo</td><td><code class="sortie">habillables : 2064/9824 (21.0 %) ; hors corpus : 1808/9312 (19.4 %) ; corpus : 256/512</code></td></tr>
+    <tr><td>512 / 512 grilles en double (Lemme 2)</td><td><a href="https://anibal-amiot.com/tools/cube_edges.py">tools/cube_edges.py</a></td><td>vérifié sur un journal déposé sur Zenodo</td><td><code class="sortie">    grilles en double : 512/512 (chaque grille exactement deux fois) ; correspondance n ↔ n⊕7 ou n⊕56 : ✓</code></td></tr>
+    <tr><td>128 orbites de Γ : 64 retenues, 64 exclues, aucune mixte</td><td><a href="https://anibal-amiot.com/tools/cube_edges.py">tools/cube_edges.py</a></td><td>vérifié sur un journal déposé sur Zenodo</td><td><code class="sortie">    corpus   : 128 orbites ; grilles du corpus par orbite : {4: 128}</code></td></tr>
+    <tr><td>16 / 16 formes d'ordre 6 du corpus, 0 habillage du cube (Section 7)</td><td><a href="https://anibal-amiot.com/tools/cube_edges.py">tools/cube_edges.py</a></td><td>vérifié sur un journal déposé sur Zenodo</td><td><code class="sortie">    formes retenues : 16 ; présentes dans le corpus : 16/16</code></td></tr>
+    <tr><td>8 classes à permutation de teinte près</td><td><a href="https://anibal-amiot.com/tools/cube_edges.py">tools/cube_edges.py</a></td><td>vérifié sur un journal déposé sur Zenodo</td><td><code class="sortie">    classes à permutation de teinte près : 8</code></td></tr>
+    <tr><td>12 / 12 / 6 / 6 sur les 36 cases d'un carré d'ordre 6</td><td><a href="https://anibal-amiot.com/tools/verify_comptes_couleurs.mjs">tools/verify_comptes_couleurs.mjs</a></td><td>vérifié par la CI (le script échoue si le résultat ne tient plus)</td><td><code class="sortie">carrés d'ordre 6 : rouge 6, bleu 6, vert 12, jaune 12 — 256/256</code></td></tr>
+    <tr><td>Les cinq figures de la note, reproduites octet pour octet</td><td><a href="https://anibal-amiot.com/tools/make_figures.py">tools/make_figures.py</a></td><td>affirmé, sans script</td><td>—</td></tr>
+    <tr><td>Six formes indépendantes, pas huit : les 256 motifs dessinent 224 grilles — 192 vues une fois, 64 motifs se partageant 32 grilles</td><td><a href="https://anibal-amiot.com/tools/verify_six_formes.mjs">tools/verify_six_formes.mjs</a></td><td>vérifié par la CI (le script échoue si le résultat ne tient plus)</td><td><code class="sortie">1. 224 grilles distinctes ; répartition {&quot;1&quot;:192,&quot;2&quot;:32}</code></td></tr>
+    <tr><td>111 pages du traité</td><td><a href="https://anibal-amiot.com/tools/check_livres.py">tools/check_livres.py</a></td><td>vérifié par la CI (le script échoue si le résultat ne tient plus)</td><td><code class="sortie">OK    fr : 111 pages 1920 × 1080, licence, remerciements, aucune écriture étrangère, en-tête sur les 111, lecteur = PDF aux pages 1, 2, 93, 111</code></td></tr>
+    <tr><td>2 croix ansées d'ordre 6</td><td><a href="https://anibal-amiot.com/tools/croix_ansee.py">tools/croix_ansee.py</a></td><td>vérifié sur un journal d'exécution versé dans le dépôt</td><td><code class="sortie">choix bruts (2 paires par ligne, 6 lignes) : 64</code></td></tr>
+    <tr><td>256 carrés solaires d'ordre 6, 128 par croix</td><td><a href="https://anibal-amiot.com/tools/enum_criteres.py">tools/enum_criteres.py</a></td><td>vérifié sur un journal d'exécution versé dans le dépôt</td><td><code class="sortie">jeux R/B : 48384</code></td></tr>
+    <tr><td>64 carrés magiques d'ordre 12 par assemblage, constante 870</td><td><a href="https://anibal-amiot.com/tools/verif_protocole.py">tools/verif_protocole.py</a></td><td>vérifié sur un journal d'exécution versé dans le dépôt</td><td><code class="sortie">§5/§7    ordre 12, les 64 assemblages 2×2 sous le même protocole (constante 870) : 64/64</code></td></tr>
+    <tr><td>360 calques : 15 familles d'axes × 4 natures × 6 niveaux</td><td><a href="https://anibal-amiot.com/tools/index_referents.mjs">tools/index_referents.mjs</a></td><td>vérifié par la CI (le script échoue si le résultat ne tient plus)</td><td><code class="sortie">Recomptés : carres-ordre-6 (256, a4e2c53d), calques-360 (360, d00a5075), constructions-1024 (1024, ef900ad6), corpus-256 (256, 61fc8864), phases-b2d-64 (64, 2537702d), phases-b2d-dp-64 (64, 34f12cd3), symetries-64 (64, afa7f0e5), demi-periode (12, b77ededc).</code></td></tr>
+    <tr><td>8 familles sur 15 admises par le critère de demi-décalage</td><td><a href="https://anibal-amiot.com/tools/cube_edges.py">tools/cube_edges.py</a></td><td>vérifié sur un journal déposé sur Zenodo</td><td><code class="sortie">familles : 15 ; images : 60</code></td></tr>
+    <tr><td>512 grilles unifiées, 256 pavages du plan, 128 orbites de symétrie</td><td><a href="https://anibal-amiot.com/tools/cube_edges.py">tools/cube_edges.py</a></td><td>vérifié sur un journal déposé sur Zenodo</td><td><code class="sortie">    grilles distinctes : 512</code></td></tr>
+    <tr><td>256 grilles, 128 pavages, 64 orbites se referment sur le cube</td><td><a href="https://anibal-amiot.com/tools/cube_edges.py">tools/cube_edges.py</a></td><td>vérifié sur un journal déposé sur Zenodo</td><td><code class="sortie">    grilles distinctes   : 256</code></td></tr>
+    <tr><td>256 bits : taille de clé de Carter</td><td>—</td><td>affirmé, sans script</td><td>—</td></tr>
+    <tr><td>8191 / 4095 figures bicolores distinctes, grain triangle / grain case</td><td><a href="https://anibal-amiot.com/tools/bicolore_galerie_comptes.mjs">tools/bicolore_galerie_comptes.mjs</a></td><td>vérifié sur un journal d'exécution versé dans le dépôt</td><td><code class="sortie">  figures distinctes non nulles (65 535 accords) : 8191  (+ 7 accord(s) donnant la figure nulle, écartée — pas un motif)</code></td></tr>
+    <tr><td>rang GF(2) 13 / 12 des 16 instances, grain triangle / grain case</td><td><a href="https://anibal-amiot.com/tools/bicolore_galerie_comptes.mjs">tools/bicolore_galerie_comptes.mjs</a></td><td>vérifié sur un journal d'exécution versé dans le dépôt</td><td><code class="sortie">  rang GF(2) des 16 instances : 13  (garde-fou : figures non nulles = 2^13 - 1 = 8191)</code></td></tr>
+    <tr><td>144 figures bicolores fermées sur le cube au grain case</td><td><a href="https://anibal-amiot.com/tools/bicolore_galerie_comptes.mjs">tools/bicolore_galerie_comptes.mjs</a></td><td>vérifié sur un journal d'exécution versé dans le dépôt</td><td><code class="sortie">  fermeture sur le cube (π = identité, continuité) : 144 figures fermées / 4096 distinctes (uni clair + uni sombre inclus)</code></td></tr>
+    <tr><td>142 motifs de la galerie bicolore</td><td><a href="https://anibal-amiot.com/tools/bicolore_galerie_comptes.mjs">tools/bicolore_galerie_comptes.mjs</a></td><td>vérifié sur un journal d'exécution versé dans le dépôt</td><td><code class="sortie">  taille minimale d'accord, sur les 142 PUBLIÉS (galerie-bicolore.html) : 1:7 2:19 3:29 4:16 5:7 6:19 7:29 8:16</code></td></tr>
+    <tr><td>7 instances YIN / YIN mutant qui ferment seules sur le cube</td><td><a href="https://anibal-amiot.com/tools/bicolore_galerie_comptes.mjs">tools/bicolore_galerie_comptes.mjs</a></td><td>vérifié sur un journal d'exécution versé dans le dépôt</td><td><code class="sortie">  instances seules qui se referment sur le cube (7, accord minimal = 1 instance) : YIN T0, YIN T1, YIN T2, YIN-MUT T0, YIN-MUT T1, YIN-MUT T2, YIN-MUT T3</code></td></tr>
+    <tr><td>Les 64 motifs de Magic quadricolore sont l'échiquier de la page 047, rouge et bleu fondus en une teinte</td><td><a href="https://anibal-amiot.com/tools/verify_quadricolore.py">tools/verify_quadricolore.py</a></td><td>vérifié par la CI (le script échoue si le résultat ne tient plus)</td><td><code class="sortie">2. motifs lus en 12 × 12, 48 par teinte : 64/64</code></td></tr>
+    <tr><td>Du centrage pair pair (page 031) : 512 carrés magiques d'ordre 12 en deux familles de 256, disjointes des 64 assemblages voisins</td><td><a href="https://anibal-amiot.com/tools/verify_cadres_ordre12.py">tools/verify_cadres_ordre12.py</a></td><td>vérifié par la CI (le script échoue si le résultat ne tient plus)</td><td><code class="sortie">1. miroir à droite  : 256/256 magiques, constante [870], 256 grilles distinctes</code></td></tr>
+    <tr><td>16 des 64 motifs de Magic quadricolore sont des unified patterns : les colonnes 0 et 7 de l'échiquier, huit chacune</td><td><a href="https://anibal-amiot.com/tools/verify_quadricolore.py">tools/verify_quadricolore.py</a></td><td>vérifié par la CI (le script échoue si le résultat ne tient plus)</td><td><code class="sortie">6. unified patterns (demi-décalage diagonal, une teinte transposée) : 16/64</code></td></tr>
+    <tr><td>Sur le damier 16 × 16 la ligne porte un nombre ; sur le damier 8 × 8 la colonne porte une forme, qui est le trigramme inférieur écrit en position</td><td><a href="https://anibal-amiot.com/tools/verify_cle_damier.py">tools/verify_cle_damier.py</a></td><td>vérifié par la CI (le script échoue si le résultat ne tient plus)</td><td><code class="sortie">A. rouge + bleu dans la moitié haute : constant sur 16/16 lignes, 0/16 colonnes</code></td></tr>
+    <tr><td>Un hexagramme vaut un tétragramme et une couleur : 64 = 16 × 4, les seize groupes étant les super-blocs 2 × 2 du damier</td><td><a href="https://anibal-amiot.com/tools/verify_cle_couleurs.py">tools/verify_cle_couleurs.py</a></td><td>vérifié par la CI (le script échoue si le résultat ne tient plus)</td><td><code class="sortie">1. élémental ⟺ palindrome, sur les 8 trigrammes : True</code></td></tr>
+    <tr><td>La constante de ligne et les unified patterns se lisent sur les traits, par le nombre de changements c d'un trigramme</td><td><a href="https://anibal-amiot.com/tools/verify_pont_formes.py">tools/verify_pont_formes.py</a></td><td>vérifié par la CI (le script échoue si le résultat ne tient plus)</td><td><code class="sortie">0. c pair ⟺ trigramme élémental, sur les 8 trigrammes : True</code></td></tr>
+    <tr><td>Les 256 carrés d'ordre 6 vérifient les trois conditions du protocole à quatre classes (deux d'effectifs, une de bijection) et sont magiques diagonales comprises ; un témoin sépare la troisième condition des deux autres</td><td><a href="https://anibal-amiot.com/tools/protocole_general.py">tools/protocole_general.py</a></td><td>vérifié par la CI (le script échoue si le résultat ne tient plus)</td><td><code class="sortie">  condition de ligne   (B + V = 3) : 256/256</code></td></tr>
+    <tr><td>Les voisins sont des miroirs (H1, 128/128 dans chaque sens) ; l'assemblage se reconstruit à partir de son seul générateur (64/64), les 64 générateurs sont distincts, et aucune relation uniforme ne relie les blocs voisins</td><td><a href="https://anibal-amiot.com/tools/derivation.py">tools/derivation.py</a></td><td>vérifié par la CI (le script échoue si le résultat ne tient plus)</td><td><code class="sortie">H1  colonne paire → impaire = miroir gauche-droite : 128/128</code></td></tr>
+    <tr><td>Un carré d'ordre 6 pavé par miroirs alternés donne un carré magique d'ordre 6m</td><td><a href="https://anibal-amiot.com/tools/pavage_miroirs.py">tools/pavage_miroirs.py</a></td><td>vérifié par la CI (le script échoue si le résultat ne tient plus)</td><td><code class="sortie">ordre   6 (1 × 1 blocs) : 256/256 magiques</code></td></tr>
+    <tr><td>L'invariant diagonal est le même sur les 64 assemblages et sans case rouge ni bleue ; les traits bicolores de l'invariant en ligne portent huit formes, une par ligne du damier</td><td><a href="https://anibal-amiot.com/tools/verify_invariants.py">tools/verify_invariants.py</a></td><td>vérifié par la CI (le script échoue si le résultat ne tient plus)</td><td><code class="sortie">1. inv(6,0) ∩ inv(0,6) = inv(6,6) : True ; formes diagonales distinctes sur les 64 : 1 (48 cases)</code></td></tr>
+    <tr><td>Les deux trigrammes se lisent sur l'assemblage, et leur couple est l'hexagramme : 64/64</td><td><a href="https://anibal-amiot.com/tools/transcription.py">tools/transcription.py</a></td><td>vérifié par la CI (le script échoue si le résultat ne tient plus)</td><td><code class="sortie">1. lectures redonnant la case du damier : 64/64</code></td></tr>
+    <tr><td>Six classes d'invariance, huit transversales de la page 052, quatre rosaces en huit figures, connexité inégale des jonctions, seul le décalage diagonal donne la constante</td><td><a href="https://anibal-amiot.com/tools/verify_echelle.py">tools/verify_echelle.py</a></td><td>vérifié par la CI (le script échoue si le résultat ne tient plus)</td><td><code class="sortie">1. classes d’invariance : 6, de [16] cases ; complémentaires deux à deux : 6/6</code></td></tr>
+    <tr><td>Un élément de la page 052, lu sur ses six cases, distingue les huit colonnes du damier ; trois cases suffisent, une par trait</td><td><a href="https://anibal-amiot.com/tools/verify_echelle.py">tools/verify_echelle.py</a></td><td>vérifié par la CI (le script échoue si le résultat ne tient plus)</td><td><code class="sortie">6. un élément lu sur ses six cases distingue les huit colonnes : 64/64 (8 éléments × 8 lignes du damier)</code></td></tr>
+    <tr><td>La cinquième clef lit les deux jonctions ; le pied est l'orientation du carré (miroir gauche-droite en colonne, haut-bas en ligne)</td><td><a href="https://anibal-amiot.com/tools/verify_cle_pied.py">tools/verify_cle_pied.py</a></td><td>vérifié par la CI (le script échoue si le résultat ne tient plus)</td><td><code class="sortie">1. formes constantes par colonne : 8/8 ; bleu(C) = rouge(7 − C) : 8/8 ; rouge et bleu disjoints : True</code></td></tr>
+    <tr><td>Étiquetages magiques à quatre classes : 0, 16, 18 432, 29 368 076 800 aux ordres 2, 4, 6, 8</td><td><a href="https://anibal-amiot.com/tools/compte_etiquetages.py">tools/compte_etiquetages.py</a></td><td>vérifié sur un journal d'exécution versé dans le dépôt</td><td><code class="sortie">  étiquetages magiques à quatre classes d’ordre 2 : 0</code></td></tr>
+    <tr><td>Ordre 6 : 18 432 étiquetages magiques, 8 192 pavables (seize motifs chacun), 10 240 qui ne pavent sous aucun motif</td><td><a href="https://anibal-amiot.com/tools/enum6.py">tools/enum6.py</a></td><td>vérifié par la CI (le script échoue si le résultat ne tient plus)</td><td><code class="sortie">étiquetages magiques énumérés : 18432</code></td></tr>
+    <tr><td>Aucun étiquetage magique à quatre classes à l'ordre 2 (CP-SAT : INFEASIBLE)</td><td><a href="https://anibal-amiot.com/tools/graine_sat.py">tools/graine_sat.py</a></td><td>vérifié par la CI (le script échoue si le résultat ne tient plus)</td><td><code class="sortie">  statut du solveur : INFEASIBLE</code></td></tr>
+    <tr><td>Une graine magique à quatre classes aux ordres 4, 6, 10, 14, 22, 26 et 34, recontrôlée hors du solveur</td><td><a href="https://anibal-amiot.com/tools/graine_sat.py">tools/graine_sat.py</a></td><td>vérifié sur un journal d'exécution versé dans le dépôt</td><td><code class="sortie">  contrôle indépendant : carré magique d’ordre 4, constante 34 : True</code></td></tr>
+    <tr><td>Règle des miroirs : nécessaire sur toutes les graines testées, suffisante pour les graines d'ordre 6 qui pavent seulement</td><td><a href="https://anibal-amiot.com/tools/portee_miroirs.py">tools/portee_miroirs.py</a></td><td>vérifié sur un journal d'exécution versé dans le dépôt</td><td><code class="sortie">      256 graine(s) :  16 motifs magiques sur 16 conformes</code></td></tr>
+    <tr><td>Figures candidates : rang n − 1, 2^((n² − 6n + 4)/4) figures, de l'ordre 6 à l'ordre 42</td><td><a href="https://anibal-amiot.com/tools/compte_figures.py">tools/compte_figures.py</a></td><td>vérifié par la CI (le script échoue si le résultat ne tient plus)</td><td><code class="sortie">ordre   6 :    6 orbites, rang   5, 2 figures candidates</code></td></tr>
+    <tr><td>Ordre 6 : condition d'effectifs par colonne = croix ansée (I + II + III) = pavable, ensemble par ensemble sur les 18 432</td><td><a href="https://anibal-amiot.com/tools/croix_auto.py">tools/croix_auto.py</a></td><td>vérifié par la CI (le script échoue si le résultat ne tient plus)</td><td><code class="sortie">    condition d’effectifs par colonne : 8192</code></td></tr>
+    <tr><td>Aucune croix ansée aux ordres 8 et 12 (INFEASIBLE) ; une à l'ordre 6</td><td><a href="https://anibal-amiot.com/tools/croix_existence.py">tools/croix_existence.py</a></td><td>vérifié par la CI (le script échoue si le résultat ne tient plus)</td><td><code class="sortie">ordre   6 : croix ansée — magique True, critères True, traits par ligne [1], par colonne [1]</code></td></tr>
+    <tr><td>Aucune croix ansée à l'ordre 16 (INFEASIBLE)</td><td><a href="https://anibal-amiot.com/tools/croix_existence.py">tools/croix_existence.py</a></td><td>vérifié sur un journal d'exécution versé dans le dépôt</td><td><code class="sortie">ordre  16 : AUCUNE croix ansée</code></td></tr>
+    <tr><td>Croix ansées : 2, 0, 2 048, 0 aux ordres 6, 8, 10, 12, figure par figure à l'ordre 8</td><td><a href="https://anibal-amiot.com/tools/compte_croix.py">tools/compte_croix.py</a></td><td>vérifié sur un journal d'exécution versé dans le dépôt</td><td><code class="sortie">ordre 6 — croix ansées : 2 réalisables sur 2 figures examinées ; 0 impossibles, 0 non tranchées</code></td></tr>
+    <tr><td>Figures distinctes par no-goods : 2 à l'ordre 6, 32 à l'ordre 8 (aucune ne tient II–III), énumération complète</td><td><a href="https://anibal-amiot.com/tools/suite_croix.py">tools/suite_croix.py</a></td><td>vérifié sur un journal d'exécution versé dans le dépôt</td><td><code class="sortie">ordre   6 : 2 figure(s) distincte(s), dont 2 tenant les critères II–III ; fin = INFEASIBLE ; contrôles magiques : True</code></td></tr>
+    <tr><td>Dessins libres (géométrie seule) : 2, 32, 2 048 aux ordres 6, 8, 10</td><td><a href="https://anibal-amiot.com/tools/croix_ansee_n.py">tools/croix_ansee_n.py</a></td><td>vérifié sur un journal d'exécution versé dans le dépôt</td><td><code class="sortie">  idem lignes ET colonnes              : 2</code></td></tr>
+    <tr><td>La parité (II–III) suit de la condition I partout à l'ordre 6, pas au centre dès l'ordre 10</td><td><a href="https://anibal-amiot.com/tools/parite_suit.py">tools/parite_suit.py</a></td><td>vérifié sur un journal d'exécution versé dans le dépôt</td><td><code class="sortie">  ligne 4 : CONTRE-EXEMPLE, contrôle indépendant OK</code></td></tr>
+    <tr><td>|d·u| ≤ (n−1)/2 : d = 0 forcé hors du centre ; au centre, des carrés magiques avec d ≠ 0 aux ordres 10, 14 et 18</td><td><a href="https://anibal-amiot.com/tools/ligne_necessaire.py">tools/ligne_necessaire.py</a></td><td>vérifié par la CI (le script échoue si le résultat ne tient plus)</td><td><code class="sortie">  ligne  4 (u =   -1), b =  6, d = 1 : l’inégalité permet ; EXISTE, contrôle indépendant True</code></td></tr>
+    <tr><td>Profils symétriques à l'ordre 6 : seuls (10,10,8,8) et (12,12,6,6) existent</td><td><a href="https://anibal-amiot.com/tools/profils.py">tools/profils.py</a></td><td>vérifié par la CI (le script échoue si le résultat ne tient plus)</td><td><code class="sortie">  (9, 9, 9, 9) : AUCUN</code></td></tr>
+    <tr><td>Les témoins de data/temoins.json recalculés sans solveur (34 depuis le dépôt 15.34)</td><td><a href="https://anibal-amiot.com/tools/verifie_temoins.py">tools/verifie_temoins.py</a></td><td>vérifié par la CI (le script échoue si le résultat ne tient plus)</td><td><code class="sortie">les 34 témoins passent.</code></td></tr>
+    <tr><td>L'identité exacte Σ(2c+1) = n(|A_r| − d_r u_r) et sa forme (*), sur les 18 432 et les 29 témoins</td><td><a href="https://anibal-amiot.com/tools/identite.py">tools/identite.py</a></td><td>vérifié par la CI (le script échoue si le résultat ne tient plus)</td><td><code class="sortie">les deux formes tiennent partout.</code></td></tr>
+    <tr><td>Les 18 432 × 256 couples graine/motif : 8 192 graines à 16 motifs magiques, 10 240 à zéro</td><td><a href="https://anibal-amiot.com/tools/exhaustif6.py">tools/exhaustif6.py</a></td><td>vérifié par la CI (le script échoue si le résultat ne tient plus)</td><td><code class="sortie">motifs magiques par graine : {0: 10240, 16: 8192}</code></td></tr>
+    <tr><td>Aucune croix ansée magique à aucun ordre doublement pair — démontré ; retrouvé sans solveur aux ordres 8, 12, 16, 20</td><td><a href="https://anibal-amiot.com/tools/reseau.py">tools/reseau.py</a></td><td>vérifié par la CI (le script échoue si le résultat ne tient plus)</td><td><code class="sortie">ordre 8 : 0 vecteurs d'écarts avec |δ_r| ≤ 0 pour tout r</code></td></tr>
+    <tr><td>Première paire de lignes d'écart nul, multiplicités comprises : 0, 128, 0, 20 224, … 10 055 603 453 952 aux ordres 4 à 26</td><td><a href="https://anibal-amiot.com/tools/reseau.py">tools/reseau.py</a></td><td>vérifié sur un journal d'exécution versé dans le dépôt</td><td><code class="sortie">  ordre   4 (n/2 =  2, pair  ) :        0 configurations,      4 écarts atteignables — ÉCART NUL IMPOSSIBLE</code></td></tr>
+    <tr><td>L'identité δ_0 = n(n−1)·A + W sur les 279 616 configurations des ordres 4 à 10</td><td><a href="https://anibal-amiot.com/tools/parite.py">tools/parite.py</a></td><td>vérifié par la CI (le script échoue si le résultat ne tient plus)</td><td><code class="sortie">  ordre   8 (n/2 =  4, pair  ) :     16384 configurations à h impair, dont       0 d'écart nul — identité vérifiée partout</code></td></tr>
+    <tr><td>Ordre 8 : les sommes de lignes suffisent à créer l'obstruction</td><td><a href="https://anibal-amiot.com/tools/localise.py">tools/localise.py</a></td><td>vérifié sur un journal d'exécution versé dans le dépôt</td><td><code class="sortie">ordre   8 : I+II+III seuls OPTIMAL      | + sommes de LIGNES INFEASIBLE   | + sommes de COLONNES INFEASIBLE  </code></td></tr>
+    <tr><td>Les écarts ne sont pas tous pairs : témoin d'écart impair à l'ordre 8</td><td><a href="https://anibal-amiot.com/tools/ecarts.py">tools/ecarts.py</a></td><td>vérifié sur un journal d'exécution versé dans le dépôt</td><td><code class="sortie">ordre 8 : écart impair trouvé — écarts [117, 120, 24, 8, -8, -24, -120, -117]</code></td></tr>
+    <tr><td>La borne fine (n/2)(n−2h_r)|u_r| atteinte sur les neuf lignes des ordres 8 et 10, h_r = 1 et 3</td><td><a href="https://anibal-amiot.com/tools/ecarts.py">tools/ecarts.py</a></td><td>vérifié sur un journal d'exécution versé dans le dépôt</td><td><code class="sortie">  ligne 0 (u =   -7) : max 56 ; borne prédite 56 ; atteinte True ; respectée True</code></td></tr>
+    <tr><td>Ordre 8, direction λ·(−2, −1, −1, 0, …) : λ ∈ {28, 30, 32, 34}, λ = 0 impossible</td><td><a href="https://anibal-amiot.com/tools/ecarts.py">tools/ecarts.py</a></td><td>vérifié sur un journal d'exécution versé dans le dépôt</td><td><code class="sortie">  λ atteignables   : [28, 30, 32, 34]</code></td></tr>
+    <tr><td>Ordre 8 : plus petit module obstructif 19 (balayage de 2 à 64)</td><td><a href="https://anibal-amiot.com/tools/congruences.py">tools/congruences.py</a></td><td>vérifié sur un journal d'exécution versé dans le dépôt</td><td><code class="sortie">  plus petit module obstructif : 19</code></td></tr>
+    <tr><td>Règle des miroirs : nécessaire sur les graines non invariantes (corpus + témoins), en pavage 2 × 2, sans solveur</td><td><a href="https://anibal-amiot.com/tools/verifie_portee.py">tools/verifie_portee.py</a></td><td>vérifié par la CI (le script échoue si le résultat ne tient plus)</td><td><code class="sortie">  286 graines testées, 0 échec(s)</code></td></tr>
+    <tr><td>Des étiquetages magiques invariants par les deux miroirs aux ordres 4 et 8 (témoins), hors de la portée de la règle</td><td><a href="https://anibal-amiot.com/tools/verifie_temoins.py">tools/verifie_temoins.py</a></td><td>vérifié par la CI (le script échoue si le résultat ne tient plus)</td><td><code class="sortie">  [OK ] miroirs_hors_portee    ordre   4 : magique et invariante par les deux miroirs : le bit de miroir correspondant ne change pas le bloc, donc la nécessité de la règle ne s’y applique pas</code></td></tr>
+    <tr><td>Réciproque locale : à m impair, δ_0 = 0 réalisé sur la première paire de lignes, ordres 6 à 34</td><td><a href="https://anibal-amiot.com/tools/parite.py">tools/parite.py</a></td><td>vérifié par la CI (le script échoue si le résultat ne tient plus)</td><td><code class="sortie">  ordre   6 : δ_0 = 0   ligne 0 = BBRRJB</code></td></tr>
+    <tr><td>Un étiquetage magique à tout ordre pair n ≥ 4 ; l'ordre 2 seul impossible</td><td><a href="https://anibal-amiot.com/tools/construction.py">tools/construction.py</a></td><td>vérifié par la CI (le script échoue si le résultat ne tient plus)</td><td><code class="sortie">  ordre   2 : impossible — 0 étiquetage magique parmi les 256 de l'ordre 2, et 0 carré 2×2 normal à lignes et colonnes égales parmi les 24 (preuve : b = c) : True</code></td></tr>
+    <tr><td>Théorème positif : à n = 2m ≥ 6, m impair, toute figure candidate est réalisable ; N(n) = 2^(m²−3m+1)</td><td><a href="https://anibal-amiot.com/tools/construction.py">tools/construction.py</a></td><td>vérifié sur un journal d'exécution versé dans le dépôt</td><td><code class="sortie">  ordre  10 (m =  5) : construit, bijectif, lignes, colonnes et diagonales magiques, figure conforme, et son échangé B↔R/V↔J de même (x ↦ n²+1−x) : True   ligne 0 = RBRRRVVVBR</code></td></tr>
+    <tr><td>La table des états d'orbite et la borne |b − C| ≤ n·|u_r|, contrôlées sur les 139 orbites des ordres 4 à 14</td><td><a href="https://anibal-amiot.com/tools/recollement.py">tools/recollement.py</a></td><td>vérifié sur un journal d'exécution versé dans le dépôt</td><td><code class="sortie">  ordre  14 :   49 orbites, 0 écart(s) à la table</code></td></tr>
+    <tr><td>n ≡ 2 (mod 4) ⟺ la grille quotient des orbites a un centre ; deux centres distincts</td><td><a href="https://anibal-amiot.com/tools/recollement.py">tools/recollement.py</a></td><td>vérifié sur un journal d'exécution versé dans le dépôt</td><td><code class="sortie">  ordre  10 (m =  5, impair) : centres de quadrants [(2, 2), (2, 7), (7, 2), (7, 7)]</code></td></tr>
+    <tr><td>À ordre singulièrement pair, aucune paire de lignes n'oppose d'obstruction locale ; la colonne diagonale, atteignable dès m ≥ 5</td><td><a href="https://anibal-amiot.com/tools/recollement.py">tools/recollement.py</a></td><td>vérifié sur un journal d'exécution versé dans le dépôt</td><td><code class="sortie">  ordre   6 (m = 3) : I toute paire a un profil (δ=0, h_r=1) : True ; II colonnes c≠r atteignent C±n|u_r| : True ; III colonne c=r : IMPOSSIBLE</code></td></tr>
+    <tr><td>Le recollement des paires de lignes : 8 192 croix ansées magiques à l'ordre 6, 0 aux ordres 4 et 8</td><td><a href="https://anibal-amiot.com/tools/recollement.py">tools/recollement.py</a></td><td>vérifié par la CI (le script échoue si le résultat ne tient plus)</td><td><code class="sortie">  recollements complets (lignes ET colonnes magiques, II et III) : 8192</code></td></tr>
+    <tr><td>Le recollement à l'ordre 10 : 583 454 127 292 416 croix ansées magiques, par deux ordres de recollement</td><td><a href="https://anibal-amiot.com/tools/recollement.py">tools/recollement.py</a></td><td>vérifié sur un journal d'exécution versé dans le dépôt</td><td><code class="sortie">  recollements complets (lignes ET colonnes magiques, II et III) : 583454127292416</code></td></tr>
+    <tr><td>Fibres de la projection « étiquetage ↦ figure » : 4 096 par figure à l'ordre 6, trois tailles à l'ordre 10</td><td><a href="https://anibal-amiot.com/tools/fibres.py">tools/fibres.py</a></td><td>vérifié par la CI (le script échoue si le résultat ne tient plus)</td><td><code class="sortie">  fibre               4096  pour      2 figure(s)</code></td></tr>
+    <tr><td>Règle des miroirs à l'ordre 12, ensemble par ensemble : 0 désaccord sur les 8 192 graines qui pavent</td><td><a href="https://anibal-amiot.com/tools/exhaustif6.py">tools/exhaustif6.py</a></td><td>vérifié par la CI (le script échoue si le résultat ne tient plus)</td><td><code class="sortie">parmi les graines ayant au moins un motif magique — les 8 192 qui pavent —, celles dont l’ensemble des motifs magiques diffère des seize motifs conformes : 0</code></td></tr>
+    <tr><td>Le corpus binaire des animations : 256 grilles, 128 paires {motif, négatif}, 64 classes</td><td><a href="https://anibal-amiot.com/tools/corpus_256.mjs">tools/corpus_256.mjs</a></td><td>vérifié par la CI (le script échoue si le résultat ne tient plus)</td><td><code class="sortie">OK    corpus : 256 grilles (4 paires de familles × 64 hexagrammes), 128 paires {motif, négatif}, 64 classes à translation torique près ; 72 sombres / 72 clairs et lecture inversée par le décalage (6, 6) sur 256 sur 256.</code></td></tr>
+    <tr><td>Le corpus de 256 grilles est déposé sur Zenodo : DOI du concept et de la version 1.0</td><td><a href="https://anibal-amiot.com/tools/check_corpus_depot.mjs">tools/check_corpus_depot.mjs</a></td><td>vérifié par la CI (le script échoue si le résultat ne tient plus)</td><td><code class="sortie">OK    corpus déposé : DOI 10.5281/zenodo.24396534 (toutes versions) et 10.5281/zenodo.24396535 (version 1.0), sha256 61fc8864… celui de data/corpus-256.json ; 8 pages à JSON-LD Dataset (identifier, license, sameAs), 8 pages à ligne « Corpus citable », DOI en tête du document de comparaison.</code></td></tr>
+    <tr><td>La convention des six traits : trait k = niveau k de la carte, du centre vers le bord</td><td><a href="https://anibal-amiot.com/tools/convention_six_traits.py">tools/convention_six_traits.py</a></td><td>vérifié par la CI (le script échoue si le résultat ne tient plus)</td><td><code class="sortie">OK    six traits : distances 0,71 ; 2,12 ; 2,55 ; 3,54 ; 3,81 ; 4,53 (strictement croissantes), cases au bord 12, 0, 8, 8, 0, 16 (les traits 2 et 5 seuls ne touchent pas le bord), 24 cases par niveau.</code></td></tr>
+    <tr><td>Les formes à quatre axes de miroir : 7 104 couches centrées sur la carte, 3 552 formes, dont les 32 du corpus</td><td><a href="https://anibal-amiot.com/tools/formes_quatre_axes.py">tools/formes_quatre_axes.py</a></td><td>vérifié par la CI (le script échoue si le résultat ne tient plus)</td><td><code class="sortie">OK    7 104 couches à quatre axes (3 552 couples), 3 552 formes, dont les 32 formes à quatre axes du corpus.</code></td></tr>
+    <tr><td>Les formes à quatre axes à la lecture binaire : 288 couples parfaits, 288 formes (32 du corpus, 256 nouvelles), 5 socles</td><td><a href="https://anibal-amiot.com/tools/formes_quatre_axes_lecture.mjs">tools/formes_quatre_axes_lecture.mjs</a></td><td>vérifié par la CI (le script échoue si le résultat ne tient plus)</td><td><code class="sortie">OK    formes à quatre axes à la lecture binaire : 288 couples parfaits, 288 formes (32 du corpus, 256 nouvelles), 5 socles.</code></td></tr>
+    <tr><td>Les formes à quatre axes, axes entre les cases et sur le milieu des cases : 76 992 grilles, 3 488 formes à la lecture binaire (288 + 3 200), couverture spectrale</td><td><a href="https://anibal-amiot.com/tools/couverture_quatre_axes.py">tools/couverture_quatre_axes.py</a></td><td>vérifié par la CI (le script échoue si le résultat ne tient plus)</td><td><code class="sortie">OK    les 288 formes de data/formes-quatre-axes-288.json : 48 / 48 / 48, un seul motif, quatre axes, loi de parité ; ce sont les formes que la lecture binaire donne entre les cases.</code></td></tr>
+    <tr><td>Les 3 200 formes à quatre axes sur le milieu des cases se ferment sur un cube : 6 400 grilles parfaites, toutes fermées sous toutes les bascules d'unités, 15 socles, 50 400 cartes de six niveaux possibles</td><td><a href="https://anibal-amiot.com/tools/fermeture_quatre_axes_cube.py">tools/fermeture_quatre_axes_cube.py</a></td><td>vérifié par la CI (le script échoue si le résultat ne tient plus)</td><td><code class="sortie">OK    cube entre les cases (contrôle) : 576 grilles parfaites sur 576 fermées sous toutes les bascules d'unités (unités par grille : 6 pour 64, 7 pour 512), 5 socles, 720 cartes de six niveaux possibles.</code></td></tr>
+    <tr><td>Les formes à quatre axes à la lecture binaire : orbites des bascules de niveaux, loi affine sur les niveaux, produits (576 grilles entre les cases, 6 400 sur le milieu des cases)</td><td><a href="https://anibal-amiot.com/tools/orbites_produits_quatre_axes.py">tools/orbites_produits_quatre_axes.py</a></td><td>vérifié par la CI (le script échoue si le résultat ne tient plus)</td><td><code class="sortie">OK    orbites entre les cases (contrôle) : 576 grilles en 5 cubes ; sur 720 cartes de six niveaux, 0 ont toutes leurs orbites de 64 grilles, le nombre d'orbites de moins de 64 grilles va de 4 à 16.</code></td></tr>
+    <tr><td>Codage à six traits des cubes à quatre axes : 20 cubes, 109 familles de 64 grilles (9 entre les cases, 100 sur le milieu des cases), soit 109 familles de 32 formes</td><td><a href="https://anibal-amiot.com/tools/codage_six_traits_quatre_axes.py">tools/codage_six_traits_quatre_axes.py</a></td><td>vérifié par la CI (le script échoue si le résultat ne tient plus)</td><td><code class="sortie">OK    codage à six traits entre les cases : 4 cubes de profil (8×2, 16×5), 128 grilles, 2 familles de 64 grilles chacun.</code></td></tr>
+    <tr><td>Quels cubes à quatre axes portent la grammaire à six niveaux : 1 cube entre les cases (720 cartes sur 720) et 5 cubes sur le milieu des cases (2 160 cartes sur 50 400 chacun) ; 672 formes, dont 640 hors des 288</td><td><a href="https://anibal-amiot.com/tools/grammaire_six_niveaux_quatre_axes.py">tools/grammaire_six_niveaux_quatre_axes.py</a></td><td>vérifié par la CI (le script échoue si le résultat ne tient plus)</td><td><code class="sortie">OK    grammaire à six niveaux entre les cases : 5 cubes, 720 cartes possibles ; nombre de cartes qui satisfont le critère (16 cases mobiles et 8 du socle par niveau), cubes par nombre : {&quot;720&quot;: 1, &quot;0&quot;: 4}.</code></td></tr>
+  </tbody></table>
+</main>
+<!-- @main:end -->
+<!-- @navtiles:start — engendré depuis scripts/nav-tiles.js, ne pas éditer ici (voir scripts/build-header.js) -->
+<div class="note">
+    <div class="nav-tiles nav-tiles-accueil nav-fixes">
+      <a class="nav-tile" href="index.html"><img class="nav-tile-icon" src="assets/nav-icons/accueil.png" alt="" width="72" height="72" loading="lazy"><span class="nav-tile-body"><span class="nav-tile-label">Accueil</span><span class="nav-tile-excerpt">Le livre, ses planches et l'ensemble des outils.</span></span></a>
+      <a class="nav-tile" href="articles.html"><img class="nav-tile-icon" src="assets/nav-icons/articles.png" alt="" width="72" height="72" loading="lazy"><span class="nav-tile-body"><span class="nav-tile-label">Articles</span><span class="nav-tile-excerpt">Réflexions et recherches autour de La Livrée d'Hermès.</span></span></a>
+    </div>
+
+    <div class="footer-caduceus">
+      <picture><source srcset="assets/logo-caducee-fixe.png" media="(prefers-reduced-motion: reduce)"><img src="assets/logo-caducee.gif" alt="La Livrée d'Hermès" width="420" height="594" loading="lazy"></picture>
+    </div>
+    <a class="site-nav-btn" href="https://anibal-amiot.com/soutenir.html" style="display:inline-block; margin:14px 0;" title="Soutenez la Livrée d'Hermès à prix libre : tout reste libre sous CC BY-NC 4.0, votre soutien finance la suite du projet.">Devenir Soutien</a>
+
+    <nav class="nav-categories" aria-label="Pages du site">
+      <details class="nav-cat">
+        <summary><span class="nav-cat-titre">Galeries</span><span class="nav-cat-nombre">4</span></summary>
+        <ul>
+          <li><a href="galerie-animations.html"><span class="nav-cat-label">Galerie d'animations</span><span class="nav-cat-texte">Les animations des collections de fonds, en six groupes : à regarder, à prévisualiser, à télécharger en MP4.</span></a></li>
+          <li><a href="galerie-bicolore.html"><span class="nav-cat-label">Galerie bicolore</span><span class="nav-cat-texte">142 motifs bicolores engendrés par les axes et fermés sur le cube — maille, pavage, export.</span></a></li>
+          <li><a href="galerie-patterns-unifies.html"><span class="nav-cat-label">Galerie tricolore</span><span class="nav-cat-texte">Patterns unifiés, engendrés par mélange de teintes — sélectionnez un motif pour voir son pavage.</span></a></li>
+          <li><a href="fonds-ecran.html"><span class="nav-cat-label">Défilé</span><span class="nav-cat-texte">Le Défilé enchaîne les motifs en plein écran, au rythme du son ou d’un minuteur réglable : choisissez une catégorie, puis lancez.</span></a></li>
+        </ul>
+      </details>
+      <details class="nav-cat">
+        <summary><span class="nav-cat-titre">Animations</span><span class="nav-cat-nombre">3</span></summary>
+        <ul>
+          <li><a href="galerie-animations.html"><span class="nav-cat-label">Galerie d'animations</span><span class="nav-cat-texte">Les animations des collections de fonds, en six groupes : à regarder, à prévisualiser, à télécharger en MP4.</span></a></li>
+          <li><a href="fonds-ecran.html"><span class="nav-cat-label">Fond d'écran</span><span class="nav-cat-texte">Fonds d'écran textiles plein écran, réactifs au son ou en mode méditatif à rythme réglable.</span></a></li>
+          <li><a href="musique-chladni.html"><span class="nav-cat-label">Voir sa musique</span><span class="nav-cat-texte">Choisissez un morceau, un fichier ou le micro : la page cherche le motif de La Livrée d’Hermès dont le spectre ressemble le plus à celui du son.</span></a></li>
+        </ul>
+      </details>
+      <details class="nav-cat">
+        <summary><span class="nav-cat-titre">Tirages</span><span class="nav-cat-nombre">4</span></summary>
+        <ul>
+          <li><a href="tirage-livree-hermes.html"><span class="nav-cat-label">Tirage du Yi King</span><span class="nav-cat-texte">Tirez un hexagramme au hasard et découvrez son carré, ou parcourez l'échiquier des 64 mutations.</span></a></li>
+          <li><a href="360-calques.html"><span class="nav-cat-label">360 calques</span><span class="nav-cat-texte">Tirez et téléchargez les calques d'impression, prêts à imprimer.</span></a></li>
+          <li><a href="telechargements.html"><span class="nav-cat-label">Motifs SVG</span><span class="nav-cat-texte">Téléchargez les calques d'impression en 4 catégories de combinaisons de traits, au format SVG.</span></a></li>
+          <li><a href="hexagrammes/"><span class="nav-cat-label">Hexagrammes</span><span class="nav-cat-texte">Les 64 hexagrammes du Yi-King : jugement, trigrammes et carré magique pour chacun.</span></a></li>
+        </ul>
+      </details>
+      <details class="nav-cat">
+        <summary><span class="nav-cat-titre">Outils créatifs</span><span class="nav-cat-nombre">8</span></summary>
+        <ul>
+          <li><a href="creation-motifs-yi-king.html"><span class="nav-cat-label">Créer un motif</span><span class="nav-cat-texte">Composez vos propres motifs textiles à partir des 60 images du Yi King.</span></a></li>
+          <li><a href="bicolore.html"><span class="nav-cat-label">Motifs bicolores</span><span class="nav-cat-texte">Composez une cellule 12×12, six niveaux, chacun sa famille et sa teinte.</span></a></li>
+          <li><a href="creation-bicolore-v2.html"><span class="nav-cat-label">Motifs bicolores v2</span><span class="nav-cat-texte">La seconde découpe des diagonales (YA/AY), vocabulaire et statuts du demi-décalage — à côté de l’outil v1.</span></a></li>
+          <li><a href="encodeur.html"><span class="nav-cat-label">Encodeur</span><span class="nav-cat-texte">Encodage stéganographique géométrique par double référent, croix ansée et Jacquard.</span></a></li>
+          <li><a href="carter-demo.html"><span class="nav-cat-label">Carter Random</span><span class="nav-cat-texte">Démo interactive : la grille et les référents dérivés de la clé.</span></a></li>
+          <li><a href="unified-patterns.html"><span class="nav-cat-label">Magic quadricolore</span><span class="nav-cat-texte">Les 64 motifs des hexagrammes, personnalisables et téléchargeables en haute résolution.</span></a></li>
+          <li><a href="chladni.html"><span class="nav-cat-label">Cymatique</span><span class="nav-cat-texte">Le pavage dont la fréquence spatiale se rapproche le plus du son que vous émettez.</span></a></li>
+          <li><a href="outils.html"><span class="nav-cat-label">Outils</span><span class="nav-cat-texte">Tous les outils interactifs du site, réunis en un seul endroit.</span></a></li>
+        </ul>
+      </details>
+      <details class="nav-cat">
+        <summary><span class="nav-cat-titre">À propos du projet</span><span class="nav-cat-nombre">8</span></summary>
+        <ul>
+          <li><a href="la-livree-d-hermes.html"><span class="nav-cat-label">Le traité</span><span class="nav-cat-texte">Le traité et ses éditions traduites, les hexagrammes et le lexique.</span></a></li>
+          <li><a href="a-propos.html"><span class="nav-cat-label">À propos</span><span class="nav-cat-texte">L'auteur et son livre, au croisement de la philosophie, des mathématiques et des sciences appliquées.</span></a></li>
+          <li><a href="lexique.html"><span class="nav-cat-label">Lexique</span><span class="nav-cat-texte">Dix notions clés pour comprendre La Livrée d'Hermès.</span></a></li>
+          <li><a href="profil.html"><span class="nav-cat-label">Profil documentaire</span><span class="nav-cat-texte">Brevets et 63 dessins et modèles déposés à l'INPI, couvrant les carrés d'ordre 12.</span></a></li>
+          <li><a href="contact.html"><span class="nav-cat-label">Contact</span><span class="nav-cat-texte">Contactez l'auteur pour un projet ou une commande de motifs et tirages textiles.</span></a></li>
+          <li><a href="soutenir.html"><span class="nav-cat-label">Soutenir</span><span class="nav-cat-texte">Soutenir La Livrée d'Hermès à prix libre : le site et son contenu restent gratuits.</span></a></li>
+          <li><a href="chiffres-et-sources.html"><span class="nav-cat-label">Chiffres et sources</span><span class="nav-cat-texte">Chaque chiffre du site, le script qui le reproduit et la ligne qu'il imprime.</span></a></li>
+          <li><a href="travaux.html"><span class="nav-cat-label">Travaux</span><span class="nav-cat-texte">Les dépôts, le code et les articles soumis, chacun horodaté et ouvert.</span></a></li>
+        </ul>
+      </details>
+    </nav>
+
+    <div class="center-logo-slot center-logo-slot-bottom">
+      <picture><source srcset="assets/logo-static-fixe.png" media="(prefers-reduced-motion: reduce)"><img src="assets/logo-static.gif" alt="La Livrée d'Hermès" width="176" height="176" loading="lazy"></picture>
+    </div>
+
+    <div class="credit-line">
+      <span>© <span id="credit-year">2026</span> Anibal Edelberto Amiot — CC BY-NC 4.0</span>
+      <span class="credit-sep">·</span>
+      <span>Créé en collaboration avec Claude</span>
+    </div>
+
+    <div class="footer-title-logo">
+      <img src="assets/title-logo-footer.png" alt="La Livrée d'Hermès" width="264" height="65" loading="lazy">
+    </div>
+  </div>
+<!-- @navtiles:end -->
+<!-- @footer:start — engendré depuis includes/, ne pas éditer ici (voir scripts/build-header.js) -->
+<footer class="site-footer">
+  <nav class="site-footer-nav" aria-label="Pied de page">
+    <a href="./">Accueil</a>
+    <a href="la-livree-d-hermes.html">Le traité</a>
+    <a href="hexagrammes/">Hexagrammes</a>
+    <a href="fr/motifs/">Motifs</a>
+    <a href="lexique.html">Lexique</a>
+    <a href="articles.html">Articles</a>
+    <a href="outils.html">Outils</a>
+    <a href="a-propos.html">À propos</a>
+    <a href="profil.html">Profil documentaire</a>
+    <a href="travaux.html">Travaux</a>
+    <a href="research/" hreflang="en">État des travaux (en anglais)</a>
+    <a href="contact.html">Contact</a>
+    <a href="soutenir.html">Soutenir</a>
+    <a href="recherche.html">Rechercher</a>
+  </nav>
+  <p class="site-footer-agents">
+    <a href="https://anibal-amiot.com/llms.txt">llms.txt</a>
+    · <a href="https://anibal-amiot.com/sitemap.xml">sitemap.xml</a>
+    · <a href="https://anibal-amiot.com/robots.txt">robots.txt</a>
+    · <a href="https://anibal-amiot.com/chiffres-et-sources.html">chiffres-et-sources.html</a>
+    · <a href="https://anibal-amiot.com/travaux.html">travaux.html</a>
+    · <a href="https://anibal-amiot.com/pour-les-agents.html" hreflang="fr">pour-les-agents.html</a> (fr)
+  </p>
+  <p class="site-footer-licence">
+    Contenus sous <a href="https://creativecommons.org/licenses/by-nc/4.0/" rel="license noopener" target="_blank">CC BY-NC 4.0</a>
+    · code sous AGPL v3, licence commerciale sur demande
+    · <a href="https://doi.org/10.5281/zenodo.22722485" rel="noopener" target="_blank">DOI 10.5281/zenodo.22722485</a>
+  </p>
+</footer>
+<!-- @footer:end -->
+</div>
+</body>
+</html>

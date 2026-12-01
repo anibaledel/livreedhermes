@@ -2671,6 +2671,7 @@
     "tools/pins/fabriquer_gris.mjs",
     "tools/pins/fabriquer_lot03.mjs",
     "tools/releve_texte_rouge.mjs",
+    "tools/test_lisibilite_agents.mjs",
     "tools/video_reference.mjs"
    ],
    "etat": "actif",
@@ -3489,6 +3490,18 @@
    "utilise_par": [],
    "etat": "ponctuel",
    "sait_echouer": false
+  },
+  {
+   "fichier": "tools/test_lisibilite_agents.mjs",
+   "role": "« lecteur sans JavaScript » (prompt 330) : chaque page clé est récupérée par un simple GET, sans exécuter de JavaScript, et le texte servi est compté tel qu'un lecteur automatique le voit.",
+   "lit": [],
+   "ecrit": [],
+   "appele_par": [
+    "check-travaux.yml"
+   ],
+   "utilise_par": [],
+   "etat": "actif",
+   "sait_echouer": true
   },
   {
    "fichier": "tools/tous_croisements.py",

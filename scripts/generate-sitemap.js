@@ -108,6 +108,8 @@ const STATIC_PAGES = [
   // 'soutenir.html' : dans le groupe « soutien » de scripts/langues.js (lot « six langues »), avec ses alternates.
   // 'encodeur.html' : dans le groupe « outil-encodeur » de scripts/langues.js (étape 2).
   { loc: `${SITE}/carter-demo.html`, file: 'carter-demo.html', changefreq: 'monthly', priority: '0.4' },
+  // Page statique pour les lecteurs automatiques (prompt 330) : engendrée par scripts/build-pour-les-agents.js.
+  { loc: `${SITE}/pour-les-agents.html`, file: 'pour-les-agents.html', changefreq: 'monthly', priority: '0.6' },
   // État des travaux (tools/build_research.py) : le lastmod est la date `updated` de research/status.json,
   // la date de l'état décrit et non celle du dernier commit du fichier.
   { loc: `${SITE}/research/`, file: 'research/index.html', changefreq: 'weekly', priority: '0.8',
