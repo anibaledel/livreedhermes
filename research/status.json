@@ -1,5 +1,5 @@
 {
-  "updated": "2026-11-05",
+  "updated": "2026-12-01",
   "author": {
     "name": "Anibal Edelberto Amiot",
     "orcid": "0009-0002-6414-9448",
@@ -56,9 +56,9 @@
       "title": "The Ansate Cross: Even-Order Realisation and Singly Even Colour Symmetry",
       "summary_en": "A pointwise four-class protocol for even-order magic squares: a common realisation theorem, the strict case, colour symmetry at singly even orders 6t (t odd), and growth by a periodic antipodal support. English and French, revision 223.",
       "summary_fr": "Un protocole ponctuel à quatre classes pour les carrés magiques d'ordre pair : théorème commun de réalisation, cas strict, symétrie de couleur aux ordres simplement pairs 6t (t impair), croissance par un support antipodal périodique. Anglais et français, révision 223.",
-      "version": "223", "date": "2026-11-05",
+      "version": "223.1", "date": "2026-12-01",
       "status_en": "Preprint", "status_fr": "Prépublication",
-      "doi": "10.5281/zenodo.23269974", "version_doi": "10.5281/zenodo.23978781", "license": "CC BY 4.0 (texts), AGPL-3.0 (code)", "pending": false
+      "doi": "10.5281/zenodo.23269974", "version_doi": "10.5281/zenodo.24706412", "license": "CC BY 4.0 (texts), AGPL-3.0 (code)", "pending": false
     },
     {
       "id": "ansate-cross-code", "group": "Ansate cross and even-order magic squares", "type": "software",
@@ -149,6 +149,42 @@
       "version": "2026.11.05", "date": "2026-11-05",
       "status_en": "Published", "status_fr": "Publié",
       "doi": "10.5281/zenodo.22945021", "version_doi": "10.5281/zenodo.23986580", "pending": false
+    },
+    {
+      "id": "ansate-cross-scripts", "group": "Ansate cross and even-order magic squares", "type": "software",
+      "title": "The Ansate Cross: Even-Order Realisation and Singly Even Colour Symmetry — verification scripts",
+      "summary_en": "The verification scripts that supplement the paper: the independent order-six audit, the standalone check of the order-six manuscript v3.5, the grids of orders 18 and 30, and the verification programs of the code record 22866061. Code under AGPL-3.0-only; the reference data drawn from the book under CC BY-NC 4.0.",
+      "summary_fr": "Les scripts de vérification qui accompagnent l'article : l'audit indépendant d'ordre six, la vérification autonome du manuscrit d'ordre six v3.5, les grilles d'ordres 18 et 30 et les programmes de vérification du dépôt de code 22866061. Code sous AGPL-3.0-only ; les données de référence tirées du livre sous CC BY-NC 4.0.",
+      "version": "1.0.0", "date": "2026-12-01",
+      "status_en": "Published", "status_fr": "Publié",
+      "doi": "10.5281/zenodo.24706381", "version_doi": "10.5281/zenodo.24706382", "license": "AGPL-3.0 (code), CC BY-NC 4.0 (data)", "pending": false
+    },
+    {
+      "id": "four-axis-3200", "group": "Patterns, axes and level sets", "type": "dataset",
+      "title": "The 3,200 four-axis forms of three-colour 12×12 tilings with axes through cell centres — complete dataset (non-commercial use only)",
+      "summary_en": "The 3,200 three-colour 12 × 12 forms whose four mirror axes pass through the centres of the cells, from the 6,400 perfect grids of audit297.py (15 cubes), sorted by the six-trait code into 100 families of 32 forms. Data only (text, JSON, CSV), CC BY-NC 4.0.",
+      "summary_fr": "Les 3 200 formes 12 × 12 à trois couleurs dont les quatre axes de miroir passent par le centre des cases, tirées des 6 400 grilles parfaites de audit297.py (15 cubes), rangées par le code à six traits en 100 familles de 32 formes. Données seulement (texte, JSON, CSV), CC BY-NC 4.0.",
+      "version": "1.0.0", "date": "2026-12-01",
+      "status_en": "Published", "status_fr": "Publié",
+      "doi": "10.5281/zenodo.24708017", "version_doi": "10.5281/zenodo.24708018", "license": "CC BY-NC 4.0", "pending": false
+    },
+    {
+      "id": "geo-pad-code", "group": "Patterns, axes and level sets", "type": "software",
+      "title": "Geometric one-time pad protocol — verification code",
+      "summary_en": "Python verification code for a geometric one-time pad on the unified three-colour 12 × 12 grids: GF(2) parity codes, an HMAC-SHA-256 tag, and the protocol tests; version 1.0.7 is the review dossier of revision 9 with its construction notes and run log. AGPL-3.0-only.",
+      "summary_fr": "Code de vérification en Python d'un masque à usage unique géométrique sur les grilles unifiées 12 × 12 à trois couleurs : codes de parité sur GF(2), étiquette HMAC-SHA-256 et tests du protocole ; la version 1.0.7 est le dossier de revue de la révision 9, avec ses notes de construction et son journal d'exécution. AGPL-3.0-only.",
+      "version": "1.0.7", "date": "2026-12-01",
+      "status_en": "Published", "status_fr": "Publié",
+      "doi": "10.5281/zenodo.24708069", "version_doi": "10.5281/zenodo.24714921", "license": "AGPL-3.0", "pending": false
+    },
+    {
+      "id": "geo-pad-note", "group": "Patterns, axes and level sets", "type": "article",
+      "title": "A Geometric One-Time Pad on Unified Grids: Passive Secrecy, Key Management and Replay Rejection",
+      "summary_en": "A note on a one-time pad built on the unified three-colour 12 × 12 grids: passive secrecy for fresh single-use masks, key management and replay rejection, with HMAC-SHA-256 authentication over canonical grids. It claims no computational security beyond the assumptions it lists. Version 4, CC BY 4.0.",
+      "summary_fr": "Une note sur un masque à usage unique construit sur les grilles unifiées 12 × 12 à trois couleurs : secret passif pour des masques neufs à usage unique, gestion des clés et rejet des rejeux, avec authentification HMAC-SHA-256 sur les grilles canoniques. Elle ne revendique aucune sécurité computationnelle au-delà des hypothèses qu'elle énonce. Version 4, CC BY 4.0.",
+      "version": "4", "date": "2026-12-01",
+      "status_en": "Published", "status_fr": "Publié",
+      "doi": "10.5281/zenodo.24708406", "version_doi": "10.5281/zenodo.24710144", "license": "CC BY 4.0", "pending": false
     }
   ]
 }

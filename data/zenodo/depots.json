@@ -1,6 +1,6 @@
 {
  "format_version": "zenodo-miroir-v1",
- "recupere_le_utc": "2026-11-30T15:55:35+00:00",
+ "recupere_le_utc": "2026-12-01T16:00:00+00:00",
  "source": "https://zenodo.org/api/records/<id>",
  "_doc": "Reponses brutes de l'API Zenodo (zenodo-brut/) et vue normalisee. Recupere depuis le conteneur d'Anibal, zenodo.org etant refuse a l'environnement Claude Code. Les descriptions sont le texte d'Anibal : recopiees, non reformulees.",
  "depots": [
@@ -1593,7 +1593,7 @@
   },
   {
    "titre_registre": "The Ansate Cross: Even-Order Realisation and Singly Even Colour Symmetry",
-   "conceptDoi": "10.5281/zenodo.23269974",
+   "conceptDoi": null,
    "versionDoi_registre": "10.5281/zenodo.23978781",
    "versionDoi_reel": "10.5281/zenodo.23978781",
    "ecart": "aucun",
@@ -1664,7 +1664,9 @@
      "checksum": "md5:4bfd9642110c3aa28d2ae03e3de1a10c",
      "lien": "https://zenodo.org/api/records/23978781/files/protocole-general-rev223.zip/content"
     }
-   ]
+   ],
+   "version_anterieure_de": "10.5281/zenodo.23269974",
+   "_doc": "Version antérieure de 10.5281/zenodo.23269974, remplacée par 10.5281/zenodo.24706412 : gardée pour mémoire. Sans conceptDoi, elle n'entre pas dans la comparaison du registre."
   },
   {
    "titre_registre": "The Ansate Cross — verification code for a self-constructing method of order-6 magic squares",
@@ -2718,6 +2720,330 @@
      "octets": 804148,
      "checksum": "md5:2703838552e5fe923d0be0f29012fead",
      "lien": "https://zenodo.org/api/records/24689476/files/formes-quatre-axes-288-v1.3.zip/content"
+    }
+   ]
+  },
+  {
+   "titre_registre": "The Ansate Cross: Even-Order Realisation and Singly Even Colour Symmetry — verification scripts",
+   "conceptDoi": "10.5281/zenodo.24706381",
+   "versionDoi_registre": "10.5281/zenodo.24706382",
+   "versionDoi_reel": "10.5281/zenodo.24706382",
+   "ecart": "aucun",
+   "id_version": 24706382,
+   "titre": "The Ansate Cross: Even-Order Realisation and Singly Even Colour Symmetry — verification scripts",
+   "publication_date": "2026-12-01",
+   "version": "1.0.0",
+   "licence": "apgl-v3",
+   "type": "Software",
+   "createurs": [
+    {
+     "nom": "Amiot, Anibal Edelberto",
+     "orcid": "0009-0002-6414-9448"
+    }
+   ],
+   "description_html": "<p>Verification scripts for the ansate cross articles: the independent audit of the order-six results (256 sources, canonical transport, order-18 figures, block dictionary, vector atlases), the standalone check of the focused order-six manuscript v3.5, the check of the grids of orders 18 and 30, the verification programs of the code record 10.5281/zenodo.22866061 (version 4.0.1), the verification files of the review folder of revision 223, and the scripts that previously came with the paper record 10.5281/zenodo.23269974 (protocole-general/tools/).</p><p>This record supplements the paper &laquo;The Ansate Cross: Even-Order Realisation and Singly Even Colour Symmetry&raquo; (https://doi.org/10.5281/zenodo.23269974, CC BY 4.0). The texts of the papers are not in this archive. Licence: AGPL-3.0-only; every Python script carries an SPDX header; the full licence text is in LICENSE. A commercial licence is available from the author on request. Exception: the reference data files referent_256_v3.json and referent_360_v3.json (data drawn from the book, five copies) are under CC BY-NC 4.0, not AGPL; so are data/elements-052.json and the files of audit/output/ derived from them (sources256.json, dictionary_tiles.json, dictionary_table.csv and the atlas256-*.svg written by audit/run_all.py). The code stays under AGPL-3.0-only.</p><p>Requirements: Python 3.9 or later; NumPy for the audit; the standard library only for verification-v3.5/verify_v35.py. SHA256SUMS lists the SHA-256 of every file except itself. See README.md for the folders and the commands.</p>",
+   "description_texte": "Verification scripts for the ansate cross articles: the independent audit of the order-six results (256 sources, canonical transport, order-18 figures, block dictionary, vector atlases), the standalone check of the focused order-six manuscript v3.5, the check of the grids of orders 18 and 30, the verification programs of the code record 10.5281/zenodo.22866061 (version 4.0.1), the verification files of the review folder of revision 223, and the scripts that previously came with the paper record 10.5281/zenodo.23269974 (protocole-general/tools/).\n\nThis record supplements the paper «The Ansate Cross: Even-Order Realisation and Singly Even Colour Symmetry» (https://doi.org/10.5281/zenodo.23269974, CC BY 4.0). The texts of the papers are not in this archive. Licence: AGPL-3.0-only; every Python script carries an SPDX header; the full licence text is in LICENSE. A commercial licence is available from the author on request. Exception: the reference data files referent_256_v3.json and referent_360_v3.json (data drawn from the book, five copies) are under CC BY-NC 4.0, not AGPL; so are data/elements-052.json and the files of audit/output/ derived from them (sources256.json, dictionary_tiles.json, dictionary_table.csv and the atlas256-*.svg written by audit/run_all.py). The code stays under AGPL-3.0-only.\n\nRequirements: Python 3.9 or later; NumPy for the audit; the standard library only for verification-v3.5/verify_v35.py. SHA256SUMS lists the SHA-256 of every file except itself. See README.md for the folders and the commands.",
+   "descriptions_additionnelles": [],
+   "titres_traduits": [],
+   "mots_cles": [
+    "magic squares",
+    "singly even order",
+    "colour symmetry",
+    "combinatorial construction",
+    "verification",
+    "ansate cross"
+   ],
+   "oeuvres_liees": [
+    {
+     "identifier": "10.5281/zenodo.23269974",
+     "relation": "isSupplementTo",
+     "scheme": "doi"
+    }
+   ],
+   "fichiers": [
+    {
+     "nom": "ansate-cross-scripts-1.0.0.zip",
+     "octets": 986580,
+     "checksum": "md5:e2d1e159518393264104bd84798107c3",
+     "lien": "https://zenodo.org/api/records/24706382/files/ansate-cross-scripts-1.0.0.zip/content"
+    }
+   ]
+  },
+  {
+   "titre_registre": "The Ansate Cross: Even-Order Realisation and Singly Even Colour Symmetry",
+   "conceptDoi": "10.5281/zenodo.23269974",
+   "versionDoi_registre": "10.5281/zenodo.24706412",
+   "versionDoi_reel": "10.5281/zenodo.24706412",
+   "ecart": "aucun",
+   "id_version": 24706412,
+   "titre": "The Ansate Cross: Even-Order Realisation and Singly Even Colour Symmetry",
+   "publication_date": "2026-12-01",
+   "version": "223.1",
+   "licence": "cc-by-4.0",
+   "type": "Preprint",
+   "createurs": [
+    {
+     "nom": "Amiot, Anibal Edelberto",
+     "orcid": "0009-0002-6414-9448"
+    }
+   ],
+   "description_html": "<p class=\"FirstParagraph\"><span>A pointwise protocol for even-order magic squares. Each cell of an even-order grid receives one of four classes, and its value follows from its coordinates and its class alone.</span></p>\n<p class=\"MsoBodyText\"><span>Version 1.0 held the paper and its twenty-nine scripts; they remain in the earlier versions of this record. The scripts of the current text are in the companion code record 10.5281/zenodo.24706381.</span></p>\n<p class=\"MsoBodyText\"><span>The protocol has since become the common framework of the Ansate Cross article, which covers: - the common realisation theorem for even orders; - the strict case I as a special case; - gnomons; - the balanced symmetric families.</span></p>\n<p class=\"MsoBodyText\"><span>This version holds the paper only: the current text of that article, revision 223 (5 November 2026), in English and French (PDF and Markdown source). The scripts, data, proof folders and the independent audit are in the companion code record 10.5281/zenodo.24706381; the earlier code record is 10.5281/zenodo.22866061.</span></p>\n<p class=\"MsoBodyText\"><span>Quick checks, with no solver needed, are in the companion code record: python3 protocole-general/tools/verifie_temoins.py; python3 protocole-general/tools/construction.py; python3 protocole-general/tools/fibres.py.</span></p>\n<p class=\"MsoBodyText\"><span>Licences: this record (the paper) under CC BY 4.0; the scripts are in the code record under AGPL-3.0-only.</span></p>\n<p><strong>Author.</strong> Anibal Edelberto Amiot &mdash; ORCID 0009-0002-6414-9448 &mdash; Wikidata Q141191562 &mdash; <a href=\"https://anibal-amiot.com/\">anibal-amiot.com</a>.</p>\n<p>Page on the author's site: <a href=\"https://anibal-amiot.com/travaux/ansate-cross-even-order-realisation/\">https://anibal-amiot.com/travaux/ansate-cross-even-order-realisation/</a>.</p>",
+   "description_texte": "A pointwise protocol for even-order magic squares. Each cell of an even-order grid receives one of four classes, and its value follows from its coordinates and its class alone.\n\nVersion 1.0 held the paper and its twenty-nine scripts; they remain in the earlier versions of this record. The scripts of the current text are in the companion code record 10.5281/zenodo.24706381.\n\nThe protocol has since become the common framework of the Ansate Cross article, which covers: - the common realisation theorem for even orders; - the strict case I as a special case; - gnomons; - the balanced symmetric families.\n\nThis version holds the paper only: the current text of that article, revision 223 (5 November 2026), in English and French (PDF and Markdown source). The scripts, data, proof folders and the independent audit are in the companion code record 10.5281/zenodo.24706381; the earlier code record is 10.5281/zenodo.22866061.\n\nQuick checks, with no solver needed, are in the companion code record: python3 protocole-general/tools/verifie_temoins.py; python3 protocole-general/tools/construction.py; python3 protocole-general/tools/fibres.py.\n\nLicences: this record (the paper) under CC BY 4.0; the scripts are in the code record under AGPL-3.0-only.\n\nAuthor. Anibal Edelberto Amiot — ORCID 0009-0002-6414-9448 — Wikidata Q141191562 — anibal-amiot.com.\n\nPage on the author's site: https://anibal-amiot.com/travaux/ansate-cross-even-order-realisation/.",
+   "descriptions_additionnelles": [],
+   "titres_traduits": [],
+   "mots_cles": [
+    "magic squares",
+    "even order",
+    "singly even order",
+    "four-class labelling",
+    "ansate cross",
+    "pointwise construction",
+    "parity obstruction",
+    "orbit decomposition",
+    "classification",
+    "reproducible verification",
+    "La Livrée d'Hermès"
+   ],
+   "oeuvres_liees": [
+    {
+     "identifier": "10.5281/zenodo.22722485",
+     "relation": "isDocumentedBy",
+     "resource_type": "publication-book",
+     "scheme": "doi"
+    },
+    {
+     "identifier": "10.5281/zenodo.22866061",
+     "relation": "isSupplementedBy",
+     "resource_type": "software",
+     "scheme": "doi"
+    },
+    {
+     "identifier": "10.5281/zenodo.22862110",
+     "relation": "references",
+     "resource_type": "publication-preprint",
+     "scheme": "doi"
+    },
+    {
+     "identifier": "https://anibal-amiot.com/travaux/ansate-cross-even-order-realisation/",
+     "relation": "isDocumentedBy",
+     "scheme": "url"
+    },
+    {
+     "identifier": "10.5281/zenodo.24706381",
+     "relation": "isSupplementedBy",
+     "resource_type": "software",
+     "scheme": "doi"
+    }
+   ],
+   "fichiers": [
+    {
+     "nom": "ansate-cross-rev223-fr.pdf",
+     "octets": 540896,
+     "checksum": "md5:523f6f0c4a7acf8635cfb583bcc57647",
+     "lien": "https://zenodo.org/api/records/24706412/files/ansate-cross-rev223-fr.pdf/content"
+    },
+    {
+     "nom": "ansate-cross-rev223-en.pdf",
+     "octets": 568345,
+     "checksum": "md5:337f02b7fef241b3eb31d504c44e3a43",
+     "lien": "https://zenodo.org/api/records/24706412/files/ansate-cross-rev223-en.pdf/content"
+    },
+    {
+     "nom": "regularity-eighteen.pdf",
+     "octets": 13527,
+     "checksum": "md5:f07fc637d53de0f4f8978b33bd60147f",
+     "lien": "https://zenodo.org/api/records/24706412/files/regularity-eighteen.pdf/content"
+    },
+    {
+     "nom": "atlas-256.png",
+     "octets": 152569,
+     "checksum": "md5:4152ecf60a9711365fb3e23fceff93dd",
+     "lien": "https://zenodo.org/api/records/24706412/files/atlas-256.png/content"
+    },
+    {
+     "nom": "README.md",
+     "octets": 1907,
+     "checksum": "md5:9d9eb20d47ac89b38a50744702684798",
+     "lien": "https://zenodo.org/api/records/24706412/files/README.md/content"
+    },
+    {
+     "nom": "deux-croix-apercu.pdf",
+     "octets": 8910,
+     "checksum": "md5:6d14d3d59a50d713c280189167f071da",
+     "lien": "https://zenodo.org/api/records/24706412/files/deux-croix-apercu.pdf/content"
+    },
+    {
+     "nom": "seed-six.pdf",
+     "octets": 16684,
+     "checksum": "md5:077228832a5b95a33063758ac4621a2f",
+     "lien": "https://zenodo.org/api/records/24706412/files/seed-six.pdf/content"
+    },
+    {
+     "nom": "regularity-eighteen.png",
+     "octets": 67968,
+     "checksum": "md5:4243a8baf01dba4d16e227d98f1e72d9",
+     "lien": "https://zenodo.org/api/records/24706412/files/regularity-eighteen.png/content"
+    },
+    {
+     "nom": "deux-croix-six.png",
+     "octets": 116039,
+     "checksum": "md5:4eec75619cedcafa4e434dfc6f719cdd",
+     "lien": "https://zenodo.org/api/records/24706412/files/deux-croix-six.png/content"
+    },
+    {
+     "nom": "ansate-cross-rev223-fr.md",
+     "octets": 45314,
+     "checksum": "md5:b35d9b27d873f4ad78289a0f2324135a",
+     "lien": "https://zenodo.org/api/records/24706412/files/ansate-cross-rev223-fr.md/content"
+    },
+    {
+     "nom": "ansate-cross-rev223-en.md",
+     "octets": 39677,
+     "checksum": "md5:fd49055d5b57f687e7983846ef57a53f",
+     "lien": "https://zenodo.org/api/records/24706412/files/ansate-cross-rev223-en.md/content"
+    },
+    {
+     "nom": "seed-six.png",
+     "octets": 72614,
+     "checksum": "md5:cca1f7a427269e4a672490d08b693880",
+     "lien": "https://zenodo.org/api/records/24706412/files/seed-six.png/content"
+    }
+   ]
+  },
+  {
+   "titre_registre": "The 3,200 four-axis forms of three-colour 12×12 tilings with axes through cell centres — complete dataset (non-commercial use only)",
+   "conceptDoi": "10.5281/zenodo.24708017",
+   "versionDoi_registre": "10.5281/zenodo.24708018",
+   "versionDoi_reel": "10.5281/zenodo.24708018",
+   "ecart": "aucun",
+   "id_version": 24708018,
+   "titre": "The 3,200 four-axis forms of three-colour 12×12 tilings with axes through cell centres — complete dataset (non-commercial use only)",
+   "publication_date": "2026-12-01",
+   "version": "1.0.0",
+   "licence": "cc-by-nc-4.0",
+   "type": "Dataset",
+   "createurs": [
+    {
+     "nom": "Amiot, Anibal Edelberto",
+     "orcid": "0009-0002-6414-9448"
+    }
+   ],
+   "description_html": "<p><strong>Non-commercial use only (CC BY-NC 4.0).</strong> The complete set of <strong>3,200 three-colour 12 &times; 12 tilings with four mirror axes</strong> whose axes pass <strong>through the centres of the cells</strong> (reflections c &rarr; &minus;c, r &rarr; &minus;r, (r, c) &rarr; (c, r) and (r, c) &rarr; (&minus;c, &minus;r), modulo 12), with a single motif in the tiling (the half-period shift (6, 6) exchanges the tints V and M and fixes O) and 48 / 48 / 48 cells per tint. Enumeration with audit297.py gives 6,400 perfect grids in 15 cubes; a grid and its V&harr;M complement (its translate by (6, 6)) make one form, hence 3,200 forms, sorted by the six-trait code into 100 families of 32 forms.</p><p><strong>Contents.</strong> data/: one line per form (id:row/row/&hellip;, \"\\n\" between forms), the same forms in JSON (complement, cube, family) and in CSV; LICENSE (CC BY-NC 4.0); SHA256SUMS.txt; README.md (French and English) and LISEZMOI.md (French). The archive holds data and documentation only, no script. The 6,400 perfect grids are computed by audit297.py of the package &laquo;Geometric one-time pad protocol &mdash; verification code&raquo; (AGPL-3.0-only, 10.5281/zenodo.24708070). All checks conform: 3,200 distinct forms, 6,400 grids, exactly 100 families of 32 forms. No meaning is attributed to the patterns.</p><p><strong>Licence.</strong> CC BY-NC 4.0, non-commercial use only.</p><p><strong>Author.</strong> Anibal Edelberto Amiot &mdash; ORCID 0009-0002-6414-9448 &mdash; <a href=\"https://anibal-amiot.com/\">anibal-amiot.com</a>.</p>",
+   "description_texte": "Non-commercial use only (CC BY-NC 4.0). The complete set of 3,200 three-colour 12 × 12 tilings with four mirror axes whose axes pass through the centres of the cells (reflections c → −c, r → −r, (r, c) → (c, r) and (r, c) → (−c, −r), modulo 12), with a single motif in the tiling (the half-period shift (6, 6) exchanges the tints V and M and fixes O) and 48 / 48 / 48 cells per tint. Enumeration with audit297.py gives 6,400 perfect grids in 15 cubes; a grid and its V↔M complement (its translate by (6, 6)) make one form, hence 3,200 forms, sorted by the six-trait code into 100 families of 32 forms.\n\nContents. data/: one line per form (id:row/row/…, \"\\n\" between forms), the same forms in JSON (complement, cube, family) and in CSV; LICENSE (CC BY-NC 4.0); SHA256SUMS.txt; README.md (French and English) and LISEZMOI.md (French). The archive holds data and documentation only, no script. The 6,400 perfect grids are computed by audit297.py of the package «Geometric one-time pad protocol — verification code» (AGPL-3.0-only, 10.5281/zenodo.24708070). All checks conform: 3,200 distinct forms, 6,400 grids, exactly 100 families of 32 forms. No meaning is attributed to the patterns.\n\nLicence. CC BY-NC 4.0, non-commercial use only.\n\nAuthor. Anibal Edelberto Amiot — ORCID 0009-0002-6414-9448 — anibal-amiot.com.",
+   "descriptions_additionnelles": [],
+   "titres_traduits": [],
+   "mots_cles": [
+    "three-colour grids",
+    "mirror symmetry",
+    "tilings",
+    "colour symmetry",
+    "binary reading",
+    "half-shift criterion",
+    "axes through cell centres",
+    "dataset"
+   ],
+   "oeuvres_liees": [
+    {
+     "identifier": "10.5281/zenodo.24594284",
+     "relation": "references",
+     "resource_type": "dataset",
+     "scheme": "doi"
+    }
+   ],
+   "fichiers": [
+    {
+     "nom": "formes-axes-centres-3200-v1.0.0.zip",
+     "octets": 306608,
+     "checksum": "md5:cb01bccf5ad7443c11cfb3ffeac2f068",
+     "lien": "https://zenodo.org/api/records/24708018/files/formes-axes-centres-3200-v1.0.0.zip/content"
+    }
+   ]
+  },
+  {
+   "titre_registre": "A Geometric One-Time Pad on Unified Grids: Passive Secrecy, Key Management and Replay Rejection",
+   "conceptDoi": "10.5281/zenodo.24708406",
+   "versionDoi_registre": "10.5281/zenodo.24710144",
+   "versionDoi_reel": "10.5281/zenodo.24710144",
+   "ecart": "aucun",
+   "id_version": 24710144,
+   "titre": "A Geometric One-Time Pad on Unified Grids: Passive Secrecy, Key Management and Replay Rejection",
+   "publication_date": "2026-12-01",
+   "version": "4",
+   "licence": "cc-by-4.0",
+   "type": "Other",
+   "createurs": [
+    {
+     "nom": "Amiot, Anibal Edelberto",
+     "orcid": "0009-0002-6414-9448"
+    }
+   ],
+   "description_html": "<p>A short note on a geometric one-time pad built on the unified three-colour 12 &times; 12 grids with four mirror axes. The parity code of Section 6 of the companion work carries six to eight bits per grid before half-shift pairs are identified; the protocol keeps one representative per pair and carries five to seven bits per grid. Adding a uniform secret mask word from the same code gives a one-time pad: for every message, the transmitted word is uniform over the code. The note states the model, proves passive secrecy for fresh, single-use masks, and specifies key management and replay rejection. Authentication uses HMAC-SHA-256 over canonical grids; it rejects substitution, reordering and changes of metadata, and it accepts the corrections that the code tolerates. The note does not claim computational security beyond the assumptions it lists.</p><p><strong>Author.</strong> Anibal Edelberto Amiot &mdash; ORCID 0009-0002-6414-9448 &mdash; <a href=\"https://anibal-amiot.com/\">anibal-amiot.com</a>.</p>",
+   "description_texte": "A short note on a geometric one-time pad built on the unified three-colour 12 × 12 grids with four mirror axes. The parity code of Section 6 of the companion work carries six to eight bits per grid before half-shift pairs are identified; the protocol keeps one representative per pair and carries five to seven bits per grid. Adding a uniform secret mask word from the same code gives a one-time pad: for every message, the transmitted word is uniform over the code. The note states the model, proves passive secrecy for fresh, single-use masks, and specifies key management and replay rejection. Authentication uses HMAC-SHA-256 over canonical grids; it rejects substitution, reordering and changes of metadata, and it accepts the corrections that the code tolerates. The note does not claim computational security beyond the assumptions it lists.\n\nAuthor. Anibal Edelberto Amiot — ORCID 0009-0002-6414-9448 — anibal-amiot.com.",
+   "descriptions_additionnelles": [],
+   "titres_traduits": [],
+   "mots_cles": [
+    "one-time pad",
+    "GF(2)",
+    "parity codes",
+    "HMAC-SHA-256",
+    "three-colour grids",
+    "mirror symmetry"
+   ],
+   "oeuvres_liees": [
+    {
+     "identifier": "10.5281/zenodo.24708069",
+     "relation": "isSupplementTo",
+     "resource_type": "software",
+     "scheme": "doi"
+    }
+   ],
+   "fichiers": [
+    {
+     "nom": "one-time-pad-note-v4-meta.docx",
+     "octets": 129800,
+     "checksum": "md5:97ad25f900678c61665118984b0a19db",
+     "lien": "https://zenodo.org/api/records/24710144/files/one-time-pad-note-v4-meta.docx/content"
+    }
+   ]
+  },
+  {
+   "titre_registre": "Geometric one-time pad protocol — verification code",
+   "conceptDoi": "10.5281/zenodo.24708069",
+   "versionDoi_registre": "10.5281/zenodo.24714921",
+   "versionDoi_reel": "10.5281/zenodo.24714921",
+   "ecart": "aucun",
+   "id_version": 24714921,
+   "titre": "Geometric one-time pad protocol — verification code",
+   "publication_date": "2026-12-01",
+   "version": "1.0.7",
+   "licence": "apgl-v3",
+   "type": "Software",
+   "createurs": [
+    {
+     "nom": "Amiot, Anibal Edelberto",
+     "orcid": "0009-0002-6414-9448"
+    }
+   ],
+   "description_html": "<p><strong>Version 1.0.7 (review dossier, revision 9), replaces version 1.0.5.</strong></p><p>Verification code for the geometric one-time pad protocol on the unified three-colour 12 &times; 12 grids, with the construction notes and the output of the full run. The folder code/ holds the protocol, the tests, the data, the public reference vector, the generators of dossier 47 and the licence; notes/ holds the original construction notes and the indications for the dossier-47 assemblies; controles/ holds the output of the complete suite (run-review.log); SHA256SUMS.txt lists the SHA-256 of every file except itself. <code>python code/run_all.py --verifie</code> runs fourteen checks (Python 3.10 or later, NumPy).</p><p>Scope. The monochrome block tori of side b = 3 or 5 with even parity have a minimum distance of 4b&sup2; cells modulo half-shift; the proof is in the section &laquo;Preuve du rayon et comportement hors rayon&raquo; of code/README.md and guarantees the correction of 17 or 49 tint substitutions once the cells are located. This monochrome family is a separate construction: its decoder is not connected to the encryption protocol, and it does not give the 36 &times; 36 and 60 &times; 60 grids of the encrypted modes of dossier 47. Outside the unique-decoding radius the checks are limited to a few deterministic cases, with no exhaustive exploration of errors and no estimate of a success rate.</p><p>Licence: code under AGPL-3.0-only (every Python script carries an SPDX header; full text in code/LICENSE). A commercial licence is available from the author on request.</p><p><strong>Author.</strong> Anibal Edelberto Amiot &mdash; ORCID 0009-0002-6414-9448 &mdash; <a href=\"https://anibal-amiot.com/\">anibal-amiot.com</a>.</p>",
+   "description_texte": "Version 1.0.7 (review dossier, revision 9), replaces version 1.0.5.\n\nVerification code for the geometric one-time pad protocol on the unified three-colour 12 × 12 grids, with the construction notes and the output of the full run. The folder code/ holds the protocol, the tests, the data, the public reference vector, the generators of dossier 47 and the licence; notes/ holds the original construction notes and the indications for the dossier-47 assemblies; controles/ holds the output of the complete suite (run-review.log); SHA256SUMS.txt lists the SHA-256 of every file except itself. python code/run_all.py --verifie runs fourteen checks (Python 3.10 or later, NumPy).\n\nScope. The monochrome block tori of side b = 3 or 5 with even parity have a minimum distance of 4b² cells modulo half-shift; the proof is in the section «Preuve du rayon et comportement hors rayon» of code/README.md and guarantees the correction of 17 or 49 tint substitutions once the cells are located. This monochrome family is a separate construction: its decoder is not connected to the encryption protocol, and it does not give the 36 × 36 and 60 × 60 grids of the encrypted modes of dossier 47. Outside the unique-decoding radius the checks are limited to a few deterministic cases, with no exhaustive exploration of errors and no estimate of a success rate.\n\nLicence: code under AGPL-3.0-only (every Python script carries an SPDX header; full text in code/LICENSE). A commercial licence is available from the author on request.\n\nAuthor. Anibal Edelberto Amiot — ORCID 0009-0002-6414-9448 — anibal-amiot.com.",
+   "descriptions_additionnelles": [],
+   "titres_traduits": [],
+   "mots_cles": [
+    "one-time pad",
+    "GF(2)",
+    "parity codes",
+    "HMAC-SHA-256",
+    "three-colour grids",
+    "mirror symmetry",
+    "verification code"
+   ],
+   "oeuvres_liees": [],
+   "fichiers": [
+    {
+     "nom": "dossier-geo-pad-rev9.zip",
+     "octets": 70416,
+     "checksum": "md5:e39c9726b1b08b69b9d9922a5354a317",
+     "lien": "https://zenodo.org/api/records/24714921/files/dossier-geo-pad-rev9.zip/content"
     }
    ]
   }
