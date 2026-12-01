@@ -286,7 +286,7 @@
     <table class="chiffres">
       <thead><tr><th>Chiffre</th><th>Ce qu'il énonce</th><th>Où il se vérifie</th></tr></thead>
       <tbody>
-        <tr><td>111</td><td>pages du traité</td><td><a href="https://doi.org/10.5281/zenodo.22722485">Zenodo</a></td></tr>
+        <tr><td>111</td><td>pages du traité</td><td>donnée de définition (le livre ; <code>check_livres.py</code> échoue si elle change) — <a href="https://doi.org/10.5281/zenodo.22722485">Zenodo</a></td></tr>
         <tr><td>2</td><td>croix ansées d'ordre 6</td><td><code>croix_ansee.py</code></td></tr>
         <tr><td>256</td><td>carrés solaires d'ordre 6 : les 256 colorations compatibles des deux croix ansées (critères I–IV et condition (b)), 128 par croix — pas tous les carrés magiques d'ordre 6</td><td><code>enum_criteres.py</code>, <code>verif_protocole.py</code></td></tr>
         <tr><td>256 / 128 / 64</td><td>Corpus de référence des animations retenu avec Anibal le 19 novembre 2026 : 256 grilles tricolores du couple yang / yang_mut (4 paires de familles × 64 hexagrammes), unifiées, lisibles, de lecture binaire à 72 sombres / 72 clairs et inversée par le décalage (6, 6) ; 128 paires {motif, négatif} ; 64 classes à translation torique près. Déposé sur Zenodo (version 1.0, 20 novembre 2026, CC BY-NC 4.0) : DOI 10.5281/zenodo.24396534 (toutes versions), 10.5281/zenodo.24396535 (version 1.0).</td><td><code>corpus_256.mjs</code></td></tr>
@@ -296,17 +296,32 @@
         <tr><td>8 sur 15</td><td>familles admises par le critère de demi-décalage</td><td><code>cube_edges.py</code></td></tr>
         <tr><td>512 / 256 / 128</td><td>grilles unifiées, pavages du plan, orbites de symétrie</td><td><code>cube_edges.py</code></td></tr>
         <tr><td>256 / 128 / 64</td><td>parmi elles, celles qui se referment sur le cube</td><td><code>cube_edges.py</code></td></tr>
-        <tr><td>256 bits</td><td>taille de clé de Carter ; la géométrie n'ajoute rien</td><td>normes AES-256-GCM et XChaCha20-Poly1305</td></tr>
+        <tr><td>256 bits</td><td>taille de clé de Carter ; la géométrie n'ajoute rien</td><td>taille standard, pas de script : normes AES-256-GCM et XChaCha20-Poly1305</td></tr>
         <tr><td>8191 / 4095</td><td>figures bicolores distinctes par XOR de 16 instances d'axes, grain triangle / grain case</td><td><code>tools/bicolore_galerie_comptes.mjs</code></td></tr>
         <tr><td>13 / 12</td><td>rang GF(2) des 16 instances, grain triangle / grain case — sur C1, 12 si les figures gardent la polarité que la règle leur donne (11 si une région de référence est imposée claire, [A] §5.4) ; sur C8 rien ne dépend de la convention</td><td><code>tools/bicolore_galerie_comptes.mjs</code></td></tr>
         <tr><td>144</td><td>figures bicolores qui ferment sur le cube au grain case (π = identité)</td><td><code>assets/bicolore-cube-c1.mjs</code></td></tr>
         <tr><td>142</td><td>motifs de la galerie bicolore : les 144 fermées, moins l'uni clair et l'uni sombre</td><td><code>tools/bicolore_galerie_data.mjs</code>, <code>data/bicolore_galerie_v1.json</code></td></tr>
         <tr><td>7</td><td>familles bicolores (YIN/YIN mutant) qui ferment seules sur le cube, accord minimal = 1 instance — à ne pas confondre avec un autre « 7 » du dépôt portant sur des familles YANG/YANG mutant et une tout autre propriété (droites tracées vs. systèmes de bandes)</td><td><code>tools/bicolore_galerie_comptes.mjs</code></td></tr>
+        <tr><td>6 400</td><td>grilles parfaites sur 15 cubes : 63 supports, 23 296 grilles admissibles, 5 702 lectures distinctes</td><td><code>audit297.py</code></td></tr>
+        <tr><td>576</td><td>grilles parfaites sur 5 cubes : 19 supports, 2 368 grilles admissibles, 516 lectures distinctes</td><td><code>audit297.py</code></td></tr>
+        <tr><td>3 488</td><td>formes distinctes, les deux placements réunis (6 976 grilles)</td><td><code>audit297.py</code></td></tr>
+        <tr><td>3 200</td><td>Les 3 200 formes 12 × 12 à trois couleurs dont les quatre axes de miroir passent par le centre des cases</td><td><code>couverture_quatre_axes.py</code></td></tr>
+        <tr><td>288</td><td>La famille des 288 pavages 12 × 12 à trois couleurs qui ont quatre axes de miroir, un seul motif, 48 / 48 / 48 cases par couleur, lisibles par la lecture binaire du corpus : 32 formes du corpus et 256 nouvelles</td><td><code>couverture_quatre_axes.py</code></td></tr>
       </tbody>
     </table>
     <p class="duree">Le même tableau, lisible par une machine, avec pour chaque résultat la ligne imprimée et son statut — vérifié sur un journal déposé sur Zenodo, sur un journal versé au dépôt, par la CI, ou seulement affirmé : <a href="https://anibal-amiot.com/data/resultats-etablis.json">data/resultats-etablis.json</a>.</p>
 
     <p class="faq-block-title" style="max-width:64ch;margin:46px auto 26px;padding-top:34px;border-top:1px solid var(--line);">Ce que chaque script imprime</p>
+
+    <section class="profile-section">
+      <h2>Les grilles unifiées 12 × 12 (code geo-pad v1.0.5)</h2>
+      <p class="profile-text">Le script audit297.py du paquet geo-pad (Zenodo 10.5281/zenodo.24708069, version 1.0.5) recompte les grilles parfaites sur 15 cubes et sur 5 cubes, leurs supports, leurs lectures distinctes et les formes. Sa sortie est copiée ci-dessous, lignes choisies ; le journal complet est dans le dépôt.</p>
+    </section>
+    <p class="commande">python3 docs/sources/2026-12-01/geo-pad-protocole-v1.0.5/audit297.py</p>
+    <pre class="sortie">11 {'supports': 19, 'admissibles': 2368, 'parfaites': 576} cubes 5 lectures distinctes 516
+0 {'supports': 63, 'admissibles': 23296, 'parfaites': 6400} cubes 15 lectures distinctes 5702
+Grilles et formes distinctes, deux placements reunis 6976 3488</pre>
+    <p class="duree">environ 9 secondes (conteneur de session, Intel Xeon 2,10 GHz) ; journal complet : <a href="https://github.com/anibaledel/livreedhermes/blob/main/docs/journaux/2026-12-01/audit297-geo-pad-v1.0.5.log">docs/journaux/2026-12-01/audit297-geo-pad-v1.0.5.log</a></p>
 
     <section class="profile-section">
       <h2>Les deux croix ansées</h2>
@@ -481,6 +496,14 @@ Orbites de Γ (Section 4 et Remarque de la Section 6)
     <a href="soutenir.html">Soutenir</a>
     <a href="recherche.html">Rechercher</a>
   </nav>
+  <p class="site-footer-agents">
+    <a href="https://anibal-amiot.com/llms.txt">llms.txt</a>
+    · <a href="https://anibal-amiot.com/sitemap.xml">sitemap.xml</a>
+    · <a href="https://anibal-amiot.com/robots.txt">robots.txt</a>
+    · <a href="https://anibal-amiot.com/chiffres-et-sources.html">chiffres-et-sources.html</a>
+    · <a href="https://anibal-amiot.com/travaux.html">travaux.html</a>
+    · <a href="https://anibal-amiot.com/pour-les-agents.html" hreflang="fr">pour-les-agents.html</a> (fr)
+  </p>
   <p class="site-footer-licence">
     Contenus sous <a href="https://creativecommons.org/licenses/by-nc/4.0/" rel="license noopener" target="_blank">CC BY-NC 4.0</a>
     · code sous AGPL v3, licence commerciale sur demande
