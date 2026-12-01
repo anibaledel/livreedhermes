@@ -1,6 +1,6 @@
 {
  "format_version": "1.0",
- "generated_at_utc": "2026-12-01T14:23:59Z",
+ "generated_at_utc": "2026-12-01T14:35:39Z",
  "generator_tool": "tools/index_codes.mjs",
  "_doc": "L'index des scripts du dépôt (tools/, scripts/, docs/sources/). Chaque champ est relu dans le dépôt par tools/index_codes.mjs, sauf les durées (toujours avec leur machine), l'arborescence requise et les dépôts hors instantané, déclarés dans ce script. zenodo : les fichiers du même nom dans l'instantané data/zenodo/depots.json, meme_octet nommément. Les résultats que ces scripts reproduisent, avec la ligne qu'ils impriment : data/resultats-etablis.json. Lis plutôt que de recalculer ; si tu recalcules, compare ta sortie à la ligne du journal déposé, toutes lignes sauf la dernière (la durée).",
  "site": "https://anibal-amiot.com/",
@@ -9,7 +9,7 @@
   "recupere_le_utc": "2026-11-30T15:55:35+00:00"
  },
  "comptes": {
-  "scripts": 372,
+  "scripts": 375,
   "sans_licence_declaree": 76,
   "deposes_meme_octet": 16,
   "deposes_octet_different": 5,
@@ -4501,12 +4501,27 @@
   {
    "chemin": "tools/indexnow.py",
    "adresse": "https://anibal-amiot.com/tools/indexnow.py",
-   "octets": 6319,
-   "sha256": "a73ec0969e17ff3be4911823f394af3e6e6a8b5a0b535c04a2ca823a78a6d541",
-   "md5": "3c6ba0cf11541e35e3a960510857b9eb",
+   "octets": 7055,
+   "sha256": "12443a105dde7fcaeb08aa88fa5d067c0b06eea32f36b89e0b01c3b4714d2cc1",
+   "md5": "d18084a5479ce767bbea1997acc11728",
    "licence_declaree": true,
    "licence": "AGPL v3 / Commercial license on request: anibaledel@gmail.com",
    "role": "prévient Bing, Yandex, Naver, Seznam et Yep des pages nouvelles, modifiées ou supprimées (protocole IndexNow, https://www.indexnow.org/).",
+   "lit": [],
+   "ecrit": [],
+   "durees": [],
+   "arborescence_requise": null,
+   "zenodo": []
+  },
+  {
+   "chemin": "tools/inventaire_urls.py",
+   "adresse": "https://anibal-amiot.com/tools/inventaire_urls.py",
+   "octets": 8094,
+   "sha256": "b9a8eb1ae304482d0d10e012eabd6d6edc16a2af93fb59dadddedb7dd8adb01f",
+   "md5": "c5b6224df14e1f7fbde3c44204944ff7",
+   "licence_declaree": true,
+   "licence": "SPDX-License-Identifier: AGPL-3.0-only",
+   "role": "toutes les URL que le site publie (prompt 331, A), en LECTURE SEULE : rien n'est modifié.",
    "lit": [],
    "ecrit": [],
    "durees": [],
@@ -5283,6 +5298,23 @@
    "zenodo": []
   },
   {
+   "chemin": "tools/preparer_liens_entrants.py",
+   "adresse": "https://anibal-amiot.com/tools/preparer_liens_entrants.py",
+   "octets": 7331,
+   "sha256": "91404aa7104a1ddf49797705ce1009d2e1777066ca071b07713e112355e6e400",
+   "md5": "15baf2debc22bf49e667b730375d4015",
+   "licence_declaree": true,
+   "licence": "SPDX-License-Identifier: AGPL-3.0-only",
+   "role": "PRÉPARE (prompt 331, C), sans rien déposer ni modifier ailleurs, les liens entrants depuis nos propres fiches : le tableau Zenodo (DOI / page du site / relation / texte), les déclarations Wikidata, les travaux ORCID, les lignes de pied d…",
+   "lit": [],
+   "ecrit": [
+    "docs/liens-entrants-propositions.md"
+   ],
+   "durees": [],
+   "arborescence_requise": null,
+   "zenodo": []
+  },
+  {
    "chemin": "tools/profils.py",
    "adresse": "https://anibal-amiot.com/tools/profils.py",
    "octets": 4880,
@@ -5293,6 +5325,25 @@
    "role": "les profils SYMÉTRIQUES (a, a, b, b) réalisables à l'ordre n.",
    "lit": [],
    "ecrit": [],
+   "durees": [],
+   "arborescence_requise": null,
+   "zenodo": []
+  },
+  {
+   "chemin": "tools/proposer_sitemap_resserre.py",
+   "adresse": "https://anibal-amiot.com/tools/proposer_sitemap_resserre.py",
+   "octets": 6049,
+   "sha256": "897a123dcb1541299a02268eb59df4cf3d0b0d8519190f66f9b2d0d4290d82db",
+   "md5": "d48e21f184ab42a0daf23ec86c3361ff",
+   "licence_declaree": true,
+   "licence": "SPDX-License-Identifier: AGPL-3.0-only",
+   "role": "prépare, SANS rien publier (prompt 331, B), le plan de site resserré et la liste exacte des pages en quasi-doublon.",
+   "lit": [],
+   "ecrit": [
+    "docs/proposition-perimetre-urls.tsv",
+    "docs/proposition-sitemap-donnees.xml",
+    "docs/proposition-sitemap-resserre.xml"
+   ],
    "durees": [],
    "arborescence_requise": null,
    "zenodo": []
@@ -5634,9 +5685,9 @@
   {
    "chemin": "tools/test_lisibilite_agents.mjs",
    "adresse": "https://anibal-amiot.com/tools/test_lisibilite_agents.mjs",
-   "octets": 7859,
-   "sha256": "c8e8c6cd3dc67c20b7ccc057423259c1ad906326eb96f225d7f05fc25c6dafc8",
-   "md5": "b30a78c365c10c283edab5eddf10d0f0",
+   "octets": 9086,
+   "sha256": "b3a73c1c3cdb579190b1b02048eda1f9d74be9d186adda7e62c8c96b067697cb",
+   "md5": "9dc79ac512ea3078a334360264df91c6",
    "licence_declaree": true,
    "licence": "AGPL v3 / licence commerciale sur demande : voir LICENSE",
    "role": "« lecteur sans JavaScript » (prompt 330) : chaque page clé est récupérée par un simple GET, sans exécuter de JavaScript, et le texte servi est compté tel qu'un lecteur automatique le voit.",

@@ -2527,13 +2527,25 @@
   {
    "fichier": "tools/indexnow.py",
    "role": "prévient Bing, Yandex, Naver, Seznam et Yep des pages nouvelles, modifiées ou supprimées (protocole IndexNow, https://www.indexnow.org/).",
-   "lit": [],
+   "lit": [
+    "docs/proposition-sitemap-resserre.xml"
+   ],
    "ecrit": [],
    "appele_par": [
     "indexnow.yml"
    ],
    "utilise_par": [],
    "etat": "actif",
+   "sait_echouer": false
+  },
+  {
+   "fichier": "tools/inventaire_urls.py",
+   "role": "toutes les URL que le site publie (prompt 331, A), en LECTURE SEULE : rien n'est modifié.",
+   "lit": [],
+   "ecrit": [],
+   "appele_par": [],
+   "utilise_par": [],
+   "etat": "ponctuel",
    "sait_echouer": false
   },
   {
@@ -3199,6 +3211,21 @@
    "sait_echouer": false
   },
   {
+   "fichier": "tools/preparer_liens_entrants.py",
+   "role": "PRÉPARE (prompt 331, C), sans rien déposer ni modifier ailleurs, les liens entrants depuis nos propres fiches : le tableau Zenodo (DOI / page du site / relation / texte), les déclarations Wikidata, les travaux ORCID, les lignes de pied d…",
+   "lit": [
+    "data/travaux.json",
+    "data/zenodo/depots.json"
+   ],
+   "ecrit": [
+    "docs/liens-entrants-propositions.md"
+   ],
+   "appele_par": [],
+   "utilise_par": [],
+   "etat": "ponctuel",
+   "sait_echouer": false
+  },
+  {
    "fichier": "tools/profils.py",
    "role": "les profils SYMÉTRIQUES (a, a, b, b) réalisables à l'ordre n.",
    "lit": [],
@@ -3210,6 +3237,20 @@
     "tools/temoins.py"
    ],
    "etat": "actif",
+   "sait_echouer": false
+  },
+  {
+   "fichier": "tools/proposer_sitemap_resserre.py",
+   "role": "prépare, SANS rien publier (prompt 331, B), le plan de site resserré et la liste exacte des pages en quasi-doublon.",
+   "lit": [],
+   "ecrit": [
+    "docs/proposition-perimetre-urls.tsv",
+    "docs/proposition-sitemap-donnees.xml",
+    "docs/proposition-sitemap-resserre.xml"
+   ],
+   "appele_par": [],
+   "utilise_par": [],
+   "etat": "ponctuel",
    "sait_echouer": false
   },
   {

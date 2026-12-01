@@ -88,6 +88,11 @@ def adresses_sitemap():
     return re.findall(r"<loc>([^<]+)</loc>", xml)
 
 
+def adresses_xml(chemin):
+    """Les <loc> d'un fichier de plan de site quelconque (prompt 331 : le plan resserré, docs/proposition-sitemap-resserre.xml)."""
+    return re.findall(r"<loc>([^<]+)</loc>", (ROOT / chemin).read_text(encoding="utf-8"))
+
+
 def adresses_depuis(commit):
     sortie = subprocess.run(["git", "-c", "core.quotepath=false", "diff", "--name-status", "--no-renames", commit, "HEAD"],
                             cwd=ROOT, capture_output=True, text=True)
@@ -147,12 +152,18 @@ def main():
     g = ap.add_mutually_exclusive_group(required=True)
     g.add_argument("--all", action="store_true", help="toutes les adresses de sitemap.xml")
     g.add_argument("--since", metavar="COMMIT", help="pages touchées depuis ce commit")
+    g.add_argument("--cles", nargs="?", const="docs/proposition-sitemap-resserre.xml", metavar="PLAN.xml",
+                   help="les adresses clés d'un plan de site (par défaut le plan resserré proposé) : DRY-RUN tant que --envoyer n'est pas donné")
     ap.add_argument("--dry-run", action="store_true", help="affiche la liste sans envoyer")
+    ap.add_argument("--envoyer", action="store_true", help="avec --cles : envoie réellement (sinon, rien n'est envoyé)")
     a = ap.parse_args()
 
     k = cle()
-    urls = filtrer(adresses_sitemap() if a.all else adresses_depuis(a.since))
-    if a.dry_run:
+    if a.cles:
+        urls, sec = filtrer(adresses_xml(a.cles)), not a.envoyer
+    else:
+        urls, sec = filtrer(adresses_sitemap() if a.all else adresses_depuis(a.since)), a.dry_run
+    if sec:
         print("\n".join(urls))
         print(f"# {len(urls)} adresse(s) — rien envoyé", file=sys.stderr)
         return

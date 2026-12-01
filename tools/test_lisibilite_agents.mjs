@@ -13,7 +13,8 @@
 //   - llms.txt liste les mêmes URL absolues et la page Chiffres ; robots.txt déclare le Sitemap.
 // Rapport : par page, le nombre de scripts distincts, de nombres lisibles et de lignes imprimées (avant / après : lancer le test avant et après le changement).
 //
-// Usage : node tools/test_lisibilite_agents.mjs [--base https://anibal-amiot.com | --local] [--json] [--essai]
+// Usage : node tools/test_lisibilite_agents.mjs [--base https://anibal-amiot.com | --local] [--json] [--essai] [--sitemap]
+//   --sitemap : compte les URL de sitemap.xml et vérifie HTTP 200 sur chacune (prompt 331, E)
 //   --local : sert le dépôt (tools/lib_fonds_site.mjs) ; les liens absolus sont vérifiés par leur chemin
 //   --essai : une page privée de ses scripts et de ses lignes imprimées doit être refusée
 import path from 'node:path';
@@ -70,6 +71,18 @@ for (const p of ['/lexique.html', '/a-propos.html', '/unified-patterns.html']) {
   for (const c of CLES) if (!pied.includes(`${SITE}${c}`)) ko(`${p} : le pied de page ne lie pas ${SITE}${c}`);
 }
 
+// (prompt 331, E) : le périmètre — nombre d'URL du sitemap et HTTP 200 sur toutes (--sitemap ; en ligne, 1 500 requêtes : quelques minutes)
+let sitemapRapport = null;
+if (args.includes('--sitemap')) {
+  const locs = [...plan.matchAll(/<loc>([^<]+)<\/loc>/g)].map((m) => m[1]);
+  const chemins = locs.map((u) => (u.startsWith(SITE) ? u.slice(SITE.length) || '/' : null));
+  const hors = chemins.filter((c) => c === null).length, mauvais = [];
+  const file = chemins.filter((c) => c !== null); let i = 0;
+  await Promise.all(Array.from({ length: 12 }, async () => { while (i < file.length) { const c = file[i++]; const r = await get(c); if (r.status !== 200) mauvais.push(`${c} : HTTP ${r.status}`); } }));
+  sitemapRapport = { urls: locs.length, hors_du_site: hors, http_200: file.length - mauvais.length, pas_200: mauvais.slice(0, 10) };
+  if (mauvais.length) ko(`sitemap.xml : ${mauvais.length} URL qui ne répondent pas 200 (${mauvais.slice(0, 3).join(' ; ')})`);
+}
+
 if (essai) {
   // une page privée de ses scripts et de ses lignes imprimées doit être refusée
   const r = await get('/a-propos.html'); const t = visible(r.texte);
@@ -79,11 +92,12 @@ if (essai) {
   console.log('OK --essai : une page sans noms de scripts ni lignes imprimées est refusée'); process.exit(0);
 }
 if (serveur) serveur.fermer();
-if (json) console.log(JSON.stringify({ base, rapport, echecs }, null, 1));
+if (json) console.log(JSON.stringify({ base, rapport, sitemap: sitemapRapport, echecs }, null, 1));
 else {
   console.log(`Lecteur sans JavaScript — ${base}`);
   console.log('page'.padEnd(30), 'HTTP', 'scripts', 'nombres', 'lignes imprimées');
   for (const r of rapport) console.log(r.page.padEnd(30), String(r.http).padEnd(4), String(r.scripts).padStart(7), String(r.nombres).padStart(7), String(r.sorties).padStart(16));
+  if (sitemapRapport) console.log(`sitemap.xml : ${sitemapRapport.urls} URL, ${sitemapRapport.http_200} en HTTP 200`);
   if (echecs.length) { for (const m of echecs) console.error(`ÉCHEC ${m}`); console.error(`${echecs.length} écart(s).`); }
   else console.log('Conforme.');
 }
