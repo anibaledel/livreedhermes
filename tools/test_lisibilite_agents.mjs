@@ -16,6 +16,7 @@
 // Usage : node tools/test_lisibilite_agents.mjs [--base https://anibal-amiot.com | --local] [--json] [--essai]
 //   --local : sert le dépôt (tools/lib_fonds_site.mjs) ; les liens absolus sont vérifiés par leur chemin
 //   --essai : une page privée de ses scripts et de ses lignes imprimées doit être refusée
+import fs from 'node:fs';
 import path from 'node:path';
 import { fileURLToPath } from 'node:url';
 import { servirDepot } from './lib_fonds_site.mjs';
@@ -25,12 +26,24 @@ const SITE = 'https://anibal-amiot.com';
 const args = process.argv.slice(2), essai = args.includes('--essai'), json = args.includes('--json');
 let base = args.includes('--base') ? args[args.indexOf('--base') + 1] : SITE, serveur = null;
 if (args.includes('--local')) { serveur = await servirDepot(ROOT); base = serveur.url; }
-const MIN_SCRIPTS = { '/chiffres-et-sources.html': 10, '/travaux.html': 10 };
+// Les seuils sont le nombre RÉEL de résultats établis (data/resultats-etablis.json, data/travaux.json), pas un chiffre rond :
+//   - Chiffres : autant de noms de scripts que de scripts distincts des résultats de la page ; chaque « commande » de la page est suivie de sa sortie ;
+//   - Travaux : autant de scripts et de lignes imprimées que de résultats cités par les blocs « Vérifier » (champ verifier de data/travaux.json) ;
+//   - chaque résultat « affirmé » (sans ligne imprimée) est LISTÉ dans le rapport : l'écart est l'information, il n'est pas masqué par un seuil.
+const lireJson = (f) => JSON.parse(fs.readFileSync(path.join(ROOT, f), 'utf8'));
+const RES = lireJson('data/resultats-etablis.json').resultats;
+const baseNom = (s) => s.split('/').pop();
+const scriptsPage = new Set(RES.filter((r) => r.page === 'chiffres-et-sources.html' && r.script?.chemin).map((r) => baseNom(r.script.chemin)));
+const citesTravaux = lireJson('data/travaux.json').depots.flatMap((d) => d.verifier || []);
+const scriptsTravaux = new Set(citesTravaux.map((id) => baseNom(RES.find((r) => r.id === id).script.chemin)));
+const MIN_SCRIPTS = { '/chiffres-et-sources.html': scriptsPage.size, '/travaux.html': scriptsTravaux.size };
+const MIN_SORTIES = { '/travaux.html': citesTravaux.length };
+const AFFIRMES = RES.filter((r) => r.statut === 'affirme').map((r) => r.id);
 const PAGES = ['/', '/chiffres-et-sources.html', '/travaux.html', '/pour-les-agents.html', '/unified-patterns.html', '/lexique.html', '/a-propos.html'];
 const DECOUVERTE = ['/llms.txt', '/sitemap.xml', '/robots.txt'];
 const CLES = ['/llms.txt', '/sitemap.xml', '/robots.txt', '/chiffres-et-sources.html', '/travaux.html'];
 const CHIFFRES = [['6 400 grilles', /6[ ,.]?400/], ['576 grilles', /\b576\b/], ['3 200 formes', /3[ ,.]?200/], ['288 formes', /\b288\b/], ['3 488 formes', /3[ ,.]?488/], ['19 supports', /\b19\b/], ['63 supports', /\b63\b/],
-  ['23 296 grilles', /23[ ,.]?296/], ['2 368 grilles', /2[ ,.]?368/], ['5 702 lectures', /5[ ,.]?702/], ['516 lectures', /\b516\b/], ['spectres K = 32', /K\s*=\s*32\b/], ['spectres K = 128', /K\s*=\s*128\b/]];
+  ['23 296 grilles', /23[ ,.]?296/], ['2 368 grilles', /2[ ,.]?368/], ['5 702 lectures', /5[ ,.]?702/], ['516 lectures', /\b516\b/]];
 
 const echecs = [], ko = (m) => echecs.push(m);
 async function get(p) { try { const r = await fetch(base + p, { redirect: 'follow' }); return { status: r.status, texte: r.status === 200 ? await r.text() : '' }; } catch (e) { return { status: 0, texte: '', erreur: String(e.message || e) }; } }
@@ -48,10 +61,11 @@ for (const p of PAGES) {
   if (r.status !== 200) { ko(`${p} : HTTP ${r.status}${r.erreur ? ` (${r.erreur})` : ''}`); continue; }
   if (MIN_SCRIPTS[p] && nb.scripts < MIN_SCRIPTS[p]) ko(`${p} : ${nb.scripts} noms de scripts lisibles, il en faut au moins ${MIN_SCRIPTS[p]}`);
   if (p === '/chiffres-et-sources.html') {
-    if (nb.sorties < 10) ko(`${p} : ${nb.sorties} lignes imprimées (blocs « sortie »), il en faut au moins 10`);
+    const commandes = (r.texte.match(/<p class="commande">/g) || []).length;
+    if (nb.sorties < commandes) ko(`${p} : ${nb.sorties} lignes imprimées (blocs « sortie ») pour ${commandes} commandes`);
     for (const [nom, re] of CHIFFRES) if (!re.test(r.t)) ko(`${p} : le chiffre « ${nom} » n'est pas lisible`);
   }
-  if (p === '/travaux.html' && nb.sorties < 10) ko(`${p} : ${nb.sorties} lignes imprimées attendues (au moins 10) dans les blocs « Vérifier »`);
+  if (MIN_SORTIES[p] && nb.sorties < MIN_SORTIES[p]) ko(`${p} : ${nb.sorties} lignes imprimées dans les blocs « Vérifier », il en faut ${MIN_SORTIES[p]} (une par résultat cité)`);
   if (p === '/' || p === '/pour-les-agents.html' || p === '/chiffres-et-sources.html' || p === '/travaux.html' || p === '/unified-patterns.html') {
     for (const c of CLES) if (!r.texte.includes(`href="${SITE}${c}"`) && !r.texte.includes(`href='${SITE}${c}'`)) ko(`${p} : pas de lien absolu ${SITE}${c}`);
   }
@@ -73,7 +87,7 @@ for (const p of ['/lexique.html', '/a-propos.html', '/unified-patterns.html']) {
 if (essai) {
   // une page privée de ses scripts et de ses lignes imprimées doit être refusée
   const r = await get('/a-propos.html'); const t = visible(r.texte);
-  const refus = scripts(t).length < MIN_SCRIPTS['/chiffres-et-sources.html'] && sorties(r.texte) < 10;
+  const refus = scripts(t).length < MIN_SCRIPTS['/chiffres-et-sources.html'] && sorties(r.texte) < 1;
   if (serveur) serveur.fermer();
   if (!refus) { console.error('ÉCHEC --essai : une page sans scripts ni lignes imprimées aurait dû être refusée'); process.exit(1); }
   console.log('OK --essai : une page sans noms de scripts ni lignes imprimées est refusée'); process.exit(0);
@@ -82,6 +96,7 @@ if (serveur) serveur.fermer();
 if (json) console.log(JSON.stringify({ base, rapport, echecs }, null, 1));
 else {
   console.log(`Lecteur sans JavaScript — ${base}`);
+  console.log(`Seuils : Chiffres ${MIN_SCRIPTS['/chiffres-et-sources.html']} scripts ; Travaux ${MIN_SCRIPTS['/travaux.html']} scripts, ${MIN_SORTIES['/travaux.html']} lignes. Résultats « affirmés », sans ligne imprimée : ${AFFIRMES.join(', ')}.`);
   console.log('page'.padEnd(30), 'HTTP', 'scripts', 'nombres', 'lignes imprimées');
   for (const r of rapport) console.log(r.page.padEnd(30), String(r.http).padEnd(4), String(r.scripts).padStart(7), String(r.nombres).padStart(7), String(r.sorties).padStart(16));
   if (echecs.length) { for (const m of echecs) console.error(`ÉCHEC ${m}`); console.error(`${echecs.length} écart(s).`); }

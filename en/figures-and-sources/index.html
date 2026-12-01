@@ -286,7 +286,7 @@
     <table class="chiffres">
       <thead><tr><th>Figure</th><th>What it states</th><th>Where it is checked</th></tr></thead>
       <tbody>
-        <tr><td>111</td><td>pages of the treatise</td><td><a href="https://doi.org/10.5281/zenodo.22722485">Zenodo</a></td></tr>
+        <tr><td>111</td><td>pages of the treatise</td><td>defining datum (the book; <code>check_livres.py</code> fails if it changes) — <a href="https://doi.org/10.5281/zenodo.22722485">Zenodo</a></td></tr>
         <tr><td>2</td><td>ansate crosses of order 6</td><td><code>croix_ansee.py</code></td></tr>
         <tr><td>256</td><td>solar squares of order 6: the 256 compatible colourings of the two ansate crosses (criteria I–IV and condition (b)), 128 per cross — not all magic squares of order 6</td><td><code>enum_criteres.py</code>, <code>verif_protocole.py</code></td></tr>
         <tr><td>256 / 128 / 64</td><td>Reference corpus of the animations, settled with Anibal on 19 November 2026: 256 three-colour grids of the yang / yang_mut pair (4 pairs of families × 64 hexagrams), unified, readable, with a binary reading of 72 dark / 72 light that the (6, 6) shift inverts; 128 {pattern, negative} pairs; 64 classes up to toroidal translation. Deposited on Zenodo (version 1.0, 20 November 2026, CC BY-NC 4.0): DOI 10.5281/zenodo.24396534 (all versions), 10.5281/zenodo.24396535 (version 1.0).</td><td><code>corpus_256.mjs</code></td></tr>
@@ -296,7 +296,7 @@
         <tr><td>8 of 15</td><td>families admitted by the half-shift criterion</td><td><code>cube_edges.py</code></td></tr>
         <tr><td>512 / 256 / 128</td><td>unified grids, tilings of the plane, symmetry orbits</td><td><code>cube_edges.py</code></td></tr>
         <tr><td>256 / 128 / 64</td><td>among them, those that close up on the cube</td><td><code>cube_edges.py</code></td></tr>
-        <tr><td>256 bits</td><td>Carter's key size; the geometry adds nothing</td><td>AES-256-GCM and XChaCha20-Poly1305 standards</td></tr>
+        <tr><td>256 bits</td><td>Carter's key size; the geometry adds nothing</td><td>standard size, no script: AES-256-GCM and XChaCha20-Poly1305 standards</td></tr>
         <tr><td>8191 / 4095</td><td>distinct two-colour figures by XOR of 16 axis instances, triangle grain / cell grain</td><td><code>tools/bicolore_galerie_comptes.mjs</code></td></tr>
         <tr><td>13 / 12</td><td>GF(2) rank of the 16 instances, triangle grain / cell grain — on C1, 12 if the figures keep the polarity the rule gives them (11 if a reference region is forced to be light, [A] §5.4); on C8 nothing depends on the convention</td><td><code>tools/bicolore_galerie_comptes.mjs</code></td></tr>
         <tr><td>144</td><td>two-colour figures that close on the cube at cell grain (π = identity)</td><td><code>assets/bicolore-cube-c1.mjs</code></td></tr>
@@ -305,8 +305,8 @@
         <tr><td>6,400</td><td>perfect grids on 15 cubes: 63 supports, 23,296 admissible grids, 5,702 distinct readings</td><td><code>audit297.py</code></td></tr>
         <tr><td>576</td><td>perfect grids on 5 cubes: 19 supports, 2,368 admissible grids, 516 distinct readings</td><td><code>audit297.py</code></td></tr>
         <tr><td>3,488</td><td>distinct forms, both placements together (6,976 grids)</td><td><code>audit297.py</code></td></tr>
-        <tr><td>3,200</td><td>three-colour forms with four mirror axes through cell centres (data deposit, version 1.0.0)</td><td><a href="https://zenodo.org/doi/10.5281/zenodo.24708018">Zenodo</a></td></tr>
-        <tr><td>288</td><td>four-mirror-axis forms with a single motif, 48 / 48 / 48 cells per colour: 32 from the corpus and 256 new (deposit v1.3)</td><td><a href="https://zenodo.org/doi/10.5281/zenodo.24689476">Zenodo</a></td></tr>
+        <tr><td>3,200</td><td>three-colour forms with four mirror axes through cell centres (data deposit, version 1.0.0)</td><td><code>couverture_quatre_axes.py</code></td></tr>
+        <tr><td>288</td><td>four-mirror-axis forms with a single motif, 48 / 48 / 48 cells per colour: 32 from the corpus and 256 new (deposit v1.3)</td><td><code>couverture_quatre_axes.py</code></td></tr>
       </tbody>
     </table>
     <p class="duree">The same table, machine-readable, with the printed line and the status of each result — verified against a log deposited on Zenodo, against a log kept in the repository, by CI, or only stated: <a href="https://anibal-amiot.com/data/resultats-etablis.json">data/resultats-etablis.json</a>.</p>

@@ -3,10 +3,10 @@
  "_doc": "Les résultats établis du projet : l'énoncé tel qu'il est écrit (ou SANS SOURCE), la valeur lisible par une machine, le référent (id de data/referents.json), le script qui le reproduit, et la ligne exacte qu'il imprime dans un journal déposé sur Zenodo. Lis-les plutôt que de les recalculer ; si tu les recalcules, compare ta sortie à la ligne du journal déposé, toutes lignes sauf la dernière (la durée). statut : verifie_journal_depose = la ligne est dans un journal déposé dont une copie, à l'empreinte déposée, est dans ce dépôt (tools/check_resultats_etablis.mjs la relit à chaque CI) ; verifie_journal_local = pas de journal déposé, mais un journal d'exécution est versé dans docs/journaux/ avec l'empreinte du script qui l'a produit ; le contrôle relit les lignes et échoue si le script a changé depuis ; verifie_ci = pas de journal déposé, mais le script du dépôt qui imprime la ligne échoue si le résultat ne tient pas, et la CI le lance à chaque passage ; releve_journal_depose = la ligne est dans un journal déposé, relevée par Anibal, mais le journal n'est pas encore dans ce dépôt ; affirme = aucune ligne imprimée dans un journal déposé. Un résultat conditionnel porte ses branches, chacune avec sa condition et ses preuves.",
  "statuts": {
   "verifie_journal_depose": 13,
-  "verifie_journal_local": 30,
+  "verifie_journal_local": 32,
   "verifie_ci": 48,
   "releve_journal_depose": 0,
-  "affirme": 4
+  "affirme": 2
  },
  "resultats": [
   {
@@ -727,7 +727,7 @@
     }
    ],
    "statut": "verifie_ci",
-   "note": "Les huit éditions PDF comptent 111 pages ; check_livres.py échoue sinon.",
+   "note": "Les huit éditions PDF comptent 111 pages ; check_livres.py échoue sinon. Donnée de définition (décision de l'auteur, 2026-12-01) : 111 est le nombre de pages du traité publié, pas le résultat d'un calcul ; check_livres.py en CI échoue si les éditions PDF n'en comptent plus 111.",
    "conditionnel": false,
    "referents": [],
    "donnees": [],
@@ -1076,7 +1076,7 @@
    "script": null,
    "preuves": [],
    "statut": "affirme",
-   "note": "Pas un calcul : la taille de clé des deux chiffrements standard (AES-256-GCM, XChaCha20-Poly1305) que Carter emploie en cascade.",
+   "note": "Taille standard (décision de l'auteur, 2026-12-01) : la taille de clé des deux chiffrements standard (AES-256-GCM, XChaCha20-Poly1305) que Carter emploie en cascade ; pas un calcul, pas de script.",
    "conditionnel": false,
    "referents": [],
    "donnees": [],
@@ -4616,17 +4616,31 @@
     "formes": 3200
    },
    "script": {
-    "chemin": null,
-    "adresse": null,
+    "chemin": "docs/sources/2026-12-01/formes-quatre-axes-288-v1.3/scripts-article/tools/couverture_quatre_axes.py",
+    "adresse": "https://anibal-amiot.com/docs/sources/2026-12-01/formes-quatre-axes-288-v1.3/scripts-article/tools/couverture_quatre_axes.py",
     "depose": null
    },
-   "preuves": [],
-   "statut": "affirme",
+   "preuves": [
+    {
+     "journal_local": {
+      "fichier": "docs/journaux/2026-12-01/couverture_quatre_axes-v1.3.log",
+      "sha256": "869d678c56e62c3a514c355f480d75cefa10732f2040a2f173d0cd9b39389393",
+      "script": "docs/sources/2026-12-01/formes-quatre-axes-288-v1.3/scripts-article/tools/couverture_quatre_axes.py",
+      "script_sha256": "177aeeaed3aa6f679fdd2e5cb679aa0a3b03127f4937fd8c23d742d7e900997e",
+      "machine": "conteneur de session Claude Code : Intel Xeon @ 2,10 GHz, 4 processeurs",
+      "le": "2026-12-01"
+     },
+     "lignes": [
+      "OK    couverture sur le milieu des cases : 3200 formes, 16 positions de pic sur 27, 21 ensembles de pics, 3144 spectres distincts, centroïde 3,15 / 5,36 / 6,70."
+     ]
+    }
+   ],
+   "statut": "verifie_journal_local",
    "conditionnel": false,
    "referents": [],
    "donnees": [],
    "page": "chiffres-et-sources.html",
-   "note": "Chiffre porté par la fiche du dépôt ; aucune ligne imprimée n'a été relevée ici (le script du dépôt n'a pas été rejoué dans ce dépôt). À vérifier en exécutant le script du dépôt."
+   "note": "Sortie de couverture_quatre_axes.py --verifie, exécuté le 2026-12-01 depuis l'archive Zenodo 10.5281/zenodo.24689476 (v1.3, MD5 2703838552e5fe923d0be0f29012fead) ; la ligne imprime aussi le nombre de spectres distincts, qui est un autre comptage que celui de spectres_de_son_unified.py. Commande : cd scripts-article && python3 tools/couverture_quatre_axes.py --verifie."
   },
   {
    "id": "formes-288-quatre-axes",
@@ -4641,17 +4655,31 @@
     "formes": 288
    },
    "script": {
-    "chemin": null,
-    "adresse": null,
+    "chemin": "docs/sources/2026-12-01/formes-quatre-axes-288-v1.3/scripts-article/tools/couverture_quatre_axes.py",
+    "adresse": "https://anibal-amiot.com/docs/sources/2026-12-01/formes-quatre-axes-288-v1.3/scripts-article/tools/couverture_quatre_axes.py",
     "depose": null
    },
-   "preuves": [],
-   "statut": "affirme",
+   "preuves": [
+    {
+     "journal_local": {
+      "fichier": "docs/journaux/2026-12-01/couverture_quatre_axes-v1.3.log",
+      "sha256": "869d678c56e62c3a514c355f480d75cefa10732f2040a2f173d0cd9b39389393",
+      "script": "docs/sources/2026-12-01/formes-quatre-axes-288-v1.3/scripts-article/tools/couverture_quatre_axes.py",
+      "script_sha256": "177aeeaed3aa6f679fdd2e5cb679aa0a3b03127f4937fd8c23d742d7e900997e",
+      "machine": "conteneur de session Claude Code : Intel Xeon @ 2,10 GHz, 4 processeurs",
+      "le": "2026-12-01"
+     },
+     "lignes": [
+      "OK    couverture entre les cases : 288 formes, 12 positions de pic sur 27, 12 ensembles de pics, 285 spectres distincts, centroïde 2,71 / 4,11 / 5,33."
+     ]
+    }
+   ],
+   "statut": "verifie_journal_local",
    "conditionnel": false,
    "referents": [],
    "donnees": [],
    "page": "chiffres-et-sources.html",
-   "note": "Chiffre porté par la fiche du dépôt ; aucune ligne imprimée n'a été relevée ici (le script du dépôt n'a pas été rejoué dans ce dépôt). À vérifier en exécutant le script du dépôt."
+   "note": "Sortie de couverture_quatre_axes.py --verifie, exécuté le 2026-12-01 depuis l'archive Zenodo 10.5281/zenodo.24689476 (v1.3, MD5 2703838552e5fe923d0be0f29012fead) ; la ligne imprime aussi le nombre de spectres distincts, qui est un autre comptage que celui de spectres_de_son_unified.py. Commande : cd scripts-article && python3 tools/couverture_quatre_axes.py --verifie."
   }
  ]
 }
