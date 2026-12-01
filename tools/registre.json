@@ -4006,6 +4006,18 @@
    "sait_echouer": true
   },
   {
+   "fichier": "tools/vocabulaire_depots.py",
+   "role": "le vocabulaire des dépôts Zenodo, pour valider les termes des alt d'images (prompt 332).",
+   "lit": [],
+   "ecrit": [
+    "docs/vocabulaire-images-proposition.md"
+   ],
+   "appele_par": [],
+   "utilise_par": [],
+   "etat": "ponctuel",
+   "sait_echouer": false
+  },
+  {
    "fichier": "tools/vocabulaire_pages.py",
    "role": "le vocabulaire thématique de chaque page ciblée (prompt 332) : proposition à valider, puis test.",
    "lit": [
