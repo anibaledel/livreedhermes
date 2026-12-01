@@ -116,6 +116,9 @@ const L = {
     by: (date) => `By <a href="${SITE}/${adresseDans('a-propos.html', 'en')}">Anibal Edelberto Amiot</a> — Updated ${date}`,
     alt: (c, n, kw) => `Magic square / tiling associated with hexagram ${c} (King Wen no. ${kw}, ${n})`,
     figcaption: "Tiling of the magic square associated with this hexagram, La Livrée d'Hermès.",
+    // prompt 332 : termes vrais pour toute image d'hexagramme — vocabulaire validé par l'auteur, 2026-12-01 (à relire par un locuteur : th, es)
+    altTerms: "unified 12×12 pattern, Jacquard weaving, generative art, magic square, Yi King",
+    keyTerms: ["unified pattern", "Jacquard weaving", "generative art", "pattern design", "magic square", "Yi King (divinatory art)", "tiling", "six-level binary coding"],
     upper: 'Upper trigram', lower: 'Lower trigram', image: 'Image', judgement: 'Judgement', sixLines: 'The six lines',
     pos: ['First line', 'Second line', 'Third line', 'Fourth line', 'Fifth line', 'Sixth line'],
     readBook: 'Read the passage in the book (ch. 7.1) →', board: 'See it on the interactive board →', create: "Create this hexagram's pattern →",
@@ -149,6 +152,9 @@ const L = {
     by: (date) => `Por <a href="${SITE}/a-propos.html" hreflang="fr">Anibal Edelberto Amiot</a> — Actualizado el ${date}`,
     alt: (c, n, kw) => `Cuadrado mágico / teselado asociado al hexagrama ${c} (n.º King Wen ${kw}, ${n})`,
     figcaption: "Teselado del cuadrado mágico asociado a este hexagrama, La Livrée d'Hermès.",
+    // prompt 332 : termes vrais pour toute image d'hexagramme — vocabulaire validé par l'auteur, 2026-12-01 (à relire par un locuteur : th, es)
+    altTerms: "patrón unificado 12×12, tejido jacquard, arte generativo, cuadrado mágico, Yi King",
+    keyTerms: ["patrón unificado", "tejido jacquard", "arte generativo", "diseño de patrones", "cuadrado mágico", "Yi King (arte adivinatorio)", "teselado", "codificación binaria de seis niveles"],
     upper: 'Trigrama superior', lower: 'Trigrama inferior', image: 'Imagen', judgement: 'Juicio', sixLines: 'Los seis rasgos',
     pos: ['Primer rasgo', 'Segundo rasgo', 'Tercer rasgo', 'Cuarto rasgo', 'Quinto rasgo', 'Sexto rasgo'],
     readBook: 'Leer el pasaje en el libro (cap. 7.1) →', board: 'Verlo en el tablero interactivo →', create: 'Crear el motivo de este hexagrama →',
@@ -183,6 +189,9 @@ const L = {
     by: (date) => `โดย <a href="${SITE}/a-propos.html" hreflang="fr">Anibal Edelberto Amiot</a> — ปรับปรุงเมื่อ ${date}`,
     alt: (c, n, kw) => `จัตุรัสกล / การปูลายที่สัมพันธ์กับฉักลักษณ์ที่ ${c} (ลำดับ King Wen ที่ ${kw}, ${n})`,
     figcaption: "การปูลายของจัตุรัสกลที่สัมพันธ์กับฉักลักษณ์นี้, La Livrée d'Hermès",
+    // prompt 332 : termes vrais pour toute image d'hexagramme — vocabulaire validé par l'auteur, 2026-12-01 (à relire par un locuteur : th, es)
+    altTerms: "ลายรวม 12×12, การทอแจ๊กการ์ด, ศิลปะเชิงสร้างสรรค์ด้วยอัลกอริทึม, จัตุรัสกล, อี้จิง",
+    keyTerms: ["ลายรวม", "การทอแจ๊กการ์ด", "ศิลปะเชิงสร้างสรรค์ด้วยอัลกอริทึม", "การออกแบบลาย", "จัตุรัสกล", "อี้จิง (ศาสตร์การทำนาย)", "การปูลาย", "รหัสฐานสองหกระดับ"],
     upper: 'ตรีลักษณ์บน', lower: 'ตรีลักษณ์ล่าง', image: 'ภาพลักษณ์', judgement: 'คำตัดสิน', sixLines: 'หกเส้น',
     pos: ['เส้นที่หนึ่ง', 'เส้นที่สอง', 'เส้นที่สาม', 'เส้นที่สี่', 'เส้นที่ห้า', 'เส้นที่หก'],
     readBook: 'อ่านตอนนี้ในหนังสือ (บทที่ 7.1) →', board: 'ดูบนกระดานแบบโต้ตอบ →', create: 'สร้างลวดลายของฉักลักษณ์นี้ →',
@@ -218,6 +227,9 @@ const L = {
     by: (date) => `Von <a href="${SITE}/a-propos.html" hreflang="fr">Anibal Edelberto Amiot</a> — Aktualisiert am ${date}`,
     alt: (c, n, kw) => `Magisches Quadrat / Parkettierung zu Hexagramm ${c} (King-Wen-Nr. ${kw}, ${n})`,
     figcaption: "Parkettierung des magischen Quadrats zu diesem Hexagramm, La Livrée d'Hermès.",
+    // prompt 332 : termes vrais pour toute image d'hexagramme — vocabulaire validé par l'auteur, 2026-12-01 (à relire par un locuteur : th, es)
+    altTerms: "einheitliches 12×12-Muster, Jacquard-Weberei, generative Kunst, magisches Quadrat, Yi King",
+    keyTerms: ["einheitliches Muster", "Jacquard-Weberei", "generative Kunst", "Mustergestaltung", "magisches Quadrat", "Yi King (Wahrsagekunst)", "Parkettierung", "binäre Kodierung in sechs Stufen"],
     upper: 'Oberes Trigramm', lower: 'Unteres Trigramm', image: 'Bild', judgement: 'Urteil', sixLines: 'Die sechs Linien',
     pos: ['Erste Linie', 'Zweite Linie', 'Dritte Linie', 'Vierte Linie', 'Fünfte Linie', 'Sechste Linie'],
     readBook: 'Die Stelle im Buch lesen (Kap. 7.1) →', board: 'Auf dem interaktiven Brett ansehen →', create: 'Das Muster dieses Hexagramms erstellen →',
@@ -251,6 +263,9 @@ const L = {
     by: (date) => `Di <a href="${SITE}/a-propos.html" hreflang="fr">Anibal Edelberto Amiot</a> — Aggiornato il ${date}`,
     alt: (c, n, kw) => `Quadrato magico / pavimentazione associati all'esagramma ${c} (n. King Wen ${kw}, ${n})`,
     figcaption: "Pavimentazione del quadrato magico associato a questo esagramma, La Livrée d'Hermès.",
+    // prompt 332 : termes vrais pour toute image d'hexagramme — vocabulaire validé par l'auteur, 2026-12-01 (à relire par un locuteur : th, es)
+    altTerms: "motivo unificato 12×12, tessitura Jacquard, arte generativa, quadrato magico, Yi King",
+    keyTerms: ["motivo unificato", "tessitura Jacquard", "arte generativa", "design di motivi", "quadrato magico", "Yi King (arte divinatoria)", "pavimentazione", "codifica binaria a sei livelli"],
     upper: 'Trigramma superiore', lower: 'Trigramma inferiore', image: 'Immagine', judgement: 'Giudizio', sixLines: 'Le sei linee',
     pos: ['Prima linea', 'Seconda linea', 'Terza linea', 'Quarta linea', 'Quinta linea', 'Sesta linea'],
     readBook: 'Leggere il passo nel libro (cap. 7.1) →', board: 'Vederlo sulla scacchiera interattiva →', create: 'Creare il motivo di questo esagramma →',
@@ -284,6 +299,9 @@ const L = {
     by: (date) => `<a href="${SITE}/a-propos.html" hreflang="fr">Anibal Edelberto Amiot</a> 著 — ${date}更新`,
     alt: (c, n, kw) => `卦 ${c}（文王の順序 ${kw}、${n}）に対応する魔方陣と敷き詰め`,
     figcaption: 'この卦に対応する魔方陣の敷き詰め。La Livrée d\'Hermès より。',
+    // prompt 332 : termes vrais pour toute image d'hexagramme — vocabulaire validé par l'auteur, 2026-12-01 (à relire par un locuteur : th, es)
+    altTerms: "12×12の統一パターン、ジャカード織、ジェネラティブアート、魔方陣、易経",
+    keyTerms: ["統一パターン", "ジャカード織", "ジェネラティブアート", "パターンデザイン", "魔方陣", "易経（占術）", "敷き詰め", "六段階の二進符号化"],
     upper: '上卦', lower: '下卦', image: '象', judgement: '卦辞', sixLines: '六つの爻',
     pos: ['初爻', '二爻', '三爻', '四爻', '五爻', '上爻'],
     readBook: '本の該当箇所を読む（7.1章）→', board: 'インタラクティブな盤で見る →', create: 'この卦の紋様をつくる →',
@@ -432,6 +450,20 @@ ${cartes}
 <script type="application/ld+json">
 {
   "@context": "https://schema.org",
+  "@type": "ImageObject",
+  "name": ${JSON.stringify(l.alt(chrono, name, kw))},
+  "description": ${JSON.stringify(l.alt(chrono, name, kw) + ' — ' + l.altTerms)},
+  "keywords": ${JSON.stringify(l.keyTerms)},
+  "contentUrl": "${SITE}/assets/hexagrammes/${chrono}.png",
+  "creator": { "@type": "Person", "name": "Anibal Edelberto Amiot", "url": "${SITE}/a-propos.html" },
+  "license": "https://creativecommons.org/licenses/by-nc/4.0/",
+  "representativeOfPage": true,
+  "inLanguage": "${lang}"
+}
+</script>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
   "@type": "WebPage",
   "@id": "${url}#page",
   "url": "${url}",
@@ -488,8 +520,8 @@ ${EN_TETE}
 ${column}
         </div>
         <figure class="hex-square">
-          <img src="${PREFIXE}assets/hexagrammes/${chrono}.png" alt="${escapeHtml(l.alt(chrono, name, kw))}" width="480" height="480">
-          <figcaption>${escapeHtml(l.figcaption)}</figcaption>
+          <img src="${PREFIXE}assets/hexagrammes/${chrono}.png" alt="${escapeHtml(l.alt(chrono, name, kw) + ' — ' + l.altTerms)}" width="480" height="480">
+          <figcaption>${escapeHtml(l.figcaption)}<br><span class="fig-keys">${escapeHtml(l.keyTerms.join(', '))}</span></figcaption>
         </figure>
       </div>
 
