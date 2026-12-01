@@ -1,316 +1,64 @@
 <!DOCTYPE html>
 <html lang="fr">
 <head>
-<meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1.0">
-<meta name="p:domain_verify" content="803f8554fb1d7e3851520c4341f06dc5">
-<title>La Livrée d'Hermès — traité en 111 pages · Anibal Amiot</title>
-<meta name="description" content="Livre en accès libre sur les carrés magiques et l'arithmogéométrie, avec ses outils : tirage du Yi Jing, créateur de motifs, galeries, du tissu Jacquard au son.">
-<meta name="author" content="Anibal Edelberto Amiot">
-<link rel="canonical" href="https://anibal-amiot.com/">
-<link rel="alternate" type="application/json" href="/research/status.json" title="Research state">
-<link rel="related" href="/llms.txt">
-<meta property="og:title" content="La Livrée d'Hermès — De l'arithmogéométrie au tissu">
-<meta property="og:description" content="Traité en 111 pages : méthode constructive originale pour les carrés magiques, de la croix ansée au tissu Jacquard. Carrés solaires, Pectoral, matrice des 360 couches.">
-<meta property="og:image" content="https://anibal-amiot.com/assets/og_image_anibal_amiot.png">
-<meta property="og:image:width" content="1200">
-<meta property="og:image:height" content="630">
-<meta property="og:url" content="https://anibal-amiot.com/">
-<meta property="og:type" content="website">
-<meta property="og:site_name" content="Anibal Edelberto Amiot">
-<meta property="og:locale" content="fr_FR">
-<meta name="twitter:card" content="summary_large_image">
-<meta name="twitter:title" content="La Livrée d'Hermès — Arithmogéométrie et tissu">
-<meta name="twitter:description" content="Méthode constructive originale pour les carrés magiques de tous ordres. Du pséphos pythagoricien à la croix ansée — Anibal Edelberto Amiot.">
-<meta name="twitter:image" content="https://anibal-amiot.com/assets/og_image_anibal_amiot.png">
-<script type="application/ld+json">
-{
-  "@context": "https://schema.org",
-  "@graph": [
-    {
-      "@type": "Person",
-      "@id": "https://anibal-amiot.com/a-propos.html#anibal-amiot",
-      "name": "Anibal Edelberto Amiot",
-      "sameAs": [
-        "https://www.wikidata.org/wiki/Q141191562",
-        "https://github.com/anibaledel/livreedhermes",
-        "https://orcid.org/0009-0002-6414-9448",
-        "https://zenodo.org/search?q=metadata.creators.person_or_org.identifiers.identifier%3A%220009-0002-6414-9448%22"
-      ],
-      "knowsAbout": [
-        "Arithmogéométrie",
-        "Carrés magiques",
-        "Tissage Jacquard",
-        "Figures de Chladni",
-        "Géométrie finie"
-      ],
-      "knowsLanguage": ["fr", "es", "en"]
-    },
-    {
-      "@type": "Book",
-      "@id": "https://anibal-amiot.com/a-propos.html#la-livree-dhermes",
-      "name": "La Livrée d'Hermès",
-      "subtitle": "Traité d'arithmogéométrie",
-      "numberOfPages": 111,
-      "author": { "@id": "https://anibal-amiot.com/a-propos.html#anibal-amiot" },
-      "identifier": { "@type": "PropertyValue", "propertyID": "DOI", "value": "10.5281/zenodo.22722485" },
-      "sameAs": "https://zenodo.org/records/22722485",
-      "datePublished": "2026-09-12",
-      "license": "https://creativecommons.org/licenses/by-nc/4.0/",
-      "description": "Traité d'arithmogéométrie en 111 pages. Méthode constructive originale pour les carrés magiques de toutes catégories, de la croix ansée au tissu Jacquard.",
-      "url": "https://anibal-amiot.com",
-      "inLanguage": ["fr", "en"],
-      "genre": ["Mathematics", "Philosophy", "Textile Arts"]
-    },
-    {
-      "@type": "WebSite",
-      "@id": "https://anibal-amiot.com/#website",
-      "name": "La Livrée d'Hermès",
-      "url": "https://anibal-amiot.com/",
-      "inLanguage": "fr",
-      "author": { "@id": "https://anibal-amiot.com/a-propos.html#anibal-amiot" },
-      "publisher": { "@id": "https://anibal-amiot.com/a-propos.html#anibal-amiot" }
-    },
-    {
-      "@type": "SoftwareSourceCode",
-      "@id": "https://github.com/anibaledel/livreedhermes",
-      "name": "Scripts de vérification de La Livrée d'Hermès",
-      "codeRepository": "https://github.com/anibaledel/livreedhermes",
-      "programmingLanguage": "Python",
-      "license": "https://www.gnu.org/licenses/agpl-3.0.html",
-      "author": { "@id": "https://anibal-amiot.com/a-propos.html#anibal-amiot" }
-    }
-  ]
-}
-</script>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Anibal Edelberto Amiot — travaux, données et codes</title>
 <style>
-  *{box-sizing:border-box;}
-  html{ overflow-x:hidden; }
-  body{ margin:0; background:var(--bg); color:var(--white); min-height:100vh; overflow-x:hidden; }
-  img{ max-width:100%; }
-  .wrap{ max-width:1120px; margin:0 auto; padding:32px 24px 64px; }
-  .page-title{ max-width:64ch; margin:6px auto 12px; font-size:calc(26px + var(--fs-bump)); font-weight:400; line-height:1.35; text-align:center; }
-  .page-sub{ max-width:60ch; margin:0 auto 22px; color:var(--dim); font-size:calc(14px + var(--fs-bump)); line-height:1.7; text-align:center; }
-  .home-cta{ display:flex; justify-content:center; gap:12px; flex-wrap:wrap; margin:8px 0 4px; }
-  .home-cta a{ border:1px solid var(--red); color:var(--red); text-decoration:none; font-size:calc(12px + var(--fs-bump)); letter-spacing:.08em; text-transform:uppercase; padding:12px 22px; }
-  .home-cta a.secondaire{ border-color:var(--gold); color:var(--gold); }
-  .home-cta a:hover{ border-color:var(--gold); color:var(--gold); }
-  .en-section{ max-width:840px; margin:40px auto 0; }
-  .en-section h2{ font-weight:400; font-size:calc(14px + var(--fs-bump)); letter-spacing:.14em; text-transform:uppercase; color:var(--gold); text-align:center; margin:0 0 18px; }
-  .en-cards{ display:grid; grid-template-columns:repeat(auto-fill, minmax(240px, 1fr)); gap:12px; }
-  .en-card{ display:block; border:1px solid var(--line-strong); padding:16px 18px; color:var(--dim); text-decoration:none; transition:border-color .12s ease, color .12s ease; }
-  .en-card b{ display:block; color:var(--white); font-weight:400; font-size:calc(15px + var(--fs-bump)); margin-bottom:6px; }
-  .en-card:hover, .en-card:focus-visible{ border-color:var(--gold); }
-  .en-card:hover b, .en-card:focus-visible b{ color:var(--gold); }
-  .en-card span{ font-size:calc(13px + var(--fs-bump)); line-height:1.6; }
-  .en-text{ color:var(--dim); line-height:1.75; font-size:calc(14px + var(--fs-bump)); }
-  .en-text a{ color:var(--gold); text-decoration-color:rgba(201,161,90,.45); text-underline-offset:3px; }
-  .en-text a:hover{ text-decoration-color:currentColor; }
-  .note{ margin-top:60px; padding-top:24px; border-top:1px solid var(--line); text-align:center; }
-  .credit-line{ display:flex; align-items:center; justify-content:center; gap:10px; flex-wrap:wrap; font-size:calc(10px + var(--fs-bump)); color:var(--dim); margin-top:10px; }
-  .credit-line .credit-sep{ opacity:.5; }
-  .center-logo-slot{ display:flex; justify-content:center; margin:26px 0; }
-  .center-logo-slot img{ width:60px; height:60px; opacity:.9; }
-  .i18n-review-note{ margin:18px auto 0; max-width:60ch; color:var(--dim); font-style:italic; font-size:calc(12px + var(--fs-bump)); text-align:center; }
-  .footer-title-logo{ display:flex; justify-content:center; margin:22px 0 4px; }
-  .footer-title-logo img{ width:220px; max-width:70%; height:auto; opacity:.85; }
-  .footer-caduceus{ display:flex; justify-content:center; margin:24px 0; }
-  .footer-caduceus img{ height:clamp(240px, 21vw + 78px, 355.56px); width:auto; opacity:.9; }
-  @media (max-width:768px){ .wrap{ padding:20px 16px 48px; } .footer-caduceus img{ height:170px; } }
+  body { font-family: Georgia, serif; max-width: 46em; margin: 2em auto; padding: 0 1em; color: #1a1a1a; line-height: 1.55; }
+  h1 { font-size: 1.7em; margin-bottom: 0.2em; }
+  h2 { font-size: 1.2em; margin-top: 1.6em; border-bottom: 1px solid #ccc; padding-bottom: 0.2em; }
+  ul { padding-left: 1.2em; }
+  li { margin: 0.35em 0; }
+  a { color: #1d4e89; }
+  .contact { font-size: 0.95em; color: #444; }
+  footer { margin-top: 2.5em; font-size: 0.85em; color: #555; border-top: 1px solid #ccc; padding-top: 0.8em; }
 </style>
-<link rel="stylesheet" href="assets/fonts/barlow-semi-condensed/barlow-semi-condensed.css">
-<link rel="stylesheet" href="style.css">
-<link rel="stylesheet" href="assets/fonts.css">
-<link rel="stylesheet" href="assets/atalanta-bg.css">
-<!-- @head-icons:start — engendré depuis includes/, ne pas éditer ici (voir scripts/build-header.js) -->
-<link rel="icon" href="favicon.ico" sizes="32x32">
-<link rel="icon" type="image/png" href="assets/favicon-32.png" sizes="32x32">
-<link rel="apple-touch-icon" href="assets/apple-touch-icon.png">
-<link rel="preload" href="assets/fonts/barlow-semi-condensed/barlow-semi-condensed-latin-300-normal.woff2" as="font" type="font/woff2" crossorigin>
-<link rel="preload" href="assets/fonts/barlow-semi-condensed/barlow-semi-condensed-latin-400-normal.woff2" as="font" type="font/woff2" crossorigin>
-<!-- @head-icons:end -->
-<!-- @hreflang:start — engendré depuis scripts/langues.js, ne pas éditer ici (voir scripts/build-header.js) -->
-<link rel="alternate" hreflang="fr" href="https://anibal-amiot.com/">
-<link rel="alternate" hreflang="en" href="https://anibal-amiot.com/en/">
-<link rel="alternate" hreflang="es" href="https://anibal-amiot.com/es/">
-<link rel="alternate" hreflang="th" href="https://anibal-amiot.com/th/">
-<link rel="alternate" hreflang="zh-Hans" href="https://anibal-amiot.com/zh/">
-<link rel="alternate" hreflang="ru" href="https://anibal-amiot.com/ru/">
-<link rel="alternate" hreflang="pt-PT" href="https://anibal-amiot.com/pt/">
-<link rel="alternate" hreflang="hi" href="https://anibal-amiot.com/hi/">
-<link rel="alternate" hreflang="de" href="https://anibal-amiot.com/de/">
-<link rel="alternate" hreflang="it" href="https://anibal-amiot.com/it/">
-<link rel="alternate" hreflang="ja" href="https://anibal-amiot.com/ja/">
-<link rel="alternate" hreflang="x-default" href="https://anibal-amiot.com/en/">
-<!-- @hreflang:end -->
 </head>
 <body>
-<div class="wrap">
-<!-- @header:start — engendré depuis includes/, ne pas éditer ici (voir scripts/build-header.js) -->
-<a class="skip-link" href="#contenu" style="position:absolute;left:-9999px;">Aller au contenu</a>
-<header class="site-header">
-  <img src="assets/title-logo-footer.png" alt="La Livrée d'Hermès" width="264" height="65" style="width:264px;max-width:80%;height:auto;display:block;margin:0 auto 10px;">
-</header>
-<!-- @header:end -->
-<!-- @main:start -->
-<main id="contenu">
-  <div class="atalanta-zone" style="--atalanta-plate:url(/assets/atalanta/plate-18-index.avif);">
-  <div class="atalanta-block" style="padding:32px 24px;">
-    <span class="corner tl"></span><span class="corner tr"></span><span class="corner bl"></span><span class="corner br"></span>
-    <span class="corner2 tl2"></span><span class="corner2 tr2"></span><span class="corner2 bl2"></span><span class="corner2 br2"></span>
-<!-- @langues:start — engendré depuis scripts/langues.js, ne pas éditer ici (voir scripts/build-header.js) -->
-<link rel="preload" href="assets/fonts/libelles/libelles-zh.woff2" as="font" type="font/woff2" crossorigin>
-<link rel="preload" href="assets/fonts/libelles/libelles-ja.woff2" as="font" type="font/woff2" crossorigin>
-<link rel="preload" href="assets/fonts/libelles/libelles-th.woff2" as="font" type="font/woff2" crossorigin>
-<link rel="preload" href="assets/fonts/libelles/libelles-ru.woff2" as="font" type="font/woff2" crossorigin>
-<p class="other-langs">Autres langues : <a href="https://anibal-amiot.com/en/" lang="en">English</a> · <a href="https://anibal-amiot.com/es/" lang="es">Español</a> · <a href="https://anibal-amiot.com/th/" lang="th">ไทย</a> · <a href="https://anibal-amiot.com/zh/" lang="zh-Hans">简体中文</a> · <a href="https://anibal-amiot.com/ru/" lang="ru">Русский</a> · <a href="https://anibal-amiot.com/pt/" lang="pt-PT">Português</a> · <a href="https://anibal-amiot.com/hi/" lang="hi">हिन्दी</a> · <a href="https://anibal-amiot.com/de/" lang="de">Deutsch</a> · <a href="https://anibal-amiot.com/it/" lang="it">Italiano</a> · <a href="https://anibal-amiot.com/ja/" lang="ja">日本語</a></p>
-<!-- @langues:end -->
-    <h1 class="page-title">La Livrée d'Hermès — traité en 111 pages</h1>
-    <p class="page-sub">La Livrée d'Hermès est un livre de philosophie et de mathématiques, disponible en accès libre au lien ci-dessous. Il est centré sur la construction des carrés magiques et leur transcription en tissage Jacquard.</p>
-    <!-- @accueil-livre:start — engendré par scripts/build-langues.js, ne pas éditer ici -->
-    <div class="home-cta">
-      <a href="https://anibal-amiot.com/fr/livre/">Lire en ligne</a>
-      <a href="https://anibaledel.github.io/livre-medias/la-livree-d-hermes-anibal-amiot-fr.pdf" class="secondaire">Télécharger le PDF (FR, 24 Mo)</a>
-    </div>
-    <!-- @accueil-livre:end -->
-  </div>
-  </div>
 
-  <section class="en-section">
-    <h2>Explorer</h2>
-    <div class="en-cards">
-      <!-- @carte-livre:start — engendré par scripts/build-langues.js, ne pas éditer ici -->
-      <a class="en-card" href="https://anibal-amiot.com/fr/livre/"><b>Le livre</b><span>Lisez La Livrée d'Hermès en ligne, page par page, chapitre par chapitre, avec le PDF gratuit ; les sept autres éditions aussi.</span></a>
-      <!-- @carte-livre:end -->
-      <a class="en-card" href="https://anibal-amiot.com/tirage-livree-hermes.html"><b>Tirage du Yi King</b><span>Tirez un hexagramme au hasard et découvrez son carré ; l'échiquier des 64 mutations en ordre binaire 00 → 63.</span></a>
-      <a class="en-card" href="https://anibal-amiot.com/hexagrammes/"><b>Hexagrammes</b><span>Les 64 hexagrammes du Yi-King : jugement, trigrammes et carré magique pour chacun.</span></a>
-      <a class="en-card" href="https://anibal-amiot.com/lexique.html"><b>Lexique</b><span>Dix notions clés pour comprendre La Livrée d'Hermès.</span></a>
-      <a class="en-card" href="https://anibal-amiot.com/fr/motifs/"><b>Les 256 motifs</b><span>Les 256 pages de motifs, organisées par les 8 familles admissibles — 32 hexagrammes chacune.</span></a>
-      <a class="en-card" href="https://anibal-amiot.com/outils.html"><b>Outils</b><span>Tous les outils interactifs du site, réunis en un seul endroit.</span></a>
-      <a class="en-card" href="https://anibal-amiot.com/articles.html"><b>Articles</b><span>Réflexions et recherches autour de La Livrée d'Hermès.</span></a>
-      <a class="en-card" href="https://anibal-amiot.com/la-livree-d-hermes.html"><b>Le traité</b><span>Le traité et ses éditions traduites, les hexagrammes et le lexique.</span></a>
-      <a class="en-card" href="https://anibal-amiot.com/travaux.html"><b>Travaux</b><span>Les dépôts, le code et les articles soumis : chaque dépôt est horodaté, ouvert, et contient les scripts qui impriment les nombres qu'il avance.</span></a>
-      <a class="en-card" href="https://anibal-amiot.com/recherche.html"><b>Rechercher</b><span>Le traité, les 64 hexagrammes, les motifs, le lexique et les articles.</span></a>
-    </div>
-  </section>
+<h1>Anibal Edelberto Amiot</h1>
+<p>Ces travaux portent sur les carrés magiques, les motifs unifiés, les figures sonores, le chiffrement et un livre sur l'hermétisme. Chaque résultat renvoie à ses données et à ses scripts de vérification, déposés sur Zenodo. Les DOI ci-dessous sont ceux de l'ensemble des versions : ils renvoient toujours à la dernière version.</p>
 
-  <section class="en-section en-text">
-    <h2>À propos</h2>
-    <p><a href="https://anibal-amiot.com/arithmogeometrie.html">Qu'est-ce que l'arithmogéométrie ?</a> La définition, un exemple d'ordre 12 et les résultats clés, avec leur statut, en une page.</p>
-    <p>Le livre <i>La Livrée d'Hermès</i> (2026), d'Anibal Edelberto Amiot, se cite par son DOI <a href="https://doi.org/10.5281/zenodo.22722485">10.5281/zenodo.22722485</a>. L'auteur est décrit sur <a href="https://www.wikidata.org/wiki/Q141191562">Wikidata</a> et <a href="https://orcid.org/0009-0002-6414-9448">ORCID</a>, et sur la page <a href="https://anibal-amiot.com/a-propos.html">À propos</a>. Tout reste libre sous CC BY-NC 4.0 ; on peut <a href="https://anibal-amiot.com/soutenir.html">soutenir le projet</a> à prix libre, ou <a href="https://anibal-amiot.com/contact.html">écrire à l'auteur</a>.</p>
-    <p class="couverture-langues"><!-- @couverture:start — engendré par scripts/build-couverture.js, ne pas éditer ici -->Le traité est publié en français, anglais, espagnol et thaï ; il se lit aussi sur ce site en chinois simplifié, russe, portugais et hindi ; ses éditions en allemand, italien et japonais sont en préparation. Sur ce site, l'accueil, la présentation du traité, le lexique, la page des outils et la page de soutien existent en français, anglais, espagnol, thaï, chinois simplifié, russe, portugais, hindi, allemand, italien et japonais ; la liste des travaux en français, anglais, chinois simplifié, russe, portugais, hindi, allemand, italien et japonais ; les 64 hexagrammes en français, anglais, espagnol, thaï, allemand, italien et japonais ; les articles et les 256 pages de motifs en français et anglais.<!-- @couverture:end --></p>
-  </section>
-</main>
-<!-- @main:end -->
-</div>
-<script src="assets/share-widget.js"></script>
-<script src="assets/soutien-gate.js"></script>
-<!-- @navtiles:start — engendré depuis scripts/nav-tiles.js, ne pas éditer ici (voir scripts/build-header.js) -->
-<div class="note">
-    <div class="nav-tiles nav-tiles-accueil nav-fixes">
-      <a class="nav-tile" href="index.html" aria-current="page"><img class="nav-tile-icon" src="assets/nav-icons/accueil.png" alt="" width="72" height="72" loading="lazy"><span class="nav-tile-body"><span class="nav-tile-label">Accueil</span><span class="nav-tile-excerpt">Le livre, ses planches et l'ensemble des outils.</span></span></a>
-      <a class="nav-tile" href="articles.html"><img class="nav-tile-icon" src="assets/nav-icons/articles.png" alt="" width="72" height="72" loading="lazy"><span class="nav-tile-body"><span class="nav-tile-label">Articles</span><span class="nav-tile-excerpt">Réflexions et recherches autour de La Livrée d'Hermès.</span></span></a>
-    </div>
+<h2>Carrés magiques pairs et impairs</h2>
+<ul>
+  <li>La croix ansée, protocole pour les ordres pairs (papier, CC BY 4.0) : <a href="https://doi.org/10.5281/zenodo.23269974">10.5281/zenodo.23269974</a></li>
+  <li>Scripts de vérification de la croix ansée (AGPL v3) : <a href="https://doi.org/10.5281/zenodo.24706381">10.5281/zenodo.24706381</a></li>
+  <li>Code de vérification de la croix ansée, version antérieure (AGPL v3) : <a href="https://doi.org/10.5281/zenodo.22866061">10.5281/zenodo.22866061</a></li>
+  <li>Corpus de 256 grilles unifiées 12×12 (CC BY-NC 4.0) : <a href="https://doi.org/10.5281/zenodo.24396534">10.5281/zenodo.24396534</a></li>
+  <li>Les 288 formes à quatre axes (données et scripts, CC BY-NC 4.0) : <a href="https://doi.org/10.5281/zenodo.24594284">10.5281/zenodo.24594284</a></li>
+  <li>Les 3 200 formes d'axes passant par les centres (données, CC BY-NC 4.0) : <a href="https://doi.org/10.5281/zenodo.24708017">10.5281/zenodo.24708017</a></li>
+</ul>
 
-    <div class="footer-caduceus">
-      <picture><source srcset="assets/logo-caducee-fixe.png" media="(prefers-reduced-motion: reduce)"><img src="assets/logo-caducee.gif" alt="La Livrée d'Hermès" width="420" height="594" loading="lazy"></picture>
-    </div>
-    <a class="site-nav-btn" href="https://anibal-amiot.com/soutenir.html" style="display:inline-block; margin:14px 0;" title="Soutenez la Livrée d'Hermès à prix libre : tout reste libre sous CC BY-NC 4.0, votre soutien finance la suite du projet.">Devenir Soutien</a>
+<h2>Motifs unifiés et scripts</h2>
+<ul>
+  <li>Scripts de vérification du critère de demi-décalage (AGPL v3) : <a href="https://doi.org/10.5281/zenodo.22862110">10.5281/zenodo.22862110</a></li>
+  <li>Notes compagnons sur les axes et les ensembles de niveau (CC BY 4.0) : <a href="https://doi.org/10.5281/zenodo.22965031">10.5281/zenodo.22965031</a></li>
+  <li><em>One Object, Three Descriptions</em> (CC BY 4.0) : <a href="https://doi.org/10.5281/zenodo.22986529">10.5281/zenodo.22986529</a></li>
+</ul>
 
-    <nav class="nav-categories" aria-label="Pages du site">
-      <details class="nav-cat">
-        <summary><span class="nav-cat-titre">Galeries</span><span class="nav-cat-nombre">4</span></summary>
-        <ul>
-          <li><a href="galerie-animations.html"><span class="nav-cat-label">Galerie d'animations</span><span class="nav-cat-texte">Les animations des collections de fonds, en six groupes : à regarder, à prévisualiser, à télécharger en MP4.</span></a></li>
-          <li><a href="galerie-bicolore.html"><span class="nav-cat-label">Galerie bicolore</span><span class="nav-cat-texte">142 motifs bicolores engendrés par les axes et fermés sur le cube — maille, pavage, export.</span></a></li>
-          <li><a href="galerie-patterns-unifies.html"><span class="nav-cat-label">Galerie tricolore</span><span class="nav-cat-texte">Patterns unifiés, engendrés par mélange de teintes — sélectionnez un motif pour voir son pavage.</span></a></li>
-          <li><a href="fonds-ecran.html"><span class="nav-cat-label">Défilé</span><span class="nav-cat-texte">Le Défilé enchaîne les motifs en plein écran, au rythme du son ou d’un minuteur réglable : choisissez une catégorie, puis lancez.</span></a></li>
-        </ul>
-      </details>
-      <details class="nav-cat">
-        <summary><span class="nav-cat-titre">Animations</span><span class="nav-cat-nombre">3</span></summary>
-        <ul>
-          <li><a href="galerie-animations.html"><span class="nav-cat-label">Galerie d'animations</span><span class="nav-cat-texte">Les animations des collections de fonds, en six groupes : à regarder, à prévisualiser, à télécharger en MP4.</span></a></li>
-          <li><a href="fonds-ecran.html"><span class="nav-cat-label">Fond d'écran</span><span class="nav-cat-texte">Fonds d'écran textiles plein écran, réactifs au son ou en mode méditatif à rythme réglable.</span></a></li>
-          <li><a href="musique-chladni.html"><span class="nav-cat-label">Voir sa musique</span><span class="nav-cat-texte">Choisissez un morceau, un fichier ou le micro : la page cherche le motif de La Livrée d’Hermès dont le spectre ressemble le plus à celui du son.</span></a></li>
-        </ul>
-      </details>
-      <details class="nav-cat">
-        <summary><span class="nav-cat-titre">Tirages</span><span class="nav-cat-nombre">4</span></summary>
-        <ul>
-          <li><a href="tirage-livree-hermes.html"><span class="nav-cat-label">Tirage du Yi King</span><span class="nav-cat-texte">Tirez un hexagramme au hasard et découvrez son carré, ou parcourez l'échiquier des 64 mutations.</span></a></li>
-          <li><a href="360-calques.html"><span class="nav-cat-label">360 calques</span><span class="nav-cat-texte">Tirez et téléchargez les calques d'impression, prêts à imprimer.</span></a></li>
-          <li><a href="telechargements.html"><span class="nav-cat-label">Motifs SVG</span><span class="nav-cat-texte">Téléchargez les calques d'impression en 4 catégories de combinaisons de traits, au format SVG.</span></a></li>
-          <li><a href="hexagrammes/"><span class="nav-cat-label">Hexagrammes</span><span class="nav-cat-texte">Les 64 hexagrammes du Yi-King : jugement, trigrammes et carré magique pour chacun.</span></a></li>
-        </ul>
-      </details>
-      <details class="nav-cat">
-        <summary><span class="nav-cat-titre">Outils créatifs</span><span class="nav-cat-nombre">8</span></summary>
-        <ul>
-          <li><a href="creation-motifs-yi-king.html"><span class="nav-cat-label">Créer un motif</span><span class="nav-cat-texte">Composez vos propres motifs textiles à partir des 60 images du Yi King.</span></a></li>
-          <li><a href="bicolore.html"><span class="nav-cat-label">Motifs bicolores</span><span class="nav-cat-texte">Composez une cellule 12×12, six niveaux, chacun sa famille et sa teinte.</span></a></li>
-          <li><a href="creation-bicolore-v2.html"><span class="nav-cat-label">Motifs bicolores v2</span><span class="nav-cat-texte">La seconde découpe des diagonales (YA/AY), vocabulaire et statuts du demi-décalage — à côté de l’outil v1.</span></a></li>
-          <li><a href="encodeur.html"><span class="nav-cat-label">Encodeur</span><span class="nav-cat-texte">Encodage stéganographique géométrique par double référent, croix ansée et Jacquard.</span></a></li>
-          <li><a href="carter-demo.html"><span class="nav-cat-label">Carter Random</span><span class="nav-cat-texte">Démo interactive : la grille et les référents dérivés de la clé.</span></a></li>
-          <li><a href="unified-patterns.html"><span class="nav-cat-label">Magic quadricolore</span><span class="nav-cat-texte">Les 64 motifs des hexagrammes, personnalisables et téléchargeables en haute résolution.</span></a></li>
-          <li><a href="chladni.html"><span class="nav-cat-label">Cymatique</span><span class="nav-cat-texte">Le pavage dont la fréquence spatiale se rapproche le plus du son que vous émettez.</span></a></li>
-          <li><a href="outils.html"><span class="nav-cat-label">Outils</span><span class="nav-cat-texte">Tous les outils interactifs du site, réunis en un seul endroit.</span></a></li>
-        </ul>
-      </details>
-      <details class="nav-cat">
-        <summary><span class="nav-cat-titre">À propos du projet</span><span class="nav-cat-nombre">8</span></summary>
-        <ul>
-          <li><a href="la-livree-d-hermes.html"><span class="nav-cat-label">Le traité</span><span class="nav-cat-texte">Le traité et ses éditions traduites, les hexagrammes et le lexique.</span></a></li>
-          <li><a href="a-propos.html"><span class="nav-cat-label">À propos</span><span class="nav-cat-texte">L'auteur et son livre, au croisement de la philosophie, des mathématiques et des sciences appliquées.</span></a></li>
-          <li><a href="lexique.html"><span class="nav-cat-label">Lexique</span><span class="nav-cat-texte">Dix notions clés pour comprendre La Livrée d'Hermès.</span></a></li>
-          <li><a href="profil.html"><span class="nav-cat-label">Profil documentaire</span><span class="nav-cat-texte">Brevets et 63 dessins et modèles déposés à l'INPI, couvrant les carrés d'ordre 12.</span></a></li>
-          <li><a href="contact.html"><span class="nav-cat-label">Contact</span><span class="nav-cat-texte">Contactez l'auteur pour un projet ou une commande de motifs et tirages textiles.</span></a></li>
-          <li><a href="soutenir.html"><span class="nav-cat-label">Soutenir</span><span class="nav-cat-texte">Soutenir La Livrée d'Hermès à prix libre : le site et son contenu restent gratuits.</span></a></li>
-          <li><a href="chiffres-et-sources.html"><span class="nav-cat-label">Chiffres et sources</span><span class="nav-cat-texte">Chaque chiffre du site, le script qui le reproduit et la ligne qu'il imprime.</span></a></li>
-          <li><a href="travaux.html"><span class="nav-cat-label">Travaux</span><span class="nav-cat-texte">Les dépôts, le code et les articles soumis, chacun horodaté et ouvert.</span></a></li>
-        </ul>
-      </details>
-    </nav>
+<h2>Figures sonores et plaques</h2>
+<ul>
+  <li>Les 360 plaques ajourées (CC BY-NC 4.0) : <a href="https://doi.org/10.5281/zenodo.23189275">10.5281/zenodo.23189275</a></li>
+  <li>Jeu unifié de 96 plaques (CC BY-NC 4.0) : <a href="https://doi.org/10.5281/zenodo.24508469">10.5281/zenodo.24508469</a></li>
+  <li>Figures de parité et moiré (CC BY 4.0) : <a href="https://doi.org/10.5281/zenodo.22967584">10.5281/zenodo.22967584</a></li>
+</ul>
 
-    <div class="center-logo-slot center-logo-slot-bottom">
-      <picture><source srcset="assets/logo-static-fixe.png" media="(prefers-reduced-motion: reduce)"><img src="assets/logo-static.gif" alt="La Livrée d'Hermès" width="176" height="176" loading="lazy"></picture>
-    </div>
+<h2>Chiffrement</h2>
+<ul>
+  <li>Protocole de masque à usage unique sur grilles unifiées (code, AGPL v3, licence commerciale sur demande) : <a href="https://doi.org/10.5281/zenodo.24708069">10.5281/zenodo.24708069</a></li>
+  <li>Note sur le masque à usage unique (CC BY 4.0) : <a href="https://doi.org/10.5281/zenodo.24708406">10.5281/zenodo.24708406</a></li>
+</ul>
 
-    <div class="credit-line">
-      <span>© <span id="credit-year">2026</span> Anibal Edelberto Amiot — CC BY-NC 4.0</span>
-      <span class="credit-sep">·</span>
-      <span>Créé en collaboration avec Claude</span>
-    </div>
+<h2>Livre</h2>
+<ul>
+  <li><em>La Livrée d'Hermès</em>, libre accès (CC BY-NC 4.0) : <a href="https://doi.org/10.5281/zenodo.22722485">10.5281/zenodo.22722485</a></li>
+  <li>Rapport d'avancement (CC BY 4.0) : <a href="https://doi.org/10.5281/zenodo.22945021">10.5281/zenodo.22945021</a></li>
+</ul>
 
-    <div class="footer-title-logo">
-      <img src="assets/title-logo-footer.png" alt="La Livrée d'Hermès" width="264" height="65" loading="lazy">
-    </div>
-  </div>
-<!-- @navtiles:end -->
-<!-- @footer:start — engendré depuis includes/, ne pas éditer ici (voir scripts/build-header.js) -->
-<footer class="site-footer">
-  <nav class="site-footer-nav" aria-label="Pied de page">
-    <a href="./">Accueil</a>
-    <a href="la-livree-d-hermes.html">Le traité</a>
-    <a href="hexagrammes/">Hexagrammes</a>
-    <a href="fr/motifs/">Motifs</a>
-    <a href="lexique.html">Lexique</a>
-    <a href="articles.html">Articles</a>
-    <a href="outils.html">Outils</a>
-    <a href="a-propos.html">À propos</a>
-    <a href="profil.html">Profil documentaire</a>
-    <a href="travaux.html">Travaux</a>
-    <a href="research/" hreflang="en">État des travaux (en anglais)</a>
-    <a href="contact.html">Contact</a>
-    <a href="soutenir.html">Soutenir</a>
-    <a href="recherche.html">Rechercher</a>
-  </nav>
-  <p class="site-footer-licence">
-    Contenus sous <a href="https://creativecommons.org/licenses/by-nc/4.0/" rel="license noopener" target="_blank">CC BY-NC 4.0</a>
-    · code sous AGPL v3, licence commerciale sur demande
-    · <a href="https://doi.org/10.5281/zenodo.22722485" rel="noopener" target="_blank">DOI 10.5281/zenodo.22722485</a>
-  </p>
+<footer>
+  <p class="contact">Contact : anibaledel@gmail.com · ORCID <a href="https://orcid.org/0009-0002-6414-9448">0009-0002-6414-9448</a> · Wikidata <a href="https://www.wikidata.org/wiki/Q141191562">Q141191562</a></p>
 </footer>
-<!-- @footer:end -->
+
 </body>
 </html>
