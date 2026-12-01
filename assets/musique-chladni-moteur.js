@@ -393,8 +393,8 @@ export function bandesDuSon(db, sampleRate, { fref = FREF12, pente = true, shell
  */
 export const SEUIL_ENERGIE = 1e-4;
 /** Le vecteur de la musique, normalisé puis centré sur la moyenne du bloc, puis normalisé ; null en cas de silence (énergie sous SEUIL_ENERGIE). */
-export function vecteurAudio(v, bloc) {
-  const nn = norme(v); if (nn < SEUIL_ENERGIE) return null;
+export function vecteurAudio(v, bloc, seuil = SEUIL_ENERGIE) {
+  const nn = norme(v); if (nn < Math.max(seuil, SEUIL_ENERGIE)) return null; // le seuil relatif au bruit de fond ne descend jamais sous le plancher absolu
   const a = new Float32Array(bloc.NS); let t = 0;
   for (let k = 0; k < bloc.NS; k++) { a[k] = v[k] / nn - bloc.mean[k]; t += a[k] * a[k]; }
   t = Math.sqrt(t) || 1; for (let k = 0; k < bloc.NS; k++) a[k] /= t;
@@ -423,8 +423,8 @@ function meilleurParmi(a, bloc, ref, parmi = null) {
   return { i: ex.length === 1 ? ex[0] : departager(bloc, ex, ref), score: bs };
 }
 /** Le motif du bloc dont le spectre ressemble le plus à celui de la musique (cosinus centré) ; `ref` : le motif précédent, pour les ex æquo. */
-export function meilleurMotif(v, bloc, ref = -1) {
-  const a = vecteurAudio(v, bloc); if (!a) return { i: -1, score: 0 };
+export function meilleurMotif(v, bloc, ref = -1, seuil = SEUIL_ENERGIE) {
+  const a = vecteurAudio(v, bloc, seuil); if (!a) return { i: -1, score: 0 };
   return meilleurParmi(a, bloc, ref);
 }
 
@@ -560,10 +560,11 @@ export const VUES = Object.freeze(['signes', 'lignes', 'pavage']);
  * « Quand » : à chaque attaque, ou — si une pulsation régulière est détectée — à chaque temps ou toutes les
  * 4 pulsations. `calme` allonge le fondu et la tenue (réduire les changements rapides).
  */
-export function creerPilote(bloc, { mode = MODES.IMAGE, hysteresis = 0.07, tenueMin = 8, fondu = 0.3, calme = false, pulsation = PULSATIONS.ATTAQUE, facteurOctave = 4, fenetreImage = 0 } = {}) {
+export function creerPilote(bloc, { mode = MODES.IMAGE, hysteresis = 0.07, tenueMin = 8, fondu = 0.3, calme = false, pulsation = PULSATIONS.ATTAQUE, facteurOctave = 4, fenetreImage = 0, maxChangementsParSeconde = Infinity } = {}) {
   let courant = 0, ancien = -1, precedent = -1, tenue = 1e9, tChange = -1e9, noteOrbite = -1, etapeOrbite = 0;
   const meilleurs = new Map(); // cercle -> le motif de plus grande amplitude à ce cercle (mode « octaves »)
-  const etat = { mode, hysteresis, tenueMin, fondu, calme, pulsation, facteurOctave, fenetreImage }; // fenetreImage : secondes de moyenne du spectre avant l'appariement, mode « image » seulement (0 = aucune)
+  const etat = { mode, hysteresis, tenueMin, fondu, calme, pulsation, facteurOctave, fenetreImage, maxChangementsParSeconde };
+  const changes = []; // les instants des derniers changements : plafond de changements par seconde (mode VJ en plein écran : sécurité photosensible) // fenetreImage : secondes de moyenne du spectre avant l'appariement, mode « image » seulement (0 = aucune)
   const histo = []; // les vecteurs des `fenetreImage` dernières secondes : { t, v }
   const suivi = creerSuiviPulsation();
   const facteur = () => (etat.calme ? 3 : 1);
@@ -574,7 +575,7 @@ export function creerPilote(bloc, { mode = MODES.IMAGE, hysteresis = 0.07, tenue
     if (suivi.ecartAuTemps(t) > 0.25) return false;
     return etat.pulsation === PULSATIONS.QUATRE ? t - tChange >= 3.5 * e.periode : true;
   };
-  const aller = (j, t) => { if (j === courant || j < 0) return false; ancien = courant; precedent = courant; courant = j; tenue = 0; tChange = t; return true; };
+  const aller = (j, t) => { if (j === courant || j < 0) return false; while (changes.length && changes[0] <= t - 1) changes.shift(); if (changes.length >= etat.maxChangementsParSeconde) return false; changes.push(t); ancien = courant; precedent = courant; courant = j; tenue = 0; tChange = t; return true; };
   return {
     etat,
     pulsation() { return suivi.etat(); },
@@ -584,7 +585,7 @@ export function creerPilote(bloc, { mode = MODES.IMAGE, hysteresis = 0.07, tenue
     motif() { return courant; }, ancien() { return ancien; }, precedent() { return precedent; },
     reinitialiser() { courant = 0; ancien = -1; precedent = -1; tenue = 1e9; tChange = -1e9; histo.length = 0; suivi.reinitialiser(); },
     /** `v` : vecteur de la musique ; `attaque` : booléen du détecteur ; `t` : secondes. */
-    pas({ v, attaque = false, t }) {
+    pas({ v, attaque = false, t, seuil = SEUIL_ENERGIE }) {
       tenue++;
       if (attaque) suivi.attaque(t);
       let change = false, score = 0;
@@ -594,7 +595,7 @@ export function creerPilote(bloc, { mode = MODES.IMAGE, hysteresis = 0.07, tenue
           histo.push({ t, v: Float64Array.from(v) }); while (histo.length > 1 && histo[0].t < t - etat.fenetreImage) histo.shift();
           vm = new Float64Array(bloc.NS); for (const h of histo) for (let k = 0; k < bloc.NS; k++) vm[k] += h.v[k] / histo.length;
         } else if (histo.length) histo.length = 0;
-        const a = vecteurAudio(vm, bloc);
+        const a = vecteurAudio(vm, bloc, seuil);
         if (a) {
           const { i: bi, score: bs } = meilleurParmi(a, bloc, courant); // ex æquo : le plus proche de `courant` dans la chaîne, puis le plus petit identifiant
           score = bs;
@@ -613,7 +614,7 @@ export function creerPilote(bloc, { mode = MODES.IMAGE, hysteresis = 0.07, tenue
           }
         }
         else {
-          const a = vecteurAudio(v, bloc);
+          const a = vecteurAudio(v, bloc, seuil);
           if (a) {
             let cand = bloc.rac[courant].filter((j) => j !== precedent); if (!cand.length) cand = bloc.rac[courant];
             const { i: best, score: bs } = meilleurParmi(a, bloc, courant, cand);
@@ -624,5 +625,94 @@ export function creerPilote(bloc, { mode = MODES.IMAGE, hysteresis = 0.07, tenue
       const duree = etat.fondu * facteur();
       return { motif: courant, ancien, fondu: duree > 0 ? Math.min(1, (t - tChange) / duree) : 1, change, score };
     },
+  };
+}
+
+// ---------- le niveau d'entrée, la réactivité et le mode VJ (prompt 328) ----------
+
+/** Le niveau d'un vecteur de bandes, en dB (amplitudes linéaires ; 20·log10 de la norme). Plancher : −240 dB. */
+export const niveauDb = (norme_) => 20 * Math.log10(Math.max(norme_, 1e-12));
+/** La norme d'un vecteur de bandes (celle que compare SEUIL_ENERGIE). */
+export const normeDuSon = (v) => norme(v);
+
+/**
+ * Le gain automatique et le seuil de silence relatif au bruit de fond, pour une entrée dont on ne maîtrise pas le niveau (le micro).
+ *  - le BRUIT DE FOND est appris sur une fenêtre de `secondesApprentissage` (2 s) où le niveau est STATIONNAIRE (coefficient de variation < `cvMax` : 0,05 à 0,10
+ *    mesuré sur un bruit blanc ou un ronflement, 0,14 à 0,31 sur les sept morceaux) et FAIBLE (norme native < `plancherMax`) : un son musical ou un son fort et
+ *    continu n'est jamais pris pour du bruit. Tant qu'aucun bruit n'est appris, seul le plancher absolu SEUIL_ENERGIE joue ;
+ *  - le SEUIL devient `facteurBruit` × le bruit de fond, après gain ; il ne descend jamais sous SEUIL_ENERGIE ;
+ *  - le GAIN ramène la crête lente du niveau (décroissance de 0,3 % par image) à `cible`, entre 1 et `gainMaxDb` ; il monte de 5 % par image au plus et redescend
+ *    tout de suite ; il ne monte que si la crête dépasse `facteurBruit` × le bruit appris (jamais sur un simple bruit de fond).
+ * Le niveau « natif » est le niveau avant gain : `observer(brut)` reçoit des bandes mesurées APRÈS le gain courant.
+ */
+export const GAIN_AUTO = Object.freeze({ cible: 0.015, gainMaxDb: 60, secondesApprentissage: 2, facteurBruit: 3, cvMax: 0.12, plancherMax: 1e-3, montee: 1.05, declin: 0.997, pas: 0.033 });
+export function creerGainAuto(options = {}) {
+  const P = { ...GAIN_AUTO, ...options }, gainMax = Math.pow(10, P.gainMaxDb / 20), N = Math.round(P.secondesApprentissage / P.pas);
+  let gain = 1, plancher = null, crete = 0; const buf = [];
+  return {
+    gain() { return gain; },
+    plancher() { return plancher; },
+    /** Le seuil de silence, à comparer à la norme du vecteur lissé (déjà après gain). */
+    seuil() { return plancher === null ? SEUIL_ENERGIE : Math.max(SEUIL_ENERGIE, P.facteurBruit * plancher * gain); },
+    reinitialiser() { gain = 1; plancher = null; crete = 0; buf.length = 0; },
+    observer(brut) {
+      const natif = norme(brut) / gain;
+      buf.push(natif); if (buf.length > N) buf.shift();
+      crete = Math.max(natif, crete * P.declin);
+      if (buf.length === N) {
+        let m = 0; for (const x of buf) m += x; m /= N;
+        let v = 0; for (const x of buf) v += (x - m) * (x - m); const cv = m > 0 ? Math.sqrt(v / N) / m : 0;
+        if (m > 0 && cv < P.cvMax && m < P.plancherMax && (plancher === null || m < 0.3 * crete)) plancher = plancher === null ? m : Math.min(plancher, m);
+      }
+      if (buf.length < N) return; // pendant l'apprentissage (2 s), le gain ne bouge pas : un bruit de fond ne doit pas être amplifié avant d'être reconnu
+      const audible = plancher === null ? crete > 1e-7 : crete > P.facteurBruit * plancher;
+      if (audible) { const cible = Math.min(gainMax, Math.max(1, P.cible / crete)); gain = cible < gain ? cible : Math.min(cible, gain * P.montee); }
+    },
+  };
+}
+
+/**
+ * La réactivité : UN réglage de 0 à 1 qui règle ensemble l'hystérésis (0,07), la tenue minimale (8 images) et le lissage (0,45) du mode image.
+ * 0,5 reproduit les réglages d'origine ; 1 : hystérésis 0,02, tenue 3, lissage 0,7 ; 0 : hystérésis 0,12, tenue 14, lissage 0,3.
+ * Le préréglage « micro » (0,8) rend le mode image plus vif pour un son moins net que les morceaux du site.
+ */
+export function reglagesDeReactivite(r) {
+  const x = Math.min(1, Math.max(0, Number.isFinite(r) ? r : 0.5)), m = (a, b, c) => (x < 0.5 ? a + (b - a) * (x / 0.5) : b + (c - b) * ((x - 0.5) / 0.5));
+  return { hysteresis: +m(0.12, 0.07, 0.02).toFixed(4), tenueMin: Math.round(m(14, 8, 3)), lissage: +m(0.3, 0.45, 0.7).toFixed(4) };
+}
+export const PRESETS_REACTIVITE = Object.freeze({ normal: 0.5, micro: 0.8 });
+
+/**
+ * Le mode VJ : des réglages plus vifs, choisis explicitement par l'utilisateur (jamais par défaut, jamais en contournant la préférence système de réduction des
+ * mouvements). `maxChangementsParSeconde` : plafond de changements de motif en plein écran et en projection (sécurité photosensible, règle des trois flashs par seconde).
+ */
+export const REGLAGES_VJ = Object.freeze({ intervalleMin: 0.12, hysteresis: 0.03, tenueMin: 3, fondu: 0.12, lissage: 0.7, maxChangementsParSeconde: 3, maxFlashsParSeconde: 3 });
+
+/** Un limiteur de N événements par seconde glissante : `essayer(t)` rend vrai (et compte) si l'événement est permis à l'instant t. */
+export function creerLimiteur(maxParSeconde) {
+  const t = [];
+  return { essayer(now) { while (t.length && t[0] <= now - 1) t.shift(); if (t.length >= maxParSeconde) return false; t.push(now); return true; }, reinitialiser() { t.length = 0; } };
+}
+
+/**
+ * La couche continue du mode VJ : à chaque image, des grandeurs qui suivent l'énergie des graves et des aigus, pour que l'écran ne reste jamais figé entre
+ * deux changements de motif. Rend { echelle, rotation (rad), luminosite (−1 à 1, impulsion des graves, plafonnée à `maxFlashsParSeconde` par seconde), teinte (deg) }.
+ * `v` : le vecteur lissé des bandes (une coque par entrée) ; les graves sont le tiers inférieur des coques, les aigus le tiers supérieur ; chaque énergie est
+ * normalisée par sa propre crête lente (0 à 1). Aucun sens n'est attribué aux motifs : c'est un mouvement d'ensemble de l'image.
+ */
+export function creerCoucheContinue({ maxFlashsParSeconde = REGLAGES_VJ.maxFlashsParSeconde } = {}) {
+  let crG = 1e-9, crA = 1e-9, g = 0, a = 0, impulsion = 0, teinte = 0, moyG = 0; const lim = creerLimiteur(maxFlashsParSeconde);
+  return {
+    pas(v, t) {
+      const n = v.length, t3 = Math.max(1, Math.floor(n / 3));
+      let eg = 0, ea = 0; for (let k = 0; k < t3; k++) eg += v[k]; for (let k = n - t3; k < n; k++) ea += v[k]; eg /= t3; ea /= t3;
+      crG = Math.max(eg, crG * 0.998); crA = Math.max(ea, crA * 0.998);
+      g += ((eg / crG) - g) * 0.35; a += ((ea / crA) - a) * 0.35; // lissage : l'écran ne saute pas
+      const hausse = g - moyG; moyG += (g - moyG) * 0.08;
+      if (hausse > 0.12 && lim.essayer(t)) impulsion = Math.min(1, 0.6 + hausse); else impulsion *= 0.9; // une impulsion de luminosité par attaque des graves, trois par seconde au plus
+      teinte = (teinte + 0.4 + 1.6 * a) % 360;
+      return { echelle: 1 + 0.06 * g, rotation: (a - 0.5) * 0.12, luminosite: impulsion * 0.2, teinte };
+    },
+    reinitialiser() { crG = crA = 1e-9; g = a = impulsion = teinte = moyG = 0; lim.reinitialiser(); },
   };
 }

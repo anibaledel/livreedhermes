@@ -9,14 +9,14 @@
 // Aucune phrase ici (tout est dans musique-chladni-textes.js), aucun réglage de fonctionnalité
 // (tout est dans musique-chladni-config.js), aucune couleur recopiée (assets/couleurs.js).
 // La page n'envoie RIEN : fichier, micro et audio capturé restent dans le navigateur.
-import * as M from './musique-chladni-moteur.js?v=e42af0a64c';
+import * as M from './musique-chladni-moteur.js?v=95dd5bd27c';
 import { CONFIG } from './musique-chladni-config.js?v=a6669de28c';
-import { texte as T } from './musique-chladni-textes.js?v=225c863bf6';
+import { texte as T } from './musique-chladni-textes.js?v=28da570783';
 import { PALETTES, ENCRE, CREME, GRIS } from './couleurs.js?v=cb5c62137d';
 import { chargerCollection, rasteriser, APLAT } from './bicolore-fonds.js?v=c2addde38c';
 import { fondsAffiches } from './fonds-affiches.js';
 import { groupesDe } from './fonds-groupes.js';
-import { monterSemaine } from './musique-chladni-semaine.js?v=23e6b9ceda';
+import { monterSemaine } from './musique-chladni-semaine.js?v=630f824c20';
 
 const $ = (id) => document.getElementById(id);
 const el = (tag, attrs = {}, ...enfants) => {
@@ -30,6 +30,8 @@ const lJson = (u) => fetch(new URL(u, RACINE)).then((r) => { if (!r.ok) throw ne
 const rgb = (h) => [1, 3, 5].map((i) => parseInt(h.slice(i, i + 2), 16));
 const hex = (a) => '#' + a.map((v) => Math.round(v).toString(16).padStart(2, '0')).join('');
 const MQ_CALME = window.matchMedia ? matchMedia('(prefers-reduced-motion: reduce)') : { matches: false };
+const lsLire = (k) => { try { return localStorage.getItem(k); } catch { return null; } }; // stockage absent ou refusé : la page marche sans
+const lsEcrire = (k, v) => { try { localStorage.setItem(k, v); } catch { /* sans stockage */ } };
 const C = CONFIG.moteur;
 
 // ---------- l'état ----------
@@ -37,9 +39,9 @@ const S = {
   donnees: null, fondsProposes: ['P'], groupes: [{ groupe: 'aplat', codes: ['P'], defaut: 'P' }], fondsDef: new Map([['P', APLAT]]), blocs: new Map(), jb: {}, charges: {}, defs: null, tailles: {}, profils: new Map(), constructions: 0, coll: null, bandes: new Map(),
   tSim: 0, teinte: 200, acc: 0, fps: 0, source: null, etat: '',
   seuil: C.seuilAttaques, intervalle: C.intervalleMinSecondes, lissage: C.lissage, pente: C.penteDesGraves,
-  calme: MQ_CALME.matches, figure: 'motif', loi: M.LOIS.RACINE, cPlaque: C.cPlaque, pulsation: M.PULSATIONS.ATTAQUE, pause: false, signature: CONFIG.enregistrement.signature,
+  calmeUtil: lsLire('vm-calme') === '1', figure: 'motif', gainMicroDb: 0, gainAuto: true, reactivite: 0.5, hysteresis: C.hysteresis, tenueMin: C.tenueMinImages, fondu: C.fonduSecondes, vj: false, seuilSilence: M.SEUIL_ENERGIE, niveau: 0, nbAttaques: 0, tAttaqueMs: -1e9, cc: null, loi: M.LOIS.RACINE, cPlaque: C.cPlaque, pulsation: M.PULSATIONS.ATTAQUE, pause: false, signature: CONFIG.enregistrement.signature,
   perso: { ink: rgb(ENCRE), bg: rgb(CREME) }, tuileEssai: C.tuileFenetre, lent: 0, resReduite: false, ia: false,
-  mode: 'simple', enPause: false, pauseCache: false, figureFixe: MQ_CALME.matches, animer: false,
+  mode: 'simple', enPause: false, pauseCache: false, figureFixe: MQ_CALME.matches, animer: MQ_CALME.matches && lsLire('vm-animer') === '1', // « Animer la figure » : un clic explicite, mémorisé
 };
 const DIR = 'data/musique-chladni/';
 const estTri = (col) => col === 'tri' || col === 'q4'; // les collections tricolores : « tri » (512 grilles du corpus) et « q4 » (256 formes à quatre axes) ; les autres sont bicolores
@@ -50,7 +52,11 @@ const CFG0 = { mode: 'image', fmt: 12, col: 'tri', view: 'signes', fond: 'P', pa
 const bloc = (c) => S.blocs.get(c.col) || null;
 const profilDe = (b) => { if (!S.profils.has(b.profil)) S.profils.set(b.profil, { shells: b.shells, fref: b.fref, lisse: new Float64Array(b.NS) }); return S.profils.get(b.profil); };
 let valCfg = { ...CFG0 }, esel = { ...CFG0 };
-const A = { ctx: null, an8: null, an2: null, entree: null, sortie: null, dest: null, el: null, srcEl: null, srcNode: null, flux: null, essai: null, wake: null, url: null };
+const A = { auto: M.creerGainAuto(), couche: M.creerCoucheContinue(), gainAnalyse: null, ctx: null, an8: null, an2: null, entree: null, sortie: null, dest: null, el: null, srcEl: null, srcNode: null, flux: null, essai: null, wake: null, url: null };
+// Le mode « réduire les changements rapides » : seul le choix de l'utilisateur (case cochée) le met ; la préférence du système fige la figure jusqu'au clic « Animer »,
+// et après ce clic la figure bouge à vitesse normale. Ni l'un ni l'autre ne coche la case à la place de l'utilisateur.
+const calmeEffectif = () => S.calmeUtil || (MQ_CALME.matches && !S.animer);
+const plafondChangements = () => (S.vj && (enPleinEcran || (projection && !projection.win.closed)) ? M.REGLAGES_VJ.maxChangementsParSeconde : Infinity); // sécurité photosensible du mode VJ
 let detecteur = null, valide = null, essaiF = null, rec = null, projection = null, enPleinEcran = false, minuteurScene = 0, dernierMs = 0, dernierInfo = -1;
 const f8 = new Float32Array(4096), f2 = new Float32Array(1024);
 
@@ -146,7 +152,7 @@ function pavage(ctx, W, H, t, alpha, fmt = 12, s = Math.min(W, H) / tuilesParCot
 // ---------- une fenêtre : sa configuration, son pilote, son rendu ----------
 class Fenetre {
   constructor(cv, cap) { this.cv = cv; this.ctx = cv.getContext('2d'); this.cap = cap; this.cfg = null; this.p = null; this.dernier = { motif: 0, ancien: -1, fondu: 1, score: 0 }; }
-  options() { return { mode: this.cfg.mode, hysteresis: C.hysteresis, tenueMin: C.tenueMinImages, fondu: C.fonduSecondes, calme: S.calme, pulsation: S.pulsation, facteurOctave: S.loi === M.LOIS.PLAQUE ? 2 : 4, fenetreImage: C.fenetreImageSecondes }; }
+  options() { return { mode: this.cfg.mode, hysteresis: S.hysteresis, tenueMin: S.tenueMin, fondu: S.fondu, calme: calmeEffectif(), maxChangementsParSeconde: plafondChangements(), pulsation: S.pulsation, facteurOctave: S.loi === M.LOIS.PLAQUE ? 2 : 4, fenetreImage: C.fenetreImageSecondes }; }
   setCfg(c) {
     const ancienne = this.cfg; this.cfg = { ...c };
     if (!this.p || !ancienne || ancienne.col !== c.col) { this.p = M.creerPilote(S.blocs.get(c.col), this.options()); this.dernier = { motif: 0, ancien: -1, fondu: 1, score: 0 }; }
@@ -155,12 +161,14 @@ class Fenetre {
     this.cap.textContent = T('legendeFenetre', { mode: T('modes')[c.mode][0], collection: colInfo[0], vue, fond: variante, palette: T('palettes')[c.pal][0] });
   }
   reglages() { if (this.p) this.p.reglages(this.options()); }
-  pas(attaque) { if (!S.pause) this.dernier = this.p.pas({ v: profilDe(S.blocs.get(this.cfg.col)).lisse, attaque, t: S.tSim }); }
+  pas(attaque) { if (!S.pause) this.dernier = this.p.pas({ v: profilDe(S.blocs.get(this.cfg.col)).lisse, attaque, t: S.tSim, seuil: S.seuilSilence }); }
   peindre(ctx = this.ctx, W = this.cv.width, H = this.cv.height, T = C.tuileFenetre, s) {
-    const c = this.cfg, pal = couleurs(c), d = this.dernier;
+    const c = this.cfg, pal = couleurs(c), d = this.dernier, cc = S.vj && S.source && !calmeEffectif() ? S.cc : null; // la couche continue du mode VJ (échelle, rotation, teinte, luminosité)
     ctx.fillStyle = hex(pal[1]); ctx.fillRect(0, 0, W, H);
+    if (cc) { ctx.save(); ctx.translate(W / 2, H / 2); ctx.rotate(cc.rotation); const e = 1.08 * cc.echelle; ctx.scale(e, e); ctx.translate(-W / 2, -H / 2); if (ctx.filter !== undefined) ctx.filter = `hue-rotate(${Math.round(cc.teinte)}deg)`; } // 1,08 : la rotation ne laisse pas de coin vide
     if (d.fondu < 1 && d.ancien >= 0) { pavage(ctx, W, H, tuile(c.col, d.ancien, c.view, c.fond, c, T), 1, c.fmt, s); pavage(ctx, W, H, tuile(c.col, d.motif, c.view, c.fond, c, T), d.fondu, c.fmt, s); }
     else pavage(ctx, W, H, tuile(c.col, d.motif, c.view, c.fond, c, T), 1, c.fmt, s);
+    if (cc) { ctx.restore(); if (cc.luminosite > 0.005) { ctx.fillStyle = `rgba(255,255,255,${cc.luminosite.toFixed(3)})`; ctx.fillRect(0, 0, W, H); } } // impulsion de luminosité : 3 par seconde au plus, jamais plus de 20 % d'opacité
   }
 }
 
@@ -172,15 +180,29 @@ function vecteurDuSon(pr) {
 }
 function analyser() {
   A.an8.getFloatFrequencyData(f8); A.an2.getFloatFrequencyData(f2);
-  const sr = A.ctx.sampleRate, vus = new Set();
+  const sr = A.ctx.sampleRate, vus = new Set(); let premier = null;
   for (const f of [valide, essaiF]) { // une analyse du son, un vecteur par profil de coquilles (fref et cercles K) utilisé par une fenêtre
     const pr = profilDe(S.blocs.get(f.cfg.col)); if (vus.has(pr)) continue; vus.add(pr);
     const brut = M.bandesDuSon(f8, sr, { fref: pr.fref, pente: S.pente, shells: pr.shells, loi: S.loi, c: S.cPlaque });
+    if (!premier) premier = { brut, pr };
     for (let k = 0; k < pr.lisse.length; k++) pr.lisse[k] = (1 - S.lissage) * pr.lisse[k] + S.lissage * brut[k];
     if (S.figure !== 'motif' && S.tSim - (pr.sonT ?? -1) >= 0.1) vecteurDuSon(pr); // l'option « figure du son » : 10 figures par seconde au plus
   }
   if (valCfg.pal === 'son' || esel.pal === 'son') S.teinte = M.suivreTeinte(f8, sr, S.teinte);
-  return detecteur.traiter(f2, sr, S.tSim).attaque;
+  niveauEntree(premier);
+  if (S.vj && premier) S.cc = A.couche.pas(premier.pr.lisse, S.tSim);
+  const att = detecteur.traiter(f2, sr, S.tSim).attaque;
+  if (att) { S.nbAttaques++; S.tAttaqueMs = performance.now(); }
+  return att;
+}
+// Le niveau d'entrée (prompt 328) : la norme des bandes lissées (celle que compare le seuil de silence), le gain logiciel avant l'analyse (curseur « Gain du micro » et gain
+// automatique : micro et périphériques seulement, jamais les morceaux ni les fichiers) et le seuil de silence, relatif au bruit de fond appris quand le gain automatique est actif.
+function niveauEntree(p) {
+  const micro = S.source === 'micro' || S.source === 'entree', auto = micro && S.gainAuto;
+  if (p) { S.niveau = M.normeDuSon(p.pr.lisse); if (auto) A.auto.observer(p.brut); }
+  S.seuilSilence = auto ? A.auto.seuil() : M.SEUIL_ENERGIE;
+  const g = (micro ? Math.pow(10, S.gainMicroDb / 20) : 1) * (auto ? A.auto.gain() : 1);
+  if (A.gainAnalyse) A.gainAnalyse.gain.setTargetAtTime(g, A.ctx.currentTime, 0.02);
 }
 
 // ---------- la boucle ----------
@@ -192,14 +214,15 @@ function boucle(ms) {
   const actif = A.ctx && S.source && A.ctx.state === 'running' && !document.hidden && !S.enPause && !fige;
   if (actif) { let pas = 0; while (S.acc >= 33 && pas < 3) { S.acc -= 33; pas++; S.tSim += 0.033; const att = analyser(); valide.pas(att); essaiF.pas(att); } }
   else S.acc = 0;
-  if (valide.dernier.fondu < 1) { valide.dernier.fondu = Math.min(1, valide.dernier.fondu + dt / 1000 / (C.fonduSecondes * (S.calme ? 3 : 1))); }
-  if (essaiF.dernier.fondu < 1) { essaiF.dernier.fondu = Math.min(1, essaiF.dernier.fondu + dt / 1000 / (C.fonduSecondes * (S.calme ? 3 : 1))); }
+  if (valide.dernier.fondu < 1) { valide.dernier.fondu = Math.min(1, valide.dernier.fondu + dt / 1000 / (S.fondu * (calmeEffectif() ? 3 : 1))); }
+  if (essaiF.dernier.fondu < 1) { essaiF.dernier.fondu = Math.min(1, essaiF.dernier.fondu + dt / 1000 / (S.fondu * (calmeEffectif() ? 3 : 1))); }
   S.fps = S.fps ? S.fps * 0.92 + (1000 / Math.max(1, dt)) * 0.08 : 1000 / Math.max(1, dt);
   valide.peindre(); essaiF.peindre(undefined, undefined, undefined, S.tuileEssai);
   if (enPleinEcran) { const pc = $('vmPleinToile'); valide.peindre(pc.getContext('2d'), pc.width, pc.height, C.tuilePleinEcran, tuilePleinEcran(pc)); }
   if (projection && !projection.win.closed) { const c = projection.canvas; if (c.width !== 720) c.width = c.height = 720; valide.peindre(c.getContext('2d'), 720, 720, C.tuileFenetre); }
   if (rec) composer();
-  if (Math.floor(ms / 500) !== dernierInfo) { dernierInfo = Math.floor(ms / 500); majInfo(); adapter(); if (esel.pal === 'son' || valCfg.pal === 'son') dessinerMiniatures(); }
+  clignotementAttaque();
+  if (Math.floor(ms / 500) !== dernierInfo) { dernierInfo = Math.floor(ms / 500); valide.reglages(); essaiF.reglages(); majInfo(); majEtat(); adapter(); if (esel.pal === 'son' || valCfg.pal === 'son') dessinerMiniatures(); }
 }
 function adapter() { // 30 images/s d'abord : on baisse la résolution de l'essai, pas la cadence
   const lent = S.source && S.fps < C.imagesParSeconde * 0.8; S.lent = lent ? S.lent + 1 : 0;
@@ -304,7 +327,8 @@ async function audioPret() {
   A.an8 = A.ctx.createAnalyser(); A.an8.fftSize = 8192; A.an8.smoothingTimeConstant = 0; A.an8.minDecibels = -110;
   A.an2 = A.ctx.createAnalyser(); A.an2.fftSize = 2048; A.an2.smoothingTimeConstant = 0; A.an2.minDecibels = -110;
   A.entree = A.ctx.createGain(); A.sortie = A.ctx.createGain(); A.dest = A.ctx.createMediaStreamDestination();
-  A.entree.connect(A.an8); A.entree.connect(A.an2); A.entree.connect(A.dest); A.entree.connect(A.sortie); A.sortie.connect(A.ctx.destination);
+  A.gainAnalyse = A.ctx.createGain(); A.entree.connect(A.gainAnalyse); A.gainAnalyse.connect(A.an8); A.gainAnalyse.connect(A.an2); // le gain de l'analyse (micro) n'agit pas sur ce qu'on entend ni sur l'enregistrement
+  A.entree.connect(A.dest); A.entree.connect(A.sortie); A.sortie.connect(A.ctx.destination);
   // Safari/iOS suspend (« suspended ») ou interrompent (« interrupted » : appel, autre application) le contexte : on le dit, et le bouton redevient « Écouter »
   A.ctx.addEventListener('statechange', () => {
     majBouton(); majAppareil();
@@ -319,13 +343,13 @@ function arreterSource() {
   if (A.flux) { A.flux.getTracks().forEach((p) => p.stop()); A.flux = null; } // un nouvel appel du micro arrête la piste précédente
   if (A.essai) { clearInterval(A.essai.timer); A.essai.noeuds.forEach((n) => { try { n.stop(); n.disconnect(); } catch { /* déjà arrêté */ } }); A.essai = null; }
   if (A.wake) { A.wake.release().catch(() => {}); A.wake = null; }
-  S.source = null; S.ia = false; for (const pr of S.profils.values()) pr.lisse.fill(0); detecteur.reinitialiser(); valide.p.reinitialiser(); essaiF.p.reinitialiser();
+  S.source = null; S.ia = false; A.auto.reinitialiser(); A.couche.reinitialiser(); S.niveau = 0; S.seuilSilence = M.SEUIL_ENERGIE; if (A.gainAnalyse) A.gainAnalyse.gain.value = 1; for (const pr of S.profils.values()) pr.lisse.fill(0); detecteur.reinitialiser(); valide.p.reinitialiser(); essaiF.p.reinitialiser();
   valide.dernier = { motif: 0, ancien: -1, fondu: 1, score: 0 }; essaiF.dernier = { motif: 0, ancien: -1, fondu: 1, score: 0 };
   S.enPause = false; S.pauseCache = false; majBouton();
 }
 async function demarrer(source, etat, audible, ia = false) {
   message(''); await audioPret();
-  S.source = source; S.etat = etat; S.ia = ia; S.tSim = 0; A.sortie.gain.value = audible ? 1 : 0; detecteur.reinitialiser();
+  S.source = source; S.etat = etat; S.ia = ia; S.tSim = 0; S.nbAttaques = 0; A.auto.reinitialiser(); A.couche.reinitialiser(); A.sortie.gain.value = audible ? 1 : 0; detecteur.reinitialiser();
   S.enPause = false; S.pauseCache = false; majBouton();
   if (CONFIG.scene.veilleEmpechee && navigator.wakeLock) navigator.wakeLock.request('screen').then((w) => { A.wake = w; }).catch(() => {});
 }
@@ -479,7 +503,7 @@ function appliquerMode(m, memoriser = true) {
 }
 function majAnimer() { // « réduire les animations » : une image fixe, et un bouton explicite pour lancer l'animation
   const b = $('vmAnimer'); if (!b) return;
-  b.hidden = !S.figureFixe; b.textContent = T(S.animer ? 'figerFigure' : 'animerFigure'); b.setAttribute('aria-pressed', String(S.animer));
+  b.hidden = !S.figureFixe; b.textContent = T(S.animer ? 'figerFigure' : 'animerFigure'); b.setAttribute('aria-pressed', String(S.animer)); b.classList.toggle('vm-animer-visible', S.figureFixe && !S.animer); // bien visible tant que la figure est arrêtée
 }
 
 // ---------- enregistrer l'image, partager, copier le lien ----------
@@ -659,19 +683,100 @@ function rafraichir() {
   for (const b of document.querySelectorAll('.vm-o[data-g="col"]')) b.hidden = Number(b.dataset.fmt) !== esel.fmt;
   const g = $('vm-g-fond'); if (g) g.hidden = estTri(esel.col); // la variante de case : collections bicolores, aux trois ordres
   $('vmPerso').hidden = esel.pal !== 'perso'; dessinerMiniatures();
+  // en mode « image », les attaques ne servent qu'au suivi du rythme : les curseurs d'attaque sont grisés, avec leur phrase d'aide
+  const imageSeul = valCfg.mode === 'image' && esel.mode === 'image';
+  for (const id of ['vmSeuil', 'vmIntervalle']) { const c = $(id); if (c) { c.disabled = imageSeul; const a = c.parentNode.querySelector('.vm-aide'); if (a) { a.dataset.base = a.dataset.base || a.textContent; a.textContent = imageSeul ? T('attaqueImageAide') : a.dataset.base; } } }
 }
 function valider() { if (!bloc(esel)) return; valCfg = { ...esel }; valide.setCfg(valCfg); valide.p = M.creerPilote(bloc(valCfg), valide.options()); valide.p.copier(essaiF.p); valide.dernier = { ...essaiF.dernier }; rafraichir(); }
 function annuler() { esel = { ...valCfg }; viser(esel); rafraichir(); }
+
+
+// ---------- réactivité, état d'écoute et mode VJ (prompt 328) ----------
+function appliquerReglages() { // pousse les réglages courants vers le détecteur et les pilotes
+  detecteur.intervalle(S.intervalle * (calmeEffectif() ? 3 : 1));
+  valide.reglages(); essaiF.reglages();
+}
+function valeurCurseur(id, v) { const c = $(id); if (!c) return; c.value = v; const o = c.parentNode.querySelector('output'); if (o) o.textContent = String(c.value); }
+function appliquerReactivite(r) { // UN réglage pour l'hystérésis, la tenue minimale et le lissage du mode image
+  S.reactivite = r; const g = M.reglagesDeReactivite(r); S.hysteresis = g.hysteresis; S.tenueMin = g.tenueMin; S.lissage = g.lissage;
+  valeurCurseur('vmLissage', g.lissage); appliquerReglages();
+}
+let avantVJ = null;
+function activerVJ(oui) { // le mode VJ : des réglages plus vifs et la couche continue ; il ne s'active que par ce choix explicite
+  const V = M.REGLAGES_VJ;
+  if (oui) {
+    avantVJ = { intervalle: S.intervalle, hysteresis: S.hysteresis, tenueMin: S.tenueMin, fondu: S.fondu, lissage: S.lissage };
+    S.vj = true; S.intervalle = V.intervalleMin; S.hysteresis = V.hysteresis; S.tenueMin = V.tenueMin; S.fondu = V.fondu; S.lissage = V.lissage; A.couche.reinitialiser();
+  } else if (avantVJ) { Object.assign(S, avantVJ, { vj: false, cc: null }); avantVJ = null; }
+  const si = $('vmIntervalle'); if (si) si.min = oui ? V.intervalleMin : 0.2; // l'intervalle entre deux attaques descend jusqu'à 0,12 s
+  valeurCurseur('vmIntervalle', S.intervalle); valeurCurseur('vmLissage', S.lissage);
+  const r = $('vmReactivite'); if (r) r.disabled = S.vj; // en mode VJ, les réglages sont ceux du mode
+  appliquerReglages();
+}
+function groupeVJ() {
+  const VJ_CLE = 'vm-vj-avert-lu';
+  const caseVJ = el('input', { type: 'checkbox', id: 'vmVj', onchange: (e) => {
+    if (!e.target.checked) return activerVJ(false);
+    if (lsLire(VJ_CLE) !== '1') { e.target.checked = false; $('vmVjAvert').hidden = false; $('vmVjAvertOk').focus(); return; } // premier lancement : l'avertissement d'abord
+    activerVJ(true);
+  } });
+  const ok = el('button', { type: 'button', id: 'vmVjAvertOk', onclick: () => { lsEcrire(VJ_CLE, '1'); $('vmVjAvert').hidden = true; caseVJ.checked = true; activerVJ(true); } }, T('vjAvertOk'));
+  const avert = el('div', { id: 'vmVjAvert', class: 'vm-flash', role: 'alert', hidden: true }, el('span', {}, T('vjAvert')), ' ', ok);
+  return [el('label', { class: 'vm-case' }, caseVJ, T('vj')), el('small', { class: 'vm-aide', id: 'vmVjAide' }, T('vjAide')), avert];
+}
+function majVJ() { // le mode VJ ne se contourne pas en silence : tant que le système demande moins de mouvement et que la figure est arrêtée, il est inactif
+  const c = $('vmVj'), bloque = MQ_CALME.matches && !S.animer; if (!c) return;
+  c.disabled = bloque; if (bloque && S.vj) { c.checked = false; activerVJ(false); }
+  const a = $('vmVjAide'); if (a) a.textContent = `${T('vjAide')}${bloque ? ` ${T('vjBloque')}` : ''}`;
+}
+function monterEtat() { // la ligne d'état, toujours visible (repliable) : un testeur voit tout de suite pourquoi rien ne bouge
+  const apres = $('vmNomMotif'); if (!apres || $('vmEtat')) return;
+  apres.after(el('details', { class: 'vm-etat', id: 'vmEtat', open: true },
+    el('summary', { id: 'vmEtatTitre' }, T('etatTitre')),
+    el('ul', { class: 'vm-etat-liste' },
+      el('li', { id: 'vmEtatSource' }), el('li', { id: 'vmEtatAudio' }), el('li', { id: 'vmEtatPage' }),
+      el('li', {}, el('span', { id: 'vmEtatNiveauTexte' }), ' ', el('meter', { id: 'vmNiveau', min: -100, max: -20, low: -80, value: -100, 'aria-labelledby': 'vmEtatNiveauTexte' })),
+      el('li', {}, el('span', { id: 'vmEtatAttaquesTexte' }), ' ', el('span', { id: 'vmAttaque', class: 'vm-attaque', 'aria-hidden': 'true' })),
+      el('li', { id: 'vmEtatAnim', hidden: true })),
+    el('p', { id: 'vmEtatAlerte', class: 'vm-etat-alerte', role: 'status' })));
+}
+function majEtat() {
+  if (!$('vmEtat')) return;
+  const src = { micro: T('sourceMicro'), entree: T('sourceMicro'), fichier: T('sourceFichier'), morceau: T('etatMorceau'), onglet: T('sourceOnglet'), essai: T('sourceEssai') };
+  $('vmEtatSource').textContent = T('etatSource', { nom: S.source ? (src[S.source] || S.source) : T('etatAucune') });
+  const e = A.ctx ? A.ctx.state : null;
+  $('vmEtatAudio').textContent = T('etatAudio', { etat: T('etatsAudio')[e || 'absent'] || e });
+  $('vmEtatPage').textContent = T('etatPage', { etat: document.hidden ? T('etatPageMasquee') : T('etatPageVisible') });
+  const db = M.niveauDb(S.niveau), actif = !!S.source;
+  $('vmEtatNiveauTexte').textContent = T('etatNiveau', { db: actif ? db.toFixed(0) : '—' });
+  const m = $('vmNiveau'); m.value = actif ? Math.max(-100, Math.min(-20, db)) : -100;
+  $('vmEtatAttaquesTexte').textContent = T('etatAttaques', { n: S.nbAttaques });
+  const faible = actif && !S.enPause && S.niveau < S.seuilSilence;
+  $('vmEtatAlerte').textContent = faible ? T('etatTropFaible') : '';
+  const anim = $('vmEtatAnim'), arrete = S.figureFixe && !S.animer; anim.hidden = !arrete; if (arrete) anim.textContent = T('etatAnimationArretee');
+  majVJ();
+}
+let attaqueAffichee = false;
+function clignotementAttaque() { // un petit point qui s'allume à chaque attaque ; avec « réduire les changements rapides » il ne clignote pas (le compteur suffit)
+  const p = $('vmAttaque'); if (!p) return;
+  const on = !calmeEffectif() && performance.now() - S.tAttaqueMs < 120;
+  if (on !== attaqueAffichee) { attaqueAffichee = on; p.dataset.on = on ? '1' : '0'; }
+}
 
 // ---------- la page ----------
 function reglagesAvances() {
   const curseur = (id, libelle, min, max, pas, v, f, aide) => { const o = el('output', { for: id }, String(v)); return el('div', { class: 'vm-ligne' }, el('label', { for: id }, libelle), el('input', { type: 'range', id, min, max, step: pas, value: v, oninput: (e) => { o.textContent = e.target.value; f(Number(e.target.value)); } }), o, aide ? el('small', { class: 'vm-aide' }, aide) : null); };
   const conteneur = $('vmReglages'); conteneur.replaceChildren(
     curseur('vmSeuil', T('sensibilite'), 0.15, 1, 0.05, S.seuil, (v) => { S.seuil = v; detecteur.seuil(v); }, T('sensibiliteAide')),
-    curseur('vmIntervalle', T('intervalle'), 0.2, 1, 0.05, S.intervalle, (v) => { S.intervalle = v; detecteur.intervalle(v * (S.calme ? 3 : 1)); }, T('intervalleAide')),
+    curseur('vmIntervalle', T('intervalle'), 0.2, 1, 0.05, S.intervalle, (v) => { S.intervalle = v; detecteur.intervalle(v * (calmeEffectif() ? 3 : 1)); }, T('intervalleAide')),
     curseur('vmLissage', T('lissage'), 0.05, 1, 0.05, S.lissage, (v) => { S.lissage = v; }),
+    curseur('vmGain', T('gainMicro'), -20, 40, 1, S.gainMicroDb, (v) => { S.gainMicroDb = v; }, T('gainMicroAide')),
+    el('label', { class: 'vm-case' }, el('input', { type: 'checkbox', id: 'vmGainAuto', checked: S.gainAuto || null, onchange: (e) => { S.gainAuto = e.target.checked; A.auto.reinitialiser(); } }), T('gainAuto')), el('small', { class: 'vm-aide' }, T('gainAutoAide')),
+    el('div', { class: 'vm-ligne' }, el('label', { for: 'vmPrereglage' }, T('prereglage')), el('select', { id: 'vmPrereglage', onchange: (e) => { const r = M.PRESETS_REACTIVITE[e.target.value]; if (r != null) { valeurCurseur('vmReactivite', r); appliquerReactivite(r); } } }, Object.keys(M.PRESETS_REACTIVITE).map((k) => el('option', { value: k }, T('prereglages')[k])))),
+    curseur('vmReactivite', T('reactivite'), 0, 1, 0.05, S.reactivite, (v) => { appliquerReactivite(v); const s = $('vmPrereglage'); if (s) s.value = Object.keys(M.PRESETS_REACTIVITE).find((k) => M.PRESETS_REACTIVITE[k] === v) || s.value; }, T('reactiviteAide')),
+    ...groupeVJ(),
     CONFIG.pulsation ? el('div', { class: 'vm-ligne' }, el('label', { for: 'vmPulsation' }, T('pulsationTitre')), el('select', { id: 'vmPulsation', onchange: (e) => { S.pulsation = e.target.value; valide.reglages(); essaiF.reglages(); } }, Object.keys(T('pulsations')).map((k) => el('option', { value: k }, T('pulsations')[k]))), el('small', { class: 'vm-aide', id: 'vmAidePulsation' }, T('pulsationAide'))) : null,
-    el('label', { class: 'vm-case' }, el('input', { type: 'checkbox', id: 'vmCalme', checked: S.calme || null, onchange: (e) => { S.calme = e.target.checked; detecteur.intervalle(S.intervalle * (S.calme ? 3 : 1)); valide.reglages(); essaiF.reglages(); } }), T('calme')), el('small', { class: 'vm-aide' }, T('calmeAide')),
+    el('label', { class: 'vm-case' }, el('input', { type: 'checkbox', id: 'vmCalme', checked: S.calmeUtil || null, onchange: (e) => { S.calmeUtil = e.target.checked; lsEcrire('vm-calme', S.calmeUtil ? '1' : '0'); appliquerReglages(); } }), T('calme')), el('small', { class: 'vm-aide' }, T('calmeAide')),
     el('label', { class: 'vm-case' }, el('input', { type: 'checkbox', id: 'vmPente', checked: S.pente || null, onchange: (e) => { S.pente = e.target.checked; } }), T('pente')),
     ...(CONFIG.options.loiDeFrequence ? [el('div', { class: 'vm-ligne' }, el('label', { for: 'vmLoi' }, T('loiTitre')), el('select', { id: 'vmLoi', onchange: (e) => { S.loi = e.target.value; valide.reglages(); essaiF.reglages(); $('vmC').disabled = S.loi !== M.LOIS.PLAQUE; for (const pr of S.profils.values()) pr.lisse.fill(0); } }, Object.keys(T('loiChoix')).map((k) => el('option', { value: k, selected: S.loi === k || null }, T('loiChoix')[k]))), el('small', { class: 'vm-aide' }, T('loiAide'))),
       curseur('vmC', T('loiC'), 10, 100, 0.05, S.cPlaque, (v) => { S.cPlaque = v; })] : []),
@@ -766,16 +871,16 @@ export async function monter() {
   monterAvertissement();
   monterSemaine(); // le bloc « La semaine » : indépendant des données de l'outil, masqué si son fichier manque
   try { await charger(); } catch (err) { message(T('erreurDonnees', { message: err.message })); return; }
-  detecteur = M.creerDetecteurAttaques({ intervalleMin: S.intervalle, sigma: S.seuil });
+  detecteur = M.creerDetecteurAttaques({ intervalleMin: S.intervalle * (calmeEffectif() ? 3 : 1), sigma: S.seuil });
   valide = new Fenetre($('vmValideToile'), $('vmValideCap')); essaiF = new Fenetre($('vmEssaiToile'), $('vmEssaiCap'));
   valide.setCfg(valCfg); essaiF.setCfg(esel);
   const param = parametres(); S.mode = param.mode || lireMode() || 'simple'; // le mode demandé par l'adresse vaut pour cette visite et n'est pas mémorisé
-  construireSon(); construireGroupes(); reglagesAvances(); commandesScene(); rafraichir();
+  construireSon(); construireGroupes(); reglagesAvances(); commandesScene(); monterEtat(); rafraichir(); majEtat();
   if (param.morceau) { $('vmSource').value = param.morceau; S.microParDefaut = false; } // un lien partagé garde le dessus sur le micro par défaut ; le morceau choisi par l'adresse : sélectionné, jamais lancé (les navigateurs interdisent la lecture sans geste)
   appliquerMode(S.mode, false);
   $('vmPlus').addEventListener('click', () => appliquerMode(S.mode === 'simple' ? 'avance' : 'simple'));
-  $('vmAnimer').addEventListener('click', () => { S.animer = !S.animer; majAnimer(); });
-  if (MQ_CALME.addEventListener) MQ_CALME.addEventListener('change', (e) => { S.figureFixe = e.matches; S.animer = false; majAnimer(); });
+  $('vmAnimer').addEventListener('click', () => { S.animer = !S.animer; lsEcrire('vm-animer', S.animer ? '1' : '0'); appliquerReglages(); majAnimer(); majEtat(); });
+  if (MQ_CALME.addEventListener) MQ_CALME.addEventListener('change', (e) => { S.figureFixe = e.matches; S.animer = false; lsEcrire('vm-animer', '0'); appliquerReglages(); majAnimer(); majEtat(); });
   majAnimer();
   $('vmAppareil').addEventListener('toggle', majAppareil); $('vmAppareilCopier').addEventListener('click', async () => { majAppareil(); message((await copierTexte($('vmAppareilTexte').value)) ? T('appareilCopie') : T('appareilManuel'), true); });
   if (CONFIG.options.pourComprendre) { const d = $('vmComprendre'); d.hidden = false; d.addEventListener('toggle', () => { if (d.open) monterComprendre(); }); }

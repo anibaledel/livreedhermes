@@ -32,6 +32,17 @@
   .vm-page h1{ margin:12px 0 8px; }
   .vm-intro,.vm-discretion,.vm-flash{ color:var(--dim); line-height:1.6; max-width:70ch; overflow-wrap:anywhere; }
   .vm-flash{ border-left:3px solid var(--gold); padding-left:10px; }
+  /* la ligne d'état (prompt 328) : toujours visible, repliable ; le point d'attaque ne clignote pas avec « réduire les changements rapides » ni sous prefers-reduced-motion */
+  .vm-etat{ margin:10px 0; color:var(--dim); font-size:.92em; max-width:70ch; }
+  .vm-etat summary{ cursor:pointer; color:var(--white); }
+  .vm-etat-liste{ margin:6px 0; padding-left:1.1em; line-height:1.6; }
+  .vm-etat meter{ width:9em; vertical-align:middle; }
+  .vm-etat-alerte{ min-height:1.2em; margin:4px 0 0; color:var(--white); border-left:3px solid var(--gold); padding-left:10px; }
+  .vm-etat-alerte:empty{ border-left-color:transparent; }
+  .vm-attaque{ display:inline-block; width:.7em; height:.7em; border-radius:50%; border:1px solid var(--dim); vertical-align:middle; }
+  .vm-attaque[data-on="1"]{ background:var(--gold); border-color:var(--gold); }
+  @media (prefers-reduced-motion: reduce){ .vm-attaque[data-on="1"]{ background:transparent; border-color:var(--dim); } }
+  #vmAnimer.vm-animer-visible{ border:2px solid var(--gold); color:var(--white); font-weight:600; }
   .vm-message{ min-height:1.4em; margin:6px 0; color:var(--dim); overflow-wrap:anywhere; }
   .vm-message[data-etat=erreur]{ color:var(--white); border-left:3px solid var(--gold); padding-left:10px; }
   .vm-demarrage{ display:grid; gap:14px; justify-items:center; margin:16px 0 8px; }
@@ -307,7 +318,7 @@
 </main>
 <!-- @main:end -->
 <script type="module">
-import { monter } from "./assets/musique-chladni-ui.js?v=da2ccaefc3";
+import { monter } from "./assets/musique-chladni-ui.js?v=df39376d5b";
 monter();
 </script>
 </div>
