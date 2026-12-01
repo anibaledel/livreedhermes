@@ -4,7 +4,7 @@
   "statuts": {
     "verifie_journal_depose": 13,
     "verifie_journal_local": 27,
-    "verifie_ci": 43,
+    "verifie_ci": 48,
     "releve_journal_depose": 0,
     "affirme": 2
   },
@@ -908,7 +908,7 @@
         {
           "ci": ".github/workflows/check-referents.yml",
           "lignes": [
-            "Recomptés : carres-ordre-6 (256, a4e2c53d), calques-360 (360, d00a5075), constructions-1024 (1024, ef900ad6), corpus-256 (256, 61fc8864), phases-b2d-64 (64, 2537702d), phases-b2d-dp-64 (64, 34f12cd3), symetries-64 (64, afa7f0e5), demi-periode (12, dff80308)."
+            "Recomptés : carres-ordre-6 (256, a4e2c53d), calques-360 (360, d00a5075), constructions-1024 (1024, ef900ad6), corpus-256 (256, 61fc8864), phases-b2d-64 (64, 2537702d), phases-b2d-dp-64 (64, 34f12cd3), symetries-64 (64, afa7f0e5), demi-periode (12, b77ededc)."
           ]
         }
       ],
@@ -4041,6 +4041,441 @@
       ],
       "statut": "verifie_ci",
       "note": "Calculé depuis data/couches-quatre-axes.json (tools/formes_quatre_axes.py --ecrire) et assets/lecture-binaire.js ; le script échoue si data/formes-quatre-axes-288.json diffère (--verifie). Aucun journal déposé sur Zenodo."
+    },
+    {
+      "id": "formes-quatre-axes-milieu",
+      "intitule": "Les formes à quatre axes, axes entre les cases et sur le milieu des cases : 76 992 grilles, 3 488 formes à la lecture binaire (288 + 3 200), couverture spectrale",
+      "enonce": {
+        "texte": "Parmi les grilles 12 × 12 à trois teintes, 48 / 48 / 48, un seul motif (g∘σ = π∘g, σ = (6, 6)) et quatre axes de miroir : 7 104 ont leurs axes entre les cases (ce sont les 7 104 couches de data/couches-quatre-axes.json) et 69 888 les ont sur le milieu des cases, soit 76 992 grilles, deux par forme à translation torique près (38 496 formes). La lecture binaire du dépôt (assets/lecture-binaire.js) en garde 576 grilles = 288 formes entre les cases et 6 400 grilles = 3 200 formes sur le milieu des cases, 3 488 en tout. Couverture spectrale : 288 formes entre les cases (pics dominants en 12 positions sur 27, 285 spectres distincts, centroïde 2,71 / 4,11 / 5,33 : minimum, médiane, maximum), 3 200 formes sur le milieu des cases (16 positions, 3 144 spectres, centroïde 3,15 / 5,36 / 6,70, dont 1 664 formes avec le seul pic dominant en (6, 6) et 836 en (4, 4)), réunion 3 488 formes (17 positions, 3 429 spectres, centroïde 2,71 / 5,28 / 6,70). Les 3 200 formes sur le milieu des cases ne sont pas engendrées par la carte des six niveaux actuelle ; leur fermeture sur le cube n'a pas été testée.",
+        "langue": "fr",
+        "source": "calcul du 28 novembre 2026 (prompt 271, jeu de fichiers 269 d'Anibal) ; tools/formes_quatre_axes_enum.py, tools/formes_quatre_axes_milieu_lecture.mjs, tools/couverture_quatre_axes.py"
+      },
+      "valeur": {
+        "enumeration": {
+          "grilles_entre_les_cases": 7104,
+          "grilles_milieu_des_cases": 69888,
+          "grilles_total": 76992,
+          "formes_a_translation_pres": 38496,
+          "grilles_par_forme": 2
+        },
+        "lecture": {
+          "grilles_entre_les_cases": 576,
+          "formes_entre_les_cases": 288,
+          "grilles_milieu_des_cases": 6400,
+          "formes_milieu_des_cases": 3200
+        },
+        "couverture": {
+          "entre": {
+            "formes": 288,
+            "positions": 12,
+            "ensembles_de_pics": 12,
+            "spectres": 285,
+            "centroide": [
+              2.71,
+              4.11,
+              5.33
+            ]
+          },
+          "milieu": {
+            "formes": 3200,
+            "positions": 16,
+            "ensembles_de_pics": 21,
+            "spectres": 3144,
+            "centroide": [
+              3.15,
+              5.36,
+              6.7
+            ],
+            "pic_seul_6_6": 1664,
+            "pic_seul_4_4": 836
+          },
+          "reunion": {
+            "formes": 3488,
+            "positions": 17,
+            "ensembles_de_pics": 24,
+            "spectres": 3429,
+            "centroide": [
+              2.71,
+              5.28,
+              6.7
+            ]
+          }
+        }
+      },
+      "conditionnel": false,
+      "referents": [
+        "calques-360",
+        "corpus-256"
+      ],
+      "donnees": [
+        "data/couches-quatre-axes.json",
+        "data/formes-quatre-axes-288.json"
+      ],
+      "script": {
+        "chemin": "tools/couverture_quatre_axes.py",
+        "adresse": "https://anibal-amiot.com/tools/couverture_quatre_axes.py",
+        "depose": null
+      },
+      "preuves": [
+        {
+          "ci": ".github/workflows/check-referents.yml",
+          "lignes": [
+            "OK    les 288 formes de data/formes-quatre-axes-288.json : 48 / 48 / 48, un seul motif, quatre axes, loi de parité ; ce sont les formes que la lecture binaire donne entre les cases.",
+            "OK    couverture entre les cases : 288 formes, 12 positions de pic sur 27, 12 ensembles de pics, 285 spectres distincts, centroïde 2,71 / 4,11 / 5,33.",
+            "OK    couverture sur le milieu des cases : 3200 formes, 16 positions de pic sur 27, 21 ensembles de pics, 3144 spectres distincts, centroïde 3,15 / 5,36 / 6,70.",
+            "OK    couverture réunion : 3488 formes, 17 positions de pic sur 27, 24 ensembles de pics, 3429 spectres distincts, centroïde 2,71 / 5,28 / 6,70.",
+            "OK    sur le milieu des cases : 1664 formes avec le seul pic dominant en (6, 6), 836 en (4, 4).",
+            "OK    positions de pic atteintes seulement sur le milieu des cases : (1, 6), (3, 4), (3, 6), (5, 6), (6, 6)."
+          ]
+        }
+      ],
+      "statut": "verifie_ci",
+      "note": "Trois outils en chaîne : tools/formes_quatre_axes_enum.py (l'énumération), tools/formes_quatre_axes_milieu_lecture.mjs (la lecture binaire de assets/lecture-binaire.js, non modifiée), tools/couverture_quatre_axes.py (les formes, leurs spectres ; le script cité, qui lance les deux autres). Chacun a --verifie et --essai ; les nombres attendus sont lus ici, dans « valeur ». Les 3 200 formes sur le milieu des cases ne sont pas engendrées par la carte des six niveaux actuelle et leur fermeture sur le cube n'a pas été testée. Le centroïde est Σ P(k)|k| / Σ P(k) (P : la somme des puissances de Fourier des trois indicatrices de teinte, k ≠ 0). Aucun journal déposé sur Zenodo."
+    },
+    {
+      "id": "formes-quatre-axes-fermeture-cube",
+      "intitule": "Les 3 200 formes à quatre axes sur le milieu des cases se ferment sur un cube : 6 400 grilles parfaites, toutes fermées sous toutes les bascules d'unités, 15 socles, 50 400 cartes de six niveaux possibles",
+      "enonce": {
+        "texte": "Pour chacune des 6 400 grilles parfaites à quatre axes sur le milieu des cases (3 200 formes), les 2^U grilles obtenues en basculant un ensemble quelconque d'unités (paires d'orbites {O, σ(O)} de teinte non fixe ; U = 8 pour 1 280 grilles, U = 9 pour 5 120) sont toutes parfaites à la lecture binaire du dépôt ; elles forment 15 cubes (5 de 256 grilles, 10 de 512), un par socle. Le cube se ferme donc sur toute carte de six niveaux de 24 cases, unions d'orbites des quatre axes et invariantes par σ : il y en a 50 400 ; pour 200 d'entre elles tirées au hasard et un couple chacune, les 64 grilles Φ(n, A, B) sont toutes parfaites (12 800 grilles). Contrôle entre les cases : 576 grilles parfaites sur 576 fermées, 5 socles, 720 cartes possibles dont la carte du référent. Aucune de ces 50 400 cartes n'est dans les données du dépôt : les autres propriétés de la carte actuelle (règle du bord, niveaux centraux) ne sont pas imposées.",
+        "langue": "fr",
+        "source": "calcul du 28 novembre 2026 (échange avec Anibal) ; tools/fermeture_quatre_axes_cube.py"
+      },
+      "valeur": {
+        "entre": {
+          "grilles_parfaites": 576,
+          "grilles_fermees": 576,
+          "unites": {
+            "6": 64,
+            "7": 512
+          },
+          "socles": 5,
+          "cartes": 720,
+          "echantillon_grilles": 12800,
+          "echantillon_hors": 0,
+          "carte_du_referent": true
+        },
+        "milieu": {
+          "grilles_parfaites": 6400,
+          "grilles_fermees": 6400,
+          "unites": {
+            "8": 1280,
+            "9": 5120
+          },
+          "socles": 15,
+          "cartes": 50400,
+          "echantillon_grilles": 12800,
+          "echantillon_hors": 0,
+          "carte_du_referent": null
+        }
+      },
+      "conditionnel": false,
+      "referents": [
+        "calques-360",
+        "corpus-256"
+      ],
+      "donnees": [
+        "data/couches-quatre-axes.json",
+        "data/referent_360_v3.json"
+      ],
+      "script": {
+        "chemin": "tools/fermeture_quatre_axes_cube.py",
+        "adresse": "https://anibal-amiot.com/tools/fermeture_quatre_axes_cube.py",
+        "depose": null
+      },
+      "preuves": [
+        {
+          "ci": ".github/workflows/check-referents.yml",
+          "lignes": [
+            "OK    cube entre les cases (contrôle) : 576 grilles parfaites sur 576 fermées sous toutes les bascules d'unités (unités par grille : 6 pour 64, 7 pour 512), 5 socles, 720 cartes de six niveaux possibles.",
+            "OK    cube sur le milieu des cases : 6400 grilles parfaites sur 6400 fermées sous toutes les bascules d'unités (unités par grille : 8 pour 1280, 9 pour 5120), 15 socles, 50400 cartes de six niveaux possibles.",
+            "OK    sur le milieu des cases : 200 cartes tirées, un couple chacune : 12800 grilles Φ(n, A, B) testées, 0 hors des grilles parfaites.",
+            "OK    entre les cases : la carte du référent est l'une des 720 cartes possibles : oui."
+          ]
+        }
+      ],
+      "statut": "verifie_ci",
+      "note": "Suite de formes-quatre-axes-milieu. Lecture binaire : tools/formes_quatre_axes_milieu_lecture.mjs (assets/lecture-binaire.js, non modifiée). Ce que ce résultat ne dit pas : qu'une de ces 50 400 cartes soit la bonne, ou qu'elle ait les propriétés de la carte actuelle autres que celles listées ; la question de l'article (§3.2) « existe-t-il une telle carte ? » reçoit ici sa réponse pour ces propriétés seulement. Aucun journal déposé sur Zenodo."
+    },
+    {
+      "id": "formes-quatre-axes-orbites-produits",
+      "intitule": "Les formes à quatre axes à la lecture binaire : orbites des bascules de niveaux, loi affine sur les niveaux, produits (576 grilles entre les cases, 6 400 sur le milieu des cases)",
+      "enonce": {
+        "texte": "Orbites : le groupe des bascules de niveaux (Z/2)^6 d'une carte de six niveaux a, sur les grilles parfaites, des orbites de 2^k grilles (k = niveaux portant une unité du cube). Avec la carte du référent, entre les cases : 12 orbites de 32 grilles et 3 de 64 (pas 9 de 64) ; sur 720 cartes entre les cases, aucune n'a toutes ses orbites de 64 grilles ; sur le milieu des cases, 138 cartes sur 50 400 seulement ont toutes leurs orbites de 64 grilles (100 orbites de 64), les autres en ont de 32 ou moins : la division 6 400 / 64 = 100 n'est pas une propriété de l'ensemble mais de ces 138 cartes. Loi sur les niveaux : dans chacun des 5 cubes entre les cases et des 15 cubes du milieu des cases, la lecture binaire (144 cases × 4 bits) est affine sur l'hypercube des unités, donc affine en n pour toute carte : la même loi sur les six niveaux agit sur les formes entre les cases (dont les 32 du corpus) et sur celles du milieu des cases. Produits : ni le XOR ni le XNOR de deux lectures n'est la lecture d'une forme de l'ensemble (aucune des paires, dans les deux ensembles) ; a ⊕ b ⊕ c reste dans l'ensemble pour les bases et pour les extrêmes de trois cubes distincts, mais pas en général : pour deux grilles différentes d'un même cube et une grille quelconque d'un autre, 33 392 triples sur 259 840 entre les cases et 2 165 248 sur 37 921 280 sur le milieu des cases. L'ensemble est une réunion de cubes affines, pas un espace fermé par le produit ; la fermeture est celle de chaque cube.",
+        "langue": "fr",
+        "source": "calcul du 28 novembre 2026 (échange avec Anibal) ; tools/orbites_produits_quatre_axes.py"
+      },
+      "valeur": {
+        "entre": {
+          "grilles": 576,
+          "cubes": 5,
+          "cartes": 720,
+          "cartes_toutes_orbites_64": 0,
+          "orbites_sous_64_min": 4,
+          "orbites_sous_64_max": 16,
+          "orbites_referent": {
+            "32": 12,
+            "64": 3
+          },
+          "cubes_affines": 5,
+          "melange": 259840,
+          "melange_dans": 33392,
+          "paires": 133386,
+          "paires_xor_dans": 0,
+          "paires_xnor_dans": 0,
+          "triples_bases": 60,
+          "triples_bases_dans": 60,
+          "triples_extremes": 480,
+          "triples_extremes_dans": 480
+        },
+        "milieu": {
+          "grilles": 6400,
+          "cubes": 15,
+          "cartes": 50400,
+          "cartes_toutes_orbites_64": 138,
+          "orbites_sous_64_min": 0,
+          "orbites_sous_64_max": 248,
+          "cubes_affines": 15,
+          "melange": 37921280,
+          "melange_dans": 2165248,
+          "paires": 16259253,
+          "paires_xor_dans": 0,
+          "paires_xnor_dans": 0,
+          "triples_bases": 2730,
+          "triples_bases_dans": 2730,
+          "triples_extremes": 21840,
+          "triples_extremes_dans": 21840
+        }
+      },
+      "conditionnel": false,
+      "referents": [
+        "calques-360",
+        "corpus-256"
+      ],
+      "donnees": [
+        "data/couches-quatre-axes.json",
+        "data/referent_360_v3.json"
+      ],
+      "script": {
+        "chemin": "tools/orbites_produits_quatre_axes.py",
+        "adresse": "https://anibal-amiot.com/tools/orbites_produits_quatre_axes.py",
+        "depose": null
+      },
+      "preuves": [
+        {
+          "ci": ".github/workflows/check-referents.yml",
+          "lignes": [
+            "OK    orbites entre les cases (contrôle) : 576 grilles en 5 cubes ; sur 720 cartes de six niveaux, 0 ont toutes leurs orbites de 64 grilles, le nombre d'orbites de moins de 64 grilles va de 4 à 16.",
+            "OK    orbites avec la carte du référent : 12 de 32 grilles, 3 de 64 grilles.",
+            "OK    loi sur les niveaux entre les cases (contrôle) : la lecture binaire est affine sur l'hypercube des unités dans 5 cubes sur 5.",
+            "OK    produits entre les cases (contrôle) : 133386 paires de lectures, XOR dans l'ensemble pour 0, XNOR pour 0 ; a ⊕ b ⊕ c de trois cubes distincts : 60 sur 60 pour les bases, 480 sur 480 avec la première et la dernière grille de chaque cube, dans l'ensemble ; avec deux grilles différentes d'un même cube (la première et chacune des autres) et une grille quelconque d'un autre cube : 33392 sur 259840.",
+            "OK    orbites sur le milieu des cases : 6400 grilles en 15 cubes ; sur 50400 cartes de six niveaux, 138 ont toutes leurs orbites de 64 grilles, le nombre d'orbites de moins de 64 grilles va de 0 à 248.",
+            "OK    loi sur les niveaux sur le milieu des cases : la lecture binaire est affine sur l'hypercube des unités dans 15 cubes sur 15.",
+            "OK    produits sur le milieu des cases : 16259253 paires de lectures, XOR dans l'ensemble pour 0, XNOR pour 0 ; a ⊕ b ⊕ c de trois cubes distincts : 2730 sur 2730 pour les bases, 21840 sur 21840 avec la première et la dernière grille de chaque cube, dans l'ensemble ; avec deux grilles différentes d'un même cube (la première et chacune des autres) et une grille quelconque d'un autre cube : 2165248 sur 37921280."
+          ]
+        }
+      ],
+      "statut": "verifie_ci",
+      "note": "Suite de formes-quatre-axes-fermeture-cube. Le « produit » est défini ici sur la lecture binaire (XOR et XNOR des 576 bits) ; aucune autre définition du produit de deux formes n'est dans les données du dépôt. Les orbites sont celles des bascules de niveaux pour une carte donnée ; le groupe des isométries du tore qui conservent les axes ne donne que le décalage σ (orbites de deux grilles), qui est la bascule des six niveaux. Aucun journal déposé sur Zenodo."
+    },
+    {
+      "id": "formes-quatre-axes-codage-six-traits",
+      "intitule": "Codage à six traits des cubes à quatre axes : 20 cubes, 109 familles de 64 grilles (9 entre les cases, 100 sur le milieu des cases), soit 109 familles de 32 formes",
+      "enonce": {
+        "texte": "Sur les 6 976 grilles parfaites à quatre axes, chaque cube (5 entre les cases, 15 sur le milieu des cases) se compose d'unités (paires d'orbites {O, σO} dont la teinte n'est pas la teinte fixe) de 8 ou 16 cases ; en gardant les unités de 16 cases et en appariant celles de 8 cases, on obtient six blocs disjoints de 16 cases par cube. Entre les cases : 4 cubes de profil (8×2, 16×5), 128 grilles, 2 familles de 64 grilles chacun ; 1 cube de profil (16×6), 64 grilles, 1 famille ; 9 familles, 576 grilles. Sur le milieu des cases : 10 cubes de profil (8×6, 16×3), 512 grilles, 8 familles chacun ; 5 cubes de profil (8×4, 16×4), 256 grilles, 4 familles chacun ; 100 familles, 6 400 grilles. Total : 109 familles de 64 grilles, soit 109 familles de 32 formes (288 = 9 × 32, 3 200 = 100 × 32). Basculer les six blocs est le demi-décalage (6, 6) pour les 20 cubes (6 976 grilles sur 6 976) ; deux mots qui diffèrent de d traits donnent deux grilles à 16 d cases d'écart (219 744 paires de mots sur 219 744) ; le nombre de familles ne dépend pas de l'appariement des unités de 8 cases (trois appariements essayés). Aucun numéro d'hexagramme n'est attaché aux traits.",
+        "langue": "fr",
+        "source": "prompt 276 (calcul indépendant d'Anibal, recalculé ici sans reprendre ses nombres) ; tools/codage_six_traits_quatre_axes.py"
+      },
+      "valeur": {
+        "entre": {
+          "profils": {
+            "8×2, 16×5": {
+              "cubes": 4,
+              "grilles": 128,
+              "familles": 2
+            },
+            "16×6": {
+              "cubes": 1,
+              "grilles": 64,
+              "familles": 1
+            }
+          },
+          "familles": 9,
+          "grilles": 576
+        },
+        "milieu": {
+          "profils": {
+            "8×4, 16×4": {
+              "cubes": 5,
+              "grilles": 256,
+              "familles": 4
+            },
+            "8×6, 16×3": {
+              "cubes": 10,
+              "grilles": 512,
+              "familles": 8
+            }
+          },
+          "familles": 100,
+          "grilles": 6400
+        },
+        "total": {
+          "familles": 109,
+          "grilles": 6976,
+          "formes_par_famille": 32
+        },
+        "controles": {
+          "cubes": 20,
+          "demi_decalage_cubes": 20,
+          "demi_decalage_grilles": 6976,
+          "distances_paires": 219744,
+          "distances_bonnes": 219744,
+          "appariements_stables": 20
+        }
+      },
+      "conditionnel": false,
+      "referents": [
+        "calques-360",
+        "corpus-256"
+      ],
+      "donnees": [
+        "data/couches-quatre-axes.json",
+        "data/referent_360_v3.json"
+      ],
+      "script": {
+        "chemin": "tools/codage_six_traits_quatre_axes.py",
+        "adresse": "https://anibal-amiot.com/tools/codage_six_traits_quatre_axes.py",
+        "depose": null
+      },
+      "preuves": [
+        {
+          "ci": ".github/workflows/check-referents.yml",
+          "lignes": [
+            "OK    codage à six traits entre les cases : 4 cubes de profil (8×2, 16×5), 128 grilles, 2 familles de 64 grilles chacun.",
+            "OK    codage à six traits entre les cases : 1 cube de profil (16×6), 64 grilles, 1 famille de 64 grilles chacun.",
+            "OK    codage à six traits entre les cases : 9 familles, 576 grilles.",
+            "OK    codage à six traits sur le milieu des cases : 5 cubes de profil (8×4, 16×4), 256 grilles, 4 familles de 64 grilles chacun.",
+            "OK    codage à six traits sur le milieu des cases : 10 cubes de profil (8×6, 16×3), 512 grilles, 8 familles de 64 grilles chacun.",
+            "OK    codage à six traits sur le milieu des cases : 100 familles, 6400 grilles.",
+            "OK    codage à six traits, total : 109 familles de 64 grilles, soit 109 familles de 32 formes (9 × 32 = 288 formes entre les cases, 100 × 32 = 3200 sur le milieu des cases).",
+            "OK    basculer les six blocs = le décalage (6, 6) : vrai pour 20 cubes sur 20, 6976 grilles sur 6976.",
+            "OK    deux mots qui diffèrent de d traits donnent deux grilles à 16 d cases d'écart : 219744 paires de mots sur 219744 (tous les mots, tous les cubes).",
+            "OK    le nombre de familles ne dépend pas de l'appariement (consécutif, inverse, moitiés) : 20 cubes sur 20."
+          ]
+        }
+      ],
+      "statut": "verifie_ci",
+      "note": "Suite de formes-quatre-axes-orbites-produits. L'appariement des unités de 8 cases est déterministe (rangées par leur plus petite case, la première avec la deuxième, etc.) ; consécutif, inverse et moitiés donnent les mêmes nombres de familles. Les nombres sont ceux que le prompt 276 attendait : aucun écart. Aucun sens n'est attribué aux motifs ; les 3 200 formes ne sont pas engendrées par la carte des six niveaux actuelle. Aucun journal déposé sur Zenodo."
+    },
+    {
+      "id": "formes-quatre-axes-grammaire-six-niveaux",
+      "intitule": "Quels cubes à quatre axes portent la grammaire à six niveaux : 1 cube entre les cases (720 cartes sur 720) et 5 cubes sur le milieu des cases (2 160 cartes sur 50 400 chacun) ; 672 formes, dont 640 hors des 288",
+      "enonce": {
+        "texte": "Un cube porte la grammaire de §4.16 s'il existe une carte de six niveaux (six ensembles de 24 cases, unions d'orbites des quatre axes, invariants par σ) où chaque niveau contient exactement 16 cases mobiles (cases des unités) et 8 cases de la teinte fixe ; les six niveaux sont alors les six traits du codage. Entre les cases : 5 cubes ; le cube du support historique (8, 8, 8, 8, 8, 8) : 720 cartes sur 720 ; les 4 autres : 0 sur 720. Sur le milieu des cases : 15 cubes ; 5 cubes (U = 8) : 2 160 cartes sur 50 400 chacun ; 10 cubes (U = 9) : 0. Pour ces 6 cubes, avec une carte qui satisfait le critère (trois essayées par cube) et B = π∘A, les 64 grilles Φ(n, A, B) de chaque grille parfaite A du cube sont toutes parfaites, restent dans le cube et couvrent ses grilles (1 280 sur 1 280 sur le milieu des cases, 64 sur 64 entre les cases) ; le mot complémentaire donne la grille décalée de (6, 6). Formes concernées : 32 (historiques) + 640 (5 cubes × 128) = 672 ; recoupement des 640 avec les 288 : 0. Pic dominant des 640 formes : (6, 6) seul, pour les 640 ; centroïdes de 4,46 à 6,70 ; 624 spectres distincts. Cartes partagées sur le milieu des cases (50 400 cartes, 5 supports compatibles) : 5 592 conviennent à exactement un support, 2 136 à exactement deux, 312 à exactement trois, 42 360 à aucun ; 8 040 à au moins un, et au plus trois supports sur cinq partagent une même carte ; contrôle 5 592 + 2 × 2 136 + 3 × 312 = 10 800 = 5 × 2 160. Aucun numéro d'hexagramme n'est attaché aux niveaux.",
+        "langue": "fr",
+        "source": "prompts 281 et 283 (calcul indépendant d'Anibal, recalculé ici sans reprendre ses nombres) ; tools/grammaire_six_niveaux_quatre_axes.py"
+      },
+      "valeur": {
+        "entre": {
+          "partage": {
+            "supports_compatibles": 1,
+            "exactement_un": 720,
+            "exactement_deux": 0,
+            "exactement_trois": 0,
+            "aucun": 0,
+            "plus_de_trois": 0,
+            "au_moins_un": 720,
+            "somme_ponderee": 720,
+            "cartes_par_support_total": 720
+          },
+          "cubes": 5,
+          "cartes": 720,
+          "cartes_par_cube": {
+            "720": 1,
+            "0": 4
+          },
+          "cubes_satisfaisants": 1,
+          "grilles_des_cubes": 64,
+          "grilles_couvertes": 64,
+          "phi": 4096,
+          "phi_parfaits": 4096,
+          "phi_dans_le_cube": 4096,
+          "complement_decalage_cubes": 1,
+          "cartes_essayees": 3
+        },
+        "milieu": {
+          "partage": {
+            "supports_compatibles": 5,
+            "exactement_un": 5592,
+            "exactement_deux": 2136,
+            "exactement_trois": 312,
+            "aucun": 42360,
+            "plus_de_trois": 0,
+            "au_moins_un": 8040,
+            "somme_ponderee": 10800,
+            "cartes_par_support_total": 10800
+          },
+          "cubes": 15,
+          "cartes": 50400,
+          "cartes_par_cube": {
+            "2160": 5,
+            "0": 10
+          },
+          "cubes_satisfaisants": 5,
+          "grilles_des_cubes": 1280,
+          "grilles_couvertes": 1280,
+          "phi": 81920,
+          "phi_parfaits": 81920,
+          "phi_dans_le_cube": 81920,
+          "complement_decalage_cubes": 5,
+          "cartes_essayees": 15
+        },
+        "formes": {
+          "historiques": 32,
+          "milieu": 640,
+          "total": 672,
+          "recoupement_des_milieu_avec_les_288": 0
+        },
+        "spectre_milieu": {
+          "pic_6_6_seul": 640,
+          "centroide_min_max": [
+            4.46,
+            6.7
+          ],
+          "spectres_distincts": 624,
+          "ensembles_de_pics": 1
+        }
+      },
+      "conditionnel": false,
+      "referents": [
+        "calques-360",
+        "corpus-256"
+      ],
+      "donnees": [
+        "data/couches-quatre-axes.json",
+        "data/referent_360_v3.json",
+        "data/formes-quatre-axes-288.json"
+      ],
+      "script": {
+        "chemin": "tools/grammaire_six_niveaux_quatre_axes.py",
+        "adresse": "https://anibal-amiot.com/tools/grammaire_six_niveaux_quatre_axes.py",
+        "depose": null
+      },
+      "preuves": [
+        {
+          "ci": ".github/workflows/check-referents.yml",
+          "lignes": [
+            "OK    grammaire à six niveaux entre les cases : 5 cubes, 720 cartes possibles ; nombre de cartes qui satisfont le critère (16 cases mobiles et 8 du socle par niveau), cubes par nombre : {\"720\": 1, \"0\": 4}.",
+            "OK    grammaire à six niveaux entre les cases : 1 cube satisfait le critère ; 64 grilles couvertes sur 64 ; 4096 grilles Φ(n, A, B) parfaites et 4096 dans le cube sur 4096 (trois cartes essayées par cube : 3) ; complément = décalage (6, 6) : 1 cube sur 1.",
+            "OK    grammaire à six niveaux sur le milieu des cases : 15 cubes, 50400 cartes possibles ; nombre de cartes qui satisfont le critère (16 cases mobiles et 8 du socle par niveau), cubes par nombre : {\"2160\": 5, \"0\": 10}.",
+            "OK    grammaire à six niveaux sur le milieu des cases : 5 cubes satisfont le critère ; 1280 grilles couvertes sur 1280 ; 81920 grilles Φ(n, A, B) parfaites et 81920 dans le cube sur 81920 (trois cartes essayées par cube : 15) ; complément = décalage (6, 6) : 5 cubes sur 5.",
+            "OK    cartes partagées entre les 5 supports compatibles (sur le milieu des cases, 50400 cartes) : 5592 conviennent à exactement un support, 2136 à exactement deux, 312 à exactement trois, 0 à plus de trois, 42360 à aucun ; 8040 à au moins un ; contrôle : 5592 + 2 × 2136 + 3 × 312 = 10800 = 5 × 2160.",
+            "OK    formes concernées : 32 entre les cases + 640 sur le milieu des cases = 672 ; recoupement des 640 avec les 288 : 0.",
+            "OK    spectre des 640 formes du milieu des cases : pic dominant (6, 6) seul pour 640, centroïde de 4,46 à 6,70, 624 spectres distincts, 1 ensemble de pics."
+          ]
+        }
+      ],
+      "statut": "verifie_ci",
+      "note": "Suite de formes-quatre-axes-codage-six-traits. Les nombres sont ceux que les prompts 281 et 283 attendaient : aucun écart. Le critère ne cite pas le corpus historique : le cube « historique » est celui que le critère retient entre les cases. Aucun sens n'est attribué aux motifs. Les 3 200 formes sur le milieu des cases ne sont pas engendrées par la carte des six niveaux actuelle. Aucun journal déposé sur Zenodo."
     }
   ]
 }

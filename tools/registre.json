@@ -530,6 +530,9 @@
    "fichier": "tools/check_epingles_images.mjs",
    "role": "les images des épingles encre et crème sont là, à leur taille, et sont bien celles de la liste.",
    "lit": [
+    "assets/motifs-pinterest/echantillon-encre-creme",
+    "assets/motifs-pinterest/echantillon-encre-creme/cellule-calee/bases-yang-h2.png",
+    "assets/motifs-pinterest/encre-creme",
     "data/fonds/epingles-encre-creme.csv",
     "data/fonds/epingles-images.json",
     "data/fonds/epingles-parcours.json"
@@ -607,7 +610,7 @@
     "check-referents.yml"
    ],
    "utilise_par": [],
-   "etat": "ponctuel",
+   "etat": "actif",
    "sait_echouer": true
   },
   {
@@ -1000,6 +1003,8 @@
    "role": "la page musique-chladni.html, dans Chromium, avec un vrai son (un des 7 morceaux fournis) et un faux micro.",
    "lit": [
     "assets/musique-chladni-ui.js",
+    "data/corpus-256.json",
+    "data/musique-chladni-12.json",
     "data/musique-chladni/semaine.json",
     "en/see-your-music",
     "es/ver-tu-musica",
@@ -1089,6 +1094,7 @@
     "tools/fiches_unifies.py",
     "tools/formes_quatre_axes.py",
     "tools/miroir_autres_couches.py",
+    "tools/verif_decomptes_note.py",
     "tools/verifie_signatures_512.py"
    ],
    "etat": "actif",
@@ -1446,6 +1452,7 @@
    "fichier": "tools/check_series_pinterest.py",
    "role": "Les quatre séries du corpus Pinterest (data/fonds/collections-pinterest.json, « series ») contre leurs images, assets/motifs-pinterest/<série>/*.png.",
    "lit": [
+    "assets/motifs-pinterest",
     "data/fonds/collections-pinterest.json",
     "data/motifs-index.csv",
     "tools/restaurer_archive.mjs"
@@ -1677,6 +1684,16 @@
    "utilise_par": [],
    "etat": "actif",
    "sait_echouer": true
+  },
+  {
+   "fichier": "tools/classes_translations.py",
+   "role": "ce que comptent « 512 », « 256 » et « 128 » dans la note half-shift, avec les seules fonctions de cube_edges.py.",
+   "lit": [],
+   "ecrit": [],
+   "appele_par": [],
+   "utilise_par": [],
+   "etat": "ponctuel",
+   "sait_echouer": false
   },
   {
    "fichier": "tools/comparer_corpus_pages.mjs",
@@ -1935,8 +1952,14 @@
    "ecrit": [],
    "appele_par": [],
    "utilise_par": [
+    "tools/classes_translations.py",
     "tools/cube_croisements.py",
-    "tools/make_figures.py"
+    "tools/make_broderie.py",
+    "tools/make_exemple.py",
+    "tools/make_figures.py",
+    "tools/make_patron.py",
+    "tools/make_pavage.py",
+    "tools/rotations_orientees.py"
    ],
    "etat": "ponctuel",
    "sait_echouer": false
@@ -2010,6 +2033,7 @@
    "fichier": "tools/epingles_echantillon.mjs",
    "role": "l'échantillon des nouvelles épingles Pinterest, à valider sur image avant toute production (consigne « épingles — les images d'abord », 2026-10-05).",
    "lit": [
+    "assets/motifs-pinterest/echantillon-encre-creme",
     "data/fonds/epingles-pinterest.csv",
     "tools/epingles_mesures.py"
    ],
@@ -2023,6 +2047,8 @@
    "fichier": "tools/epingles_encre_creme.mjs",
    "role": "le parcours des épingles encre et crème, et leurs images (décisions d'Anibal, 2026-10-05) : - deux épingles par motif : la CELLULE 1500 × 1500 et la MISE EN SITUATION en 2 × 3 DÉCALÉ d'un demi-carreau, 1000 × 1500 (décision d'Anibal, 7 o…",
    "lit": [
+    "assets/motifs-pinterest/echantillon-encre-creme",
+    "assets/motifs-pinterest/encre-creme",
     "data/fonds/epingles-encre-creme.csv",
     "data/fonds/epingles-images.json",
     "data/fonds/epingles-parcours.json",
@@ -2052,6 +2078,7 @@
    "fichier": "tools/epingles_pinterest.mjs",
    "role": "la liste des épingles de la campagne Pinterest, à reprogrammer, tirée du registre (data/fonds/collections-pinterest.json, « campagne ») : l'attribution page → série y est ENREGISTRÉE ; ce script ne la calcule pas, il la lit, la vérifie e…",
    "lit": [
+    "assets/motifs-pinterest",
     "data/fonds/collections-pinterest.json",
     "data/fonds/epingles-pinterest.csv",
     "data/motifs-index.csv"
@@ -2080,6 +2107,7 @@
    "fichier": "tools/export_pinterest_fonds.mjs",
    "role": "Une collection Pinterest : les 256 motifs du corpus, chacun dans un fond (et une superposition facultative), au format assets/motifs-pinterest/<code>/<fichier>.png, 1000 × 1500 (le 2:3 de Pinterest, le motif répété 6 × 9).",
    "lit": [
+    "assets/motifs-pinterest",
     "data/fonds/collections-pinterest.json"
    ],
    "ecrit": [],
@@ -2153,7 +2181,7 @@
    "utilise_par": [
     "tools/check_fiches_unifies.py"
    ],
-   "etat": "ponctuel",
+   "etat": "actif",
    "sait_echouer": false
   },
   {
@@ -2724,8 +2752,8 @@
    "sait_echouer": false
   },
   {
-   "fichier": "tools/make_figures.py",
-   "role": "Figures vectorielles (SVG) de la note « A Half-Shift Criterion on Three-Colour 12×12 Grids, and Its Restriction on the Cube ».",
+   "fichier": "tools/make_broderie.py",
+   "role": "le schéma de point de croix d'une grille et de son cube, calculé (rien n'est dessiné à la main).",
    "lit": [],
    "ecrit": [],
    "appele_par": [],
@@ -2734,8 +2762,52 @@
    "sait_echouer": false
   },
   {
+   "fichier": "tools/make_exemple.py",
+   "role": "de six cartes à une grille : l'exemple source de la note (figure « cards »).",
+   "lit": [],
+   "ecrit": [],
+   "appele_par": [],
+   "utilise_par": [],
+   "etat": "ponctuel",
+   "sait_echouer": false
+  },
+  {
+   "fichier": "tools/make_figures.py",
+   "role": "Figures vectorielles (SVG) de la note « A Half-Shift Criterion on Three-Colour 12×12 Grids, and Its Restriction on the Cube ».",
+   "lit": [],
+   "ecrit": [],
+   "appele_par": [],
+   "utilise_par": [
+    "tools/make_patron.py"
+   ],
+   "etat": "ponctuel",
+   "sait_echouer": false
+  },
+  {
    "fichier": "tools/make_motifs_index.mjs",
    "role": "Produit data/motifs-index.csv (index, fichier, famille) depuis data/fonds_ecran_v1.json — sans rien rendre, juste le calcul de nom de fichier de scripts/export-galerie-pinterest.js, réutilisé tel quel pour que les deux restent d'accord.",
+   "lit": [],
+   "ecrit": [],
+   "appele_par": [],
+   "utilise_par": [],
+   "etat": "ponctuel",
+   "sait_echouer": false
+  },
+  {
+   "fichier": "tools/make_patron.py",
+   "role": "le patron (développement à plat) du cube habillé de la figure 4, avec légende.",
+   "lit": [],
+   "ecrit": [],
+   "appele_par": [],
+   "utilise_par": [
+    "tools/make_broderie.py"
+   ],
+   "etat": "ponctuel",
+   "sait_echouer": false
+  },
+  {
+   "fichier": "tools/make_pavage.py",
+   "role": "le pavage de la grille sur un plein rapport : la grille g = Φ(n, A, B) répétée 2 × 2, et la même grille décalée d'un demi-rapport, répétée 2 × 2.",
    "lit": [],
    "ecrit": [],
    "appele_par": [],
@@ -2858,6 +2930,22 @@
     "tools/temoins.py"
    ],
    "etat": "ponctuel",
+   "sait_echouer": false
+  },
+  {
+   "fichier": "tools/pavables6.json",
+   "role": "",
+   "lit": [],
+   "ecrit": [],
+   "appele_par": [],
+   "utilise_par": [
+    "tools/croix_auto.py",
+    "tools/enum6.py",
+    "tools/exhaustif6.py",
+    "tools/identite.py",
+    "tools/verifie_portee.py"
+   ],
+   "etat": "actif",
    "sait_echouer": false
   },
   {
@@ -3264,6 +3352,7 @@
    "fichier": "tools/restaurer_collection.mjs",
    "role": "remet en place une exportation GARDÉE d'une collection Pinterest (assets/motifs-pinterest/anciennes/<code>-<c0>-<c1>/), au lieu de la refabriquer.",
    "lit": [
+    "assets/motifs-pinterest",
     "data/fonds/collections-pinterest.json"
    ],
    "ecrit": [],
@@ -3287,6 +3376,18 @@
    ],
    "utilise_par": [],
    "etat": "actif",
+   "sait_echouer": false
+  },
+  {
+   "fichier": "tools/rotations_orientees.py",
+   "role": "le cube habillé par des panneaux posés « endroit dehors » : chaque face reçoit g tournée d'un multiple de 90°, vue de l'EXTÉRIEUR, sans jamais la retourner.",
+   "lit": [],
+   "ecrit": [],
+   "appele_par": [],
+   "utilise_par": [
+    "tools/make_broderie.py"
+   ],
+   "etat": "ponctuel",
    "sait_echouer": false
   },
   {
@@ -3423,6 +3524,16 @@
     "tools/verify_cadres_ordre12.py"
    ],
    "etat": "actif",
+   "sait_echouer": false
+  },
+  {
+   "fichier": "tools/verif_decomptes_note.py",
+   "role": "ce que comptent « 512 », « 256 » et « 128 » dans la note half-shift (v7), recalculé sur data/referent_360_v3.json.",
+   "lit": [],
+   "ecrit": [],
+   "appele_par": [],
+   "utilise_par": [],
+   "etat": "ponctuel",
    "sait_echouer": false
   },
   {
@@ -3790,6 +3901,27 @@
    "utilise_par": [],
    "etat": "actif",
    "sait_echouer": true
+  },
+  {
+   "fichier": "tools/zenodo_formes_quatre_axes.py",
+   "role": "prépare le zip « la famille des 288 formes à quatre axes » (docs/zenodo/formes-quatre-axes-288-v1.0.zip), DÉPOSÉ sur Zenodo le 27 novembre 2026, règle levée par Anibal pour ce dépôt : DOI de la version 10.5281/zenodo.24594285, DOI toutes…",
+   "lit": [
+    "assets/lecture-binaire.js",
+    "data/corpus-256.json",
+    "data/couches-quatre-axes.json",
+    "data/formes-quatre-axes-288.json",
+    "data/referent_360_v3.json",
+    "tools/check_note_v6.py",
+    "tools/corpus_256.mjs",
+    "tools/corpus_miroir.py",
+    "tools/formes_quatre_axes.py",
+    "tools/formes_quatre_axes_lecture.mjs"
+   ],
+   "ecrit": [],
+   "appele_par": [],
+   "utilise_par": [],
+   "etat": "ponctuel",
+   "sait_echouer": false
   },
   {
    "fichier": "tools/zenodo_instantane.py",

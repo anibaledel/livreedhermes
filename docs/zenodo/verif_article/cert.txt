@@ -1,0 +1,32 @@
+B1-B5 units 7 7 unit sizes [8, 8, 16, 16, 16, 16, 16] [8, 8, 16, 16, 16, 16, 16]
+  witness (0, 2) N claimed (1, 3) computed (1, 3) OK
+  witness (0, 3) N claimed (2, 4) computed (2, 4) OK
+  witness (0, 4) N claimed (3, 5) computed (3, 5) OK
+  witness (1, 2) N claimed (5, 6) computed (5, 6) OK
+  witness (2, 2) N claimed (7, 7) computed (7, 7) OK
+  witness (0, 0) N claimed (4, 1) computed (4, 1) OK
+  witness (0, 1) N claimed (1, 2) computed (1, 2) OK
+  witness (0, 1) S claimed (4, 2) computed (4, 2) OK
+  witness (1, 1) E claimed (4, 6) computed (4, 6) OK
+  witness (1, 3) N claimed (6, 4) computed (6, 4) OK
+  witness (1, 3) S claimed (6, 6) computed (6, 6) OK
+  witness (1, 4) S claimed (6, 5) computed (6, 5) OK
+  witness (2, 3) N claimed (6, 7) computed (6, 7) OK
+B1-B5 witnesses all match: True | components of the graph from witnesses: 1
+C1-C6 units 8 8 unit sizes [8, 8, 8, 8, 16, 16, 16, 16] [8, 8, 8, 8, 16, 16, 16, 16]
+  witness (0, 1) N claimed (1, 1) computed (1, 1) OK
+  witness (0, 5) N claimed (3, 4) computed (3, 4) OK
+  witness (1, 2) N claimed (4, 5) computed (4, 5) OK
+  witness (1, 3) N claimed (5, 6) computed (5, 6) OK
+  witness (1, 4) N claimed (6, 7) computed (6, 7) OK
+  witness (2, 3) N claimed (8, 8) computed (8, 8) OK
+  witness (0, 2) N claimed (4, 2) computed (4, 2) OK
+  witness (0, 2) E claimed (2, 2) computed (2, 2) OK
+  witness (0, 2) W claimed (1, 2) computed (1, 2) OK
+  witness (0, 3) N claimed (2, 6) computed (2, 6) OK
+  witness (0, 3) E claimed (2, 3) computed (2, 3) OK
+  witness (0, 4) N claimed (6, 3) computed (6, 3) OK
+  witness (0, 4) E claimed (3, 3) computed (3, 3) OK
+  witness (2, 2) N claimed (7, 5) computed (7, 5) OK
+  witness (2, 2) E claimed (7, 8) computed (7, 8) OK
+C1-C6 witnesses all match: True | components of the graph from witnesses: 1

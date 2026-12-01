@@ -13,6 +13,11 @@ export const TEXTES = {
     intro: 'Chaque musique a une signature : la façon dont son énergie se répartit entre les fréquences. Appuyez sur « Écouter » : la page mesure cette énergie, dessine la figure de Chladni du son et cherche, parmi les motifs de La Livrée d\'Hermès, celui dont le spectre lui ressemble le plus. Le choix repose sur la ressemblance de deux spectres, pas sur une loi musicale : un motif n\'« exprime » pas un morceau.',
     discretion: 'Rien ne quitte votre navigateur : le fichier, le micro et l\'audio capturé sont analysés sur place et ne sont envoyés nulle part.',
     flash: 'Attention : les images peuvent changer vite et clignoter. Dans « Plus d\'options », le réglage « réduire les changements rapides » les ralentit.',
+    fiche: 'complément : hexagramme {kwc} (n° {nc}) · code {code}',
+    ficheEtendue: 'quatre axes de miroir ; couche nouvelle, hors du jeu de plaques actuel',
+    avert: 'Cette application affiche des motifs à fort contraste qui changent rapidement. Si vous êtes sensible aux images clignotantes ou avez déjà eu des crises d\'épilepsie photosensible, consultez un médecin avant de l\'utiliser, et arrêtez-vous si vous ressentez un malaise.',
+    avertOk: 'J\'ai compris',
+    avertLien: 'Avertissement',
 
     // le son
     sonTitre: 'Le son',
@@ -136,6 +141,7 @@ export const TEXTES = {
       tri: ['Tricolore — motifs unifiés', '{n} motifs (grilles 12 × 12 distinctes)'],
       bi: ['Bicolore — motifs unifiés', '{n} motifs (deux miroirs, lisibles par la règle du 3 octobre)'],
       ce: ['Bicolore — symétrie centrale', '{n} motifs (symétrie centrale à 180° seule, lisibles par la règle du 3 octobre)'],
+      q4: ['Tricolore — formes à quatre axes', '{n} motifs (quatre axes de miroir : les formes de plus que le corpus)'],
       b1971128: ['Bloc 1971128', '{n} motifs'],
       b16012838: ['Bloc 16012838', '{n} motifs'],
       b3016090: ['Bloc 3016090', '{n} motifs'],
@@ -146,7 +152,7 @@ export const TEXTES = {
       p30: ['Croix 1·2', '{n} motifs'],
     },
     fondGroupes: { aplat: 'Aplat', triangles: 'Triangles', bandes: 'Bandes' }, // les trois groupes visibles (prompts 220 et 225) ; les codes des fonds ne s'affichent jamais
-    fondVariantes: { B3x: 'Trois bandes', B121x: 'Bande centrale', B11211Dx: 'Bandes obliques' }, // les variantes de « Bandes », quand plusieurs sont proposées
+    fondVariantes: { B3x: 'Trois bandes (hors critère)', B121x: 'Bande centrale (hors critère)', B11211Dx: 'Bandes obliques' }, // les variantes de « Bandes », quand plusieurs sont proposées
     fondAide: 'Une case porte quatre triangles ; chacun est dessiné avec le fond choisi, ou avec ses deux couleurs échangées.',
     fondSeulementBicolore: 'La variante de case ne s\'applique qu\'à la collection bicolore.',
     palettes: {
@@ -272,6 +278,11 @@ export const TEXTES = {
     "intro": "Every piece of music has a signature: the way its energy is spread across frequencies. Press “Listen”: the page measures that energy, draws the Chladni figure of the sound and looks, among the La Livrée d'Hermès patterns, for the one whose spectrum resembles it most. The choice rests on the resemblance of two spectra, not on a law of music: a pattern does not “express” a piece.",
     "discretion": "Nothing leaves your browser: the file, the microphone and the captured audio are analysed on the spot and sent nowhere.",
     "flash": "Warning: the images can change fast and flicker. In “More options”, the “reduce rapid changes” setting slows them down.",
+    "fiche": "complement: hexagram {kwc} (site no. {nc}) · code {code}",
+    "ficheEtendue": "four mirror axes; new layer, outside the current set of plates",
+    "avert": "This application shows high-contrast patterns that change quickly. If you are sensitive to flashing images or have ever had photosensitive epilepsy seizures, consult a doctor before using it, and stop if you feel unwell.",
+    "avertOk": "Got it",
+    "avertLien": "Warning",
     "sonTitre": "The sound",
     "sonChoix": "Sound",
     "morceau": "Provided track {n} — {note}",
@@ -441,6 +452,10 @@ export const TEXTES = {
         "Two-colour — central symmetry",
         "{n} patterns (180° central symmetry alone, readable by the rule of 3 October)"
       ],
+      "q4": [
+        "Three-colour — four-axis forms",
+        "{n} patterns (four mirror axes: the forms beyond the corpus)"
+      ],
       "b1971128": [
         "Block 1971128",
         "{n} patterns"
@@ -480,8 +495,8 @@ export const TEXTES = {
       "bandes": "Stripes"
     },
     "fondVariantes": {
-      "B3x": "Three stripes",
-      "B121x": "Central stripe",
+      "B3x": "Three stripes (outside the criterion)",
+      "B121x": "Central stripe (outside the criterion)",
       "B11211Dx": "Diagonal stripes"
     },
     "fondAide": "A cell carries four triangles; each is drawn with the chosen ground, or with its two colours swapped.",
@@ -677,6 +692,11 @@ export const TEXTES = {
     "intro": "Toda música tiene una firma: la manera en que su energía se reparte entre las frecuencias. Pulsa «Escuchar»: la página mide esa energía, dibuja la figura de Chladni del sonido y busca, entre los motivos de La Livrée d'Hermès, aquel cuyo espectro más se le parece. La elección se basa en el parecido de dos espectros, no en una ley musical: un motivo no «expresa» una pieza.",
     "discretion": "Nada sale de tu navegador: el archivo, el micrófono y el audio capturado se analizan en el propio equipo y no se envían a ninguna parte.",
     "flash": "Atención: las imágenes pueden cambiar rápido y parpadear. En «Más opciones», el ajuste «reducir los cambios rápidos» las ralentiza.",
+    "fiche": "complemento: hexagrama {kwc} (n.º {nc}) · código {code}",
+    "ficheEtendue": "cuatro ejes de simetría; capa nueva, fuera del juego de placas actual",
+    "avert": "Esta aplicación muestra motivos de alto contraste que cambian rápidamente. Si es sensible a las imágenes parpadeantes o ha sufrido alguna vez crisis de epilepsia fotosensible, consulte a un médico antes de usarla y deténgase si se siente mal.",
+    "avertOk": "Entendido",
+    "avertLien": "Advertencia",
     "sonTitre": "El sonido",
     "sonChoix": "Sonido",
     "morceau": "Pieza facilitada {n} — {note}",
@@ -846,6 +866,10 @@ export const TEXTES = {
         "Bicolor — simetría central",
         "{n} motivos (solo simetría central de 180°, legibles por la regla del 3 de octubre)"
       ],
+      "q4": [
+        "Tricolor — formas de cuatro ejes",
+        "{n} motivos (cuatro ejes de espejo: las formas además del corpus)"
+      ],
       "b1971128": [
         "Bloque 1971128",
         "{n} motivos"
@@ -885,8 +909,8 @@ export const TEXTES = {
       "bandes": "Bandas"
     },
     "fondVariantes": {
-      "B3x": "Tres bandas",
-      "B121x": "Banda central",
+      "B3x": "Tres bandas (fuera del criterio)",
+      "B121x": "Banda central (fuera del criterio)",
       "B11211Dx": "Bandas oblicuas"
     },
     "fondAide": "Una casilla lleva cuatro triángulos; cada uno se dibuja con el fondo elegido o con sus dos colores intercambiados.",
@@ -1082,6 +1106,11 @@ export const TEXTES = {
     "intro": "ดนตรีทุกชิ้นมีลายเซ็นของตัวเอง คือวิธีที่พลังงานของมันกระจายไปตามความถี่ต่าง ๆ กด “ฟัง” แล้วหน้านี้จะวัดพลังงานนั้น วาดรูป Chladni ที่เสียงสร้างขึ้น และค้นหาในบรรดาลวดลายรวมเป็นหนึ่งของ La Livrée d'Hermès ว่าลายใดมีสเปกตรัมคล้ายกับเสียงมากที่สุด การเลือกอาศัยความคล้ายกันของสเปกตรัมสองชุด ไม่ใช่กฎทางดนตรี ลวดลายหนึ่งไม่ได้ “แสดงออก” ถึงบทเพลงหนึ่ง",
     "discretion": "ไม่มีสิ่งใดออกจากเบราว์เซอร์ของคุณ: ไฟล์ ไมโครโฟน และเสียงที่จับได้ จะถูกวิเคราะห์ในเครื่องและไม่ถูกส่งไปที่ใดเลย",
     "flash": "คำเตือน: ภาพอาจเปลี่ยนเร็วและกะพริบ ใน “ตัวเลือกเพิ่มเติม” ตัวเลือก “ลดการเปลี่ยนแปลงที่รวดเร็ว” จะทำให้ช้าลง",
+    "fiche": "ส่วนเติมเต็ม: ฉักลักษณ์ {kwc} (ลำดับที่ {nc}) · รหัส {code}",
+    "ficheEtendue": "กระจกสี่แกน; ชั้นใหม่ นอกชุดแผ่นปัจจุบัน",
+    "avert": "แอปนี้แสดงลวดลายที่มีความเปรียบต่างสูงและเปลี่ยนอย่างรวดเร็ว หากคุณไวต่อภาพที่กะพริบ หรือเคยมีอาการชักจากโรคลมชักที่ไวต่อแสง โปรดปรึกษาแพทย์ก่อนใช้งาน และหยุดใช้ทันทีหากรู้สึกไม่สบาย",
+    "avertOk": "เข้าใจแล้ว",
+    "avertLien": "คำเตือน",
     "sonTitre": "เสียง",
     "sonChoix": "เสียง",
     "morceau": "เพลงที่มีให้ {n} — {note}",
@@ -1251,6 +1280,10 @@ export const TEXTES = {
         "สองสี — สมมาตรศูนย์กลาง",
         "{n} ลวดลาย (สมมาตรศูนย์กลาง 180° เพียงอย่างเดียว อ่านได้ตามกฎของวันที่ 3 ตุลาคม)"
       ],
+      "q4": [
+        "สามสี — รูปแบบสี่แกน",
+        "{n} ลวดลาย (แกนกระจกสี่แกน: รูปแบบที่เพิ่มจากคลังหลัก)"
+      ],
       "b1971128": [
         "บล็อก 1971128",
         "{n} ลวดลาย"
@@ -1290,8 +1323,8 @@ export const TEXTES = {
       "bandes": "แถบ"
     },
     "fondVariantes": {
-      "B3x": "สามแถบ",
-      "B121x": "แถบกลาง",
+      "B3x": "สามแถบ (นอกเกณฑ์)",
+      "B121x": "แถบกลาง (นอกเกณฑ์)",
       "B11211Dx": "แถบเฉียง"
     },
     "fondAide": "หนึ่งช่องมีสามเหลี่ยมสี่รูป แต่ละรูปวาดด้วยพื้นหลังที่เลือก หรือสลับสองสีของมัน",
@@ -1487,6 +1520,11 @@ export const TEXTES = {
     "intro": "每一段音乐都有自己的特征：它的能量在各个频率上的分布方式。点击“聆听”：本页测量这份能量，画出声音的 Chladni 图形，并在 La Livrée d'Hermès 的图案中，找出频谱与之最相似的那一个。这一选择依据的是两个频谱的相似程度，而不是某种音乐法则：图案并不“表达”一首曲子。",
     "discretion": "任何内容都不会离开您的浏览器：文件、麦克风和捕获的音频都在本地分析，不会发送到任何地方。",
     "flash": "注意：画面可能快速变化并闪烁。在“更多选项”中，“减少快速变化”选项可使其放慢。",
+    "fiche": "互补：卦 {kwc}（站内第 {nc} 号）· 代码 {code}",
+    "ficheEtendue": "四条镜轴；新层，不在现有板组之内",
+    "avert": "本应用显示高对比度且快速变化的图案。如果您对闪烁的画面敏感，或曾有过光敏性癫痫发作，请在使用前咨询医生，并在感到不适时立即停止。",
+    "avertOk": "我明白了",
+    "avertLien": "警告",
     "sonTitre": "声音",
     "sonChoix": "声音",
     "morceau": "内置曲目 {n}——{note}",
@@ -1656,6 +1694,10 @@ export const TEXTES = {
         "双色——中心对称",
         "{n} 个图案（仅 180° 中心对称，可按 10 月 3 日的规则读取）"
       ],
+      "q4": [
+        "三色 — 四轴图形",
+        "{n} 个图案（四条镜像轴：语料库之外新增的图形）"
+      ],
       "b1971128": [
         "区块 1971128",
         "{n} 个图案"
@@ -1695,8 +1737,8 @@ export const TEXTES = {
       "bandes": "条纹"
     },
     "fondVariantes": {
-      "B3x": "三条纹",
-      "B121x": "中央条纹",
+      "B3x": "三条纹（不满足判据）",
+      "B121x": "中央条纹（不满足判据）",
       "B11211Dx": "斜条纹"
     },
     "fondAide": "每个格含四个三角形；每个三角形用所选背景绘制，或将其两种颜色互换。",
@@ -1892,6 +1934,11 @@ export const TEXTES = {
     "intro": "У каждой музыки есть подпись: то, как её энергия распределяется по частотам. Нажмите «Слушать»: страница измеряет эту энергию, рисует фигуру Хладни этого звука и ищет среди узоров La Livrée d'Hermès тот, чей спектр больше всего на неё похож. Выбор основан на сходстве двух спектров, а не на музыкальном законе: узор не «выражает» произведение.",
     "discretion": "Ничто не покидает ваш браузер: файл, микрофон и захваченный звук анализируются на месте и никуда не отправляются.",
     "flash": "Внимание: изображения могут быстро меняться и мигать. В разделе «Больше настроек» параметр «уменьшить быстрые изменения» замедляет их.",
+    "fiche": "дополнение: гексаграмма {kwc} (№ {nc}) · код {code}",
+    "ficheEtendue": "четыре оси зеркала; новый слой, вне нынешнего набора пластин",
+    "avert": "Это приложение показывает контрастные узоры, которые быстро меняются. Если вы чувствительны к мигающим изображениям или у вас когда-либо были приступы фоточувствительной эпилепсии, проконсультируйтесь с врачом перед использованием и прекратите, если почувствуете недомогание.",
+    "avertOk": "Понятно",
+    "avertLien": "Предупреждение",
     "sonTitre": "Звук",
     "sonChoix": "Звук",
     "morceau": "Готовая композиция {n} — {note}",
@@ -2061,6 +2108,10 @@ export const TEXTES = {
         "Двухцветные — центральная симметрия",
         "{n} узоров (только центральная симметрия на 180°, читаются по правилу 3 октября)"
       ],
+      "q4": [
+        "Трёхцветные — формы с четырьмя осями",
+        "{n} узоров (четыре оси зеркала: формы сверх корпуса)"
+      ],
       "b1971128": [
         "Блок 1971128",
         "{n} узоров"
@@ -2100,8 +2151,8 @@ export const TEXTES = {
       "bandes": "Полосы"
     },
     "fondVariantes": {
-      "B3x": "Три полосы",
-      "B121x": "Центральная полоса",
+      "B3x": "Три полосы (вне критерия)",
+      "B121x": "Центральная полоса (вне критерия)",
       "B11211Dx": "Косые полосы"
     },
     "fondAide": "В клетке четыре треугольника; каждый рисуется выбранным фоном или с обменом двух его цветов.",
@@ -2297,6 +2348,11 @@ export const TEXTES = {
     "intro": "Cada música tem uma assinatura: a forma como a sua energia se reparte pelas frequências. Prima «Ouvir»: a página mede essa energia, desenha a figura de Chladni do som e procura, entre os padrões de La Livrée d'Hermès, aquele cujo espectro mais se lhe assemelha. A escolha assenta na semelhança de dois espectros, não numa lei musical: um padrão não «exprime» uma peça.",
     "discretion": "Nada sai do seu navegador: o ficheiro, o microfone e o áudio captado são analisados no próprio aparelho e não são enviados para parte nenhuma.",
     "flash": "Atenção: as imagens podem mudar depressa e piscar. Em «Mais opções», a opção «reduzir as mudanças rápidas» abranda-as.",
+    "fiche": "complemento: hexagrama {kwc} (n.º {nc}) · código {code}",
+    "ficheEtendue": "quatro eixos de espelho; camada nova, fora do jogo de placas atual",
+    "avert": "Esta aplicação mostra padrões de alto contraste que mudam rapidamente. Se é sensível a imagens intermitentes ou já teve crises de epilepsia fotossensível, consulte um médico antes de a utilizar e pare se se sentir mal.",
+    "avertOk": "Percebi",
+    "avertLien": "Aviso",
     "sonTitre": "O som",
     "sonChoix": "Som",
     "morceau": "Peça fornecida {n} — {note}",
@@ -2466,6 +2522,10 @@ export const TEXTES = {
         "Bicolor — simetria central",
         "{n} padrões (apenas simetria central de 180°, legíveis pela regra de 3 de outubro)"
       ],
+      "q4": [
+        "Tricolor — formas de quatro eixos",
+        "{n} motivos (quatro eixos de espelho: as formas além do corpus)"
+      ],
       "b1971128": [
         "Bloco 1971128",
         "{n} padrões"
@@ -2505,8 +2565,8 @@ export const TEXTES = {
       "bandes": "Faixas"
     },
     "fondVariantes": {
-      "B3x": "Três faixas",
-      "B121x": "Faixa central",
+      "B3x": "Três faixas (fora do critério)",
+      "B121x": "Faixa central (fora do critério)",
       "B11211Dx": "Faixas oblíquas"
     },
     "fondAide": "Uma casa leva quatro triângulos; cada um é desenhado com o fundo escolhido ou com as duas cores trocadas.",
@@ -2702,6 +2762,11 @@ export const TEXTES = {
     "intro": "हर संगीत का एक हस्ताक्षर होता है: उसकी ऊर्जा आवृत्तियों में किस तरह बँटी है। “सुनें” दबाएँ: पृष्ठ इस ऊर्जा को मापता है, ध्वनि की Chladni आकृति बनाता है और La Livrée d'Hermès के एकीकृत पैटर्नों में वह पैटर्न खोजता है जिसका स्पेक्ट्रम उससे सबसे अधिक मिलता हो। चुनाव दो स्पेक्ट्रमों की समानता पर टिका है, किसी संगीत-नियम पर नहीं: कोई पैटर्न किसी रचना को “व्यक्त” नहीं करता।",
     "discretion": "आपके ब्राउज़र से कुछ भी बाहर नहीं जाता: फ़ाइल, माइक्रोफ़ोन और कैप्चर की गई ध्वनि वहीं विश्लेषित होती हैं और कहीं नहीं भेजी जातीं।",
     "flash": "सावधान: छवियाँ तेज़ी से बदल और झिलमिला सकती हैं। “और विकल्प” में “तेज़ बदलाव घटाएँ” विकल्प उन्हें धीमा करता है।",
+    "fiche": "पूरक: हेक्साग्राम {kwc} (क्रमांक {nc}) · कोड {code}",
+    "ficheEtendue": "चार दर्पण-अक्ष; नई परत, वर्तमान पट्टिका-समूह से बाहर",
+    "avert": "यह ऐप तेज़ कंट्रास्ट वाले ऐसे पैटर्न दिखाता है जो तेज़ी से बदलते हैं। यदि आप टिमटिमाती छवियों के प्रति संवेदनशील हैं या आपको कभी प्रकाश-संवेदी मिर्गी के दौरे पड़े हैं, तो इसे इस्तेमाल करने से पहले डॉक्टर से सलाह लें, और असहज महसूस होने पर रुक जाएँ।",
+    "avertOk": "समझ गया",
+    "avertLien": "चेतावनी",
     "sonTitre": "ध्वनि",
     "sonChoix": "ध्वनि",
     "morceau": "उपलब्ध रचना {n} — {note}",
@@ -2871,6 +2936,10 @@ export const TEXTES = {
         "द्विवर्णी — केंद्रीय सममिति",
         "{n} पैटर्न (केवल 180° की केंद्रीय सममिति, 3 अक्टूबर के नियम से पढ़ने योग्य)"
       ],
+      "q4": [
+        "त्रिरंगी — चार-अक्ष रूप",
+        "{n} पैटर्न (चार दर्पण-अक्ष: संग्रह से अधिक रूप)"
+      ],
       "b1971128": [
         "ब्लॉक 1971128",
         "{n} पैटर्न"
@@ -2910,8 +2979,8 @@ export const TEXTES = {
       "bandes": "पट्टियाँ"
     },
     "fondVariantes": {
-      "B3x": "तीन पट्टियाँ",
-      "B121x": "बीच की पट्टी",
+      "B3x": "तीन पट्टियाँ (मानदंड से बाहर)",
+      "B121x": "बीच की पट्टी (मानदंड से बाहर)",
       "B11211Dx": "तिरछी पट्टियाँ"
     },
     "fondAide": "एक खाने में चार त्रिभुज होते हैं; हर एक चुनी हुई पृष्ठभूमि से बनता है, या उसके दोनों रंग आपस में बदलकर।",
@@ -3107,6 +3176,11 @@ export const TEXTES = {
     "intro": "Jede Musik hat eine Signatur: die Art, wie sich ihre Energie auf die Frequenzen verteilt. Tippen Sie auf „Anhören“: Die Seite misst diese Energie, zeichnet die Chladni-Figur des Klangs und sucht unter den Mustern von La Livrée d'Hermès dasjenige, dessen Spektrum ihr am meisten ähnelt. Die Wahl beruht auf der Ähnlichkeit zweier Spektren, nicht auf einem musikalischen Gesetz: Ein Muster „drückt“ ein Stück nicht „aus“.",
     "discretion": "Nichts verlässt Ihren Browser: Die Datei, das Mikrofon und das aufgenommene Audio werden vor Ort analysiert und nirgendwohin gesendet.",
     "flash": "Achtung: Die Bilder können schnell wechseln und flackern. Unter „Mehr Optionen“ verlangsamt die Einstellung „Schnelle Wechsel reduzieren“ sie.",
+    "fiche": "Komplement: Hexagramm {kwc} (Nr. {nc}) · Code {code}",
+    "ficheEtendue": "vier Spiegelachsen; neue Schicht, außerhalb des aktuellen Plattensatzes",
+    "avert": "Diese Anwendung zeigt kontrastreiche Muster, die sich schnell ändern. Wenn Sie empfindlich auf flackernde Bilder reagieren oder schon einmal fotosensible epileptische Anfälle hatten, fragen Sie vor der Nutzung einen Arzt und hören Sie auf, wenn Ihnen unwohl wird.",
+    "avertOk": "Verstanden",
+    "avertLien": "Warnhinweis",
     "sonTitre": "Der Klang",
     "sonChoix": "Klang",
     "morceau": "Mitgeliefertes Stück {n} — {note}",
@@ -3276,6 +3350,10 @@ export const TEXTES = {
         "Zweifarbig — Zentralsymmetrie",
         "{n} Muster (nur 180°-Zentralsymmetrie, lesbar nach der Regel vom 3. Oktober)"
       ],
+      "q4": [
+        "Dreifarbig — Formen mit vier Achsen",
+        "{n} Muster (vier Spiegelachsen: die Formen über das Korpus hinaus)"
+      ],
       "b1971128": [
         "Block 1971128",
         "{n} Muster"
@@ -3315,8 +3393,8 @@ export const TEXTES = {
       "bandes": "Streifen"
     },
     "fondVariantes": {
-      "B3x": "Drei Streifen",
-      "B121x": "Mittelstreifen",
+      "B3x": "Drei Streifen (außerhalb des Kriteriums)",
+      "B121x": "Mittelstreifen (außerhalb des Kriteriums)",
       "B11211Dx": "Schräge Streifen"
     },
     "fondAide": "Ein Feld trägt vier Dreiecke; jedes wird mit dem gewählten Grund gezeichnet oder mit vertauschten Farben.",
@@ -3512,6 +3590,11 @@ export const TEXTES = {
     "intro": "Ogni musica ha una firma: il modo in cui la sua energia si distribuisce tra le frequenze. Premi «Ascolta»: la pagina misura quell'energia, disegna la figura di Chladni del suono e cerca, tra i motivi di La Livrée d'Hermès, quello il cui spettro le somiglia di più. La scelta si basa sulla somiglianza di due spettri, non su una legge musicale: un motivo non «esprime» un brano.",
     "discretion": "Nulla lascia il tuo browser: il file, il microfono e l'audio catturato sono analizzati sul posto e non vengono inviati da nessuna parte.",
     "flash": "Attenzione: le immagini possono cambiare in fretta e lampeggiare. In «Più opzioni», l'impostazione «riduci i cambiamenti rapidi» le rallenta.",
+    "fiche": "complemento: esagramma {kwc} (n. {nc}) · codice {code}",
+    "ficheEtendue": "quattro assi di specchio; strato nuovo, fuori dal gioco di piastre attuale",
+    "avert": "Questa applicazione mostra motivi ad alto contrasto che cambiano rapidamente. Se sei sensibile alle immagini lampeggianti o hai già avuto crisi di epilessia fotosensibile, consulta un medico prima di usarla e fermati se avverti un malessere.",
+    "avertOk": "Ho capito",
+    "avertLien": "Avvertenza",
     "sonTitre": "Il suono",
     "sonChoix": "Suono",
     "morceau": "Brano fornito {n} — {note}",
@@ -3681,6 +3764,10 @@ export const TEXTES = {
         "Bicolore — simmetria centrale",
         "{n} motivi (solo simmetria centrale a 180°, leggibili con la regola del 3 ottobre)"
       ],
+      "q4": [
+        "Tricolore — forme a quattro assi",
+        "{n} motivi (quattro assi di specchio: le forme oltre il corpus)"
+      ],
       "b1971128": [
         "Blocco 1971128",
         "{n} motivi"
@@ -3720,8 +3807,8 @@ export const TEXTES = {
       "bandes": "Bande"
     },
     "fondVariantes": {
-      "B3x": "Tre bande",
-      "B121x": "Banda centrale",
+      "B3x": "Tre bande (fuori criterio)",
+      "B121x": "Banda centrale (fuori criterio)",
       "B11211Dx": "Bande oblique"
     },
     "fondAide": "Una casella porta quattro triangoli; ciascuno è disegnato con il fondo scelto, oppure con i due colori scambiati.",
@@ -3917,6 +4004,11 @@ export const TEXTES = {
     "intro": "どんな音楽にも署名があります。エネルギーが周波数ごとにどう分かれているか、ということです。「聴く」を押すと、このページはそのエネルギーを測り、音が描くクラドニ図形を描いて、La Livrée d'Hermès の統一紋様の中から、スペクトルが最もよく似たものを探します。選択の根拠は2つのスペクトルの類似であり、音楽上の法則ではありません。紋様が曲を「表現」するわけではありません。",
     "discretion": "何もブラウザの外には出ません。ファイル、マイク、取り込んだ音声はその場で解析され、どこにも送信されません。",
     "flash": "注意：画像が素早く切り替わったり、点滅したりすることがあります。「オプションを増やす」の中の「急な変化を抑える」設定で、動きがゆるやかになります。",
+    "fiche": "補：卦 {kwc} ・ サイト番号 {nc} ・ コード {code}",
+    "ficheEtendue": "四つの鏡軸。新しい層で、現在の板のセットには含まれない",
+    "avert": "このアプリは、コントラストの強い模様を素早く切り替えて表示します。点滅する映像に敏感な方や、光過敏性てんかんの発作を起こしたことがある方は、使用前に医師に相談し、気分が悪くなったらすぐに中止してください。",
+    "avertOk": "了解",
+    "avertLien": "注意事項",
     "sonTitre": "音",
     "sonChoix": "音",
     "morceau": "付属の曲 {n} — {note}",
@@ -4086,6 +4178,10 @@ export const TEXTES = {
         "二色 — 中心対称",
         "{n} 個の紋様（180° の中心対称のみ。10月3日の規則で読めます）"
       ],
+      "q4": [
+        "三色 — 四軸の形",
+        "{n} 個の模様（四本の鏡映軸：コーパスに加わる形）"
+      ],
       "b1971128": [
         "ブロック 1971128",
         "{n} 個の紋様"
@@ -4125,8 +4221,8 @@ export const TEXTES = {
       "bandes": "ストライプ"
     },
     "fondVariantes": {
-      "B3x": "3本のストライプ",
-      "B121x": "中央のストライプ",
+      "B3x": "3本のストライプ（基準外）",
+      "B121x": "中央のストライプ（基準外）",
       "B11211Dx": "斜めのストライプ"
     },
     "fondAide": "1つのマスには4つの三角形があり、それぞれ選んだ背景で、または2色を入れ替えて描かれます。",

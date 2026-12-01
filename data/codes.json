@@ -1,15 +1,15 @@
 {
  "format_version": "1.0",
- "generated_at_utc": "2026-12-01T10:17:18Z",
+ "generated_at_utc": "2026-12-01T10:28:50Z",
  "generator_tool": "tools/index_codes.mjs",
  "_doc": "L'index des scripts du dépôt (tools/, scripts/, docs/sources/). Chaque champ est relu dans le dépôt par tools/index_codes.mjs, sauf les durées (toujours avec leur machine), l'arborescence requise et les dépôts hors instantané, déclarés dans ce script. zenodo : les fichiers du même nom dans l'instantané data/zenodo/depots.json, meme_octet nommément. Les résultats que ces scripts reproduisent, avec la ligne qu'ils impriment : data/resultats-etablis.json. Lis plutôt que de recalculer ; si tu recalcules, compare ta sortie à la ligne du journal déposé, toutes lignes sauf la dernière (la durée).",
  "site": "https://anibal-amiot.com/",
  "instantane_zenodo": {
   "fichier": "data/zenodo/depots.json",
-  "recupere_le_utc": "2026-11-06T00:16:37+00:00"
+  "recupere_le_utc": "2026-11-30T15:55:35+00:00"
  },
  "comptes": {
-  "scripts": 344,
+  "scripts": 367,
   "sans_licence_declaree": 76,
   "deposes_meme_octet": 16,
   "deposes_octet_different": 5,
@@ -945,9 +945,9 @@
   {
    "chemin": "scripts/build-travaux-pages.js",
    "adresse": "https://anibal-amiot.com/scripts/build-travaux-pages.js",
-   "octets": 16377,
-   "sha256": "512c0f56a189e0df47a57dba180cca51f3d06868515aff48472761a23f77d99f",
-   "md5": "3dc1b82673ad1847d5035166bfddf266",
+   "octets": 16568,
+   "sha256": "84d98f978d1b0e1d58503acfb74988e704fe22393af7d82b43f9955d4e7244e4",
+   "md5": "6faa454ece0aa30f1b69bdf3b178a0d0",
    "licence_declaree": false,
    "licence": null,
    "role": "une page par dépôt Zenodo, travaux/<slug>/, portant le résumé de la fiche, recopié tel quel (corpus lisible, lot des pages, 7 octobre 2026).",
@@ -1791,6 +1791,36 @@
    "zenodo": []
   },
   {
+   "chemin": "tools/captures_prompt_273.mjs",
+   "adresse": "https://anibal-amiot.com/tools/captures_prompt_273.mjs",
+   "octets": 2523,
+   "sha256": "e00c08913639ed3a91954f767fa6767351539d3d2a5799e3634c0475638b021a",
+   "md5": "58bab2e69592c6117341072d30f5f949",
+   "licence_declaree": true,
+   "licence": "© Anibal Edelberto Amiot 2026 — La Livrée d'Hermès — AGPL v3 / licence commerciale sur demande : voir LICENSE",
+   "role": "les captures téléphone (390 px) et ordinateur (1280 px) de la nouvelle interface (Pavane) : le départ, Lignes nodales, Aplat (cases), « Plus d'options » ouvert.",
+   "lit": [],
+   "ecrit": null,
+   "durees": [],
+   "arborescence_requise": null,
+   "zenodo": []
+  },
+  {
+   "chemin": "tools/captures_prompt_277.mjs",
+   "adresse": "https://anibal-amiot.com/tools/captures_prompt_277.mjs",
+   "octets": 2798,
+   "sha256": "31677de1e74c7a8544145506472e1a041454de59be11640f2a16b0be843e5a26",
+   "md5": "f04dc2da4399afb27896028600863646",
+   "licence_declaree": true,
+   "licence": "© Anibal Edelberto Amiot 2026 — La Livrée d'Hermès — AGPL v3 / licence commerciale sur demande : voir LICENSE",
+   "role": "le départ sur le micro de la nouvelle interface (Pavane), téléphone (390 px) et ordinateur (1280 px) : l'écran de départ (aucun son), le micro absent (message d'une ligne et proposition de la musique d'essai), la musique d'essai en Signe…",
+   "lit": [],
+   "ecrit": null,
+   "durees": [],
+   "arborescence_requise": null,
+   "zenodo": []
+  },
+  {
    "chemin": "tools/cellule_c16.py",
    "adresse": "https://anibal-amiot.com/tools/cellule_c16.py",
    "octets": 8857,
@@ -1823,9 +1853,9 @@
   {
    "chemin": "tools/check_accessibilite.mjs",
    "adresse": "https://anibal-amiot.com/tools/check_accessibilite.mjs",
-   "octets": 9680,
-   "sha256": "576c0868182a8872dd55764002cdcddf9a28e6f48314f708dfea5b5b23655e17",
-   "md5": "93e9c55946913dcc5d475a922e085f50",
+   "octets": 9899,
+   "sha256": "a29739d1ae79763f47679cd61a00bd83e6d08ca136282b1acf9b6710c47b64af",
+   "md5": "ad338148a81e0395a81d2bb6a39a7599",
    "licence_declaree": true,
    "licence": "AGPL v3 / Commercial license on request: anibaledel@gmail.com",
    "role": "Contrôle automatique : passe axe-core (règles WCAG 2 A et AA) sur les pages listées ci-dessous et échoue à la première infraction.",
@@ -2007,9 +2037,9 @@
   {
    "chemin": "tools/check_demi_periode.mjs",
    "adresse": "https://anibal-amiot.com/tools/check_demi_periode.mjs",
-   "octets": 11494,
-   "sha256": "0c616ea13fa2c90f9a45bd9073bb9dca30f06f86df4f07376eddcc0653226d15",
-   "md5": "1adcc705e340e38aa41815d610301e5e",
+   "octets": 11825,
+   "sha256": "7428f1493e46a4d3c622fd770eb2a1ebce3bd29e8006da832b634be501c094bc",
+   "md5": "02865e7a695bc2fc12aeb026026a8081",
    "licence_declaree": true,
    "licence": "AGPL v3 / licence commerciale sur demande : anibaledel@gmail.com",
    "role": "la DEMI-PÉRIODE des fonds (prompt 185) : décaler le rendu de 6 cases en ligne et en colonne donne le rendu aux couleurs ÉCHANGÉES.",
@@ -2633,13 +2663,14 @@
   {
    "chemin": "tools/check_musique_chladni.mjs",
    "adresse": "https://anibal-amiot.com/tools/check_musique_chladni.mjs",
-   "octets": 62317,
-   "sha256": "22ff7675c41f658770584f6cf617262858731e3681ac497740b26db6c1ac1ac3",
-   "md5": "9461b1d3d9e78e51b4485e3556cb3225",
+   "octets": 65479,
+   "sha256": "16f656be9d2133b18f775f365a6732ef2310b405cedd98cc275521248a84570f",
+   "md5": "2041161c0316b3e1b4e3763443d7429e",
    "licence_declaree": true,
    "licence": "AGPL v3 / licence commerciale sur demande : anibaledel@gmail.com",
    "role": "la page musique-chladni.html, dans Chromium, avec un vrai son (un des 7 morceaux fournis) et un faux micro.",
    "lit": [
+    "corpus-256",
     "demi-periode"
    ],
    "ecrit": [],
@@ -2840,9 +2871,9 @@
   {
    "chemin": "tools/check_pavane_photosensible.mjs",
    "adresse": "https://anibal-amiot.com/tools/check_pavane_photosensible.mjs",
-   "octets": 13589,
-   "sha256": "99876083aa04107a4361792f2ca2214b050726342b897b4626ff2680195062ec",
-   "md5": "c2302af0a7d59e30553f36e64727b4de",
+   "octets": 18177,
+   "sha256": "48713915f2650c23d3b1a946c6e4c114f4b3e4a07d0172b370c99ce53f5fb81c",
+   "md5": "5969f6846991f364415a590a70548e5f",
    "licence_declaree": true,
    "licence": "AGPL v3 / licence commerciale sur demande : voir LICENSE",
    "role": "la photosensibilité de « Voir sa musique » dans ses trois modes (prompt 226, suite du 223), sans navigateur ni micro.",
@@ -2858,9 +2889,9 @@
   {
    "chemin": "tools/check_pavane_son.mjs",
    "adresse": "https://anibal-amiot.com/tools/check_pavane_son.mjs",
-   "octets": 12467,
-   "sha256": "d6c07b33d40d1d51f96e77c4a74f3b98fd532b8229c49787b522d3422a17cad0",
-   "md5": "9789f1473f7cd822c33ef8cd588eb1b0",
+   "octets": 13429,
+   "sha256": "6ae9877cffb799aeadfbf2205d7b2d444f3f219cd092d78aa02916b1d42567f6",
+   "md5": "3691cd1ae7db11389024d201c20bee11",
    "licence_declaree": true,
    "licence": "AGPL v3 / licence commerciale sur demande : anibaledel@gmail.com",
    "role": "les sources du son et l'enregistrement de « Pavane — Voir sa musique » (prompt 211 §2, §9.4 : audio simulé, pas de micro réel), en navigateur.",
@@ -2875,9 +2906,9 @@
   {
    "chemin": "tools/check_pavane_ui.mjs",
    "adresse": "https://anibal-amiot.com/tools/check_pavane_ui.mjs",
-   "octets": 27406,
-   "sha256": "ea8b5cb8e6212b129296fba55e483cebeb2231f0bb410aaebb6b07301443e25c",
-   "md5": "09e870d13d381f446af76590be23fe15",
+   "octets": 31821,
+   "sha256": "c586d955773d319ebe3e74b1e409a0997f8d73172100c6a1ed7c670103d6b488",
+   "md5": "859c512824a2988cb6e4c887f18a66d3",
    "licence_declaree": true,
    "licence": "AGPL v3 / licence commerciale sur demande : anibaledel@gmail.com",
    "role": "l'interface de « Pavane — Voir sa musique », premier bloc (prompt 211 §2, §4, §9.4 et §9.5), en navigateur : une page par mode, à 390 et à 1280 px, en français, japonais et thaï.",
@@ -3298,6 +3329,21 @@
    "zenodo": []
   },
   {
+   "chemin": "tools/check_zenodo_instantane.py",
+   "adresse": "https://anibal-amiot.com/tools/check_zenodo_instantane.py",
+   "octets": 5550,
+   "sha256": "020c60fd3af0a820a813abef58ca048fbe0935b3756e352bfc6cf0a1fc374aa3",
+   "md5": "aa2f24fa351dfebc16f253da3b60a5a7",
+   "licence_declaree": true,
+   "licence": "AGPL v3 / licence commerciale sur demande : voir LICENSE",
+   "role": "tools/zenodo_instantane.py reconnaît-il une version antérieure reprise de l'instantané précédent ?",
+   "lit": [],
+   "ecrit": null,
+   "durees": [],
+   "arborescence_requise": null,
+   "zenodo": []
+  },
+  {
    "chemin": "tools/check_zenodo_registre.mjs",
    "adresse": "https://anibal-amiot.com/tools/check_zenodo_registre.mjs",
    "octets": 7732,
@@ -3308,6 +3354,53 @@
    "role": "le registre des dépôts (data/travaux.json) dit-il ce que Zenodo enregistre ?",
    "lit": [],
    "ecrit": [],
+   "durees": [],
+   "arborescence_requise": null,
+   "zenodo": []
+  },
+  {
+   "chemin": "tools/classes_translations.py",
+   "adresse": "https://anibal-amiot.com/tools/classes_translations.py",
+   "octets": 2609,
+   "sha256": "cb7c5c3a0f3f93167d9e47c6d42d7ea5a545724892ae4e19f52f1a484c813888",
+   "md5": "d3f1ef89c71ac7f89425492b7ab11518",
+   "licence_declaree": true,
+   "licence": "AGPL v3 (non-commercial) / Commercial license: anibaledel@gmail.com",
+   "role": "ce que comptent « 512 », « 256 » et « 128 » dans la note half-shift, avec les seules fonctions de cube_edges.py.",
+   "lit": [],
+   "ecrit": [],
+   "durees": [],
+   "arborescence_requise": null,
+   "zenodo": []
+  },
+  {
+   "chemin": "tools/codage_six_traits_quatre_axes.py",
+   "adresse": "https://anibal-amiot.com/tools/codage_six_traits_quatre_axes.py",
+   "octets": 12967,
+   "sha256": "16cc476cab8f743f6724ec6f6ace0a60b61c976370e44476104ebc84301ae26b",
+   "md5": "738b793b5ed874e69d280eada30040bd",
+   "licence_declaree": true,
+   "licence": "AGPL v3 / licence commerciale sur demande : voir LICENSE",
+   "role": "le codage à six traits des cubes des formes à quatre axes (prompt 276, suite de tools/fermeture_quatre_axes_cube.py et tools/orbites_produits_quatre_axes.py).",
+   "lit": [],
+   "ecrit": null,
+   "durees": [],
+   "arborescence_requise": null,
+   "zenodo": []
+  },
+  {
+   "chemin": "tools/comparaison_depart_ancien_nouveau.mjs",
+   "adresse": "https://anibal-amiot.com/tools/comparaison_depart_ancien_nouveau.mjs",
+   "octets": 6291,
+   "sha256": "f0a40aab5c58628dfcbccd422248a7a27586ef338be1777c2dd7ba253233f654",
+   "md5": "a2db685efb2060d3703e5e3b863fd72d",
+   "licence_declaree": true,
+   "licence": "© Anibal Edelberto Amiot 2026 — La Livrée d'Hermès — AGPL v3 / licence commerciale sur demande : voir LICENSE",
+   "role": "l'ancien départ de « Voir sa musique » (assets/musique-chladni-moteur.js : creerPilote, mode « image », lissage de 0,45 par image de 33 ms, hystérésis 0,07, tenue de 8 images) et le nouveau (assets/pavane-moteur.js : creerChef, mode « sp…",
+   "lit": [
+    "corpus-256"
+   ],
+   "ecrit": null,
    "durees": [],
    "arborescence_requise": null,
    "zenodo": []
@@ -3500,6 +3593,23 @@
    "role": "Le nom d'image d'un motif et l'adresse de sa page, écrits côte à côte (data/motifs-correspondance.json).",
    "lit": [],
    "ecrit": [],
+   "durees": [],
+   "arborescence_requise": null,
+   "zenodo": []
+  },
+  {
+   "chemin": "tools/couverture_quatre_axes.py",
+   "adresse": "https://anibal-amiot.com/tools/couverture_quatre_axes.py",
+   "octets": 10926,
+   "sha256": "177aeeaed3aa6f679fdd2e5cb679aa0a3b03127f4937fd8c23d742d7e900997e",
+   "md5": "37b479c6852503322d344130519b7fb6",
+   "licence_declaree": true,
+   "licence": "AGPL v3 / licence commerciale sur demande : voir LICENSE",
+   "role": "la couverture spectrale des formes à quatre axes à la lecture binaire (prompt 271) : les 288 formes entre les cases, les 3 200 formes sur le milieu des cases, leur réunion (3 488).",
+   "lit": [
+    "calques-360"
+   ],
+   "ecrit": null,
    "durees": [],
    "arborescence_requise": null,
    "zenodo": []
@@ -3913,6 +4023,23 @@
    "zenodo": []
   },
   {
+   "chemin": "tools/fermeture_quatre_axes_cube.py",
+   "adresse": "https://anibal-amiot.com/tools/fermeture_quatre_axes_cube.py",
+   "octets": 11907,
+   "sha256": "12fdb603d97f2c5868cc47323e756da5020930f4710b825f8478ab2816fb003e",
+   "md5": "99465475f6f4e69c22551168954f29e9",
+   "licence_declaree": true,
+   "licence": "AGPL v3 / licence commerciale sur demande : voir LICENSE",
+   "role": "les 3 200 formes à quatre axes sur le milieu des cases se ferment-elles sur un cube, comme les 288 entre les cases ?",
+   "lit": [
+    "calques-360"
+   ],
+   "ecrit": null,
+   "durees": [],
+   "arborescence_requise": null,
+   "zenodo": []
+  },
+  {
    "chemin": "tools/fibres.py",
    "adresse": "https://anibal-amiot.com/tools/fibres.py",
    "octets": 6415,
@@ -4028,11 +4155,28 @@
    "zenodo": []
   },
   {
+   "chemin": "tools/formes_quatre_axes_enum.py",
+   "adresse": "https://anibal-amiot.com/tools/formes_quatre_axes_enum.py",
+   "octets": 11020,
+   "sha256": "d0712820c0fbe698e171bb72365bd6f5e62dc3b03beefe4d02ddd711cd47408e",
+   "md5": "6a981940e145d017605abd7af86493e1",
+   "licence_declaree": true,
+   "licence": "AGPL v3 / licence commerciale sur demande : voir LICENSE",
+   "role": "toutes les grilles 12 × 12 à trois teintes qui ont QUATRE axes de miroir, un seul motif (g∘σ = π∘g, σ = (6, 6)) et 48 / 48 / 48 cases (prompt 271).",
+   "lit": [
+    "calques-360"
+   ],
+   "ecrit": null,
+   "durees": [],
+   "arborescence_requise": null,
+   "zenodo": []
+  },
+  {
    "chemin": "tools/formes_quatre_axes_lecture.mjs",
    "adresse": "https://anibal-amiot.com/tools/formes_quatre_axes_lecture.mjs",
-   "octets": 5217,
-   "sha256": "25869a07d99e1566b0c6e6869673b3e4dc99c686185586de23b5e80ab1119db7",
-   "md5": "b1f13930d36fce6649571c2263ab45e1",
+   "octets": 5546,
+   "sha256": "8e096811a2b88227192f9432ecb6692a560b54cd3919642c4502329c1bec990b",
+   "md5": "2647fc4511d7b1e20dd25c1f9752f095",
    "licence_declaree": true,
    "licence": "© Anibal Edelberto Amiot 2026 — La Livrée d'Hermès — AGPL v3 / licence commerciale sur demande : voir LICENSE",
    "role": "la lecture binaire du corpus (assets/lecture-binaire.js) appliquée aux couples de couches à quatre axes de data/couches-quatre-axes.json (tools/formes_quatre_axes.py).",
@@ -4041,6 +4185,23 @@
     "corpus-256"
    ],
    "ecrit": [],
+   "durees": [],
+   "arborescence_requise": null,
+   "zenodo": []
+  },
+  {
+   "chemin": "tools/formes_quatre_axes_milieu_lecture.mjs",
+   "adresse": "https://anibal-amiot.com/tools/formes_quatre_axes_milieu_lecture.mjs",
+   "octets": 6639,
+   "sha256": "9abbb6d12dd554e68096db3f0dd94ebbc40cb01c52751c531a4f8b62d11fb793",
+   "md5": "fa487b2eef2ebf055035800ab23e1cfa",
+   "licence_declaree": true,
+   "licence": "© Anibal Edelberto Amiot 2026 — La Livrée d'Hermès — AGPL v3 / licence commerciale sur demande : voir LICENSE",
+   "role": "la lecture binaire du corpus (assets/lecture-binaire.js, non modifiée) appliquée à TOUTES les grilles à quatre axes que tools/formes_quatre_axes_enum.py énumère (7 104 entre les cases, 69 888 sur le milieu des cases) : prompt 271.",
+   "lit": [
+    "calques-360"
+   ],
+   "ecrit": null,
    "durees": [],
    "arborescence_requise": null,
    "zenodo": []
@@ -4230,6 +4391,23 @@
    "role": "existe-t-il un étiquetage magique à quatre classes d'ordre n lorsque n n'est pas multiple de 6 ?",
    "lit": [],
    "ecrit": [],
+   "durees": [],
+   "arborescence_requise": null,
+   "zenodo": []
+  },
+  {
+   "chemin": "tools/grammaire_six_niveaux_quatre_axes.py",
+   "adresse": "https://anibal-amiot.com/tools/grammaire_six_niveaux_quatre_axes.py",
+   "octets": 13197,
+   "sha256": "49e1bdffac260d651169ba3eca036c168857a4fd1370044bb87c2af5f017e03d",
+   "md5": "fcc267a4112367cdfcfb6864d3373597",
+   "licence_declaree": true,
+   "licence": "AGPL v3 / licence commerciale sur demande : voir LICENSE",
+   "role": "quels cubes portent la grammaire à six niveaux (prompt 281, suite de tools/codage_six_traits_quatre_axes.py).",
+   "lit": [
+    "calques-360"
+   ],
+   "ecrit": null,
    "durees": [],
    "arborescence_requise": null,
    "zenodo": []
@@ -4507,6 +4685,38 @@
    "zenodo": []
   },
   {
+   "chemin": "tools/make_broderie.py",
+   "adresse": "https://anibal-amiot.com/tools/make_broderie.py",
+   "octets": 10812,
+   "sha256": "2f944b2040aa3439854fd2d4dfd6d423611b9e2761ab7da204467a036825453e",
+   "md5": "eb93e2d2a6db0bf3085e083d5e949026",
+   "licence_declaree": true,
+   "licence": "AGPL v3 (non-commercial) / Commercial license: voir LICENSE",
+   "role": "le schéma de point de croix d'une grille et de son cube, calculé (rien n'est dessiné à la main).",
+   "lit": [],
+   "ecrit": [],
+   "durees": [],
+   "arborescence_requise": null,
+   "zenodo": []
+  },
+  {
+   "chemin": "tools/make_exemple.py",
+   "adresse": "https://anibal-amiot.com/tools/make_exemple.py",
+   "octets": 5708,
+   "sha256": "818d8b9a7f635104580dba5838a384d6230b96587e59169c562602e35a64d159",
+   "md5": "de736c0997f93c6608439e31b002b320",
+   "licence_declaree": true,
+   "licence": "AGPL v3 (non-commercial) / Commercial license: voir LICENSE",
+   "role": "de six cartes à une grille : l'exemple source de la note (figure « cards »).",
+   "lit": [
+    "calques-360"
+   ],
+   "ecrit": [],
+   "durees": [],
+   "arborescence_requise": null,
+   "zenodo": []
+  },
+  {
    "chemin": "tools/make_figures.py",
    "adresse": "https://anibal-amiot.com/tools/make_figures.py",
    "octets": 9737,
@@ -4549,6 +4759,36 @@
    "lit": [
     "constructions-1024"
    ],
+   "ecrit": [],
+   "durees": [],
+   "arborescence_requise": null,
+   "zenodo": []
+  },
+  {
+   "chemin": "tools/make_patron.py",
+   "adresse": "https://anibal-amiot.com/tools/make_patron.py",
+   "octets": 10628,
+   "sha256": "2c5220e1e1197bb1c02365b35b34de46008ee690e15b218576f36ea0f809b3a6",
+   "md5": "09876ed240dfb4152fe840fab61793ea",
+   "licence_declaree": true,
+   "licence": "AGPL v3 (non-commercial) / Commercial license: anibaledel@gmail.com",
+   "role": "le patron (développement à plat) du cube habillé de la figure 4, avec légende.",
+   "lit": [],
+   "ecrit": [],
+   "durees": [],
+   "arborescence_requise": null,
+   "zenodo": []
+  },
+  {
+   "chemin": "tools/make_pavage.py",
+   "adresse": "https://anibal-amiot.com/tools/make_pavage.py",
+   "octets": 4643,
+   "sha256": "d6e248bdb315068643903f3e5e3681540b639742b7d0d93183922c08bc03c49f",
+   "md5": "6b7a86cd9c759bc93f60c16d464a2be6",
+   "licence_declaree": true,
+   "licence": "AGPL v3 (non-commercial) / Commercial license: voir LICENSE",
+   "role": "le pavage de la grille sur un plein rapport : la grille g = Φ(n, A, B) répétée 2 × 2, et la même grille décalée d'un demi-rapport, répétée 2 × 2.",
+   "lit": [],
    "ecrit": [],
    "durees": [],
    "arborescence_requise": null,
@@ -4627,6 +4867,23 @@
    "role": "Recette de l'auteur, copiée telle quelle (n° 91, extraite de tri/render8.py, lignes 70-93) : la référence que tools/verify_musique_chladni.mjs compare au moteur assets/musique-chladni-moteur.js.",
    "lit": [],
    "ecrit": [],
+   "durees": [],
+   "arborescence_requise": null,
+   "zenodo": []
+  },
+  {
+   "chemin": "tools/orbites_produits_quatre_axes.py",
+   "adresse": "https://anibal-amiot.com/tools/orbites_produits_quatre_axes.py",
+   "octets": 11434,
+   "sha256": "10b1cf1d97f3d09077b85d8faad258b91f8cfebb53c6b92fee7ccb27425650d6",
+   "md5": "49dabe6e39c448e1978500afe2428f10",
+   "licence_declaree": true,
+   "licence": "AGPL v3 / licence commerciale sur demande : voir LICENSE",
+   "role": "les orbites, la loi sur les niveaux et les produits des formes à quatre axes à la lecture binaire (28 novembre 2026, suite de tools/fermeture_quatre_axes_cube.py).",
+   "lit": [
+    "calques-360"
+   ],
+   "ecrit": null,
    "durees": [],
    "arborescence_requise": null,
    "zenodo": []
@@ -5133,6 +5390,23 @@
    "zenodo": []
   },
   {
+   "chemin": "tools/rendus_demi_periode.mjs",
+   "adresse": "https://anibal-amiot.com/tools/rendus_demi_periode.mjs",
+   "octets": 3676,
+   "sha256": "1ae2b14664fe170ed64048d3f12e70098797998c7e4a78b143a3e647e38a1eda",
+   "md5": "23638c49fab862cabf3cfc212263019b",
+   "licence_declaree": true,
+   "licence": "© Anibal Edelberto Amiot 2026 — La Livrée d'Hermès — AGPL v3 / licence commerciale sur demande : voir LICENSE",
+   "role": "la règle de la demi-période pour les rendus rétablis de l'interface (prompt 273) : « Signes » et « Lignes nodales » (assets/pavane-rendu.js, figure de assets/musique-chladni-moteur.js).",
+   "lit": [
+    "corpus-256"
+   ],
+   "ecrit": null,
+   "durees": [],
+   "arborescence_requise": null,
+   "zenodo": []
+  },
+  {
    "chemin": "tools/reseau.py",
    "adresse": "https://anibal-amiot.com/tools/reseau.py",
    "octets": 11934,
@@ -5186,6 +5460,21 @@
    "licence_declaree": true,
    "licence": "AGPL v3 / licence commerciale sur demande : anibaledel@gmail.com",
    "role": "les pages ÉCRITES À LA MAIN (ou recopiées d'une page écrite à la main) qui citent le PDF d'une langue servie par livre-medias doivent le citer à l'adresse de scripts/langues.js (MEDIAS_PDF), et nulle part ailleurs.",
+   "lit": [],
+   "ecrit": [],
+   "durees": [],
+   "arborescence_requise": null,
+   "zenodo": []
+  },
+  {
+   "chemin": "tools/rotations_orientees.py",
+   "adresse": "https://anibal-amiot.com/tools/rotations_orientees.py",
+   "octets": 5315,
+   "sha256": "96621447a9cc7dfe18a321fc35c94cbb8b9aa2a6e15b1f0837c84e90f653c421",
+   "md5": "f87bc4c0a35aa80b039a8e7a6ea43fdc",
+   "licence_declaree": true,
+   "licence": "AGPL v3 (non-commercial) / Commercial license: voir LICENSE",
+   "role": "le cube habillé par des panneaux posés « endroit dehors » : chaque face reçoit g tournée d'un multiple de 90°, vue de l'EXTÉRIEUR, sans jamais la retourner.",
    "lit": [],
    "ecrit": [],
    "durees": [],
@@ -5390,6 +5679,23 @@
      "source": "relevé d'Anibal, consigne « codes et résultats »"
     }
    ],
+   "arborescence_requise": null,
+   "zenodo": []
+  },
+  {
+   "chemin": "tools/verif_decomptes_note.py",
+   "adresse": "https://anibal-amiot.com/tools/verif_decomptes_note.py",
+   "octets": 5111,
+   "sha256": "6c9b01af3eae32669ff66b65256cde80c1d092723fd78b4c693bfa3305097238",
+   "md5": "6a01189437f1d8b2adc14e821667608c",
+   "licence_declaree": true,
+   "licence": "AGPL v3 / licence commerciale sur demande : voir LICENSE",
+   "role": "ce que comptent « 512 », « 256 » et « 128 » dans la note half-shift (v7), recalculé sur data/referent_360_v3.json.",
+   "lit": [
+    "calques-360"
+   ],
+   "ecrit": [],
+   "durees": [],
    "arborescence_requise": null,
    "zenodo": []
   },
@@ -5835,11 +6141,82 @@
    "zenodo": []
   },
   {
+   "chemin": "tools/zenodo_formes_quatre_axes.py",
+   "adresse": "https://anibal-amiot.com/tools/zenodo_formes_quatre_axes.py",
+   "octets": 8106,
+   "sha256": "0408713ecef8aea3ca2fe604d4582123ee8f6bee80c5930a4362776b270a6331",
+   "md5": "714cb8ac7e17d97e16e43d4c03c301d9",
+   "licence_declaree": true,
+   "licence": "AGPL v3 / licence commerciale sur demande : voir LICENSE",
+   "role": "prépare le zip « la famille des 288 formes à quatre axes » (docs/zenodo/formes-quatre-axes-288-v1.0.zip), DÉPOSÉ sur Zenodo le 27 novembre 2026, règle levée par Anibal pour ce dépôt : DOI de la version 10.5281/zenodo.24594285, DOI toutes…",
+   "lit": [
+    "calques-360",
+    "corpus-256"
+   ],
+   "ecrit": [],
+   "durees": [],
+   "arborescence_requise": null,
+   "zenodo": []
+  },
+  {
+   "chemin": "tools/zenodo_formes_quatre_axes_v11.py",
+   "adresse": "https://anibal-amiot.com/tools/zenodo_formes_quatre_axes_v11.py",
+   "octets": 8150,
+   "sha256": "f111ef7a139b7d46f0c3a8d650218833d75548e6885cc475bb883d02ddda4f19",
+   "md5": "c88d504ff643f5db985e3a22ee2835b8",
+   "licence_declaree": true,
+   "licence": "AGPL v3 / licence commerciale sur demande : voir LICENSE",
+   "role": "la version 1.1 du lot « les 288 formes à quatre axes » (prompt 285) : la v1.0 déposée (DOI 10.5281/zenodo.24594285) portait grilles_distinctes_sur_64 = 64 pour les 288 formes ; la bonne valeur est 32 pour les 192 formes des socles B, C e…",
+   "lit": [
+    "calques-360"
+   ],
+   "ecrit": null,
+   "durees": [],
+   "arborescence_requise": null,
+   "zenodo": []
+  },
+  {
+   "chemin": "tools/zenodo_formes_quatre_axes_v12.py",
+   "adresse": "https://anibal-amiot.com/tools/zenodo_formes_quatre_axes_v12.py",
+   "octets": 8242,
+   "sha256": "34303d12b0b8a6bf3c549e59d00cf2cda9b9674dcc277878a28dc491e0cb5b28",
+   "md5": "384b9d51daf8234ff3ca4f6f0b9f51e3",
+   "licence_declaree": true,
+   "licence": "AGPL v3 / licence commerciale sur demande : voir LICENSE",
+   "role": "la version 1.2 du lot « les 288 formes à quatre axes » (prompt 286), à partir de la v1.1 (tools/zenodo_formes_quatre_axes_v11.py) : le script de reproduction de l'archive, repro/tools/formes_quatre_axes_lecture.mjs, était resté à l'octet…",
+   "lit": [
+    "calques-360",
+    "corpus-256"
+   ],
+   "ecrit": null,
+   "durees": [],
+   "arborescence_requise": null,
+   "zenodo": []
+  },
+  {
+   "chemin": "tools/zenodo_formes_quatre_axes_v13.py",
+   "adresse": "https://anibal-amiot.com/tools/zenodo_formes_quatre_axes_v13.py",
+   "octets": 10785,
+   "sha256": "b2684788b55e9ee82e325df08e60d30aa50b8e3341344d0baacdaa6a1c6d1ed8",
+   "md5": "654330e4d6c442897e69a0986c2cbb07",
+   "licence_declaree": true,
+   "licence": "AGPL v3 / licence commerciale sur demande : voir LICENSE",
+   "role": "la version 1.3 du lot « les 288 formes à quatre axes » (prompt 317), à partir de la v1.2 (tools/zenodo_formes_quatre_axes_v12.py) : on AJOUTE les scripts de l'article « Four-Mirror Unified Grids on a 12×12 Torus… » (section 8 du brouillo…",
+   "lit": [
+    "calques-360",
+    "corpus-256"
+   ],
+   "ecrit": null,
+   "durees": [],
+   "arborescence_requise": null,
+   "zenodo": []
+  },
+  {
    "chemin": "tools/zenodo_instantane.py",
    "adresse": "https://anibal-amiot.com/tools/zenodo_instantane.py",
-   "octets": 14345,
-   "sha256": "e19526f5fa75a58fd98d2319686cfa64a335a7f62726bab2d744f6efd10541c9",
-   "md5": "abe61020907e64ebb614192a4f661a23",
+   "octets": 14767,
+   "sha256": "29c30c879468c516bd081625548e28ce7f0aae2120859f9cde1b1dfb4bbee5eb",
+   "md5": "6e93bbf9ab177f3fa76bec95b3a80481",
    "licence_declaree": true,
    "licence": "AGPL v3 / Commercial license on request: anibaledel@gmail.com",
    "role": "écrit data/zenodo/depots.json (la vue normalisée de l'instantané des fiches Zenodo) depuis les réponses brutes de l'API.",

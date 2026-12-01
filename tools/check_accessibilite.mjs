@@ -88,6 +88,8 @@ const PAGES = [
   'th/search/',
   'en/articles/',
   'en/works/',
+  // une page de dépôt, gabarit commun aux 13 pages travaux/* (scripts/build-travaux-pages.js) : liens soulignés dans le texte de la fiche (axe link-in-text-block), commit ddd282dbc
+  'travaux/axes-and-level-sets/',
   'en/about/',
   'en/articles/hanuman-and-harlequin.html',
   'en/articles/axes-are-nodal-lines.html',

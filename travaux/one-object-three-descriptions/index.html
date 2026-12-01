@@ -64,7 +64,7 @@
         "@id": "https://anibal-amiot.com/travaux.html",
         "name": "Travaux : dépôts horodatés, code et articles — Anibal Amiot"
       },
-      "description": "Version 1.4.0 (v10) of “One Object, Three Descriptions”. The paper shows that three separate descriptions of a Jacquard pattern system present one finite structure: sixteen families of axes combined by a parity rule, sixty three-tint images with 512 grids, and the level sets of a square-plate eigenmode. The historical theorems are kept. New Sections 10 and 11 connect the description to: - the balanced ansate-cross sources and their strata; - the graphical equivalences between them; - the 62 selected classes and their 52 radial spectral signatures. Version 1.2.1 is kept in historique-v1.2.1/. The spectral counts are finite results at period twelve. Licence: texts and figures under CC BY 4.0; code under AGPL v3."
+      "description": "Version 1.4.0 (v10) of “One Object, Three Descriptions”. The paper shows that three separate descriptions of a Jacquard pattern system present one finite structure: sixteen families of axes combined by a parity rule, sixty three-tint images with 512 grids, and the level sets of a square-plate eigenmode. The historical theorems are kept. New Sections 10 and 11 connect the description to: - the balanced ansate-cross sources and their strata; - the graphical equivalences between them; - the 62 selected classes and their 52 radial spectral signatures. Version 1.2.1 is kept in historique-v1.2.1/. The spectral counts are finite results at period twelve. Licence: texts and figures under CC BY 4.0; code under AGPL v3. Author. Anibal Edelberto Amiot — ORCID 0009-0002-6414-9448 — Wikidata Q141191562 — anibal-amiot.com. Page on the author's site: https://anibal-amiot.com/travaux/one-object-three-descriptions/ ."
     }
   ]
 }
@@ -147,8 +147,9 @@
   .travail-meta dd{ margin:0; }
   .travail-resume{ max-width:72ch; line-height:1.6; }
   .travail-zenodo, .travail-source{ opacity:.75; font-size:.92em; }
-  .profile-body a{ color:var(--gold); text-decoration:none; }
-  .profile-body a:hover{ text-decoration:underline; }
+  /* un lien dans un bloc de texte se distingue autrement que par la couleur (WCAG 1.4.1, axe link-in-text-block) : souligné ; plus épais au survol */
+  .profile-body a{ color:var(--gold); text-decoration:underline; text-underline-offset:.16em; }
+  .profile-body a:hover{ text-decoration-thickness:2px; }
   .travail-resume code{ font-size:.92em; }
 </style>
 <link rel="stylesheet" href="/assets/fonts/barlow-semi-condensed/barlow-semi-condensed.css">
@@ -201,8 +202,9 @@
 <p>The historical theorems are kept. New Sections 10 and 11 connect the description to: - the balanced ansate-cross sources and their strata; - the graphical equivalences between them; - the 62 selected classes and their 52 radial spectral signatures.</p>
 <p>Version 1.2.1 is kept in historique-v1.2.1/. The spectral counts are finite results at period twelve.</p>
 <p>Licence: texts and figures under CC BY 4.0; code under AGPL v3.</p>
+<p>Author. Anibal Edelberto Amiot — ORCID 0009-0002-6414-9448 — Wikidata Q141191562 — anibal-amiot.com. Page on the author&#39;s site: <a href="https://anibal-amiot.com/travaux/one-object-three-descriptions/">https://anibal-amiot.com/travaux/one-object-three-descriptions/</a>.</p>
       </div>
-      <p class="travail-source">Texte de la fiche Zenodo, recopié tel quel (texte brut), relevé le 2026-11-06.</p>
+      <p class="travail-source">Texte de la fiche Zenodo, recopié tel quel (texte brut), relevé le 2026-11-30.</p>
       <p><a href="https://anibal-amiot.com/travaux.html">Tous les travaux</a></p>
     </div>
   </div>
