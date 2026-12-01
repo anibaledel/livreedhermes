@@ -3,17 +3,17 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>La Livrée d'Hermès — Galerie des Patterns Unifiés</title>
-<meta name="description" content="Galerie des patterns unifiés de La Livrée d'Hermès, engendrés par mélange de teintes — sélectionnez un motif pour voir son pavage.">
-<meta property="og:title" content="La Livrée d'Hermès — Galerie des Patterns Unifiés">
-<meta property="og:description" content="Galerie des patterns unifiés de La Livrée d'Hermès, engendrés par mélange de teintes — sélectionnez un motif pour voir son pavage.">
+<title>Motifs unifiés d'une grille 12×12 : la galerie des 512 grilles et de leurs pavages</title>
+<meta name="description" content="À quoi ressemblent les motifs unifiés d&#x27;une grille 12×12 ? La galerie des patterns unifiés de La Livrée d&#x27;Hermès, engendrés par mélange de teintes ; chaque motif montre son pavage.">
+<meta property="og:title" content="Motifs unifiés d&#x27;une grille 12×12 : la galerie des 512 grilles et de leurs pavages">
+<meta property="og:description" content="À quoi ressemblent les motifs unifiés d&#x27;une grille 12×12 ? La galerie des patterns unifiés de La Livrée d&#x27;Hermès, engendrés par mélange de teintes ; chaque motif montre son pavage.">
 <meta property="og:image" content="https://anibal-amiot.com/assets/title-logo-footer-og.png">
 <meta property="og:url" content="https://anibal-amiot.com/galerie-patterns-unifies.html">
 <meta property="og:type" content="website">
 <link rel="canonical" href="https://anibal-amiot.com/galerie-patterns-unifies.html">
 <meta name="twitter:card" content="summary_large_image">
-<meta name="twitter:title" content="La Livrée d'Hermès — Galerie des Patterns Unifiés">
-<meta name="twitter:description" content="Galerie des patterns unifiés de La Livrée d'Hermès, engendrés par mélange de teintes — sélectionnez un motif pour voir son pavage.">
+<meta name="twitter:title" content="Motifs unifiés d&#x27;une grille 12×12 : la galerie des 512 grilles et de leurs pavages">
+<meta name="twitter:description" content="À quoi ressemblent les motifs unifiés d&#x27;une grille 12×12 ? La galerie des patterns unifiés de La Livrée d&#x27;Hermès, engendrés par mélange de teintes ; chaque motif montre son pavage.">
 <meta name="twitter:image" content="https://anibal-amiot.com/assets/title-logo-footer-og.png">
 <style>
   *{box-sizing:border-box;}
@@ -320,6 +320,9 @@
     </nav>
     <div class="eyebrow" style="display:none;">La Livrée d'Hermès</div>
     <h1>Galerie des Patterns Unifiés</h1>
+    <!-- @reponse:start — engendré par tools/appliquer_pages_questions.py -->
+    <p class="reponse-directe">Les motifs unifiés d'une grille 12×12 sont 512 grilles distinctes qui dessinent 256 pavages, engendrées par mélange de teintes sur les familles de calques : sélectionnez un motif de la galerie pour voir son pavage.</p>
+    <!-- @reponse:end -->
     <p style="color:var(--dim);font-size:calc(12px + var(--fs-bump));font-family:Helvetica,Arial,sans-serif;margin:0;">Engendrés par mélange de teintes sur les familles de calques — sélectionnez un motif pour voir son pavage.</p>
     <p style="color:var(--dim);font-size:calc(12px + var(--fs-bump));font-family:Helvetica,Arial,sans-serif;margin:8px 0 0;"><a href="fr/motifs/" style="color:var(--gold);">Parcourir les 256 pages individuelles de motifs →</a></p>
     <p class="book-intro">La Livrée d'Hermès est un livre de philosophie et de mathématiques, disponible en accès libre au lien ci-dessous. Il est centré sur la construction des carrés magiques et leur transcription en tissage Jacquard.</p>
@@ -412,23 +415,23 @@
   <div class="faq-block">
     <h2 class="faq-block-title">Questions fréquentes</h2>
     <details class="faq-item">
-      <summary>Qu'est-ce que les Unified Patterns ?<span class="q-mark">＋</span></summary>
+      <summary><h3 class="faq-q">Qu'est-ce que les Unified Patterns ?</h3><span class="q-mark">＋</span></summary>
       <p>Les Unified Patterns sont des cellules de tessellation où les coins font écho au centre, afin de générer la fréquence d'un seul motif.</p>
     </details>
     <details class="faq-item">
-      <summary>Quelles sont les contraintes de création des Unified Patterns ?<span class="q-mark">＋</span></summary>
+      <summary><h3 class="faq-q">Quelles sont les contraintes de création des Unified Patterns ?</h3><span class="q-mark">＋</span></summary>
       <p>Un seul critère décide : le critère du demi-décalage. Un motif est unifié lorsque son décalage de six cases, horizontalement et verticalement, produit exactement la grille obtenue en échangeant ses deux teintes de construction ; tools/filtre_unified.py le vérifie case par case. « Les coins font écho au centre » en est l'intuition, pas la définition.</p>
     </details>
     <details class="faq-item">
-      <summary>Comment les Unified Patterns sont-ils identifiés parmi les grilles équilibrées ?<span class="q-mark">＋</span></summary>
+      <summary><h3 class="faq-q">Comment les Unified Patterns sont-ils identifiés parmi les grilles équilibrées ?</h3><span class="q-mark">＋</span></summary>
       <p>Le même test, appliqué aux 1 920 constructions candidates (15 familles, 2 couples de teintes, 64 hexagrammes), en retient 1 024, toutes dans 8 des 15 familles ; elles dessinent 512 grilles distinctes. Associer une seule et même teinte aux deux moitiés de 6 niveaux d'une famille produit une grille équilibrée ; cela ne décide pas du choix, que le critère du demi-décalage décide seul.</p>
     </details>
     <details class="faq-item">
-      <summary>Comment ces familles sont-elles classifiées ?<span class="q-mark">＋</span></summary>
+      <summary><h3 class="faq-q">Comment ces familles sont-elles classifiées ?</h3><span class="q-mark">＋</span></summary>
       <p>La classification utilise le système Jacquard pour engendrer et organiser les familles équilibrées et les Unified Patterns. Le chapitre VII de La Livrée d'Hermès est consacré à la classification binaire de ces familles.</p>
     </details>
     <details class="faq-item">
-      <summary>Sur quelle harmonie ce système a-t-il été vérifié ?<span class="q-mark">＋</span></summary>
+      <summary><h3 class="faq-q">Sur quelle harmonie ce système a-t-il été vérifié ?</h3><span class="q-mark">＋</span></summary>
       <p>Par deux voies indépendantes. La fermeture sur le cube (règle d'arête) : les grilles dont l'habillage respecte la continuité d'une arête à l'autre closent le cube. Et le compte d'orbites sous le groupe complet de symétrie (rotations, miroir, demi-décalage) : les 512 grilles distinctes se répartissent en 128 orbites — le demi-décalage d'une grille (translation d'une demi-période) laisse toujours son pavage inchangé.</p>
     </details>
   </div>

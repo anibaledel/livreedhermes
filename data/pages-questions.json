@@ -1,0 +1,93 @@
+{
+  "_doc": "Pages-questions (prompt 332) : pour chaque page ciblée, le titre, la description, la phrase-réponse placée sous le <h1>, et — pour les pages qui n'ont pas encore de bloc de questions — les questions-réponses. Chaque phrase est tirée du texte déjà publié du site (la source est dite dans « source »). tools/appliquer_pages_questions.py écrit ces blocs dans les pages entre des marqueurs ; il synchronise aussi le JSON-LD FAQPage des pages qui ont déjà leur bloc visible. Aucun chiffre n'est écrit ici qui ne figure sur le site ou dans Chiffres et sources.",
+  "pages": {
+    "carres-magiques-ordre-pair.html": {
+      "titre": "Construire un carré magique d'ordre pair (6, 12…) : une construction pour tout ordre | Anibal Amiot",
+      "description": "Comment construire un carré magique d'ordre pair, 6, 12 ou plus : la construction à deux classes (4 divise n) et à quatre classes avec croix ansée, les scripts pour la vérifier.",
+      "reponse": "Pour tout ordre pair n ≥ 4, on construit un carré magique case par case : avec deux classes si 4 divise n, avec quatre classes et une croix ansée si n ≡ 2 (mod 4) et n ≥ 6 (6, 10, 14…) ; l'ordre 2 est impossible. Chaque énoncé se vérifie par les scripts du dépôt ci-dessous.",
+      "source": "carres-magiques-ordre-pair.html, premier paragraphe et sections « Ordres doublement pairs », « Ordres singulièrement pairs », « L'ordre 2 »",
+      "faq": null
+    },
+    "la-livree-d-hermes.html": {
+      "titre": "Carré magique solaire : définition, construction et traité La Livrée d'Hermès",
+      "description": "Un carré solaire est un carré magique d'ordre 6 construit à partir d'un coloriage en quatre couleurs. Le traité et ses éditions, les 64 hexagrammes du Yi King, le lexique.",
+      "reponse": "Un carré solaire est un carré magique d'ordre 6 construit directement à partir d'un coloriage de ses 36 cases en quatre couleurs, sans carré auxiliaire ; le traité La Livrée d'Hermès, centré sur la construction des carrés magiques et leur transcription en tissage Jacquard, en donne la construction.",
+      "source": "lexique.html (définition « Le carré solaire et la croix ansée »), la-livree-d-hermes.html (présentation du traité)",
+      "faq": [
+        {"q": "Qu'est-ce qu'un carré magique solaire ?", "a": "Un carré solaire est un carré magique d'ordre 6 construit directement à partir d'un coloriage de ses 36 cases en quatre couleurs, sans carré auxiliaire.", "preuve": [["lexique.html", "Lexique : le carré solaire et la croix ansée"]]},
+        {"q": "Combien y a-t-il de carrés solaires d'ordre 6 ?", "a": "256 : ce sont les 256 colorations compatibles des deux croix ansées (critères I–IV et condition (b)), 128 par croix — pas tous les carrés magiques d'ordre 6.", "preuve": [["chiffres-et-sources.html", "Chiffres et sources : 256 carrés solaires, scripts enum_criteres.py et verif_protocole.py"]]},
+        {"q": "Comment construire un carré magique d'ordre pair ?", "a": "Pour tout ordre pair n ≥ 4 : avec deux classes si 4 divise n, avec quatre classes et une croix ansée si n ≡ 2 (mod 4) et n ≥ 6 ; l'ordre 2 est impossible.", "preuve": [["carres-magiques-ordre-pair.html", "Carrés magiques d'ordre pair : la construction et ses scripts"]]},
+        {"q": "Où lire le traité La Livrée d'Hermès ?", "a": "En ligne, page par page, avec téléchargement gratuit du PDF, dans chacune des éditions listées plus haut sur cette page ; le dépôt de référence du livre est sur Zenodo.", "preuve": [["https://doi.org/10.5281/zenodo.22722485", "Zenodo : La Livrée d'Hermès, toutes versions (doi:10.5281/zenodo.22722485)"]]}
+      ]
+    },
+    "unified-patterns.html": {
+      "titre": "Faire un motif symétrique sur une grille 12×12 : les 64 motifs unifiés des hexagrammes",
+      "description": "Comment faire un motif symétrique à partir d'une grille 12×12 : le critère du demi-décalage, les 64 motifs textiles associés aux hexagrammes du Yi King, à personnaliser et télécharger.",
+      "reponse": "Pour faire un motif symétrique à partir d'une grille 12×12, on applique le critère du demi-décalage : un motif est unifié lorsque son décalage de six cases, horizontalement et verticalement, produit exactement la grille obtenue en échangeant ses deux teintes de construction ; tools/filtre_unified.py le vérifie case par case.",
+      "source": "unified-patterns.html, réponse à « Quelles sont les contraintes de création des Unified Patterns ? »",
+      "faq": null
+    },
+    "galerie-patterns-unifies.html": {
+      "titre": "Motifs unifiés d'une grille 12×12 : la galerie des 512 grilles et de leurs pavages",
+      "description": "À quoi ressemblent les motifs unifiés d'une grille 12×12 ? La galerie des patterns unifiés de La Livrée d'Hermès, engendrés par mélange de teintes ; chaque motif montre son pavage.",
+      "reponse": "Les motifs unifiés d'une grille 12×12 sont 512 grilles distinctes qui dessinent 256 pavages, engendrées par mélange de teintes sur les familles de calques : sélectionnez un motif de la galerie pour voir son pavage.",
+      "source": "galerie-patterns-unifies.html (sous-titre), telechargements.html (« 512 grilles distinctes et 256 pavages »)",
+      "faq": null
+    },
+    "360-calques.html": {
+      "titre": "Faire des tuiles et des motifs : 360 calques à tirer, SVG et PDF à imprimer | La Livrée d'Hermès",
+      "description": "Superposez six calques pour obtenir une cellule 12×12 et son pavage (tuilage) : 360 calques, 4 096 superpositions par jeu, téléchargement en SVG, PDF, PNG et JSON.",
+      "reponse": "Pour faire une tuile et son motif, on tire six calques — un par niveau, parmi les 4 de son jeu — et on les superpose : 4⁶ = 4 096 superpositions par jeu, chacune donnant une cellule et son pavage, à télécharger en SVG ou en PDF.",
+      "source": "360-calques.html, paragraphe « Les 360 calques — 15 familles d'axes × 4 bases × 6 niveaux » et boutons de téléchargement",
+      "faq": [
+        {"q": "Combien y a-t-il de calques et de tirages possibles ?", "a": "Les 360 calques — 15 familles d'axes × 4 bases × 6 niveaux — forment 15 jeux de 24. Un tirage prend, à chacun des 6 niveaux, l'un des 4 calques de son jeu : 4⁶ = 4 096 superpositions par jeu, et 61 440 tirages en tout dans les quatre catégories.", "preuve": [["chiffres-et-sources.html", "Chiffres et sources : les 360 calques"], ["data/referent_360_v3.json", "Données : data/referent_360_v3.json"]]},
+        {"q": "Comment tirer un motif avec un dé et une pièce ?", "a": "Le dé à quatre faces choisit la famille. La pièce choisit le couple (face : YANG et YANG-MUT ; pile : YIN et YIN-MUT), puis, lancée six fois en commençant par le niveau 1, la plaque de chaque niveau (face : fixe ; pile : mut). On superpose les six plaques.", "preuve": [["360-calques.html", "Le jeu unifié : un dé, une pièce, six lancers"]]},
+        {"q": "Qu'est-ce que le jeu unifié ?", "a": "Un sous-ensemble des 360 calques qui ne produit que des motifs unifiés : 96 plaques, 512 grilles, 256 pavages.", "preuve": [["https://doi.org/10.5281/zenodo.24508469", "Zenodo : le jeu unifié, toutes versions (doi:10.5281/zenodo.24508469)"]]},
+        {"q": "Dans quels formats télécharger le motif tiré ?", "a": "En SVG ou en PDF, ainsi que grille.png et grille.json ; le lien de ce tirage peut aussi se copier.", "preuve": []}
+      ]
+    },
+    "creation-motifs-yi-king.html": {
+      "titre": "Transcrire les 64 hexagrammes du Yi King en motifs : créer son motif textile | La Livrée d'Hermès",
+      "description": "Comment transcrire les 64 hexagrammes du Yi King en motifs : choisissez deux des 60 images, la page génère l'échiquier des 64 hexagrammes en motif textile.",
+      "reponse": "Pour transcrire les 64 hexagrammes du Yi King en motifs, on choisit deux des 60 images du Yi King : la page génère l'échiquier des 64 hexagrammes en motif textile (60 images, 6 niveaux, 360 calques).",
+      "source": "creation-motifs-yi-king.html, meta description et sous-titre « 60 images, 6 niveaux, 360 calques »",
+      "faq": [
+        {"q": "Comment composer son propre motif du Yi King ?", "a": "On choisit deux images parmi les 60 images du Yi King, et la page génère un échiquier de 64 hexagrammes : un motif textile par hexagramme.", "preuve": []},
+        {"q": "Où voir chaque hexagramme en motif ?", "a": "Sur les 256 pages individuelles de motifs, accessibles depuis cette page ; chaque page montre la cellule 12×12 et son pavage.", "preuve": [["fr/motifs/", "Les 256 pages individuelles de motifs"]]},
+        {"q": "Combien de motifs distincts les 64 hexagrammes donnent-ils ?", "a": "Selon la famille et le couple de teintes, 1 024 constructions, qui correspondent à 512 grilles distinctes et 256 pavages.", "preuve": [["telechargements.html", "Motifs : téléchargement complet"], ["chiffres-et-sources.html", "Chiffres et sources"]]},
+        {"q": "Où trouver le texte des 32 paires ?", "a": "La page propose le texte des 32 paires en téléchargement.", "preuve": []}
+      ]
+    },
+    "telechargements.html": {
+      "titre": "Motifs SVG et PDF à télécharger : 1 024 constructions de pavage et de tissage | La Livrée d'Hermès",
+      "description": "Les motifs de La Livrée d'Hermès en SVG et PDF vectoriels : cellules 12×12 ou pavages, en trois couleurs ou en gris, 1 024 constructions par ensemble. La liste des 64 hexagrammes est sur la page Hexagrammes.",
+      "reponse": "Les motifs se téléchargent en quatre ensembles de 1 024 constructions — cellules ou pavages, en trois couleurs (Tricolore YPM) ou en niveaux de gris (Monochrome Black) — au choix en archive de 1 024 SVG ou en PDF de 1 024 pages ; la liste des 64 hexagrammes du Yi King et leur sens est sur la page Hexagrammes.",
+      "source": "telechargements.html (sous-titre et paragraphe d'introduction) ; la-livree-d-hermes.html (« Les 64 hexagrammes du Yi-King : jugement, trigrammes et carré magique pour chacun »)",
+      "faq": [
+        {"q": "Quels fichiers de motifs peut-on télécharger ?", "a": "Quatre ensembles : cellules Tricolore YPM, cellules Monochrome Black, pavages Tricolore YPM, pavages Monochrome Black ; chacun en archive ZIP de 1 024 SVG ou en PDF de 1 024 pages.", "preuve": []},
+        {"q": "Que compte le nombre 1 024 ?", "a": "Des constructions (famille × couple de teintes × hexagramme), pas des formes : ces fichiers correspondent à 512 grilles distinctes et 256 pavages. Deux constructions peuvent dessiner la même grille sous deux familles différentes, ou une grille et son décalé d'une demi-période le même pavage.", "preuve": [["chiffres-et-sources.html", "Chiffres et sources"]]},
+        {"q": "Quelle différence entre une cellule et un pavage ?", "a": "Les cellules donnent chaque motif seul, sa maille de 12 × 12 cases ; les pavages la répètent quatre fois sur quatre, comme sur une étoffe.", "preuve": []},
+        {"q": "Où trouver la liste des 64 hexagrammes du Yi King et leur sens ?", "a": "Sur la page Hexagrammes : pour chacun des 64 hexagrammes, le jugement, les trigrammes et le carré magique associé.", "preuve": [["hexagrammes/index.html", "Les 64 hexagrammes"]]}
+      ]
+    },
+    "fonds-ecran.html": {
+      "titre": "Fonds d'écran de motifs de carrés magiques : le Défilé textile plein écran | La Livrée d'Hermès",
+      "description": "Le Défilé : fonds d'écran textiles plein écran qui enchaînent les motifs unifiés, au rythme du son ou d'un minuteur réglable, avec personnalisation de couleur.",
+      "reponse": "Le Défilé enchaîne en plein écran les motifs unifiés d'une catégorie, au rythme réglable d'un minuteur (mode méditatif) ou au rythme du son : on choisit une catégorie, puis on la lance en plein écran.",
+      "source": "fonds-ecran.html, sous-titre et meta description",
+      "faq": [
+        {"q": "Comment lancer un fond d'écran de motifs ?", "a": "On choisit une catégorie de motifs unifiés, puis on la lance en plein écran : le Défilé enchaîne les motifs.", "preuve": []},
+        {"q": "Peut-on régler le défilement sur le son ?", "a": "Oui : le rythme est celui d'un minuteur réglable (mode méditatif) ou celui du son. Pour voir la musique elle-même, il existe la page Voir sa musique (en français).", "preuve": [["musique-chladni.html", "Voir sa musique"]]},
+        {"q": "Peut-on changer les couleurs des motifs ?", "a": "Oui : le Défilé propose la personnalisation de couleur.", "preuve": []},
+        {"q": "D'où viennent ces motifs ?", "a": "Ce sont les 64 motifs textiles associés aux 64 hexagrammes du Yi King, des motifs unifiés ; le traité La Livrée d'Hermès, d'où ils viennent, est centré sur la construction des carrés magiques et leur transcription en tissage Jacquard.", "preuve": [["unified-patterns.html", "Unified Patterns : les 64 motifs"]]}
+      ]
+    },
+    "lexique.html": {
+      "titre": null,
+      "description": null,
+      "reponse": null,
+      "source": "lexique.html : questions et réponses déjà visibles ; seul le balisage des questions en sous-titres et la synchronisation du JSON-LD changent",
+      "faq": null
+    }
+  }
+}

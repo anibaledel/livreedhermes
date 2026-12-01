@@ -413,3 +413,10 @@ picture{ display:contents; }
 .travaux-verifier { margin-top: .5rem; font-size: .9em; }
 .travaux-verifier ul { margin: .25rem 0 0 1.1rem; padding: 0; }
 .travaux-verifier code.sortie { white-space: pre-wrap; overflow-wrap: anywhere; }
+
+/* Pages-questions (prompt 332) : phrase-réponse sous le titre, bloc de questions, questions de <summary> en sous-titres */
+.reponse-directe { max-width: 64ch; margin: 12px auto 18px; line-height: 1.7; }
+.faq-questions { max-width: 64ch; margin: 34px auto 0; }
+.faq-questions h3 { font-size: 1.05em; margin: 18px 0 6px; }
+.faq-questions .preuve { margin: 4px 0 0 1.1rem; padding: 0; font-size: .9em; }
+.faq-q { display: inline; margin: 0; font: inherit; }

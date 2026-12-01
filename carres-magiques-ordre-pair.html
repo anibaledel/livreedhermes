@@ -3,17 +3,17 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Carrés magiques d'ordre pair — une construction pour tout ordre pair | Anibal Amiot</title>
-<meta name="description" content="Pour tout ordre pair n ≥ 4, une construction ponctuelle donne un carré magique : deux classes si 4 divise n, croix ansée si n ≡ 2 (mod 4). Ordre 2 impossible.">
-<meta property="og:title" content="Carrés magiques d'ordre pair — une construction pour tout ordre pair | Anibal Amiot">
-<meta property="og:description" content="Pour tout ordre pair n ≥ 4, une construction ponctuelle donne un carré magique : deux classes si 4 divise n, croix ansée si n ≡ 2 (mod 4). Ordre 2 impossible.">
+<title>Construire un carré magique d'ordre pair (6, 12…) : une construction pour tout ordre | Anibal Amiot</title>
+<meta name="description" content="Comment construire un carré magique d&#x27;ordre pair, 6, 12 ou plus : la construction à deux classes (4 divise n) et à quatre classes avec croix ansée, les scripts pour la vérifier.">
+<meta property="og:title" content="Construire un carré magique d&#x27;ordre pair (6, 12…) : une construction pour tout ordre | Anibal Amiot">
+<meta property="og:description" content="Comment construire un carré magique d&#x27;ordre pair, 6, 12 ou plus : la construction à deux classes (4 divise n) et à quatre classes avec croix ansée, les scripts pour la vérifier.">
 <meta property="og:image" content="https://anibal-amiot.com/assets/og_image_anibal_amiot.png">
 <meta property="og:url" content="https://anibal-amiot.com/carres-magiques-ordre-pair.html">
 <meta property="og:type" content="website">
 <link rel="canonical" href="https://anibal-amiot.com/carres-magiques-ordre-pair.html">
 <meta name="twitter:card" content="summary_large_image">
-<meta name="twitter:title" content="Carrés magiques d'ordre pair — une construction pour tout ordre pair | Anibal Amiot">
-<meta name="twitter:description" content="Pour tout ordre pair n ≥ 4, une construction ponctuelle donne un carré magique : deux classes si 4 divise n, croix ansée si n ≡ 2 (mod 4). Ordre 2 impossible.">
+<meta name="twitter:title" content="Construire un carré magique d&#x27;ordre pair (6, 12…) : une construction pour tout ordre | Anibal Amiot">
+<meta name="twitter:description" content="Comment construire un carré magique d&#x27;ordre pair, 6, 12 ou plus : la construction à deux classes (4 divise n) et à quatre classes avec croix ansée, les scripts pour la vérifier.">
 <meta name="twitter:image" content="https://anibal-amiot.com/assets/og_image_anibal_amiot.png">
 <script type="application/ld+json">
 {
@@ -25,13 +25,26 @@
       "url": "https://anibal-amiot.com/carres-magiques-ordre-pair.html",
       "headline": "Carrés magiques d'ordre pair : une construction pour tout ordre pair",
       "inLanguage": "fr",
-      "author": { "@id": "https://anibal-amiot.com/a-propos.html#anibal-amiot" },
+      "author": {
+        "@id": "https://anibal-amiot.com/a-propos.html#anibal-amiot"
+      },
       "about": [
-        { "@type": "Thing", "name": "Carré magique" },
-        { "@type": "Thing", "name": "Carré magique d'ordre pair" },
-        { "@type": "Thing", "name": "Croix ansée" }
+        {
+          "@type": "Thing",
+          "name": "Carré magique"
+        },
+        {
+          "@type": "Thing",
+          "name": "Carré magique d'ordre pair"
+        },
+        {
+          "@type": "Thing",
+          "name": "Croix ansée"
+        }
       ],
-      "isBasedOn": { "@id": "https://doi.org/10.5281/zenodo.22722485" },
+      "isBasedOn": {
+        "@id": "https://doi.org/10.5281/zenodo.22722485"
+      },
       "license": "https://creativecommons.org/licenses/by-nc/4.0/"
     },
     {
@@ -47,12 +60,38 @@
       "@type": "FAQPage",
       "@id": "https://anibal-amiot.com/carres-magiques-ordre-pair.html#faq",
       "mainEntity": [
-        { "@type": "Question", "name": "Quelle est la somme magique d'un carré d'ordre 6 ?",
-          "acceptedAnswer": { "@type": "Answer", "text": "111. La constante vaut M = n(n²+1)/2, soit 6 × 37 / 2 = 111 pour n = 6." } },
-        { "@type": "Question", "name": "Pourquoi l'ordre singulièrement pair est-il réputé difficile ?",
-          "acceptedAnswer": { "@type": "Answer", "text": "Parce que les méthodes classiques y sont des procédures et non des formules : LUX, Strachey, le découpage en quadrants avec échanges. Elles produisent un carré, pas une règle qui donne la valeur d'une case depuis ses coordonnées." } },
-        { "@type": "Question", "name": "Ce protocole engendre-t-il tous les carrés magiques ?",
-          "acceptedAnswer": { "@type": "Answer", "text": "Non. Les quatre classes n'en atteignent qu'une part : 0, 16, 18 432 et 29 368 076 800 aux ordres 2, 4, 6 et 8. Caractériser et dénombrer ces étiquetages à tout ordre reste un problème ouvert." } }
+        {
+          "@type": "Question",
+          "name": "Quelle est la somme magique d'un carré d'ordre 6 ?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "111. La constante vaut M = n ( n ²+1)/2, soit 6 × 37 / 2 = 111 pour n = 6, et 34 pour n = 4, 505 pour n = 10."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Pourquoi l'ordre singulièrement pair est-il réputé difficile ?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Parce que les méthodes classiques y sont des procédures et non des formules : LUX, Strachey, le découpage en quadrants avec échanges. Elles produisent un carré, pas une règle qui donne la valeur d'une case depuis ses coordonnées."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Ce protocole engendre-t-il tous les carrés magiques ?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Non, et ce serait faux de le prétendre. Les quatre classes n'en atteignent qu'une part : 0, 16, 18 432 et 29 368 076 800 aux ordres 2, 4, 6 et 8. Caractériser et dénombrer ces étiquetages à tout ordre reste un problème ouvert."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Est-ce une méthode nouvelle ?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "À notre connaissance, le passage de deux classes à quatre, et le fait qu'il débloque l'ordre singulièrement pair, le sont. La version à deux classes est bien connue — c'est la méthode dite de la table de motifs — mais elle n'est documentée que pour les ordres doublement pairs."
+          }
+        }
       ]
     }
   ]
@@ -211,6 +250,9 @@
       <a href="https://anibal-amiot.com/">Accueil</a><span class="sep">/</span><span aria-current="page">Carrés magiques d'ordre pair</span>
     </nav>
     <h1>Carrés magiques d'ordre pair</h1>
+    <!-- @reponse:start — engendré par tools/appliquer_pages_questions.py -->
+    <p class="reponse-directe">Pour tout ordre pair n ≥ 4, on construit un carré magique case par case : avec deux classes si 4 divise n, avec quatre classes et une croix ansée si n ≡ 2 (mod 4) et n ≥ 6 (6, 10, 14…) ; l'ordre 2 est impossible. Chaque énoncé se vérifie par les scripts du dépôt ci-dessous.</p>
+    <!-- @reponse:end -->
     <p>Une construction ponctuelle pour tout ordre pair n ≥ 4</p>
 <!-- @langues:start — engendré depuis scripts/langues.js, ne pas éditer ici (voir scripts/build-header.js) -->
 <link rel="preload" href="assets/fonts/libelles/libelles-zh.woff2" as="font" type="font/woff2" crossorigin>
@@ -318,7 +360,7 @@ python tools/parite.py</code></pre>
       troisième contrôle l'obstruction de parité sur les 279 616 configurations des ordres 4 à 10.</p>
     </div>
 
-    <div class="profile-section">
+    <div class="profile-section" id="faq">
       <h2>Questions fréquentes</h2>
       <h3>Quelle est la somme magique d'un carré d'ordre 6 ?</h3>
       <p>111. La constante vaut <em>M</em> = <em>n</em>(<em>n</em>²+1)/2, soit 6 × 37 / 2 = 111 pour

@@ -3,17 +3,17 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Magic quadricolore — les 64 motifs des hexagrammes — La Livrée d'Hermès</title>
-<meta name="description" content="Les 64 motifs textiles associés aux 64 hexagrammes du Yi King, personnalisables en couleur et téléchargeables en haute résolution pour impression textile.">
-<meta property="og:title" content="Magic quadricolore — les 64 motifs des hexagrammes — La Livrée d'Hermès">
-<meta property="og:description" content="Les 64 motifs textiles associés aux 64 hexagrammes du Yi King, personnalisables en couleur et téléchargeables en haute résolution pour impression textile.">
+<title>Faire un motif symétrique sur une grille 12×12 : les 64 motifs unifiés des hexagrammes</title>
+<meta name="description" content="Comment faire un motif symétrique à partir d&#x27;une grille 12×12 : le critère du demi-décalage, les 64 motifs textiles associés aux hexagrammes du Yi King, à personnaliser et télécharger.">
+<meta property="og:title" content="Faire un motif symétrique sur une grille 12×12 : les 64 motifs unifiés des hexagrammes">
+<meta property="og:description" content="Comment faire un motif symétrique à partir d&#x27;une grille 12×12 : le critère du demi-décalage, les 64 motifs textiles associés aux hexagrammes du Yi King, à personnaliser et télécharger.">
 <meta property="og:image" content="https://anibal-amiot.com/assets/title-logo-footer-og.png">
 <meta property="og:url" content="https://anibal-amiot.com/unified-patterns.html">
 <meta property="og:type" content="website">
 <link rel="canonical" href="https://anibal-amiot.com/unified-patterns.html">
 <meta name="twitter:card" content="summary_large_image">
-<meta name="twitter:title" content="Magic quadricolore — les 64 motifs des hexagrammes — La Livrée d'Hermès">
-<meta name="twitter:description" content="Les 64 motifs textiles associés aux 64 hexagrammes du Yi King, personnalisables en couleur et téléchargeables en haute résolution pour impression textile.">
+<meta name="twitter:title" content="Faire un motif symétrique sur une grille 12×12 : les 64 motifs unifiés des hexagrammes">
+<meta name="twitter:description" content="Comment faire un motif symétrique à partir d&#x27;une grille 12×12 : le critère du demi-décalage, les 64 motifs textiles associés aux hexagrammes du Yi King, à personnaliser et télécharger.">
 <meta name="twitter:image" content="https://anibal-amiot.com/assets/title-logo-footer-og.png">
 <style>
   /* ===== Repris tel quel de tirage-livree-hermes.html (charte graphique du site) ===== */
@@ -350,6 +350,9 @@
     </nav>
     <div class="eyebrow" id="txt-eyebrow" style="display:none;">La Livrée d'Hermès</div>
     <h1 id="txt-title">Unified Patterns</h1>
+    <!-- @reponse:start — engendré par tools/appliquer_pages_questions.py -->
+    <p class="reponse-directe">Pour faire un motif symétrique à partir d'une grille 12×12, on applique le critère du demi-décalage : un motif est unifié lorsque son décalage de six cases, horizontalement et verticalement, produit exactement la grille obtenue en échangeant ses deux teintes de construction ; tools/filtre_unified.py le vérifie case par case.</p>
+    <!-- @reponse:end -->
     <p id="txt-subtitle" style="color:var(--dim);font-size:calc(12px + var(--fs-bump));font-family:Helvetica,Arial,sans-serif;margin:0;">Les 64 motifs textiles associés aux 64 hexagrammes du Yi King — cliquez une case pour personnaliser sa couleur et télécharger le motif.</p>
     <p class="book-intro" id="txt-bookIntro">La Livrée d'Hermès est un livre de philosophie et de mathématiques, disponible en accès libre au lien ci-dessous. Il est centré sur la construction des carrés magiques et leur transcription en tissage Jacquard.</p>
 
@@ -419,23 +422,23 @@
   <div class="faq-block">
     <p class="faq-block-title">Questions fréquentes</p>
     <details class="faq-item">
-      <summary>Qu'est-ce que les Unified Patterns ?<span class="q-mark">＋</span></summary>
+      <summary><h3 class="faq-q">Qu'est-ce que les Unified Patterns ?</h3><span class="q-mark">＋</span></summary>
       <p>Les Unified Patterns sont des cellules de tessellation où les coins font écho au centre, afin de générer la fréquence d'un seul motif.</p>
     </details>
     <details class="faq-item">
-      <summary>Quelles sont les contraintes de création des Unified Patterns ?<span class="q-mark">＋</span></summary>
+      <summary><h3 class="faq-q">Quelles sont les contraintes de création des Unified Patterns ?</h3><span class="q-mark">＋</span></summary>
       <p>Un seul critère décide : le critère du demi-décalage. Un motif est unifié lorsque son décalage de six cases, horizontalement et verticalement, produit exactement la grille obtenue en échangeant ses deux teintes de construction ; tools/filtre_unified.py le vérifie case par case. « Les coins font écho au centre » en est l'intuition, pas la définition.</p>
     </details>
     <details class="faq-item">
-      <summary>Comment les Unified Patterns sont-ils identifiés parmi les grilles équilibrées ?<span class="q-mark">＋</span></summary>
+      <summary><h3 class="faq-q">Comment les Unified Patterns sont-ils identifiés parmi les grilles équilibrées ?</h3><span class="q-mark">＋</span></summary>
       <p>Le même test, appliqué aux 1 920 constructions candidates (15 familles, 2 couples de teintes, 64 hexagrammes), en retient 1 024, toutes dans 8 des 15 familles ; elles dessinent 512 grilles distinctes. Associer une seule et même teinte aux deux moitiés de 6 niveaux d'une famille produit une grille équilibrée ; cela ne décide pas du choix, que le critère du demi-décalage décide seul.</p>
     </details>
     <details class="faq-item">
-      <summary>Comment ces matrices sont-elles classifiées ?<span class="q-mark">＋</span></summary>
+      <summary><h3 class="faq-q">Comment ces matrices sont-elles classifiées ?</h3><span class="q-mark">＋</span></summary>
       <p>La classification utilise le système Jacquard pour générer et organiser les matrices équilibrées et les Unified Patterns. Le chapitre VII de La Livrée d'Hermès est consacré à la classification binaire de ces matrices.</p>
     </details>
     <details class="faq-item">
-      <summary>Sur quelle harmonie ce système a-t-il été vérifié ?<span class="q-mark">＋</span></summary>
+      <summary><h3 class="faq-q">Sur quelle harmonie ce système a-t-il été vérifié ?</h3><span class="q-mark">＋</span></summary>
       <p>Le système d'encodage a été étudié et vérifié pour l'harmonie 12/12/6/6 (quatre matrices de remplissage réparties en deux paires de 12 et deux paires de 6 éléments).</p>
     </details>
   </div>

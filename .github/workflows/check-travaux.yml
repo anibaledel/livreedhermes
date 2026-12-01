@@ -32,6 +32,9 @@ jobs:
       - run: node scripts/build-pour-les-agents.js --verifie
       # le lecteur sans JavaScript : un simple GET de chaque page clé (en local : le dépôt servi tel quel)
       - run: node tools/test_lisibilite_agents.mjs --essai
+      # les pages-questions (prompt 332) : blocs écrits d'après data/pages-questions.json, puis titre, h1, réponse, questions et FAQPage vus sans JavaScript
+      - run: python3 -I tools/appliquer_pages_questions.py --verifie
+      - run: python3 -I tools/test_pages_questions.py
       # le registre dit-il ce que Zenodo enregistre ? (instantané data/zenodo/, récupéré hors CI)
       - run: node tools/check_zenodo_registre.mjs
       - run: node tools/check_zenodo_registre.mjs --essai

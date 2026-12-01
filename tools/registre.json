@@ -45,6 +45,20 @@
    "sait_echouer": false
   },
   {
+   "fichier": "tools/appliquer_pages_questions.py",
+   "role": "écrit, dans les pages ciblées du prompt 332, le titre, la description, la phrase-réponse sous le <h1>, le bloc de questions et le JSON-LD FAQPage, d'après data/pages-questions.json.",
+   "lit": [
+    "data/pages-questions.json"
+   ],
+   "ecrit": [],
+   "appele_par": [
+    "check-travaux.yml"
+   ],
+   "utilise_par": [],
+   "etat": "actif",
+   "sait_echouer": false
+  },
+  {
    "fichier": "tools/axes/__init__.py",
    "role": "",
    "lit": [],
@@ -3564,9 +3578,11 @@
    "role": "les pages ciblées répondent-elles à une question dès leur titre (prompt 332), VUES COMME UN LECTEUR SANS JAVASCRIPT ?",
    "lit": [],
    "ecrit": [],
-   "appele_par": [],
+   "appele_par": [
+    "check-travaux.yml"
+   ],
    "utilise_par": [],
-   "etat": "ponctuel",
+   "etat": "actif",
    "sait_echouer": false
   },
   {
