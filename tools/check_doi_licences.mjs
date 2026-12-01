@@ -47,7 +47,10 @@ const LISTES_ZENODO = new Set([...GROUPES.find((g) => g.nom === 'travaux').pages
   // research/index.html (tools/build_research.py, depuis research/status.json) est aussi une liste de dépôts :
   // son JSON-LD porte la licence propre à chaque dépôt (« CC BY 4.0 (texts), AGPL-3.0 (code) »), comme
   // travaux.html ; le site, lui, reste en CC BY-NC 4.0 (pied de page).
-  'research/index.html']);
+  'research/index.html',
+  // index.html (accueil) porte, sous « À propos », la liste des DOI « toutes versions » des dépôts, avec la licence
+  // de chacun ; décision d'Anibal (2026-12-01) : l'accueil est admis comme liste de dépôts, comme travaux.html.
+  'index.html']);
 // Pages de dépôt dont la fiche Zenodo est en CC BY 4.0, depuis le registre.
 const REGISTRE = JSON.parse(fs.readFileSync(path.join(RACINE, 'data/travaux.json'), 'utf8'));
 const PAGES_DEPOT_BY = new Set(REGISTRE.depots.filter((r) => r.page && (r.licenceZenodo === 'cc-by-4.0' || r.licenceTextes === 'cc-by-4.0')).map((r) => `travaux/${r.page}/index.html`));
