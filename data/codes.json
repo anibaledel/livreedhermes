@@ -1,6 +1,6 @@
 {
  "format_version": "1.0",
- "generated_at_utc": "2026-12-01T12:27:55Z",
+ "generated_at_utc": "2026-12-01T14:49:27Z",
  "generator_tool": "tools/index_codes.mjs",
  "_doc": "L'index des scripts du dépôt (tools/, scripts/, docs/sources/). Chaque champ est relu dans le dépôt par tools/index_codes.mjs, sauf les durées (toujours avec leur machine), l'arborescence requise et les dépôts hors instantané, déclarés dans ce script. zenodo : les fichiers du même nom dans l'instantané data/zenodo/depots.json, meme_octet nommément. Les résultats que ces scripts reproduisent, avec la ligne qu'ils impriment : data/resultats-etablis.json. Lis plutôt que de recalculer ; si tu recalcules, compare ta sortie à la ligne du journal déposé, toutes lignes sauf la dernière (la durée).",
  "site": "https://anibal-amiot.com/",
@@ -9,7 +9,7 @@
   "recupere_le_utc": "2026-11-30T15:55:35+00:00"
  },
  "comptes": {
-  "scripts": 370,
+  "scripts": 373,
   "sans_licence_declaree": 76,
   "deposes_meme_octet": 16,
   "deposes_octet_different": 5,
@@ -4396,6 +4396,21 @@
    "zenodo": []
   },
   {
+   "chemin": "tools/generer_alt.py",
+   "adresse": "https://anibal-amiot.com/tools/generer_alt.py",
+   "octets": 5213,
+   "sha256": "fafa89a75e8d502d8af232f7b8f6e676f40783cefc9f2a5baca8eb6fbfb98c5f",
+   "md5": "d37f4875cf82139627ca28ca591cb845",
+   "licence_declaree": true,
+   "licence": "SPDX-License-Identifier: AGPL-3.0-only",
+   "role": "l'état des textes alternatifs du site (prompt 332), en LECTURE SEULE : rien n'est écrit dans les pages.",
+   "lit": [],
+   "ecrit": [],
+   "durees": [],
+   "arborescence_requise": null,
+   "zenodo": []
+  },
+  {
    "chemin": "tools/graine_sat.py",
    "adresse": "https://anibal-amiot.com/tools/graine_sat.py",
    "octets": 4413,
@@ -5617,6 +5632,21 @@
    "zenodo": []
   },
   {
+   "chemin": "tools/test_pages_questions.py",
+   "adresse": "https://anibal-amiot.com/tools/test_pages_questions.py",
+   "octets": 6046,
+   "sha256": "bf3b7cef80bf1958d4d34e23d0dd5279458cfc1d83ce00696567551eb0b3c74a",
+   "md5": "3c25d4c311e8507451448495e0f55648",
+   "licence_declaree": true,
+   "licence": "SPDX-License-Identifier: AGPL-3.0-only",
+   "role": "les pages ciblées répondent-elles à une question dès leur titre (prompt 332), VUES COMME UN LECTEUR SANS JAVASCRIPT ?",
+   "lit": [],
+   "ecrit": [],
+   "durees": [],
+   "arborescence_requise": null,
+   "zenodo": []
+  },
+  {
    "chemin": "tools/tous_croisements.py",
    "adresse": "https://anibal-amiot.com/tools/tous_croisements.py",
    "octets": 10557,
@@ -6164,6 +6194,21 @@
    "licence_declaree": true,
    "licence": "AGPL v3 / licence commerciale sur demande : anibaledel@gmail.com",
    "role": "les vignettes WebP des pages de la galerie d'animations, réduites depuis l'affiche de chaque vidéo de référence (l'image extraite du MP4, data/fonds/collections-pinterest.json, champ video.affiche).",
+   "lit": [],
+   "ecrit": [],
+   "durees": [],
+   "arborescence_requise": null,
+   "zenodo": []
+  },
+  {
+   "chemin": "tools/vocabulaire_pages.py",
+   "adresse": "https://anibal-amiot.com/tools/vocabulaire_pages.py",
+   "octets": 6901,
+   "sha256": "ef134da131df29ca4efe9751866cadb0a97499fdfe5664ca3d1a7878a037d2f2",
+   "md5": "b06d37540ad4bd92aa581392fced934f",
+   "licence_declaree": true,
+   "licence": "SPDX-License-Identifier: AGPL-3.0-only",
+   "role": "le vocabulaire thématique de chaque page ciblée (prompt 332) : proposition à valider, puis test.",
    "lit": [],
    "ecrit": [],
    "durees": [],
