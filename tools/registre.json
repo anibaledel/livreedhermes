@@ -2409,6 +2409,16 @@
    "sait_echouer": false
   },
   {
+   "fichier": "tools/generer_alt.py",
+   "role": "l'état des textes alternatifs du site (prompt 332), en LECTURE SEULE : rien n'est écrit dans les pages.",
+   "lit": [],
+   "ecrit": [],
+   "appele_par": [],
+   "utilise_par": [],
+   "etat": "ponctuel",
+   "sait_echouer": false
+  },
+  {
    "fichier": "tools/graine_sat.py",
    "role": "existe-t-il un étiquetage magique à quatre classes d'ordre n lorsque n n'est pas multiple de 6 ?",
    "lit": [],
@@ -3550,6 +3560,16 @@
    "sait_echouer": true
   },
   {
+   "fichier": "tools/test_pages_questions.py",
+   "role": "les pages ciblées répondent-elles à une question dès leur titre (prompt 332), VUES COMME UN LECTEUR SANS JAVASCRIPT ?",
+   "lit": [],
+   "ecrit": [],
+   "appele_par": [],
+   "utilise_par": [],
+   "etat": "ponctuel",
+   "sait_echouer": false
+  },
+  {
    "fichier": "tools/tous_croisements.py",
    "role": "L'ensemble complet des grilles qui pavent.",
    "lit": [],
@@ -3984,6 +4004,18 @@
    "utilise_par": [],
    "etat": "actif",
    "sait_echouer": true
+  },
+  {
+   "fichier": "tools/vocabulaire_pages.py",
+   "role": "le vocabulaire thématique de chaque page ciblée (prompt 332) : proposition à valider, puis test.",
+   "lit": [
+    "data/vocabulaire-par-page.json"
+   ],
+   "ecrit": [],
+   "appele_par": [],
+   "utilise_par": [],
+   "etat": "ponctuel",
+   "sait_echouer": false
   },
   {
    "fichier": "tools/voir_sa_musique_simulation.mjs",

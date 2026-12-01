@@ -1,0 +1,373 @@
+{
+ "_doc": "Proposition du prompt 332 à VALIDER. « termes » : les termes du vocabulaire que la page emploie déjà dans son texte visible (compté par tools/vocabulaire_pages.py, formes courantes en français). « a_decider » : les termes absents ; c'est à Anibal de dire lesquels concernent vraiment la page ; un terme validé doit ensuite être écrit naturellement dans le texte (description, titre, h1, introduction, alt, JSON-LD), jamais en bloc de mots-clés. Les autres langues suivront avec leur traduction.",
+ "vocabulaire": [
+  "mathématiques",
+  "design",
+  "codage",
+  "art génératif",
+  "motifs",
+  "pattern équilibré / unifié",
+  "symétrie",
+  "tissage",
+  "tuilage / pavage",
+  "tuiles",
+  "applications",
+  "Yi King",
+  "Chladni",
+  "cymatique",
+  "carrés magiques",
+  "grille 12×12",
+  "hexagrammes",
+  "couleur / tintes",
+  "son et fréquences"
+ ],
+ "pages": {
+  "carres-magiques-ordre-pair.html": {
+   "termes": [
+    "codage",
+    "motifs",
+    "carrés magiques",
+    "son et fréquences"
+   ],
+   "a_decider": [
+    "mathématiques",
+    "design",
+    "art génératif",
+    "pattern équilibré / unifié",
+    "symétrie",
+    "tissage",
+    "tuilage / pavage",
+    "tuiles",
+    "applications",
+    "Yi King",
+    "Chladni",
+    "cymatique",
+    "grille 12×12",
+    "hexagrammes",
+    "couleur / tintes"
+   ],
+   "occurrences": {
+    "codage": 2,
+    "motifs": 3,
+    "carrés magiques": 6,
+    "son et fréquences": 1
+   }
+  },
+  "la-livree-d-hermes.html": {
+   "termes": [
+    "motifs",
+    "applications",
+    "Yi King",
+    "carrés magiques",
+    "hexagrammes"
+   ],
+   "a_decider": [
+    "mathématiques",
+    "design",
+    "codage",
+    "art génératif",
+    "pattern équilibré / unifié",
+    "symétrie",
+    "tissage",
+    "tuilage / pavage",
+    "tuiles",
+    "Chladni",
+    "cymatique",
+    "grille 12×12",
+    "couleur / tintes",
+    "son et fréquences"
+   ],
+   "occurrences": {
+    "motifs": 1,
+    "applications": 1,
+    "Yi King": 1,
+    "carrés magiques": 1,
+    "hexagrammes": 4
+   }
+  },
+  "unified-patterns.html": {
+   "termes": [
+    "mathématiques",
+    "codage",
+    "motifs",
+    "pattern équilibré / unifié",
+    "tissage",
+    "tuilage / pavage",
+    "applications",
+    "Yi King",
+    "carrés magiques",
+    "hexagrammes",
+    "couleur / tintes",
+    "son et fréquences"
+   ],
+   "a_decider": [
+    "design",
+    "art génératif",
+    "symétrie",
+    "tuiles",
+    "Chladni",
+    "cymatique",
+    "grille 12×12"
+   ],
+   "occurrences": {
+    "mathématiques": 1,
+    "codage": 1,
+    "motifs": 6,
+    "pattern équilibré / unifié": 10,
+    "tissage": 1,
+    "tuilage / pavage": 2,
+    "applications": 1,
+    "Yi King": 2,
+    "carrés magiques": 1,
+    "hexagrammes": 2,
+    "couleur / tintes": 5,
+    "son et fréquences": 3
+   }
+  },
+  "galerie-patterns-unifies.html": {
+   "termes": [
+    "mathématiques",
+    "codage",
+    "motifs",
+    "pattern équilibré / unifié",
+    "symétrie",
+    "tissage",
+    "tuilage / pavage",
+    "applications",
+    "Yi King",
+    "carrés magiques",
+    "grille 12×12",
+    "hexagrammes",
+    "couleur / tintes",
+    "son et fréquences"
+   ],
+   "a_decider": [
+    "design",
+    "art génératif",
+    "tuiles",
+    "Chladni",
+    "cymatique"
+   ],
+   "occurrences": {
+    "mathématiques": 1,
+    "codage": 2,
+    "motifs": 8,
+    "pattern équilibré / unifié": 8,
+    "symétrie": 2,
+    "tissage": 2,
+    "tuilage / pavage": 11,
+    "applications": 1,
+    "Yi King": 1,
+    "carrés magiques": 1,
+    "grille 12×12": 2,
+    "hexagrammes": 7,
+    "couleur / tintes": 14,
+    "son et fréquences": 5
+   }
+  },
+  "360-calques.html": {
+   "termes": [
+    "mathématiques",
+    "motifs",
+    "pattern équilibré / unifié",
+    "tissage",
+    "tuilage / pavage",
+    "applications",
+    "Yi King",
+    "carrés magiques",
+    "hexagrammes",
+    "couleur / tintes",
+    "son et fréquences"
+   ],
+   "a_decider": [
+    "design",
+    "codage",
+    "art génératif",
+    "symétrie",
+    "tuiles",
+    "Chladni",
+    "cymatique",
+    "grille 12×12"
+   ],
+   "occurrences": {
+    "mathématiques": 1,
+    "motifs": 3,
+    "pattern équilibré / unifié": 1,
+    "tissage": 1,
+    "tuilage / pavage": 2,
+    "applications": 1,
+    "Yi King": 1,
+    "carrés magiques": 1,
+    "hexagrammes": 5,
+    "couleur / tintes": 3,
+    "son et fréquences": 2
+   }
+  },
+  "creation-motifs-yi-king.html": {
+   "termes": [
+    "motifs",
+    "applications",
+    "Yi King"
+   ],
+   "a_decider": [
+    "mathématiques",
+    "design",
+    "codage",
+    "art génératif",
+    "pattern équilibré / unifié",
+    "symétrie",
+    "tissage",
+    "tuilage / pavage",
+    "tuiles",
+    "Chladni",
+    "cymatique",
+    "carrés magiques",
+    "grille 12×12",
+    "hexagrammes",
+    "couleur / tintes",
+    "son et fréquences"
+   ],
+   "occurrences": {
+    "motifs": 3,
+    "applications": 1,
+    "Yi King": 1
+   }
+  },
+  "telechargements.html": {
+   "termes": [
+    "motifs",
+    "tuilage / pavage",
+    "applications",
+    "grille 12×12",
+    "hexagrammes",
+    "couleur / tintes",
+    "son et fréquences"
+   ],
+   "a_decider": [
+    "mathématiques",
+    "design",
+    "codage",
+    "art génératif",
+    "pattern équilibré / unifié",
+    "symétrie",
+    "tissage",
+    "tuiles",
+    "Yi King",
+    "Chladni",
+    "cymatique",
+    "carrés magiques"
+   ],
+   "occurrences": {
+    "motifs": 4,
+    "tuilage / pavage": 6,
+    "applications": 1,
+    "grille 12×12": 1,
+    "hexagrammes": 1,
+    "couleur / tintes": 11,
+    "son et fréquences": 2
+   }
+  },
+  "lexique.html": {
+   "termes": [
+    "mathématiques",
+    "codage",
+    "motifs",
+    "pattern équilibré / unifié",
+    "symétrie",
+    "tissage",
+    "tuilage / pavage",
+    "Yi King",
+    "carrés magiques",
+    "grille 12×12",
+    "hexagrammes",
+    "couleur / tintes",
+    "son et fréquences"
+   ],
+   "a_decider": [
+    "design",
+    "art génératif",
+    "tuiles",
+    "applications",
+    "Chladni",
+    "cymatique"
+   ],
+   "occurrences": {
+    "mathématiques": 9,
+    "codage": 9,
+    "motifs": 20,
+    "pattern équilibré / unifié": 5,
+    "symétrie": 9,
+    "tissage": 7,
+    "tuilage / pavage": 3,
+    "Yi King": 4,
+    "carrés magiques": 17,
+    "grille 12×12": 7,
+    "hexagrammes": 7,
+    "couleur / tintes": 5,
+    "son et fréquences": 2
+   }
+  },
+  "fonds-ecran.html": {
+   "termes": [
+    "mathématiques",
+    "codage",
+    "motifs",
+    "pattern équilibré / unifié",
+    "tissage",
+    "tuilage / pavage",
+    "applications",
+    "Yi King",
+    "carrés magiques",
+    "couleur / tintes",
+    "son et fréquences"
+   ],
+   "a_decider": [
+    "design",
+    "art génératif",
+    "symétrie",
+    "tuiles",
+    "Chladni",
+    "cymatique",
+    "grille 12×12",
+    "hexagrammes"
+   ],
+   "occurrences": {
+    "mathématiques": 1,
+    "codage": 1,
+    "motifs": 5,
+    "pattern équilibré / unifié": 2,
+    "tissage": 1,
+    "tuilage / pavage": 1,
+    "applications": 2,
+    "Yi King": 1,
+    "carrés magiques": 1,
+    "couleur / tintes": 10,
+    "son et fréquences": 4
+   }
+  }
+ },
+ "termes_communs_a_toutes_les_images": {
+  "decision": "Anibal, 2026-12-01 : chaque image est issue d'un carré magique et relève du codage binaire en six niveaux ; ces termes sont donc vrais pour toute image du site. Précision de l'auteur : « arts divinatoires » n'est posé que sur les images liées au Yi King.",
+  "termes": [
+   "carré magique",
+   "codage binaire en six niveaux",
+   "Yi King",
+   "design",
+   "art génératif",
+   "art géométrique",
+   "pattern équilibré unifié",
+   "demi-période",
+   "tissage",
+   "tuilage"
+  ],
+  "champs_a_ajouter_au_niveau_du_site": [
+   "mathématiques",
+   "hermétisme",
+   "maïeutique"
+  ],
+  "usage": "alt = description de l'image + 3 à 5 de ces termes (≤ 150 caractères) ; légende : jusqu'à 8 mots-clés ; ImageObject.keywords : la liste entière. Les termes de champs (mathématiques, hermétisme, maïeutique) vont au site, pas à chaque image.",
+  "termes_conditionnels": {
+   "arts divinatoires": "seulement sur les images liées au Yi King (hexagrammes, trigrammes, six traits lus comme tels) ; jamais sur les autres images"
+  }
+ }
+}
