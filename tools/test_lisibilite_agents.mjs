@@ -44,7 +44,7 @@ const PAGES = ['/', '/chiffres-et-sources.html', '/travaux.html', '/pour-les-age
 const DECOUVERTE = ['/llms.txt', '/sitemap.xml', '/robots.txt'];
 const CLES = ['/llms.txt', '/sitemap.xml', '/robots.txt', '/chiffres-et-sources.html', '/travaux.html'];
 const CHIFFRES = [['6 400 grilles', /6[ ,.]?400/], ['576 grilles', /\b576\b/], ['3 200 formes', /3[ ,.]?200/], ['288 formes', /\b288\b/], ['3 488 formes', /3[ ,.]?488/], ['19 supports', /\b19\b/], ['63 supports', /\b63\b/],
-  ['23 296 grilles', /23[ ,.]?296/], ['2 368 grilles', /2[ ,.]?368/], ['5 702 lectures', /5[ ,.]?702/], ['516 lectures', /\b516\b/]];
+  ['23 296 grilles', /23[ ,.]?296/], ['2 368 grilles', /2[ ,.]?368/], ['5 702 lectures', /5[ ,.]?702/], ['516 lectures', /\b516\b/], ['spectres K = 32', /K\s*=\s*32\b/], ['spectres K = 128', /K\s*=\s*128\b/]];
 
 const echecs = [], ko = (m) => echecs.push(m);
 async function get(p) { try { const r = await fetch(base + p, { redirect: 'follow' }); return { status: r.status, texte: r.status === 200 ? await r.text() : '' }; } catch (e) { return { status: 0, texte: '', erreur: String(e.message || e) }; } }
