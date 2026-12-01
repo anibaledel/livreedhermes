@@ -1,0 +1,239 @@
+{
+ "_doc": "Synonymes et équivalents vrais (333 §7, validés par l'auteur le 2026-12-01), par concept et par langue. scripts/synonymes.js en tire, pour chaque image, UNE variante par concept, choisie de façon déterministe par hachage (SHA-1) de la clé de l'image (nom de fichier, numéro) : deux images voisines n'ont pas le même alt, le résultat est stable d'une construction à l'autre, et l'ensemble des variantes est couvert sur le site. Une seule variante dans une langue = pas de variation dans cette langue (les variantes th, es, de, it, ja sont à ajouter par un lecteur de la langue). « Yi King (art divinatoire) » n'est réservé qu'aux images liées au Yi King.",
+ "concepts": {
+  "motif": {
+   "fr": [
+    "motif unifié",
+    "pattern unifié"
+   ],
+   "en": [
+    "unified pattern",
+    "unified motif"
+   ],
+   "es": [
+    "patrón unificado"
+   ],
+   "th": [
+    "ลายรวม"
+   ],
+   "de": [
+    "einheitliches Muster"
+   ],
+   "it": [
+    "motivo unificato"
+   ],
+   "ja": [
+    "統一パターン"
+   ]
+  },
+  "tissage": {
+   "fr": [
+    "tissage Jacquard"
+   ],
+   "en": [
+    "Jacquard weaving"
+   ],
+   "es": [
+    "tejido jacquard"
+   ],
+   "th": [
+    "การทอแจ๊กการ์ด"
+   ],
+   "de": [
+    "Jacquard-Weberei"
+   ],
+   "it": [
+    "tessitura Jacquard"
+   ],
+   "ja": [
+    "ジャカード織"
+   ]
+  },
+  "art": {
+   "fr": [
+    "art génératif",
+    "art algorithmique"
+   ],
+   "en": [
+    "generative art",
+    "algorithmic art"
+   ],
+   "es": [
+    "arte generativo"
+   ],
+   "th": [
+    "ศิลปะเชิงสร้างสรรค์ด้วยอัลกอริทึม"
+   ],
+   "de": [
+    "generative Kunst"
+   ],
+   "it": [
+    "arte generativa"
+   ],
+   "ja": [
+    "ジェネラティブアート"
+   ]
+  },
+  "design": {
+   "fr": [
+    "design de motifs"
+   ],
+   "en": [
+    "pattern design"
+   ],
+   "es": [
+    "diseño de patrones"
+   ],
+   "th": [
+    "การออกแบบลาย"
+   ],
+   "de": [
+    "Mustergestaltung"
+   ],
+   "it": [
+    "design di motivi"
+   ],
+   "ja": [
+    "パターンデザイン"
+   ]
+  },
+  "carre": {
+   "fr": [
+    "carré magique"
+   ],
+   "en": [
+    "magic square"
+   ],
+   "es": [
+    "cuadrado mágico"
+   ],
+   "th": [
+    "จัตุรัสกล"
+   ],
+   "de": [
+    "magisches Quadrat"
+   ],
+   "it": [
+    "quadrato magico"
+   ],
+   "ja": [
+    "魔方陣"
+   ]
+  },
+  "yi": {
+   "fr": [
+    "Yi King"
+   ],
+   "en": [
+    "Yi King"
+   ],
+   "es": [
+    "Yi King"
+   ],
+   "th": [
+    "อี้จิง"
+   ],
+   "de": [
+    "Yi King"
+   ],
+   "it": [
+    "Yi King"
+   ],
+   "ja": [
+    "易経"
+   ]
+  },
+  "yi_div": {
+   "fr": [
+    "Yi King (art divinatoire)"
+   ],
+   "en": [
+    "Yi King (divinatory art)"
+   ],
+   "es": [
+    "Yi King (arte adivinatorio)"
+   ],
+   "th": [
+    "อี้จิง (ศาสตร์การทำนาย)"
+   ],
+   "de": [
+    "Yi King (Wahrsagekunst)"
+   ],
+   "it": [
+    "Yi King (arte divinatoria)"
+   ],
+   "ja": [
+    "易経（占術）"
+   ]
+  },
+  "tuilage": {
+   "fr": [
+    "tuilage (pavage)",
+    "pavage (tessellation)"
+   ],
+   "en": [
+    "tiling",
+    "tessellation"
+   ],
+   "es": [
+    "teselado"
+   ],
+   "th": [
+    "การปูลาย"
+   ],
+   "de": [
+    "Parkettierung"
+   ],
+   "it": [
+    "pavimentazione"
+   ],
+   "ja": [
+    "敷き詰め"
+   ]
+  },
+  "codage": {
+   "fr": [
+    "codage binaire en six niveaux"
+   ],
+   "en": [
+    "six-level binary coding"
+   ],
+   "es": [
+    "codificación binaria de seis niveles"
+   ],
+   "th": [
+    "รหัสฐานสองหกระดับ"
+   ],
+   "de": [
+    "binäre Kodierung in sechs Stufen"
+   ],
+   "it": [
+    "codifica binaria a sei livelli"
+   ],
+   "ja": [
+    "六段階の二進符号化"
+   ]
+  }
+ },
+ "gabarits": {
+  "alt": {
+   "fr": "{motif} 12×12, {tissage}, {art}, {carre}, {yi}",
+   "en": "{motif} 12×12, {tissage}, {art}, {carre}, {yi}",
+   "es": "{motif} 12×12, {tissage}, {art}, {carre}, {yi}",
+   "th": "{motif} 12×12, {tissage}, {art}, {carre}, {yi}",
+   "de": "{motif} 12×12, {tissage}, {art}, {carre}, {yi}",
+   "it": "{motif} 12×12, {tissage}, {art}, {carre}, {yi}",
+   "ja": "{motif} 12×12, {tissage}, {art}, {carre}, {yi}"
+  },
+  "cles": [
+   "{motif}",
+   "{tissage}",
+   "{art}",
+   "{design}",
+   "{carre}",
+   "{yi_div}",
+   "{tuilage}",
+   "{codage}"
+  ]
+ }
+}

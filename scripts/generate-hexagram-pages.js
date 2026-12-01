@@ -121,6 +121,7 @@ function formatDateFr(iso){
 }
 // la page « Trame » et les numéros du chapitre 7.1 : ceux de l'édition française servie (scripts/livres.js)
 const PP_FR = require('./livres.js').pagesTrame('fr');
+const SYN = require('./synonymes.js');
 const BOOK_SOURCE_HTML = `<i>La Livrée d'Hermès</i>, Anibal Amiot — <a href="https://anibal-amiot.com/book-viewer/index.html?read=fr&page=${PP_FR.code}">chapitre 7.1 « Trame » (p. ${PP_FR.du} à ${PP_FR.au})</a>`;
 
 // Lien de pied de page vers la page Soutien — occupe l'emplacement laissé
@@ -261,8 +262,8 @@ for(let chrono = 0; chrono < 64; chrono++){
   "@context": "https://schema.org",
   "@type": "ImageObject",
   "name": ${JSON.stringify("Carré magique / pavage associé à l'hexagramme " + chrono + " (n° King Wen " + kwNum + ", " + nameFr + ")")},
-  "description": ${JSON.stringify("Carré magique / pavage associé à l'hexagramme " + chrono + " (n° King Wen " + kwNum + ", " + nameFr + ") — motif unifié 12×12, tissage Jacquard, art génératif, carré magique, Yi King")},
-  "keywords": ["motif unifié", "tissage Jacquard", "art génératif", "design de motifs", "carré magique", "Yi King (art divinatoire)", "tuilage (pavage)", "codage binaire en six niveaux"],
+  "description": ${JSON.stringify("Carré magique / pavage associé à l'hexagramme " + chrono + " (n° King Wen " + kwNum + ", " + nameFr + ") — ${SYN.termesAlt('fr', 'hex' + chrono)}")},
+  "keywords": ${JSON.stringify(SYN.termesCles('fr', 'hex' + chrono))},
   "contentUrl": "https://anibal-amiot.com/assets/hexagrammes/${chrono}.png",
   "creator": { "@type": "Person", "name": "Anibal Edelberto Amiot", "url": "https://anibal-amiot.com/a-propos.html" },
   "license": "https://creativecommons.org/licenses/by-nc/4.0/",
@@ -418,8 +419,8 @@ ${EN_TETE}
 ${hexColumn}
         </div>
         <figure class="hex-square">
-          <img src="../assets/hexagrammes/${chrono}.png" alt="Carré magique / pavage associé à l'hexagramme ${chrono} (n° King Wen ${kwNum}, ${escapeHtml(nameFr)}) — motif unifié 12×12, tissage Jacquard, art génératif, carré magique, Yi King" width="480" height="480">
-          <figcaption>Pavage du carré magique associé à cet hexagramme, La Livrée d'Hermès.<br><span class="fig-keys">motif unifié, tissage Jacquard, art génératif, design de motifs, carré magique, Yi King (art divinatoire), tuilage (pavage), codage binaire en six niveaux</span></figcaption>
+          <img src="../assets/hexagrammes/${chrono}.png" alt="Carré magique / pavage associé à l'hexagramme ${chrono} (n° King Wen ${kwNum}, ${escapeHtml(nameFr)}) — ${SYN.termesAlt('fr', 'hex' + chrono)}" width="480" height="480">
+          <figcaption>Pavage du carré magique associé à cet hexagramme, La Livrée d'Hermès.<br><span class="fig-keys">${SYN.termesCles('fr', 'hex' + chrono).join(', ')}</span></figcaption>
         </figure>
       </div>
 

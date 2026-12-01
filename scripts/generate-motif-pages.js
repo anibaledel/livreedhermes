@@ -33,6 +33,7 @@ const path = require('path');
 const { rendre, rendreNavTiles } = require('./build-header.js');
 const ADRESSES_HEXAGRAMMES = require('./hexagrammes-adresses.js');
 const { adresseDans } = require('./langues.js');
+const SYN = require('./synonymes.js');
 
 const REPO_ROOT = path.join(__dirname, '..');
 const OUT_DIR_EN = path.join(REPO_ROOT, 'motifs');
@@ -217,9 +218,6 @@ const STR = {
     articleSub: (hexHref, hexName) => `One of 256 distinct Unified Patterns — a 12×12 Jacquard construction where every cell's colour is read off a single hexagram of the <em>Yi King</em>, hexagram <a href="${hexHref}">${escapeHtml(hexName)}</a>. <span class="convention-hex">Binary numbering 0–63; in brackets, the traditional King Wen number.</span>`,
     classification: (familyLabel, lexiqueHref) => `Family <strong>${escapeHtml(familyLabel)}</strong>, one of the 8 admissible families (out of 15) in the system's classification — see the <a href="${lexiqueHref}">lexicon</a> for how families are built and admitted.`,
     cell: 'Cell', tiling: 'Tiling',
-    // prompt 332 : termes vrais pour toute image de motif (carré magique, codage binaire en six niveaux, Yi King, Jacquard) — vocabulaire validé par l'auteur, 2026-12-01
-    altTerms: 'unified 12×12 pattern, Jacquard weaving, generative art, magic square, Yi King',
-    keyTerms: ['unified pattern', 'Jacquard weaving', 'generative art', 'pattern design', 'magic square', 'Yi King (divinatory art)', 'tiling', 'six-level binary coding'],
     termsPara: (n) => `This unified 12×12 pattern is generative, geometric design: drawn by code from a magic square and from the six-level binary coding of Yi King hexagram ${n} (a divinatory art), it repeats as a tiling (tessellation) for Jacquard weaving, with three colours and the symmetries listed below.`,
     keysLabel: 'Keywords',
     triHeading: 'Tricolour — three independent colours',
@@ -282,9 +280,6 @@ const STR = {
     articleSub: (hexHref, hexName) => `Un des 256 patterns unifiés distincts — une construction Jacquard 12×12 où la couleur de chaque cellule se lit sur un seul hexagramme du <em>Yi King</em>, l'hexagramme <a href="${hexHref}">${escapeHtml(hexName)}</a>. <span class="convention-hex">Numérotation binaire 0–63 ; entre parenthèses, n° traditionnel King Wen.</span>`,
     classification: (familyLabel, lexiqueHref) => `Famille <strong>${escapeHtml(familyLabel)}</strong>, une des 8 familles admissibles (sur 15) dans la classification du système — voir le <a href="${lexiqueHref}">lexique</a> pour la construction et l'admission des familles.`,
     cell: 'Cellule', tiling: 'Pavage',
-    // prompt 332 : termes vrais pour toute image de motif (carré magique, codage binaire en six niveaux, Yi King, Jacquard) — vocabulaire validé par l'auteur, 2026-12-01
-    altTerms: 'motif unifié 12×12, tissage Jacquard, art génératif, carré magique, Yi King',
-    keyTerms: ['motif unifié', 'tissage Jacquard', 'art génératif', 'design de motifs', 'carré magique', 'Yi King (art divinatoire)', 'tuilage (pavage)', 'codage binaire en six niveaux'],
     termsPara: (n) => `Ce motif unifié 12×12 relève du design géométrique et de l'art génératif : dessiné par code à partir d'un carré magique et du codage binaire en six niveaux de l'hexagramme ${n} du Yi King (un art divinatoire), il se répète en tuilage (pavage) pour le tissage Jacquard, avec trois couleurs et les symétries indiquées plus bas.`,
     keysLabel: 'Mots-clés',
     triHeading: 'Tricolore — trois couleurs indépendantes',
@@ -346,6 +341,8 @@ function renderPage(fam, n, lang) {
   const gridYinPair = hexagramGrid(n, DATA.families[fam].yin, DATA.families[fam].yin_mut);
   const gridComplement = hexagramGrid(63 - n, DATA.families[fam].yang, DATA.families[fam].yang_mut);
   const slug = motifSlug(fam, n);
+  // prompt 332 : une variante de chaque synonyme, choisie par hachage du slug (scripts/synonymes.js)
+  const altTerms = SYN.termesAlt(lang, slug), keyTerms = SYN.termesCles(lang, slug);
   // Voisins : précédent/suivant DANS LA MÊME FAMILLE (n-1/n+1 mod 32, la
   // famille a 32 hexagrammes canoniques, 0..31) — même dossier que la page
   // courante, donc un nom de fichier nu suffit, pas de prefixe. Modèle : la
@@ -453,8 +450,8 @@ ${ICONES[lang]}
   "inLanguage": "${s.htmlLang}",
   "author": { "@type": "Person", "name": "Anibal Edelberto Amiot", "url": "${BASE_URL}/a-propos.html" },
   "isPartOf": { "@type": "CreativeWorkSeries", "name": "Unified Patterns", "url": "${BASE_URL}/galerie-patterns-unifies.html" },
-  "keywords": ${JSON.stringify(s.keyTerms)},
-  "about": [{ "@type": "Thing", "name": ${JSON.stringify(s.keyTerms[4])} }, { "@type": "Thing", "name": "Yi King" }, { "@type": "Thing", "name": ${JSON.stringify(s.keyTerms[1])} }],
+  "keywords": ${JSON.stringify(keyTerms)},
+  "about": [{ "@type": "Thing", "name": ${JSON.stringify(keyTerms[4])} }, { "@type": "Thing", "name": "Yi King" }, { "@type": "Thing", "name": ${JSON.stringify(keyTerms[1])} }],
   "license": "https://creativecommons.org/licenses/by-nc/4.0/"
 }
 </script>
@@ -463,8 +460,8 @@ ${ICONES[lang]}
   "@context": "https://schema.org",
   "@type": "ImageObject",
   "name": "${escapeHtml(title)}",
-  "description": "${escapeHtml(description)} — ${s.altTerms}",
-  "keywords": ${JSON.stringify(s.keyTerms)},
+  "description": "${escapeHtml(description)} — ${altTerms}",
+  "keywords": ${JSON.stringify(keyTerms)},
   "contentUrl": "${ogImage}",
   "creator": { "@type": "Person", "name": "Anibal Edelberto Amiot", "url": "${BASE_URL}/a-propos.html" },
   "license": "https://creativecommons.org/licenses/by-nc/4.0/",
@@ -599,12 +596,12 @@ ${EN_TETE[lang]}
   <div class="renders">
     <div class="render-box">
       <div class="render-label">${s.cell}</div>
-      <canvas id="cellTriCanvas" width="320" height="320" role="img" aria-label="${s.cell} — ${s.triHeading} : ${s.altTerms}"></canvas>
+      <canvas id="cellTriCanvas" width="320" height="320" role="img" aria-label="${s.cell} — ${s.triHeading.split(' — ')[0]} — ${escapeHtml(familyLabel)}, h${n} : ${altTerms}"></canvas>
       <button type="button" id="btnDlCellTri" class="cta-like">${s.dl}</button>
     </div>
     <div class="render-box">
       <div class="render-label">${s.tiling}</div>
-      <canvas id="pavedTriCanvas" width="320" height="480" role="img" aria-label="${s.tiling} — ${s.triHeading} : ${s.altTerms}"></canvas>
+      <canvas id="pavedTriCanvas" width="320" height="480" role="img" aria-label="${s.tiling} — ${s.triHeading.split(' — ')[0]} — ${escapeHtml(familyLabel)}, h${n} : ${altTerms}"></canvas>
       <button type="button" id="btnDlPavedTri" class="cta-like">${s.dl}</button>
     </div>
   </div>
@@ -622,18 +619,18 @@ ${EN_TETE[lang]}
   <div class="renders">
     <div class="render-box">
       <div class="render-label">${s.cell}</div>
-      <canvas id="cellMonoCanvas" width="320" height="320" role="img" aria-label="${s.cell} — ${s.monoHeading} : ${s.altTerms}"></canvas>
+      <canvas id="cellMonoCanvas" width="320" height="320" role="img" aria-label="${s.cell} — ${s.monoHeading.split(' — ')[0]} — ${escapeHtml(familyLabel)}, h${n} : ${altTerms}"></canvas>
       <button type="button" id="btnDlCellMono" class="cta-like">${s.dl}</button>
     </div>
     <div class="render-box">
       <div class="render-label">${s.tiling}</div>
-      <canvas id="pavedMonoCanvas" width="320" height="480" role="img" aria-label="${s.tiling} — ${s.monoHeading} : ${s.altTerms}"></canvas>
+      <canvas id="pavedMonoCanvas" width="320" height="480" role="img" aria-label="${s.tiling} — ${s.monoHeading.split(' — ')[0]} — ${escapeHtml(familyLabel)}, h${n} : ${altTerms}"></canvas>
       <button type="button" id="btnDlPavedMono" class="cta-like">${s.dl}</button>
     </div>
   </div>
 </div>
 
-<p class="render-keys"><strong>${s.keysLabel} :</strong> ${s.keyTerms.join(', ')}.</p>
+<p class="render-keys"><strong>${s.keysLabel} :</strong> ${keyTerms.join(', ')}.</p>
 
 <section class="views-block vue-fond" id="vueFond"></section>
 
@@ -652,7 +649,7 @@ ${hexagrammeHtml}
     <button type="button" id="btnEquivComplement">${s.btnComplement(63 - n)}</button>
   </div>
   <div class="equiv-canvas-wrap">
-    <canvas id="equivCanvas" width="280" height="280" role="img" aria-label="${s.equivHeading} : ${s.altTerms}"></canvas>
+    <canvas id="equivCanvas" width="280" height="280" role="img" aria-label="${s.equivHeading} — ${escapeHtml(familyLabel)}, h${n} : ${altTerms}"></canvas>
   </div>
 </section>
 
