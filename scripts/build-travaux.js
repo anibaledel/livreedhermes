@@ -128,6 +128,35 @@ for (const lang of ['fr', 'en', 'zh', 'ru', 'pt', 'hi', 'de', 'it', 'ja']) {
 // 3.0 ») ; l'affichage, qui le précède déjà du mot « version », ne le répète pas.
 const libelleVersion = (v) => v.replace(/^version\s+/i, '');
 
+
+// Bloc « Vérifier » (prompt 330) : statique, sans JavaScript. Pour chaque dépôt qui
+// porte `verifier` (identifiants de data/resultats-etablis.json), le script, la
+// commande exacte et la ligne imprimée, recopiés du résultat établi — rien n'est
+// inventé : un dépôt sans résultat établi n'a pas de bloc, seulement son DOI.
+const RESULTATS = Object.fromEntries(JSON.parse(fs.readFileSync(path.join(__dirname, '..', 'data', 'resultats-etablis.json'), 'utf8')).resultats.map((r) => [r.id, r]));
+const VERIFIER = { fr: 'Vérifier', en: 'Verify', zh: '验证', ru: 'Проверить', pt: 'Verificar', hi: 'सत्यापित करें', de: 'Prüfen', it: 'Verificare', ja: '検証' };
+const { adresseDans } = require('./langues.js');
+function lienChiffres(lang) {
+  const eq = adresseDans('chiffres-et-sources.html', lang);
+  const u = `https://anibal-amiot.com/${String(eq).replace(/^\//, '')}`;
+  return eq === 'chiffres-et-sources.html' && lang !== 'fr'
+    ? `<a href="${u}" hreflang="fr">chiffres-et-sources.html</a> (fr)` : `<a href="${u}">${escapeHtml(String(eq).replace(/^\//, ''))}</a>`;
+}
+function verifierHtml(d, lang) {
+  if (!d.verifier || !d.verifier.length) return '';
+  const lignes = d.verifier.map((id) => {
+    const r = RESULTATS[id];
+    if (!r) throw new Error(`data/travaux.json : verifier « ${id} » absent de data/resultats-etablis.json (${d.titre})`);
+    const s = r.script.chemin;
+    const cmd = `${/\.mjs$/.test(s) ? 'node' : 'python3'} ${s}`;
+    const pr = (r.preuves || []).flatMap((q) => q.lignes || [])[0];
+    if (!pr) throw new Error(`resultats-etablis.json : « ${id} » sans ligne imprimée`);
+    return `            <li><a href="https://github.com/anibaledel/livreedhermes/blob/main/${s}">${escapeHtml(s)}</a> — <code>${escapeHtml(cmd)}</code><br><code class="sortie">${escapeHtml(pr.trim())}</code></li>`;
+  });
+  const doi = d.doi ? `<a href="${doiUrl(d.doi)}">doi:${d.doi}</a> · ` : '';
+  return `          <div class="travaux-verifier"><strong>${VERIFIER[lang]}</strong> · ${doi}${lienChiffres(lang)}\n          <ul>\n${lignes.join('\n')}\n          </ul></div>`;
+}
+
 function itemHtml(d, lang) {
   const t = T[lang];
   const lignes = [`        <li>`, `          <cite>${escapeHtml(d.titre)}</cite>`];
@@ -146,7 +175,10 @@ function itemHtml(d, lang) {
   if (d.licence) meta.push(escapeHtml(d.licence));
   if (d.anterieur) meta.push(`${t.anterieur} <a href="${doiUrl(d.anterieur.doi)}">${escapeHtml(d.anterieur[lang])}</a>`);
   if (d.renvoi) meta.push(`${t.anterieur} <a href="${doiUrl(d.renvoi.doi)}">${escapeHtml(d.renvoi[lang])}</a>`);
-  lignes.push(`          <span class="travaux-meta">${meta.join(' · ')}</span>`, `        </li>`);
+  lignes.push(`          <span class="travaux-meta">${meta.join(' · ')}</span>`);
+  const v = verifierHtml(d, lang);
+  if (v) lignes.push(v);
+  lignes.push(`        </li>`);
   return lignes.join('\n');
 }
 

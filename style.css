@@ -408,3 +408,8 @@ picture{ display:contents; }
   .versions-ref td{ border-top:none; padding:2px 0; }
   .versions-ref td::before{ content:attr(data-label) " : "; color:var(--dim); }
 }
+
+/* Travaux : bloc « Vérifier » statique (prompt 330) */
+.travaux-verifier { margin-top: .5rem; font-size: .9em; }
+.travaux-verifier ul { margin: .25rem 0 0 1.1rem; padding: 0; }
+.travaux-verifier code.sortie { white-space: pre-wrap; overflow-wrap: anywhere; }

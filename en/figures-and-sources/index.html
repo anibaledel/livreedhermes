@@ -302,11 +302,26 @@
         <tr><td>144</td><td>two-colour figures that close on the cube at cell grain (π = identity)</td><td><code>assets/bicolore-cube-c1.mjs</code></td></tr>
         <tr><td>142</td><td>patterns of the two-colour gallery: the 144 closed ones, minus plain light and plain dark</td><td><code>tools/bicolore_galerie_data.mjs</code>, <code>data/bicolore_galerie_v1.json</code></td></tr>
         <tr><td>7</td><td>two-colour families (YIN/mutant YIN) that close on the cube on their own, minimal chord = 1 instance — not to be confused with another “7” in the repository about mutant YANG/YANG families and an entirely different property (drawn lines vs. band systems)</td><td><code>tools/bicolore_galerie_comptes.mjs</code></td></tr>
+        <tr><td>6,400</td><td>perfect grids on 15 cubes: 63 supports, 23,296 admissible grids, 5,702 distinct readings</td><td><code>audit297.py</code></td></tr>
+        <tr><td>576</td><td>perfect grids on 5 cubes: 19 supports, 2,368 admissible grids, 516 distinct readings</td><td><code>audit297.py</code></td></tr>
+        <tr><td>3,488</td><td>distinct forms, both placements together (6,976 grids)</td><td><code>audit297.py</code></td></tr>
+        <tr><td>3,200</td><td>three-colour forms with four mirror axes through cell centres (data deposit, version 1.0.0)</td><td><a href="https://zenodo.org/doi/10.5281/zenodo.24708018">Zenodo</a></td></tr>
+        <tr><td>288</td><td>four-mirror-axis forms with a single motif, 48 / 48 / 48 cells per colour: 32 from the corpus and 256 new (deposit v1.3)</td><td><a href="https://zenodo.org/doi/10.5281/zenodo.24689476">Zenodo</a></td></tr>
       </tbody>
     </table>
     <p class="duree">The same table, machine-readable, with the printed line and the status of each result — verified against a log deposited on Zenodo, against a log kept in the repository, by CI, or only stated: <a href="https://anibal-amiot.com/data/resultats-etablis.json">data/resultats-etablis.json</a>.</p>
 
     <p class="faq-block-title" style="max-width:64ch;margin:46px auto 26px;padding-top:34px;border-top:1px solid var(--line);">What each script prints</p>
+
+    <section class="profile-section">
+      <h2>The unified 12 × 12 grids (geo-pad code v1.0.5)</h2>
+      <p class="profile-text">The audit297.py script of the geo-pad package (Zenodo 10.5281/zenodo.24708069, version 1.0.5) recounts the perfect grids on 15 cubes and on 5 cubes, their supports, distinct readings and forms. Its output is copied below, selected lines; the full log is in the repository.</p>
+    </section>
+    <p class="commande">python3 docs/sources/2026-12-01/geo-pad-protocole-v1.0.5/audit297.py</p>
+    <pre class="sortie">11 {'supports': 19, 'admissibles': 2368, 'parfaites': 576} cubes 5 lectures distinctes 516
+0 {'supports': 63, 'admissibles': 23296, 'parfaites': 6400} cubes 15 lectures distinctes 5702
+Grilles et formes distinctes, deux placements reunis 6976 3488</pre>
+    <p class="duree">about 9 seconds (session container, Intel Xeon 2.10 GHz); full log: <a href="https://github.com/anibaledel/livreedhermes/blob/main/docs/journaux/2026-12-01/audit297-geo-pad-v1.0.5.log">docs/journaux/2026-12-01/audit297-geo-pad-v1.0.5.log</a></p>
 
     <section class="profile-section">
       <h2>The two ansate crosses</h2>

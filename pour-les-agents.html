@@ -53,7 +53,7 @@
       "@id": "https://anibal-amiot.com/data/resultats-etablis.json#dataset",
       "name": "Résultats établis de La Livrée d'Hermès",
       "url": "https://anibal-amiot.com/data/resultats-etablis.json",
-      "description": "Les 90 résultats établis du projet : l'énoncé, la valeur, le script qui le reproduit, la ligne qu'il imprime et le statut de la preuve.",
+      "description": "Les 95 résultats établis du projet : l'énoncé, la valeur, le script qui le reproduit, la ligne qu'il imprime et le statut de la preuve.",
       "creator": {
         "@type": "Person",
         "name": "Anibal Edelberto Amiot",
@@ -159,7 +159,7 @@
   <ul class="agents-liste">
 
   </ul>
-  <h2>Résultats établis : 90 (89 avec un script)</h2>
+  <h2>Résultats établis : 95 (92 avec un script)</h2>
   <p>Chaque ligne : le résultat, le script (chemin dans le dépôt et adresse absolue), le statut de la preuve, et la première ligne imprimée. Le détail, avec les journaux, est dans <a href="https://anibal-amiot.com/data/resultats-etablis.json">https://anibal-amiot.com/data/resultats-etablis.json</a>.</p>
   <table class="agents-table"><thead><tr><th>Résultat</th><th>Script</th><th>Statut</th><th>Ligne imprimée</th></tr></thead><tbody>
     <tr><td>C₈ : 1152 régions, code [1152, 13, 288]</td><td><a href="https://anibal-amiot.com/docs/sources/2026-10-01/axes-niveaux-archive-v1.1/scripts/verif_paper1.py">docs/sources/2026-10-01/axes-niveaux-archive-v1.1/scripts/verif_paper1.py</a></td><td>vérifié sur un journal déposé sur Zenodo</td><td><code class="sortie">       rang des familles 13 ; [1152, 13] dmin 288 ; mots de poids min 1</code></td></tr>
@@ -252,6 +252,11 @@
     <tr><td>Les formes à quatre axes à la lecture binaire : orbites des bascules de niveaux, loi affine sur les niveaux, produits (576 grilles entre les cases, 6 400 sur le milieu des cases)</td><td><a href="https://anibal-amiot.com/tools/orbites_produits_quatre_axes.py">tools/orbites_produits_quatre_axes.py</a></td><td>vérifié par la CI (le script échoue si le résultat ne tient plus)</td><td><code class="sortie">OK    orbites entre les cases (contrôle) : 576 grilles en 5 cubes ; sur 720 cartes de six niveaux, 0 ont toutes leurs orbites de 64 grilles, le nombre d'orbites de moins de 64 grilles va de 4 à 16.</code></td></tr>
     <tr><td>Codage à six traits des cubes à quatre axes : 20 cubes, 109 familles de 64 grilles (9 entre les cases, 100 sur le milieu des cases), soit 109 familles de 32 formes</td><td><a href="https://anibal-amiot.com/tools/codage_six_traits_quatre_axes.py">tools/codage_six_traits_quatre_axes.py</a></td><td>vérifié par la CI (le script échoue si le résultat ne tient plus)</td><td><code class="sortie">OK    codage à six traits entre les cases : 4 cubes de profil (8×2, 16×5), 128 grilles, 2 familles de 64 grilles chacun.</code></td></tr>
     <tr><td>Quels cubes à quatre axes portent la grammaire à six niveaux : 1 cube entre les cases (720 cartes sur 720) et 5 cubes sur le milieu des cases (2 160 cartes sur 50 400 chacun) ; 672 formes, dont 640 hors des 288</td><td><a href="https://anibal-amiot.com/tools/grammaire_six_niveaux_quatre_axes.py">tools/grammaire_six_niveaux_quatre_axes.py</a></td><td>vérifié par la CI (le script échoue si le résultat ne tient plus)</td><td><code class="sortie">OK    grammaire à six niveaux entre les cases : 5 cubes, 720 cartes possibles ; nombre de cartes qui satisfont le critère (16 cases mobiles et 8 du socle par niveau), cubes par nombre : {&quot;720&quot;: 1, &quot;0&quot;: 4}.</code></td></tr>
+    <tr><td>6 400 grilles parfaites sur 15 cubes</td><td><a href="https://anibal-amiot.com/docs/sources/2026-12-01/geo-pad-protocole-v1.0.5/audit297.py">docs/sources/2026-12-01/geo-pad-protocole-v1.0.5/audit297.py</a></td><td>vérifié sur un journal d'exécution versé dans le dépôt</td><td><code class="sortie">0 {'supports': 63, 'admissibles': 23296, 'parfaites': 6400} cubes 15 lectures distinctes 5702</code></td></tr>
+    <tr><td>576 grilles parfaites sur 5 cubes</td><td><a href="https://anibal-amiot.com/docs/sources/2026-12-01/geo-pad-protocole-v1.0.5/audit297.py">docs/sources/2026-12-01/geo-pad-protocole-v1.0.5/audit297.py</a></td><td>vérifié sur un journal d'exécution versé dans le dépôt</td><td><code class="sortie">11 {'supports': 19, 'admissibles': 2368, 'parfaites': 576} cubes 5 lectures distinctes 516</code></td></tr>
+    <tr><td>3 488 formes distinctes</td><td><a href="https://anibal-amiot.com/docs/sources/2026-12-01/geo-pad-protocole-v1.0.5/audit297.py">docs/sources/2026-12-01/geo-pad-protocole-v1.0.5/audit297.py</a></td><td>vérifié sur un journal d'exécution versé dans le dépôt</td><td><code class="sortie">Grilles et formes distinctes, deux placements reunis 6976 3488</code></td></tr>
+    <tr><td>3 200 formes</td><td>—</td><td>affirmé, sans script</td><td>—</td></tr>
+    <tr><td>288 formes</td><td>—</td><td>affirmé, sans script</td><td>—</td></tr>
   </tbody></table>
 </main>
 <!-- @main:end -->

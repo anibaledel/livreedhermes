@@ -58,6 +58,7 @@ const JOURNAUX_PAGE = {
   'tools/croix_ansee.py': 'docs/journaux/2026-10-08/croix_ansee.log',
   'tools/enum_criteres.py': 'docs/journaux/2026-10-07/enum_criteres.log',
   'tools/verif_protocole.py': 'docs/journaux/2026-10-08/verif_protocole.log',
+  'docs/sources/2026-12-01/geo-pad-protocole-v1.0.5/audit297.py': 'docs/journaux/2026-12-01/audit297-geo-pad-v1.0.5.log',
   'tools/cube_edges.py': 'docs/sources/2026-10-07/demi-decalage-v2/cube_edges.log',
 };
 const texteHtml = (h) => h.replace(/<[^>]+>/g, '').replace(/&lt;/g, '<').replace(/&gt;/g, '>').replace(/&quot;/g, '"').replace(/&#39;/g, "'").replace(/&amp;/g, '&');
