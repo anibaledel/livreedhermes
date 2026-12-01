@@ -213,7 +213,9 @@ const FORME_PAGES = [];
   for (const k of nums) paire(`${SITE}/forms/form-${k}.html`, `${SITE}/fr/formes/forme-${k}.html`, `forms/form-${k}.html`, `fr/formes/forme-${k}.html`, '0.5');
 }
 
-const ALL_PAGES = [...STATIC_PAGES, ...BOOK_PAGES, ...ARTICLE_PAGES, ...HEXAGRAM_PAGES, ...TRAVAUX_PAGES, ...MOTIF_PAGES, ...FORME_PAGES];
+// Les 258 fiches de formes (FORME_PAGES) sont RETIRÉES du plan de site (décision d'Anibal, 2026-12-01, prompt 331 : gabarit commun à 73–75 % du texte) ; elles restent
+// indexables par lien et gardent leur hreflang. Pour les y remettre : ajouter ...FORME_PAGES ci-dessous.
+const ALL_PAGES = [...STATIC_PAGES, ...BOOK_PAGES, ...ARTICLE_PAGES, ...HEXAGRAM_PAGES, ...TRAVAUX_PAGES, ...MOTIF_PAGES];
 
 // Aucune adresse deux fois : deux <url> pour le même <loc> est une erreur que
 // Google signale. Le cas concret qui l'a motivé : lexique.html figure dans

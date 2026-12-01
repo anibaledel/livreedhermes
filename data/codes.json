@@ -1,6 +1,6 @@
 {
  "format_version": "1.0",
- "generated_at_utc": "2026-12-01T15:53:38Z",
+ "generated_at_utc": "2026-12-01T16:02:51Z",
  "generator_tool": "tools/index_codes.mjs",
  "_doc": "L'index des scripts du dépôt (tools/, scripts/, docs/sources/). Chaque champ est relu dans le dépôt par tools/index_codes.mjs, sauf les durées (toujours avec leur machine), l'arborescence requise et les dépôts hors instantané, déclarés dans ce script. zenodo : les fichiers du même nom dans l'instantané data/zenodo/depots.json, meme_octet nommément. Les résultats que ces scripts reproduisent, avec la ligne qu'ils impriment : data/resultats-etablis.json. Lis plutôt que de recalculer ; si tu recalcules, compare ta sortie à la ligne du journal déposé, toutes lignes sauf la dernière (la durée).",
  "site": "https://anibal-amiot.com/",
@@ -1730,9 +1730,9 @@
   {
    "chemin": "scripts/generate-sitemap.js",
    "adresse": "https://anibal-amiot.com/scripts/generate-sitemap.js",
-   "octets": 14539,
-   "sha256": "c0922d8beaa24f9b718cc3ec59c010cc7cc036016f90eae62192b2ac26ca27ff",
-   "md5": "99408fe66c802273dd4b73667175ea6c",
+   "octets": 14802,
+   "sha256": "cda8d0993100665b419613e23067228c9df86111e269b3ec549b70aaf838630f",
+   "md5": "ce74534b8810958f6f5aebbb720db60b",
    "licence_declaree": false,
    "licence": null,
    "role": "Génère sitemap.xml à partir des pages réellement présentes dans le dépôt, plutôt que de maintenir une liste figée à la main.",
@@ -2585,9 +2585,9 @@
   {
    "chemin": "tools/check_fiches_formes.mjs",
    "adresse": "https://anibal-amiot.com/tools/check_fiches_formes.mjs",
-   "octets": 5174,
-   "sha256": "bbb24a11cb9749a242ef71c99876526c5b7566562175fbd62a45ee36825e33cc",
-   "md5": "d2b92306227b5937c556f8a5fb315ab1",
+   "octets": 5343,
+   "sha256": "2c50289623c1a6db71b2b4be2273a7ea5c8dd0f1705777de40dd16bc65bf53d8",
+   "md5": "f987773edf3cd285db3e5198401827ac",
    "licence_declaree": true,
    "licence": "© Anibal Edelberto Amiot 2026 — La Livrée d'Hermès — AGPL v3 / licence commerciale sur demande : voir LICENSE",
    "role": "les 128 pages de fiche des formes (prompt 250, point 3) disent ce que data/patterns-unifies-fiches.json dit.",

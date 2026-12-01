@@ -1,5 +1,7 @@
 # La Livrée d'Hermès — site d'Anibal Amiot
 
+**Site :** https://anibal-amiot.com/ — **Chiffres, scripts et sorties :** https://anibal-amiot.com/chiffres-et-sources.html — **Lecteurs automatiques :** https://anibal-amiot.com/pour-les-agents.html
+
 Site de **La Livrée d'Hermès**, le travail d'Anibal Edelberto Amiot autour du
 Yi King, des motifs textiles génératifs et de la stéganographie géométrique.
 Site statique servi tel quel — pas d'étape de compilation, pas de framework :

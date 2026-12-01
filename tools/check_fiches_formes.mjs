@@ -1,7 +1,7 @@
 #!/usr/bin/env node
 // © Anibal Edelberto Amiot 2026 — La Livrée d'Hermès — AGPL v3 / licence commerciale sur demande : voir LICENSE
 // check_fiches_formes.mjs — les 128 pages de fiche des formes (prompt 250, point 3) disent ce que data/patterns-unifies-fiches.json dit.
-//   - 128 pages en (forms/) et 128 pages fr (fr/formes/) + un index chacune, toutes au sitemap, hreflang réciproque ;
+//   - 128 pages en (forms/) et 128 pages fr (fr/formes/) + un index chacune, AUCUNE au sitemap (décision d'Anibal, 2026-12-01 : gabarit commun, retrait du plan de site ; elles restent indexables par lien), hreflang réciproque ;
 //   - chaque page porte ses 4 patterns : les quatre codes à 9 bits, le code à 7 bits, le numéro de forme, et chaque hexagramme avec ses DEUX numéros ;
 //   - le bloc « tradition » cite le jugement et l'image du site, le bloc « calculé » les champs du JSON ;
 //   - le bloc « attribution déclarée » n'existe sur aucune page tant que data/attributions-declarees.json est vide, et apparaît (sans rien engendrer) quand l'auteur le remplit.
@@ -46,11 +46,11 @@ for (const lang of ['en', 'fr']) {
     const html = fs.readFileSync(path.join(ROOT, rel), 'utf8');
     verifierPage(html, f, lang, rel);
     ok(!html.includes('id="attribution"') === !Object.keys(gen.ATTR).some((k) => Number(k) === f.forme && gen.ATTR[k]), `${rel} : bloc d'attribution selon le fichier`);
-    ok(sitemap.includes(`<loc>https://anibal-amiot.com/${rel}</loc>`), `${rel} au sitemap`);
+    ok(!sitemap.includes(`<loc>https://anibal-amiot.com/${rel}</loc>`), `${rel} absente du sitemap (retrait décidé le 2026-12-01)`);
     const autre = gen.fichier(lang === 'fr' ? 'en' : 'fr', f.forme);
     ok(html.includes(`hreflang="${lang === 'fr' ? 'en' : 'fr'}" href="https://anibal-amiot.com/${autre}"`), `${rel} : hreflang vers ${autre}`);
   }
-  ok(fs.existsSync(path.join(ROOT, gen.dossier(lang), 'index.html')) && sitemap.includes(`<loc>https://anibal-amiot.com/${gen.dossier(lang)}</loc>`), `index ${lang}`);
+  ok(fs.existsSync(path.join(ROOT, gen.dossier(lang), 'index.html')) && !sitemap.includes(`<loc>https://anibal-amiot.com/${gen.dossier(lang)}</loc>`), `index ${lang} (hors sitemap)`);
 }
 ok(F.formes.length === 128 && F.patterns.length === 512, '128 formes, 512 patterns');
 ok(Object.keys(gen.ATTR).every((k) => Number(k) >= 1 && Number(k) <= 128), 'attributions : numéros de forme de 1 à 128');
