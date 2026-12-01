@@ -11,12 +11,12 @@
 // La page n'envoie RIEN : fichier, micro et audio capturé restent dans le navigateur.
 import * as M from './musique-chladni-moteur.js?v=95dd5bd27c';
 import { CONFIG } from './musique-chladni-config.js?v=a6669de28c';
-import { texte as T } from './musique-chladni-textes.js?v=f2412c1986';
+import { texte as T } from './musique-chladni-textes.js?v=28da570783';
 import { PALETTES, ENCRE, CREME, GRIS } from './couleurs.js?v=cb5c62137d';
 import { chargerCollection, rasteriser, APLAT } from './bicolore-fonds.js?v=c2addde38c';
 import { fondsAffiches } from './fonds-affiches.js';
 import { groupesDe } from './fonds-groupes.js';
-import { monterSemaine } from './musique-chladni-semaine.js?v=74a1a3352e';
+import { monterSemaine } from './musique-chladni-semaine.js?v=630f824c20';
 
 const $ = (id) => document.getElementById(id);
 const el = (tag, attrs = {}, ...enfants) => {

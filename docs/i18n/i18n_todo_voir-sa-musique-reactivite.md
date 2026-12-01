@@ -1,6 +1,6 @@
 # Voir sa musique — réactivité (prompt 328) : textes à relire et à traduire
 
-Les 26 clés ci-dessous ont été ajoutées à `assets/musique-chladni-textes.js` (après `calmeAide`) dans sept langues : fr, en, es, th, zh, ru, pt. Les traductions sont de Claude et **n'ont pas été relues par un locuteur**. Hindi, allemand, italien et japonais n'ont pas ces clés : le texte français s'affiche (comportement de `texte()` : une clé absente retombe sur le français, jamais sur une clé nue).
+Les 26 clés ci-dessous ont été ajoutées à `assets/musique-chladni-textes.js` (après `calmeAide`) dans sept langues : fr, en, es, th, zh, ru, pt. Les traductions sont de Claude et **n'ont pas été relues par un locuteur**. Hindi, allemand, italien et japonais n'ont que la clé `vj` (« VJ mode (bêta) » traduit, à faire relire aussi) ; pour le reste, le texte français s'affiche (comportement de `texte()` : une clé absente retombe sur le français, jamais sur une clé nue).
 
 Priorité de relecture : **thaï** (`th`), puis **espagnol** (`es`) ; ensuite zh, ru, pt, en.
 

@@ -70,6 +70,7 @@ Après un clic explicite, la figure bouge à vitesse normale : le ×3 du fondu e
 
 ## Le mode VJ (étape 6)
 
+- **En bêta (prompt 329).** Tant que les flashs de luminance (WCAG) ne sont pas mesurés sur le rendu complet et que WebKit n'est pas testé, le libellé du mode porte « bêta » dans les onze langues de l'appli (`vj` : « Mode VJ (bêta) », « VJ mode (beta) », etc. ; hindi, allemand, italien et japonais ont cette seule clé en plus). `check_musique_webkit.mjs` n'a pas pu tourner ici : le WebKit de Playwright n'est pas installé dans cette session.
 - **Choix explicite seulement.** Il n'est jamais actif par défaut. À la première activation, un avertissement photosensible s'affiche d'abord (et reste mémorisé une fois « J'ai compris » cliqué).
 - **Préférence du système.** Tant que le système demande moins de mouvement et que la figure est arrêtée, la case est désactivée avec sa raison ; elle ne contourne jamais la préférence en silence. Si la préférence apparaît pendant le mode VJ, il s'arrête.
 - **Réglages** (`REGLAGES_VJ`) : intervalle minimal entre attaques 0,12 s (le curseur descend jusqu'à 0,12 s), hystérésis 0,03, tenue 3 images, fondu 0,12 s, lissage 0,7. La fenêtre des attaques est déjà de 2 048 points dans la page ; rien à changer.
