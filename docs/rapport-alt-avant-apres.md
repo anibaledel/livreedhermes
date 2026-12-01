@@ -77,3 +77,9 @@
 - Noms de fichiers : aucun fichier image n'a été créé ni renommé. Règle retenue pour tout nouveau fichier : nom descriptif (`motif-unifie-12x12-yang-hexagramme-11.webp`) ; les fichiers existants gardent leur nom (liens). Une copie sous nom descriptif avec redirection pour les images les plus importantes reste à valider.
 - Plan de site d'images : les 5 476 images de `sitemap.xml` sont déjà dans l'entrée `<url>` de la page qui les affiche, avec la seule balise `<image:loc>` (aucune balise titre ou légende abandonnée) ; les 5 476 sont retrouvées dans le HTML de leur page. Rien à changer.
 - Les variantes de synonymes (`data/synonymes.json`) ne varient qu'en français et en anglais (art génératif / art algorithmique ; motif / pattern unifié ; tuilage / pavage) ; es, th, de, it, ja n'ont qu'une variante par concept, à compléter par un lecteur de la langue ; th et es à relire par l'auteur.
+
+## Complément : vignettes de motifs et colonne des six traits (pages d'hexagrammes)
+
+- **Vignettes `assets/motifs-preview/*.png`** (8 par page d'hexagramme, 3 584 occurrences sur 448 pages, 512 fichiers) : alt vide avant ; après, `<famille>, h<n> — <motif> 12×12, <tissage>, <art>, carré magique, <Yi King | stéganographie | cryptologie>`, avec la variante de synonyme choisie par hachage du nom de la vignette.
+- **Colonne des six traits** (2 688 `<svg>` sans nom avant, 448 pages) : chaque trait est masqué (`aria-hidden`) et la colonne porte un nom : « Hexagramme N (n° King Wen K) : six traits, du bas vers le haut : plein, brisé, … » (en, es, th, de, it, ja traduits).
+- **Non modifiés** : les 440 vignettes d'animations (`data/galerie-animations.json`, « Animation de la collection … : image extraite de la vidéo »), les 223 planches du livre et les images d'articles ont déjà un alt descriptif ; rien n'établit dans leurs données un lien avec le carré magique ou le Yi King, je n'y ajoute donc aucun terme. À décider avec l'auteur.

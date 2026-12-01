@@ -59,10 +59,10 @@ function escapeHtml(str){
 function traitSVG(bit){
   const W=160,H=18, midY=H/2;
   if(bit===1){
-    return `<svg viewBox="0 0 ${W} ${H}" xmlns="http://www.w3.org/2000/svg"><rect x="0" y="${midY-3}" width="${W}" height="6" fill="var(--white)"/></svg>`;
+    return `<svg aria-hidden="true" viewBox="0 0 ${W} ${H}" xmlns="http://www.w3.org/2000/svg"><rect x="0" y="${midY-3}" width="${W}" height="6" fill="var(--white)"/></svg>`;
   }
   const gap = 26, segW = (W-gap)/2;
-  return `<svg viewBox="0 0 ${W} ${H}" xmlns="http://www.w3.org/2000/svg"><rect x="0" y="${midY-3}" width="${segW}" height="6" fill="var(--red)"/><rect x="${segW+gap}" y="${midY-3}" width="${segW}" height="6" fill="var(--red)"/></svg>`;
+  return `<svg aria-hidden="true" viewBox="0 0 ${W} ${H}" xmlns="http://www.w3.org/2000/svg"><rect x="0" y="${midY-3}" width="${segW}" height="6" fill="var(--red)"/><rect x="${segW+gap}" y="${midY-3}" width="${segW}" height="6" fill="var(--red)"/></svg>`;
 }
 
 const POS_LABELS = ["Premier trait","Deuxième trait","Troisième trait","Quatrième trait","Cinquième trait","Sixième trait"];
@@ -179,7 +179,7 @@ function motifsHtml(chrono){
   const cartes = MOTIFS.ORDERED_FAMILIES.map(fam => {
     const slug = MOTIFS.motifSlug(fam, base);
     const label = MOTIFS.FAMILY_LABEL.fr[fam];
-    return `        <a class="motif-card" href="https://anibal-amiot.com/fr/motifs/${slug}.html"><img src="../assets/motifs-preview/${slug}.png" alt="" width="96" height="96" loading="lazy"><span>${escapeHtml(label)}</span></a>`;
+    return `        <a class="motif-card" href="https://anibal-amiot.com/fr/motifs/${slug}.html"><img src="../assets/motifs-preview/${slug}.png" alt="${escapeHtml(label)}, h${base} — ${SYN.termesAlt('fr', slug)}" width="96" height="96" loading="lazy"><span>${escapeHtml(label)}</span></a>`;
   }).join('\n');
   return `<h2>Les motifs de cet hexagramme</h2>
       <p>${intro}</p>
@@ -416,7 +416,7 @@ ${EN_TETE}
 
     <div class="article-content">
       <div class="hex-figure">
-        <div class="hex-column">
+        <div class="hex-column" role="img" aria-label="Hexagramme ${chrono} (n° King Wen ${kwNum}) : six traits, du bas vers le haut : ${traits.map((b) => (b === 1 ? 'plein' : 'brisé')).join(', ')}">
 ${hexColumn}
         </div>
         <figure class="hex-square">

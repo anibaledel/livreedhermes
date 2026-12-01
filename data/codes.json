@@ -1,6 +1,6 @@
 {
  "format_version": "1.0",
- "generated_at_utc": "2026-12-01T15:47:01Z",
+ "generated_at_utc": "2026-12-01T15:53:38Z",
  "generator_tool": "tools/index_codes.mjs",
  "_doc": "L'index des scripts du dépôt (tools/, scripts/, docs/sources/). Chaque champ est relu dans le dépôt par tools/index_codes.mjs, sauf les durées (toujours avec leur machine), l'arborescence requise et les dépôts hors instantané, déclarés dans ce script. zenodo : les fichiers du même nom dans l'instantané data/zenodo/depots.json, meme_octet nommément. Les résultats que ces scripts reproduisent, avec la ligne qu'ils impriment : data/resultats-etablis.json. Lis plutôt que de recalculer ; si tu recalcules, compare ta sortie à la ligne du journal déposé, toutes lignes sauf la dernière (la durée).",
  "site": "https://anibal-amiot.com/",
@@ -1634,9 +1634,9 @@
   {
    "chemin": "scripts/generate-hexagram-pages-traduites.js",
    "adresse": "https://anibal-amiot.com/scripts/generate-hexagram-pages-traduites.js",
-   "octets": 51945,
-   "sha256": "46ea896febb01909a7afb7a618192677e4d1a26caff40090afb219dab5402de5",
-   "md5": "d1cc27814a679beb63793a06f6f85583",
+   "octets": 53318,
+   "sha256": "008dde800b44911be3f2ccc0bba690644be1972e5ea3c5810aa312c1ad4eb48b",
+   "md5": "a939b7fe3cae0565673374460e3aed09",
    "licence_declaree": false,
    "licence": null,
    "role": "Les 64 pages hexagrammes traduites et leur index : en/hexagrams/ anglais — textes qu'affiche déjà l'échiquier d'index.html en anglais (HEX_KW_EN, IMAGE_EN, LINE_COMMENT_EN, TRIGRAMS_EN, via extract-hexagram-data.js) ; es/hexagramas/ espa…",
@@ -1649,9 +1649,9 @@
   {
    "chemin": "scripts/generate-hexagram-pages.js",
    "adresse": "https://anibal-amiot.com/scripts/generate-hexagram-pages.js",
-   "octets": 50385,
-   "sha256": "ce6841f0a464765cbf2f04e930c829563f5507e1930c54a1906f59f2d784f470",
-   "md5": "e81c3188e2ad7d8a26720c997f671608",
+   "octets": 50655,
+   "sha256": "edbb86517ff109e2149533a70472f315c67f2ddb1e08790905b8e30a3b63b9e3",
+   "md5": "549629c2e805ce1aa958981c640723d6",
    "licence_declaree": false,
    "licence": null,
    "role": "Génère les 64 pages statiques /hexagrammes/<chrono>-<pinyin>-<nom>.html à partir des données extraites de index.html (extract-hexagram-data.js) et des PNG déjà générés dans assets/hexagrammes/ (generate-hexagram-assets.js).",

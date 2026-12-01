@@ -62,11 +62,21 @@ function traitsFromChrono(chrono) {
 const trigramValue = (b) => b[0] + b[1] * 2 + b[2] * 4;
 
 // Même tracé que les pages françaises (traitSVG de generate-hexagram-pages.js).
+// prompt 332 : nom accessible de la colonne des six traits (de bas en haut) — th, es à relire
+const COLONNE = {
+  en: (n, kw, tr) => `Hexagram ${n} (King Wen no. ${kw}): six lines, bottom to top: ${tr.map((b) => (b === 1 ? 'solid' : 'broken')).join(', ')}`,
+  es: (n, kw, tr) => `Hexagrama ${n} (n.º King Wen ${kw}): seis líneas, de abajo arriba: ${tr.map((b) => (b === 1 ? 'continua' : 'partida')).join(', ')}`,
+  th: (n, kw, tr) => `ฉักลักษณ์ที่ ${n} (ลำดับ King Wen ที่ ${kw}): หกเส้น จากล่างขึ้นบน: ${tr.map((b) => (b === 1 ? 'เส้นทึบ' : 'เส้นขาด')).join(', ')}`,
+  de: (n, kw, tr) => `Hexagramm ${n} (King-Wen-Nr. ${kw}): sechs Linien, von unten nach oben: ${tr.map((b) => (b === 1 ? 'durchgezogen' : 'unterbrochen')).join(', ')}`,
+  it: (n, kw, tr) => `Esagramma ${n} (n. King Wen ${kw}): sei linee, dal basso verso l'alto: ${tr.map((b) => (b === 1 ? 'intera' : 'spezzata')).join(', ')}`,
+  ja: (n, kw, tr) => `卦 ${n}（文王の順序 ${kw}）：下から上へ六爻：${tr.map((b) => (b === 1 ? '陽（実線）' : '陰（破線）')).join('、')}`,
+};
+
 function traitSVG(bit) {
   const W = 160, H = 18, midY = H / 2;
-  if (bit === 1) return `<svg viewBox="0 0 ${W} ${H}" xmlns="http://www.w3.org/2000/svg"><rect x="0" y="${midY - 3}" width="${W}" height="6" fill="var(--white)"/></svg>`;
+  if (bit === 1) return `<svg aria-hidden="true" viewBox="0 0 ${W} ${H}" xmlns="http://www.w3.org/2000/svg"><rect x="0" y="${midY - 3}" width="${W}" height="6" fill="var(--white)"/></svg>`;
   const gap = 26, segW = (W - gap) / 2;
-  return `<svg viewBox="0 0 ${W} ${H}" xmlns="http://www.w3.org/2000/svg"><rect x="0" y="${midY - 3}" width="${segW}" height="6" fill="var(--red)"/><rect x="${segW + gap}" y="${midY - 3}" width="${segW}" height="6" fill="var(--red)"/></svg>`;
+  return `<svg aria-hidden="true" viewBox="0 0 ${W} ${H}" xmlns="http://www.w3.org/2000/svg"><rect x="0" y="${midY - 3}" width="${segW}" height="6" fill="var(--red)"/><rect x="${segW + gap}" y="${midY - 3}" width="${segW}" height="6" fill="var(--red)"/></svg>`;
 }
 
 // La feuille de style de la page française, reprise telle quelle.
@@ -352,7 +362,7 @@ function genererLangue(lang) {
     const intro = chrono < 32 ? l.motifsIntro : l.motifsComplement(hexLink(info[base]), chrono, base, info[base].kw);
     const cartes = MOTIFS.ORDERED_FAMILIES.map((fam) => {
       const slug = MOTIFS.motifSlug(fam, base);
-      return `        <a class="motif-card" href="${SITE}/motifs/${slug}.html"${lang === 'en' ? '' : ' hreflang="en"'}><img src="${PREFIXE}assets/motifs-preview/${slug}.png" alt="" width="96" height="96" loading="lazy"><span>${escapeHtml(MOTIFS.FAMILY_LABEL.en[fam])}</span></a>`;
+      return `        <a class="motif-card" href="${SITE}/motifs/${slug}.html"${lang === 'en' ? '' : ' hreflang="en"'}><img src="${PREFIXE}assets/motifs-preview/${slug}.png" alt="${escapeHtml(MOTIFS.FAMILY_LABEL.en[fam])}, h${base} — ${SYN.termesAlt(lang, slug)}" width="96" height="96" loading="lazy"><span>${escapeHtml(MOTIFS.FAMILY_LABEL.en[fam])}</span></a>`;
     }).join('\n');
     return `<h2>${l.motifsHeading}</h2>
       <p>${intro}</p>
@@ -499,7 +509,7 @@ ${EN_TETE}
 
     <div class="article-content">
       <div class="hex-figure">
-        <div class="hex-column">
+        <div class="hex-column" role="img" aria-label="${escapeHtml(COLONNE[lang](chrono, kw, traits))}">
 ${column}
         </div>
         <figure class="hex-square">
