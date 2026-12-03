@@ -1,0 +1,13 @@
+@page{size:A4;margin:22mm 20mm}
+body{font-family:"DejaVu Serif",serif;font-size:10pt;line-height:1.45;max-width:none;margin:0;color:#000}
+h1,h2,h3,h4{font-family:"DejaVu Sans",sans-serif;line-height:1.2;break-after:avoid}
+h2{font-size:14pt;margin-top:1.4em}h3{font-size:11.5pt}
+table{border-collapse:collapse;font-size:8.5pt;margin:.8em 0;width:100%;break-inside:avoid}
+th,td{border:.5pt solid #666;padding:2pt 4pt;vertical-align:top}
+code,pre{font-family:"DejaVu Sans Mono",monospace;font-size:8pt}
+.title{font-size:20pt;text-align:center;margin:60mm 0 8mm}.author,.date{text-align:center}
+math{font-size:1.05em}
+nav#TOC{break-after:page}
+header#title-block-header{break-after:page;text-align:center;padding-top:55mm}
+header#title-block-header .title{margin:0 0 10mm}
+header#title-block-header .subtitle{font-size:9pt;font-style:italic;margin-top:14mm}
