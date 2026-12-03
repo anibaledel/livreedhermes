@@ -2632,6 +2632,29 @@
    "sait_echouer": false
   },
   {
+   "fichier": "tools/lexique_depuis_depot.py",
+   "role": "le lexique du site construit depuis ce que le dépôt contient vraiment (prompt 335).",
+   "lit": [
+    "book-viewer/la-livree-d-hermes-anibal-amiot-fr.pdf",
+    "data/lexique-proposition.json",
+    "data/lexique-termes.json",
+    "docs/i18n",
+    "docs/journaux",
+    "docs/sources",
+    "fr/formes/forme-001.html",
+    "fr/motifs/bases-yang-h0.html",
+    "hexagrammes/0-kun-le-receptif.html"
+   ],
+   "ecrit": [
+    "docs/lexique-proposition.diff",
+    "docs/lexique-proposition.md"
+   ],
+   "appele_par": [],
+   "utilise_par": [],
+   "etat": "ponctuel",
+   "sait_echouer": false
+  },
+  {
    "fichier": "tools/lib_archive.mjs",
    "role": "lire ce qui a été ARCHIVÉ (prompt 200, étape B).",
    "lit": [],

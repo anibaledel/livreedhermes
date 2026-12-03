@@ -1,0 +1,74 @@
+diff --git a/a/lexique.html b/b/lexique.html
+index 0568e82..3397331 100644
+--- a/a/lexique.html
++++ b/b/lexique.html
+@@ -459,6 +459,69 @@
+       <p class="profile-text">La méthode socratique par laquelle le livre transmet son savoir : plutôt que d'exposer une démonstration achevée, il fait émerger une compréhension chez le lecteur par l'observation progressive d'une suite de formes qui se déploient les unes à partir des autres.</p>
+     </div>
+ 
++    <p class="faq-block-title" style="max-width:64ch;margin:46px auto 26px;padding-top:34px;border-top:1px solid var(--line);">Termes du dépôt, avec leur source</p>
++
++    <section class="profile-section">
++      <h2>niveau</h2>
++      <p class="profile-text">« un carré de 12 × 12 cases est partagé en six niveaux de 24 cases » — <cite>lexique.html</cite>, Anibal Amiot, 2026-12-01.</p>
++      <p class="profile-text">« Chaque niveau de l’image est associé à un trait de l’hexagramme. » — <cite>book-viewer/la-livree-d-hermes-anibal-amiot-fr.pdf p. 88</cite>, Anibal Amiot, 2026-10-04.</p>
++      <p class="profile-text">« Le poids du niveau i est 2^(i−1). » — <cite>360-calques.html</cite>, Anibal Amiot, 2026-12-01.</p>
++    </section>
++
++    <section class="profile-section">
++      <h2>bases YANG, YANG-MUT, YIN, YIN-MUT</h2>
++      <p class="profile-text">« Les bases : YANG (X), YANG-MUT (losange), YIN (grille), YIN-MUT (carré à croix). » — <cite>360-calques.html</cite>, Anibal Amiot, 2026-12-01.</p>
++      <p class="profile-text">« D = YANG, D* = YANG-MUT, P = YIN, P* = YIN-MUT » — <cite>tools/check_note_v6.py</cite>, Anibal Amiot, 2026-11-24.</p>
++      <p class="profile-text">« Comparée à sa forme fixe, la forme mut conserve la couleur des cases diagonales ou osature. » — <cite>book-viewer/la-livree-d-hermes-anibal-amiot-fr.pdf p. 90</cite>, Anibal Amiot, 2026-10-04.</p>
++    </section>
++
++    <section class="profile-section">
++      <h2>monochrome</h2>
++      <p class="profile-text">« Monochrome — une teinte » — <cite>fr/motifs/bases-yang-h0.html</cite>, Anibal Amiot, 2026-12-03.</p>
++      <p class="profile-text">« Une teinte, lue en clair et en foncé — un nivellement de luminance, pas trois couleurs dont deux grisées. » — <cite>fr/motifs/bases-yang-h0.html</cite>, Anibal Amiot, 2026-12-03.</p>
++      <p class="profile-text">« en niveaux de gris (Monochrome Black) » — <cite>telechargements.html</cite>, Anibal Amiot, 2026-12-01.</p>
++    </section>
++
++    <section class="profile-section">
++      <h2>tricolore</h2>
++      <p class="profile-text">« Tricolore — trois couleurs indépendantes » — <cite>fr/motifs/bases-yang-h0.html</cite>, Anibal Amiot, 2026-12-03.</p>
++      <p class="profile-text">« Les trois classes de couleur du motif, réglées indépendamment — changer l'une ne déplace pas les deux autres. » — <cite>fr/motifs/bases-yang-h0.html</cite>, Anibal Amiot, 2026-12-03.</p>
++      <p class="profile-text">« 256 grilles tricolores (V, M, O) du couple yang / yang_mut » — <cite>data/corpus-256.json</cite>, Anibal Amiot, 2026-11-20.</p>
++    </section>
++
++    <section class="profile-section">
++      <h2>quatre miroirs</h2>
++      <p class="profile-text">« Les grilles unifiées invariantes par les quatre miroirs du carré forment 288 formes quand les axes passent entre les cases et 3 200 quand ils passent par les centres » — <cite>unified-patterns.html</cite>, Anibal Amiot, 2026-12-01.</p>
++    </section>
++
++    <section class="profile-section">
++      <h2>grammaire à six niveaux</h2>
++      <p class="profile-text">« Un cube (même teinte fixe, même socle : tools/orbites_produits_quatre_axes.py) PORTE la grammaire s'il existe une carte de six niveaux » — <cite>tools/grammaire_six_niveaux_quatre_axes.py</cite>, Anibal Amiot, 2026-11-28.</p>
++    </section>
++
++    <section class="profile-section">
++      <h2>code à six traits</h2>
++      <p class="profile-text">« Un mot de six traits dit quels blocs sont basculés ; basculer les six = le demi-décalage (6, 6). » — <cite>tools/codage_six_traits_quatre_axes.py</cite>, Anibal Amiot, 2026-11-28.</p>
++    </section>
++
++    <section class="profile-section">
++      <h2>bloc de 3 × 3</h2>
++      <p class="profile-text">« L'unité du pavage n'est d'ailleurs pas le carré d'ordre 6 mais le bloc de 3 × 3 — les quatre sous-ensembles de la page 034. » — <cite>articles/formes-et-figures-transcription.html</cite>, Anibal Amiot, 2026-12-03.</p>
++      <p class="profile-text">« DISPOSITION DES QUATRE SOUS-ENSEMBLES D’UN ORDRE 6 » — <cite>book-viewer/la-livree-d-hermes-anibal-amiot-fr.pdf p. 48</cite>, Anibal Amiot, 2026-10-04.</p>
++    </section>
++
++    <section class="profile-section">
++      <h2>jeu unifié</h2>
++      <p class="profile-text">« Un sous-ensemble des 360 calques qui ne produit que des motifs unifiés : 96 plaques, 512 grilles, 256 pavages. » — <cite>360-calques.html</cite>, Anibal Amiot, 2026-12-01.</p>
++    </section>
++
++    <section class="profile-section">
++      <h2>référent 256 / 360</h2>
++      <p class="profile-text">« Le Référent 256 vient de la croix ansée d'ordre 6 : les deux cent cinquante-six carrés magiques que la construction du livre engendre, cent vingt-huit de chaque chiralité. » — <cite>articles/encodeur-cacher-n-est-pas-proteger.html</cite>, Anibal Amiot, 2026-12-03.</p>
++      <p class="profile-text">« Le Référent 360 vient du métier Jacquard à trois cent soixante calques : six niveaux de vingt-quatre cases, et soixante calques disponibles à chaque niveau. » — <cite>articles/encodeur-cacher-n-est-pas-proteger.html</cite>, Anibal Amiot, 2026-12-03.</p>
++      <p class="profile-text">« PARAMÈTRE d'exécution, lu par le code, jamais une valeur supposée à » — <cite>docs/REFERENT_FORMAT_V3.md</cite>, Anibal Amiot, 2026-09-21.</p>
++    </section>
++
+     <p class="faq-block-title" style="max-width:64ch;margin:46px auto 26px;padding-top:34px;border-top:1px solid var(--line);">Définitions de référence</p>
+ 
+     <section class="profile-section answer">

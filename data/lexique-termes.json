@@ -1,0 +1,371 @@
+{
+ "_doc": "Les termes que tools/lexique_depuis_depot.py inventorie (prompt 335) : « terme » = l'étiquette du lexique, « motifs » = les expressions régulières comptées dans le corpus. Point de départ du prompt 335 ; l'auteur ajoute ou retire.",
+ "termes": [
+  {
+   "terme": "niveau",
+   "motifs": [
+    "niveaux?"
+   ]
+  },
+  {
+   "terme": "image (du Yi King)",
+   "motifs": [
+    "\\bimages? du Yi|\\b60 images"
+   ]
+  },
+  {
+   "terme": "calque",
+   "motifs": [
+    "calques?"
+   ]
+  },
+  {
+   "terme": "couche (ancien sens)",
+   "motifs": [
+    "\\bcouches?\\b"
+   ]
+  },
+  {
+   "terme": "famille",
+   "motifs": [
+    "familles?"
+   ]
+  },
+  {
+   "terme": "famille d'axes",
+   "motifs": [
+    "familles? d'axes"
+   ]
+  },
+  {
+   "terme": "109 familles de 64 grilles / 32 formes",
+   "motifs": [
+    "109 familles"
+   ]
+  },
+  {
+   "terme": "YANG",
+   "motifs": [
+    "\\bYANG\\b(?!-MUT)"
+   ]
+  },
+  {
+   "terme": "YANG-MUT",
+   "motifs": [
+    "YANG[- ]MUT"
+   ]
+  },
+  {
+   "terme": "YIN",
+   "motifs": [
+    "\\bYIN\\b(?!-MUT)"
+   ]
+  },
+  {
+   "terme": "YIN-MUT",
+   "motifs": [
+    "YIN[- ]MUT"
+   ]
+  },
+  {
+   "terme": "mut / mutant",
+   "motifs": [
+    "\\bmut\\b|mutant"
+   ]
+  },
+  {
+   "terme": "base",
+   "motifs": [
+    "\\bbases?\\b"
+   ]
+  },
+  {
+   "terme": "monochrome",
+   "motifs": [
+    "monochrome"
+   ]
+  },
+  {
+   "terme": "bicolore",
+   "motifs": [
+    "bicolore"
+   ]
+  },
+  {
+   "terme": "tricolore",
+   "motifs": [
+    "tricolore"
+   ]
+  },
+  {
+   "terme": "quadricolore",
+   "motifs": [
+    "quadricolore"
+   ]
+  },
+  {
+   "terme": "unifié / pattern unifié",
+   "motifs": [
+    "unifi[ée]s?|unified pattern"
+   ]
+  },
+  {
+   "terme": "demi-décalage",
+   "motifs": [
+    "demi-d[ée]calage"
+   ]
+  },
+  {
+   "terme": "demi-période",
+   "motifs": [
+    "demi-p[ée]riode"
+   ]
+  },
+  {
+   "terme": "loi du tiers",
+   "motifs": [
+    "loi du tiers"
+   ]
+  },
+  {
+   "terme": "harmonisation par tiers",
+   "motifs": [
+    "harmonisation par tiers|tiers"
+   ]
+  },
+  {
+   "terme": "quatre miroirs",
+   "motifs": [
+    "quatre miroirs"
+   ]
+  },
+  {
+   "terme": "cube affine",
+   "motifs": [
+    "cubes? affines?"
+   ]
+  },
+  {
+   "terme": "grammaire à six niveaux",
+   "motifs": [
+    "grammaire (à|des) six niveaux"
+   ]
+  },
+  {
+   "terme": "code à six traits",
+   "motifs": [
+    "(code à )?six traits"
+   ]
+  },
+  {
+   "terme": "parité",
+   "motifs": [
+    "parit[ée]"
+   ]
+  },
+  {
+   "terme": "blocs de 3×3",
+   "motifs": [
+    "3 ?× ?3"
+   ]
+  },
+  {
+   "terme": "« × 25 »",
+   "motifs": [
+    "[×x] ?25"
+   ]
+  },
+  {
+   "terme": "croix ansée",
+   "motifs": [
+    "croix ans[ée]es?"
+   ]
+  },
+  {
+   "terme": "EGO",
+   "motifs": [
+    "\\bEGO\\b"
+   ]
+  },
+  {
+   "terme": "ALTER",
+   "motifs": [
+    "\\bALTER\\b"
+   ]
+  },
+  {
+   "terme": "jeu unifié",
+   "motifs": [
+    "jeu unifi[ée]"
+   ]
+  },
+  {
+   "terme": "référent 256",
+   "motifs": [
+    "r[ée]f[ée]rent 256"
+   ]
+  },
+  {
+   "terme": "référent 360",
+   "motifs": [
+    "r[ée]f[ée]rent 360"
+   ]
+  },
+  {
+   "terme": "carré solaire",
+   "motifs": [
+    "carr[ée]s? solaires?"
+   ]
+  },
+  {
+   "terme": "carré magique",
+   "motifs": [
+    "carr[ée]s? magiques?"
+   ]
+  },
+  {
+   "terme": "arithmogéométrie",
+   "motifs": [
+    "arithmog[ée]om"
+   ]
+  },
+  {
+   "terme": "hexagramme",
+   "motifs": [
+    "hexagrammes?"
+   ]
+  },
+  {
+   "terme": "trigramme",
+   "motifs": [
+    "trigrammes?"
+   ]
+  },
+  {
+   "terme": "tirage",
+   "motifs": [
+    "tirages?"
+   ]
+  },
+  {
+   "terme": "Carter",
+   "motifs": [
+    "\\bCarter\\b"
+   ]
+  },
+  {
+   "terme": "Jacquard",
+   "motifs": [
+    "jacquard"
+   ]
+  },
+  {
+   "terme": "stéganographie",
+   "motifs": [
+    "st[ée]gano"
+   ]
+  },
+  {
+   "terme": "tessellation / pavage",
+   "motifs": [
+    "pavage|tessellation|tuilage"
+   ]
+  },
+  {
+   "terme": "cellule",
+   "motifs": [
+    "cellules?"
+   ]
+  },
+  {
+   "terme": "gamme",
+   "motifs": [
+    "\\bgammes?\\b"
+   ]
+  },
+  {
+   "terme": "pattern équilibré",
+   "motifs": [
+    "[ée]quilibr[ée]s?"
+   ]
+  },
+  {
+   "terme": "critère de demi-décalage",
+   "motifs": [
+    "crit[èe]re du demi"
+   ]
+  },
+  {
+   "terme": "grille parfaite",
+   "motifs": [
+    "grilles? parfaites?"
+   ]
+  },
+  {
+   "terme": "référent",
+   "motifs": [
+    "\\br[ée]f[ée]rents?\\b"
+   ]
+  },
+  {
+   "terme": "lecture binaire",
+   "motifs": [
+    "lecture binaire"
+   ]
+  },
+  {
+   "terme": "teinte",
+   "motifs": [
+    "\\bteintes?\\b"
+   ]
+  },
+  {
+   "terme": "plaque",
+   "motifs": [
+    "\\bplaques?\\b"
+   ]
+  },
+  {
+   "terme": "Chladni",
+   "motifs": [
+    "Chladni"
+   ]
+  },
+  {
+   "terme": "cymatique",
+   "motifs": [
+    "cymatique"
+   ]
+  },
+  {
+   "terme": "miroir",
+   "motifs": [
+    "\\bmiroirs?\\b"
+   ]
+  },
+  {
+   "terme": "Yi King",
+   "motifs": [
+    "Yi[- ]King"
+   ]
+  },
+  {
+   "terme": "verticalité",
+   "motifs": [
+    "verticalit[ée]"
+   ]
+  },
+  {
+   "terme": "maïeutique",
+   "motifs": [
+    "ma[ïi]eutique"
+   ]
+  },
+  {
+   "terme": "Livrée",
+   "motifs": [
+    "Livr[ée]e"
+   ]
+  }
+ ]
+}

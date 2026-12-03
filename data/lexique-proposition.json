@@ -1,0 +1,790 @@
+{
+ "_doc": "Le lexique proposé (prompt 335) : chaque entrée est une CITATION d'une source du dépôt (tools/lexique_depuis_depot.py --verifie la retrouve mot pour mot). Aucune définition n'est écrite ici. Auteur de chaque ligne : Anibal Amiot ; date = celle du dernier commit du fichier source (calculée).",
+ "termes": [
+  {
+   "terme": "niveau",
+   "statut": "défini par l'auteur",
+   "couvre": [
+    "niveau"
+   ],
+   "entrees": [
+    {
+     "citation": "un carré de 12 × 12 cases est partagé en six niveaux de 24 cases",
+     "source": "lexique.html",
+     "locator": "",
+     "nature": "auteur"
+    },
+    {
+     "citation": "Chaque niveau de l’image est associé à un trait de l’hexagramme.",
+     "source": "book-viewer/la-livree-d-hermes-anibal-amiot-fr.pdf",
+     "locator": "p. 88",
+     "nature": "auteur"
+    },
+    {
+     "citation": "Le poids du niveau i est 2^(i−1).",
+     "source": "360-calques.html",
+     "locator": "",
+     "nature": "auteur"
+    }
+   ],
+   "note": "Trois formulations compatibles : six niveaux de 24 cases (lexique), un niveau par trait de l'hexagramme (livre), un poids binaire par niveau (page des calques)."
+  },
+  {
+   "terme": "image (« 60 images du Yi King »)",
+   "statut": "défini par l'auteur",
+   "couvre": [
+    "image (du Yi King)"
+   ],
+   "entrees": [
+    {
+     "citation": "chaque niveau reçoit l'une des 60 images (15 familles d'axes × 4 bases)",
+     "source": "lexique.html",
+     "locator": "",
+     "nature": "auteur"
+    },
+    {
+     "citation": "L’ensemble des images à trois teintes se compose comme les hexagrammes de six niveaux.",
+     "source": "book-viewer/la-livree-d-hermes-anibal-amiot-fr.pdf",
+     "locator": "p. 88",
+     "nature": "auteur"
+    },
+    {
+     "citation": "on choisit deux des 60 images du Yi King",
+     "source": "creation-motifs-yi-king.html",
+     "locator": "",
+     "nature": "auteur"
+    }
+   ],
+   "note": "« Image » nomme à la fois une des 60 combinaisons (famille d'axes × base) et, dans le livre, une figure à trois teintes. Les deux emplois ne sont pas distingués par le site."
+  },
+  {
+   "terme": "calque",
+   "statut": "deux définitions",
+   "couvre": [
+    "calque"
+   ],
+   "entrees": [
+    {
+     "citation": "Chaque ligne d'un hexagramme (Yin fixe, Yin mutant, Yang fixe, Yang mutant) correspond à un calque — une couche visuelle précise.",
+     "source": "lexique.html",
+     "locator": "",
+     "nature": "auteur"
+    },
+    {
+     "citation": "le mélange de ces 12 niveaux ou calques engendre un échequier d’images",
+     "source": "book-viewer/la-livree-d-hermes-anibal-amiot-fr.pdf",
+     "locator": "p. 88",
+     "nature": "auteur"
+    },
+    {
+     "citation": "Les 360 calques — 15 familles d'axes × 4 bases × 6 niveaux — forment 15 jeux de 24.",
+     "source": "360-calques.html",
+     "locator": "",
+     "nature": "auteur"
+    }
+   ],
+   "note": "CONTRADICTION À MONTRER : le lexique fait correspondre un calque à une LIGNE d'hexagramme dans un état (Yin/Yang, fixe/mutant) ; le livre appelle « niveaux ou calques » les 12 niveaux (6 yang + 6 yin) d'une image ; la page des calques le compte comme famille × base × niveau (360 = 60 images × 6 niveaux). Je ne tranche pas."
+  },
+  {
+   "terme": "couche",
+   "statut": "deux définitions",
+   "couvre": [
+    "couche (ancien sens)"
+   ],
+   "entrees": [
+    {
+     "citation": "Chaque ligne d'un hexagramme (Yin fixe, Yin mutant, Yang fixe, Yang mutant) correspond à un calque — une couche visuelle précise.",
+     "source": "lexique.html",
+     "locator": "",
+     "nature": "auteur"
+    },
+    {
+     "citation": "Une famille combine des bases ; chaque couche fournit six niveaux.",
+     "source": "360-calques.html",
+     "locator": "",
+     "nature": "auteur"
+    },
+    {
+     "citation": "chaque famille porte une couche par base (les « teintes » du référent)",
+     "source": "tools/check_note_v6.py",
+     "locator": "",
+     "nature": "code"
+    }
+   ],
+   "note": "Le mot est toujours employé : synonyme de calque dans le lexique, synonyme de base dans la page des calques et dans check_note_v6.py. Le prompt le croyait abandonné dans ce sens."
+  },
+  {
+   "terme": "famille",
+   "statut": "deux définitions",
+   "couvre": [
+    "famille",
+    "famille d'axes",
+    "109 familles de 64 grilles / 32 formes"
+   ],
+   "entrees": [
+    {
+     "citation": "15 familles d'axes × 4 bases",
+     "source": "lexique.html",
+     "locator": "",
+     "nature": "auteur"
+    },
+    {
+     "citation": "Lancez le dé à quatre faces : il choisit la famille.",
+     "source": "360-calques.html",
+     "locator": "",
+     "nature": "auteur"
+    },
+    {
+     "citation": "les seize familles d'axes",
+     "source": "docs/sources/2026-10-01/axes-niveaux-archive-v1.1/README.md",
+     "locator": "",
+     "nature": "auteur"
+    },
+    {
+     "citation": "Une FAMILLE est l'ensemble des grilles d'un cube que les 64 mots joignent entre elles (64 grilles).",
+     "source": "tools/codage_six_traits_quatre_axes.py",
+     "locator": "",
+     "nature": "code"
+    }
+   ],
+   "note": "Au moins quatre sens et deux comptes : (1) famille d'axes — quinze dans le lexique, SEIZE dans l'archive des axes (README v1.1 : à vérifier laquelle fait foi) ; (2) l'une des 4 familles du jeu unifié ({YANG}, {YANG-MUT}, {YIN, YANG}, {YIN, YANG-MUT}) ; (3) l'ensemble des 64 grilles que joignent les 64 mots d'un cube (109 familles de 64 grilles, soit 109 familles de 32 formes). À séparer dans le lexique."
+  },
+  {
+   "terme": "bases YANG, YANG-MUT, YIN, YIN-MUT",
+   "statut": "défini par l'auteur",
+   "couvre": [
+    "YANG",
+    "YANG-MUT",
+    "YIN",
+    "YIN-MUT",
+    "base"
+   ],
+   "entrees": [
+    {
+     "citation": "Les bases : YANG (X), YANG-MUT (losange), YIN (grille), YIN-MUT (carré à croix).",
+     "source": "360-calques.html",
+     "locator": "",
+     "nature": "auteur"
+    },
+    {
+     "citation": "D = YANG, D* = YANG-MUT, P = YIN, P* = YIN-MUT",
+     "source": "tools/check_note_v6.py",
+     "locator": "",
+     "nature": "code"
+    },
+    {
+     "citation": "Comparée à sa forme fixe, la forme mut conserve la couleur des cases diagonales ou osature.",
+     "source": "book-viewer/la-livree-d-hermes-anibal-amiot-fr.pdf",
+     "locator": "p. 90",
+     "nature": "auteur"
+    }
+   ],
+   "note": "D / D* = diagonal ; P / P* = orthogonal : le code les note ainsi, la page des calques donne la forme (X, losange, grille, carré à croix)."
+  },
+  {
+   "terme": "mut (mutant)",
+   "statut": "deux définitions",
+   "couvre": [
+    "mut / mutant"
+   ],
+   "entrees": [
+    {
+     "citation": "MUT = décalée d'une demi-période (6 cases sur 12)",
+     "source": "tools/check_note_v6.py",
+     "locator": "",
+     "nature": "code"
+    },
+    {
+     "citation": "Le système distingue chaque famille d'axes de sa mutante : une même figure décalée d'un quart de période, soit trois unités sur douze.",
+     "source": "articles/axes-lignes-nodales.html",
+     "locator": "",
+     "nature": "auteur"
+    },
+    {
+     "citation": "Comparée à sa forme fixe, la forme mut conserve la couleur des cases diagonales ou osature.",
+     "source": "book-viewer/la-livree-d-hermes-anibal-amiot-fr.pdf",
+     "locator": "p. 90",
+     "nature": "auteur"
+    }
+   ],
+   "note": "CONTRADICTION À MONTRER : le code de la note dit « mut = décalée d'une demi-période (6 cases sur 12) » ; l'article des lignes nodales dit « décalée d'un quart de période, soit trois unités sur douze ». Les deux ne peuvent pas décrire la même opération. Je ne tranche pas."
+  },
+  {
+   "terme": "monochrome",
+   "statut": "défini par l'auteur",
+   "couvre": [
+    "monochrome"
+   ],
+   "entrees": [
+    {
+     "citation": "Monochrome — une teinte",
+     "source": "fr/motifs/bases-yang-h0.html",
+     "locator": "",
+     "nature": "auteur"
+    },
+    {
+     "citation": "Une teinte, lue en clair et en foncé — un nivellement de luminance, pas trois couleurs dont deux grisées.",
+     "source": "fr/motifs/bases-yang-h0.html",
+     "locator": "",
+     "nature": "auteur"
+    },
+    {
+     "citation": "en niveaux de gris (Monochrome Black)",
+     "source": "telechargements.html",
+     "locator": "",
+     "nature": "auteur"
+    }
+   ],
+   "note": "Aucune trace d'une « loi du tiers » dans la définition du monochrome : le site le décrit comme une lecture en une teinte, en clair et en foncé."
+  },
+  {
+   "terme": "bicolore",
+   "statut": "sans définition formelle",
+   "couvre": [
+    "bicolore"
+   ],
+   "entrees": [
+    {
+     "citation": "Le système de motifs bicolores repose sur des axes : des droites tracées sur une grille de douze cases de côté, dont la position est donnée par un écart au centre.",
+     "source": "articles/axes-lignes-nodales.html",
+     "locator": "",
+     "nature": "auteur"
+    },
+    {
+     "citation": "bicolore (136 grilles à deux miroirs que lecture-binaire.js sait lire, règle du 3 octobre ; aucun repli)",
+     "source": "data/musique-chladni-12.json",
+     "locator": "",
+     "nature": "code"
+    }
+   ],
+   "note": "Employé et décrit (système à axes ; collection de 136 grilles lisibles), jamais défini comme tel."
+  },
+  {
+   "terme": "tricolore",
+   "statut": "défini dans le code ou les données",
+   "couvre": [
+    "tricolore"
+   ],
+   "entrees": [
+    {
+     "citation": "Tricolore — trois couleurs indépendantes",
+     "source": "fr/motifs/bases-yang-h0.html",
+     "locator": "",
+     "nature": "auteur"
+    },
+    {
+     "citation": "Les trois classes de couleur du motif, réglées indépendamment — changer l'une ne déplace pas les deux autres.",
+     "source": "fr/motifs/bases-yang-h0.html",
+     "locator": "",
+     "nature": "auteur"
+    },
+    {
+     "citation": "256 grilles tricolores (V, M, O) du couple yang / yang_mut",
+     "source": "data/corpus-256.json",
+     "locator": "",
+     "nature": "code"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "terme": "quadricolore",
+   "statut": "sans définition formelle",
+   "couvre": [
+    "quadricolore"
+   ],
+   "entrees": [
+    {
+     "citation": "Les 64 assemblages occupent un damier 8 × 8 ; c'est la galerie Magic quadricolore, et ce sont les pages 053 à 058.",
+     "source": "articles/formes-et-figures-transcription.html",
+     "locator": "",
+     "nature": "auteur"
+    },
+    {
+     "citation": "Les 64 motifs de Magic quadricolore rangés comme l'échiquier de la planche 047",
+     "source": "data/quadricolore-planche047.json",
+     "locator": "",
+     "nature": "code"
+    }
+   ],
+   "note": "Nom d'une galerie (Magic quadricolore), jamais défini comme système."
+  },
+  {
+   "terme": "unifié / pattern unifié",
+   "statut": "deux définitions",
+   "couvre": [
+    "unifié / pattern unifié",
+    "pattern équilibré"
+   ],
+   "entrees": [
+    {
+     "citation": "Un motif de 12 × 12 est dit unifié si le translater d'une demi-période — six cases dans les deux directions — revient à échanger ses deux images génératrices.",
+     "source": "lexique.html",
+     "locator": "",
+     "nature": "auteur"
+    },
+    {
+     "citation": "le motif qui apparaît au centre et celui qui apparaît aux quatre coins, une fois le carré pavé, sont rigoureusement le même dessin — à un simple échange de teinte près. C'est cette propriété qu'on appelle ici pattern unifié",
+     "source": "lexique.html",
+     "locator": "",
+     "nature": "auteur"
+    },
+    {
+     "citation": "Un seul critère décide : le critère du demi-décalage.",
+     "source": "unified-patterns.html",
+     "locator": "",
+     "nature": "auteur"
+    },
+    {
+     "citation": "« Les coins font écho au centre » en est l'intuition, pas la définition.",
+     "source": "unified-patterns.html",
+     "locator": "",
+     "nature": "auteur"
+    },
+    {
+     "citation": "Un assemblage est un unified pattern quand il garde sa forme en se décalant d'une demi-période en ligne et en colonne, à une transposition de teinte près.",
+     "source": "articles/formes-et-figures-transcription.html",
+     "locator": "",
+     "nature": "auteur"
+    }
+   ],
+   "note": "DEUX FORMULATIONS dans le lexique : (a) centre et quatre coins (propriété), (b) translation d'une demi-période = échange des deux images génératrices (critère). La page Unified Patterns tranche elle-même : seul le critère du demi-décalage décide, « les coins font écho au centre » en est l'intuition."
+  },
+  {
+   "terme": "demi-décalage / demi-période",
+   "statut": "défini par l'auteur",
+   "couvre": [
+    "demi-décalage",
+    "demi-période",
+    "critère de demi-décalage"
+   ],
+   "entrees": [
+    {
+     "citation": "Un motif de 12 × 12 est dit unifié si le translater d'une demi-période — six cases dans les deux directions — revient à échanger ses deux images génératrices.",
+     "source": "lexique.html",
+     "locator": "",
+     "nature": "auteur"
+    },
+    {
+     "citation": "Ce pour quoi je n'ai pas de terme attesté , et qui demande l'avis d'un sanskritiste plutôt qu'une trouvaille de ma part",
+     "source": "articles/le-fil-et-le-carre.html",
+     "locator": "",
+     "nature": "auteur"
+    }
+   ],
+   "note": "Défini par le critère du lexique ; l'article « Le fil et le carré » dit que l'auteur n'a pas de terme attesté (sanskrit) pour le demi-décalage, la parité d'une case et la mutabilité d'un trait."
+  },
+  {
+   "terme": "loi du tiers / harmonisation par tiers",
+   "statut": "sans définition formelle",
+   "couvre": [
+    "loi du tiers",
+    "harmonisation par tiers"
+   ],
+   "entrees": [
+    {
+     "citation": "Sur les 256 du corpus, le partage est par tiers exact",
+     "source": "docs/sources/2026-10-08/livraison-14.10/LIVRAISON.md",
+     "locator": "",
+     "nature": "code"
+    }
+   ],
+   "note": "Aucun des deux termes (« loi du tiers », « harmonisation par tiers ») n'existe dans le dépôt : zéro occurrence. Seul le « partage par tiers exact » du corpus est cité (trois teintes à 48 cases chacune). La définition « monochrome = trois classes, loi du tiers » n'a donc aucune source ici."
+  },
+  {
+   "terme": "quatre miroirs",
+   "statut": "défini par l'auteur",
+   "couvre": [
+    "quatre miroirs",
+    "miroir"
+   ],
+   "entrees": [
+    {
+     "citation": "Les grilles unifiées invariantes par les quatre miroirs du carré forment 288 formes quand les axes passent entre les cases et 3 200 quand ils passent par les centres",
+     "source": "unified-patterns.html",
+     "locator": "",
+     "nature": "auteur"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "terme": "grammaire à six niveaux",
+   "statut": "défini dans le code ou les données",
+   "couvre": [
+    "grammaire à six niveaux"
+   ],
+   "entrees": [
+    {
+     "citation": "Un cube (même teinte fixe, même socle : tools/orbites_produits_quatre_axes.py) PORTE la grammaire s'il existe une carte de six niveaux",
+     "source": "tools/grammaire_six_niveaux_quatre_axes.py",
+     "locator": "",
+     "nature": "code"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "terme": "code à six traits",
+   "statut": "défini dans le code ou les données",
+   "couvre": [
+    "code à six traits"
+   ],
+   "entrees": [
+    {
+     "citation": "Un mot de six traits dit quels blocs sont basculés ; basculer les six = le demi-décalage (6, 6).",
+     "source": "tools/codage_six_traits_quatre_axes.py",
+     "locator": "",
+     "nature": "code"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "terme": "cubes affines",
+   "statut": "sans définition formelle",
+   "couvre": [
+    "cube affine"
+   ],
+   "entrees": [
+    {
+     "citation": "(cubes affines, lecture binaire, code à six traits, grammaire à six niveaux)",
+     "source": "tools/zenodo_formes_quatre_axes_v13.py",
+     "locator": "",
+     "nature": "code"
+    },
+    {
+     "citation": "Le cube : un couple {A, B = π∘A} et une CARTE de six niveaux (six ensembles de 24 cases, unions d'orbites des quatre axes, invariants par σ) donnent 64 grilles Φ(n, A, B)",
+     "source": "tools/fermeture_quatre_axes_cube.py",
+     "locator": "",
+     "nature": "code"
+    }
+   ],
+   "note": "« Cube » est défini dans le code ; « affine » n'est défini nulle part, il nomme une propriété de la lecture binaire."
+  },
+  {
+   "terme": "parité",
+   "statut": "défini dans le code ou les données",
+   "couvre": [
+    "parité"
+   ],
+   "entrees": [
+    {
+     "citation": "La parité d'une figure est définie à une région de référence près.",
+     "source": "docs/sources/2026-10-01/axes-niveaux-archive-v1.1/README.md",
+     "locator": "",
+     "nature": "code"
+    },
+    {
+     "citation": "Le pied de la colonne est la parité de C , celui de la ligne la parité de R",
+     "source": "articles/formes-et-figures-transcription.html",
+     "locator": "",
+     "nature": "auteur"
+    }
+   ],
+   "note": "Plusieurs usages (parité d'une figure, d'une case, d'un trait) ; l'auteur note lui-même n'avoir pas de terme attesté pour « la parité comme fonction d'une case »."
+  },
+  {
+   "terme": "bloc de 3 × 3",
+   "statut": "défini par l'auteur",
+   "couvre": [
+    "blocs de 3×3"
+   ],
+   "entrees": [
+    {
+     "citation": "L'unité du pavage n'est d'ailleurs pas le carré d'ordre 6 mais le bloc de 3 × 3 — les quatre sous-ensembles de la page 034.",
+     "source": "articles/formes-et-figures-transcription.html",
+     "locator": "",
+     "nature": "auteur"
+    },
+    {
+     "citation": "DISPOSITION DES QUATRE SOUS-ENSEMBLES D’UN ORDRE 6",
+     "source": "book-viewer/la-livree-d-hermes-anibal-amiot-fr.pdf",
+     "locator": "p. 48",
+     "nature": "auteur"
+    }
+   ],
+   "note": "Page 034 = numéro imprimé ; c'est la page 48 du PDF."
+  },
+  {
+   "terme": "« × 25 »",
+   "statut": "sans définition formelle",
+   "couvre": [
+    "« × 25 »"
+   ],
+   "entrees": [
+    {
+     "citation": "Ci-dessous les sous-ensemble sont remplacés par une couleur, remarquez l’équilibre particulier à cet assemblage.",
+     "source": "book-viewer/la-livree-d-hermes-anibal-amiot-fr.pdf",
+     "locator": "p. 48",
+     "nature": "auteur"
+    }
+   ],
+   "note": "Le livre affiche « = x 25 » quatre fois (page 034, ordres 18 et 30) sans l'expliquer. Aucune autre source du dépôt ne le définit."
+  },
+  {
+   "terme": "croix ansée",
+   "statut": "défini par l'auteur",
+   "couvre": [
+    "croix ansée"
+   ],
+   "entrees": [
+    {
+     "citation": "Une figure de traits à symétrie centrale sur la grille 6 × 6, qui relie deux à deux les cases complémentaires d'un carré magique d'ordre 6.",
+     "source": "lexique.html",
+     "locator": "",
+     "nature": "auteur"
+    },
+    {
+     "citation": "Le dispositif géométrique central du livre : une construction à symétrie centrale, en forme de croix à anses, qui permet d'engendrer un carré magique d'ordre 6 de façon systématique.",
+     "source": "lexique.html",
+     "locator": "",
+     "nature": "auteur"
+    },
+    {
+     "citation": "Cette forme à symétrie centrale se définit par les critères suivants.",
+     "source": "book-viewer/la-livree-d-hermes-anibal-amiot-fr.pdf",
+     "locator": "p. 56",
+     "nature": "auteur"
+    }
+   ],
+   "note": "Trois formulations compatibles."
+  },
+  {
+   "terme": "EGO / ALTER",
+   "statut": "sans définition formelle",
+   "couvre": [
+    "EGO",
+    "ALTER"
+   ],
+   "entrees": [
+    {
+     "citation": "128 par chiralité EGO/ALTER",
+     "source": "encodeur.html",
+     "locator": "",
+     "nature": "auteur"
+    },
+    {
+     "citation": "PRINCIPE D'ENCODAGE EGO",
+     "source": "book-viewer/la-livree-d-hermes-anibal-amiot-fr.pdf",
+     "locator": "p. 58",
+     "nature": "auteur"
+    }
+   ],
+   "note": "Noms des deux chiralités (les deux croix) ; employés, jamais définis."
+  },
+  {
+   "terme": "jeu unifié",
+   "statut": "défini par l'auteur",
+   "couvre": [
+    "jeu unifié"
+   ],
+   "entrees": [
+    {
+     "citation": "Un sous-ensemble des 360 calques qui ne produit que des motifs unifiés : 96 plaques, 512 grilles, 256 pavages.",
+     "source": "360-calques.html",
+     "locator": "",
+     "nature": "auteur"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "terme": "référent 256 / 360",
+   "statut": "défini par l'auteur",
+   "couvre": [
+    "référent 256",
+    "référent 360",
+    "référent"
+   ],
+   "entrees": [
+    {
+     "citation": "Le Référent 256 vient de la croix ansée d'ordre 6 : les deux cent cinquante-six carrés magiques que la construction du livre engendre, cent vingt-huit de chaque chiralité.",
+     "source": "articles/encodeur-cacher-n-est-pas-proteger.html",
+     "locator": "",
+     "nature": "auteur"
+    },
+    {
+     "citation": "Le Référent 360 vient du métier Jacquard à trois cent soixante calques : six niveaux de vingt-quatre cases, et soixante calques disponibles à chaque niveau.",
+     "source": "articles/encodeur-cacher-n-est-pas-proteger.html",
+     "locator": "",
+     "nature": "auteur"
+    },
+    {
+     "citation": "PARAMÈTRE d'exécution, lu par le code, jamais une valeur supposée à",
+     "source": "docs/REFERENT_FORMAT_V3.md",
+     "locator": "",
+     "nature": "code"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "terme": "carré solaire",
+   "statut": "défini par l'auteur",
+   "couvre": [
+    "carré solaire"
+   ],
+   "entrees": [
+    {
+     "citation": "Un carré solaire est un carré magique d'ordre 6 construit directement à partir d'un coloriage de ses 36 cases en quatre couleurs, sans carré auxiliaire.",
+     "source": "lexique.html",
+     "locator": "",
+     "nature": "auteur"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "terme": "carré magique",
+   "statut": "défini par l'auteur",
+   "couvre": [
+    "carré magique"
+   ],
+   "entrees": [
+    {
+     "citation": "Une grille de nombres où chaque ligne, chaque colonne et chaque diagonale additionnée donne toujours le même total.",
+     "source": "lexique.html",
+     "locator": "",
+     "nature": "auteur"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "terme": "arithmogéométrie",
+   "statut": "deux définitions",
+   "couvre": [
+    "arithmogéométrie"
+   ],
+   "entrees": [
+    {
+     "citation": "L'arithmogéométrie est un mélange d'arithmétique et de géométrie, où l'une valide l'autre.",
+     "source": "lexique.html",
+     "locator": "",
+     "nature": "auteur"
+    },
+    {
+     "citation": "L'arithmogéométrie est l'étude des nombres par leur disposition dans l'espace : un nombre est un arrangement de points, une somme est une figure.",
+     "source": "lexique.html",
+     "locator": "",
+     "nature": "auteur"
+    }
+   ],
+   "note": "Deux formulations dans le lexique (FAQ et « définitions de référence ») : pas contradictoires, mais différentes."
+  },
+  {
+   "terme": "tirage",
+   "statut": "défini par l'auteur",
+   "couvre": [
+    "tirage"
+   ],
+   "entrees": [
+    {
+     "citation": "Un tirage consiste à piocher un calque pour chacune des six positions d'un motif, exactement comme on tire un hexagramme au Yi-King.",
+     "source": "lexique.html",
+     "locator": "",
+     "nature": "auteur"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "terme": "Yi-King / hexagramme",
+   "statut": "défini par l'auteur",
+   "couvre": [
+    "hexagramme",
+    "Yi King"
+   ],
+   "entrees": [
+    {
+     "citation": "Le Livre des Mutations chinois, fondé sur 64 figures à six traits (les hexagrammes), chacune combinant lignes pleines (Yang) et brisées (Yin).",
+     "source": "lexique.html",
+     "locator": "",
+     "nature": "auteur"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "terme": "Tissage Jacquard",
+   "statut": "défini par l'auteur",
+   "couvre": [
+    "Jacquard"
+   ],
+   "entrees": [
+    {
+     "citation": "L'aboutissement technique du livre : un métier à tisser capable de reproduire mécaniquement, fil à fil, les motifs engendrés par les carrés magiques.",
+     "source": "lexique.html",
+     "locator": "",
+     "nature": "auteur"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "terme": "Carter",
+   "statut": "défini par l'auteur",
+   "couvre": [
+    "Carter"
+   ],
+   "entrees": [
+    {
+     "citation": "Carter est un encodage stéganographique qui écrit un message chiffré dans une grille de symboles, aux positions désignées par un référent public — les carrés solaires ou les 360 calques.",
+     "source": "lexique.html",
+     "locator": "",
+     "nature": "auteur"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "terme": "Livrée",
+   "statut": "défini par l'auteur",
+   "couvre": [
+    "Livrée"
+   ],
+   "entrees": [
+    {
+     "citation": "Au sens ancien du terme : l'habit distinctif porté en signe d'appartenance",
+     "source": "lexique.html",
+     "locator": "",
+     "nature": "auteur"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "terme": "Verticalité",
+   "statut": "défini par l'auteur",
+   "couvre": [
+    "verticalité"
+   ],
+   "entrees": [
+    {
+     "citation": "La notion philosophique qui traverse tout l'ouvrage : une élévation par paliers, où chaque forme géométrique se déploie à partir de la précédente.",
+     "source": "lexique.html",
+     "locator": "",
+     "nature": "auteur"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "terme": "Maïeutique",
+   "statut": "défini par l'auteur",
+   "couvre": [
+    "maïeutique"
+   ],
+   "entrees": [
+    {
+     "citation": "La méthode socratique par laquelle le livre transmet son savoir",
+     "source": "lexique.html",
+     "locator": "",
+     "nature": "auteur"
+    }
+   ],
+   "note": ""
+  }
+ ]
+}
