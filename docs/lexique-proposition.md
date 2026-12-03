@@ -5,7 +5,7 @@ Produit par `tools/lexique_depuis_depot.py --ecrire` ; chaque citation est retro
 ## Rapport
 
 - Termes inventoriés (data/lexique-termes.json) : **61**.
-- Termes avec une entrée sourcée ci-dessous : **35** — 19 définis par l'auteur, 4 définis dans le code ou les données, 6 sans définition formelle, 6 avec deux définitions ou plus (contradiction ou emplois différents).
+- Termes avec une entrée sourcée ci-dessous : **38** — 26 définis par l'auteur, 6 définis dans le code ou les données, 5 sans définition formelle, 1 avec deux définitions ou plus (contradiction ou emplois différents).
 - Termes inventoriés sans entrée (à définir avec l'auteur) : **11**.
 
 ## Tableau
@@ -18,21 +18,8 @@ Produit par `tools/lexique_depuis_depot.py --ecrire` ; chaque citation est retro
 | image (« 60 images du Yi King ») | défini par l'auteur | « chaque niveau reçoit l'une des 60 images (15 familles d'axes × 4 bases) » | `lexique.html` | 2026-12-01 | Anibal Amiot |
 |  |  | « L’ensemble des images à trois teintes se compose comme les hexagrammes de six niveaux. » | `book-viewer/la-livree-d-hermes-anibal-amiot-fr.pdf p. 88` | 2026-10-04 | Anibal Amiot |
 |  |  | « on choisit deux des 60 images du Yi King » | `creation-motifs-yi-king.html` | 2026-12-01 | Anibal Amiot |
-| calque | deux définitions | « Chaque ligne d'un hexagramme (Yin fixe, Yin mutant, Yang fixe, Yang mutant) correspond à un calque — une couche visuelle précise. » | `lexique.html` | 2026-12-01 | Anibal Amiot |
-|  |  | « le mélange de ces 12 niveaux ou calques engendre un échequier d’images » | `book-viewer/la-livree-d-hermes-anibal-amiot-fr.pdf p. 88` | 2026-10-04 | Anibal Amiot |
-|  |  | « Les 360 calques — 15 familles d'axes × 4 bases × 6 niveaux — forment 15 jeux de 24. » | `360-calques.html` | 2026-12-01 | Anibal Amiot |
-| couche | deux définitions | « Chaque ligne d'un hexagramme (Yin fixe, Yin mutant, Yang fixe, Yang mutant) correspond à un calque — une couche visuelle précise. » | `lexique.html` | 2026-12-01 | Anibal Amiot |
-|  |  | « Une famille combine des bases ; chaque couche fournit six niveaux. » | `360-calques.html` | 2026-12-01 | Anibal Amiot |
-|  |  | « chaque famille porte une couche par base (les « teintes » du référent) » | `tools/check_note_v6.py` | 2026-11-24 | Anibal Amiot |
-| famille | deux définitions | « 15 familles d'axes × 4 bases » | `lexique.html` | 2026-12-01 | Anibal Amiot |
-|  |  | « Lancez le dé à quatre faces : il choisit la famille. » | `360-calques.html` | 2026-12-01 | Anibal Amiot |
-|  |  | « les seize familles d'axes » | `docs/sources/2026-10-01/axes-niveaux-archive-v1.1/README.md` | 2026-10-01 | Anibal Amiot |
-|  |  | « Une FAMILLE est l'ensemble des grilles d'un cube que les 64 mots joignent entre elles (64 grilles). » | `tools/codage_six_traits_quatre_axes.py` | 2026-11-28 | Anibal Amiot |
 | bases YANG, YANG-MUT, YIN, YIN-MUT | défini par l'auteur | « Les bases : YANG (X), YANG-MUT (losange), YIN (grille), YIN-MUT (carré à croix). » | `360-calques.html` | 2026-12-01 | Anibal Amiot |
 |  |  | « D = YANG, D* = YANG-MUT, P = YIN, P* = YIN-MUT » | `tools/check_note_v6.py` | 2026-11-24 | Anibal Amiot |
-|  |  | « Comparée à sa forme fixe, la forme mut conserve la couleur des cases diagonales ou osature. » | `book-viewer/la-livree-d-hermes-anibal-amiot-fr.pdf p. 90` | 2026-10-04 | Anibal Amiot |
-| mut (mutant) | deux définitions | « MUT = décalée d'une demi-période (6 cases sur 12) » | `tools/check_note_v6.py` | 2026-11-24 | Anibal Amiot |
-|  |  | « Le système distingue chaque famille d'axes de sa mutante : une même figure décalée d'un quart de période, soit trois unités sur douze. » | `articles/axes-lignes-nodales.html` | 2026-12-01 | Anibal Amiot |
 |  |  | « Comparée à sa forme fixe, la forme mut conserve la couleur des cases diagonales ou osature. » | `book-viewer/la-livree-d-hermes-anibal-amiot-fr.pdf p. 90` | 2026-10-04 | Anibal Amiot |
 | monochrome | défini par l'auteur | « Monochrome — une teinte » | `fr/motifs/bases-yang-h0.html` | 2026-12-03 | Anibal Amiot |
 |  |  | « Une teinte, lue en clair et en foncé — un nivellement de luminance, pas trois couleurs dont deux grisées. » | `fr/motifs/bases-yang-h0.html` | 2026-12-03 | Anibal Amiot |
@@ -44,14 +31,8 @@ Produit par `tools/lexique_depuis_depot.py --ecrire` ; chaque citation est retro
 |  |  | « 256 grilles tricolores (V, M, O) du couple yang / yang_mut » | `data/corpus-256.json` | 2026-11-20 | Anibal Amiot |
 | quadricolore | sans définition formelle | « Les 64 assemblages occupent un damier 8 × 8 ; c'est la galerie Magic quadricolore, et ce sont les pages 053 à 058. » | `articles/formes-et-figures-transcription.html` | 2026-12-03 | Anibal Amiot |
 |  |  | « Les 64 motifs de Magic quadricolore rangés comme l'échiquier de la planche 047 » | `data/quadricolore-planche047.json` | 2026-10-08 | Anibal Amiot |
-| unifié / pattern unifié | deux définitions | « Un motif de 12 × 12 est dit unifié si le translater d'une demi-période — six cases dans les deux directions — revient à échanger ses deux images génératrices. » | `lexique.html` | 2026-12-01 | Anibal Amiot |
-|  |  | « le motif qui apparaît au centre et celui qui apparaît aux quatre coins, une fois le carré pavé, sont rigoureusement le même dessin — à un simple échange de teinte près. C'est cette propriété qu'on appelle ici pattern unifié » | `lexique.html` | 2026-12-01 | Anibal Amiot |
-|  |  | « Un seul critère décide : le critère du demi-décalage. » | `unified-patterns.html` | 2026-12-01 | Anibal Amiot |
-|  |  | « « Les coins font écho au centre » en est l'intuition, pas la définition. » | `unified-patterns.html` | 2026-12-01 | Anibal Amiot |
-|  |  | « Un assemblage est un unified pattern quand il garde sa forme en se décalant d'une demi-période en ligne et en colonne, à une transposition de teinte près. » | `articles/formes-et-figures-transcription.html` | 2026-12-03 | Anibal Amiot |
 | demi-décalage / demi-période | défini par l'auteur | « Un motif de 12 × 12 est dit unifié si le translater d'une demi-période — six cases dans les deux directions — revient à échanger ses deux images génératrices. » | `lexique.html` | 2026-12-01 | Anibal Amiot |
 |  |  | « Ce pour quoi je n'ai pas de terme attesté , et qui demande l'avis d'un sanskritiste plutôt qu'une trouvaille de ma part » | `articles/le-fil-et-le-carre.html` | 2026-12-01 | Anibal Amiot |
-| loi du tiers / harmonisation par tiers | sans définition formelle | « Sur les 256 du corpus, le partage est par tiers exact » | `docs/sources/2026-10-08/livraison-14.10/LIVRAISON.md` | 2026-10-08 | Anibal Amiot |
 | quatre miroirs | défini par l'auteur | « Les grilles unifiées invariantes par les quatre miroirs du carré forment 288 formes quand les axes passent entre les cases et 3 200 quand ils passent par les centres » | `unified-patterns.html` | 2026-12-01 | Anibal Amiot |
 | grammaire à six niveaux | défini dans le code ou les données | « Un cube (même teinte fixe, même socle : tools/orbites_produits_quatre_axes.py) PORTE la grammaire s'il existe une carte de six niveaux » | `tools/grammaire_six_niveaux_quatre_axes.py` | 2026-11-28 | Anibal Amiot |
 | code à six traits | défini dans le code ou les données | « Un mot de six traits dit quels blocs sont basculés ; basculer les six = le demi-décalage (6, 6). » | `tools/codage_six_traits_quatre_axes.py` | 2026-11-28 | Anibal Amiot |
@@ -73,8 +54,6 @@ Produit par `tools/lexique_depuis_depot.py --ecrire` ; chaque citation est retro
 |  |  | « PARAMÈTRE d'exécution, lu par le code, jamais une valeur supposée à » | `docs/REFERENT_FORMAT_V3.md` | 2026-09-21 | Anibal Amiot |
 | carré solaire | défini par l'auteur | « Un carré solaire est un carré magique d'ordre 6 construit directement à partir d'un coloriage de ses 36 cases en quatre couleurs, sans carré auxiliaire. » | `lexique.html` | 2026-12-01 | Anibal Amiot |
 | carré magique | défini par l'auteur | « Une grille de nombres où chaque ligne, chaque colonne et chaque diagonale additionnée donne toujours le même total. » | `lexique.html` | 2026-12-01 | Anibal Amiot |
-| arithmogéométrie | deux définitions | « L'arithmogéométrie est un mélange d'arithmétique et de géométrie, où l'une valide l'autre. » | `lexique.html` | 2026-12-01 | Anibal Amiot |
-|  |  | « L'arithmogéométrie est l'étude des nombres par leur disposition dans l'espace : un nombre est un arrangement de points, une somme est une figure. » | `lexique.html` | 2026-12-01 | Anibal Amiot |
 | tirage | défini par l'auteur | « Un tirage consiste à piocher un calque pour chacune des six positions d'un motif, exactement comme on tire un hexagramme au Yi-King. » | `lexique.html` | 2026-12-01 | Anibal Amiot |
 | Yi-King / hexagramme | défini par l'auteur | « Le Livre des Mutations chinois, fondé sur 64 figures à six traits (les hexagrammes), chacune combinant lignes pleines (Yang) et brisées (Yin). » | `lexique.html` | 2026-12-01 | Anibal Amiot |
 | Tissage Jacquard | défini par l'auteur | « L'aboutissement technique du livre : un métier à tisser capable de reproduire mécaniquement, fil à fil, les motifs engendrés par les carrés magiques. » | `lexique.html` | 2026-12-01 | Anibal Amiot |
@@ -82,58 +61,52 @@ Produit par `tools/lexique_depuis_depot.py --ecrire` ; chaque citation est retro
 | Livrée | défini par l'auteur | « Au sens ancien du terme : l'habit distinctif porté en signe d'appartenance » | `lexique.html` | 2026-12-01 | Anibal Amiot |
 | Verticalité | défini par l'auteur | « La notion philosophique qui traverse tout l'ouvrage : une élévation par paliers, où chaque forme géométrique se déploie à partir de la précédente. » | `lexique.html` | 2026-12-01 | Anibal Amiot |
 | Maïeutique | défini par l'auteur | « La méthode socratique par laquelle le livre transmet son savoir » | `lexique.html` | 2026-12-01 | Anibal Amiot |
+| arithmogéométrie | défini par l'auteur | « Arithmogéométrie : la combinaison de la géométrie et de l'arithmétique. Notion sans définition classique unique, dont la source remonte aux pythagoriciens (nombres figurés, gnomons, tétraktys). À ne pas confondre avec la géométrie arithmétique de la théorie des nombres. » | `message de l'auteur (prompt 335, 3 décembre 2026)` | non commité | Anibal Amiot |
+|  |  | « L'arithmogéométrie est une branche des mathématiques qui étudie les relations entre l'arithmétique et la géométrie. » | `https://lalanguefrancaise.com/dictionnaire/definition/arithmogeometrie` | non commité | Anibal Amiot |
+|  |  | « L'arithmogéométrie est un mélange d'arithmétique et de géométrie, où l'une valide l'autre. » | `lexique.html` | 2026-12-01 | Anibal Amiot |
+|  |  | « L'arithmogéométrie est l'étude des nombres par leur disposition dans l'espace : un nombre est un arrangement de points, une somme est une figure. » | `lexique.html` | 2026-12-01 | Anibal Amiot |
+|  |  | « Britannica, article « Pythagoreanism », section « Metaphysics and number theory » : nombres carrés par gnomons impairs, nombres oblongs, nombres triangulaires, tétraktys. Source pour l'origine pythagoricienne seulement, pas pour le mot. » | `https://www.britannica.com/topic/Pythagoreanism` | non commité | Anibal Amiot |
+| loi du tiers | défini par l'auteur | « Le système d'encodage a été étudié et vérifié pour l'harmonie 12/12/6/6 (quatre matrices de remplissage réparties en deux paires de 12 et deux paires de 6 éléments). » | `unified-patterns.html` | 2026-12-01 | Anibal Amiot |
+|  |  | « carrés d'ordre 6 : rouge 6, bleu 6, vert 12, jaune 12 — 256/256 » | `data/resultats-etablis.json` | 2026-12-01 | Anibal Amiot |
+| calque | défini par l'auteur | « chaque niveau reçoit l'une des 60 images (15 familles d'axes × 4 bases), soit 360 calques en tout » | `lexique.html` | 2026-12-01 | Anibal Amiot |
+|  |  | « Les 360 calques — 15 familles d'axes × 4 bases × 6 niveaux — forment 15 jeux de 24. » | `360-calques.html` | 2026-12-01 | Anibal Amiot |
+| couche (sens abandonné) | défini par l'auteur | « Chaque ligne d'un hexagramme (Yin fixe, Yin mutant, Yang fixe, Yang mutant) correspond à un calque — une couche visuelle précise. » | `lexique.html` | 2026-12-01 | Anibal Amiot |
+|  |  | « Une famille combine des bases ; chaque couche fournit six niveaux. » | `360-calques.html` | 2026-12-01 | Anibal Amiot |
+|  |  | « chaque famille porte une couche par base (les « teintes » du référent) » | `tools/check_note_v6.py` | 2026-11-24 | Anibal Amiot |
+| mut (mutant) | défini par l'auteur | « MUT = décalée d'une demi-période (6 cases sur 12) » | `tools/check_note_v6.py` | 2026-11-24 | Anibal Amiot |
+|  |  | « Comparée à sa forme fixe, la forme mut conserve la couleur des cases diagonales ou osature. » | `book-viewer/la-livree-d-hermes-anibal-amiot-fr.pdf p. 90` | 2026-10-04 | Anibal Amiot |
+| unifié / pattern unifié | défini par l'auteur | « Un motif de 12 × 12 est dit unifié si le translater d'une demi-période — six cases dans les deux directions — revient à échanger ses deux images génératrices. » | `lexique.html` | 2026-12-01 | Anibal Amiot |
+|  |  | « Un seul critère décide : le critère du demi-décalage. » | `unified-patterns.html` | 2026-12-01 | Anibal Amiot |
+|  |  | « Un assemblage est un unified pattern quand il garde sa forme en se décalant d'une demi-période en ligne et en colonne, à une transposition de teinte près. » | `articles/formes-et-figures-transcription.html` | 2026-12-03 | Anibal Amiot |
+| famille d'axes | deux définitions | « 15 familles d'axes × 4 bases » | `lexique.html` | 2026-12-01 | Anibal Amiot |
+|  |  | « les seize familles d'axes » | `docs/sources/2026-10-01/axes-niveaux-archive-v1.1/README.md` | 2026-10-01 | Anibal Amiot |
+| famille du jeu unifié | défini par l'auteur | « Lancez le dé à quatre faces : il choisit la famille. » | `360-calques.html` | 2026-12-01 | Anibal Amiot |
+|  |  | « Une famille combine des bases ; chaque couche fournit six niveaux. » | `360-calques.html` | 2026-12-01 | Anibal Amiot |
+|  |  | « 1 : {YANG} ; 2 : {YANG-MUT} ; 3 : {YIN, YANG} ; 4 : {YIN, YANG-MUT}. » | `360-calques.html` | 2026-12-01 | Anibal Amiot |
+| famille d'un cube (64 grilles) | défini dans le code ou les données | « Une FAMILLE est l'ensemble des grilles d'un cube que les 64 mots joignent entre elles (64 grilles). » | `tools/codage_six_traits_quatre_axes.py` | 2026-11-28 | Anibal Amiot |
+| famille de 32 formes | défini dans le code ou les données | « rangées par le code à six traits en 100 familles de 32 formes » | `research/index.html` | 2026-12-01 | Anibal Amiot |
 
 ## Contradictions et définitions multiples (je ne tranche pas)
 
-### calque
-
-- « Chaque ligne d'un hexagramme (Yin fixe, Yin mutant, Yang fixe, Yang mutant) correspond à un calque — une couche visuelle précise. » — `lexique.html`
-- « le mélange de ces 12 niveaux ou calques engendre un échequier d’images » — `book-viewer/la-livree-d-hermes-anibal-amiot-fr.pdf p. 88`
-- « Les 360 calques — 15 familles d'axes × 4 bases × 6 niveaux — forment 15 jeux de 24. » — `360-calques.html`
-
-CONTRADICTION À MONTRER : le lexique fait correspondre un calque à une LIGNE d'hexagramme dans un état (Yin/Yang, fixe/mutant) ; le livre appelle « niveaux ou calques » les 12 niveaux (6 yang + 6 yin) d'une image ; la page des calques le compte comme famille × base × niveau (360 = 60 images × 6 niveaux). Je ne tranche pas.
-
-### couche
-
-- « Chaque ligne d'un hexagramme (Yin fixe, Yin mutant, Yang fixe, Yang mutant) correspond à un calque — une couche visuelle précise. » — `lexique.html`
-- « Une famille combine des bases ; chaque couche fournit six niveaux. » — `360-calques.html`
-- « chaque famille porte une couche par base (les « teintes » du référent) » — `tools/check_note_v6.py`
-
-Le mot est toujours employé : synonyme de calque dans le lexique, synonyme de base dans la page des calques et dans check_note_v6.py. Le prompt le croyait abandonné dans ce sens.
-
-### famille
+### famille d'axes
 
 - « 15 familles d'axes × 4 bases » — `lexique.html`
-- « Lancez le dé à quatre faces : il choisit la famille. » — `360-calques.html`
 - « les seize familles d'axes » — `docs/sources/2026-10-01/axes-niveaux-archive-v1.1/README.md`
-- « Une FAMILLE est l'ensemble des grilles d'un cube que les 64 mots joignent entre elles (64 grilles). » — `tools/codage_six_traits_quatre_axes.py`
 
-Au moins quatre sens et deux comptes : (1) famille d'axes — quinze dans le lexique, SEIZE dans l'archive des axes (README v1.1 : à vérifier laquelle fait foi) ; (2) l'une des 4 familles du jeu unifié ({YANG}, {YANG-MUT}, {YIN, YANG}, {YIN, YANG-MUT}) ; (3) l'ensemble des 64 grilles que joignent les 64 mots d'un cube (109 familles de 64 grilles, soit 109 familles de 32 formes). À séparer dans le lexique.
+Entrée 1 sur 4. COMPTE À VÉRIFIER : quinze dans le lexique et le livre (15 natures, p. 88), seize dans le README de l'archive des axes v1.1. Je ne tranche pas.
 
-### mut (mutant)
+## Décisions de l'auteur appliquées (3 décembre 2026)
 
-- « MUT = décalée d'une demi-période (6 cases sur 12) » — `tools/check_note_v6.py`
-- « Le système distingue chaque famille d'axes de sa mutante : une même figure décalée d'un quart de période, soit trois unités sur douze. » — `articles/axes-lignes-nodales.html`
-- « Comparée à sa forme fixe, la forme mut conserve la couleur des cases diagonales ou osature. » — `book-viewer/la-livree-d-hermes-anibal-amiot-fr.pdf p. 90`
-
-CONTRADICTION À MONTRER : le code de la note dit « mut = décalée d'une demi-période (6 cases sur 12) » ; l'article des lignes nodales dit « décalée d'un quart de période, soit trois unités sur douze ». Les deux ne peuvent pas décrire la même opération. Je ne tranche pas.
-
-### unifié / pattern unifié
-
-- « Un motif de 12 × 12 est dit unifié si le translater d'une demi-période — six cases dans les deux directions — revient à échanger ses deux images génératrices. » — `lexique.html`
-- « le motif qui apparaît au centre et celui qui apparaît aux quatre coins, une fois le carré pavé, sont rigoureusement le même dessin — à un simple échange de teinte près. C'est cette propriété qu'on appelle ici pattern unifié » — `lexique.html`
-- « Un seul critère décide : le critère du demi-décalage. » — `unified-patterns.html`
-- « « Les coins font écho au centre » en est l'intuition, pas la définition. » — `unified-patterns.html`
-- « Un assemblage est un unified pattern quand il garde sa forme en se décalant d'une demi-période en ligne et en colonne, à une transposition de teinte près. » — `articles/formes-et-figures-transcription.html`
-
-DEUX FORMULATIONS dans le lexique : (a) centre et quatre coins (propriété), (b) translation d'une demi-période = échange des deux images génératrices (critère). La page Unified Patterns tranche elle-même : seul le critère du demi-décalage décide, « les coins font écho au centre » en est l'intuition.
-
-### arithmogéométrie
-
-- « L'arithmogéométrie est un mélange d'arithmétique et de géométrie, où l'une valide l'autre. » — `lexique.html`
-- « L'arithmogéométrie est l'étude des nombres par leur disposition dans l'espace : un nombre est un arrangement de points, une somme est une figure. » — `lexique.html`
-
-Deux formulations dans le lexique (FAQ et « définitions de référence ») : pas contradictoires, mais différentes.
+- **arithmogéométrie** : Définition principale : celle de l'auteur (3 décembre 2026). Les citations qui suivent sont secondaires : le dictionnaire cité ne donne ni date ni étymologie (indication de l'auteur) ; les deux formulations actuelles du lexique sont gardées avec leur source ; Britannica ne sert que pour l'origine pythagoricienne, pas pour le mot. À ne pas confondre avec la géométrie arithmétique (théorie des nombres).
+- **loi du tiers** : Décision : « loi du tiers = définition donnée par l'auteur, avec le décompte 6/6/12/12 du référent 256 ». Le décompte est cité (script tools/verify_comptes_couleurs.mjs, 256/256). LE TEXTE DE LA DÉFINITION lui-même n'est pas dans le dépôt : à fournir par l'auteur, je ne l'écris pas. Les mots « loi du tiers » et « harmonisation par tiers » n'ont aucune occurrence dans le dépôt.
+- **calque** : Décision : un calque est l'un des 360 (60 images × 6 niveaux). Formulations à reprendre pour s'y conformer (non modifiées) : lexique.html « Chaque ligne d'un hexagramme (Yin fixe, Yin mutant, Yang fixe, Yang mutant) correspond à un calque — une couche visuelle précise » ; livre p. 88 « le mélange de ces 12 niveaux ou calques engendre un échequier d’images » (texte du livre : à signaler, non modifiable).
+- **couche (sens abandonné)** : Décision : « couche » est abandonné dans ce sens (calque, base). Les endroits à reprendre sont listés avec fichier et ligne dans docs/lexique-a-reprendre.md (aucun n'est modifié). Les sens sans rapport (couche cryptographique, couche d'un chiffrement, couches successives d'un gnomon) ne sont pas concernés.
+- **mut (mutant)** : Décision : mut = décalage d'une demi-période. À reprendre (non modifié) : les occurrences de « quart de période / trois unités sur douze » (articles/axes-lignes-nodales.html lignes 315 et 319 ; en/articles/axes-are-nodal-lines.html lignes 319 et 323), listées avec fichier et ligne dans docs/lexique-a-reprendre.md.
+- **unifié / pattern unifié** : Décision : la définition de la note JMA fait foi (translation d'une demi-période = échange des deux images génératrices). Le texte de la note JMA n'est pas dans le dépôt (voir figures-note-octet-pour-octet) : la formulation citée est celle du lexique, qui la reprend ; à comparer à la note. La formulation « centre et quatre coins » (lexique, « Carré d'ordre 12 et pattern unifié » ; unified-patterns.html : « Les coins font écho au centre ») est une intuition : à reprendre comme telle.
+- **famille d'axes** : Entrée 1 sur 4. COMPTE À VÉRIFIER : quinze dans le lexique et le livre (15 natures, p. 88), seize dans le README de l'archive des axes v1.1. Je ne tranche pas.
+- **famille du jeu unifié** : Entrée 2 sur 4 : quatre familles de bases dans le jeu unifié.
+- **famille d'un cube (64 grilles)** : Entrée 3 sur 4 : 109 familles de 64 grilles.
+- **famille de 32 formes** : Entrée 4 sur 4 : les 64 grilles d'une famille de cube donnent 32 formes ; 109 familles de 32 formes (9 entre les cases + 100 sur le milieu des cases, d'après le README des scripts de l'archive v1.3). Le chiffre 109 vient de ce README, pas de la page.
 
 ## Notes sur les autres termes
 
@@ -144,26 +117,34 @@ Deux formulations dans le lexique (FAQ et « définitions de référence ») : p
 - **bicolore** (sans définition formelle) : Employé et décrit (système à axes ; collection de 136 grilles lisibles), jamais défini comme tel.
 - **quadricolore** (sans définition formelle) : Nom d'une galerie (Magic quadricolore), jamais défini comme système.
 - **demi-décalage / demi-période** (défini par l'auteur) : Défini par le critère du lexique ; l'article « Le fil et le carré » dit que l'auteur n'a pas de terme attesté (sanskrit) pour le demi-décalage, la parité d'une case et la mutabilité d'un trait.
-- **loi du tiers / harmonisation par tiers** (sans définition formelle) : Aucun des deux termes (« loi du tiers », « harmonisation par tiers ») n'existe dans le dépôt : zéro occurrence. Seul le « partage par tiers exact » du corpus est cité (trois teintes à 48 cases chacune). La définition « monochrome = trois classes, loi du tiers » n'a donc aucune source ici.
 - **cubes affines** (sans définition formelle) : « Cube » est défini dans le code ; « affine » n'est défini nulle part, il nomme une propriété de la lecture binaire.
 - **parité** (défini dans le code ou les données) : Plusieurs usages (parité d'une figure, d'une case, d'un trait) ; l'auteur note lui-même n'avoir pas de terme attesté pour « la parité comme fonction d'une case ».
 - **bloc de 3 × 3** (défini par l'auteur) : Page 034 = numéro imprimé ; c'est la page 48 du PDF.
 - **« × 25 »** (sans définition formelle) : Le livre affiche « = x 25 » quatre fois (page 034, ordres 18 et 30) sans l'expliquer. Aucune autre source du dépôt ne le définit.
 - **croix ansée** (défini par l'auteur) : Trois formulations compatibles.
 - **EGO / ALTER** (sans définition formelle) : Noms des deux chiralités (les deux croix) ; employés, jamais définis.
+- **arithmogéométrie** (défini par l'auteur) : Définition principale : celle de l'auteur (3 décembre 2026). Les citations qui suivent sont secondaires : le dictionnaire cité ne donne ni date ni étymologie (indication de l'auteur) ; les deux formulations actuelles du lexique sont gardées avec leur source ; Britannica ne sert que pour l'origine pythagoricienne, pas pour le mot. À ne pas confondre avec la géométrie arithmétique (théorie des nombres).
+- **loi du tiers** (défini par l'auteur) : Décision : « loi du tiers = définition donnée par l'auteur, avec le décompte 6/6/12/12 du référent 256 ». Le décompte est cité (script tools/verify_comptes_couleurs.mjs, 256/256). LE TEXTE DE LA DÉFINITION lui-même n'est pas dans le dépôt : à fournir par l'auteur, je ne l'écris pas. Les mots « loi du tiers » et « harmonisation par tiers » n'ont aucune occurrence dans le dépôt.
+- **calque** (défini par l'auteur) : Décision : un calque est l'un des 360 (60 images × 6 niveaux). Formulations à reprendre pour s'y conformer (non modifiées) : lexique.html « Chaque ligne d'un hexagramme (Yin fixe, Yin mutant, Yang fixe, Yang mutant) correspond à un calque — une couche visuelle précise » ; livre p. 88 « le mélange de ces 12 niveaux ou calques engendre un échequier d’images » (texte du livre : à signaler, non modifiable).
+- **couche (sens abandonné)** (défini par l'auteur) : Décision : « couche » est abandonné dans ce sens (calque, base). Les endroits à reprendre sont listés avec fichier et ligne dans docs/lexique-a-reprendre.md (aucun n'est modifié). Les sens sans rapport (couche cryptographique, couche d'un chiffrement, couches successives d'un gnomon) ne sont pas concernés.
+- **mut (mutant)** (défini par l'auteur) : Décision : mut = décalage d'une demi-période. À reprendre (non modifié) : les occurrences de « quart de période / trois unités sur douze » (articles/axes-lignes-nodales.html lignes 315 et 319 ; en/articles/axes-are-nodal-lines.html lignes 319 et 323), listées avec fichier et ligne dans docs/lexique-a-reprendre.md.
+- **unifié / pattern unifié** (défini par l'auteur) : Décision : la définition de la note JMA fait foi (translation d'une demi-période = échange des deux images génératrices). Le texte de la note JMA n'est pas dans le dépôt (voir figures-note-octet-pour-octet) : la formulation citée est celle du lexique, qui la reprend ; à comparer à la note. La formulation « centre et quatre coins » (lexique, « Carré d'ordre 12 et pattern unifié » ; unified-patterns.html : « Les coins font écho au centre ») est une intuition : à reprendre comme telle.
+- **famille du jeu unifié** (défini par l'auteur) : Entrée 2 sur 4 : quatre familles de bases dans le jeu unifié.
+- **famille d'un cube (64 grilles)** (défini dans le code ou les données) : Entrée 3 sur 4 : 109 familles de 64 grilles.
+- **famille de 32 formes** (défini dans le code ou les données) : Entrée 4 sur 4 : les 64 grilles d'une famille de cube donnent 32 formes ; 109 familles de 32 formes (9 entre les cases + 100 sur le milieu des cases, d'après le README des scripts de l'archive v1.3). Le chiffre 109 vient de ce README, pas de la page.
 
 ## À définir avec l'auteur (inventoriés, sans entrée sourcée)
 
-- trigramme — 583 occurrence(s), 102 page(s)
-- stéganographie — 285 occurrence(s), 103 page(s)
-- tessellation / pavage — 569 occurrence(s), 171 page(s)
-- cellule — 286 occurrence(s), 116 page(s)
-- gamme — 121 occurrence(s), 34 page(s)
-- grille parfaite — 35 occurrence(s), 17 page(s)
-- lecture binaire — 65 occurrence(s), 40 page(s)
-- teinte — 456 occurrence(s), 132 page(s)
-- plaque — 267 occurrence(s), 48 page(s)
-- Chladni — 463 occurrence(s), 69 page(s)
+- trigramme — 602 occurrence(s), 103 page(s)
+- stéganographie — 287 occurrence(s), 104 page(s)
+- tessellation / pavage — 601 occurrence(s), 173 page(s)
+- cellule — 299 occurrence(s), 118 page(s)
+- gamme — 124 occurrence(s), 35 page(s)
+- grille parfaite — 51 occurrence(s), 19 page(s)
+- lecture binaire — 92 occurrence(s), 43 page(s)
+- teinte — 511 occurrence(s), 134 page(s)
+- plaque — 293 occurrence(s), 50 page(s)
+- Chladni — 477 occurrence(s), 72 page(s)
 - cymatique — 101 occurrence(s), 37 page(s)
 
 ## Limites

@@ -120,7 +120,7 @@ const CSS = `<style>
   .breadcrumb a{color:var(--dim);text-decoration:none;} .breadcrumb a:hover{color:var(--gold);} .breadcrumb .sep{margin:0 6px;opacity:.5;}
   .article-title{max-width:64ch;margin:0 auto 12px;font-size:calc(24px + var(--fs-bump));font-weight:400;line-height:1.35;text-align:center;}
   .article-sub{max-width:64ch;margin:12px auto 26px;color:var(--dim);font-size:calc(13px + var(--fs-bump));text-align:center;line-height:1.7;}
-  .article-terms{max-width:64ch;margin:0 auto 18px;color:var(--dim);font-size:calc(12px + var(--fs-bump));line-height:1.7;text-align:center;}
+  .article-terms, .lex-defs{max-width:64ch;margin:0 auto 18px;color:var(--dim);font-size:calc(12px + var(--fs-bump));line-height:1.7;text-align:center;}
   .fig-keys{display:block;margin-top:4px;color:var(--dim);font-size:calc(10px + var(--fs-bump));line-height:1.4;}
   .fiche-bloc{margin:34px auto;padding-top:22px;border-top:1px solid var(--line);max-width:80ch;}
   .fiche-bloc h2{color:var(--gold);font-size:calc(15px + var(--fs-bump));font-weight:400;letter-spacing:.02em;margin:0 0 12px;text-align:center;}
@@ -233,6 +233,7 @@ ${fil(lang, `${lang === 'fr' ? 'Forme' : 'Form'} ${k}`)}
 <p class="article-sub">${esc(t.intro(A, B))}</p>
 <p class="article-terms">${esc(t.termsPara)}</p>
 <p class="article-terms">${SYN.phraseSecret(lang)}</p>
+${SYN.lienDefinitions(lang)}
 
 <section class="fiche-bloc" id="quatre">
 <h2>${t.quatre}</h2>

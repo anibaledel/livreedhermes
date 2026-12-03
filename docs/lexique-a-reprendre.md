@@ -1,0 +1,515 @@
+# Endroits à reprendre pour appliquer les décisions du 3 décembre 2026 (prompt 335)
+
+Liste produite par `python3 -I tools/lexique_depuis_depot.py --reprendre`. **Aucun fichier n'est modifié** : fichier, ligne, texte de la ligne. Les pages traduites reprennent ces mots dans leur langue : à reprendre avec la page française.
+
+## mut = décalage d'une demi-période : « quart de période » / « trois unités sur douze » à reprendre
+
+5 ligne(s) dans 3 fichier(s).
+
+- `articles/axes-lignes-nodales.html:315` — <p>Le système distingue chaque famille d'axes de sa <b>mutante</b> : une même figure décalée d'un quart de période, soit trois unités sur douze.</p>
+- `articles/axes-lignes-nodales.html:319` — <p>Une plaque <b>encastrée</b> ne peut pas bouger à ses bords : ils sont des nœuds. Une plaque <b>libre</b> y vibre au maximum : ils sont des ventres. Les deux plaques on
+- `en/articles/axes-are-nodal-lines.html:319` — <p>The system distinguishes each family of axes from its <b>mutant</b>: the same figure shifted by a quarter period, that is, three units out of twelve.</p>
+- `en/articles/axes-are-nodal-lines.html:323` — <p>A <b>clamped</b> plate cannot move at its edges: they are nodes. A <b>free</b> plate vibrates there at its maximum: they are antinodes. The two plates have the same mo
+- `lexique.html:753` — <p class="profile-text lex-note">Décision : mut = décalage d'une demi-période. À reprendre (non modifié) : les occurrences de « quart de période / trois unités sur douze 
+
+## unifié : formulation « centre et quatre coins » (intuition) à ne plus donner comme définition
+
+24 ligne(s) dans 11 fichier(s).
+
+- `TODO-RELECTURE.md:1290` — - **Définition de « les coins font écho au centre »** : tirée de `tools/filtre_unified.py` (Théorème 2 de la note du demi-décalage) : une construction est retenue si la g
+- `articles/reminiscence-caillou-carre.html:314` — <p>Le second temps ne concerne que des couleurs et des directions : quatre couleurs, quatre sens de remplissage depuis les quatre coins de la grille. Aucune référence, à 
+- `data/llms-full-qr.json:8` — ["Qu'est-ce qu'un pattern unifié ?", "Un carré magique d'ordre 12 dont le motif central et celui des quatre coins, une fois pavé, sont identiques à un échange de teinte p
+- `data/outils-langues/galerie-patterns-unifies.json:89` — "fr": "Les Unified Patterns sont des cellules de tessellation où les coins font écho au centre, afin de générer la fréquence d'un seul motif.",
+- `data/outils-langues/galerie-patterns-unifies.json:103` — "fr": "Un seul critère décide : le critère du demi-décalage. Un motif est unifié lorsque son décalage de six cases, horizontalement et verticalement, produit exactement l
+- `data/outils-langues/galerie-patterns-unifies.json:313` — "fr": "<b>Intuition, sans valeur de définition :</b> « les coins font écho au centre » — le décalage d'une demi-période amène le centre sur les coins, et le critère deman
+- `data/outils-langues/unified-patterns.json:33` — "fr": "Les Unified Patterns sont des cellules de tessellation où les coins font écho au centre, afin de générer la fréquence d'un seul motif.",
+- `data/outils-langues/unified-patterns.json:47` — "fr": "Un seul critère décide : le critère du demi-décalage. Un motif est unifié lorsque son décalage de six cases, horizontalement et verticalement, produit exactement l
+- `en/articles/reminiscence-pebble-square.html:318` — <p>The second stage concerns colours and directions only: four colours, four directions of filling from the four corners of the grid. No reference, at any moment, to the 
+- `galerie-patterns-unifies.html:221` — "text": "Les Unified Patterns sont des cellules de tessellation où les coins font écho au centre, afin de générer la fréquence d'un seul motif."
+- `galerie-patterns-unifies.html:229` — "text": "Un seul critère décide : le critère du demi-décalage. Un motif est unifié lorsque son décalage de six cases, horizontalement et verticalement, produit exactement
+- `galerie-patterns-unifies.html:410` — <p><b>Intuition, sans valeur de définition :</b> « les coins font écho au centre » — le décalage d'une demi-période amène le centre sur les coins, et le critère demande q
+- `galerie-patterns-unifies.html:420` — <p>Les Unified Patterns sont des cellules de tessellation où les coins font écho au centre, afin de générer la fréquence d'un seul motif.</p>
+- `galerie-patterns-unifies.html:424` — <p>Un seul critère décide : le critère du demi-décalage. Un motif est unifié lorsque son décalage de six cases, horizontalement et verticalement, produit exactement la gr
+- `lexique.html:28` — { "@type": "DefinedTerm", "name": "Pattern unifié", "description": "Carré magique d'ordre 12 dont le motif central et celui des quatre coins, une fois pavé, sont rigoureu
+- `lexique.html:35` — { "@type": "DefinedTerm", "name": "Unified Patterns", "description": "Cellules de tessellation où les coins font écho au centre, afin de générer la fréquence d'un seul mo
+- `lexique.html:457` — <p class="profile-text">En assemblant quatre carrés d'ordre 6 (quatre croix ansées), on obtient un carré d'ordre 12 — la structure sur laquelle reposent la plupart des mo
+- `lexique.html:763` — <p class="profile-text lex-note">Décision : la définition de la note JMA fait foi (translation d'une demi-période = échange des deux images génératrices). Le texte de la 
+- `llms-full.txt:158` — Un carré magique d'ordre 12 dont le motif central et celui des quatre coins, une fois pavé, sont identiques à un échange de teinte près. Les 256 motifs qui ont une page n
+- `tools/tous_croisements.py:32` — La jonction des quatre coins reproduit alors le centre, et le pavage
+- `unified-patterns.html:269` — "text": "Les Unified Patterns sont des cellules de tessellation où les coins font écho au centre, afin de générer la fréquence d'un seul motif."
+- `unified-patterns.html:277` — "text": "Un seul critère décide : le critère du demi-décalage. Un motif est unifié lorsque son décalage de six cases, horizontalement et verticalement, produit exactement
+- `unified-patterns.html:426` — <p>Les Unified Patterns sont des cellules de tessellation où les coins font écho au centre, afin de générer la fréquence d'un seul motif.</p>
+- `unified-patterns.html:430` — <p>Un seul critère décide : le critère du demi-décalage. Un motif est unifié lorsque son décalage de six cases, horizontalement et verticalement, produit exactement la gr
+
+## calque : « couche visuelle » et « niveaux ou calques » à reprendre
+
+5 ligne(s) dans 2 fichier(s).
+
+- `fr/livre/chapitre-7/index.html:325` — <p>Chacune de ces 15 natures engendre des échéquiers d’images à partir d’une image correspondante et de son antipode(image inversant les trois teintes). L’ensemble des im
+- `lexique.html:462` — <p class="profile-text">Chaque ligne d'un hexagramme (Yin fixe, Yin mutant, Yang fixe, Yang mutant) correspond à un <b>calque</b> — une couche visuelle précise. Un <b>tir
+- `lexique.html:734` — <p class="profile-text lex-note">Décision : un calque est l'un des 360 (60 images × 6 niveaux). Formulations à reprendre pour s'y conformer (non modifiées) : lexique.html
+- `lexique.html:740` — <p class="profile-text">« Chaque ligne d'un hexagramme (Yin fixe, Yin mutant, Yang fixe, Yang mutant) correspond à un calque — une couche visuelle précise. »<br><span cla
+- `lexique.html:1347` — "description": "Chaque ligne d'un hexagramme (Yin fixe, Yin mutant, Yang fixe, Yang mutant) correspond à un calque — une couche visuelle précise.",
+
+## couche : sens « calque / base » à reprendre (hors couche cryptographique, gnomon, etc.)
+
+458 ligne(s) dans 105 fichier(s).
+
+- `360-calques.html:435` — <p data-i18n="juIntro">Un sous-ensemble des 360 calques qui ne produit que des motifs unifiés : 96 plaques, 512 grilles, 256 pavages. Les bases : YANG (X), YANG-MUT (losa
+- `360-calques.html:438` — <li data-i18n="juP2">Lancez la pièce pour le couple : face = YANG et YANG-MUT ; pile = YIN et YIN-MUT. La première couche du couple est la fixe, la seconde la mut.</li>
+- `360-calques.html:702` — juIntro:"Un sous-ensemble des 360 calques qui ne produit que des motifs unifiés : 96 plaques, 512 grilles, 256 pavages. Les bases : YANG (X), YANG-MUT (losange), YIN (gri
+- `360-calques.html:704` — juP2:"Lancez la pièce pour le couple : face = YANG et YANG-MUT ; pile = YIN et YIN-MUT. La première couche du couple est la fixe, la seconde la mut.",
+- `360-calques.html:717` — juStNiveau:"Niveau {i} : {p} → plaque {couche} ({bit}).",
+- `360-calques.html:732` — juPlaque:"{f} · {couche} · niveau {i}",
+- `360-calques.html:778` — juStNiveau:"Level {i}: {p} → {couche} plate ({bit}).",
+- `360-calques.html:793` — juPlaque:"{f} · {couche} · level {i}",
+- `360-calques.html:840` — juStNiveau:"Nivel {i}: {p} → placa {couche} ({bit}).",
+- `360-calques.html:855` — juPlaque:"{f} · {couche} · nivel {i}",
+- `360-calques.html:900` — juStNiveau:"ระดับ {i}: {p} → แผ่น {couche} ({bit})",
+- `360-calques.html:915` — juPlaque:"{f} · {couche} · ระดับ {i}",
+- `360-calques.html:1268` — 46:"Au sein de la Terre croît le bois : l'image de la poussée vers le haut. La graine, invisible sous la surface, pousse patiemment vers la lumière sans jamais brûler les
+- `360-calques.html:2091` — for(const p of donnees.plaques){ const li = document.createElement('li'); li.textContent = remplir(t('juPlaque'), { f: FAMILLES_AFFICHEES[p.famille], couche: p.couche, i:
+- `360-calques.html:2102` — lancers.forEach((b, i) => statut.push(remplir(t('juStNiveau'), { i: i + 1, p: t(b ? 'juFace' : 'juPile'), couche: couples[couple][b ? 0 : 1], bit: b })));
+- `BENCHMARKS_ARM64.md:24` — **Note de périmètre :** les lignes Ed25519 mesurent une couche identité
+- `BENCHMARKS_ARM64.md:34` — ## Couche Carter stégano (pure-Python) — message 65 caractères, grille 90×90
+- `BENCHMARKS_ARM64.md:58` — la couche Carter est presque entièrement du remplissage CSPRNG
+- `articles/encodeur-cacher-n-est-pas-proteger.html:304` — <p>D'où l'ordre des opérations. Chiffrer d'abord, dissimuler ensuite. La première couche résiste à celui qui sait ; la seconde évite d'attirer l'attention de celui qui ne
+- `articles/le-fil-et-le-carre.html:311` — <p>Quand j'ai commencé à construire des carrés par superposition de couches, je ne savais pas que la même opération portait un nom en sanskrit depuis sept siècles. Elle s
+- `assets/animation-collection.js:158` — function couche(ctx, quoi) { if (quoi === 'carton') carton(ctx); else paver(ctx, tuiles[quoi]); }
+- `assets/animation-collection.js:167` — couche(ctx, m.i);
+- `assets/animation-collection.js:168` — if (m.a > 0) { ctx.globalAlpha = m.a; couche(ctx, m.suivant); ctx.globalAlpha = 1; }
+- `assets/bicolore-axes.js:260` — // couche de tracé en a besoin des deux (loi 2 du générateur v2).
+- `assets/bicolore-axes.js:307` — // couche de tracé ont besoin des deux. Table verifiee contre
+- `assets/jeu-unifie.js:5` — // Même fonction Φ que la galerie tricolore et les fonds d'écran (hexagramGrid) : à chaque niveau, un trait plein (bit 1) prend la plaque de la couche FIXE (A), un trait 
+- `assets/jeu-unifie.js:6` — // de la couche MUT (B) ; n = Σ bit_i · 2^(i−1), niveau 1 d'abord. tools/check_moteur_jeu_unifie.mjs compare les 512 grilles à celles de la galerie, cellule par cellule.
+- `assets/jeu-unifie.js:18` — cases.set(`${p.famille}/${p.couche}/${p.niveau}`, m);
+- `assets/musique-chladni-moteur.js:698` — * La couche continue du mode VJ : à chaque image, des grandeurs qui suivent l'énergie des graves et des aigus, pour que l'écran ne reste jamais figé entre
+- `assets/musique-chladni-textes.js:17` — ficheEtendue: 'quatre axes de miroir ; couche nouvelle, hors du jeu de plaques actuel',
+- `assets/musique-chladni-ui.js:55` — const A = { auto: M.creerGainAuto(), couche: M.creerCoucheContinue(), gainAnalyse: null, ctx: null, an8: null, an2: null, entree: null, sortie: null, dest: null, el: null
+- `assets/musique-chladni-ui.js:166` — const c = this.cfg, pal = couleurs(c), d = this.dernier, cc = S.vj && S.source && !calmeEffectif() ? S.cc : null; // la couche continue du mode VJ (échelle, rotation, tei
+- `assets/musique-chladni-ui.js:193` — if (S.vj && premier) S.cc = A.couche.pas(premier.pr.lisse, S.tSim);
+- `assets/musique-chladni-ui.js:346` — S.source = null; S.ia = false; A.auto.reinitialiser(); A.couche.reinitialiser(); S.niveau = 0; S.seuilSilence = M.SEUIL_ENERGIE; if (A.gainAnalyse) A.gainAnalyse.gain.val
+- `assets/musique-chladni-ui.js:352` — S.source = source; S.etat = etat; S.ia = ia; S.tSim = 0; S.nbAttaques = 0; A.auto.reinitialiser(); A.couche.reinitialiser(); A.sortie.gain.value = audible ? 1 : 0; detect
+- `assets/musique-chladni-ui.js:705` — function activerVJ(oui) { // le mode VJ : des réglages plus vifs et la couche continue ; il ne s'active que par ce choix explicite
+- `assets/musique-chladni-ui.js:709` — S.vj = true; S.intervalle = V.intervalleMin; S.hysteresis = V.hysteresis; S.tenueMin = V.tenueMin; S.fondu = V.fondu; S.lissage = V.lissage; A.couche.reinitialiser();
+- `assets/pavane-textes.js:17` — contrasteRefus: 'Ces deux couleurs sont trop proches : choisissez-en deux plus contrastées.', trace: 'Tracé rouge', etendu: 'Formes étendues (256 de plus, à quatre axes)'
+- `assets/pavane-ui.js:83` — let reduit = reduitMq.matches \|\| etat.reduit, enPause = attenteAck, ids = [], defile = null, chef = null, idCourant = null, minuteur = null, rafId = null, couche = 0, der
+- `assets/pavane-ui.js:107` — const couches = [el('div', { class: 'pv-couche' }), el('div', { class: 'pv-couche' })];
+- `assets/pavane-ui.js:108` — const scene = el('div', { class: 'pv-scene', role: 'img', 'aria-label': T('scene'), tabindex: '0' }, ...couches);
+- `assets/pavane-ui.js:166` — const prochaine = couches[1 - couche], actuelle = couches[couche];
+- `assets/pavane-ui.js:169` — prochaine.classList.add('visible'); actuelle.classList.remove('visible'); couche = 1 - couche;
+- `creation-motifs-yi-king.html:842` — // la couche qui joue le rôle de A (celle qui reçoit trait=1, ici gridYang/Créateur).
+- `data/codes.json:519` — "role": "Vérification de la Section 7 (« Beyond the corpus: crossing families ») : toutes les paires de couches, pavage simple, orbites de Γ, condition de sommet (Proposi
+- `data/codes.json:2670` — "role": "Garde-fou : data/fonds_ecran_v1.json porte bien les 15 familles × 4 natures (60 couches) et le corpus qui en découle, sur le modèle de tools/check_referent_bande
+- `data/codes.json:4587` — "role": "la lecture binaire du corpus (assets/lecture-binaire.js) appliquée aux couples de couches à quatre axes de data/couches-quatre-axes.json (tools/formes_quatre_axe
+- `data/codes.json:4652` — "role": "Générateur de data/fonds_ecran_v1.json Lit data/referent_360_v3.json (360 cartes, 15 familles × 4 natures × 6 niveaux — la source complète, celle que la note \"A
+- `data/codes.json:5288` — "role": "garder le miroir sur d'autres jeux de couches (suite de tools/corpus_miroir.py).",
+- `data/couches-quatre-axes.json:2` — "_doc": "Les couples de couches {A, B = π∘A} symétriques par les quatre réflexions de la carte des six niveaux, avec A∘σ = π∘A et 48 / 48 / 48 (python3 tools/formes_quatr
+- `data/formes-quatre-axes-288.json:1` — {"_doc":"Les formes à quatre axes de miroir dont le couple de couches a ses 64 grilles parfaites à la lecture binaire (node tools/formes_quatre_axes_lecture.mjs, depuis d
+- `data/jeu-unifie-96.json:293` — "couche": "YANG",
+- `data/jeu-unifie-96.json:405` — "couche": "YANG",
+- `data/jeu-unifie-96.json:517` — "couche": "YANG",
+- `data/jeu-unifie-96.json:629` — "couche": "YANG",
+- `data/jeu-unifie-96.json:741` — "couche": "YANG",
+- `data/jeu-unifie-96.json:853` — "couche": "YANG",
+- `data/jeu-unifie-96.json:965` — "couche": "YANG-MUT",
+- `data/jeu-unifie-96.json:1077` — "couche": "YANG-MUT",
+- `data/jeu-unifie-96.json:1189` — "couche": "YANG-MUT",
+- `data/jeu-unifie-96.json:1301` — "couche": "YANG-MUT",
+- `data/jeu-unifie-96.json:1413` — "couche": "YANG-MUT",
+- `data/jeu-unifie-96.json:1525` — "couche": "YANG-MUT",
+- `data/jeu-unifie-96.json:1637` — "couche": "YIN",
+- `data/jeu-unifie-96.json:1749` — "couche": "YIN",
+- `data/jeu-unifie-96.json:1861` — "couche": "YIN",
+- `data/jeu-unifie-96.json:1973` — "couche": "YIN",
+- `data/jeu-unifie-96.json:2085` — "couche": "YIN",
+- `data/jeu-unifie-96.json:2197` — "couche": "YIN",
+- `data/jeu-unifie-96.json:2309` — "couche": "YIN-MUT",
+- `data/jeu-unifie-96.json:2421` — "couche": "YIN-MUT",
+- `data/jeu-unifie-96.json:2533` — "couche": "YIN-MUT",
+- `data/jeu-unifie-96.json:2645` — "couche": "YIN-MUT",
+- `data/jeu-unifie-96.json:2757` — "couche": "YIN-MUT",
+- `data/jeu-unifie-96.json:2869` — "couche": "YIN-MUT",
+- `data/jeu-unifie-96.json:2981` — "couche": "YANG",
+- `data/jeu-unifie-96.json:3093` — "couche": "YANG",
+- `data/jeu-unifie-96.json:3205` — "couche": "YANG",
+- `data/jeu-unifie-96.json:3317` — "couche": "YANG",
+- `data/jeu-unifie-96.json:3429` — "couche": "YANG",
+- `data/jeu-unifie-96.json:3541` — "couche": "YANG",
+- `data/jeu-unifie-96.json:3653` — "couche": "YANG-MUT",
+- `data/jeu-unifie-96.json:3765` — "couche": "YANG-MUT",
+- `data/jeu-unifie-96.json:3877` — "couche": "YANG-MUT",
+- `data/jeu-unifie-96.json:3989` — "couche": "YANG-MUT",
+- `data/jeu-unifie-96.json:4101` — "couche": "YANG-MUT",
+- `data/jeu-unifie-96.json:4213` — "couche": "YANG-MUT",
+- `data/jeu-unifie-96.json:4325` — "couche": "YIN",
+- `data/jeu-unifie-96.json:4437` — "couche": "YIN",
+- `data/jeu-unifie-96.json:4549` — "couche": "YIN",
+- `data/jeu-unifie-96.json:4661` — "couche": "YIN",
+- `data/jeu-unifie-96.json:4773` — "couche": "YIN",
+- `data/jeu-unifie-96.json:4885` — "couche": "YIN",
+- `data/jeu-unifie-96.json:4997` — "couche": "YIN-MUT",
+- `data/jeu-unifie-96.json:5109` — "couche": "YIN-MUT",
+- `data/jeu-unifie-96.json:5221` — "couche": "YIN-MUT",
+- `data/jeu-unifie-96.json:5333` — "couche": "YIN-MUT",
+- `data/jeu-unifie-96.json:5445` — "couche": "YIN-MUT",
+- `data/jeu-unifie-96.json:5557` — "couche": "YIN-MUT",
+- `data/jeu-unifie-96.json:5669` — "couche": "YANG",
+- `data/jeu-unifie-96.json:5781` — "couche": "YANG",
+- `data/jeu-unifie-96.json:5893` — "couche": "YANG",
+- `data/jeu-unifie-96.json:6005` — "couche": "YANG",
+- `data/jeu-unifie-96.json:6117` — "couche": "YANG",
+- `data/jeu-unifie-96.json:6229` — "couche": "YANG",
+- `data/jeu-unifie-96.json:6341` — "couche": "YANG-MUT",
+- `data/jeu-unifie-96.json:6453` — "couche": "YANG-MUT",
+- `data/jeu-unifie-96.json:6565` — "couche": "YANG-MUT",
+- `data/jeu-unifie-96.json:6677` — "couche": "YANG-MUT",
+- `data/jeu-unifie-96.json:6789` — "couche": "YANG-MUT",
+- `data/jeu-unifie-96.json:6901` — "couche": "YANG-MUT",
+- `data/jeu-unifie-96.json:7013` — "couche": "YIN",
+- `data/jeu-unifie-96.json:7125` — "couche": "YIN",
+- `data/jeu-unifie-96.json:7237` — "couche": "YIN",
+- `data/jeu-unifie-96.json:7349` — "couche": "YIN",
+- `data/jeu-unifie-96.json:7461` — "couche": "YIN",
+- `data/jeu-unifie-96.json:7573` — "couche": "YIN",
+- `data/jeu-unifie-96.json:7685` — "couche": "YIN-MUT",
+- `data/jeu-unifie-96.json:7797` — "couche": "YIN-MUT",
+- `data/jeu-unifie-96.json:7909` — "couche": "YIN-MUT",
+- `data/jeu-unifie-96.json:8021` — "couche": "YIN-MUT",
+- `data/jeu-unifie-96.json:8133` — "couche": "YIN-MUT",
+- `data/jeu-unifie-96.json:8245` — "couche": "YIN-MUT",
+- `data/jeu-unifie-96.json:8357` — "couche": "YANG",
+- `data/jeu-unifie-96.json:8469` — "couche": "YANG",
+- `data/jeu-unifie-96.json:8581` — "couche": "YANG",
+- `data/jeu-unifie-96.json:8693` — "couche": "YANG",
+- `data/jeu-unifie-96.json:8805` — "couche": "YANG",
+- `data/jeu-unifie-96.json:8917` — "couche": "YANG",
+- `data/jeu-unifie-96.json:9029` — "couche": "YANG-MUT",
+- `data/jeu-unifie-96.json:9141` — "couche": "YANG-MUT",
+- `data/jeu-unifie-96.json:9253` — "couche": "YANG-MUT",
+- `data/jeu-unifie-96.json:9365` — "couche": "YANG-MUT",
+- `data/jeu-unifie-96.json:9477` — "couche": "YANG-MUT",
+- `data/jeu-unifie-96.json:9589` — "couche": "YANG-MUT",
+- `data/jeu-unifie-96.json:9701` — "couche": "YIN",
+- `data/jeu-unifie-96.json:9813` — "couche": "YIN",
+- `data/jeu-unifie-96.json:9925` — "couche": "YIN",
+- `data/jeu-unifie-96.json:10037` — "couche": "YIN",
+- `data/jeu-unifie-96.json:10149` — "couche": "YIN",
+- `data/jeu-unifie-96.json:10261` — "couche": "YIN",
+- `data/jeu-unifie-96.json:10373` — "couche": "YIN-MUT",
+- `data/jeu-unifie-96.json:10485` — "couche": "YIN-MUT",
+- `data/jeu-unifie-96.json:10597` — "couche": "YIN-MUT",
+- `data/jeu-unifie-96.json:10709` — "couche": "YIN-MUT",
+- `data/jeu-unifie-96.json:10821` — "couche": "YIN-MUT",
+- `data/jeu-unifie-96.json:10933` — "couche": "YIN-MUT",
+- `data/outils-langues.json:271` — "fr": "Traité en 111 pages : méthode constructive originale pour les carrés magiques, de la croix ansée au tissu Jacquard. Carrés solaires, Pectoral, matrice des 360 couc
+- `data/outils-langues.json:351` — "fr": "Traité en 111 pages : méthode constructive originale pour les carrés magiques, de la croix ansée au tissu Jacquard. Carrés solaires, Pectoral, matrice des 360 couc
+- `data/outils-langues.json:441` — "fr": "Traité en 111 pages : méthode constructive originale pour les carrés magiques, de la croix ansée au tissu Jacquard. Carrés solaires, Pectoral, matrice des 360 couc
+- `data/outils-langues.json:531` — "fr": "Traité en 111 pages : méthode constructive originale pour les carrés magiques, de la croix ansée au tissu Jacquard. Carrés solaires, Pectoral, matrice des 360 couc
+- `data/outils-langues.json:621` — "fr": "Traité en 111 pages : méthode constructive originale pour les carrés magiques, de la croix ansée au tissu Jacquard. Carrés solaires, Pectoral, matrice des 360 couc
+- `data/outils-langues.json:711` — "fr": "Traité en 111 pages : méthode constructive originale pour les carrés magiques, de la croix ansée au tissu Jacquard. Carrés solaires, Pectoral, matrice des 360 couc
+- `data/patterns-unifies-fiches.json:2` — "_doc": "Les fiches calculées des 512 patterns unifiés et de leurs 128 formes (prompt 250), écrites par tools/fiches_unifies.py depuis data/referent_360_v3.json : rien n'
+- `data/patterns-unifies-fiches.json:18473` — "image": "Au sein de la Terre croît le bois : l'image de la poussée vers le haut. La graine, invisible sous la surface, pousse patiemment vers la lumière sans jamais brûl
+- `data/resultats-etablis.json:193` — "intitule": "1770 paires de couches, 113 280 constructions",
+- `data/resultats-etablis.json:3608` — " centre du quotient r = 2, couche la plus serrée r = 4 — deux objets distincts",
+- `data/resultats-etablis.json:3609` — " rayons des couches : [90, 70, 50, 30, 10] (ils décroissent de 20)",
+- `data/resultats-etablis.json:3610` — " ordre 8 (m = 4, pair) : la grille quotient n'a pas de centre ; rayons des couches [56, 40, 24, 8]"
+- `data/resultats-etablis.json:3962` — "intitule": "Les formes à quatre axes de miroir : 7 104 couches centrées sur la carte, 3 552 formes, dont les 32 du corpus",
+- `data/resultats-etablis.json:3964` — "texte": "Les couches symétriques par les quatre réflexions de la carte des six niveaux, avec A∘σ = π∘A pour une involution π des teintes et 48 / 48 / 48 cases par teinte
+- `data/resultats-etablis.json:3969` — "couches": 7104,
+- `data/resultats-etablis.json:3997` — "OK 7 104 couches à quatre axes (3 552 couples), 3 552 formes, dont les 32 formes à quatre axes du corpus."
+- `data/resultats-etablis.json:4008` — "texte": "Parmi les 3 552 couples de couches à quatre axes (résultat formes-quatre-axes), 288 ont leurs 64 grilles parfaites à la lecture binaire du corpus (lisibles, 72 
+- `data/resultats-etablis.json:4025` — "data/couches-quatre-axes.json",
+- `data/resultats-etablis.json:4043` — "note": "Calculé depuis data/couches-quatre-axes.json (tools/formes_quatre_axes.py --ecrire) et assets/lecture-binaire.js ; le script échoue si data/formes-quatre-axes-28
+- `data/resultats-etablis.json:4049` — "texte": "Parmi les grilles 12 × 12 à trois teintes, 48 / 48 / 48, un seul motif (g∘σ = π∘g, σ = (6, 6)) et quatre axes de miroir : 7 104 ont leurs axes entre les cases (
+- `data/resultats-etablis.json:4111` — "data/couches-quatre-axes.json",
+- `data/resultats-etablis.json:4177` — "data/couches-quatre-axes.json",
+- `data/resultats-etablis.json:4255` — "data/couches-quatre-axes.json",
+- `data/resultats-etablis.json:4341` — "data/couches-quatre-axes.json",
+- `data/resultats-etablis.json:4454` — "data/couches-quatre-axes.json",
+- `de/works/index.html:1203` — <li><a href="https://github.com/anibaledel/livreedhermes/blob/main/tools/formes_quatre_axes.py">tools/formes_quatre_axes.py</a> — <code>python3 tools/formes_quatre_axes.p
+- `docs/article-parallele-unified-patterns.md:7` — Une grille unifiée est une grille 12 × 12 à trois teintes (violet V, magenta M, orange O) construite avec une paire de couches (A, B), B = A∘σ, σ étant le demi-décalage (
+- `docs/article-parallele-unified-patterns.md:15` — **2.2. Le miroir caractérise exactement le corpus.** Les 96 cases mobiles se découpent en douze blocs de 8 cases, invariants par σ et par le quart de tour. Si chaque bloc
+- `docs/article-parallele-unified-patterns.md:17` — *Démonstration pour les miroirs centrés sur la carte.* Deux faits, vérifiés sur les quatre familles représentantes : (1) pour chacune des quatre réflexions ρ de la carte 
+- `docs/article-parallele-unified-patterns.md:21` — **2.4. Les formes à quatre axes, avec de nouvelles couches.** Si une couche est symétrique par les quatre réflexions de la carte des niveaux, les 64 grilles qu'elle engen
+- `docs/article-parallele-unified-patterns.md:23` — **2.5. Les socles possibles, exhaustivement dans cette classe.** Le socle est l'ensemble des cases fixes (A = B). Théoriquement, 336 unions d'orbites de 48 cases pourraie
+- `docs/article-parallele-unified-patterns.md:43` — **3.3. Hors de la classe des couches à quatre axes.** Les couches des quatre familles du corpus n'ont que les deux axes diagonaux. En ne prenant que ces deux axes (et σ, 
+- `docs/article-parallele-unified-patterns.md:47` — - **Formes à quatre axes de la carte** : aucune des 3 552 couches A, donc aucune des 576 grilles des 288 formes, n'admet d'habillage (aucune des 12 arêtes n'est satisfais
+- `docs/article-parallele-unified-patterns.md:48` — Les 256 formes nouvelles ne ferment donc pas le cube ; les 64 grilles du corpus à quatre axes qui le ferment ne viennent pas de couches à quatre axes.
+- `docs/article-parallele-unified-patterns.md:81` — - une forme étendue se montre elle-même (pas de négatif ni de membres), et sa fiche dit « quatre axes de miroir ; couche nouvelle, hors du jeu de plaques actuel » ;
+- `docs/article-parallele-unified-patterns.md:96` — 4. La construction **physique** des plaques des nouvelles couches n'est pas étudiée, ni leur intérêt avec l'objet : les formes nouvelles ne ferment pas le cube (3.4).
+- `docs/article-parallele-unified-patterns.md:100` — Outils : `tools/corpus_miroir.py`, `tools/miroir_autres_couches.py`, `tools/formes_quatre_axes.py`, `tools/formes_quatre_axes_lecture.mjs`, `tools/couverture_son.mjs`. Ap
+- `docs/captures/README.md:10` — - `quatre-axes-nouvelles-formes.png` : 256 formes à quatre axes de miroir hors du corpus (pavage 2 × 2), obtenues avec de nouvelles couches symétriques autour du centre d
+- `docs/convention-six-traits.md:20` — - **bases** : les quatre couches YIN, YIN-MUT, YANG, YANG-MUT ;
+- `docs/convention-six-traits.md:22` — - **fixe / mut** : dans un couple, la couche A (fixe : YANG, YIN) et la couche B (mut : YANG-MUT, YIN-MUT) ; un trait plein prend la couche A, un trait brisé la couche B.
+- `docs/jeu-unifie-note-depot.md:3` — Ce dépôt réunit un sous-ensemble du jeu complet des 360 calques. Il permet de composer les 512 grilles unifiées, soit 256 paires de phases. Les quatre familles retenues s
+- `docs/jeu-unifie-protocole.md:3` — Les bases : YANG (X), YANG-MUT (losange), YIN (grille), YIN-MUT (carré à croix). Une famille combine des bases ; chaque couche fournit six niveaux.
+- `docs/jeu-unifie-protocole.md:6` — 2. **Une pièce pour le couple.** Face : YANG et YANG-MUT. Pile : YIN et YIN-MUT. La première couche du couple est la fixe, la seconde la mut.
+- `docs/outils-site-v2.md:181` — branch number, dénombrement de configurations) à la couche géométrique.
+- `docs/triskele-cubes-rapport-spectre-d-abord.md:3` — Branche `claude/triskele-cubes` : rien sur `main`, rien de publié ni déposé. Remplace le prompt 325. Script : `tools/spectre_d_abord.py` (`--verifie` recompare à `docs/tr
+- `docs/voir-sa-musique-reactivite-rapport.md:48` — \| couche continue du mode VJ \| 5 ms \| ≈ 22 ms \|
+- `docs/voir-sa-musique-reactivite-rapport.md:50` — L'objectif du prompt (sous 100 ms) est atteint par le mode image et par la couche continue ; **les modes à attaque restent à environ 104 ms de décision (≈ 121 ms jusqu'au
+- `docs/voir-sa-musique-reactivite-rapport.md:77` — - **Couche continue** : à chaque image, échelle (1 à 1,06), rotation (±0,06 rad), teinte et luminosité qui suivent les graves et les aigus ; l'image est agrandie de 8 % p
+- `docs/voir-sa-musique-reactivite-rapport.md:84` — 3. **Mesure photosensible du mode VJ** : `tools/check_pavane_photosensible.mjs` est celui du site pour les trois modes ; le mode VJ et sa couche continue n'y sont pas, je
+- `en/360-layers/index.html:643` — juIntro:"Un sous-ensemble des 360 calques qui ne produit que des motifs unifiés : 96 plaques, 512 grilles, 256 pavages. Les bases : YANG (X), YANG-MUT (losange), YIN (gri
+- `en/360-layers/index.html:645` — juP2:"Lancez la pièce pour le couple : face = YANG et YANG-MUT ; pile = YIN et YIN-MUT. La première couche du couple est la fixe, la seconde la mut.",
+- `en/360-layers/index.html:658` — juStNiveau:"Niveau {i} : {p} → plaque {couche} ({bit}).",
+- `en/360-layers/index.html:673` — juPlaque:"{f} · {couche} · niveau {i}",
+- `en/360-layers/index.html:719` — juStNiveau:"Level {i}: {p} → {couche} plate ({bit}).",
+- `en/360-layers/index.html:734` — juPlaque:"{f} · {couche} · level {i}",
+- `en/360-layers/index.html:781` — juStNiveau:"Nivel {i}: {p} → placa {couche} ({bit}).",
+- `en/360-layers/index.html:796` — juPlaque:"{f} · {couche} · nivel {i}",
+- `en/360-layers/index.html:841` — juStNiveau:"ระดับ {i}: {p} → แผ่น {couche} ({bit})",
+- `en/360-layers/index.html:856` — juPlaque:"{f} · {couche} · ระดับ {i}",
+- `en/360-layers/index.html:1209` — 46:"Au sein de la Terre croît le bois : l'image de la poussée vers le haut. La graine, invisible sous la surface, pousse patiemment vers la lumière sans jamais brûler les
+- `en/360-layers/index.html:2032` — for(const p of donnees.plaques){ const li = document.createElement('li'); li.textContent = remplir(t('juPlaque'), { f: FAMILLES_AFFICHEES[p.famille], couche: p.couche, i:
+- `en/360-layers/index.html:2043` — lancers.forEach((b, i) => statut.push(remplir(t('juStNiveau'), { i: i + 1, p: t(b ? 'juFace' : 'juPile'), couche: couples[couple][b ? 0 : 1], bit: b })));
+- `en/create-a-pattern/index.html:784` — // la couche qui joue le rôle de A (celle qui reçoit trait=1, ici gridYang/Créateur).
+- `en/encoder/index.html:1147` — // Couche de confort passphrase → clé maître (PBKDF2-SHA256, 300 000
+- `en/encoder/index.html:1836` — // Python (seule la couche AEAD qui suit diverge, voir plus haut).
+- `en/three-colour-gallery/index.html:572` — // famille, donc le type se lit une fois, pas par couche).
+- `en/works/index.html:1216` — <li><a href="https://github.com/anibaledel/livreedhermes/blob/main/tools/formes_quatre_axes.py">tools/formes_quatre_axes.py</a> — <code>python3 tools/formes_quatre_axes.p
+- `en/yi-king-draw/index.html:980` — 46:"Au sein de la Terre croît le bois : l'image de la poussée vers le haut. La graine, invisible sous la surface, pousse patiemment vers la lumière sans jamais brûler les
+- `es/360-capas/index.html:643` — juIntro:"Un sous-ensemble des 360 calques qui ne produit que des motifs unifiés : 96 plaques, 512 grilles, 256 pavages. Les bases : YANG (X), YANG-MUT (losange), YIN (gri
+- `es/360-capas/index.html:645` — juP2:"Lancez la pièce pour le couple : face = YANG et YANG-MUT ; pile = YIN et YIN-MUT. La première couche du couple est la fixe, la seconde la mut.",
+- `es/360-capas/index.html:658` — juStNiveau:"Niveau {i} : {p} → plaque {couche} ({bit}).",
+- `es/360-capas/index.html:673` — juPlaque:"{f} · {couche} · niveau {i}",
+- `es/360-capas/index.html:719` — juStNiveau:"Level {i}: {p} → {couche} plate ({bit}).",
+- `es/360-capas/index.html:734` — juPlaque:"{f} · {couche} · level {i}",
+- `es/360-capas/index.html:781` — juStNiveau:"Nivel {i}: {p} → placa {couche} ({bit}).",
+- `es/360-capas/index.html:796` — juPlaque:"{f} · {couche} · nivel {i}",
+- `es/360-capas/index.html:841` — juStNiveau:"ระดับ {i}: {p} → แผ่น {couche} ({bit})",
+- `es/360-capas/index.html:856` — juPlaque:"{f} · {couche} · ระดับ {i}",
+- `es/360-capas/index.html:1209` — 46:"Au sein de la Terre croît le bois : l'image de la poussée vers le haut. La graine, invisible sous la surface, pousse patiemment vers la lumière sans jamais brûler les
+- `es/360-capas/index.html:2032` — for(const p of donnees.plaques){ const li = document.createElement('li'); li.textContent = remplir(t('juPlaque'), { f: FAMILLES_AFFICHEES[p.famille], couche: p.couche, i:
+- `es/360-capas/index.html:2043` — lancers.forEach((b, i) => statut.push(remplir(t('juStNiveau'), { i: i + 1, p: t(b ? 'juFace' : 'juPile'), couche: couples[couple][b ? 0 : 1], bit: b })));
+- `es/codificador/index.html:1147` — // Couche de confort passphrase → clé maître (PBKDF2-SHA256, 300 000
+- `es/codificador/index.html:1836` — // Python (seule la couche AEAD qui suit diverge, voir plus haut).
+- `es/crear-un-motivo/index.html:784` — // la couche qui joue le rôle de A (celle qui reçoit trait=1, ici gridYang/Créateur).
+- `es/galeria-tricolor/index.html:572` — // famille, donc le type se lit une fois, pas par couche).
+- `fr/formes/forme-007.html:199` — <p><strong>Image.</strong> Au sein de la Terre croît le bois : l'image de la poussée vers le haut. La graine, invisible sous la surface, pousse patiemment vers la lumière
+- `fr/formes/forme-039.html:200` — <p><strong>Image.</strong> Au sein de la Terre croît le bois : l'image de la poussée vers le haut. La graine, invisible sous la surface, pousse patiemment vers la lumière
+- `fr/formes/forme-071.html:199` — <p><strong>Image.</strong> Au sein de la Terre croît le bois : l'image de la poussée vers le haut. La graine, invisible sous la surface, pousse patiemment vers la lumière
+- `fr/formes/forme-103.html:200` — <p><strong>Image.</strong> Au sein de la Terre croît le bois : l'image de la poussée vers le haut. La graine, invisible sous la surface, pousse patiemment vers la lumière
+- `fr/motifs/bases-yang-h6.html:255` — <p>Au sein de la Terre croît le bois : l'image de la poussée vers le haut. La graine, invisible sous la surface, pousse patiemment vers la lumière sans jamais brûler les 
+- `fr/motifs/bases-yang-mut-h6.html:255` — <p>Au sein de la Terre croît le bois : l'image de la poussée vers le haut. La graine, invisible sous la surface, pousse patiemment vers la lumière sans jamais brûler les 
+- `fr/motifs/par2-yang-yin-mut-h6.html:255` — <p>Au sein de la Terre croît le bois : l'image de la poussée vers le haut. La graine, invisible sous la surface, pousse patiemment vers la lumière sans jamais brûler les 
+- `fr/motifs/par2-yin-mut-yang-mut-h6.html:255` — <p>Au sein de la Terre croît le bois : l'image de la poussée vers le haut. La graine, invisible sous la surface, pousse patiemment vers la lumière sans jamais brûler les 
+- `fr/motifs/par2-yin-yang-h6.html:255` — <p>Au sein de la Terre croît le bois : l'image de la poussée vers le haut. La graine, invisible sous la surface, pousse patiemment vers la lumière sans jamais brûler les 
+- `fr/motifs/par2-yin-yang-mut-h6.html:255` — <p>Au sein de la Terre croît le bois : l'image de la poussée vers le haut. La graine, invisible sous la surface, pousse patiemment vers la lumière sans jamais brûler les 
+- `fr/motifs/par3-sans-yang-h6.html:255` — <p>Au sein de la Terre croît le bois : l'image de la poussée vers le haut. La graine, invisible sous la surface, pousse patiemment vers la lumière sans jamais brûler les 
+- `fr/motifs/par3-sans-yang-mut-h6.html:255` — <p>Au sein de la Terre croît le bois : l'image de la poussée vers le haut. La graine, invisible sous la surface, pousse patiemment vers la lumière sans jamais brûler les 
+- `galerie-patterns-unifies.html:576` — // famille, donc le type se lit une fois, pas par couche).
+- `hexagrammes/6-sheng-la-poussee-vers-le-haut.html:254` — <p>Au sein de la Terre croît le bois : l'image de la poussée vers le haut. La graine, invisible sous la surface, pousse patiemment vers la lumière sans jamais brûler les 
+- `hi/works/index.html:1209` — <li><a href="https://github.com/anibaledel/livreedhermes/blob/main/tools/formes_quatre_axes.py">tools/formes_quatre_axes.py</a> — <code>python3 tools/formes_quatre_axes.p
+- `index.html:14` — <meta property="og:description" content="Traité en 111 pages : méthode constructive originale pour les carrés magiques, de la croix ansée au tissu Jacquard. Carrés solair
+- `it/works/index.html:1203` — <li><a href="https://github.com/anibaledel/livreedhermes/blob/main/tools/formes_quatre_axes.py">tools/formes_quatre_axes.py</a> — <code>python3 tools/formes_quatre_axes.p
+- `ja/works/index.html:1203` — <li><a href="https://github.com/anibaledel/livreedhermes/blob/main/tools/formes_quatre_axes.py">tools/formes_quatre_axes.py</a> — <code>python3 tools/formes_quatre_axes.p
+- `js/xchacha20poly1305.js:6` — * Port JS v3 — Étape 1.5, dernière primitive avant la couche format
+- `lexique.html:138` — "text": "Le système des 360 calques compose un motif par six choix binaires, un par niveau : la structure des 64 hexagrammes. Le site propose un tirage qui rend chaque he
+- `lexique.html:462` — <p class="profile-text">Chaque ligne d'un hexagramme (Yin fixe, Yin mutant, Yang fixe, Yang mutant) correspond à un <b>calque</b> — une couche visuelle précise. Un <b>tir
+- `lexique.html:734` — <p class="profile-text lex-note">Décision : un calque est l'un des 360 (60 images × 6 niveaux). Formulations à reprendre pour s'y conformer (non modifiées) : lexique.html
+- `lexique.html:737` — <section class="profile-section lex-terme" id="couche-sens-abandonne">
+- `lexique.html:738` — <h2>couche (sens abandonné)</h2>
+- `lexique.html:740` — <p class="profile-text">« Chaque ligne d'un hexagramme (Yin fixe, Yin mutant, Yang fixe, Yang mutant) correspond à un calque — une couche visuelle précise. »<br><span cla
+- `lexique.html:741` — <p class="profile-text">« Une famille combine des bases ; chaque couche fournit six niveaux. »<br><span class="lex-source">Source : <a href="https://anibal-amiot.com/360-
+- `lexique.html:742` — <p class="profile-text">« chaque famille porte une couche par base (les « teintes » du référent) »<br><span class="lex-source">Source : <a href="https://anibal-amiot.com/
+- `lexique.html:779` — <p class="profile-text">« Une famille combine des bases ; chaque couche fournit six niveaux. »<br><span class="lex-source">Source : <a href="https://anibal-amiot.com/360-
+- `lexique.html:1345` — "@id": "https://anibal-amiot.com/lexique.html#couche-sens-abandonne",
+- `lexique.html:1346` — "name": "couche (sens abandonné)",
+- `lexique.html:1347` — "description": "Chaque ligne d'un hexagramme (Yin fixe, Yin mutant, Yang fixe, Yang mutant) correspond à un calque — une couche visuelle précise.",
+- `lexique.html:1349` — "url": "https://anibal-amiot.com/lexique.html#couche-sens-abandonne",
+- `lexique.html:1528` — <p>Le système des 360 calques compose un motif par six choix binaires, un par niveau : la structure des 64 hexagrammes. Le site propose un tirage qui rend chaque hexagram
+- `llms-full.txt:18` — - 1770 paires de couches, 113 280 constructions — vérifié (journal déposé) — https://doi.org/10.5281/zenodo.22862110
+- `llms-full.txt:202` — - 1770 paires de couches, 113 280 constructions — verified (deposited log) — https://doi.org/10.5281/zenodo.22862110
+- `pour-les-agents.html:193` — <tr><td>1770 paires de couches, 113 280 constructions</td><td><a href="https://anibal-amiot.com/docs/sources/2026-10-08/half-shift-cube-v3/tools/croisements.py">docs/sour
+- `pour-les-agents.html:273` — <tr><td>Les formes à quatre axes de miroir : 7 104 couches centrées sur la carte, 3 552 formes, dont les 32 du corpus</td><td><a href="https://anibal-amiot.com/tools/form
+- `pt/works/index.html:1212` — <li><a href="https://github.com/anibaledel/livreedhermes/blob/main/tools/formes_quatre_axes.py">tools/formes_quatre_axes.py</a> — <code>python3 tools/formes_quatre_axes.p
+- `ru/works/index.html:1212` — <li><a href="https://github.com/anibaledel/livreedhermes/blob/main/tools/formes_quatre_axes.py">tools/formes_quatre_axes.py</a> — <code>python3 tools/formes_quatre_axes.p
+- `th/360-layers/index.html:643` — juIntro:"Un sous-ensemble des 360 calques qui ne produit que des motifs unifiés : 96 plaques, 512 grilles, 256 pavages. Les bases : YANG (X), YANG-MUT (losange), YIN (gri
+- `th/360-layers/index.html:645` — juP2:"Lancez la pièce pour le couple : face = YANG et YANG-MUT ; pile = YIN et YIN-MUT. La première couche du couple est la fixe, la seconde la mut.",
+- `th/360-layers/index.html:658` — juStNiveau:"Niveau {i} : {p} → plaque {couche} ({bit}).",
+- `th/360-layers/index.html:673` — juPlaque:"{f} · {couche} · niveau {i}",
+- `th/360-layers/index.html:719` — juStNiveau:"Level {i}: {p} → {couche} plate ({bit}).",
+- `th/360-layers/index.html:734` — juPlaque:"{f} · {couche} · level {i}",
+- `th/360-layers/index.html:781` — juStNiveau:"Nivel {i}: {p} → placa {couche} ({bit}).",
+- `th/360-layers/index.html:796` — juPlaque:"{f} · {couche} · nivel {i}",
+- `th/360-layers/index.html:841` — juStNiveau:"ระดับ {i}: {p} → แผ่น {couche} ({bit})",
+- `th/360-layers/index.html:856` — juPlaque:"{f} · {couche} · ระดับ {i}",
+- `th/360-layers/index.html:1209` — 46:"Au sein de la Terre croît le bois : l'image de la poussée vers le haut. La graine, invisible sous la surface, pousse patiemment vers la lumière sans jamais brûler les
+- `th/360-layers/index.html:2032` — for(const p of donnees.plaques){ const li = document.createElement('li'); li.textContent = remplir(t('juPlaque'), { f: FAMILLES_AFFICHEES[p.famille], couche: p.couche, i:
+- `th/360-layers/index.html:2043` — lancers.forEach((b, i) => statut.push(remplir(t('juStNiveau'), { i: i + 1, p: t(b ? 'juFace' : 'juPile'), couche: couples[couple][b ? 0 : 1], bit: b })));
+- `th/create-a-pattern/index.html:784` — // la couche qui joue le rôle de A (celle qui reçoit trait=1, ici gridYang/Créateur).
+- `th/encoder/index.html:1147` — // Couche de confort passphrase → clé maître (PBKDF2-SHA256, 300 000
+- `th/encoder/index.html:1836` — // Python (seule la couche AEAD qui suit diverge, voir plus haut).
+- `th/three-colour-gallery/index.html:572` — // famille, donc le type se lit une fois, pas par couche).
+- `tirage-livree-hermes.html:12` — <meta property="og:description" content="Traité en 111 pages : méthode constructive originale pour les carrés magiques, de la croix ansée au tissu Jacquard. Carrés solair
+- `tirage-livree-hermes.html:985` — 46:"Au sein de la Terre croît le bois : l'image de la poussée vers le haut. La graine, invisible sous la surface, pousse patiemment vers la lumière sans jamais brûler les
+- `tools/check_fiches_unifies.py:10` — magenta = YIN) ; pour chaque niveau, les 16 cases mobiles valent la couche A (bit 1) ou B (bit 0) de la famille ; la famille représentante est celle SANS YIN-MUT ; les fa
+- `tools/check_fonds_ecran_completude.py:6` — porte bien les 15 familles × 4 natures (60 couches) et le corpus qui en
+- `tools/check_fonds_ecran_completude.py:12` — une seule clé "bases", avec une seule couche chacune au lieu de quatre — 12
+- `tools/check_fonds_ecran_completude.py:13` — des 60 couches manquaient. Conséquence : le critère d'unification
+- `tools/check_fonds_ecran_completude.py:67` — problems.append(f"{n_couches} couches au total au lieu de {N_COUCHES_ATTENDU} "
+- `tools/check_fonds_ecran_completude.py:88` — print(f"OK : {len(familles)} familles, {n_couches} couches, "
+- `tools/check_jeu_unifie.py:8` — - le mapping : chaque plaque (famille, couche, niveau) a les mêmes cases que la couche du référent (tools/check_note_v6.py : familles, niveaux), sur les quatre familles r
+- `tools/check_jeu_unifie.py:37` — cases[(p['famille'], p['couche'], p['niveau'])] = {(r, c): TEINTE[col] for col in data['colors'] for r, c in p[col + '_positions']}
+- `tools/check_jeu_unifie.py:71` — couche = FAM[CLE_NOTE[p['famille']]][p['couche']]
+- `tools/check_jeu_unifie.py:72` — voulu = {(r, c): couche[r][c] for r in range(12) for c in range(12) if Lm[r][c] == p['niveau']}
+- `tools/check_jeu_unifie.py:75` — ok(mapping_ok, 'mapping : chacune des 96 plaques a les cases de sa couche et de son niveau dans le référent (famille, couche, niveau)')
+- `tools/check_note_v6.py:7` — Vocabulaire : les 4 BASES (YIN, YIN-MUT, YANG, YANG-MUT) ; une FAMILLE est un sous-ensemble non vide des 4 bases (15 familles) ; chaque famille porte une couche par base
+- `tools/check_note_v6.py:11` — 1. ANTIPODE. Dans les 15 familles, les 4 couches ont la même partition des 144 cases en 3 classes de 48 ; elles ne diffèrent que par une permutation de teintes :
+- `tools/check_note_v6.py:17` — Dans les 7 autres, la couche fixe est déjà invariante par σ et MUT n'en est que l'échange de deux teintes.
+- `tools/check_note_v6.py:21` — Usage : python3 tools/check_note_v6.py [--essai] --essai : une couche faussée, une famille déclarée à tort unifiée et un n̄ faux doivent être refusés
+- `tools/check_note_v6.py:51` — if f == 'BASES': # « YANG-MUT-YANG » : la famille d'une seule base (YANG-MUT), sa couche YANG
+- `tools/check_note_v6.py:133` — ko(f'partition en 3 classes de 48 commune aux 4 couches : {r["partitions"]} familles sur 15')
+- `tools/check_note_v6.py:176` — print('OK --essai : une couche faussée, un n̄ faux et une famille déclarée à tort sont refusés (3 sur 3).')
+- `tools/check_pavane_photosensible.mjs:85` — const op = [1, 0], cartesCouches = [carteDe(chgts[0].i), carteDe(chgts[0].i)]; let couche = 0, k = 1;
+- `tools/check_pavane_photosensible.mjs:88` — while (k < chgts.length && chgts[k].t * IPS <= f) { const autre = 1 - couche; cartesCouches[autre] = carteDe(chgts[k].i); couche = autre; k++; }
+- `tools/check_pavane_photosensible.mjs:89` — for (let c = 0; c < 2; c++) op[c] = c === couche ? Math.min(1, op[c] + pas) : Math.max(0, op[c] - pas);
+- `tools/check_pavane_photosensible.mjs:90` — const haut = couche, bas = 1 - couche;
+- `tools/check_pavane_ui.mjs:57` — const couche = [...app.querySelectorAll('.pv-couche.visible')][0];
+- `tools/check_pavane_ui.mjs:58` — return { motif: sc.dataset.motif, fond: couche ? couche.style.backgroundImage.length : 0, etat: window.__pavane.etat(), statut: app.querySelector('.pv-etat').textContent,
+- `tools/check_pavane_ui.mjs:77` — ok(s.fond > 200 && /image%20\|%3Cimage/.test(await page.$eval('.pv-couche.visible', (c) => c.style.backgroundImage)), `${nom} : la scène montre la figure (une image incorp
+- `tools/check_pavane_ui.mjs:93` — const lignes = await page.$eval('.pv-couche.visible', (c) => c.style.backgroundImage.length);
+- `tools/check_pavane_ui.mjs:98` — ok(/rendu=cases/.test(s.search) && !/%3Cimage/.test(await page.$eval('.pv-couche.visible', (c) => c.style.backgroundImage)), `${nom} : « Aplat » rend les cases (${s.searc
+- `tools/check_pavane_ui.mjs:252` — const etatP = (p) => p.evaluate(() => { const sc = document.querySelector('#app .pv-scene'), c = [...sc.querySelectorAll('.pv-couche.visible')][0]; return { motif: window
+- `tools/check_pavane_webkit.mjs:37` — const mo = () => page.evaluate(() => ({ motif: window.__pavane.motif(), enPause: window.__pavane.enPause(), image: document.querySelector('#app .pv-couche.visible').style
+- `tools/check_reactivite_voir_sa_musique.mjs:13` — // 4. Les petites fonctions du moteur : réactivité (0,5 = réglages d'origine), limiteur, plafond de changements par seconde, couche continue (valeurs bornées,
+- `tools/check_reactivite_voir_sa_musique.mjs:97` — for (let i = 0; i < 600; i++) { const w = new Float64Array(b.NS); for (let k = 0; k < b.NS; k++) w[k] = (1 + Math.sin(i / 5 + k)) * 0.01; const c = cc.pas(w, i * 0.033); 
+- `tools/check_reactivite_voir_sa_musique.mjs:98` — if (sauts > Math.ceil(600 * 0.033) * 3) ko(`la couche continue fait ${sauts} impulsions de luminosité en ${(600 * 0.033).toFixed(0)} s (3 par seconde au plus)`);
+- `tools/check_reactivite_voir_sa_musique.mjs:106` — console.log(`Réactivité de « Voir sa musique » conforme : ${MORCEAUX.length} morceaux × ${NIVEAUX.length} niveaux × 2 entrées, bruit, limiteur et couche continue.`);
+- `tools/corpus_256.mjs:48` — // ---- le référent : les familles et leurs couches (comme tools/filtre_unified.py) ----
+- `tools/corpus_256.mjs:51` — const couches = new Map();
+- `tools/corpus_256.mjs:54` — if (!couches.has(k)) couches.set(k, Array.from({ length: N }, () => Array(N).fill(null)));
+- `tools/corpus_256.mjs:55` — const g = couches.get(k);
+- `tools/corpus_256.mjs:59` — for (const [k, g] of couches) {
+- `tools/corpus_256.mjs:61` — if (g.some((l) => l.some((x) => x === null))) throw new Error(`couche incomplète : ${f}/${t}`);
+- `tools/corpus_miroir.py:7` — Les 96 cases mobiles de chaque grille se découpent en DOUZE blocs de 8 cases, invariants par σ (le demi-décalage) et par le quart de tour. Laisser chaque bloc choisir sa 
+- `tools/corpus_miroir.py:10` — un glissement ne compte pas) sont EXACTEMENT les 256 grilles du corpus (data/corpus-256.json), celles où les deux blocs d'un même niveau prennent la même couche — les 64 
+- `tools/corpus_miroir.py:13` — équivaut à c∘ρ = c sur les cases mobiles (c : le choix de couche, constant sur chaque bloc) ; si A∘ρ = B, g∘(ρσ) = g équivaut à c∘(ρσ) = c (σ fixe chaque bloc). Dans les 
+- `tools/corpus_miroir.py:14` — que les deux blocs de chaque niveau prennent la même couche : c'est exactement le corpus. Pour les miroirs situés ailleurs que sur les axes de la carte, la caractérisatio
+- `tools/cube_croisements.py:16` — paires de couches, 240 pavent intégralement sur leurs 64 indices : les 16
+- `tools/cube_croisements.py:21` — π n'est plus tiré d'un couple de couches (B = π∘A, condition FORTE,
+- `tools/cube_croisements.py:59` — équivalents à « les niveaux 1, 3, 4 et 6 vont tous à la couche
+- `tools/cube_croisements.py:334` — print(f"cela équivaut, pour les 16, à « les niveaux 1, 3, 4 et 6 vont tous à la couche de type yang » : "
+- `tools/cube_edges.py:81` — porte les 60 couches, l'identité des couches
+- `tools/cube_edges.py:93` — DATA_FE = os.path.join(REPO_ROOT, 'data', 'fonds_ecran_v1.json') # ancien format, 48 couches
+- `tools/cube_edges.py:143` — """Les 15 familles et leurs 60 couches, depuis referent_360_v3.json.
+- `tools/cube_edges.py:147` — (L'ancien fonds_ecran_v1.json ne gardait que les quatre couches
+- `tools/cube_edges.py:148` — « diagonales » BASE-BASE, soit 48 couches sur 60 : les familles à une
+- `tools/cube_edges.py:151` — couches = defaultdict(lambda: [[None] * N for _ in range(N)])
+- `tools/cube_edges.py:155` — couches[(c['famille'], c['teinte'])][r][cc] = l
+- `tools/cube_edges.py:157` — for (f, t), g in couches.items():
+- `tools/cube_edges.py:339` — # (F2)–(F4) : symétries de L et des couches, composition
+- `tools/derive_echelles.py:8` — Remplace la couche acoustique non fiable (voir echelle.avertissement,
+- `tools/fiches_unifies.py:8` — n = index binaire (ligne 1 = bas = bit 0, bit à 1 = trait plein = couche A du couple, bit à 0 = couche B) ; numéro King Wen par KINGWEN_BY_CHRONO (chrono = n + 1).
+- `tools/fiches_unifies.py:34` — COUPLES = [('YANG', 'YANG-MUT', 'YANG', 0, 'O'), ('YIN', 'YIN-MUT', 'YIN', 1, 'M')] # (couche A, couche B, nom, bit du couple, teinte fixe)
+- `tools/fiches_unifies.py:169` — '_doc': "Les fiches calculées des 512 patterns unifiés et de leurs 128 formes (prompt 250), écrites par tools/fiches_unifies.py depuis data/referent_360_v3.json : rien n'
+- `tools/filtre_unified.py:24` — # quatre familles a une base etaient incompletes (12 couches sur 60
+- `tools/filtre_unified.py:54` — """Les 15 familles et leurs 60 couches, depuis referent_360_v3.json.
+- `tools/filtre_unified.py:59` — couches = defaultdict(lambda: [[None] * 12 for _ in range(12)])
+- `tools/filtre_unified.py:63` — couches[(c['famille'], c['teinte'])][r][cc] = l
+- `tools/filtre_unified.py:65` — for (f, t), g in couches.items():
+- `tools/filtre_unified.py:67` — sys.exit(f"couche incomplète après union des 6 niveaux : {f}/{t}")
+- `tools/filtre_unified.py:108` — print(f"familles : {len(families)} ; couches : {sum(len(v) for v in families.values())}")
+- `tools/formes_quatre_axes.py:7` — Le corpus actuel a 64 formes (à translation torique près), dont 32 à quatre axes (vertical, horizontal, les deux diagonales). Ici on cherche des COUCHES nouvelles : une c
+- `tools/formes_quatre_axes.py:11` — Résultat, vérifié ici : 7 104 couches (3 552 couples {A, B}) ; elles forment 3 552 formes à translation torique près ; les 32 formes à quatre axes du corpus y sont toutes
+- `tools/formes_quatre_axes.py:12` — SOCLES (les cases de la teinte fixe, où A = B) : 336 socles sont théoriquement possibles (unions d'orbites de 48 cases) ; 19 sont réalisés par les 7 104 couches, exhausti
+- `tools/formes_quatre_axes.py:14` — Ces 7 104 grilles sont ENTRE ELLES les seules grilles que les 3 552 couples engendrent (l'ensemble est fermé : chaque Φ(n, A, B) est encore une couche admise).
+- `tools/formes_quatre_axes.py:19` — python3 tools/formes_quatre_axes.py --verifie échoue s'ils changent, ou si data/couches-quatre-axes.json n'est pas celui que le calcul donne
+- `tools/formes_quatre_axes.py:20` — python3 tools/formes_quatre_axes.py --ecrire écrit data/couches-quatre-axes.json (les couples, pour tools/formes_quatre_axes_lecture.mjs)
+- `tools/formes_quatre_axes.py:37` — ATTENDU = {k: _ENONCE[k] for k in ('couches', 'couples', 'formes', 'formes_corpus_a_4_axes', 'formes_corpus_retrouvees', 'socles_realises', 'socles_possibles')}
+- `tools/formes_quatre_axes.py:48` — """Les unions d'orbites (sous σ et les quatre réflexions de la carte) de 48 cases : les socles qu'une couche admise pourrait avoir, avant les contraintes de teintes."""
+- `tools/formes_quatre_axes.py:75` — def couches():
+- `tools/formes_quatre_axes.py:76` — """Les couches symétriques par les quatre réflexions de la carte, avec A∘σ = π∘A et 48 / 48 / 48."""
+- `tools/formes_quatre_axes.py:135` — gs = couches()
+- `tools/formes_quatre_axes.py:140` — return {'couches': len(gs), 'couples': len(gs) // 2, 'formes': len(classes), 'formes_corpus_a_4_axes': len(quatre), 'formes_corpus_retrouvees': len(quatre & classes),
+- `tools/formes_quatre_axes.py:153` — SORTIE = os.path.join(RACINE, 'data', 'couches-quatre-axes.json')
+- `tools/formes_quatre_axes.py:157` — """Les 3 552 couples {A, B = π∘A} (une ligne par couple : la couche A en lignes de lettres V/M/O, l'involution π, le socle par niveau)."""
+- `tools/formes_quatre_axes.py:161` — for g in couches():
+- `tools/formes_quatre_axes.py:176` — return {'_doc': "Les couples de couches {A, B = π∘A} symétriques par les quatre réflexions de la carte des six niveaux, avec A∘σ = π∘A et 48 / 48 / 48 (python3 tools/form
+- `tools/formes_quatre_axes.py:184` — print(f"data/couches-quatre-axes.json écrit : {len(d['couples'])} couples")
+- `tools/formes_quatre_axes.py:194` — print('ÉCART data/couches-quatre-axes.json diffère de ce que le calcul donne : python3 tools/formes_quatre_axes.py --ecrire', file=sys.stderr)
+- `tools/formes_quatre_axes.py:197` — print(f"OK {esp(n['couches'])} couches à quatre axes ({esp(n['couples'])} couples), {esp(n['formes'])} formes, dont les {n['formes_corpus_a_4_axes']} formes à quatre axes
+- `tools/formes_quatre_axes_enum.py:13` — Nombres (data/resultats-etablis.json, résultat « formes-quatre-axes-milieu »), comptés ici : 7 104 grilles entre les cases (ce sont, exactement, les 7 104 couches de data
+- `tools/formes_quatre_axes_enum.py:21` — python3 tools/formes_quatre_axes_enum.py --verifie échoue si un nombre diffère de data/resultats-etablis.json, si une grille ne tient pas ses propriétés, ou si les 7 104 
+- `tools/formes_quatre_axes_enum.py:136` — with open(os.path.join(RACINE, 'data/couches-quatre-axes.json'), encoding='utf-8') as h:
+- `tools/formes_quatre_axes_enum.py:189` — ecarts.append(f'les {len(entre)} grilles entre les cases ne sont pas les {len(deposees)} couches de data/couches-quatre-axes.json')
+- `tools/formes_quatre_axes_enum.py:203` — print(f'OK les {len(entre)} grilles entre les cases sont exactement les couches A et B de data/couches-quatre-axes.json.')
+- `tools/formes_quatre_axes_lecture.mjs:3` — // formes_quatre_axes_lecture.mjs — la lecture binaire du corpus (assets/lecture-binaire.js) appliquée aux couples de couches à quatre axes de data/couches-quatre-axes.js
+- `tools/formes_quatre_axes_lecture.mjs:16` — const couples = lire('data/couches-quatre-axes.json').couples;
+- `tools/formes_quatre_axes_lecture.mjs:53` — _doc: "Les formes à quatre axes de miroir dont le couple de couches a ses 64 grilles parfaites à la lecture binaire (node tools/formes_quatre_axes_lecture.mjs, depuis dat
+- `tools/generate_fonds_ecran.py:9` — cite en section 8) et reconstruit les 60 couches (union des 6 niveaux de
+- `tools/generate_fonds_ecran.py:11` — teinte 8 par niveau, 48 au total par couche, conforme à (F4)).
+- `tools/generate_fonds_ecran.py:15` — rangées sous une seule clé "bases", avec une seule couche chacune — la
+- `tools/generate_fonds_ecran.py:16` — DIAGONALE seulement (couche "yang" de la famille {YANG}, "yin" de la
+- `tools/generate_fonds_ecran.py:17` — famille {YIN}, etc.), jamais les 12 couches hors diagonale (couche "yin"
+- `tools/generate_fonds_ecran.py:18` — de la famille {YANG}, par exemple). 12 des 60 couches manquaient, sans
+- `tools/generate_fonds_ecran.py:27` — couches (11 familles × 4 natures) déjà correctes de l'ancien fichier ; et
+- `tools/generate_fonds_ecran.py:28` — l'ancien "bases" correspond exactement à la diagonale des 16 couches
+- `tools/generate_fonds_ecran.py:97` — raise SystemExit('couche incomplète après union des 6 niveaux')
+- `tools/generate_referent_bandes.py:36` — couche acoustique (k_pic/k2/echelles, sous 'generations' dans chaque gamme,
+- `tools/generate_referent_bandes.py:151` — # Couche acoustique existante (si le fichier a déjà été écrit par
+- `tools/generate_table_pavage.py:24` — type de la couche jouant le rôle de A (voir creation-motifs-yi-king.html,
+- `tools/jeu_unifie.py:9` — Quatre familles représentantes (une par paire de familles jumelles, lemme 1 de la note) × quatre couches (YANG, YANG-MUT, YIN, YIN-MUT) × six niveaux = 96 plaques.
+- `tools/jeu_unifie.py:39` — return [dict(rows[origin,prefix+layer,n], famille=famille, couche=layer,
+- `tools/make_exemple.py:7` — Tout vient de data/referent_360_v3.json par les fonctions de cube_edges.py : pour la famille {yang, yin-mut}, deux natures (yang, yang-mut), chacune est une couche de 144
+- `tools/make_exemple.py:8` — une par niveau (la carte du niveau ℓ = les cases de la couche dont le niveau est ℓ : 24 cases, 8 de chaque teinte). La figure montre
+- `tools/make_exemple.py:9` — rangée 1 : les six cartes de la couche A (yang) ; rangée 2 : les six cartes de la couche B (yang-mut) ;
+- `tools/make_exemple.py:29` — def carte(couche, L, niveau):
+- `tools/make_exemple.py:31` — return {(r, c): couche[r][c] for r in range(N) for c in range(N) if L[r][c] == niveau}
+- `tools/make_exemple.py:49` — for nom, couche in (('A', A), ('B', B)):
+- `tools/make_exemple.py:54` — assert all(union[(r, c)] == couche[r][c] for r in range(N) for c in range(N)) and len(union) == 144, nom
+- `tools/measure_k_pic.py:285` — doc['gammes'][gamme].pop(stale, None) # ancienne couche acoustique à plat, une seule génération
+- `tools/mesure_latence_voir_sa_musique.mjs:28` — /** Rejoue le moteur ; rend les instants (analyse) du premier changement de motif, de la première attaque et du premier mouvement de la couche continue. */
+- `tools/mesure_latence_voir_sa_musique.mjs:31` — const pilote = M.creerPilote(b, { mode: R.mode, hysteresis: R.hysteresis, tenueMin: R.tenueMin, fondu: R.fondu }), det = M.creerDetecteurAttaques({ sigma: C.seuilAttaques
+- `tools/mesure_latence_voir_sa_musique.mjs:37` — t += PAS; const a = det.traiter(f2, SR, t).attaque, r = pilote.pas({ v: lisse, attaque: a, t }), cc = couche.pas(lisse, t);
+- `tools/mesure_latence_voir_sa_musique.mjs:42` — return { changement, attaque, couche: couchePremier };
+- `tools/mesure_latence_voir_sa_musique.mjs:55` — for (const [nom, r] of cas) console.log(`${nom.padEnd(44)} changement de motif ${ms(r.changement).padEnd(9)} (premier pixel ≈ ${r.changement === null ? '—' : ms(r.changem
+- `tools/miroir_autres_couches.py:5` — miroir_autres_couches.py — garder le miroir sur d'autres jeux de couches (suite de tools/corpus_miroir.py).
+- `tools/miroir_autres_couches.py:7` — On prend les 60 images du référent (15 familles × 4 couches) et les 1 770 paires de couches {A, B}. Pour chaque paire et chacun des 64 hexagrammes n, la grille Φ(n, A, B)
+- `tools/miroir_autres_couches.py:10` — - avec les couches d'UNE MÊME famille, exactement les 512 grilles unifiées du site (les 256 du corpus et les 256 du couple YIN) : le miroir n'ajoute aucun autre jeu de co
+- `tools/miroir_autres_couches.py:76` — print('OK miroir sur les 1 770 paires de couches : 512 grilles avec les couches d\'une même famille (= les 512 unifiées), 4 768 de plus avec des familles différentes, 724
+- `tools/paires_croisees.py:14` — FORTE (Définition 3, celle du papier) — porte sur un COUPLE de couches :
+- `tools/paires_croisees.py:33` — 1. Reconstruit les 60 couches depuis data/referent_360_v3.json.
+- `tools/paires_croisees.py:86` — # ── Couches ────────────────────────────────────────────────────────────
+- `tools/paires_croisees.py:89` — """Les 60 couches : une couche est l'union de ses six cartes."""
+- `tools/paires_croisees.py:110` — raise ValueError(f"couches incomplètes : {incompletes[:3]}")
+- `tools/paires_croisees.py:192` — print(f"couches : {len(cles)} dans {len(familles)} familles\n")
+- `tools/paires_croisees.py:252` — 'couches': len(cles),
+- `tools/recollement.py:67` — # [--geometrie] le centre du quotient, les couches, le 3
+- `tools/recollement.py:384` — couches mesurées par \|u_r\| = n−1−2r se resserrent, elles, jusqu'à r = m−1,
+- `tools/recollement.py:404` — res['couche la plus serrée'] = m - 1
+- `tools/recollement.py:490` — f'quotient n\'a pas de centre ; rayons des couches '
+- `tools/recollement.py:500` — f'couche la plus serrée r = {g["couche la plus serrée"]} — '
+- `tools/recollement.py:502` — print(f' rayons des couches : {g["rayons"]} '
+- `tools/registre.json:670` — "role": "Garde-fou : data/fonds_ecran_v1.json porte bien les 15 familles × 4 natures (60 couches) et le corpus qui en découle, sur le modèle de tools/check_referent_bande
+- `tools/registre.json:2304` — "role": "la lecture binaire du corpus (assets/lecture-binaire.js) appliquée aux couples de couches à quatre axes de data/couches-quatre-axes.json (tools/formes_quatre_axe
+- `tools/registre.json:2307` — "data/couches-quatre-axes.json",
+- `tools/registre.json:2340` — "role": "Générateur de data/fonds_ecran_v1.json Lit data/referent_360_v3.json (360 cartes, 15 familles × 4 natures × 6 niveaux — la source complète, celle que la note \"A
+- `tools/registre.json:2936` — "role": "garder le miroir sur d'autres jeux de couches (suite de tools/corpus_miroir.py).",
+- `tools/registre.json:4172` — "data/couches-quatre-axes.json",
+- `tools/spectre_et_cube.py:36` — simplement, toutes paires de couches confondues, y compris inter-familles. Là,
+- `tools/spectre_et_cube.py:159` — # ── Couches et grilles ─────────────────────────────────────────────────
+- `tools/spectre_et_cube.py:181` — raise ValueError("couches incomplètes")
+- `tools/spectre_et_cube.py:483` — print(f"couches : {len(cles)}\n")
+- `tools/tous_croisements.py:7` — Dénombre toutes les grilles constructibles à partir des 60 couches, sans
+- `tools/tous_croisements.py:44` — 1. Reconstruit les 60 couches depuis data/referent_360_v3.json.
+- `tools/tous_croisements.py:97` — # ── Couches ────────────────────────────────────────────────────────────
+- `tools/tous_croisements.py:120` — raise ValueError(f"couches incomplètes : {incompletes[:3]}")
+- `tools/tous_croisements.py:187` — ap = argparse.ArgumentParser(description="Tous les croisements de couches.")
+- `tools/tous_croisements.py:204` — print(f"couches : {len(cles)} dans {len(familles)} familles")
+- `tools/tous_croisements.py:262` — 'couches': len(cles),
+- `tools/verifie_signatures_512.py:25` — import check_note_v6 as note # noqa: E402 (charger() : le référent 360 en 15 familles de 4 couches)
+- `tools/zenodo_formes_quatre_axes.py:7` — Contenu : LISEZMOI.md, data/ (les 288 formes, les 3 552 couples de couches à quatre axes, un CSV), svg/ (une cellule par forme), planches/ (trois planches PNG), repro/ (l
+- `tools/zenodo_formes_quatre_axes.py:47` — - **{n['formes_nouvelles']} formes** sont nouvelles : elles se construisent avec des **couches nouvelles**, symétriques autour du centre de la cellule, qui ne font pas pa
+- `tools/zenodo_formes_quatre_axes.py:51` — - `data/formes-quatre-axes-288.json` : les 288 formes (identifiant `q4-NNN`, indicateur `corpus`, `socle_par_niveau`, `grilles_distinctes_sur_64`, `tricolore` en 12 ligne
+- `tools/zenodo_formes_quatre_axes.py:53` — - `data/couches-quatre-axes.json` : les 3 552 couples de couches à quatre axes dont ces 288 couples sont les parfaits à la lecture binaire.
+- `tools/zenodo_formes_quatre_axes.py:69` — - Les 256 formes nouvelles **ne ferment pas le cube** (théorème 3 de la note « demi-décalage ») ; les plaques de leurs couches n'ont pas été étudiées.
+- `tools/zenodo_formes_quatre_axes.py:71` — - Aucune signification n'est attribuée aux motifs. Le rapport avec les hexagrammes (un hexagramme = un mot de six bits = un choix de couche par niveau) vaut pour le type 
+- `tools/zenodo_formes_quatre_axes.py:85` — fichiers['data/couches-quatre-axes.json'] = lire('data/couches-quatre-axes.json')
+- `tools/zenodo_formes_quatre_axes_v13.py:9` — couches-quatre-axes.json, referent_360_v3.json, formes-quatre-axes-288.json, corpus-256.json : la même arborescence que le dépôt, pour que les scripts tournent tels quels
+- `tools/zenodo_formes_quatre_axes_v13.py:31` — 'scripts/extract-hexagram-data.js', 'tirage-livree-hermes.html', 'data/resultats-etablis.json', 'data/couches-quatre-axes.json', 'data/referent_360_v3.json',
+- `travaux.html:1216` — <li><a href="https://github.com/anibaledel/livreedhermes/blob/main/tools/formes_quatre_axes.py">tools/formes_quatre_axes.py</a> — <code>python3 tools/formes_quatre_axes.p
+- `unified-patterns.html:674` — 46:"Au sein de la Terre croît le bois : l'image de la poussée vers le haut. La graine, invisible sous la surface, pousse patiemment vers la lumière sans jamais brûler les
+- `zh/works/index.html:1211` — <li><a href="https://github.com/anibaledel/livreedhermes/blob/main/tools/formes_quatre_axes.py">tools/formes_quatre_axes.py</a> — <code>python3 tools/formes_quatre_axes.p

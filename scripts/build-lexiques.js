@@ -55,6 +55,14 @@ const brut = (s) => String(s).replace(/\*([^*]+)\*/g, '$1');
 // La notion centrale en une page (prompt 194, point 3) : dans les langues qui ont la page
 // définition (scripts/langues.js, groupe « arithmogeometrie »), le lexique y renvoie. Le texte du
 // renvoi vit dans data/lexiques_traduits.json (def_lien) : il survit aux reconstructions.
+// prompt 335 : le lexique du dépôt (définitions citées avec leurs sources) n'existe qu'en français ; chaque page traduite y renvoie, en l'annonçant (th, zh, ru, hi, de, it, ja à relire)
+const LEXIQUE_DEPOT = {
+  en: 'Repository lexicon — each term quoted with its source (in French)', es: 'Léxico del repositorio: cada término citado con su fuente (en francés)',
+  th: 'คลังศัพท์ของที่เก็บ: ทุกคำอ้างอิงพร้อมแหล่งที่มา (ภาษาฝรั่งเศส)', zh: '仓库词汇表：每个术语均引用其来源（法语）',
+  ru: 'Лексикон репозитория: каждый термин с цитатой и источником (по-французски)', pt: 'Léxico do repositório: cada termo citado com a sua fonte (em francês)',
+  hi: 'रिपॉज़िटरी का शब्दकोश: हर शब्द अपने स्रोत सहित उद्धृत (फ़्रेंच में)', de: 'Lexikon des Repositoriums: jeder Begriff mit Quelle zitiert (auf Französisch)',
+  it: 'Lessico del repository: ogni termine citato con la sua fonte (in francese)', ja: 'リポジトリの用語集：各用語を出典付きで引用（フランス語）',
+};
 function lienDefinition(L) {
   const code = Object.keys(LANGUES).find((c) => hreflangDeCode(c) === L.code);
   const page = code && LANGUES[code].pages.arithmogeometrie;
@@ -206,6 +214,7 @@ ${json({ '@context': 'https://schema.org', '@type': 'BreadcrumbList',
   <div class="lex-body">
     <p class="lex-intro">${italiques(L.intro)}</p>
 ${lienDefinition(L)}
+    <p class="lex-intro"><a href="https://anibal-amiot.com/lexique.html#lexique-du-depot" hreflang="fr">${ech(LEXIQUE_DEPOT[Object.keys(LANGUES).find((c) => hreflangDeCode(c) === L.code)])}</a> (fr)</p>
 ${L.definitions.map((d) => `    <section class="lex-section">
       <h2>${ech(d.terme)}</h2>
       <p>${italiques(d.texte)}</p>

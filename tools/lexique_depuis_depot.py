@@ -20,6 +20,7 @@ import json
 import re
 import subprocess
 import sys
+import unicodedata
 from collections import defaultdict
 from functools import lru_cache
 from pathlib import Path
@@ -105,7 +106,7 @@ def corpus():
                 continue
             c.append((rel, '', f.read_text(encoding='utf-8', errors='ignore')))
     for f in sorted((RACINE / 'data').glob('*.json')):
-        if f.name.startswith(('lexique', 'resultats', 'codes', 'synonymes', 'vocabulaire', 'pages-questions', 'galerie-animations')):
+        if f.name.startswith(('lexique', 'codes', 'synonymes', 'vocabulaire', 'pages-questions', 'galerie-animations')):
             continue
         try:
             d = json.loads(f.read_text(encoding='utf-8'))
@@ -189,6 +190,8 @@ def verifie():
     ecarts = []
     for term in charger_proposition():
         for e in term['entrees']:
+            if e.get('nature') in ('message', 'externe', 'reference'):
+                continue  # message de l'auteur ou page externe (hôte bloqué ici) : non vérifiable dans le dépôt, marqué comme tel dans le tableau
             blocs = index.get(e['source'], [])
             if e['locator']:
                 blocs = [b for b in blocs if b[0] == e['locator']]
@@ -227,7 +230,11 @@ def ecrire():
         for e in x['entrees']:
             L.append(f"- « {e['citation']} » — `{e['source']}{(' ' + e['locator']) if e['locator'] else ''}`")
         L += ['', x['note'], '']
-    L += ['## Notes sur les autres termes', '']
+    L += ['## Décisions de l\'auteur appliquées (3 décembre 2026)', '']
+    for x in prop:
+        if x.get('decision'):
+            L.append(f"- **{x['terme']}** : {x['note']}")
+    L += ['', '## Notes sur les autres termes', '']
     for x in prop:
         if x not in contradictions and x['note']:
             L.append(f"- **{x['terme']}** ({x['statut']}) : {x['note']}")
@@ -246,30 +253,157 @@ AJOUTS = ('niveau', 'bases YANG, YANG-MUT, YIN, YIN-MUT', 'monochrome', 'tricolo
 
 
 def diff():
-    """Proposition de mise à jour de lexique.html : un bloc « Termes du dépôt, avec leur source » avant « Définitions de référence ». Seuls les termes À UNE SEULE définition
-    sourcée y entrent ; calque, couche, famille, mut, unifié, arithmogéométrie (plusieurs définitions) attendent la décision de l'auteur. lexique.html n'est pas modifié."""
-    prop = {x['terme']: x for x in charger_proposition()}
-    blocs = []
-    for nom in AJOUTS:
-        x = prop[nom]
-        corps = ''.join(f"<p class=\"profile-text\">« {html.escape(e['citation'], quote=False)} » — <cite>{html.escape(e['source'])}{(' ' + e['locator']) if e['locator'] else ''}</cite>, Anibal Amiot, {date_fichier(e['source'])}.</p>\n      " for e in x['entrees'])
-        blocs.append(f"    <section class=\"profile-section\">\n      <h2>{html.escape(x['terme'], quote=False)}</h2>\n      {corps.rstrip()}\n    </section>\n")
-    ancre = '    <p class="faq-block-title" style="max-width:64ch;margin:46px auto 26px;padding-top:34px;border-top:1px solid var(--line);">Définitions de référence</p>'
-    src = (RACINE / 'lexique.html').read_text(encoding='utf-8')
-    assert src.count(ancre) == 1
-    nouveau = src.replace(ancre, '    <p class="faq-block-title" style="max-width:64ch;margin:46px auto 26px;padding-top:34px;border-top:1px solid var(--line);">Termes du dépôt, avec leur source</p>\n\n' + '\n'.join(blocs) + '\n' + ancre, 1)
-    import tempfile
-    with tempfile.TemporaryDirectory() as d:
-        a, b = Path(d) / 'a' / 'lexique.html', Path(d) / 'b' / 'lexique.html'
-        a.parent.mkdir(); b.parent.mkdir()
-        a.write_text(src, encoding='utf-8'); b.write_text(nouveau, encoding='utf-8')
-        r = subprocess.run(['git', 'diff', '--no-index', '--no-color', 'a/lexique.html', 'b/lexique.html'], cwd=d, capture_output=True, text=True)
-    (RACINE / 'docs/lexique-proposition.diff').write_text(r.stdout.replace('a/lexique.html', 'a/lexique.html').replace('b/lexique.html', 'b/lexique.html'), encoding='utf-8')
-    print(f"docs/lexique-proposition.diff écrit : {len(blocs)} termes ajoutés ; lexique.html n'est PAS modifié")
+    """docs/lexique-proposition.diff : la mise à jour de lexique.html proposée par cette branche, par rapport à origin/main (lexique.html et data/lexique.json). Rien n'est publié."""
+    r = subprocess.run(['git', 'diff', '--no-color', 'origin/main', '--', 'lexique.html', 'data/lexique.json'], cwd=RACINE, capture_output=True, text=True)
+    (RACINE / 'docs/lexique-proposition.diff').write_text(r.stdout, encoding='utf-8')
+    print(f"docs/lexique-proposition.diff écrit : {r.stdout.count(chr(10))} lignes ; rien n'est publié")
+
+
+def reprendre():
+    """docs/lexique-a-reprendre.md : les endroits à reprendre pour appliquer les décisions de l'auteur du 3 décembre 2026 (LISTE seulement : aucun fichier n'est modifié)."""
+    fichiers = subprocess.run(['git', 'ls-files'], cwd=RACINE, capture_output=True, text=True).stdout.split('\n')
+    exclus = ('pagefind/', 'docs/lexique-', 'data/lexique-', 'docs/sources/', 'data/zenodo/', 'node_modules/', 'docs/rapport', 'tools/lexique_depuis')
+    motifs = [
+        ('mut = décalage d\'une demi-période : « quart de période » / « trois unités sur douze » à reprendre', re.compile(r'quart\s+de\s+p[ée]riode|trois\s+unit[ée]s\s+sur\s+douze|quarter[- ]period|three\s+units\s+out\s+of\s+twelve', re.I), None),
+        ('unifié : formulation « centre et quatre coins » (intuition) à ne plus donner comme définition', re.compile(r'quatre coins|coins font [ée]cho|four corners', re.I), None),
+        ('calque : « couche visuelle » et « niveaux ou calques » à reprendre', re.compile(r'couche visuelle|niveaux ou calques', re.I), None),
+        ('couche : sens « calque / base » à reprendre (hors couche cryptographique, gnomon, etc.)', re.compile(r'\bcouches?\b', re.I),
+         re.compile(r'cryptograph|chiffrement|AES|hkdf|gnomon|successives|deux couches|combin[ée]es|diversification|SPN|vault', re.I)),
+    ]
+    pas_couche = re.compile(r'^(stegano/|disk/|secubox/|docs/CASCADE|docs/encodeur|encodeur|docs/js_port|docs/audit|docs/PAPER|vectors/|data/table-locale)|crypto|cryptanalyse|carter', re.I)
+    L = ['# Endroits à reprendre pour appliquer les décisions du 3 décembre 2026 (prompt 335)', '',
+         "Liste produite par `python3 -I tools/lexique_depuis_depot.py --reprendre`. **Aucun fichier n'est modifié** : fichier, ligne, texte de la ligne. Les pages traduites reprennent ces mots dans leur langue : à reprendre avec la page française.", '']
+    for titre, rx, exclut in motifs:
+        trouves = []
+        for f in fichiers:
+            if not f.endswith(('.html', '.md', '.py', '.js', '.mjs', '.json', '.txt')) or f.startswith(exclus):
+                continue
+            if rx.pattern.startswith('\\bcouches') and pas_couche.search(f):
+                continue
+            try:
+                texte = (RACINE / f).read_text(encoding='utf-8')
+            except (UnicodeDecodeError, FileNotFoundError):
+                continue
+            for i, ligne in enumerate(texte.split('\n'), 1):
+                if rx.search(ligne) and not (exclut and exclut.search(ligne)) and not ligne.lstrip().startswith('<link'):
+                    trouves.append((f, i, re.sub(r'\s+', ' ', ligne.strip())[:170]))
+        L += [f'## {titre}', '', f'{len(trouves)} ligne(s) dans {len({f for f, _, _ in trouves})} fichier(s).', '']
+        for f, i, l in trouves:
+            L.append(f"- `{f}:{i}` — {l.replace('|', chr(92) + '|')}")
+        L.append('')
+    (RACINE / 'docs/lexique-a-reprendre.md').write_text('\n'.join(L), encoding='utf-8')
+    print('docs/lexique-a-reprendre.md écrit')
+
+
+ORCID = 'https://orcid.org/0009-0002-6414-9448'
+SITE = 'https://anibal-amiot.com'
+M_PROV = ('<!-- @lexique-provenance:start — engendré par tools/lexique_depuis_depot.py --html ; ne pas éditer ici -->', '<!-- @lexique-provenance:end -->')
+M_LEX = ('<!-- @lexique-depot:start — engendré par tools/lexique_depuis_depot.py --html depuis data/lexique-proposition.json ; ne pas éditer ici -->', '<!-- @lexique-depot:end -->')
+
+
+def ancre(terme):
+    s = unicodedata.normalize('NFD', terme.lower())
+    s = ''.join(c for c in s if unicodedata.category(c) != 'Mn')
+    return re.sub(r'[^a-z0-9]+', '-', s).strip('-')
+
+
+def adresse_source(e):
+    s = e['source']
+    if s.startswith('http'):
+        return s
+    if e['nature'] == 'message':
+        return None
+    suffixe = ''
+    m = re.match(r'p\. (\d+)', e.get('locator') or '')
+    if s.endswith('.pdf') and m:
+        suffixe = f'#page={m.group(1)}'
+    return f'{SITE}/{s}{suffixe}'
+
+
+def provenance():
+    """Pièces d'antériorité : les dépôts Zenodo du registre (research/status.json) avec leur DOI et leur date, plus le livre et la note Chladni v2.16."""
+    works = json.loads((RACINE / 'research/status.json').read_text(encoding='utf-8'))['works']
+    lignes = []
+    for w in sorted(works, key=lambda w: w.get('date') or ''):
+        doi = w.get('version_doi') or w.get('doi')
+        if doi and w.get('date'):
+            lignes.append((w['date'], w['title'], doi, w.get('version') or ''))
+    return lignes
+
+
+def html_lexique():
+    prop = charger_proposition()
+    lex = (RACINE / 'lexique.html').read_text(encoding='utf-8')
+    dc = {x['terme']: date_fichier(x['entrees'][0]['source']) if x['entrees'][0]['nature'] not in ('message', 'externe') else '2026-12-03' for x in prop}
+    noeuds, sections = [], []
+    for x in prop:
+        a = ancre(x['terme'])
+        url = f'{SITE}/lexique.html#{a}'
+        princ = x['entrees'][0]
+        noeuds.append({'@type': 'DefinedTerm', '@id': url, 'name': x['terme'], 'description': princ['citation'], 'inDefinedTermSet': f'{SITE}/lexique.html#lexique-du-depot', 'url': url,
+                       'author': {'@type': 'Person', 'name': 'Anibal Amiot', 'url': ORCID, 'identifier': ORCID}, 'dateCreated': dc[x['terme']], 'inLanguage': 'fr', 'termCode': x['statut']})
+        items = []
+        for e in x['entrees']:
+            adr = adresse_source(e)
+            nom = e['source'] + (f" {e['locator']}" if e['locator'] else '')
+            en = bool(adr) and adr.startswith(f'{SITE}/research/')  # page en anglais : le lien l'annonce
+            src = (f'<a href="{html.escape(adr)}"' + (' hreflang="en"' if en else '') + f'>{html.escape(adr)}</a>' + (' (en)' if en else '')) if adr else html.escape(nom)
+            nat = {'message': ' · message de l\'auteur', 'externe': ' · source externe (citation fournie par l\'auteur, non relue sur le site cité)', 'reference': ' · référence indiquée par l\'auteur (non relue sur le site cité)'}.get(e['nature'], '')
+            d = '2026-12-03' if e['nature'] in ('message', 'externe', 'reference') else date_fichier(e['source'])
+            cit = html.escape(e['citation'], quote=False)
+            cit = cit if e['nature'] == 'reference' else f'« {cit} »'
+            items.append(f"      <p class=\"profile-text\">{cit}<br><span class=\"lex-source\">Source : {src}{nat} · {d} · Anibal Amiot</span></p>")
+        extra = ''
+        if x['terme'] == 'arithmogéométrie':
+            extra = f"\n      <p class=\"profile-text\"><a href=\"{SITE}/lexique.html#geometrie-arithmetique\">géométrie arithmétique ≠ arithmogéométrie</a></p>"
+        note = f"\n      <p class=\"profile-text lex-note\">{html.escape(x['note'], quote=False)}</p>" if x['note'] else ''
+        dec = f"\n      <p class=\"profile-text lex-decision\"><b>{html.escape(x['decision'], quote=False)}</b></p>" if x.get('decision') else ''
+        if x['terme'] == 'famille de 32 formes' and False:
+            pass
+        sections.append(f"    <section class=\"profile-section lex-terme\" id=\"{a}\">\n      <h2>{html.escape(x['terme'], quote=False)}</h2>\n      <p class=\"lex-statut\">Statut : {html.escape(x['statut'], quote=False)}</p>\n" + '\n'.join(items) + extra + dec + note + '\n    </section>')
+    # la section qui lève la confusion entre deux notions (texte de l'auteur, 3 décembre 2026)
+    k = next(i for i, sct in enumerate(sections) if 'id="arithmogeometrie"' in sct)
+    sections.insert(k + 1, f'    <section class="profile-section" id="geometrie-arithmetique">\n      <h2>géométrie arithmétique ≠ arithmogéométrie</h2>\n      <p class="profile-text">L\'arithmogéométrie n\'est pas la géométrie arithmétique de la théorie des nombres (indication de l\'auteur, Anibal Amiot, 3 décembre 2026). Voir <a href="{SITE}/lexique.html#arithmogeometrie">{SITE}/lexique.html#arithmogeometrie</a>.</p>\n    </section>')
+    anter = ''.join(f"<li>{d} — {html.escape(ti, quote=False)} — <a href=\"https://doi.org/{doi}\">doi:{doi}</a>{' (version ' + v + ')' if v else ''}</li>\n" for d, ti, doi, v in provenance())
+    prov = f"""    <section class="profile-section" id="provenance">
+      <h2>Provenance et paternité</h2>
+      <p class="profile-text">Les principes, les définitions et les demandes de ce site sont d'Anibal Amiot (ORCID <a href="{ORCID}">0009-0002-6414-9448</a>). Les outils d'IA sont cités pour leur rôle ; ils ne sont ni auteurs ni co-auteurs. Avant de présenter un résultat comme nouveau, citer la source et la date.</p>
+      <p class="profile-text">Pièces d'antériorité : le livre <i>La Livrée d'Hermès</i>, page 034 (numéro imprimé ; page 48 du PDF), <a href="{SITE}/book-viewer/la-livree-d-hermes-anibal-amiot-fr.pdf#page=48">{SITE}/book-viewer/la-livree-d-hermes-anibal-amiot-fr.pdf#page=48</a> ; la note Chladni v2.16, §4.28 (doi:10.5281/zenodo.24631961, 28 novembre 2026) ; les archives Zenodo, avec leurs DOI et leurs dates :</p>
+      <ul class="lex-anteriorite">
+{anter}      </ul>
+    </section>"""
+    bloc = (f"    {M_LEX[0]}\n    <p class=\"faq-block-title\" id=\"lexique-du-depot\" style=\"max-width:64ch;margin:46px auto 26px;padding-top:34px;border-top:1px solid var(--line);\">Lexique du dépôt : chaque terme, sa définition citée, sa source</p>\n"
+            f"    <p class=\"profile-text\">Chaque définition ci-dessous est une citation d'une source du site, du livre, d'une note ou d'un script, avec son adresse, sa date et son auteur (Anibal Amiot). Le même lexique est lisible par une machine : <a href=\"{SITE}/data/lexique.json\">{SITE}/data/lexique.json</a>.</p>\n\n"
+            + '\n\n'.join(sections) + f"\n    {M_LEX[1]}")
+    ld = {'@context': 'https://schema.org', '@type': 'DefinedTermSet', '@id': f'{SITE}/lexique.html#lexique-du-depot', 'name': 'Lexique du dépôt de La Livrée d\'Hermès', 'url': f'{SITE}/lexique.html#lexique-du-depot', 'inLanguage': 'fr',
+          'author': {'@type': 'Person', 'name': 'Anibal Amiot', 'url': ORCID, 'identifier': ORCID}, 'hasDefinedTerm': noeuds}
+    bloc_ld = '    <script type="application/ld+json" id="lexique-depot-jsonld">\n' + json.dumps(ld, ensure_ascii=False, indent=2) + '\n    </script>'
+    return lex, bloc + '\n' + bloc_ld, ld, f'    {M_PROV[0]}\n' + prov + f'\n    {M_PROV[1]}'
+
+
+def ecrire_html():
+    lex, bloc, ld, prov = html_lexique()
+    ancre_av = '    <p class="faq-block-title" style="max-width:64ch;margin:46px auto 26px;padding-top:34px;border-top:1px solid var(--line);">Définitions de référence</p>'
+    lex = re.sub(r'\n?    ' + re.escape(M_LEX[0]) + r'[\s\S]*?' + re.escape(M_LEX[1]) + r'\n    <script type="application/ld\+json" id="lexique-depot-jsonld">[\s\S]*?</script>\n?', '\n', lex)
+    assert lex.count(ancre_av) == 1
+    lex = lex.replace(ancre_av, bloc + '\n\n' + ancre_av, 1)
+    lex = re.sub(r'\n?    ' + re.escape(M_PROV[0]) + r'[\s\S]*?' + re.escape(M_PROV[1]) + r'\n?', '\n', lex)
+    tete = re.search(r'    <p class="profile-sources" style="margin-top:0;">La notion centrale en une page[^\n]*\n', lex)
+    assert tete
+    lex = lex[:tete.end()] + '\n' + prov + '\n' + lex[tete.end():]
+    (RACINE / 'lexique.html').write_text(lex, encoding='utf-8')
+    (RACINE / 'data/lexique.json').write_text(json.dumps(ld, ensure_ascii=False, indent=2) + '\n', encoding='utf-8')
+    print(f"lexique.html : {len(ld['hasDefinedTerm'])} termes avec ancre ; data/lexique.json écrit")
 
 
 def main():
     a = sys.argv[1:]
+    if '--html' in a:
+        ecrire_html()
+        return
+    if '--reprendre' in a:
+        reprendre()
+        return
     if '--diff' in a:
         diff()
         return

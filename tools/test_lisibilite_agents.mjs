@@ -71,13 +71,37 @@ for (const p of PAGES) {
     for (const c of CLES) if (!r.texte.includes(`href="${SITE}${c}"`) && !r.texte.includes(`href='${SITE}${c}'`)) ko(`${p} : pas de lien absolu ${SITE}${c}`);
   }
 }
+// Le lexique du dépôt (prompt 335, 3 bis) : lu SANS JavaScript, chaque terme a son ancre, sa définition en texte visible, sa source en lien absolu, sa date, son auteur ; le bloc
+// « Provenance et paternité » est présent ; le JSON-LD DefinedTermSet de la page est identique à /data/lexique.json ; llms.txt, la page pour les agents et le plan de site y mènent.
+{
+  const lex = await get('/lexique.html'), dj = await get('/data/lexique.json');
+  if (lex.status === 200 && dj.status === 200) {
+    const prop = lireJson('data/lexique-proposition.json').termes;
+    const ancre = (s) => s.toLowerCase().normalize('NFD').replace(/[\u0300-\u036f]/g, '').replace(/[^a-z0-9]+/g, '-').replace(/^-|-$/g, '');
+    for (const x of prop) {
+      const a = ancre(x.terme), i = lex.texte.indexOf(`id="${a}"`);
+      if (i < 0) { ko(`/lexique.html : pas d'ancre #${a} (${x.terme})`); continue; }
+      const sec = lex.texte.slice(i, lex.texte.indexOf('</section>', i));
+      if (!/Statut : /.test(sec)) ko(`/lexique.html#${a} : pas de statut visible`);
+      if (!/Source : /.test(sec)) ko(`/lexique.html#${a} : pas de source visible`);
+      if (!/\d{4}-\d{2}-\d{2} · Anibal Amiot/.test(sec)) ko(`/lexique.html#${a} : ni date ni auteur sur la ligne de source`);
+      for (const e of x.entrees) if (e.nature !== 'message' && !visible(sec).includes(e.citation.replace(/\s+/g, ' ').trim().slice(0, 60))) ko(`/lexique.html#${a} : citation absente du texte visible : « ${e.citation.slice(0, 50)} »`);
+    }
+    if (!lex.texte.includes('id="provenance"') || !/ne sont ni auteurs ni co-auteurs/.test(lex.texte)) ko('/lexique.html : le bloc « Provenance et paternité » manque');
+    const m = lex.texte.match(/<script type="application\/ld\+json" id="lexique-depot-jsonld">([\s\S]*?)<\/script>/);
+    if (!m) ko('/lexique.html : le JSON-LD DefinedTermSet du lexique du dépôt manque');
+    else if (JSON.stringify(JSON.parse(m[1])) !== JSON.stringify(JSON.parse(dj.texte))) ko('/data/lexique.json diffère du JSON-LD de /lexique.html');
+    else if (JSON.parse(dj.texte).hasDefinedTerm.some((n) => !n.author?.identifier?.includes('0009-0002-6414-9448') || !n.dateCreated || !n.url.includes('#'))) ko('/data/lexique.json : un terme sans auteur ORCID, sans dateCreated ou sans ancre');
+  } else ko('/lexique.html ou /data/lexique.json : HTTP ' + lex.status + ' / ' + dj.status);
+}
 const decouverte = {};
 for (const p of DECOUVERTE) { const r = await get(p); decouverte[p] = r; if (r.status !== 200) ko(`${p} : HTTP ${r.status}`); }
 const llms = decouverte['/llms.txt'].texte, robots = decouverte['/robots.txt'].texte, plan = decouverte['/sitemap.xml'].texte;
 for (const c of [...CLES, '/pour-les-agents.html']) if (!llms.includes(`${SITE}${c}`)) ko(`llms.txt : l'URL absolue ${SITE}${c} manque`);
+for (const c of ['/lexique.html#lexique-du-depot', '/data/lexique.json']) if (!llms.includes(`${SITE}${c}`)) ko(`llms.txt : l'URL absolue ${SITE}${c} manque`);
 if (!/^Sitemap:\s*https:\/\/anibal-amiot\.com\/sitemap\.xml/mi.test(robots)) ko('robots.txt : la ligne « Sitemap: » manque');
 if (/^Disallow:\s*\/\s*$/mi.test(robots)) ko('robots.txt : « Disallow: / » interdit tout le site');
-for (const p of ['/chiffres-et-sources.html', '/travaux.html', '/pour-les-agents.html']) if (!plan.includes(`<loc>${SITE}${p}</loc>`)) ko(`sitemap.xml : ${p} manque`);
+for (const p of ['/chiffres-et-sources.html', '/travaux.html', '/pour-les-agents.html', '/lexique.html']) if (!plan.includes(`<loc>${SITE}${p}</loc>`)) ko(`sitemap.xml : ${p} manque`);
 // le pied de page de pages échantillonnées : les mêmes liens absolus
 for (const p of ['/lexique.html', '/a-propos.html', '/unified-patterns.html']) {
   const r = await get(p); if (r.status !== 200) continue;

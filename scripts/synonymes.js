@@ -48,4 +48,14 @@ function phraseSecret(lang) {
 const aboutSecret = (lang) => { const g = geoPad(); return D.concepts.secret_liste[lang].map((nom, i) => ({ '@type': 'Thing', name: nom, url: `https://doi.org/${(i ? g.code : g.note).doi}` })); };
 // Images de carrés et de grilles écrites à la main (prompt 332) : « carré magique, stéganographie, cryptologie », dans la langue de la page
 const queueCarres = (lang) => [D.concepts.carre[lang][0], ...D.concepts.secret_liste[lang]].join(', ');
-module.exports = { queueCarres, variante, termesAlt, termesCles, termesJsonLd, phraseSecret, aboutSecret, TOUS: D };
+// Liens « définition » vers le lexique du dépôt (prompt 335) : une ligne, les termes en français (le lexique est en français), annoncés par hreflang hors du français
+const TERMES_DEFINIS = [['monochrome', 'monochrome'], ['tricolore', 'tricolore'], ['unifié', 'unifie-pattern-unifie'], ['demi-décalage', 'demi-decalage-demi-periode'], ['calque', 'calque']];
+const LIBELLE_DEFINITIONS = { fr: 'Définitions au lexique :', en: 'Definitions in the lexicon (in French):', es: 'Definiciones en el léxico (en francés):', th: 'คำนิยามในคลังศัพท์ (ภาษาฝรั่งเศส):', zh: '词汇表中的定义（法语）：', ru: 'Определения в лексиконе (по-французски):', pt: 'Definições no léxico (em francês):', hi: 'शब्दकोश में परिभाषाएँ (फ़्रेंच में):', de: 'Definitionen im Lexikon (auf Französisch):', it: 'Definizioni nel lessico (in francese):', ja: '用語集の定義（フランス語）：' };
+const ancreLexique = (s) => s.toLowerCase().normalize('NFD').replace(/[\u0300-\u036f]/g, '').replace(/[^a-z0-9]+/g, '-').replace(/^-|-$/g, '');
+const { adresseDans } = require('./langues.js');
+const LIBELLE_LEXIQUE = { en: 'Definitions: see the lexicon', es: 'Definiciones: véase el léxico', th: 'คำนิยาม: ดูคลังศัพท์', zh: '定义：见词汇表', ru: 'Определения: см. лексикон', pt: 'Definições: ver o léxico', hi: 'परिभाषाएँ: शब्दकोश देखें', de: 'Definitionen: siehe Lexikon', it: 'Definizioni: vedi il lessico', ja: '定義：用語集を参照' };
+// en français : un lien par terme, avec son ancre ; dans les autres langues : le lexique de la langue de la page (règle de tools/check_langue_des_liens.mjs), qui renvoie lui-même au lexique du dépôt (fr)
+const lienDefinitions = (lang) => lang === 'fr'
+  ? `<p class="lex-defs">${LIBELLE_DEFINITIONS.fr} ` + TERMES_DEFINIS.map(([x, anc]) => `<a href="https://anibal-amiot.com/lexique.html#${anc}">${x}</a>`).join(' · ') + '</p>'
+  : `<p class="lex-defs">${LIBELLE_LEXIQUE[lang]} : <a href="https://anibal-amiot.com/${adresseDans('lexique.html', lang)}">${adresseDans('lexique.html', lang)}</a></p>`;
+module.exports = { lienDefinitions, queueCarres, variante, termesAlt, termesCles, termesJsonLd, phraseSecret, aboutSecret, TOUS: D };

@@ -27,7 +27,8 @@
      "nature": "auteur"
     }
    ],
-   "note": "Trois formulations compatibles : six niveaux de 24 cases (lexique), un niveau par trait de l'hexagramme (livre), un poids binaire par niveau (page des calques)."
+   "note": "Trois formulations compatibles : six niveaux de 24 cases (lexique), un niveau par trait de l'hexagramme (livre), un poids binaire par niveau (page des calques).",
+   "decision": ""
   },
   {
    "terme": "image (« 60 images du Yi King »)",
@@ -55,99 +56,8 @@
      "nature": "auteur"
     }
    ],
-   "note": "« Image » nomme à la fois une des 60 combinaisons (famille d'axes × base) et, dans le livre, une figure à trois teintes. Les deux emplois ne sont pas distingués par le site."
-  },
-  {
-   "terme": "calque",
-   "statut": "deux définitions",
-   "couvre": [
-    "calque"
-   ],
-   "entrees": [
-    {
-     "citation": "Chaque ligne d'un hexagramme (Yin fixe, Yin mutant, Yang fixe, Yang mutant) correspond à un calque — une couche visuelle précise.",
-     "source": "lexique.html",
-     "locator": "",
-     "nature": "auteur"
-    },
-    {
-     "citation": "le mélange de ces 12 niveaux ou calques engendre un échequier d’images",
-     "source": "book-viewer/la-livree-d-hermes-anibal-amiot-fr.pdf",
-     "locator": "p. 88",
-     "nature": "auteur"
-    },
-    {
-     "citation": "Les 360 calques — 15 familles d'axes × 4 bases × 6 niveaux — forment 15 jeux de 24.",
-     "source": "360-calques.html",
-     "locator": "",
-     "nature": "auteur"
-    }
-   ],
-   "note": "CONTRADICTION À MONTRER : le lexique fait correspondre un calque à une LIGNE d'hexagramme dans un état (Yin/Yang, fixe/mutant) ; le livre appelle « niveaux ou calques » les 12 niveaux (6 yang + 6 yin) d'une image ; la page des calques le compte comme famille × base × niveau (360 = 60 images × 6 niveaux). Je ne tranche pas."
-  },
-  {
-   "terme": "couche",
-   "statut": "deux définitions",
-   "couvre": [
-    "couche (ancien sens)"
-   ],
-   "entrees": [
-    {
-     "citation": "Chaque ligne d'un hexagramme (Yin fixe, Yin mutant, Yang fixe, Yang mutant) correspond à un calque — une couche visuelle précise.",
-     "source": "lexique.html",
-     "locator": "",
-     "nature": "auteur"
-    },
-    {
-     "citation": "Une famille combine des bases ; chaque couche fournit six niveaux.",
-     "source": "360-calques.html",
-     "locator": "",
-     "nature": "auteur"
-    },
-    {
-     "citation": "chaque famille porte une couche par base (les « teintes » du référent)",
-     "source": "tools/check_note_v6.py",
-     "locator": "",
-     "nature": "code"
-    }
-   ],
-   "note": "Le mot est toujours employé : synonyme de calque dans le lexique, synonyme de base dans la page des calques et dans check_note_v6.py. Le prompt le croyait abandonné dans ce sens."
-  },
-  {
-   "terme": "famille",
-   "statut": "deux définitions",
-   "couvre": [
-    "famille",
-    "famille d'axes",
-    "109 familles de 64 grilles / 32 formes"
-   ],
-   "entrees": [
-    {
-     "citation": "15 familles d'axes × 4 bases",
-     "source": "lexique.html",
-     "locator": "",
-     "nature": "auteur"
-    },
-    {
-     "citation": "Lancez le dé à quatre faces : il choisit la famille.",
-     "source": "360-calques.html",
-     "locator": "",
-     "nature": "auteur"
-    },
-    {
-     "citation": "les seize familles d'axes",
-     "source": "docs/sources/2026-10-01/axes-niveaux-archive-v1.1/README.md",
-     "locator": "",
-     "nature": "auteur"
-    },
-    {
-     "citation": "Une FAMILLE est l'ensemble des grilles d'un cube que les 64 mots joignent entre elles (64 grilles).",
-     "source": "tools/codage_six_traits_quatre_axes.py",
-     "locator": "",
-     "nature": "code"
-    }
-   ],
-   "note": "Au moins quatre sens et deux comptes : (1) famille d'axes — quinze dans le lexique, SEIZE dans l'archive des axes (README v1.1 : à vérifier laquelle fait foi) ; (2) l'une des 4 familles du jeu unifié ({YANG}, {YANG-MUT}, {YIN, YANG}, {YIN, YANG-MUT}) ; (3) l'ensemble des 64 grilles que joignent les 64 mots d'un cube (109 familles de 64 grilles, soit 109 familles de 32 formes). À séparer dans le lexique."
+   "note": "« Image » nomme à la fois une des 60 combinaisons (famille d'axes × base) et, dans le livre, une figure à trois teintes. Les deux emplois ne sont pas distingués par le site.",
+   "decision": ""
   },
   {
    "terme": "bases YANG, YANG-MUT, YIN, YIN-MUT",
@@ -179,35 +89,8 @@
      "nature": "auteur"
     }
    ],
-   "note": "D / D* = diagonal ; P / P* = orthogonal : le code les note ainsi, la page des calques donne la forme (X, losange, grille, carré à croix)."
-  },
-  {
-   "terme": "mut (mutant)",
-   "statut": "deux définitions",
-   "couvre": [
-    "mut / mutant"
-   ],
-   "entrees": [
-    {
-     "citation": "MUT = décalée d'une demi-période (6 cases sur 12)",
-     "source": "tools/check_note_v6.py",
-     "locator": "",
-     "nature": "code"
-    },
-    {
-     "citation": "Le système distingue chaque famille d'axes de sa mutante : une même figure décalée d'un quart de période, soit trois unités sur douze.",
-     "source": "articles/axes-lignes-nodales.html",
-     "locator": "",
-     "nature": "auteur"
-    },
-    {
-     "citation": "Comparée à sa forme fixe, la forme mut conserve la couleur des cases diagonales ou osature.",
-     "source": "book-viewer/la-livree-d-hermes-anibal-amiot-fr.pdf",
-     "locator": "p. 90",
-     "nature": "auteur"
-    }
-   ],
-   "note": "CONTRADICTION À MONTRER : le code de la note dit « mut = décalée d'une demi-période (6 cases sur 12) » ; l'article des lignes nodales dit « décalée d'un quart de période, soit trois unités sur douze ». Les deux ne peuvent pas décrire la même opération. Je ne tranche pas."
+   "note": "D / D* = diagonal ; P / P* = orthogonal : le code les note ainsi, la page des calques donne la forme (X, losange, grille, carré à croix).",
+   "decision": ""
   },
   {
    "terme": "monochrome",
@@ -235,7 +118,8 @@
      "nature": "auteur"
     }
    ],
-   "note": "Aucune trace d'une « loi du tiers » dans la définition du monochrome : le site le décrit comme une lecture en une teinte, en clair et en foncé."
+   "note": "Aucune trace d'une « loi du tiers » dans la définition du monochrome : le site le décrit comme une lecture en une teinte, en clair et en foncé.",
+   "decision": ""
   },
   {
    "terme": "bicolore",
@@ -257,7 +141,8 @@
      "nature": "code"
     }
    ],
-   "note": "Employé et décrit (système à axes ; collection de 136 grilles lisibles), jamais défini comme tel."
+   "note": "Employé et décrit (système à axes ; collection de 136 grilles lisibles), jamais défini comme tel.",
+   "decision": ""
   },
   {
    "terme": "tricolore",
@@ -285,7 +170,8 @@
      "nature": "code"
     }
    ],
-   "note": ""
+   "note": "",
+   "decision": ""
   },
   {
    "terme": "quadricolore",
@@ -307,48 +193,8 @@
      "nature": "code"
     }
    ],
-   "note": "Nom d'une galerie (Magic quadricolore), jamais défini comme système."
-  },
-  {
-   "terme": "unifié / pattern unifié",
-   "statut": "deux définitions",
-   "couvre": [
-    "unifié / pattern unifié",
-    "pattern équilibré"
-   ],
-   "entrees": [
-    {
-     "citation": "Un motif de 12 × 12 est dit unifié si le translater d'une demi-période — six cases dans les deux directions — revient à échanger ses deux images génératrices.",
-     "source": "lexique.html",
-     "locator": "",
-     "nature": "auteur"
-    },
-    {
-     "citation": "le motif qui apparaît au centre et celui qui apparaît aux quatre coins, une fois le carré pavé, sont rigoureusement le même dessin — à un simple échange de teinte près. C'est cette propriété qu'on appelle ici pattern unifié",
-     "source": "lexique.html",
-     "locator": "",
-     "nature": "auteur"
-    },
-    {
-     "citation": "Un seul critère décide : le critère du demi-décalage.",
-     "source": "unified-patterns.html",
-     "locator": "",
-     "nature": "auteur"
-    },
-    {
-     "citation": "« Les coins font écho au centre » en est l'intuition, pas la définition.",
-     "source": "unified-patterns.html",
-     "locator": "",
-     "nature": "auteur"
-    },
-    {
-     "citation": "Un assemblage est un unified pattern quand il garde sa forme en se décalant d'une demi-période en ligne et en colonne, à une transposition de teinte près.",
-     "source": "articles/formes-et-figures-transcription.html",
-     "locator": "",
-     "nature": "auteur"
-    }
-   ],
-   "note": "DEUX FORMULATIONS dans le lexique : (a) centre et quatre coins (propriété), (b) translation d'une demi-période = échange des deux images génératrices (critère). La page Unified Patterns tranche elle-même : seul le critère du demi-décalage décide, « les coins font écho au centre » en est l'intuition."
+   "note": "Nom d'une galerie (Magic quadricolore), jamais défini comme système.",
+   "decision": ""
   },
   {
    "terme": "demi-décalage / demi-période",
@@ -372,24 +218,8 @@
      "nature": "auteur"
     }
    ],
-   "note": "Défini par le critère du lexique ; l'article « Le fil et le carré » dit que l'auteur n'a pas de terme attesté (sanskrit) pour le demi-décalage, la parité d'une case et la mutabilité d'un trait."
-  },
-  {
-   "terme": "loi du tiers / harmonisation par tiers",
-   "statut": "sans définition formelle",
-   "couvre": [
-    "loi du tiers",
-    "harmonisation par tiers"
-   ],
-   "entrees": [
-    {
-     "citation": "Sur les 256 du corpus, le partage est par tiers exact",
-     "source": "docs/sources/2026-10-08/livraison-14.10/LIVRAISON.md",
-     "locator": "",
-     "nature": "code"
-    }
-   ],
-   "note": "Aucun des deux termes (« loi du tiers », « harmonisation par tiers ») n'existe dans le dépôt : zéro occurrence. Seul le « partage par tiers exact » du corpus est cité (trois teintes à 48 cases chacune). La définition « monochrome = trois classes, loi du tiers » n'a donc aucune source ici."
+   "note": "Défini par le critère du lexique ; l'article « Le fil et le carré » dit que l'auteur n'a pas de terme attesté (sanskrit) pour le demi-décalage, la parité d'une case et la mutabilité d'un trait.",
+   "decision": ""
   },
   {
    "terme": "quatre miroirs",
@@ -406,7 +236,8 @@
      "nature": "auteur"
     }
    ],
-   "note": ""
+   "note": "",
+   "decision": ""
   },
   {
    "terme": "grammaire à six niveaux",
@@ -422,7 +253,8 @@
      "nature": "code"
     }
    ],
-   "note": ""
+   "note": "",
+   "decision": ""
   },
   {
    "terme": "code à six traits",
@@ -438,7 +270,8 @@
      "nature": "code"
     }
    ],
-   "note": ""
+   "note": "",
+   "decision": ""
   },
   {
    "terme": "cubes affines",
@@ -460,7 +293,8 @@
      "nature": "code"
     }
    ],
-   "note": "« Cube » est défini dans le code ; « affine » n'est défini nulle part, il nomme une propriété de la lecture binaire."
+   "note": "« Cube » est défini dans le code ; « affine » n'est défini nulle part, il nomme une propriété de la lecture binaire.",
+   "decision": ""
   },
   {
    "terme": "parité",
@@ -482,7 +316,8 @@
      "nature": "auteur"
     }
    ],
-   "note": "Plusieurs usages (parité d'une figure, d'une case, d'un trait) ; l'auteur note lui-même n'avoir pas de terme attesté pour « la parité comme fonction d'une case »."
+   "note": "Plusieurs usages (parité d'une figure, d'une case, d'un trait) ; l'auteur note lui-même n'avoir pas de terme attesté pour « la parité comme fonction d'une case ».",
+   "decision": ""
   },
   {
    "terme": "bloc de 3 × 3",
@@ -504,7 +339,8 @@
      "nature": "auteur"
     }
    ],
-   "note": "Page 034 = numéro imprimé ; c'est la page 48 du PDF."
+   "note": "Page 034 = numéro imprimé ; c'est la page 48 du PDF.",
+   "decision": ""
   },
   {
    "terme": "« × 25 »",
@@ -520,7 +356,8 @@
      "nature": "auteur"
     }
    ],
-   "note": "Le livre affiche « = x 25 » quatre fois (page 034, ordres 18 et 30) sans l'expliquer. Aucune autre source du dépôt ne le définit."
+   "note": "Le livre affiche « = x 25 » quatre fois (page 034, ordres 18 et 30) sans l'expliquer. Aucune autre source du dépôt ne le définit.",
+   "decision": ""
   },
   {
    "terme": "croix ansée",
@@ -548,7 +385,8 @@
      "nature": "auteur"
     }
    ],
-   "note": "Trois formulations compatibles."
+   "note": "Trois formulations compatibles.",
+   "decision": ""
   },
   {
    "terme": "EGO / ALTER",
@@ -571,7 +409,8 @@
      "nature": "auteur"
     }
    ],
-   "note": "Noms des deux chiralités (les deux croix) ; employés, jamais définis."
+   "note": "Noms des deux chiralités (les deux croix) ; employés, jamais définis.",
+   "decision": ""
   },
   {
    "terme": "jeu unifié",
@@ -587,7 +426,8 @@
      "nature": "auteur"
     }
    ],
-   "note": ""
+   "note": "",
+   "decision": ""
   },
   {
    "terme": "référent 256 / 360",
@@ -617,7 +457,8 @@
      "nature": "code"
     }
    ],
-   "note": ""
+   "note": "",
+   "decision": ""
   },
   {
    "terme": "carré solaire",
@@ -633,7 +474,8 @@
      "nature": "auteur"
     }
    ],
-   "note": ""
+   "note": "",
+   "decision": ""
   },
   {
    "terme": "carré magique",
@@ -649,29 +491,8 @@
      "nature": "auteur"
     }
    ],
-   "note": ""
-  },
-  {
-   "terme": "arithmogéométrie",
-   "statut": "deux définitions",
-   "couvre": [
-    "arithmogéométrie"
-   ],
-   "entrees": [
-    {
-     "citation": "L'arithmogéométrie est un mélange d'arithmétique et de géométrie, où l'une valide l'autre.",
-     "source": "lexique.html",
-     "locator": "",
-     "nature": "auteur"
-    },
-    {
-     "citation": "L'arithmogéométrie est l'étude des nombres par leur disposition dans l'espace : un nombre est un arrangement de points, une somme est une figure.",
-     "source": "lexique.html",
-     "locator": "",
-     "nature": "auteur"
-    }
-   ],
-   "note": "Deux formulations dans le lexique (FAQ et « définitions de référence ») : pas contradictoires, mais différentes."
+   "note": "",
+   "decision": ""
   },
   {
    "terme": "tirage",
@@ -687,7 +508,8 @@
      "nature": "auteur"
     }
    ],
-   "note": ""
+   "note": "",
+   "decision": ""
   },
   {
    "terme": "Yi-King / hexagramme",
@@ -704,7 +526,8 @@
      "nature": "auteur"
     }
    ],
-   "note": ""
+   "note": "",
+   "decision": ""
   },
   {
    "terme": "Tissage Jacquard",
@@ -720,7 +543,8 @@
      "nature": "auteur"
     }
    ],
-   "note": ""
+   "note": "",
+   "decision": ""
   },
   {
    "terme": "Carter",
@@ -736,7 +560,8 @@
      "nature": "auteur"
     }
    ],
-   "note": ""
+   "note": "",
+   "decision": ""
   },
   {
    "terme": "Livrée",
@@ -752,7 +577,8 @@
      "nature": "auteur"
     }
    ],
-   "note": ""
+   "note": "",
+   "decision": ""
   },
   {
    "terme": "Verticalité",
@@ -768,7 +594,8 @@
      "nature": "auteur"
     }
    ],
-   "note": ""
+   "note": "",
+   "decision": ""
   },
   {
    "terme": "Maïeutique",
@@ -784,7 +611,261 @@
      "nature": "auteur"
     }
    ],
-   "note": ""
+   "note": "",
+   "decision": ""
+  },
+  {
+   "terme": "arithmogéométrie",
+   "statut": "défini par l'auteur",
+   "couvre": [
+    "arithmogéométrie"
+   ],
+   "entrees": [
+    {
+     "citation": "Arithmogéométrie : la combinaison de la géométrie et de l'arithmétique. Notion sans définition classique unique, dont la source remonte aux pythagoriciens (nombres figurés, gnomons, tétraktys). À ne pas confondre avec la géométrie arithmétique de la théorie des nombres.",
+     "source": "message de l'auteur (prompt 335, 3 décembre 2026)",
+     "locator": "",
+     "nature": "message"
+    },
+    {
+     "citation": "L'arithmogéométrie est une branche des mathématiques qui étudie les relations entre l'arithmétique et la géométrie.",
+     "source": "https://lalanguefrancaise.com/dictionnaire/definition/arithmogeometrie",
+     "locator": "",
+     "nature": "externe"
+    },
+    {
+     "citation": "L'arithmogéométrie est un mélange d'arithmétique et de géométrie, où l'une valide l'autre.",
+     "source": "lexique.html",
+     "locator": "",
+     "nature": "auteur"
+    },
+    {
+     "citation": "L'arithmogéométrie est l'étude des nombres par leur disposition dans l'espace : un nombre est un arrangement de points, une somme est une figure.",
+     "source": "lexique.html",
+     "locator": "",
+     "nature": "auteur"
+    },
+    {
+     "citation": "Britannica, article « Pythagoreanism », section « Metaphysics and number theory » : nombres carrés par gnomons impairs, nombres oblongs, nombres triangulaires, tétraktys. Source pour l'origine pythagoricienne seulement, pas pour le mot.",
+     "source": "https://www.britannica.com/topic/Pythagoreanism",
+     "locator": "",
+     "nature": "reference"
+    }
+   ],
+   "note": "Définition principale : celle de l'auteur (3 décembre 2026). Les citations qui suivent sont secondaires : le dictionnaire cité ne donne ni date ni étymologie (indication de l'auteur) ; les deux formulations actuelles du lexique sont gardées avec leur source ; Britannica ne sert que pour l'origine pythagoricienne, pas pour le mot. À ne pas confondre avec la géométrie arithmétique (théorie des nombres).",
+   "decision": "Décision de l'auteur, 3 décembre 2026."
+  },
+  {
+   "terme": "loi du tiers",
+   "statut": "défini par l'auteur",
+   "couvre": [
+    "loi du tiers",
+    "harmonisation par tiers"
+   ],
+   "entrees": [
+    {
+     "citation": "Le système d'encodage a été étudié et vérifié pour l'harmonie 12/12/6/6 (quatre matrices de remplissage réparties en deux paires de 12 et deux paires de 6 éléments).",
+     "source": "unified-patterns.html",
+     "locator": "",
+     "nature": "auteur"
+    },
+    {
+     "citation": "carrés d'ordre 6 : rouge 6, bleu 6, vert 12, jaune 12 — 256/256",
+     "source": "data/resultats-etablis.json",
+     "locator": "",
+     "nature": "code"
+    }
+   ],
+   "note": "Décision : « loi du tiers = définition donnée par l'auteur, avec le décompte 6/6/12/12 du référent 256 ». Le décompte est cité (script tools/verify_comptes_couleurs.mjs, 256/256). LE TEXTE DE LA DÉFINITION lui-même n'est pas dans le dépôt : à fournir par l'auteur, je ne l'écris pas. Les mots « loi du tiers » et « harmonisation par tiers » n'ont aucune occurrence dans le dépôt.",
+   "decision": "Décision de l'auteur, 3 décembre 2026."
+  },
+  {
+   "terme": "calque",
+   "statut": "défini par l'auteur",
+   "couvre": [
+    "calque"
+   ],
+   "entrees": [
+    {
+     "citation": "chaque niveau reçoit l'une des 60 images (15 familles d'axes × 4 bases), soit 360 calques en tout",
+     "source": "lexique.html",
+     "locator": "",
+     "nature": "auteur"
+    },
+    {
+     "citation": "Les 360 calques — 15 familles d'axes × 4 bases × 6 niveaux — forment 15 jeux de 24.",
+     "source": "360-calques.html",
+     "locator": "",
+     "nature": "auteur"
+    }
+   ],
+   "note": "Décision : un calque est l'un des 360 (60 images × 6 niveaux). Formulations à reprendre pour s'y conformer (non modifiées) : lexique.html « Chaque ligne d'un hexagramme (Yin fixe, Yin mutant, Yang fixe, Yang mutant) correspond à un calque — une couche visuelle précise » ; livre p. 88 « le mélange de ces 12 niveaux ou calques engendre un échequier d’images » (texte du livre : à signaler, non modifiable).",
+   "decision": "Décision de l'auteur, 3 décembre 2026."
+  },
+  {
+   "terme": "couche (sens abandonné)",
+   "statut": "défini par l'auteur",
+   "couvre": [
+    "couche (ancien sens)"
+   ],
+   "entrees": [
+    {
+     "citation": "Chaque ligne d'un hexagramme (Yin fixe, Yin mutant, Yang fixe, Yang mutant) correspond à un calque — une couche visuelle précise.",
+     "source": "lexique.html",
+     "locator": "",
+     "nature": "auteur"
+    },
+    {
+     "citation": "Une famille combine des bases ; chaque couche fournit six niveaux.",
+     "source": "360-calques.html",
+     "locator": "",
+     "nature": "auteur"
+    },
+    {
+     "citation": "chaque famille porte une couche par base (les « teintes » du référent)",
+     "source": "tools/check_note_v6.py",
+     "locator": "",
+     "nature": "code"
+    }
+   ],
+   "note": "Décision : « couche » est abandonné dans ce sens (calque, base). Les endroits à reprendre sont listés avec fichier et ligne dans docs/lexique-a-reprendre.md (aucun n'est modifié). Les sens sans rapport (couche cryptographique, couche d'un chiffrement, couches successives d'un gnomon) ne sont pas concernés.",
+   "decision": "Décision de l'auteur, 3 décembre 2026."
+  },
+  {
+   "terme": "mut (mutant)",
+   "statut": "défini par l'auteur",
+   "couvre": [
+    "mut / mutant"
+   ],
+   "entrees": [
+    {
+     "citation": "MUT = décalée d'une demi-période (6 cases sur 12)",
+     "source": "tools/check_note_v6.py",
+     "locator": "",
+     "nature": "code"
+    },
+    {
+     "citation": "Comparée à sa forme fixe, la forme mut conserve la couleur des cases diagonales ou osature.",
+     "source": "book-viewer/la-livree-d-hermes-anibal-amiot-fr.pdf",
+     "locator": "p. 90",
+     "nature": "auteur"
+    }
+   ],
+   "note": "Décision : mut = décalage d'une demi-période. À reprendre (non modifié) : les occurrences de « quart de période / trois unités sur douze » (articles/axes-lignes-nodales.html lignes 315 et 319 ; en/articles/axes-are-nodal-lines.html lignes 319 et 323), listées avec fichier et ligne dans docs/lexique-a-reprendre.md.",
+   "decision": "Décision de l'auteur, 3 décembre 2026."
+  },
+  {
+   "terme": "unifié / pattern unifié",
+   "statut": "défini par l'auteur",
+   "couvre": [
+    "unifié / pattern unifié",
+    "pattern équilibré"
+   ],
+   "entrees": [
+    {
+     "citation": "Un motif de 12 × 12 est dit unifié si le translater d'une demi-période — six cases dans les deux directions — revient à échanger ses deux images génératrices.",
+     "source": "lexique.html",
+     "locator": "",
+     "nature": "auteur"
+    },
+    {
+     "citation": "Un seul critère décide : le critère du demi-décalage.",
+     "source": "unified-patterns.html",
+     "locator": "",
+     "nature": "auteur"
+    },
+    {
+     "citation": "Un assemblage est un unified pattern quand il garde sa forme en se décalant d'une demi-période en ligne et en colonne, à une transposition de teinte près.",
+     "source": "articles/formes-et-figures-transcription.html",
+     "locator": "",
+     "nature": "auteur"
+    }
+   ],
+   "note": "Décision : la définition de la note JMA fait foi (translation d'une demi-période = échange des deux images génératrices). Le texte de la note JMA n'est pas dans le dépôt (voir figures-note-octet-pour-octet) : la formulation citée est celle du lexique, qui la reprend ; à comparer à la note. La formulation « centre et quatre coins » (lexique, « Carré d'ordre 12 et pattern unifié » ; unified-patterns.html : « Les coins font écho au centre ») est une intuition : à reprendre comme telle.",
+   "decision": "Décision de l'auteur, 3 décembre 2026."
+  },
+  {
+   "terme": "famille d'axes",
+   "statut": "deux définitions",
+   "couvre": [
+    "famille",
+    "famille d'axes"
+   ],
+   "entrees": [
+    {
+     "citation": "15 familles d'axes × 4 bases",
+     "source": "lexique.html",
+     "locator": "",
+     "nature": "auteur"
+    },
+    {
+     "citation": "les seize familles d'axes",
+     "source": "docs/sources/2026-10-01/axes-niveaux-archive-v1.1/README.md",
+     "locator": "",
+     "nature": "code"
+    }
+   ],
+   "note": "Entrée 1 sur 4. COMPTE À VÉRIFIER : quinze dans le lexique et le livre (15 natures, p. 88), seize dans le README de l'archive des axes v1.1. Je ne tranche pas.",
+   "decision": "Décision de l'auteur, 3 décembre 2026."
+  },
+  {
+   "terme": "famille du jeu unifié",
+   "statut": "défini par l'auteur",
+   "couvre": [],
+   "entrees": [
+    {
+     "citation": "Lancez le dé à quatre faces : il choisit la famille.",
+     "source": "360-calques.html",
+     "locator": "",
+     "nature": "auteur"
+    },
+    {
+     "citation": "Une famille combine des bases ; chaque couche fournit six niveaux.",
+     "source": "360-calques.html",
+     "locator": "",
+     "nature": "auteur"
+    },
+    {
+     "citation": "1 : {YANG} ; 2 : {YANG-MUT} ; 3 : {YIN, YANG} ; 4 : {YIN, YANG-MUT}.",
+     "source": "360-calques.html",
+     "locator": "",
+     "nature": "auteur"
+    }
+   ],
+   "note": "Entrée 2 sur 4 : quatre familles de bases dans le jeu unifié.",
+   "decision": "Décision de l'auteur, 3 décembre 2026."
+  },
+  {
+   "terme": "famille d'un cube (64 grilles)",
+   "statut": "défini dans le code ou les données",
+   "couvre": [
+    "109 familles de 64 grilles / 32 formes"
+   ],
+   "entrees": [
+    {
+     "citation": "Une FAMILLE est l'ensemble des grilles d'un cube que les 64 mots joignent entre elles (64 grilles).",
+     "source": "tools/codage_six_traits_quatre_axes.py",
+     "locator": "",
+     "nature": "code"
+    }
+   ],
+   "note": "Entrée 3 sur 4 : 109 familles de 64 grilles.",
+   "decision": "Décision de l'auteur, 3 décembre 2026."
+  },
+  {
+   "terme": "famille de 32 formes",
+   "statut": "défini dans le code ou les données",
+   "couvre": [],
+   "entrees": [
+    {
+     "citation": "rangées par le code à six traits en 100 familles de 32 formes",
+     "source": "research/index.html",
+     "locator": "",
+     "nature": "code"
+    }
+   ],
+   "note": "Entrée 4 sur 4 : les 64 grilles d'une famille de cube donnent 32 formes ; 109 familles de 32 formes (9 entre les cases + 100 sur le milieu des cases, d'après le README des scripts de l'archive v1.3). Le chiffre 109 vient de ce README, pas de la page.",
+   "decision": "Décision de l'auteur, 3 décembre 2026."
   }
  ]
 }
