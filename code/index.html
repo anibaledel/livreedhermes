@@ -1,0 +1,302 @@
+<!DOCTYPE html><html lang="fr"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Scripts : commande, sortie attendue, SHA-256 — Anibal Amiot</title><meta name="description" content="19 scripts de Anibal Edelberto Amiot : rôle, commande exacte, sortie attendue, durée, SHA-256 et texte brut.">
+<link rel="canonical" href="https://anibal-amiot.com/code/"><meta name="author" content="Anibal Edelberto Amiot"><link rel="stylesheet" href="/style.css"><link rel="stylesheet" href="/assets/resumes.css">
+<!-- @head-icons:start — engendré depuis includes/, ne pas éditer ici (voir scripts/build-header.js) -->
+<link rel="icon" href="../favicon.ico" sizes="32x32">
+<link rel="icon" type="image/png" href="../assets/favicon-32.png" sizes="32x32">
+<link rel="apple-touch-icon" href="../assets/apple-touch-icon.png">
+<link rel="preload" href="../assets/fonts/barlow-semi-condensed/barlow-semi-condensed-latin-300-normal.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="../assets/fonts/barlow-semi-condensed/barlow-semi-condensed-latin-400-normal.woff2" as="font" type="font/woff2" crossorigin>
+<!-- @head-icons:end -->
+</head>
+<body>
+<div class="wrap">
+<!-- @header:start — engendré depuis includes/, ne pas éditer ici (voir scripts/build-header.js) -->
+<a class="skip-link" href="#contenu" style="position:absolute;left:-9999px;">Aller au contenu</a>
+<header class="site-header">
+  <img src="../assets/title-logo-footer.png" alt="La Livrée d'Hermès" width="264" height="65" style="width:264px;max-width:80%;height:auto;display:block;margin:0 auto 10px;">
+</header>
+<!-- @header:end -->
+<!-- @main:start -->
+<main id="contenu">
+<div class="profile-body"><div class="profile-section">
+<h1>Scripts : commande exacte, sortie attendue, empreinte</h1>
+<p>19 scripts, relevés le 3 décembre 2026. Chaque page donne le rôle, la commande exacte, la sortie attendue, la durée (dépend de la machine), le SHA-256 et un lien vers le texte brut (AGPL-3.0-only). Code de l'auteur Anibal Edelberto Amiot, <a href="https://orcid.org/0009-0002-6414-9448">ORCID 0009-0002-6414-9448</a>. <span lang="en">19 scripts: role, exact command, expected output, duration, SHA-256 and raw text.</span></p>
+<ul class="rs-liste">
+<li><a href="https://anibal-amiot.com/code/check_six_levels.html">check_six_levels.py</a> — Construit les 512 grilles de la grammaire à six niveaux (8 paires, 512 mots) et vérifie l&#39;équilibre 48/48/48 et le demi-décalage par transposition. <code>python3 check_six_levels.py</code> — <a href="https://anibal-amiot.com/code/raw/check_six_levels.py">texte brut</a></li>
+<li><a href="https://anibal-amiot.com/code/verify_quotients.html">verify_quotients.py</a> — Compte les classes des 512 grilles sous le demi-décalage σ, sous le renommage des teintes et sous le groupe Γ (8 symétries du carré × σ × S3). <code>python3 verify_quotients.py</code> — <a href="https://anibal-amiot.com/code/raw/verify_quotients.py">texte brut</a></li>
+<li><a href="https://anibal-amiot.com/code/audit_assemblage.html">audit_assemblage.py</a> — Vérifie que, parmi les 256 sources d&#39;ordre 6, les assemblages unifiés (équilibre 48 + transposition) sont exactement ceux à couverture monochrome : 64 classes à quatre phases, 64 sources, 16 classes sélectionnées. <code>python3 audit_assemblage.py</code> — <a href="https://anibal-amiot.com/code/raw/audit_assemblage.py">texte brut</a></li>
+<li><a href="https://anibal-amiot.com/code/correspondance16.html">correspondance16.py</a> — Retrouve, pour chacun des 16 représentants, la famille D*, le mot n, le renommage et les 144 cellules annoncés par le tableau de l&#39;article. <code>python3 correspondance16.py</code> — <a href="https://anibal-amiot.com/code/raw/correspondance16.py">texte brut</a></li>
+<li><a href="https://anibal-amiot.com/code/contre_exemple.html">contre_exemple.py</a> — Montre que la source 2, équilibrée (48/48/48), n&#39;admet aucune permutation globale de teintes qui l&#39;unifie : aucun témoin global. <code>python3 contre_exemple.py</code> — <a href="https://anibal-amiot.com/code/raw/contre_exemple.py">texte brut</a></li>
+<li><a href="https://anibal-amiot.com/code/verifier_type_motifs.html">verifier_type_motifs.py</a> — Construit des champs aléatoires (graine 20261203) pour N = 6, 12, 18, 24, 30 et vérifie les tiers, le demi-déplacement et la loi de Fourier ; reconstruit les 2^12 = 4 096 orientations pour N = 6. <code>python3 verifier_type_motifs.py</code> — <a href="https://anibal-amiot.com/code/raw/verifier_type_motifs.py">texte brut</a></li>
+<li><a href="https://anibal-amiot.com/code/figures_v014.html">figures_v014.py</a> — Calcule les huit effets des figures 4 et 5 (graine 20261203) et écrit les planches JSON et les deux SVG ; l&#39;export PNG exige `inkscape`. <code>python3 figures_v014.py</code> — <a href="https://anibal-amiot.com/code/raw/figures_v014.py">texte brut</a></li>
+<li><a href="https://anibal-amiot.com/code/classify_code.html">classify_code.py</a> — Classe le corpus historique (256 champs normalisés) par le code à six traits et écrit classification-code-historique.json. <code>python3 classify_code.py</code> — <a href="https://anibal-amiot.com/code/raw/classify_code.py">texte brut</a></li>
+<li><a href="https://anibal-amiot.com/code/appartenance_historique.html">appartenance_historique.py</a> — Teste l&#39;appartenance d&#39;un champ à l&#39;ensemble des unified patterns historiques en coordonnées fixes ; rejette le témoin extérieur. <code>python3 appartenance_historique.py</code> — <a href="https://anibal-amiot.com/code/raw/appartenance_historique.py">texte brut</a></li>
+<li><a href="https://anibal-amiot.com/code/audit_independent.html">audit_independent.py</a> — Audit indépendant écrit à partir des énoncés de l&#39;article, sans les anciens constructeurs : reconstruit les 256 sources d&#39;ordre 6, leurs classes de miroir et transporte jusqu&#39;à l&#39;ordre 66 ; à l&#39;ordre 18, un témoin numérique par figure. <code>python3 audit_independent.py --reference referent_256_v3.json</code> — <a href="https://anibal-amiot.com/code/raw/audit_independent.py">texte brut</a></li>
+<li><a href="https://anibal-amiot.com/code/lecture_binaire.html">lecture-binaire.js</a> — Bibliothèque de la lecture binaire d&#39;un motif tricolore (règle de l&#39;auteur du 3 octobre 2026) : les cases jaunes deviennent des triangles qui complètent la couleur la plus proche. <code>(bibliothèque : chargée par corpus_256.mjs, pas de commande propre)</code> — <a href="https://anibal-amiot.com/code/raw/lecture-binaire.js">texte brut</a></li>
+<li><a href="https://anibal-amiot.com/code/corpus_256.html">corpus_256.mjs</a> — Engendre et vérifie le corpus de référence : 256 grilles (4 paires de familles × 64 hexagrammes), 128 paires {motif, négatif}, 64 classes à translation torique près ; imprime son SHA-256. <code>node tools/corpus_256.mjs --verifie</code> — <a href="https://anibal-amiot.com/code/raw/corpus_256.mjs">texte brut</a></li>
+<li><a href="https://anibal-amiot.com/code/audit297.html">audit297.py</a> — Énumère les grilles parfaites des 15 cubes affines (supports, admissibles, parfaites) et les lectures distinctes ; deux placements d&#39;axes : 6 976 grilles, 3 488 formes. <code>python3 audit297.py --verifie</code> — <a href="https://anibal-amiot.com/code/raw/audit297.py">texte brut</a></li>
+<li><a href="https://anibal-amiot.com/code/verify_geometric_pad.html">verify_geometric_pad.py</a> — Vérifie le code de parité du masque géométrique : mots, paires message/masque et distance minimale 16. <code>python3 verify_geometric_pad.py --verifie</code> — <a href="https://anibal-amiot.com/code/raw/verify_geometric_pad.py">texte brut</a></li>
+<li><a href="https://anibal-amiot.com/code/verify_geometric_grids.html">verify_geometric_grids.py</a> — Teste le décodage à sept cases et l&#39;authentification HMAC-SHA-256 sur des grilles canoniques. <code>python3 verify_geometric_grids.py --verifie</code> — <a href="https://anibal-amiot.com/code/raw/verify_geometric_grids.py">texte brut</a></li>
+<li><a href="https://anibal-amiot.com/code/verify_families_triangles.html">verify_families_triangles.py</a> — Compte les familles (109) et les formes (3 488) par placement et vérifie les tables de triangles. <code>python3 verify_families_triangles.py --verifie</code> — <a href="https://anibal-amiot.com/code/raw/verify_families_triangles.py">texte brut</a></li>
+<li><a href="https://anibal-amiot.com/code/geo_pad_protocol.html">geo_pad_protocol.py</a> — Protocole : sauvegarde et reprise contrôlées, rejet des rejeux, rotation de clé, épuisement des masques. <code>python3 geo_pad_protocol.py --verifie</code> — <a href="https://anibal-amiot.com/code/raw/geo_pad_protocol.py">texte brut</a></li>
+<li><a href="https://anibal-amiot.com/code/verify_phase_and_restart.html">verify_phase_and_restart.py</a> — Vérifie les deux phases du demi-décalage et la reprise après interruption. <code>python3 verify_phase_and_restart.py --verifie</code> — <a href="https://anibal-amiot.com/code/raw/verify_phase_and_restart.py">texte brut</a></li>
+<li><a href="https://anibal-amiot.com/code/verify_reference_and_concurrency.html">verify_reference_and_concurrency.py</a> — Compare le vecteur de référence public et vérifie la concurrence de deux émetteurs et deux récepteurs sur un même registre SQLite. <code>python3 verify_reference_and_concurrency.py --verifie</code> — <a href="https://anibal-amiot.com/code/raw/verify_reference_and_concurrency.py">texte brut</a></li>
+</ul>
+<p><a href="https://anibal-amiot.com/travaux/">Travaux</a> · <a href="https://anibal-amiot.com/travaux/tableau-resultats-scripts.html">Tableau compte → script → sortie attendue → statut</a></p>
+</div></div>
+</main>
+<!-- @main:end -->
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "ItemList",
+  "name": "Scripts d'Anibal Edelberto Amiot",
+  "url": "https://anibal-amiot.com/code/",
+  "author": {
+    "@type": "Person",
+    "name": "Anibal Edelberto Amiot",
+    "identifier": "https://orcid.org/0009-0002-6414-9448",
+    "url": "https://orcid.org/0009-0002-6414-9448",
+    "sameAs": [
+      "https://orcid.org/0009-0002-6414-9448",
+      "https://anibal-amiot.com/a-propos.html#anibal-amiot"
+    ]
+  },
+  "itemListElement": [
+    {
+      "@type": "ListItem",
+      "position": 1,
+      "url": "https://anibal-amiot.com/code/check_six_levels.html",
+      "name": "check_six_levels.py"
+    },
+    {
+      "@type": "ListItem",
+      "position": 2,
+      "url": "https://anibal-amiot.com/code/verify_quotients.html",
+      "name": "verify_quotients.py"
+    },
+    {
+      "@type": "ListItem",
+      "position": 3,
+      "url": "https://anibal-amiot.com/code/audit_assemblage.html",
+      "name": "audit_assemblage.py"
+    },
+    {
+      "@type": "ListItem",
+      "position": 4,
+      "url": "https://anibal-amiot.com/code/correspondance16.html",
+      "name": "correspondance16.py"
+    },
+    {
+      "@type": "ListItem",
+      "position": 5,
+      "url": "https://anibal-amiot.com/code/contre_exemple.html",
+      "name": "contre_exemple.py"
+    },
+    {
+      "@type": "ListItem",
+      "position": 6,
+      "url": "https://anibal-amiot.com/code/verifier_type_motifs.html",
+      "name": "verifier_type_motifs.py"
+    },
+    {
+      "@type": "ListItem",
+      "position": 7,
+      "url": "https://anibal-amiot.com/code/figures_v014.html",
+      "name": "figures_v014.py"
+    },
+    {
+      "@type": "ListItem",
+      "position": 8,
+      "url": "https://anibal-amiot.com/code/classify_code.html",
+      "name": "classify_code.py"
+    },
+    {
+      "@type": "ListItem",
+      "position": 9,
+      "url": "https://anibal-amiot.com/code/appartenance_historique.html",
+      "name": "appartenance_historique.py"
+    },
+    {
+      "@type": "ListItem",
+      "position": 10,
+      "url": "https://anibal-amiot.com/code/audit_independent.html",
+      "name": "audit_independent.py"
+    },
+    {
+      "@type": "ListItem",
+      "position": 11,
+      "url": "https://anibal-amiot.com/code/lecture_binaire.html",
+      "name": "lecture-binaire.js"
+    },
+    {
+      "@type": "ListItem",
+      "position": 12,
+      "url": "https://anibal-amiot.com/code/corpus_256.html",
+      "name": "corpus_256.mjs"
+    },
+    {
+      "@type": "ListItem",
+      "position": 13,
+      "url": "https://anibal-amiot.com/code/audit297.html",
+      "name": "audit297.py"
+    },
+    {
+      "@type": "ListItem",
+      "position": 14,
+      "url": "https://anibal-amiot.com/code/verify_geometric_pad.html",
+      "name": "verify_geometric_pad.py"
+    },
+    {
+      "@type": "ListItem",
+      "position": 15,
+      "url": "https://anibal-amiot.com/code/verify_geometric_grids.html",
+      "name": "verify_geometric_grids.py"
+    },
+    {
+      "@type": "ListItem",
+      "position": 16,
+      "url": "https://anibal-amiot.com/code/verify_families_triangles.html",
+      "name": "verify_families_triangles.py"
+    },
+    {
+      "@type": "ListItem",
+      "position": 17,
+      "url": "https://anibal-amiot.com/code/geo_pad_protocol.html",
+      "name": "geo_pad_protocol.py"
+    },
+    {
+      "@type": "ListItem",
+      "position": 18,
+      "url": "https://anibal-amiot.com/code/verify_phase_and_restart.html",
+      "name": "verify_phase_and_restart.py"
+    },
+    {
+      "@type": "ListItem",
+      "position": 19,
+      "url": "https://anibal-amiot.com/code/verify_reference_and_concurrency.html",
+      "name": "verify_reference_and_concurrency.py"
+    }
+  ]
+}
+</script>
+</div>
+<!-- @navtiles:start — engendré depuis scripts/nav-tiles.js, ne pas éditer ici (voir scripts/build-header.js) -->
+<div class="note">
+    <div class="nav-tiles nav-tiles-accueil nav-fixes">
+      <a class="nav-tile" href="../index.html"><img class="nav-tile-icon" src="../assets/nav-icons/accueil.png" alt="" width="72" height="72" loading="lazy"><span class="nav-tile-body"><span class="nav-tile-label">Accueil</span><span class="nav-tile-excerpt">Le livre, ses planches et l'ensemble des outils.</span></span></a>
+      <a class="nav-tile" href="../articles.html"><img class="nav-tile-icon" src="../assets/nav-icons/articles.png" alt="" width="72" height="72" loading="lazy"><span class="nav-tile-body"><span class="nav-tile-label">Articles</span><span class="nav-tile-excerpt">Réflexions et recherches autour de La Livrée d'Hermès.</span></span></a>
+    </div>
+
+    <div class="footer-caduceus">
+      <picture><source srcset="../assets/logo-caducee-fixe.png" media="(prefers-reduced-motion: reduce)"><img src="../assets/logo-caducee.gif" alt="La Livrée d'Hermès" width="420" height="594" loading="lazy"></picture>
+    </div>
+    <a class="site-nav-btn" href="https://anibal-amiot.com/soutenir.html" style="display:inline-block; margin:14px 0;" title="Soutenez la Livrée d'Hermès à prix libre : tout reste libre sous CC BY-NC 4.0, votre soutien finance la suite du projet.">Devenir Soutien</a>
+
+    <nav class="nav-categories" aria-label="Pages du site">
+      <details class="nav-cat">
+        <summary><span class="nav-cat-titre">Galeries</span><span class="nav-cat-nombre">4</span></summary>
+        <ul>
+          <li><a href="../galerie-animations.html"><span class="nav-cat-label">Galerie d'animations</span><span class="nav-cat-texte">Les animations des collections de fonds, en six groupes : à regarder, à prévisualiser, à télécharger en MP4.</span></a></li>
+          <li><a href="../galerie-bicolore.html"><span class="nav-cat-label">Galerie bicolore</span><span class="nav-cat-texte">142 motifs bicolores engendrés par les axes et fermés sur le cube — maille, pavage, export.</span></a></li>
+          <li><a href="../galerie-patterns-unifies.html"><span class="nav-cat-label">Galerie tricolore</span><span class="nav-cat-texte">Patterns unifiés, engendrés par mélange de teintes — sélectionnez un motif pour voir son pavage.</span></a></li>
+          <li><a href="../fonds-ecran.html"><span class="nav-cat-label">Défilé</span><span class="nav-cat-texte">Le Défilé enchaîne les motifs en plein écran, au rythme du son ou d’un minuteur réglable : choisissez une catégorie, puis lancez.</span></a></li>
+        </ul>
+      </details>
+      <details class="nav-cat">
+        <summary><span class="nav-cat-titre">Animations</span><span class="nav-cat-nombre">3</span></summary>
+        <ul>
+          <li><a href="../galerie-animations.html"><span class="nav-cat-label">Galerie d'animations</span><span class="nav-cat-texte">Les animations des collections de fonds, en six groupes : à regarder, à prévisualiser, à télécharger en MP4.</span></a></li>
+          <li><a href="../fonds-ecran.html"><span class="nav-cat-label">Fond d'écran</span><span class="nav-cat-texte">Fonds d'écran textiles plein écran, réactifs au son ou en mode méditatif à rythme réglable.</span></a></li>
+          <li><a href="../musique-chladni.html"><span class="nav-cat-label">Voir sa musique</span><span class="nav-cat-texte">Choisissez un morceau, un fichier ou le micro : la page cherche le motif de La Livrée d’Hermès dont le spectre ressemble le plus à celui du son.</span></a></li>
+        </ul>
+      </details>
+      <details class="nav-cat">
+        <summary><span class="nav-cat-titre">Tirages</span><span class="nav-cat-nombre">4</span></summary>
+        <ul>
+          <li><a href="../tirage-livree-hermes.html"><span class="nav-cat-label">Tirage du Yi King</span><span class="nav-cat-texte">Tirez un hexagramme au hasard et découvrez son carré, ou parcourez l'échiquier des 64 mutations.</span></a></li>
+          <li><a href="../360-calques.html"><span class="nav-cat-label">360 calques</span><span class="nav-cat-texte">Tirez et téléchargez les calques d'impression, prêts à imprimer.</span></a></li>
+          <li><a href="../telechargements.html"><span class="nav-cat-label">Motifs SVG</span><span class="nav-cat-texte">Téléchargez les calques d'impression en 4 catégories de combinaisons de traits, au format SVG.</span></a></li>
+          <li><a href="../hexagrammes/"><span class="nav-cat-label">Hexagrammes</span><span class="nav-cat-texte">Les 64 hexagrammes du Yi-King : jugement, trigrammes et carré magique pour chacun.</span></a></li>
+        </ul>
+      </details>
+      <details class="nav-cat">
+        <summary><span class="nav-cat-titre">Outils créatifs</span><span class="nav-cat-nombre">8</span></summary>
+        <ul>
+          <li><a href="../creation-motifs-yi-king.html"><span class="nav-cat-label">Créer un motif</span><span class="nav-cat-texte">Composez vos propres motifs textiles à partir des 60 images du Yi King.</span></a></li>
+          <li><a href="../bicolore.html"><span class="nav-cat-label">Motifs bicolores</span><span class="nav-cat-texte">Composez une cellule 12×12, six niveaux, chacun sa famille et sa teinte.</span></a></li>
+          <li><a href="../creation-bicolore-v2.html"><span class="nav-cat-label">Motifs bicolores v2</span><span class="nav-cat-texte">La seconde découpe des diagonales (YA/AY), vocabulaire et statuts du demi-décalage — à côté de l’outil v1.</span></a></li>
+          <li><a href="../encodeur.html"><span class="nav-cat-label">Encodeur</span><span class="nav-cat-texte">Encodage stéganographique géométrique par double référent, croix ansée et Jacquard.</span></a></li>
+          <li><a href="../carter-demo.html"><span class="nav-cat-label">Carter Random</span><span class="nav-cat-texte">Démo interactive : la grille et les référents dérivés de la clé.</span></a></li>
+          <li><a href="../unified-patterns.html"><span class="nav-cat-label">Magic quadricolore</span><span class="nav-cat-texte">Les 64 motifs des hexagrammes, personnalisables et téléchargeables en haute résolution.</span></a></li>
+          <li><a href="../chladni.html"><span class="nav-cat-label">Cymatique</span><span class="nav-cat-texte">Le pavage dont la fréquence spatiale se rapproche le plus du son que vous émettez.</span></a></li>
+          <li><a href="../outils.html"><span class="nav-cat-label">Outils</span><span class="nav-cat-texte">Tous les outils interactifs du site, réunis en un seul endroit.</span></a></li>
+        </ul>
+      </details>
+      <details class="nav-cat">
+        <summary><span class="nav-cat-titre">À propos du projet</span><span class="nav-cat-nombre">8</span></summary>
+        <ul>
+          <li><a href="../la-livree-d-hermes.html"><span class="nav-cat-label">Le traité</span><span class="nav-cat-texte">Le traité et ses éditions traduites, les hexagrammes et le lexique.</span></a></li>
+          <li><a href="../a-propos.html"><span class="nav-cat-label">À propos</span><span class="nav-cat-texte">L'auteur et son livre, au croisement de la philosophie, des mathématiques et des sciences appliquées.</span></a></li>
+          <li><a href="../lexique.html"><span class="nav-cat-label">Lexique</span><span class="nav-cat-texte">Dix notions clés pour comprendre La Livrée d'Hermès.</span></a></li>
+          <li><a href="../profil.html"><span class="nav-cat-label">Profil documentaire</span><span class="nav-cat-texte">Brevets et 63 dessins et modèles déposés à l'INPI, couvrant les carrés d'ordre 12.</span></a></li>
+          <li><a href="../contact.html"><span class="nav-cat-label">Contact</span><span class="nav-cat-texte">Contactez l'auteur pour un projet ou une commande de motifs et tirages textiles.</span></a></li>
+          <li><a href="../soutenir.html"><span class="nav-cat-label">Soutenir</span><span class="nav-cat-texte">Soutenir La Livrée d'Hermès à prix libre : le site et son contenu restent gratuits.</span></a></li>
+          <li><a href="../chiffres-et-sources.html"><span class="nav-cat-label">Chiffres et sources</span><span class="nav-cat-texte">Chaque chiffre du site, le script qui le reproduit et la ligne qu'il imprime.</span></a></li>
+          <li><a href="../travaux.html"><span class="nav-cat-label">Travaux</span><span class="nav-cat-texte">Les dépôts, le code et les articles soumis, chacun horodaté et ouvert.</span></a></li>
+        </ul>
+      </details>
+    </nav>
+
+    <div class="center-logo-slot center-logo-slot-bottom">
+      <picture><source srcset="../assets/logo-static-fixe.png" media="(prefers-reduced-motion: reduce)"><img src="../assets/logo-static.gif" alt="La Livrée d'Hermès" width="176" height="176" loading="lazy"></picture>
+    </div>
+
+    <div class="credit-line">
+      <span>© <span id="credit-year">2026</span> Anibal Edelberto Amiot — CC BY-NC 4.0</span>
+      <span class="credit-sep">·</span>
+      <span>Créé en collaboration avec Claude</span>
+    </div>
+
+    <div class="footer-title-logo">
+      <img src="../assets/title-logo-footer.png" alt="La Livrée d'Hermès" width="264" height="65" loading="lazy">
+    </div>
+  </div>
+<!-- @navtiles:end -->
+<!-- @footer:start — engendré depuis includes/, ne pas éditer ici (voir scripts/build-header.js) -->
+<footer class="site-footer">
+  <nav class="site-footer-nav" aria-label="Pied de page">
+    <a href="../">Accueil</a>
+    <a href="../la-livree-d-hermes.html">Le traité</a>
+    <a href="../hexagrammes/">Hexagrammes</a>
+    <a href="../fr/motifs/">Motifs</a>
+    <a href="../lexique.html">Lexique</a>
+    <a href="../articles.html">Articles</a>
+    <a href="../outils.html">Outils</a>
+    <a href="../a-propos.html">À propos</a>
+    <a href="../profil.html">Profil documentaire</a>
+    <a href="../travaux.html">Travaux</a>
+    <a href="../research/" hreflang="en">État des travaux (en anglais)</a>
+    <a href="../contact.html">Contact</a>
+    <a href="../soutenir.html">Soutenir</a>
+    <a href="../recherche.html">Rechercher</a>
+  </nav>
+  <p class="site-footer-agents">
+    <a href="https://anibal-amiot.com/llms.txt">llms.txt</a>
+    · <a href="https://anibal-amiot.com/sitemap.xml">sitemap.xml</a>
+    · <a href="https://anibal-amiot.com/robots.txt">robots.txt</a>
+    · <a href="https://anibal-amiot.com/chiffres-et-sources.html">chiffres-et-sources.html</a>
+    · <a href="https://anibal-amiot.com/travaux.html">travaux.html</a>
+    · <a href="https://anibal-amiot.com/lexique.html">lexique.html</a>
+    · <a href="https://anibal-amiot.com/pour-les-agents.html" hreflang="fr">pour-les-agents.html</a> (fr)
+  </p>
+  <p class="site-footer-licence">
+    Contenus sous <a href="https://creativecommons.org/licenses/by-nc/4.0/" rel="license noopener" target="_blank">CC BY-NC 4.0</a>
+    · code sous AGPL v3, licence commerciale sur demande
+    · <a href="https://doi.org/10.5281/zenodo.22722485" rel="noopener" target="_blank">DOI 10.5281/zenodo.22722485</a>
+  </p>
+</footer>
+<!-- @footer:end -->
+</body>
+</html>

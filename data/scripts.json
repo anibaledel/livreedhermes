@@ -1,0 +1,984 @@
+{
+  "format_version": 1,
+  "_doc": "Un enregistrement par script (prompt 353). Source unique des pages /code/<script>.html et des copies brutes /code/raw/<script> (scripts/build-resumes.js). `source` : la copie du dépôt dont `sha256` est l'empreinte ; la copie brute est la même, octet pour octet (le contrôle --verifie le compare). `reproduit` : les comptes du texte que le script imprime. Aucune sortie n'est inventée : les lignes de `sortie_attendue` sont celles relevées en relançant le script le 3 déc. 2026 (conteneur de session) ; « … » abrège des lignes répétées. Les durées dépendent de la machine.",
+  "date_releve": "2026-12-03",
+  "scripts": [
+    {
+      "id": "check_six_levels",
+      "nom": "check_six_levels.py",
+      "source": "docs/zenodo/scripts-unified/article-v0.16/dossier-v0.14/check_six_levels.py",
+      "role": {
+        "fr": "Construit les 512 grilles de la grammaire à six niveaux (8 paires, 512 mots) et vérifie l'équilibre 48/48/48 et le demi-décalage par transposition.",
+        "en": "Builds the 512 grids of the six-level grammar (8 pairs, 512 words) and checks the 48/48/48 balance and the half-shift as a transposition."
+      },
+      "entrees": {
+        "fr": "Aucune : lit les fichiers de dossier-v0.14/ (jeu-unifie-96.json).",
+        "en": "None: reads the files of dossier-v0.14/ (jeu-unifie-96.json)."
+      },
+      "repertoire": "article-v0.16/dossier-v0.14",
+      "commande": "python3 check_six_levels.py",
+      "sortie_attendue": [
+        "Paires 8 mots 512 grilles distinctes 512 equilibre 48/48/48 et demi-decalage par transposition : tous verifies",
+        "Classes sous renommage global 128"
+      ],
+      "reproduit": [
+        {
+          "corpus": "512 grilles du jeu unifié",
+          "fr": "8 paires, 512 mots, 512 grilles distinctes ; 48/48/48 ; 128 classes sous renommage des teintes",
+          "en": "8 pairs, 512 words, 512 distinct grids; 48/48/48; 128 classes under renaming of tints"
+        }
+      ],
+      "duree": {
+        "valeur_s": 0.1,
+        "machine": {
+          "fr": "conteneur de session, 3 déc. 2026",
+          "en": "session container, 3 Dec 2026"
+        }
+      },
+      "dependances": [
+        "Python 3",
+        "NumPy"
+      ],
+      "statut": {
+        "fr": "en-tête ajouté le 3 déc. 2026, code non modifié (sortie identique, SHA-256)",
+        "en": "header added on 3 Dec 2026, code unchanged (identical output, SHA-256)"
+      },
+      "travaux": [
+        "scripts-unified",
+        "article-v017"
+      ],
+      "licence": "AGPL-3.0-only",
+      "notes": {},
+      "sha256": "51d668b694e5d67e6d184e2c115ca4b78623724c1005e66858765fce4d7dd5d4",
+      "octets": 1451,
+      "raw": "code/raw/check_six_levels.py"
+    },
+    {
+      "id": "verify_quotients",
+      "nom": "verify_quotients.py",
+      "source": "docs/zenodo/scripts-unified/article-v0.16/scripts/verify_quotients.py",
+      "role": {
+        "fr": "Compte les classes des 512 grilles sous le demi-décalage σ, sous le renommage des teintes et sous le groupe Γ (8 symétries du carré × σ × S3).",
+        "en": "Counts the classes of the 512 grids under the half-shift σ, under renaming of tints and under the group Γ (8 symmetries of the square × σ × S3)."
+      },
+      "entrees": {
+        "fr": "data/jeu-unifie-96.json et data/referent_256_v3.json (dossier scripts/data/), common.py.",
+        "en": "data/jeu-unifie-96.json and data/referent_256_v3.json (folder scripts/data/), common.py."
+      },
+      "repertoire": "article-v0.16/scripts",
+      "commande": "python3 verify_quotients.py",
+      "sortie_attendue": [
+        "grilles distinctes 512",
+        "classes sous sigma 256",
+        "classes sous renommage 128",
+        "classes sous Gamma 128",
+        "tailles des intersections [4] x 128"
+      ],
+      "reproduit": [
+        {
+          "corpus": "512 grilles du jeu unifié",
+          "fr": "512 grilles distinctes ; 256 classes sous σ ; 128 sous renommage ; 128 classes de 4 sous Γ",
+          "en": "512 distinct grids; 256 classes under σ; 128 under renaming; 128 classes of 4 under Γ"
+        }
+      ],
+      "duree": {
+        "valeur_s": 0.2,
+        "machine": {
+          "fr": "conteneur de session, 3 déc. 2026",
+          "en": "session container, 3 Dec 2026"
+        }
+      },
+      "dependances": [
+        "Python 3",
+        "NumPy",
+        "common.py"
+      ],
+      "statut": {
+        "fr": "réécrit à la demande de l'auteur le 3 déc. 2026",
+        "en": "rewritten at the author's request on 3 Dec 2026"
+      },
+      "travaux": [
+        "scripts-unified",
+        "article-v017"
+      ],
+      "licence": "AGPL-3.0-only",
+      "notes": {},
+      "sha256": "ccf241a883624b013a8a50a1afc2021dae016c3553f339ece0579dd93ca0f1f4",
+      "octets": 2338,
+      "raw": "code/raw/verify_quotients.py"
+    },
+    {
+      "id": "audit_assemblage",
+      "nom": "audit_assemblage.py",
+      "source": "docs/zenodo/scripts-unified/article-v0.16/scripts/audit_assemblage.py",
+      "role": {
+        "fr": "Vérifie que, parmi les 256 sources d'ordre 6, les assemblages unifiés (équilibre 48 + transposition) sont exactement ceux à couverture monochrome : 64 classes à quatre phases, 64 sources, 16 classes sélectionnées.",
+        "en": "Checks that, among the 256 order-6 sources, the unified assemblies (balance 48 + transposition) are exactly those with monochrome cover: 64 four-phase classes, 64 sources, 16 selected classes."
+      },
+      "entrees": {
+        "fr": "data/referent_256_v3.json ; travaille sur les données des sources et ne relit pas l'image de la planche 47.",
+        "en": "data/referent_256_v3.json; works on the source data and does not reread the image of plate 47."
+      },
+      "repertoire": "article-v0.16/scripts",
+      "commande": "python3 audit_assemblage.py",
+      "sortie_attendue": [
+        "classes à quatre phases 64 tailles [4]",
+        "sources à couverture monochrome 64",
+        "assemblages unifiés (équilibre 48 + transposition) 64",
+        "classes sélectionnées 16",
+        "OK : unifié <=> couverture monochrome sur les 256 sources"
+      ],
+      "reproduit": [
+        {
+          "corpus": "256 sources d'ordre 6",
+          "fr": "64 compositions, 64 sources à couverture monochrome, 16 classes sélectionnées",
+          "en": "64 compositions, 64 sources with monochrome cover, 16 selected classes"
+        }
+      ],
+      "duree": {
+        "valeur_s": 0.2,
+        "machine": {
+          "fr": "conteneur de session, 3 déc. 2026",
+          "en": "session container, 3 Dec 2026"
+        }
+      },
+      "dependances": [
+        "Python 3",
+        "NumPy",
+        "common.py"
+      ],
+      "statut": {
+        "fr": "réécrit à la demande de l'auteur le 3 déc. 2026",
+        "en": "rewritten at the author's request on 3 Dec 2026"
+      },
+      "travaux": [
+        "scripts-unified",
+        "article-v017"
+      ],
+      "licence": "AGPL-3.0-only",
+      "notes": {},
+      "sha256": "9aac7ec073f8672fd2d684f9490e580006740899135dd4923ef1cc10519661c1",
+      "octets": 1552,
+      "raw": "code/raw/audit_assemblage.py"
+    },
+    {
+      "id": "correspondance16",
+      "nom": "correspondance16.py",
+      "source": "docs/zenodo/scripts-unified/article-v0.16/scripts/correspondance16.py",
+      "role": {
+        "fr": "Retrouve, pour chacun des 16 représentants, la famille D*, le mot n, le renommage et les 144 cellules annoncés par le tableau de l'article.",
+        "en": "Finds, for each of the 16 representatives, the family D*, the word n, the renaming and the 144 cells stated in the article table."
+      },
+      "entrees": {
+        "fr": "data/referent_256_v3.json, data/jeu-unifie-96.json, common.py.",
+        "en": "data/referent_256_v3.json, data/jeu-unifie-96.json, common.py."
+      },
+      "repertoire": "article-v0.16/scripts",
+      "commande": "python3 correspondance16.py",
+      "sortie_attendue": [
+        "source   0 mot annoncé 15 renommage VOM -> mots trouvés [15]",
+        "… (16 lignes)",
+        "16 / 16 conformes au tableau"
+      ],
+      "reproduit": [
+        {
+          "corpus": "16 représentants",
+          "fr": "16 représentants sur 16 conformes au tableau",
+          "en": "16 of 16 representatives conform to the table"
+        }
+      ],
+      "duree": {
+        "valeur_s": 0.1,
+        "machine": {
+          "fr": "conteneur de session, 3 déc. 2026",
+          "en": "session container, 3 Dec 2026"
+        }
+      },
+      "dependances": [
+        "Python 3",
+        "NumPy",
+        "common.py"
+      ],
+      "statut": {
+        "fr": "réécrit à la demande de l'auteur le 3 déc. 2026",
+        "en": "rewritten at the author's request on 3 Dec 2026"
+      },
+      "travaux": [
+        "scripts-unified",
+        "article-v017"
+      ],
+      "licence": "AGPL-3.0-only",
+      "notes": {},
+      "sha256": "298a90a884b6b4469752c455b4227297d5d641e6da004e289781ad1c04a7959c",
+      "octets": 1570,
+      "raw": "code/raw/correspondance16.py"
+    },
+    {
+      "id": "contre_exemple",
+      "nom": "contre_exemple.py",
+      "source": "docs/zenodo/scripts-unified/article-v0.16/scripts/contre_exemple.py",
+      "role": {
+        "fr": "Montre que la source 2, équilibrée (48/48/48), n'admet aucune permutation globale de teintes qui l'unifie : aucun témoin global.",
+        "en": "Shows that source 2, balanced (48/48/48), admits no global tint permutation that unifies it: no global witness."
+      },
+      "entrees": {
+        "fr": "data/referent_256_v3.json, common.py.",
+        "en": "data/referent_256_v3.json, common.py."
+      },
+      "repertoire": "article-v0.16/scripts",
+      "commande": "python3 contre_exemple.py",
+      "sortie_attendue": [
+        "comptes [48, 48, 48]",
+        "permutations compatibles (sur 6) : 0",
+        "OK : aucun témoin global"
+      ],
+      "reproduit": [
+        {
+          "corpus": "source 2 de 256",
+          "fr": "source 2 : équilibre sans unification ; 0 permutation compatible sur 6",
+          "en": "source 2: balance without unification; 0 compatible permutation out of 6"
+        }
+      ],
+      "duree": {
+        "valeur_s": 0.1,
+        "machine": {
+          "fr": "conteneur de session, 3 déc. 2026",
+          "en": "session container, 3 Dec 2026"
+        }
+      },
+      "dependances": [
+        "Python 3",
+        "NumPy",
+        "common.py"
+      ],
+      "statut": {
+        "fr": "réécrit à la demande de l'auteur le 3 déc. 2026",
+        "en": "rewritten at the author's request on 3 Dec 2026"
+      },
+      "travaux": [
+        "scripts-unified",
+        "article-v017"
+      ],
+      "licence": "AGPL-3.0-only",
+      "notes": {
+        "fr": "La sortie imprime `np.int64(48)` selon la version de NumPy ; les trois comptes valent 48.",
+        "en": "The output prints `np.int64(48)` depending on the NumPy version; the three counts are 48."
+      },
+      "sha256": "0d0aefd20fd5552e9c69bbf7815bcdffa90ce961aa0d3a6cc52b697011d76b20",
+      "octets": 681,
+      "raw": "code/raw/contre_exemple.py"
+    },
+    {
+      "id": "verifier_type_motifs",
+      "nom": "verifier_type_motifs.py",
+      "source": "docs/zenodo/scripts-unified/article-v0.16/dossier-v0.14/verifier_type_motifs.py",
+      "role": {
+        "fr": "Construit des champs aléatoires (graine 20261203) pour N = 6, 12, 18, 24, 30 et vérifie les tiers, le demi-déplacement et la loi de Fourier ; reconstruit les 2^12 = 4 096 orientations pour N = 6.",
+        "en": "Builds random fields (seed 20261203) for N = 6, 12, 18, 24, 30 and checks the thirds, the half-displacement and the Fourier law; rebuilds the 2^12 = 4,096 orientations for N = 6."
+      },
+      "entrees": {
+        "fr": "Graine fixée dans le script (20261203).",
+        "en": "Seed fixed in the script (20261203)."
+      },
+      "repertoire": "article-v0.16/dossier-v0.14",
+      "commande": "python3 verifier_type_motifs.py",
+      "sortie_attendue": [
+        "N=6: 100 champs construits, tiers, demi-deplacement et loi de Fourier verifies.",
+        "(idem pour N = 12, 18, 24, 30)",
+        "N=6, socle fixe: les 2^12=4096 orientations reconstruites et distinctes."
+      ],
+      "reproduit": [
+        {
+          "corpus": "types de motifs N = 6 à 30",
+          "fr": "types de motifs N = 6, 12, 18, 24, 30 ; 4 096 orientations",
+          "en": "motif types N = 6, 12, 18, 24, 30; 4,096 orientations"
+        }
+      ],
+      "duree": {
+        "valeur_s": 0.8,
+        "machine": {
+          "fr": "conteneur de session, 3 déc. 2026",
+          "en": "session container, 3 Dec 2026"
+        }
+      },
+      "dependances": [
+        "Python 3",
+        "NumPy"
+      ],
+      "statut": {
+        "fr": "en-tête ajouté le 3 déc. 2026, code non modifié (sortie identique, SHA-256)",
+        "en": "header added on 3 Dec 2026, code unchanged (identical output, SHA-256)"
+      },
+      "travaux": [
+        "scripts-unified",
+        "article-v017"
+      ],
+      "licence": "AGPL-3.0-only",
+      "notes": {
+        "fr": "Écrit `verification-type-motifs.txt` ; relancé le 3 déc. 2026, ce journal est identique octet pour octet à celui déposé.",
+        "en": "Writes `verification-type-motifs.txt`; rerun on 3 Dec 2026, this log is byte-identical to the deposited one."
+      },
+      "sha256": "149e67ea9ea270694457a0eaa2f5034a588777b6fbb482a2ff83da4cdad20c33",
+      "octets": 1671,
+      "raw": "code/raw/verifier_type_motifs.py"
+    },
+    {
+      "id": "figures_v014",
+      "nom": "figures_v014.py",
+      "source": "docs/zenodo/scripts-unified/article-v0.16/dossier-v0.14/figures_v014.py",
+      "role": {
+        "fr": "Calcule les huit effets des figures 4 et 5 (graine 20261203) et écrit les planches JSON et les deux SVG ; l'export PNG exige `inkscape`.",
+        "en": "Computes the eight effects of figures 4 and 5 (seed 20261203) and writes the JSON sheets and the two SVGs; the PNG export needs `inkscape`."
+      },
+      "entrees": {
+        "fr": "appartenance_historique.py et classification-code-historique.json (même dossier).",
+        "en": "appartenance_historique.py and classification-code-historique.json (same folder)."
+      },
+      "repertoire": "article-v0.16/dossier-v0.14",
+      "commande": "python3 figures_v014.py",
+      "sortie_attendue": [
+        "Trois champs vérifiés ; huit effets : [16, 16, 16, 16, 16, 16, 48, 48]"
+      ],
+      "reproduit": [
+        {
+          "corpus": "figures 4 et 5",
+          "fr": "trois champs vérifiés ; huit effets 16, 16, 16, 16, 16, 16, 48, 48",
+          "en": "three fields checked; eight effects 16, 16, 16, 16, 16, 16, 48, 48"
+        }
+      ],
+      "duree": {
+        "valeur_s": 0.1,
+        "machine": {
+          "fr": "conteneur de session, 3 déc. 2026",
+          "en": "session container, 3 Dec 2026"
+        }
+      },
+      "dependances": [
+        "Python 3",
+        "NumPy",
+        "inkscape (export PNG seulement)"
+      ],
+      "statut": {
+        "fr": "en-tête ajouté le 3 déc. 2026, code non modifié (sortie identique, SHA-256)",
+        "en": "header added on 3 Dec 2026, code unchanged (identical output, SHA-256)"
+      },
+      "travaux": [
+        "scripts-unified",
+        "article-v017"
+      ],
+      "licence": "AGPL-3.0-only",
+      "notes": {
+        "fr": "SVG et JSON reproduits octet pour octet ; export PNG non relancé (inkscape absent du conteneur). Durée mesurée avec un `inkscape` factice.",
+        "en": "SVG and JSON reproduced byte for byte; PNG export not rerun (inkscape absent from the container). Duration measured with a dummy `inkscape`."
+      },
+      "sha256": "2731d4bbea26cd3229d782cdb45867bdfd36d6f68f45337da81932503e9480f1",
+      "octets": 4180,
+      "raw": "code/raw/figures_v014.py"
+    },
+    {
+      "id": "classify_code",
+      "nom": "classify_code.py",
+      "source": "docs/zenodo/scripts-unified/article-v0.16/dossier-v0.14/classify_code.py",
+      "role": {
+        "fr": "Classe le corpus historique (256 champs normalisés) par le code à six traits et écrit classification-code-historique.json.",
+        "en": "Classifies the historical corpus (256 normalised fields) with the six-trait code and writes classification-code-historique.json."
+      },
+      "entrees": {
+        "fr": "Les données de Chladni v2.16 (dossier chladni216/, DOI 10.5281/zenodo.24631961), non incluses (17 Mo).",
+        "en": "The Chladni v2.16 data (folder chladni216/, DOI 10.5281/zenodo.24631961), not included (17 MB)."
+      },
+      "repertoire": "article-v0.16/dossier-v0.14",
+      "commande": "python3 classify_code.py",
+      "sortie_attendue": [
+        "(aucune ligne imprimée) classification-code-historique.json identique octet pour octet au fichier livré"
+      ],
+      "reproduit": [
+        {
+          "corpus": "corpus historique",
+          "fr": "classification du corpus historique, fichier JSON identique octet pour octet",
+          "en": "classification of the historical corpus, JSON file byte-identical"
+        }
+      ],
+      "duree": {
+        "valeur_s": null,
+        "machine": {
+          "fr": "conteneur de session, 3 déc. 2026",
+          "en": "session container, 3 Dec 2026"
+        }
+      },
+      "dependances": [
+        "Python 3",
+        "NumPy",
+        "données Chladni v2.16 (DOI 10.5281/zenodo.24631961)"
+      ],
+      "statut": {
+        "fr": "en-tête ajouté le 3 déc. 2026, code non modifié (sortie identique, SHA-256)",
+        "en": "header added on 3 Dec 2026, code unchanged (identical output, SHA-256)"
+      },
+      "travaux": [
+        "scripts-unified",
+        "axes-chladni-v216"
+      ],
+      "licence": "AGPL-3.0-only",
+      "notes": {
+        "fr": "Durée non relevée dans cette fiche. Sans les données de Chladni, `run_all.sh` affiche NON RELANCÉ.",
+        "en": "Duration not recorded here. Without the Chladni data, `run_all.sh` prints NON RELANCÉ."
+      },
+      "sha256": "6e9435893f810f81e2365af2f4a1675b523d3339a46dd66c1905f78ff0822388",
+      "octets": 3549,
+      "raw": "code/raw/classify_code.py"
+    },
+    {
+      "id": "appartenance_historique",
+      "nom": "appartenance_historique.py",
+      "source": "docs/zenodo/scripts-unified/article-v0.16/dossier-v0.14/appartenance_historique.py",
+      "role": {
+        "fr": "Teste l'appartenance d'un champ à l'ensemble des unified patterns historiques en coordonnées fixes ; rejette le témoin extérieur.",
+        "en": "Tests whether a field belongs to the historical unified patterns in fixed coordinates; rejects the outside witness."
+      },
+      "entrees": {
+        "fr": "classification-code-historique.json (même dossier).",
+        "en": "classification-code-historique.json (same folder)."
+      },
+      "repertoire": "article-v0.16/dossier-v0.14",
+      "commande": "python3 appartenance_historique.py",
+      "sortie_attendue": [
+        "OK : 256 champs normalises x 3 noms de teinte fixe ; convention du fichier 512 ; temoin exterieur rejete."
+      ],
+      "reproduit": [
+        {
+          "corpus": "256 champs normalisés",
+          "fr": "256 champs normalisés × 3 noms de teinte fixe ; témoin extérieur rejeté",
+          "en": "256 normalised fields × 3 fixed-tint names; outside witness rejected"
+        }
+      ],
+      "duree": {
+        "valeur_s": 0.1,
+        "machine": {
+          "fr": "conteneur de session, 3 déc. 2026",
+          "en": "session container, 3 Dec 2026"
+        }
+      },
+      "dependances": [
+        "Python 3",
+        "NumPy"
+      ],
+      "statut": {
+        "fr": "en-tête ajouté le 3 déc. 2026, code non modifié (sortie identique, SHA-256)",
+        "en": "header added on 3 Dec 2026, code unchanged (identical output, SHA-256)"
+      },
+      "travaux": [
+        "scripts-unified"
+      ],
+      "licence": "AGPL-3.0-only",
+      "notes": {},
+      "sha256": "e737a36d633e16ebf2d6b77170d84099eb54caf60d9012b210aa1e58f2acf26c",
+      "octets": 2833,
+      "raw": "code/raw/appartenance_historique.py"
+    },
+    {
+      "id": "audit_independent",
+      "nom": "audit_independent.py",
+      "source": "docs/zenodo/scripts-unified/article-v0.16/audit_independent/audit_independent.py",
+      "role": {
+        "fr": "Audit indépendant écrit à partir des énoncés de l'article, sans les anciens constructeurs : reconstruit les 256 sources d'ordre 6, leurs classes de miroir et transporte jusqu'à l'ordre 66 ; à l'ordre 18, un témoin numérique par figure.",
+        "en": "Independent audit written from the statements of the article, without the old constructors: rebuilds the 256 order-6 sources, their mirror classes, transports them up to order 66; at order 18, one numerical witness per figure."
+      },
+      "entrees": {
+        "fr": "referent_256_v3.json (option --reference).",
+        "en": "referent_256_v3.json (option --reference)."
+      },
+      "repertoire": "article-v0.16/audit_independent",
+      "commande": "python3 audit_independent.py --reference referent_256_v3.json",
+      "sortie_attendue": [
+        "\"exact_reference_match\": 256",
+        "\"mirror_classes\": 64",
+        "\"monochrome_support_sources\": 64",
+        "\"witnesses_checked\": 524288"
+      ],
+      "reproduit": [
+        {
+          "corpus": "256 sources d'ordre 6",
+          "fr": "256 sources reconstruites, 64 classes de miroir, 524 288 témoins à l'ordre 18",
+          "en": "256 sources rebuilt, 64 mirror classes, 524,288 witnesses at order 18"
+        }
+      ],
+      "duree": {
+        "valeur_s": 9.2,
+        "machine": {
+          "fr": "conteneur de session, 3 déc. 2026",
+          "en": "session container, 3 Dec 2026"
+        }
+      },
+      "dependances": [
+        "Python 3",
+        "NumPy"
+      ],
+      "statut": {
+        "fr": "en-tête ajouté le 3 déc. 2026, code non modifié (sortie identique, SHA-256)",
+        "en": "header added on 3 Dec 2026, code unchanged (identical output, SHA-256)"
+      },
+      "travaux": [
+        "scripts-unified",
+        "ansate-cross-code"
+      ],
+      "licence": "AGPL-3.0-only",
+      "notes": {
+        "fr": "Ne produit pas la clé `nonregular_witness` que porte audit-results.json du dossier de relecture ; tous les nombres sont identiques.",
+        "en": "Does not produce the `nonregular_witness` key carried by audit-results.json of the review dossier; all numbers are identical."
+      },
+      "sha256": "e9260eb4137a3808f6c9ab4c236a8473a81d490ba8d0d70ecf2ece82c3fab475",
+      "octets": 8464,
+      "raw": "code/raw/audit_independent.py"
+    },
+    {
+      "id": "lecture_binaire",
+      "nom": "lecture-binaire.js",
+      "source": "docs/zenodo/scripts-unified/article-v0.16/corpus_256/assets/lecture-binaire.js",
+      "role": {
+        "fr": "Bibliothèque de la lecture binaire d'un motif tricolore (règle de l'auteur du 3 octobre 2026) : les cases jaunes deviennent des triangles qui complètent la couleur la plus proche.",
+        "en": "Library for the binary reading of a three-colour pattern (the author's rule of 3 October 2026): yellow cells become triangles that complete the nearest colour."
+      },
+      "entrees": {
+        "fr": "Une grille 12 × 12 de classes V, M, O.",
+        "en": "A 12 × 12 grid of classes V, M, O."
+      },
+      "repertoire": "article-v0.16/corpus_256",
+      "commande": "(bibliothèque : chargée par corpus_256.mjs, pas de commande propre)",
+      "sortie_attendue": [
+        "(aucune sortie : fonctions importées par corpus_256.mjs)"
+      ],
+      "reproduit": [
+        {
+          "corpus": "lecture binaire",
+          "fr": "72 cases sombres / 72 claires par grille du corpus",
+          "en": "72 dark / 72 light cells per grid of the corpus"
+        }
+      ],
+      "duree": {
+        "valeur_s": null,
+        "machine": {
+          "fr": "conteneur de session, 3 déc. 2026",
+          "en": "session container, 3 Dec 2026"
+        }
+      },
+      "dependances": [
+        "Node.js 18 ou plus"
+      ],
+      "statut": {
+        "fr": "script de l'auteur, exercé par corpus_256.mjs le 3 déc. 2026",
+        "en": "author's script, exercised by corpus_256.mjs on 3 Dec 2026"
+      },
+      "travaux": [
+        "scripts-unified"
+      ],
+      "licence": "AGPL-3.0-only",
+      "notes": {
+        "fr": "L'en-tête de ce fichier porte l'adresse électronique de l'auteur : la copie brute est servie telle quelle (même octet que le dépôt Zenodo).",
+        "en": "The header of this file carries the author's email address: the raw copy is served as is (same bytes as the Zenodo deposit)."
+      },
+      "sha256": "b64e12e99aee2a75505aa4441c68ea0f48d569ee81c746ac19d234ed8c3a28ba",
+      "octets": 7852,
+      "raw": "code/raw/lecture-binaire.js"
+    },
+    {
+      "id": "corpus_256",
+      "nom": "corpus_256.mjs",
+      "source": "docs/zenodo/scripts-unified/article-v0.16/corpus_256/tools/corpus_256.mjs",
+      "role": {
+        "fr": "Engendre et vérifie le corpus de référence : 256 grilles (4 paires de familles × 64 hexagrammes), 128 paires {motif, négatif}, 64 classes à translation torique près ; imprime son SHA-256.",
+        "en": "Generates and checks the reference corpus: 256 grids (4 pairs of families × 64 hexagrams), 128 {pattern, negative} pairs, 64 classes up to torus translation; prints its SHA-256."
+      },
+      "entrees": {
+        "fr": "data/referent_360_v3.json, data/corpus-256.json, scripts/extract-hexagram-data.js, assets/lecture-binaire.js.",
+        "en": "data/referent_360_v3.json, data/corpus-256.json, scripts/extract-hexagram-data.js, assets/lecture-binaire.js."
+      },
+      "repertoire": "article-v0.16/corpus_256",
+      "commande": "node tools/corpus_256.mjs --verifie",
+      "sortie_attendue": [
+        "OK    corpus : 256 grilles (4 paires de familles × 64 hexagrammes), 128 paires {motif, négatif}, 64 classes à translation torique près ; 72 sombres / 72 clairs et lecture inversée par le décalage (6, 6) sur 256 sur 256.",
+        "      SHA-256 61fc8864de64403710da17b33500b90c872da3872882df0da79e844388ed97aa"
+      ],
+      "reproduit": [
+        {
+          "corpus": "corpus de référence de 256 grilles",
+          "fr": "256 grilles, 128 paires, 64 classes ; SHA-256 61fc8864…",
+          "en": "256 grids, 128 pairs, 64 classes; SHA-256 61fc8864…"
+        }
+      ],
+      "duree": {
+        "valeur_s": 0.4,
+        "machine": {
+          "fr": "conteneur de session, 3 déc. 2026",
+          "en": "session container, 3 Dec 2026"
+        }
+      },
+      "dependances": [
+        "Node.js 18 ou plus",
+        "lecture-binaire.js"
+      ],
+      "statut": {
+        "fr": "script de l'auteur, relancé le 3 déc. 2026",
+        "en": "author's script, rerun on 3 Dec 2026"
+      },
+      "travaux": [
+        "scripts-unified"
+      ],
+      "licence": "AGPL-3.0-only",
+      "notes": {},
+      "sha256": "f2d1b7e31828d4d2db7eb8fecc34c7e6757716d7fa16922bf2566a8f6008b495",
+      "octets": 17535,
+      "raw": "code/raw/corpus_256.mjs"
+    },
+    {
+      "id": "audit297",
+      "nom": "audit297.py",
+      "source": "docs/sources/2026-12-01/geo-pad-protocole-v1.0.5/audit297.py",
+      "role": {
+        "fr": "Énumère les grilles parfaites des 15 cubes affines (supports, admissibles, parfaites) et les lectures distinctes ; deux placements d'axes : 6 976 grilles, 3 488 formes.",
+        "en": "Enumerates the perfect grids of the 15 affine cubes (supports, admissible, perfect) and the distinct readings; two axis placements: 6,976 grids, 3,488 forms."
+      },
+      "entrees": {
+        "fr": "Données du dossier (data/), générateur fixé dans le script.",
+        "en": "Data of the dossier (data/), generator fixed in the script."
+      },
+      "repertoire": "geo-pad-protocole-v1.0.5",
+      "commande": "python3 audit297.py --verifie",
+      "sortie_attendue": [
+        "0 {'supports': 63, 'admissibles': 23296, 'parfaites': 6400} cubes 15 lectures distinctes 5702",
+        "11 {'supports': 19, 'admissibles': 2368, 'parfaites': 576} cubes 5 lectures distinctes 516",
+        "Grilles et formes distinctes, deux placements reunis 6976 3488"
+      ],
+      "reproduit": [
+        {
+          "corpus": "15 cubes affines (axes entre les cases et sur le centre)",
+          "fr": "6 400 grilles parfaites sur 15 cubes ; 576 sur 5 cubes ; 6 976 grilles et 3 488 formes",
+          "en": "6,400 perfect grids over 15 cubes; 576 over 5 cubes; 6,976 grids and 3,488 forms"
+        }
+      ],
+      "duree": {
+        "valeur_s": 5.9,
+        "machine": {
+          "fr": "conteneur de session, 3 déc. 2026",
+          "en": "session container, 3 Dec 2026"
+        }
+      },
+      "dependances": [
+        "Python 3",
+        "NumPy"
+      ],
+      "statut": {
+        "fr": "copie du dépôt : version 1.0.5 ; le dépôt Zenodo 1.0.7 (DOI 10.5281/zenodo.24714921) est plus récent et sa copie n'est pas encore fusionnée dans ce dépôt",
+        "en": "repository copy: version 1.0.5; the Zenodo deposit 1.0.7 (DOI 10.5281/zenodo.24714921) is more recent and its copy is not yet merged into this repository"
+      },
+      "travaux": [
+        "geo-pad-code",
+        "geo-pad-note"
+      ],
+      "licence": "AGPL-3.0-only",
+      "notes": {},
+      "sha256": "5047de32f0f8b6107d479138873f7a80fb1d74be5e457db49a8d459f98e969e8",
+      "octets": 9614,
+      "raw": "code/raw/audit297.py"
+    },
+    {
+      "id": "verify_geometric_pad",
+      "nom": "verify_geometric_pad.py",
+      "source": "docs/sources/2026-12-01/geo-pad-protocole-v1.0.5/verify_geometric_pad.py",
+      "role": {
+        "fr": "Vérifie le code de parité du masque géométrique : mots, paires message/masque et distance minimale 16.",
+        "en": "Checks the parity code of the geometric pad: words, message/mask pairs and minimum distance 16."
+      },
+      "entrees": {
+        "fr": "Données du dossier (data/), générateur fixé dans le script.",
+        "en": "Data of the dossier (data/), generator fixed in the script."
+      },
+      "repertoire": "geo-pad-protocole-v1.0.5",
+      "commande": "python3 verify_geometric_pad.py --verifie",
+      "sortie_attendue": [
+        "6 × 8 + 3 × 16: 128 words, 16384 message/mask pairs, minimum distance 16",
+        "representative_code: 22528 message/mask pairs"
+      ],
+      "reproduit": [
+        {
+          "corpus": "code de parité du masque",
+          "fr": "128 mots, 16 384 paires message/masque, distance minimale 16",
+          "en": "128 words, 16,384 message/mask pairs, minimum distance 16"
+        }
+      ],
+      "duree": {
+        "valeur_s": 0.1,
+        "machine": {
+          "fr": "conteneur de session, 3 déc. 2026",
+          "en": "session container, 3 Dec 2026"
+        }
+      },
+      "dependances": [
+        "Python 3",
+        "NumPy"
+      ],
+      "statut": {
+        "fr": "copie du dépôt : version 1.0.5 ; le dépôt Zenodo 1.0.7 (DOI 10.5281/zenodo.24714921) est plus récent et sa copie n'est pas encore fusionnée dans ce dépôt",
+        "en": "repository copy: version 1.0.5; the Zenodo deposit 1.0.7 (DOI 10.5281/zenodo.24714921) is more recent and its copy is not yet merged into this repository"
+      },
+      "travaux": [
+        "geo-pad-code",
+        "geo-pad-note"
+      ],
+      "licence": "AGPL-3.0-only",
+      "notes": {},
+      "sha256": "6f2abc919a42c299aa7a0ed78fcd86200324d2bd32bb746a6e7746415471be87",
+      "octets": 2125,
+      "raw": "code/raw/verify_geometric_pad.py"
+    },
+    {
+      "id": "verify_geometric_grids",
+      "nom": "verify_geometric_grids.py",
+      "source": "docs/sources/2026-12-01/geo-pad-protocole-v1.0.5/verify_geometric_grids.py",
+      "role": {
+        "fr": "Teste le décodage à sept cases et l'authentification HMAC-SHA-256 sur des grilles canoniques.",
+        "en": "Tests seven-cell decoding and HMAC-SHA-256 authentication on canonical grids."
+      },
+      "entrees": {
+        "fr": "Données du dossier (data/), générateur fixé dans le script.",
+        "en": "Data of the dossier (data/), generator fixed in the script."
+      },
+      "repertoire": "geo-pad-protocole-v1.0.5",
+      "commande": "python3 verify_geometric_grids.py --verifie",
+      "sortie_attendue": [
+        "seven-cell decoding trials: {'random': 1760, 'row': 1760, 'block': 1760}",
+        "HMAC-SHA-256 demo: correction accepted; substitution, order, key id, cube, tag and truncation rejected."
+      ],
+      "reproduit": [
+        {
+          "corpus": "grilles du protocole",
+          "fr": "1 760 essais par type d'erreur ; correction acceptée, substitution et réordonnancement rejetés",
+          "en": "1,760 trials per error type; correction accepted, substitution and reordering rejected"
+        }
+      ],
+      "duree": {
+        "valeur_s": 6.3,
+        "machine": {
+          "fr": "conteneur de session, 3 déc. 2026",
+          "en": "session container, 3 Dec 2026"
+        }
+      },
+      "dependances": [
+        "Python 3",
+        "NumPy"
+      ],
+      "statut": {
+        "fr": "copie du dépôt : version 1.0.5 ; le dépôt Zenodo 1.0.7 (DOI 10.5281/zenodo.24714921) est plus récent et sa copie n'est pas encore fusionnée dans ce dépôt",
+        "en": "repository copy: version 1.0.5; the Zenodo deposit 1.0.7 (DOI 10.5281/zenodo.24714921) is more recent and its copy is not yet merged into this repository"
+      },
+      "travaux": [
+        "geo-pad-code",
+        "geo-pad-note"
+      ],
+      "licence": "AGPL-3.0-only",
+      "notes": {},
+      "sha256": "a3cc7784f08e1af69cbae7dcc3d16dc35dddd10c1d1e69f1968ae66eddf89390",
+      "octets": 4481,
+      "raw": "code/raw/verify_geometric_grids.py"
+    },
+    {
+      "id": "verify_families_triangles",
+      "nom": "verify_families_triangles.py",
+      "source": "docs/sources/2026-12-01/geo-pad-protocole-v1.0.5/verify_families_triangles.py",
+      "role": {
+        "fr": "Compte les familles (109) et les formes (3 488) par placement et vérifie les tables de triangles.",
+        "en": "Counts the families (109) and forms (3,488) per placement and checks the triangle tables."
+      },
+      "entrees": {
+        "fr": "Données du dossier (data/), générateur fixé dans le script.",
+        "en": "Data of the dossier (data/), generator fixed in the script."
+      },
+      "repertoire": "geo-pad-protocole-v1.0.5",
+      "commande": "python3 verify_families_triangles.py --verifie",
+      "sortie_attendue": [
+        "families 109, forms 3488, per placement {11: 9, 0: 100}",
+        "triangle tables verified: B, C"
+      ],
+      "reproduit": [
+        {
+          "corpus": "6 976 grilles des deux placements",
+          "fr": "109 familles, 3 488 formes, 100 familles à axes par les centres",
+          "en": "109 families, 3,488 forms, 100 families with axes through cell centres"
+        }
+      ],
+      "duree": {
+        "valeur_s": 5.7,
+        "machine": {
+          "fr": "conteneur de session, 3 déc. 2026",
+          "en": "session container, 3 Dec 2026"
+        }
+      },
+      "dependances": [
+        "Python 3",
+        "NumPy"
+      ],
+      "statut": {
+        "fr": "copie du dépôt : version 1.0.5 ; le dépôt Zenodo 1.0.7 (DOI 10.5281/zenodo.24714921) est plus récent et sa copie n'est pas encore fusionnée dans ce dépôt",
+        "en": "repository copy: version 1.0.5; the Zenodo deposit 1.0.7 (DOI 10.5281/zenodo.24714921) is more recent and its copy is not yet merged into this repository"
+      },
+      "travaux": [
+        "geo-pad-code",
+        "geo-pad-note"
+      ],
+      "licence": "AGPL-3.0-only",
+      "notes": {},
+      "sha256": "a2b37646bcab98d43234f178eec6bc56995ed2d09bf6dd2ca9cdb70cd131dad8",
+      "octets": 6196,
+      "raw": "code/raw/verify_families_triangles.py"
+    },
+    {
+      "id": "geo_pad_protocol",
+      "nom": "geo_pad_protocol.py",
+      "source": "docs/sources/2026-12-01/geo-pad-protocole-v1.0.5/geo_pad_protocol.py",
+      "role": {
+        "fr": "Protocole : sauvegarde et reprise contrôlées, rejet des rejeux, rotation de clé, épuisement des masques.",
+        "en": "Protocol: controlled save and restart, replay rejection, key rotation, mask exhaustion."
+      },
+      "entrees": {
+        "fr": "Données du dossier (data/), générateur fixé dans le script.",
+        "en": "Data of the dossier (data/), generator fixed in the script."
+      },
+      "repertoire": "geo-pad-protocole-v1.0.5",
+      "commande": "python3 geo_pad_protocol.py --verifie",
+      "sortie_attendue": [
+        "OK: restart: sender never reuses an index; receiver keeps rejecting replays",
+        "OK: exhaustion raises; rotation rejects old-key tags; retired material erased"
+      ],
+      "reproduit": [
+        {
+          "corpus": "protocole",
+          "fr": "reprise sans réemploi d'indice ; rejeux rejetés ; rotation de clé",
+          "en": "restart without index reuse; replays rejected; key rotation"
+        }
+      ],
+      "duree": {
+        "valeur_s": 0.2,
+        "machine": {
+          "fr": "conteneur de session, 3 déc. 2026",
+          "en": "session container, 3 Dec 2026"
+        }
+      },
+      "dependances": [
+        "Python 3",
+        "NumPy"
+      ],
+      "statut": {
+        "fr": "copie du dépôt : version 1.0.5 ; le dépôt Zenodo 1.0.7 (DOI 10.5281/zenodo.24714921) est plus récent et sa copie n'est pas encore fusionnée dans ce dépôt",
+        "en": "repository copy: version 1.0.5; the Zenodo deposit 1.0.7 (DOI 10.5281/zenodo.24714921) is more recent and its copy is not yet merged into this repository"
+      },
+      "travaux": [
+        "geo-pad-code",
+        "geo-pad-note"
+      ],
+      "licence": "AGPL-3.0-only",
+      "notes": {},
+      "sha256": "9f0602cfd078801e332462ff84eb84edd393e08d7e48800ebbb9de68f0090bec",
+      "octets": 9004,
+      "raw": "code/raw/geo_pad_protocol.py"
+    },
+    {
+      "id": "verify_phase_and_restart",
+      "nom": "verify_phase_and_restart.py",
+      "source": "docs/sources/2026-12-01/geo-pad-protocole-v1.0.5/verify_phase_and_restart.py",
+      "role": {
+        "fr": "Vérifie les deux phases du demi-décalage et la reprise après interruption.",
+        "en": "Checks the two half-shift phases and recovery after interruption."
+      },
+      "entrees": {
+        "fr": "Données du dossier (data/), générateur fixé dans le script.",
+        "en": "Data of the dossier (data/), generator fixed in the script."
+      },
+      "repertoire": "geo-pad-protocole-v1.0.5",
+      "commande": "python3 verify_phase_and_restart.py --verifie",
+      "sortie_attendue": [
+        "93840 form pairs, minimum distance 16 in each cube; 1760 shifted and corrupted grids recovered.",
+        "HMAC verified after correction; sender and receiver interruptions preserved used indices."
+      ],
+      "reproduit": [
+        {
+          "corpus": "paires de formes d'un cube",
+          "fr": "93 840 paires de formes, distance minimale 16 dans chaque cube ; 1 760 grilles décalées et altérées retrouvées",
+          "en": "93,840 form pairs, minimum distance 16 in each cube; 1,760 shifted and corrupted grids recovered"
+        }
+      ],
+      "duree": {
+        "valeur_s": 6.4,
+        "machine": {
+          "fr": "conteneur de session, 3 déc. 2026",
+          "en": "session container, 3 Dec 2026"
+        }
+      },
+      "dependances": [
+        "Python 3",
+        "NumPy"
+      ],
+      "statut": {
+        "fr": "copie du dépôt : version 1.0.5 ; le dépôt Zenodo 1.0.7 (DOI 10.5281/zenodo.24714921) est plus récent et sa copie n'est pas encore fusionnée dans ce dépôt",
+        "en": "repository copy: version 1.0.5; the Zenodo deposit 1.0.7 (DOI 10.5281/zenodo.24714921) is more recent and its copy is not yet merged into this repository"
+      },
+      "travaux": [
+        "geo-pad-code",
+        "geo-pad-note"
+      ],
+      "licence": "AGPL-3.0-only",
+      "notes": {},
+      "sha256": "d2fc037ba9c97d3e2f43b70f5c8990cc4ae77b4c9188dea6bf1eadcff0edd8c6",
+      "octets": 4078,
+      "raw": "code/raw/verify_phase_and_restart.py"
+    },
+    {
+      "id": "verify_reference_and_concurrency",
+      "nom": "verify_reference_and_concurrency.py",
+      "source": "docs/sources/2026-12-01/geo-pad-protocole-v1.0.5/verify_reference_and_concurrency.py",
+      "role": {
+        "fr": "Compare le vecteur de référence public et vérifie la concurrence de deux émetteurs et deux récepteurs sur un même registre SQLite.",
+        "en": "Compares the public reference vector and checks two senders and two receivers concurrent on one SQLite registry."
+      },
+      "entrees": {
+        "fr": "Données du dossier (data/), générateur fixé dans le script.",
+        "en": "Data of the dossier (data/), generator fixed in the script."
+      },
+      "repertoire": "geo-pad-protocole-v1.0.5",
+      "commande": "python3 verify_reference_and_concurrency.py --verifie",
+      "sortie_attendue": [
+        "Reference vector matches; concurrent senders reserved disjoint indices; exactly one receiver delivered plaintext."
+      ],
+      "reproduit": [
+        {
+          "corpus": "vecteur de référence",
+          "fr": "vecteur de référence conforme ; indices disjoints ; un seul récepteur livre le clair",
+          "en": "reference vector matches; disjoint indices; exactly one receiver delivers plaintext"
+        }
+      ],
+      "duree": {
+        "valeur_s": 0.4,
+        "machine": {
+          "fr": "conteneur de session, 3 déc. 2026",
+          "en": "session container, 3 Dec 2026"
+        }
+      },
+      "dependances": [
+        "Python 3",
+        "NumPy"
+      ],
+      "statut": {
+        "fr": "copie du dépôt : version 1.0.5 ; le dépôt Zenodo 1.0.7 (DOI 10.5281/zenodo.24714921) est plus récent et sa copie n'est pas encore fusionnée dans ce dépôt",
+        "en": "repository copy: version 1.0.5; the Zenodo deposit 1.0.7 (DOI 10.5281/zenodo.24714921) is more recent and its copy is not yet merged into this repository"
+      },
+      "travaux": [
+        "geo-pad-code",
+        "geo-pad-note"
+      ],
+      "licence": "AGPL-3.0-only",
+      "notes": {},
+      "sha256": "96533359a4177e8056681e3793e5b8b4e4abb36544253a463d721abc69e17749",
+      "octets": 4830,
+      "raw": "code/raw/verify_reference_and_concurrency.py"
+    }
+  ]
+}

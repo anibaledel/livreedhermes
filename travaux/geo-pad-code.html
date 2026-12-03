@@ -1,0 +1,250 @@
+<!DOCTYPE html><html lang="fr"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Protocole du masque à usage unique géométrique — code de vérification — résumé, DOI, nombres — Anibal Amiot</title><meta name="description" content="Protocole du masque à usage unique géométrique — code de vérification — Anibal Edelberto Amiot (ORCID 0009-0002-6414-9448) — Publié (version 1.0.7, dossier de revue, révision 9, 1er décembre 2026) — DOI 10.5281/zenodo.24714921.">
+<link rel="canonical" href="https://anibal-amiot.com/travaux/geo-pad-code.html"><meta name="author" content="Anibal Edelberto Amiot"><link rel="stylesheet" href="/style.css"><link rel="stylesheet" href="/assets/resumes.css">
+<!-- @head-icons:start — engendré depuis includes/, ne pas éditer ici (voir scripts/build-header.js) -->
+<link rel="icon" href="../favicon.ico" sizes="32x32">
+<link rel="icon" type="image/png" href="../assets/favicon-32.png" sizes="32x32">
+<link rel="apple-touch-icon" href="../assets/apple-touch-icon.png">
+<link rel="preload" href="../assets/fonts/barlow-semi-condensed/barlow-semi-condensed-latin-300-normal.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="../assets/fonts/barlow-semi-condensed/barlow-semi-condensed-latin-400-normal.woff2" as="font" type="font/woff2" crossorigin>
+<!-- @head-icons:end -->
+</head>
+<body>
+<div class="wrap">
+<!-- @header:start — engendré depuis includes/, ne pas éditer ici (voir scripts/build-header.js) -->
+<a class="skip-link" href="#contenu" style="position:absolute;left:-9999px;">Aller au contenu</a>
+<header class="site-header">
+  <img src="../assets/title-logo-footer.png" alt="La Livrée d'Hermès" width="264" height="65" style="width:264px;max-width:80%;height:auto;display:block;margin:0 auto 10px;">
+</header>
+<!-- @header:end -->
+<!-- @main:start -->
+<main id="contenu">
+<div class="profile-body"><div class="profile-section">
+<h1>Protocole du masque à usage unique géométrique — code de vérification</h1>
+<p><strong>Auteur</strong> : Anibal Edelberto Amiot (<a href="https://orcid.org/0009-0002-6414-9448">ORCID 0009-0002-6414-9448</a>) · <strong>Statut</strong> : Publié (version 1.0.7, dossier de revue, révision 9, 1er décembre 2026) (relevé le 3 décembre 2026) · <strong>DOI</strong> : version : <a href="https://doi.org/10.5281/zenodo.24714921">10.5281/zenodo.24714921</a> · toutes versions : <a href="https://doi.org/10.5281/zenodo.24708069">10.5281/zenodo.24708069</a> · <strong>Type</strong> : Code · <strong>Licence</strong> : AGPL-3.0</p>
+<p class="rs-texte" lang="fr">Code de vérification en Python d&#39;un masque à usage unique géométrique sur les grilles unifiées 12 × 12 à trois couleurs : codes de parité sur GF(2), étiquette HMAC-SHA-256 et tests du protocole. La version 1.0.7 est le dossier de revue de la révision 9, avec ses notes de construction et le journal d&#39;exécution (`python code/run_all.py --verifie` lance quatorze contrôles). Les tores monochromes en blocs de côté b = 3 ou 5 à parité paire ont une distance minimale de 4b² cases modulo le demi-décalage ; la preuve garantit la correction de 17 ou 49 substitutions de teinte une fois les cases repérées. Cette famille est une construction séparée : son décodeur n&#39;est pas raccordé au protocole de chiffrement. Hors du rayon de décodage unique, les contrôles se limitent à quelques cas déterministes.</p>
+<h2>Nombres clés, chacun avec son corpus et son statut</h2>
+<ul class="rs-nb">
+<li><strong>6 400 grilles parfaites sur 15 cubes</strong> <span class="rs-corpus">[corpus : 15 cubes affines, axes sur les centres des cases]</span><br><span class="rs-statut">Statut : reproduit par audit297.py (journal du dépôt). Ligne imprimée : <code>0 {&#39;supports&#39;: 63, &#39;admissibles&#39;: 23296, &#39;parfaites&#39;: 6400} cubes 15 lectures distinctes 5702</code>. Script : <a href="https://anibal-amiot.com/docs/sources/2026-12-01/geo-pad-protocole-v1.0.5/audit297.py">audit297.py</a>.</span></li>
+<li><strong>3 488 formes distinctes</strong> <span class="rs-corpus">[corpus : deux placements des axes (6 976 grilles)]</span><br><span class="rs-statut">Statut : reproduit par audit297.py (journal du dépôt). Ligne imprimée : <code>Grilles et formes distinctes, deux placements reunis 6976 3488</code>. Script : <a href="https://anibal-amiot.com/docs/sources/2026-12-01/geo-pad-protocole-v1.0.5/audit297.py">audit297.py</a>.</span></li>
+<li><strong>distance minimale 4b² : 36 (rayon 17) à l&#39;ordre 18, 100 (rayon 49) à l&#39;ordre 30</strong> <span class="rs-corpus">[corpus : tores monochromes en blocs de côté b = 3 ou 5, parité paire]</span><br><span class="rs-statut">Statut : compte de l&#39;auteur, non reproduit par un script du dépôt. établi par `verify_order18_parite.py` du dépôt Zenodo 1.0.7, dont la copie n&#39;est pas encore fusionnée dans ce dépôt (le dépôt contient la version 1.0.5)</span></li>
+</ul>
+<p lang="en"><em>Geometric one-time pad protocol — verification code</em></p>
+<h2>Termes de l'auteur</h2>
+<ul class="rs-liste">
+<li><a href="https://anibal-amiot.com/lexique.html#parite">parité</a> : La parité d&#39;une figure est définie à une région de référence près. <span class="rs-statut">(défini dans le code ou les données, 1er octobre 2026 ; lexique, entrée en français)</span></li>
+<li><a href="https://anibal-amiot.com/lexique.html#steganographie">stéganographie</a> : Cacher l&#39;existence d&#39;un message dans un autre support ; dans le projet : placer une information dans une grille de carrés selon un référent, lisible avec la clé, illisible sans. À distinguer de la cryptologie (rendre le contenu illisible, même visible). <span class="rs-statut">(défini par l&#39;auteur, Anibal Amiot, 3 déc. 2026, 3 décembre 2026 ; lexique, entrée en français)</span></li>
+<li><a href="https://anibal-amiot.com/lexique.html#unifie-pattern-unifie">unifié / pattern unifié</a> : Un motif de 12 × 12 est dit unifié si le translater d&#39;une demi-période — six cases dans les deux directions — revient à échanger ses deux images génératrices. <span class="rs-statut">(défini par l&#39;auteur, Anibal Amiot, 3 déc. 2026, 3 décembre 2026 ; lexique, entrée en français)</span></li>
+</ul>
+<h2>Dépendances : travaux cités ou prolongés</h2>
+<ul class="rs-liste">
+<li><a href="https://anibal-amiot.com/travaux/geo-pad-note.html">Un masque à usage unique géométrique sur les grilles unifiées : secret passif, gestion des clés et rejet des rejeux</a> / <span lang="en">A Geometric One-Time Pad on Unified Grids: Passive Secrecy, Key Management and Replay Rejection</span></li>
+</ul>
+<h2>Scripts liés</h2>
+<ul class="rs-liste">
+<li><a href="https://anibal-amiot.com/code/audit297.html">audit297.py</a> : Énumère les grilles parfaites des 15 cubes affines (supports, admissibles, parfaites) et les lectures distinctes ; deux placements d&#39;axes : 6 976 grilles, 3 488 formes. <span lang="en">/ Enumerates the perfect grids of the 15 affine cubes (supports, admissible, perfect) and the distinct readings; two axis placements: 6,976 grids, 3,488 forms.</span></li>
+<li><a href="https://anibal-amiot.com/code/verify_geometric_pad.html">verify_geometric_pad.py</a> : Vérifie le code de parité du masque géométrique : mots, paires message/masque et distance minimale 16. <span lang="en">/ Checks the parity code of the geometric pad: words, message/mask pairs and minimum distance 16.</span></li>
+<li><a href="https://anibal-amiot.com/code/verify_geometric_grids.html">verify_geometric_grids.py</a> : Teste le décodage à sept cases et l&#39;authentification HMAC-SHA-256 sur des grilles canoniques. <span lang="en">/ Tests seven-cell decoding and HMAC-SHA-256 authentication on canonical grids.</span></li>
+<li><a href="https://anibal-amiot.com/code/verify_families_triangles.html">verify_families_triangles.py</a> : Compte les familles (109) et les formes (3 488) par placement et vérifie les tables de triangles. <span lang="en">/ Counts the families (109) and forms (3,488) per placement and checks the triangle tables.</span></li>
+<li><a href="https://anibal-amiot.com/code/geo_pad_protocol.html">geo_pad_protocol.py</a> : Protocole : sauvegarde et reprise contrôlées, rejet des rejeux, rotation de clé, épuisement des masques. <span lang="en">/ Protocol: controlled save and restart, replay rejection, key rotation, mask exhaustion.</span></li>
+<li><a href="https://anibal-amiot.com/code/verify_phase_and_restart.html">verify_phase_and_restart.py</a> : Vérifie les deux phases du demi-décalage et la reprise après interruption. <span lang="en">/ Checks the two half-shift phases and recovery after interruption.</span></li>
+<li><a href="https://anibal-amiot.com/code/verify_reference_and_concurrency.html">verify_reference_and_concurrency.py</a> : Compare le vecteur de référence public et vérifie la concurrence de deux émetteurs et deux récepteurs sur un même registre SQLite. <span lang="en">/ Compares the public reference vector and checks two senders and two receivers concurrent on one SQLite registry.</span></li>
+</ul>
+<h2>À compléter par l'auteur</h2>
+<ul class="rs-liste">
+<li>copie du dossier 1.0.7 dans le dépôt : la révision 10 est sur la branche geo-pad-rev10, non fusionnée</li>
+</ul>
+<hr>
+<div lang="en">
+<h2>English</h2>
+<p><strong>Author</strong>: Anibal Edelberto Amiot (<a href="https://orcid.org/0009-0002-6414-9448">ORCID 0009-0002-6414-9448</a>) · <strong>Status</strong>: Published (version 1.0.7, review dossier, revision 9, 1 December 2026) (as of 3 December 2026) · <strong>DOI</strong>: version: <a href="https://doi.org/10.5281/zenodo.24714921">10.5281/zenodo.24714921</a> · all versions: <a href="https://doi.org/10.5281/zenodo.24708069">10.5281/zenodo.24708069</a> · <strong>Licence</strong>: AGPL-3.0</p>
+<h2>Summary</h2>
+<p class="rs-texte">Python verification code for a geometric one-time pad on the unified three-colour 12 × 12 grids: GF(2) parity codes, an HMAC-SHA-256 tag, and the protocol tests. Version 1.0.7 is the review dossier of revision 9, with its construction notes and run log (`python code/run_all.py --verifie` runs fourteen checks). The monochrome block tori of side b = 3 or 5 with even parity have a minimum distance of 4b² cells modulo the half-shift; the proof guarantees the correction of 17 or 49 tint substitutions once the cells are located. This family is a separate construction: its decoder is not connected to the encryption protocol. Outside the unique-decoding radius the checks are limited to a few deterministic cases.</p>
+<h2>Key numbers, each with its corpus and status</h2>
+<ul class="rs-nb">
+<li><strong lang="fr">6 400 grilles parfaites sur 15 cubes</strong> <span class="rs-corpus">[corpus : 15 affine cubes, axes through cell centres]</span><br><span class="rs-statut">Status : reproduced by audit297.py (repository log). Printed line : <code>0 {&#39;supports&#39;: 63, &#39;admissibles&#39;: 23296, &#39;parfaites&#39;: 6400} cubes 15 lectures distinctes 5702</code>. Script : <a href="https://anibal-amiot.com/docs/sources/2026-12-01/geo-pad-protocole-v1.0.5/audit297.py">audit297.py</a>.</span></li>
+<li><strong lang="fr">3 488 formes distinctes</strong> <span class="rs-corpus">[corpus : two axis placements (6,976 grids)]</span><br><span class="rs-statut">Status : reproduced by audit297.py (repository log). Printed line : <code>Grilles et formes distinctes, deux placements reunis 6976 3488</code>. Script : <a href="https://anibal-amiot.com/docs/sources/2026-12-01/geo-pad-protocole-v1.0.5/audit297.py">audit297.py</a>.</span></li>
+<li><strong>minimum distance 4b²: 36 (radius 17) at order 18, 100 (radius 49) at order 30</strong> <span class="rs-corpus">[corpus : monochrome block tori of side b = 3 or 5, even parity]</span><br><span class="rs-statut">Status : the author&#39;s count, not reproduced by a script of the repository. established by `verify_order18_parite.py` of the Zenodo deposit 1.0.7, whose copy is not yet merged into this repository (the repository holds version 1.0.5)</span></li>
+</ul>
+</div>
+<p>Licence du texte de cette page : CC BY 4.0. Source des données : <a href="https://anibal-amiot.com/data/resumes.json">data/resumes.json</a>. <a href="https://anibal-amiot.com/travaux/tableau-resultats-scripts.html">Tableau compte → script → sortie attendue</a> · <a href="https://anibal-amiot.com/llms-full.txt">llms-full.txt</a></p>
+</div></div>
+</main>
+<!-- @main:end -->
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "SoftwareSourceCode",
+  "@id": "https://anibal-amiot.com/travaux/geo-pad-code.html",
+  "url": "https://anibal-amiot.com/travaux/geo-pad-code.html",
+  "name": "Protocole du masque à usage unique géométrique — code de vérification",
+  "alternateName": "Geometric one-time pad protocol — verification code",
+  "inLanguage": [
+    "fr",
+    "en"
+  ],
+  "author": {
+    "@type": "Person",
+    "name": "Anibal Edelberto Amiot",
+    "identifier": "https://orcid.org/0009-0002-6414-9448",
+    "url": "https://orcid.org/0009-0002-6414-9448",
+    "sameAs": [
+      "https://orcid.org/0009-0002-6414-9448",
+      "https://anibal-amiot.com/a-propos.html#anibal-amiot"
+    ]
+  },
+  "creator": {
+    "@type": "Person",
+    "name": "Anibal Edelberto Amiot",
+    "identifier": "https://orcid.org/0009-0002-6414-9448",
+    "url": "https://orcid.org/0009-0002-6414-9448",
+    "sameAs": [
+      "https://orcid.org/0009-0002-6414-9448",
+      "https://anibal-amiot.com/a-propos.html#anibal-amiot"
+    ]
+  },
+  "description": "Python verification code for a geometric one-time pad on the unified three-colour 12 × 12 grids: GF(2) parity codes, an HMAC-SHA-256 tag, and the protocol tests. Version 1.0.7 is the review dossier of revision 9, with its construction notes and run log (`python code/run_all.py --verifie` runs fourteen checks). The monochrome block tori of side b = 3 or 5 with even parity have a minimum distance of 4b² cells modulo the half-shift; the proof guarantees the correction of 17 or 49 tint substitutions once the cells are located. This family is a separate construction: its decoder is not connected to the encryption protocol. Outside the unique-decoding radius the checks are limited to a few deterministic cases.",
+  "abstract": "Code de vérification en Python d'un masque à usage unique géométrique sur les grilles unifiées 12 × 12 à trois couleurs : codes de parité sur GF(2), étiquette HMAC-SHA-256 et tests du protocole. La version 1.0.7 est le dossier de revue de la révision 9, avec ses notes de construction et le journal d'exécution (`python code/run_all.py --verifie` lance quatorze contrôles). Les tores monochromes en blocs de côté b = 3 ou 5 à parité paire ont une distance minimale de 4b² cases modulo le demi-décalage ; la preuve garantit la correction de 17 ou 49 substitutions de teinte une fois les cases repérées. Cette famille est une construction séparée : son décodeur n'est pas raccordé au protocole de chiffrement. Hors du rayon de décodage unique, les contrôles se limitent à quelques cas déterministes.",
+  "identifier": "https://doi.org/10.5281/zenodo.24714921",
+  "sameAs": [
+    "https://doi.org/10.5281/zenodo.24714921",
+    "https://doi.org/10.5281/zenodo.24708069"
+  ],
+  "license": "https://www.gnu.org/licenses/agpl-3.0.html",
+  "copyrightNotice": "AGPL-3.0",
+  "dateModified": "2026-12-01",
+  "datePublished": "2026-12-01",
+  "programmingLanguage": "Python",
+  "isBasedOn": [
+    "https://anibal-amiot.com/travaux/geo-pad-note.html"
+  ],
+  "hasPart": [
+    "https://anibal-amiot.com/code/audit297.html",
+    "https://anibal-amiot.com/code/verify_geometric_pad.html",
+    "https://anibal-amiot.com/code/verify_geometric_grids.html",
+    "https://anibal-amiot.com/code/verify_families_triangles.html",
+    "https://anibal-amiot.com/code/geo_pad_protocol.html",
+    "https://anibal-amiot.com/code/verify_phase_and_restart.html",
+    "https://anibal-amiot.com/code/verify_reference_and_concurrency.html"
+  ]
+}
+</script>
+</div>
+<!-- @navtiles:start — engendré depuis scripts/nav-tiles.js, ne pas éditer ici (voir scripts/build-header.js) -->
+<div class="note">
+    <div class="nav-tiles nav-tiles-accueil nav-fixes">
+      <a class="nav-tile" href="../index.html"><img class="nav-tile-icon" src="../assets/nav-icons/accueil.png" alt="" width="72" height="72" loading="lazy"><span class="nav-tile-body"><span class="nav-tile-label">Accueil</span><span class="nav-tile-excerpt">Le livre, ses planches et l'ensemble des outils.</span></span></a>
+      <a class="nav-tile" href="../articles.html"><img class="nav-tile-icon" src="../assets/nav-icons/articles.png" alt="" width="72" height="72" loading="lazy"><span class="nav-tile-body"><span class="nav-tile-label">Articles</span><span class="nav-tile-excerpt">Réflexions et recherches autour de La Livrée d'Hermès.</span></span></a>
+    </div>
+
+    <div class="footer-caduceus">
+      <picture><source srcset="../assets/logo-caducee-fixe.png" media="(prefers-reduced-motion: reduce)"><img src="../assets/logo-caducee.gif" alt="La Livrée d'Hermès" width="420" height="594" loading="lazy"></picture>
+    </div>
+    <a class="site-nav-btn" href="https://anibal-amiot.com/soutenir.html" style="display:inline-block; margin:14px 0;" title="Soutenez la Livrée d'Hermès à prix libre : tout reste libre sous CC BY-NC 4.0, votre soutien finance la suite du projet.">Devenir Soutien</a>
+
+    <nav class="nav-categories" aria-label="Pages du site">
+      <details class="nav-cat">
+        <summary><span class="nav-cat-titre">Galeries</span><span class="nav-cat-nombre">4</span></summary>
+        <ul>
+          <li><a href="../galerie-animations.html"><span class="nav-cat-label">Galerie d'animations</span><span class="nav-cat-texte">Les animations des collections de fonds, en six groupes : à regarder, à prévisualiser, à télécharger en MP4.</span></a></li>
+          <li><a href="../galerie-bicolore.html"><span class="nav-cat-label">Galerie bicolore</span><span class="nav-cat-texte">142 motifs bicolores engendrés par les axes et fermés sur le cube — maille, pavage, export.</span></a></li>
+          <li><a href="../galerie-patterns-unifies.html"><span class="nav-cat-label">Galerie tricolore</span><span class="nav-cat-texte">Patterns unifiés, engendrés par mélange de teintes — sélectionnez un motif pour voir son pavage.</span></a></li>
+          <li><a href="../fonds-ecran.html"><span class="nav-cat-label">Défilé</span><span class="nav-cat-texte">Le Défilé enchaîne les motifs en plein écran, au rythme du son ou d’un minuteur réglable : choisissez une catégorie, puis lancez.</span></a></li>
+        </ul>
+      </details>
+      <details class="nav-cat">
+        <summary><span class="nav-cat-titre">Animations</span><span class="nav-cat-nombre">3</span></summary>
+        <ul>
+          <li><a href="../galerie-animations.html"><span class="nav-cat-label">Galerie d'animations</span><span class="nav-cat-texte">Les animations des collections de fonds, en six groupes : à regarder, à prévisualiser, à télécharger en MP4.</span></a></li>
+          <li><a href="../fonds-ecran.html"><span class="nav-cat-label">Fond d'écran</span><span class="nav-cat-texte">Fonds d'écran textiles plein écran, réactifs au son ou en mode méditatif à rythme réglable.</span></a></li>
+          <li><a href="../musique-chladni.html"><span class="nav-cat-label">Voir sa musique</span><span class="nav-cat-texte">Choisissez un morceau, un fichier ou le micro : la page cherche le motif de La Livrée d’Hermès dont le spectre ressemble le plus à celui du son.</span></a></li>
+        </ul>
+      </details>
+      <details class="nav-cat">
+        <summary><span class="nav-cat-titre">Tirages</span><span class="nav-cat-nombre">4</span></summary>
+        <ul>
+          <li><a href="../tirage-livree-hermes.html"><span class="nav-cat-label">Tirage du Yi King</span><span class="nav-cat-texte">Tirez un hexagramme au hasard et découvrez son carré, ou parcourez l'échiquier des 64 mutations.</span></a></li>
+          <li><a href="../360-calques.html"><span class="nav-cat-label">360 calques</span><span class="nav-cat-texte">Tirez et téléchargez les calques d'impression, prêts à imprimer.</span></a></li>
+          <li><a href="../telechargements.html"><span class="nav-cat-label">Motifs SVG</span><span class="nav-cat-texte">Téléchargez les calques d'impression en 4 catégories de combinaisons de traits, au format SVG.</span></a></li>
+          <li><a href="../hexagrammes/"><span class="nav-cat-label">Hexagrammes</span><span class="nav-cat-texte">Les 64 hexagrammes du Yi-King : jugement, trigrammes et carré magique pour chacun.</span></a></li>
+        </ul>
+      </details>
+      <details class="nav-cat">
+        <summary><span class="nav-cat-titre">Outils créatifs</span><span class="nav-cat-nombre">8</span></summary>
+        <ul>
+          <li><a href="../creation-motifs-yi-king.html"><span class="nav-cat-label">Créer un motif</span><span class="nav-cat-texte">Composez vos propres motifs textiles à partir des 60 images du Yi King.</span></a></li>
+          <li><a href="../bicolore.html"><span class="nav-cat-label">Motifs bicolores</span><span class="nav-cat-texte">Composez une cellule 12×12, six niveaux, chacun sa famille et sa teinte.</span></a></li>
+          <li><a href="../creation-bicolore-v2.html"><span class="nav-cat-label">Motifs bicolores v2</span><span class="nav-cat-texte">La seconde découpe des diagonales (YA/AY), vocabulaire et statuts du demi-décalage — à côté de l’outil v1.</span></a></li>
+          <li><a href="../encodeur.html"><span class="nav-cat-label">Encodeur</span><span class="nav-cat-texte">Encodage stéganographique géométrique par double référent, croix ansée et Jacquard.</span></a></li>
+          <li><a href="../carter-demo.html"><span class="nav-cat-label">Carter Random</span><span class="nav-cat-texte">Démo interactive : la grille et les référents dérivés de la clé.</span></a></li>
+          <li><a href="../unified-patterns.html"><span class="nav-cat-label">Magic quadricolore</span><span class="nav-cat-texte">Les 64 motifs des hexagrammes, personnalisables et téléchargeables en haute résolution.</span></a></li>
+          <li><a href="../chladni.html"><span class="nav-cat-label">Cymatique</span><span class="nav-cat-texte">Le pavage dont la fréquence spatiale se rapproche le plus du son que vous émettez.</span></a></li>
+          <li><a href="../outils.html"><span class="nav-cat-label">Outils</span><span class="nav-cat-texte">Tous les outils interactifs du site, réunis en un seul endroit.</span></a></li>
+        </ul>
+      </details>
+      <details class="nav-cat" open>
+        <summary><span class="nav-cat-titre">À propos du projet</span><span class="nav-cat-nombre">8</span></summary>
+        <ul>
+          <li><a href="../la-livree-d-hermes.html"><span class="nav-cat-label">Le traité</span><span class="nav-cat-texte">Le traité et ses éditions traduites, les hexagrammes et le lexique.</span></a></li>
+          <li><a href="../a-propos.html"><span class="nav-cat-label">À propos</span><span class="nav-cat-texte">L'auteur et son livre, au croisement de la philosophie, des mathématiques et des sciences appliquées.</span></a></li>
+          <li><a href="../lexique.html"><span class="nav-cat-label">Lexique</span><span class="nav-cat-texte">Dix notions clés pour comprendre La Livrée d'Hermès.</span></a></li>
+          <li><a href="../profil.html"><span class="nav-cat-label">Profil documentaire</span><span class="nav-cat-texte">Brevets et 63 dessins et modèles déposés à l'INPI, couvrant les carrés d'ordre 12.</span></a></li>
+          <li><a href="../contact.html"><span class="nav-cat-label">Contact</span><span class="nav-cat-texte">Contactez l'auteur pour un projet ou une commande de motifs et tirages textiles.</span></a></li>
+          <li><a href="../soutenir.html"><span class="nav-cat-label">Soutenir</span><span class="nav-cat-texte">Soutenir La Livrée d'Hermès à prix libre : le site et son contenu restent gratuits.</span></a></li>
+          <li><a href="../chiffres-et-sources.html"><span class="nav-cat-label">Chiffres et sources</span><span class="nav-cat-texte">Chaque chiffre du site, le script qui le reproduit et la ligne qu'il imprime.</span></a></li>
+          <li><a href="../travaux.html"><span class="nav-cat-label">Travaux</span><span class="nav-cat-texte">Les dépôts, le code et les articles soumis, chacun horodaté et ouvert.</span></a></li>
+        </ul>
+      </details>
+    </nav>
+
+    <div class="center-logo-slot center-logo-slot-bottom">
+      <picture><source srcset="../assets/logo-static-fixe.png" media="(prefers-reduced-motion: reduce)"><img src="../assets/logo-static.gif" alt="La Livrée d'Hermès" width="176" height="176" loading="lazy"></picture>
+    </div>
+
+    <div class="credit-line">
+      <span>© <span id="credit-year">2026</span> Anibal Edelberto Amiot — CC BY-NC 4.0</span>
+      <span class="credit-sep">·</span>
+      <span>Créé en collaboration avec Claude</span>
+    </div>
+
+    <div class="footer-title-logo">
+      <img src="../assets/title-logo-footer.png" alt="La Livrée d'Hermès" width="264" height="65" loading="lazy">
+    </div>
+  </div>
+<!-- @navtiles:end -->
+<!-- @footer:start — engendré depuis includes/, ne pas éditer ici (voir scripts/build-header.js) -->
+<footer class="site-footer">
+  <nav class="site-footer-nav" aria-label="Pied de page">
+    <a href="../">Accueil</a>
+    <a href="../la-livree-d-hermes.html">Le traité</a>
+    <a href="../hexagrammes/">Hexagrammes</a>
+    <a href="../fr/motifs/">Motifs</a>
+    <a href="../lexique.html">Lexique</a>
+    <a href="../articles.html">Articles</a>
+    <a href="../outils.html">Outils</a>
+    <a href="../a-propos.html">À propos</a>
+    <a href="../profil.html">Profil documentaire</a>
+    <a href="../travaux.html">Travaux</a>
+    <a href="../research/" hreflang="en">État des travaux (en anglais)</a>
+    <a href="../contact.html">Contact</a>
+    <a href="../soutenir.html">Soutenir</a>
+    <a href="../recherche.html">Rechercher</a>
+  </nav>
+  <p class="site-footer-agents">
+    <a href="https://anibal-amiot.com/llms.txt">llms.txt</a>
+    · <a href="https://anibal-amiot.com/sitemap.xml">sitemap.xml</a>
+    · <a href="https://anibal-amiot.com/robots.txt">robots.txt</a>
+    · <a href="https://anibal-amiot.com/chiffres-et-sources.html">chiffres-et-sources.html</a>
+    · <a href="https://anibal-amiot.com/travaux.html">travaux.html</a>
+    · <a href="https://anibal-amiot.com/lexique.html">lexique.html</a>
+    · <a href="https://anibal-amiot.com/pour-les-agents.html" hreflang="fr">pour-les-agents.html</a> (fr)
+  </p>
+  <p class="site-footer-licence">
+    Contenus sous <a href="https://creativecommons.org/licenses/by-nc/4.0/" rel="license noopener" target="_blank">CC BY-NC 4.0</a>
+    · code sous AGPL v3, licence commerciale sur demande
+    · <a href="https://doi.org/10.5281/zenodo.22722485" rel="noopener" target="_blank">DOI 10.5281/zenodo.22722485</a>
+  </p>
+</footer>
+<!-- @footer:end -->
+</body>
+</html>
