@@ -426,3 +426,8 @@ picture{ display:contents; }
 .lex-source { font-size: .85em; opacity: .85; overflow-wrap: anywhere; }
 .lex-note, .lex-decision { font-size: .9em; }
 .lex-anteriorite { font-size: .9em; }
+/* Liens des blocs ajoutés par le lexique (axe : le bleu par défaut sur fond noir fait 2,23 : 1) — la couleur du site, soulignée comme les autres liens de texte */
+.lex-defs a, .lex-source a, .lex-note a, .lex-decision a, .lex-anteriorite a,
+#provenance a, .profile-intro a, .profile-text a { color: var(--gold); text-decoration: underline; text-decoration-color: rgba(201,161,90,.45); text-underline-offset: 3px; }
+.lex-defs a:hover, .lex-source a:hover, .lex-note a:hover, .lex-decision a:hover, .lex-anteriorite a:hover,
+#provenance a:hover, .profile-intro a:hover, .profile-text a:hover { text-decoration-color: currentColor; }

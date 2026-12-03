@@ -328,6 +328,9 @@ def adresse_source(e):
         return s
     if e['nature'] in ('message', 'travail'):
         return None
+    # une source qui n'est ni une adresse ni un fichier du dépôt (un message de l'auteur, une règle datée) s'affiche en texte, sans lien
+    if not (RACINE / s.split('#')[0]).exists():
+        return None
     suffixe = ''
     m = re.match(r'p\. (\d+)', e.get('locator') or '')
     if s.endswith('.pdf') and m:
