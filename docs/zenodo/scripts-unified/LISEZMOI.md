@@ -17,6 +17,8 @@ Ce dépôt permet de refaire les comptes cités par l'article v0.16 (Journal of 
 - `unified-patterns-v2.19/` — aucun script : voir son LISEZMOI.
 - `LISEZMOI_statut.md`, `requirements.txt`, `LICENSE` (AGPL-3.0), `run_all.sh`, `SHA256SUMS.txt`.
 
+`classify_code.py` dépend des données de Chladni v2.16 (DOI 10.5281/zenodo.24631961), non incluses (17 Mo) : à télécharger depuis cet enregistrement.
+
 Les données utilisées par les scripts se trouvent à côté d'eux (`article-v0.16/scripts/data/`, `dossier-v0.14/upload/`, `corpus_256/data/`) ; il n'y a pas de dossier `data/` à la racine.
 
 **Licences.** Code : AGPL-3.0-only. Données : CC BY-NC 4.0. Textes : CC BY 4.0.
@@ -31,7 +33,7 @@ This repository reproduces the counts quoted in the v0.16 article (Journal of Ma
 
 **Run:** `bash run_all.sh` (Python 3 with numpy, Node.js 18 or later). For `classify_code.py`, pass the Chladni v2.16 data folder (DOI 10.5281/zenodo.24631961) as argument: `bash run_all.sh path/to/chladni216`. Each line prints OK, ÉCART (mismatch) or NON RELANCÉ (not run), with the reason.
 
-**Contents.** `article-v0.16/scripts/` (quotients, assemblies, counter-example, correspondence of the sixteen representatives); `article-v0.16/dossier-v0.14/` (six-level check, motif types, classification, figures 4 and 5); `article-v0.16/audit_independent/`; `article-v0.16/corpus_256/` (`corpus_256.mjs` and `assets/lecture-binaire.js`, the author's reading rule of 3 October 2026; keep `tools/` next to `data/`, `scripts/` and `assets/`); `article-v0.16/figures/`; `unified-patterns-v2.19/` (no script); `LISEZMOI_statut.md`, `requirements.txt`, `LICENSE` (AGPL-3.0), `run_all.sh`, `SHA256SUMS.txt`. Data sit next to the scripts that read them; there is no top-level `data/` folder.
+**Contents.** `article-v0.16/scripts/` (quotients, assemblies, counter-example, correspondence of the sixteen representatives); `article-v0.16/dossier-v0.14/` (six-level check, motif types, classification, figures 4 and 5); `article-v0.16/audit_independent/`; `article-v0.16/corpus_256/` (`corpus_256.mjs` and `assets/lecture-binaire.js`, the author's reading rule of 3 October 2026; keep `tools/` next to `data/`, `scripts/` and `assets/`); `article-v0.16/figures/`; `unified-patterns-v2.19/` (no script); `LISEZMOI_statut.md`, `requirements.txt`, `LICENSE` (AGPL-3.0), `run_all.sh`, `SHA256SUMS.txt`. `classify_code.py` depends on the Chladni v2.16 data (DOI 10.5281/zenodo.24631961), not included (17 MB): download them from that record. Data sit next to the scripts that read them; there is no top-level `data/` folder.
 
 **Licences.** Code: AGPL-3.0-only. Data: CC BY-NC 4.0. Texts: CC BY 4.0.
 
