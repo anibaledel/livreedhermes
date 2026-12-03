@@ -37,6 +37,7 @@ Le PDF compilé du manuscrit est aussi attendu ; s'il n'a pas pu être compilé,
 ## Cinq règles du projet
 
 - Aucune IA n'est coauteur : pas de `Co-Authored-By`, pas de lien de session ni de nom d'IA dans les commits, les descriptions de PR, les documents ou leurs métadonnées de révision (auteur des modifications suivies : « Relecture »).
+  - Exception, limitée à une seule formule (décision d'Anibal, 3 déc. 2026) : la déclaration d'usage de l'IA de l'auteur, mot pour mot — « Claude (Anthropic) et GPT-6.2 Sol (OpenAI) ont été utilisés pour la rédaction, les énumérations, la vérification de preuves et les scripts ; l'auteur est responsable du contenu. Aucun outil n'est auteur ni co-auteur. » Elle ne figure que dans la fiche Zenodo `docs/zenodo/scripts-unified-FICHE.md` et dans la description du dépôt Zenodo qu'elle prépare. Nulle part ailleurs : ni dans les scripts, ni dans les commits, ni dans les autres documents ; la formule ne se modifie pas.
 - Rien ne se supprime.
 - Rien ne se dépose ni ne se modifie sur Zenodo depuis ce dépôt : c'est le compte d'Anibal et son geste.
 - Un contrôle échoue, il ne corrige pas : l'écart est l'information.
