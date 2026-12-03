@@ -1,6 +1,6 @@
 {
  "format_version": "zenodo-miroir-v1",
- "recupere_le_utc": "2026-12-01T16:00:00+00:00",
+ "recupere_le_utc": "2026-12-03T00:00:00+00:00",
  "source": "https://zenodo.org/api/records/<id>",
  "_doc": "Reponses brutes de l'API Zenodo (zenodo-brut/) et vue normalisee. Recupere depuis le conteneur d'Anibal, zenodo.org etant refuse a l'environnement Claude Code. Les descriptions sont le texte d'Anibal : recopiees, non reformulees.",
  "depots": [
@@ -3044,6 +3044,84 @@
      "octets": 70416,
      "checksum": "md5:e39c9726b1b08b69b9d9922a5354a317",
      "lien": "https://zenodo.org/api/records/24714921/files/dossier-geo-pad-rev9.zip/content"
+    }
+   ]
+  },
+  {
+   "titre_registre": "Scripts and data for \"From Ansate Crosses to Unified Patterns\" (v0.16) and Unified Patterns v2.19",
+   "conceptDoi": "10.5281/zenodo.24789028",
+   "versionDoi_registre": "10.5281/zenodo.24789029",
+   "versionDoi_reel": "10.5281/zenodo.24789029",
+   "ecart": "aucun",
+   "id_version": 24789029,
+   "titre": "Scripts and data for \"From Ansate Crosses to Unified Patterns\" (v0.16) and Unified Patterns v2.19",
+   "publication_date": "2026-12-03",
+   "version": "1.0",
+   "licence": "apgl-v3",
+   "type": "Software",
+   "createurs": [
+    {
+     "nom": "Amiot, Anibal Edelberto",
+     "orcid": "0009-0002-6414-9448"
+    }
+   ],
+   "description_html": "<p><strong>English.</strong> Scripts and data that reproduce the counts quoted in the article &ldquo;From Ansate Crosses to Unified Patterns: Construction, half-shift criterion and six-level generation&rdquo; (v0.16) and in Unified Patterns v2.19: the 512 grids of the six-level grammar, their 256 classes under the half-shift, 128 under renaming of tints and 128 classes of four under the group &Gamma;; the 64 compositions, the 64 sources with monochrome antipodal cover and the 16 selected classes; the correspondence of the sixteen representatives; the counter-example of source 2; the motif types for N = 6 to 30; the 256 reference sources; the 256-grid reference corpus. <code>run_all.sh</code> reruns them and prints OK or the discrepancy.</p>\n<p>The counts that no script reproduces are listed in LISEZMOI_statut.md (the counts of Unified Patterns v2.19 at orders 18 and 30, the certificates, and the PNG figures 1, 2, 3 and 6).</p>\n<p><strong>Provenance.</strong> The definitions, objects and questions are those of Anibal Amiot.</p>\n<p><strong>Use of AI (declaration of the author; the French wording is the reference).</strong> Claude (Anthropic) et GPT-6.2 Sol (OpenAI) ont été utilisés pour la rédaction, les énumérations, la vérification de preuves et les scripts ; l'auteur est responsable du contenu. Aucun outil n'est auteur ni co-auteur.<br>\n<em>English translation:</em> Claude (Anthropic) and GPT-6.2 Sol (OpenAI) were used for drafting, enumerations, verification of proofs and scripts; the author is responsible for the content. No tool is an author or co-author.</p>\n<p><strong>Licences.</strong> Code: AGPL-3.0-only. Data: CC BY-NC 4.0. Texts: CC BY 4.0. Zenodo records one licence per deposit; this one is recorded as AGPL-3.0-only.</p>\n\n\n<p><strong>Français.</strong> Scripts et données qui reproduisent les comptes cités par l'article &laquo; From Ansate Crosses to Unified Patterns &raquo; (v0.16) et par Unified Patterns v2.19 : les 512 grilles de la grammaire à six niveaux, leurs 256 classes sous le demi-décalage, 128 sous renommage des teintes et 128 classes de 4 sous le groupe &Gamma; ; les 64 compositions, les 64 sources à couverture antipodale monochrome et les 16 classes sélectionnées ; la correspondance des seize représentants ; le contre-exemple de la source 2 ; les types de motifs pour N = 6 à 30 ; les 256 sources de référence ; le corpus de référence de 256 grilles. <code>run_all.sh</code> les relance et affiche OK ou l'écart.</p>\n<p>Les comptes non reproduits par un script sont listés dans LISEZMOI_statut.md (les comptes de Unified Patterns v2.19 aux ordres 18 et 30, les certificats, et les figures 1, 2, 3 et 6 en PNG).</p>\n<p><strong>Provenance.</strong> Les définitions, objets et questions sont d'Anibal Amiot.</p>\n<p><strong>Usage de l'IA.</strong> Claude (Anthropic) et GPT-6.2 Sol (OpenAI) ont été utilisés pour la rédaction, les énumérations, la vérification de preuves et les scripts ; l'auteur est responsable du contenu. Aucun outil n'est auteur ni co-auteur.</p>\n<p><strong>Licences.</strong> Code : AGPL-3.0-only. Données : CC BY-NC 4.0. Textes : CC BY 4.0. Zenodo ne retient qu'une licence par dépôt ; celui-ci est enregistré en AGPL-3.0-only.</p>\n<p><strong>Auteur.</strong> Anibal Edelberto Amiot &mdash; ORCID 0009-0002-6414-9448 &mdash; <a href=\"https://anibal-amiot.com/\">anibal-amiot.com</a>.</p>",
+   "description_texte": "English. Scripts and data that reproduce the counts quoted in the article “From Ansate Crosses to Unified Patterns: Construction, half-shift criterion and six-level generation” (v0.16) and in Unified Patterns v2.19: the 512 grids of the six-level grammar, their 256 classes under the half-shift, 128 under renaming of tints and 128 classes of four under the group Γ; the 64 compositions, the 64 sources with monochrome antipodal cover and the 16 selected classes; the correspondence of the sixteen representatives; the counter-example of source 2; the motif types for N = 6 to 30; the 256 reference sources; the 256-grid reference corpus. run_all.sh reruns them and prints OK or the discrepancy.\n\nThe counts that no script reproduces are listed in LISEZMOI_statut.md (the counts of Unified Patterns v2.19 at orders 18 and 30, the certificates, and the PNG figures 1, 2, 3 and 6).\n\nProvenance. The definitions, objects and questions are those of Anibal Amiot.\n\nUse of AI (declaration of the author; the French wording is the reference). Claude (Anthropic) et GPT-6.2 Sol (OpenAI) ont été utilisés pour la rédaction, les énumérations, la vérification de preuves et les scripts ; l'auteur est responsable du contenu. Aucun outil n'est auteur ni co-auteur.\nEnglish translation: Claude (Anthropic) and GPT-6.2 Sol (OpenAI) were used for drafting, enumerations, verification of proofs and scripts; the author is responsible for the content. No tool is an author or co-author.\n\nLicences. Code: AGPL-3.0-only. Data: CC BY-NC 4.0. Texts: CC BY 4.0. Zenodo records one licence per deposit; this one is recorded as AGPL-3.0-only.\n\nFrançais. Scripts et données qui reproduisent les comptes cités par l'article « From Ansate Crosses to Unified Patterns » (v0.16) et par Unified Patterns v2.19 : les 512 grilles de la grammaire à six niveaux, leurs 256 classes sous le demi-décalage, 128 sous renommage des teintes et 128 classes de 4 sous le groupe Γ ; les 64 compositions, les 64 sources à couverture antipodale monochrome et les 16 classes sélectionnées ; la correspondance des seize représentants ; le contre-exemple de la source 2 ; les types de motifs pour N = 6 à 30 ; les 256 sources de référence ; le corpus de référence de 256 grilles. run_all.sh les relance et affiche OK ou l'écart.\n\nLes comptes non reproduits par un script sont listés dans LISEZMOI_statut.md (les comptes de Unified Patterns v2.19 aux ordres 18 et 30, les certificats, et les figures 1, 2, 3 et 6 en PNG).\n\nProvenance. Les définitions, objets et questions sont d'Anibal Amiot.\n\nUsage de l'IA. Claude (Anthropic) et GPT-6.2 Sol (OpenAI) ont été utilisés pour la rédaction, les énumérations, la vérification de preuves et les scripts ; l'auteur est responsable du contenu. Aucun outil n'est auteur ni co-auteur.\n\nLicences. Code : AGPL-3.0-only. Données : CC BY-NC 4.0. Textes : CC BY 4.0. Zenodo ne retient qu'une licence par dépôt ; celui-ci est enregistré en AGPL-3.0-only.\n\nAuteur. Anibal Edelberto Amiot — ORCID 0009-0002-6414-9448 — anibal-amiot.com.",
+   "descriptions_additionnelles": [],
+   "titres_traduits": [],
+   "mots_cles": [
+    "unified patterns",
+    "half-shift",
+    "colour symmetry",
+    "ansate cross",
+    "magic squares of order 6",
+    "three-colour 12×12 grids",
+    "level sets",
+    "reproducibility"
+   ],
+   "oeuvres_liees": [
+    {
+     "identifier": "10.5281/zenodo.22722485",
+     "relation": "references",
+     "scheme": "doi"
+    },
+    {
+     "identifier": "10.5281/zenodo.22862110",
+     "relation": "references",
+     "scheme": "doi"
+    },
+    {
+     "identifier": "10.5281/zenodo.24508469",
+     "relation": "references",
+     "scheme": "doi"
+    },
+    {
+     "identifier": "10.5281/zenodo.24594284",
+     "relation": "references",
+     "scheme": "doi"
+    },
+    {
+     "identifier": "10.5281/zenodo.22866061",
+     "relation": "references",
+     "scheme": "doi"
+    },
+    {
+     "identifier": "10.5281/zenodo.24631961",
+     "relation": "references",
+     "scheme": "doi"
+    },
+    {
+     "identifier": "10.5281/zenodo.23189276",
+     "relation": "references",
+     "scheme": "doi"
+    }
+   ],
+   "fichiers": [
+    {
+     "nom": "scripts-unified-v1.0.zip",
+     "octets": 598171,
+     "checksum": "md5:4c2c1f8acfba8a344cd8bba2b7085e38",
+     "lien": "https://zenodo.org/api/records/24789029/files/scripts-unified-v1.0.zip/content"
     }
    ]
   }
