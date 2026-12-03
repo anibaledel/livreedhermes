@@ -93,35 +93,6 @@
    "decision": ""
   },
   {
-   "terme": "monochrome",
-   "statut": "défini par l'auteur",
-   "couvre": [
-    "monochrome"
-   ],
-   "entrees": [
-    {
-     "citation": "Monochrome — une teinte",
-     "source": "fr/motifs/bases-yang-h0.html",
-     "locator": "",
-     "nature": "auteur"
-    },
-    {
-     "citation": "Une teinte, lue en clair et en foncé — un nivellement de luminance, pas trois couleurs dont deux grisées.",
-     "source": "fr/motifs/bases-yang-h0.html",
-     "locator": "",
-     "nature": "auteur"
-    },
-    {
-     "citation": "en niveaux de gris (Monochrome Black)",
-     "source": "telechargements.html",
-     "locator": "",
-     "nature": "auteur"
-    }
-   ],
-   "note": "Aucune trace d'une « loi du tiers » dans la définition du monochrome : le site le décrit comme une lecture en une teinte, en clair et en foncé.",
-   "decision": ""
-  },
-  {
    "terme": "bicolore",
    "statut": "sans définition formelle",
    "couvre": [
@@ -615,8 +586,37 @@
    "decision": ""
   },
   {
+   "terme": "monochrome",
+   "statut": "défini par l'auteur, Anibal Amiot, 3 déc. 2026",
+   "couvre": [
+    "monochrome"
+   ],
+   "entrees": [
+    {
+     "citation": "Monochrome — une teinte",
+     "source": "fr/motifs/bases-yang-h0.html",
+     "locator": "",
+     "nature": "auteur"
+    },
+    {
+     "citation": "Une teinte, lue en clair et en foncé — un nivellement de luminance, pas trois couleurs dont deux grisées.",
+     "source": "fr/motifs/bases-yang-h0.html",
+     "locator": "",
+     "nature": "auteur"
+    },
+    {
+     "citation": "en niveaux de gris (Monochrome Black)",
+     "source": "telechargements.html",
+     "locator": "",
+     "nature": "auteur"
+    }
+   ],
+   "note": "Décision : le monochrome est la version en une seule teinte, déclinée du tricolore, lue en clair et foncé. Cette formulation figure déjà sur le site (page d'un motif : « une teinte, lue en clair et en foncé »). Aucune « loi du tiers » dans cette définition.",
+   "decision": "Décision de l'auteur, 3 décembre 2026."
+  },
+  {
    "terme": "arithmogéométrie",
-   "statut": "défini par l'auteur",
+   "statut": "défini par l'auteur, Anibal Amiot, 3 déc. 2026",
    "couvre": [
     "arithmogéométrie"
    ],
@@ -628,22 +628,28 @@
      "nature": "message"
     },
     {
+     "citation": "Elle n'a pas de définition classique unique ; son origine est pythagoricienne (nombres figurés, gnomons, tétraktys).",
+     "source": "arithmogeometrie.html",
+     "locator": "",
+     "nature": "auteur"
+    },
+    {
+     "citation": "L'arithmogéométrie est la combinaison de la géométrie et de l'arithmétique, où l'une valide l'autre.",
+     "source": "lexique.html",
+     "locator": "",
+     "nature": "auteur"
+    },
+    {
+     "citation": "L'arithmogéométrie est la combinaison de la géométrie et de l'arithmétique. Elle n'a pas de définition classique unique ; son origine est pythagoricienne. Elle étudie les nombres par leur disposition dans l'espace : un nombre est un arrangement de points, une somme est une figure.",
+     "source": "lexique.html",
+     "locator": "",
+     "nature": "auteur"
+    },
+    {
      "citation": "L'arithmogéométrie est une branche des mathématiques qui étudie les relations entre l'arithmétique et la géométrie.",
      "source": "https://lalanguefrancaise.com/dictionnaire/definition/arithmogeometrie",
      "locator": "",
      "nature": "externe"
-    },
-    {
-     "citation": "L'arithmogéométrie est un mélange d'arithmétique et de géométrie, où l'une valide l'autre.",
-     "source": "lexique.html",
-     "locator": "",
-     "nature": "auteur"
-    },
-    {
-     "citation": "L'arithmogéométrie est l'étude des nombres par leur disposition dans l'espace : un nombre est un arrangement de points, une somme est une figure.",
-     "source": "lexique.html",
-     "locator": "",
-     "nature": "auteur"
     },
     {
      "citation": "Britannica, article « Pythagoreanism », section « Metaphysics and number theory » : nombres carrés par gnomons impairs, nombres oblongs, nombres triangulaires, tétraktys. Source pour l'origine pythagoricienne seulement, pas pour le mot.",
@@ -652,17 +658,30 @@
      "nature": "reference"
     }
    ],
-   "note": "Définition principale : celle de l'auteur (3 décembre 2026). Les citations qui suivent sont secondaires : le dictionnaire cité ne donne ni date ni étymologie (indication de l'auteur) ; les deux formulations actuelles du lexique sont gardées avec leur source ; Britannica ne sert que pour l'origine pythagoricienne, pas pour le mot. À ne pas confondre avec la géométrie arithmétique (théorie des nombres).",
+   "note": "Définition de l'auteur, 3 décembre 2026, alignée dans arithmogeometrie.html et dans les deux formulations du lexique (réponse de la FAQ et « définitions de référence »). La 3e formulation du lexique (section « Arithmogéométrie » des dix notions : « faire apparaître des vérités mathématiques par l'observation de formes géométriques… ») n'est pas modifiée : à décider. Citation secondaire : La langue française (ni date ni étymologie, indication de l'auteur). À ne pas confondre avec la géométrie arithmétique de la théorie des nombres.",
    "decision": "Décision de l'auteur, 3 décembre 2026."
   },
   {
    "terme": "loi du tiers",
-   "statut": "défini par l'auteur",
+   "statut": "défini par l'auteur, Anibal Amiot, 3 déc. 2026",
    "couvre": [
     "loi du tiers",
     "harmonisation par tiers"
    ],
    "entrees": [
+    {
+     "citation": "mon expression d'un principe pour le choix du 6/6/12/12 dans un carré de six et aboutir à mes 8 ou 16 carrés magiques unified patterns, qui généralise et un critère des unified patterns",
+     "source": "message de l'auteur (prompt 335, 3 décembre 2026)",
+     "locator": "",
+     "nature": "message"
+    },
+    {
+     "citation": "Les 256 carrés de data/referent_256_v3.json ont 6 rouges, 6 bleus, 12 verts (« gris » dans le texte de l'auteur) et 12 jaunes ; rouge et bleu fusionnés donnent 12 / 12 / 12, trois classes égales.",
+     "source": "data/referent_256_v3.json",
+     "locator": "",
+     "nature": "calcul",
+     "calcul": "referent256_6_6_12_12"
+    },
     {
      "citation": "Le système d'encodage a été étudié et vérifié pour l'harmonie 12/12/6/6 (quatre matrices de remplissage réparties en deux paires de 12 et deux paires de 6 éléments).",
      "source": "unified-patterns.html",
@@ -676,12 +695,20 @@
      "nature": "code"
     }
    ],
-   "note": "Décision : « loi du tiers = définition donnée par l'auteur, avec le décompte 6/6/12/12 du référent 256 ». Le décompte est cité (script tools/verify_comptes_couleurs.mjs, 256/256). LE TEXTE DE LA DÉFINITION lui-même n'est pas dans le dépôt : à fournir par l'auteur, je ne l'écris pas. Les mots « loi du tiers » et « harmonisation par tiers » n'ont aucune occurrence dans le dépôt.",
+   "note": "Définition de l'auteur, 3 décembre 2026 : « mon expression d'un principe pour le choix du 6/6/12/12 dans un carré de six et aboutir à mes 8 ou 16 carrés magiques unified patterns, qui généralise et un critère des unified patterns ». Vérification refaite à chaque --verifie sur data/referent_256_v3.json : 256 formes sur 256 à 6 / 6 / 12 / 12 ; la troisième couleur s'appelle « vert » dans les données (« gris » dans le texte de l'auteur et dans le livre p. 58 : « une grise à une bleue ») : à harmoniser par l'auteur. À distinguer des « tiers sectoriels » (entrée suivante).",
+   "decision": "Décision de l'auteur, 3 décembre 2026."
+  },
+  {
+   "terme": "tiers sectoriels (Unified Patterns v2.19)",
+   "statut": "sans définition formelle",
+   "couvre": [],
+   "entrees": [],
+   "note": "Terme cité par l'auteur (3 décembre 2026) comme distinct de la loi du tiers : « tiers sectoriels » d'Unified Patterns v2.19. AUCUNE occurrence dans le dépôt (« sector » / « sectoriel » : zéro) et Unified Patterns v2.19 n'est pas dans l'instantané des dépôts Zenodo du registre : définition et source à fournir par l'auteur. Je ne l'écris pas.",
    "decision": "Décision de l'auteur, 3 décembre 2026."
   },
   {
    "terme": "calque",
-   "statut": "défini par l'auteur",
+   "statut": "défini par l'auteur, Anibal Amiot, 3 déc. 2026",
    "couvre": [
     "calque"
    ],
@@ -704,7 +731,7 @@
   },
   {
    "terme": "couche (sens abandonné)",
-   "statut": "défini par l'auteur",
+   "statut": "défini par l'auteur, Anibal Amiot, 3 déc. 2026",
    "couvre": [
     "couche (ancien sens)"
    ],
@@ -728,12 +755,12 @@
      "nature": "code"
     }
    ],
-   "note": "Décision : « couche » est abandonné dans ce sens (calque, base). Les endroits à reprendre sont listés avec fichier et ligne dans docs/lexique-a-reprendre.md (aucun n'est modifié). Les sens sans rapport (couche cryptographique, couche d'un chiffrement, couches successives d'un gnomon) ne sont pas concernés.",
+   "note": "Décision : « couche » est abandonné dans ce sens (calque, base). Tri des occurrences en code / pages du site / notes publiées, avec remplacement proposé pour les deux premières catégories : docs/lexique-couche-tri.md (rien n'est appliqué ; les notes publiées, dont la note JMA qui dit « layer », ne changent pas sans nouvelle version).",
    "decision": "Décision de l'auteur, 3 décembre 2026."
   },
   {
    "terme": "mut (mutant)",
-   "statut": "défini par l'auteur",
+   "statut": "défini par l'auteur, Anibal Amiot, 3 déc. 2026",
    "couvre": [
     "mut / mutant"
    ],
@@ -756,7 +783,7 @@
   },
   {
    "terme": "unifié / pattern unifié",
-   "statut": "défini par l'auteur",
+   "statut": "défini par l'auteur, Anibal Amiot, 3 déc. 2026",
    "couvre": [
     "unifié / pattern unifié",
     "pattern équilibré"
@@ -786,7 +813,7 @@
   },
   {
    "terme": "famille d'axes",
-   "statut": "deux définitions",
+   "statut": "défini par l'auteur, Anibal Amiot, 3 déc. 2026",
    "couvre": [
     "famille",
     "famille d'axes"
@@ -810,7 +837,7 @@
   },
   {
    "terme": "famille du jeu unifié",
-   "statut": "défini par l'auteur",
+   "statut": "défini par l'auteur, Anibal Amiot, 3 déc. 2026",
    "couvre": [],
    "entrees": [
     {
@@ -837,7 +864,7 @@
   },
   {
    "terme": "famille d'un cube (64 grilles)",
-   "statut": "défini dans le code ou les données",
+   "statut": "défini par l'auteur, Anibal Amiot, 3 déc. 2026",
    "couvre": [
     "109 familles de 64 grilles / 32 formes"
    ],
@@ -854,7 +881,7 @@
   },
   {
    "terme": "famille de 32 formes",
-   "statut": "défini dans le code ou les données",
+   "statut": "défini par l'auteur, Anibal Amiot, 3 déc. 2026",
    "couvre": [],
    "entrees": [
     {
@@ -864,7 +891,7 @@
      "nature": "code"
     }
    ],
-   "note": "Entrée 4 sur 4 : les 64 grilles d'une famille de cube donnent 32 formes ; 109 familles de 32 formes (9 entre les cases + 100 sur le milieu des cases, d'après le README des scripts de l'archive v1.3). Le chiffre 109 vient de ce README, pas de la page.",
+   "note": "Entrée 4 sur 4 : les 64 grilles d'une famille de cube donnent 32 formes ; 109 familles de 32 formes (9 entre les cases + 100 sur le milieu des cases, d'après le README des scripts de l'archive v1.3).",
    "decision": "Décision de l'auteur, 3 décembre 2026."
   }
  ]

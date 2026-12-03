@@ -1,6 +1,6 @@
 {
  "format_version": "1.0",
- "generated_at_utc": "2026-12-03T09:06:17Z",
+ "generated_at_utc": "2026-12-03T10:31:19Z",
  "generator_tool": "tools/index_codes.mjs",
  "_doc": "L'index des scripts du dépôt (tools/, scripts/, docs/sources/). Chaque champ est relu dans le dépôt par tools/index_codes.mjs, sauf les durées (toujours avec leur machine), l'arborescence requise et les dépôts hors instantané, déclarés dans ce script. zenodo : les fichiers du même nom dans l'instantané data/zenodo/depots.json, meme_octet nommément. Les résultats que ces scripts reproduisent, avec la ligne qu'ils impriment : data/resultats-etablis.json. Lis plutôt que de recalculer ; si tu recalcules, compare ta sortie à la ligne du journal déposé, toutes lignes sauf la dernière (la durée).",
  "site": "https://anibal-amiot.com/",
@@ -9,7 +9,7 @@
   "recupere_le_utc": "2026-12-01T16:00:00+00:00"
  },
  "comptes": {
-  "scripts": 409,
+  "scripts": 410,
   "sans_licence_declaree": 77,
   "deposes_meme_octet": 16,
   "deposes_octet_different": 5,
@@ -4383,6 +4383,21 @@
    "zenodo": []
   },
   {
+   "chemin": "tools/expressions_principales.py",
+   "adresse": "https://anibal-amiot.com/tools/expressions_principales.py",
+   "octets": 5628,
+   "sha256": "c12a800b0315ad4281b4c6eaccc1618c70e68ffe22742fe8d5627d06e14cb177",
+   "md5": "c8079f75498c0660e3d30b78c7411965",
+   "licence_declaree": true,
+   "licence": "SPDX-License-Identifier: AGPL-3.0-only",
+   "role": "le tableau « page → expression principale » du 333 v3, branché sur le site (prompt 332), en LECTURE SEULE.",
+   "lit": [],
+   "ecrit": [],
+   "durees": [],
+   "arborescence_requise": null,
+   "zenodo": []
+  },
+  {
    "chemin": "tools/extract_exemples_plate.mjs",
    "adresse": "https://anibal-amiot.com/tools/extract_exemples_plate.mjs",
    "octets": 5022,
@@ -4968,14 +4983,19 @@
   {
    "chemin": "tools/lexique_depuis_depot.py",
    "adresse": "https://anibal-amiot.com/tools/lexique_depuis_depot.py",
-   "octets": 26281,
-   "sha256": "cebb989b64f8822a80343fbd9a04795317fbc7aeaf39b89fbfd211bc511bc72f",
-   "md5": "2e06ffb4f345ecb680554bbcad1d7c91",
+   "octets": 32787,
+   "sha256": "83a36f5d47dacb56a3930256d4fe1f6f7bc887a500622e542061442cd843e050",
+   "md5": "598fc295f714ffca559b62b39eee5f64",
    "licence_declaree": true,
    "licence": "SPDX-License-Identifier: AGPL-3.0-only",
    "role": "le lexique du site construit depuis ce que le dépôt contient vraiment (prompt 335).",
-   "lit": [],
+   "lit": [
+    "carres-ordre-6"
+   ],
    "ecrit": [
+    "data/lexique.json",
+    "docs/lexique-a-reprendre.md",
+    "docs/lexique-couche-tri.md",
     "docs/lexique-proposition.diff",
     "docs/lexique-proposition.md"
    ],

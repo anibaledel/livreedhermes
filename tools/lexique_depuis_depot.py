@@ -183,6 +183,16 @@ def charger_proposition():
     return json.loads((RACINE / 'data/lexique-proposition.json').read_text(encoding='utf-8'))['termes']
 
 
+def verifie_referent256(terme):
+    """Recompte, dans data/referent_256_v3.json, les cases de chaque couleur des 256 formes : 6 rouges, 6 bleus, 12 verts, 12 jaunes ; rouge et bleu fusionnés : 12 / 12 / 12."""
+    d = json.loads((RACINE / 'data/referent_256_v3.json').read_text(encoding='utf-8'))
+    faux = [f['id'] for f in d['forms'] if (len(f['rouge_positions']), len(f['bleu_positions']), len(f['vert_positions']), len(f['jaune_positions'])) != (6, 6, 12, 12)
+            or len(f['rouge_positions']) + len(f['bleu_positions']) != len(f['jaune_positions'])]
+    if len(d['forms']) != 256 or faux:
+        return [f"{terme} : data/referent_256_v3.json ne donne pas 6 / 6 / 12 / 12 sur 256 formes ({len(faux)} forme(s) écartée(s))"]
+    return []
+
+
 def verifie():
     index = defaultdict(list)
     for src, loc, texte in corpus():
@@ -190,6 +200,9 @@ def verifie():
     ecarts = []
     for term in charger_proposition():
         for e in term['entrees']:
+            if e.get('calcul') == 'referent256_6_6_12_12':
+                ecarts += verifie_referent256(term['terme'])
+                continue
             if e.get('nature') in ('message', 'externe', 'reference'):
                 continue  # message de l'auteur ou page externe (hôte bloqué ici) : non vérifiable dans le dépôt, marqué comme tel dans le tableau
             blocs = index.get(e['source'], [])
@@ -205,17 +218,19 @@ def verifie():
 def ecrire():
     termes_inv = termes()
     prop = charger_proposition()
+    def genre(s):
+        return 'auteur' if s.startswith("défini par l'auteur") else 'code' if s.startswith('défini dans le code') else 'sans' if s.startswith('sans définition') else 'plusieurs'
     stat = defaultdict(int)
     for x in prop:
-        stat[x['statut']] += 1
-    contradictions = [x for x in prop if x['statut'] == 'deux définitions' or 'CONTRADICTION' in x['note']]
+        stat[genre(x['statut'])] += 1
+    contradictions = [x for x in prop if x['statut'] == 'deux définitions' or 'CONTRADICTION' in x['note'] or 'COMPTE À VÉRIFIER' in x['note']]
     couverts = {c for x in prop for c in x['couvre']}
     a_definir = [t for t in termes_inv if t['terme'] not in couverts]
     L = ['# Lexique proposé depuis le dépôt (prompt 335) — rien n\'est publié', '',
          f"Produit par `tools/lexique_depuis_depot.py --ecrire` ; chaque citation est retrouvée mot pour mot dans sa source par `--verifie`. Auteur de chaque ligne : Anibal Amiot. Date : celle du dernier commit du fichier source. Aucune définition n'est écrite par moi : ce sont des citations.", '',
          '## Rapport', '',
          f"- Termes inventoriés (data/lexique-termes.json) : **{len(termes_inv)}**.",
-         f"- Termes avec une entrée sourcée ci-dessous : **{len(prop)}** — {stat['défini par l\'auteur']} définis par l'auteur, {stat['défini dans le code ou les données']} définis dans le code ou les données, {stat['sans définition formelle']} sans définition formelle, {stat['deux définitions']} avec deux définitions ou plus (contradiction ou emplois différents).",
+         f"- Termes avec une entrée sourcée ci-dessous : **{len(prop)}** — {stat['auteur']} définis par l'auteur (dont les décisions du 3 déc. 2026), {stat['code']} définis dans le code ou les données, {stat['sans']} sans définition formelle, {stat['plusieurs']} avec plusieurs définitions non tranchées.",
          f"- Termes inventoriés sans entrée (à définir avec l'auteur) : **{len(a_definir)}**.", '',
          '## Tableau', '', '| Terme | Statut | Définition citée | Source | Date | Auteur |', '|:---|:---|:---|:---|:---|:---|']
     for x in prop:
@@ -334,12 +349,12 @@ def provenance():
 def html_lexique():
     prop = charger_proposition()
     lex = (RACINE / 'lexique.html').read_text(encoding='utf-8')
-    dc = {x['terme']: date_fichier(x['entrees'][0]['source']) if x['entrees'][0]['nature'] not in ('message', 'externe') else '2026-12-03' for x in prop}
+    dc = {x['terme']: date_fichier(x['entrees'][0]['source']) if x['entrees'] and x['entrees'][0]['nature'] not in ('message', 'externe', 'reference') else '2026-12-03' for x in prop}
     noeuds, sections = [], []
     for x in prop:
         a = ancre(x['terme'])
         url = f'{SITE}/lexique.html#{a}'
-        princ = x['entrees'][0]
+        princ = x['entrees'][0] if x['entrees'] else {'citation': 'Terme cité par l\'auteur ; aucune définition dans le dépôt : à fournir.'}
         noeuds.append({'@type': 'DefinedTerm', '@id': url, 'name': x['terme'], 'description': princ['citation'], 'inDefinedTermSet': f'{SITE}/lexique.html#lexique-du-depot', 'url': url,
                        'author': {'@type': 'Person', 'name': 'Anibal Amiot', 'url': ORCID, 'identifier': ORCID}, 'dateCreated': dc[x['terme']], 'inLanguage': 'fr', 'termCode': x['statut']})
         items = []
@@ -348,11 +363,13 @@ def html_lexique():
             nom = e['source'] + (f" {e['locator']}" if e['locator'] else '')
             en = bool(adr) and adr.startswith(f'{SITE}/research/')  # page en anglais : le lien l'annonce
             src = (f'<a href="{html.escape(adr)}"' + (' hreflang="en"' if en else '') + f'>{html.escape(adr)}</a>' + (' (en)' if en else '')) if adr else html.escape(nom)
-            nat = {'message': ' · message de l\'auteur', 'externe': ' · source externe (citation fournie par l\'auteur, non relue sur le site cité)', 'reference': ' · référence indiquée par l\'auteur (non relue sur le site cité)'}.get(e['nature'], '')
+            nat = {'message': ' · message de l\'auteur', 'externe': ' · source externe (citation fournie par l\'auteur, non relue sur le site cité)', 'reference': ' · référence indiquée par l\'auteur (non relue sur le site cité)', 'calcul': ' · recompté à chaque vérification par tools/lexique_depuis_depot.py --verifie'}.get(e['nature'], '')
             d = '2026-12-03' if e['nature'] in ('message', 'externe', 'reference') else date_fichier(e['source'])
             cit = html.escape(e['citation'], quote=False)
             cit = cit if e['nature'] == 'reference' else f'« {cit} »'
             items.append(f"      <p class=\"profile-text\">{cit}<br><span class=\"lex-source\">Source : {src}{nat} · {d} · Anibal Amiot</span></p>")
+        if not x['entrees']:
+            items.append('      <p class="profile-text"><span class="lex-source">Source : aucune dans le dépôt — terme cité par l\'auteur · 2026-12-03 · Anibal Amiot</span></p>')
         extra = ''
         if x['terme'] == 'arithmogéométrie':
             extra = f"\n      <p class=\"profile-text\"><a href=\"{SITE}/lexique.html#geometrie-arithmetique\">géométrie arithmétique ≠ arithmogéométrie</a></p>"
@@ -396,8 +413,75 @@ def ecrire_html():
     print(f"lexique.html : {len(ld['hasDefinedTerm'])} termes avec ancre ; data/lexique.json écrit")
 
 
+def tri_couche():
+    """docs/lexique-couche-tri.md : les occurrences de « couche » triées en code / pages du site / notes publiées (+ documents internes), avec le SENS repéré et un remplacement proposé pour le code et les pages.
+    Rien n'est appliqué ; les notes publiées (docs/sources, docs/zenodo, la note JMA…) ne sont pas corrigées sans nouvelle version."""
+    fichiers = subprocess.run(['git', 'ls-files'], cwd=RACINE, capture_output=True, text=True).stdout.split('\n')
+    autre = re.compile(r'cryptograph|chiffrement|AES|hkdf|gnomon|successives|deux couches|combin[ée]es|diversification|SPN|vault|cascade|ozone|crypto|carter', re.I)
+    exclus = ('pagefind/', 'docs/lexique-', 'data/lexique', 'node_modules/', 'docs/rapport', 'tools/lexique_depuis', 'data/zenodo/', 'data/codes.json', 'tools/registre.json')
+    def categorie(f):
+        if f.startswith(('docs/sources/', 'docs/zenodo/')) or f.startswith('docs/jeu-unifie-note'):
+            return 'notes publiées'
+        if f.startswith('docs/'):
+            return 'documents internes'
+        if f.endswith('.html') or f.startswith('data/'):
+            return 'pages du site'
+        return 'code'
+    def sens(l):
+        if autre.search(l):
+            return 'autre sens', None
+        if re.search(r'\bbases?\b|YANG|YIN|teinte', l, re.I):
+            return 'base', 'base'
+        if re.search(r'calque|niveau|hexagramme|trait|motif|plaque', l, re.I):
+            return 'calque', 'calque'
+        return 'à décider', None
+    def remplace(l, mot):
+        masc = mot == 'calque'
+        pairs = [(r'\bune couche\b', 'un calque' if masc else 'une base'), (r'\bUne couche\b', 'Un calque' if masc else 'Une base'), (r'\bla couche\b', 'le calque' if masc else 'la base'), (r'\bLa couche\b', 'Le calque' if masc else 'La base'),
+                 (r'\bchaque couche\b', f'chaque {mot}'), (r'\bcette couche\b', 'ce calque' if masc else 'cette base'), (r'\bles couches\b', f'les {mot}s'), (r'\bdes couches\b', f'des {mot}s'), (r'\bcouches\b', f'{mot}s'), (r'\bcouche\b', mot)]
+        for a, b in pairs:
+            l = re.sub(a, b, l)
+        return l
+    lignes = []
+    for f in fichiers:
+        if not f.endswith(('.html', '.md', '.py', '.js', '.mjs', '.json', '.txt', '.yml')) or f.startswith(exclus):
+            continue
+        try:
+            texte = (RACINE / f).read_text(encoding='utf-8')
+        except (UnicodeDecodeError, FileNotFoundError):
+            continue
+        for i, l in enumerate(texte.split('\n'), 1):
+            if re.search(r'\bcouches?\b', l, re.I) and not l.lstrip().startswith('<link'):
+                s, mot = sens(l)
+                lignes.append((categorie(f), f, i, s, re.sub(r'\s+', ' ', l.strip())[:200], mot))
+    par = defaultdict(list)
+    for x in lignes:
+        par[x[0]].append(x)
+    L = ['# « Couche » : tri des occurrences (prompt 335, décision du 3 décembre 2026)', '',
+         "Produit par `python3 -I tools/lexique_depuis_depot.py --couche`. **Rien n'est appliqué.** « Couche » est abandonné dans le sens calque / base ; les autres sens (couche cryptographique, couche d'un chiffrement, couches successives d'un gnomon…) sont repérés « autre sens » et ne sont pas concernés. Le sens est déduit du contexte de la ligne : « à décider » quand il ne s'en déduit pas.", '',
+         '| Catégorie | Lignes | Dont sens calque | Dont sens base | Autre sens (à ne pas toucher) | À décider |', '|:---|---:|---:|---:|---:|---:|']
+    for c in ('code', 'pages du site', 'notes publiées', 'documents internes'):
+        xs = par[c]
+        L.append(f"| {c} | {len(xs)} | {sum(1 for x in xs if x[3] == 'calque')} | {sum(1 for x in xs if x[3] == 'base')} | {sum(1 for x in xs if x[3] == 'autre sens')} | {sum(1 for x in xs if x[3] == 'à décider')} |")
+    L.append('')
+    for c, regle in (('code', 'Remplacement proposé (renommer l\'identifiant ou le commentaire ; à tester) : '), ('pages du site', 'Remplacement proposé (texte visible, JSON-LD, données de page ; les 10 langues sont à reprendre avec la page française) : '),
+                     ('notes publiées', "AUCUN remplacement proposé : un texte déposé ne se corrige pas sans nouvelle version. À décider."), ('documents internes', "Documents du dépôt non déposés : remplacement proposé à titre indicatif, à décider.")):
+        L += [f'## {c} ({len(par[c])} lignes)', '', regle if c in ('notes publiées',) else regle.rstrip(' :') + '.', '']
+        for _, f, i, s, l, mot in par[c]:
+            prop = ''
+            if mot and c != 'notes publiées':
+                prop = f" → `{remplace(l, mot)[:200]}`"
+            L.append(f"- `{f}:{i}` [{s}] {l.replace('|', chr(92) + '|')}{prop}")
+        L.append('')
+    (RACINE / 'docs/lexique-couche-tri.md').write_text('\n'.join(L), encoding='utf-8')
+    print('docs/lexique-couche-tri.md écrit :', {c: len(par[c]) for c in par})
+
+
 def main():
     a = sys.argv[1:]
+    if '--couche' in a:
+        tri_couche()
+        return
     if '--html' in a:
         ecrire_html()
         return

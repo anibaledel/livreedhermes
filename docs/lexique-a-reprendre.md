@@ -10,7 +10,7 @@ Liste produite par `python3 -I tools/lexique_depuis_depot.py --reprendre`. **Auc
 - `articles/axes-lignes-nodales.html:319` — <p>Une plaque <b>encastrée</b> ne peut pas bouger à ses bords : ils sont des nœuds. Une plaque <b>libre</b> y vibre au maximum : ils sont des ventres. Les deux plaques on
 - `en/articles/axes-are-nodal-lines.html:319` — <p>The system distinguishes each family of axes from its <b>mutant</b>: the same figure shifted by a quarter period, that is, three units out of twelve.</p>
 - `en/articles/axes-are-nodal-lines.html:323` — <p>A <b>clamped</b> plate cannot move at its edges: they are nodes. A <b>free</b> plate vibrates there at its maximum: they are antinodes. The two plates have the same mo
-- `lexique.html:753` — <p class="profile-text lex-note">Décision : mut = décalage d'une demi-période. À reprendre (non modifié) : les occurrences de « quart de période / trois unités sur douze 
+- `lexique.html:771` — <p class="profile-text lex-note">Décision : mut = décalage d'une demi-période. À reprendre (non modifié) : les occurrences de « quart de période / trois unités sur douze 
 
 ## unifié : formulation « centre et quatre coins » (intuition) à ne plus donner comme définition
 
@@ -32,8 +32,8 @@ Liste produite par `python3 -I tools/lexique_depuis_depot.py --reprendre`. **Auc
 - `galerie-patterns-unifies.html:424` — <p>Un seul critère décide : le critère du demi-décalage. Un motif est unifié lorsque son décalage de six cases, horizontalement et verticalement, produit exactement la gr
 - `lexique.html:28` — { "@type": "DefinedTerm", "name": "Pattern unifié", "description": "Carré magique d'ordre 12 dont le motif central et celui des quatre coins, une fois pavé, sont rigoureu
 - `lexique.html:35` — { "@type": "DefinedTerm", "name": "Unified Patterns", "description": "Cellules de tessellation où les coins font écho au centre, afin de générer la fréquence d'un seul mo
-- `lexique.html:457` — <p class="profile-text">En assemblant quatre carrés d'ordre 6 (quatre croix ansées), on obtient un carré d'ordre 12 — la structure sur laquelle reposent la plupart des mo
-- `lexique.html:763` — <p class="profile-text lex-note">Décision : la définition de la note JMA fait foi (translation d'une demi-période = échange des deux images génératrices). Le texte de la 
+- `lexique.html:460` — <p class="profile-text">En assemblant quatre carrés d'ordre 6 (quatre croix ansées), on obtient un carré d'ordre 12 — la structure sur laquelle reposent la plupart des mo
+- `lexique.html:781` — <p class="profile-text lex-note">Décision : la définition de la note JMA fait foi (translation d'une demi-période = échange des deux images génératrices). Le texte de la 
 - `llms-full.txt:158` — Un carré magique d'ordre 12 dont le motif central et celui des quatre coins, une fois pavé, sont identiques à un échange de teinte près. Les 256 motifs qui ont une page n
 - `tools/tous_croisements.py:32` — La jonction des quatre coins reproduit alors le centre, et le pavage
 - `unified-patterns.html:269` — "text": "Les Unified Patterns sont des cellules de tessellation où les coins font écho au centre, afin de générer la fréquence d'un seul motif."
@@ -43,17 +43,18 @@ Liste produite par `python3 -I tools/lexique_depuis_depot.py --reprendre`. **Auc
 
 ## calque : « couche visuelle » et « niveaux ou calques » à reprendre
 
-5 ligne(s) dans 2 fichier(s).
+6 ligne(s) dans 3 fichier(s).
 
+- `data/lexique.json:563` — "description": "Chaque ligne d'un hexagramme (Yin fixe, Yin mutant, Yang fixe, Yang mutant) correspond à un calque — une couche visuelle précise.",
 - `fr/livre/chapitre-7/index.html:325` — <p>Chacune de ces 15 natures engendre des échéquiers d’images à partir d’une image correspondante et de son antipode(image inversant les trois teintes). L’ensemble des im
-- `lexique.html:462` — <p class="profile-text">Chaque ligne d'un hexagramme (Yin fixe, Yin mutant, Yang fixe, Yang mutant) correspond à un <b>calque</b> — une couche visuelle précise. Un <b>tir
-- `lexique.html:734` — <p class="profile-text lex-note">Décision : un calque est l'un des 360 (60 images × 6 niveaux). Formulations à reprendre pour s'y conformer (non modifiées) : lexique.html
-- `lexique.html:740` — <p class="profile-text">« Chaque ligne d'un hexagramme (Yin fixe, Yin mutant, Yang fixe, Yang mutant) correspond à un calque — une couche visuelle précise. »<br><span cla
-- `lexique.html:1347` — "description": "Chaque ligne d'un hexagramme (Yin fixe, Yin mutant, Yang fixe, Yang mutant) correspond à un calque — une couche visuelle précise.",
+- `lexique.html:465` — <p class="profile-text">Chaque ligne d'un hexagramme (Yin fixe, Yin mutant, Yang fixe, Yang mutant) correspond à un <b>calque</b> — une couche visuelle précise. Un <b>tir
+- `lexique.html:752` — <p class="profile-text lex-note">Décision : un calque est l'un des 360 (60 images × 6 niveaux). Formulations à reprendre pour s'y conformer (non modifiées) : lexique.html
+- `lexique.html:758` — <p class="profile-text">« Chaque ligne d'un hexagramme (Yin fixe, Yin mutant, Yang fixe, Yang mutant) correspond à un calque — une couche visuelle précise. »<br><span cla
+- `lexique.html:1382` — "description": "Chaque ligne d'un hexagramme (Yin fixe, Yin mutant, Yang fixe, Yang mutant) correspond à un calque — une couche visuelle précise.",
 
 ## couche : sens « calque / base » à reprendre (hors couche cryptographique, gnomon, etc.)
 
-458 ligne(s) dans 105 fichier(s).
+463 ligne(s) dans 106 fichier(s).
 
 - `360-calques.html:435` — <p data-i18n="juIntro">Un sous-ensemble des 360 calques qui ne produit que des motifs unifiés : 96 plaques, 512 grilles, 256 pavages. Les bases : YANG (X), YANG-MUT (losa
 - `360-calques.html:438` — <li data-i18n="juP2">Lancez la pièce pour le couple : face = YANG et YANG-MUT ; pile = YIN et YIN-MUT. La première couche du couple est la fixe, la seconde la mut.</li>
@@ -202,6 +203,10 @@ Liste produite par `python3 -I tools/lexique_depuis_depot.py --reprendre`. **Auc
 - `data/jeu-unifie-96.json:10709` — "couche": "YIN-MUT",
 - `data/jeu-unifie-96.json:10821` — "couche": "YIN-MUT",
 - `data/jeu-unifie-96.json:10933` — "couche": "YIN-MUT",
+- `data/lexique.json:561` — "@id": "https://anibal-amiot.com/lexique.html#couche-sens-abandonne",
+- `data/lexique.json:562` — "name": "couche (sens abandonné)",
+- `data/lexique.json:563` — "description": "Chaque ligne d'un hexagramme (Yin fixe, Yin mutant, Yang fixe, Yang mutant) correspond à un calque — une couche visuelle précise.",
+- `data/lexique.json:565` — "url": "https://anibal-amiot.com/lexique.html#couche-sens-abandonne",
 - `data/outils-langues.json:271` — "fr": "Traité en 111 pages : méthode constructive originale pour les carrés magiques, de la croix ansée au tissu Jacquard. Carrés solaires, Pectoral, matrice des 360 couc
 - `data/outils-langues.json:351` — "fr": "Traité en 111 pages : méthode constructive originale pour les carrés magiques, de la croix ansée au tissu Jacquard. Carrés solaires, Pectoral, matrice des 360 couc
 - `data/outils-langues.json:441` — "fr": "Traité en 111 pages : méthode constructive originale pour les carrés magiques, de la croix ansée au tissu Jacquard. Carrés solaires, Pectoral, matrice des 360 couc
@@ -307,19 +312,20 @@ Liste produite par `python3 -I tools/lexique_depuis_depot.py --reprendre`. **Auc
 - `ja/works/index.html:1203` — <li><a href="https://github.com/anibaledel/livreedhermes/blob/main/tools/formes_quatre_axes.py">tools/formes_quatre_axes.py</a> — <code>python3 tools/formes_quatre_axes.p
 - `js/xchacha20poly1305.js:6` — * Port JS v3 — Étape 1.5, dernière primitive avant la couche format
 - `lexique.html:138` — "text": "Le système des 360 calques compose un motif par six choix binaires, un par niveau : la structure des 64 hexagrammes. Le site propose un tirage qui rend chaque he
-- `lexique.html:462` — <p class="profile-text">Chaque ligne d'un hexagramme (Yin fixe, Yin mutant, Yang fixe, Yang mutant) correspond à un <b>calque</b> — une couche visuelle précise. Un <b>tir
-- `lexique.html:734` — <p class="profile-text lex-note">Décision : un calque est l'un des 360 (60 images × 6 niveaux). Formulations à reprendre pour s'y conformer (non modifiées) : lexique.html
-- `lexique.html:737` — <section class="profile-section lex-terme" id="couche-sens-abandonne">
-- `lexique.html:738` — <h2>couche (sens abandonné)</h2>
-- `lexique.html:740` — <p class="profile-text">« Chaque ligne d'un hexagramme (Yin fixe, Yin mutant, Yang fixe, Yang mutant) correspond à un calque — une couche visuelle précise. »<br><span cla
-- `lexique.html:741` — <p class="profile-text">« Une famille combine des bases ; chaque couche fournit six niveaux. »<br><span class="lex-source">Source : <a href="https://anibal-amiot.com/360-
-- `lexique.html:742` — <p class="profile-text">« chaque famille porte une couche par base (les « teintes » du référent) »<br><span class="lex-source">Source : <a href="https://anibal-amiot.com/
-- `lexique.html:779` — <p class="profile-text">« Une famille combine des bases ; chaque couche fournit six niveaux. »<br><span class="lex-source">Source : <a href="https://anibal-amiot.com/360-
-- `lexique.html:1345` — "@id": "https://anibal-amiot.com/lexique.html#couche-sens-abandonne",
-- `lexique.html:1346` — "name": "couche (sens abandonné)",
-- `lexique.html:1347` — "description": "Chaque ligne d'un hexagramme (Yin fixe, Yin mutant, Yang fixe, Yang mutant) correspond à un calque — une couche visuelle précise.",
-- `lexique.html:1349` — "url": "https://anibal-amiot.com/lexique.html#couche-sens-abandonne",
-- `lexique.html:1528` — <p>Le système des 360 calques compose un motif par six choix binaires, un par niveau : la structure des 64 hexagrammes. Le site propose un tirage qui rend chaque hexagram
+- `lexique.html:465` — <p class="profile-text">Chaque ligne d'un hexagramme (Yin fixe, Yin mutant, Yang fixe, Yang mutant) correspond à un <b>calque</b> — une couche visuelle précise. Un <b>tir
+- `lexique.html:752` — <p class="profile-text lex-note">Décision : un calque est l'un des 360 (60 images × 6 niveaux). Formulations à reprendre pour s'y conformer (non modifiées) : lexique.html
+- `lexique.html:755` — <section class="profile-section lex-terme" id="couche-sens-abandonne">
+- `lexique.html:756` — <h2>couche (sens abandonné)</h2>
+- `lexique.html:758` — <p class="profile-text">« Chaque ligne d'un hexagramme (Yin fixe, Yin mutant, Yang fixe, Yang mutant) correspond à un calque — une couche visuelle précise. »<br><span cla
+- `lexique.html:759` — <p class="profile-text">« Une famille combine des bases ; chaque couche fournit six niveaux. »<br><span class="lex-source">Source : <a href="https://anibal-amiot.com/360-
+- `lexique.html:760` — <p class="profile-text">« chaque famille porte une couche par base (les « teintes » du référent) »<br><span class="lex-source">Source : <a href="https://anibal-amiot.com/
+- `lexique.html:762` — <p class="profile-text lex-note">Décision : « couche » est abandonné dans ce sens (calque, base). Tri des occurrences en code / pages du site / notes publiées, avec rempl
+- `lexique.html:797` — <p class="profile-text">« Une famille combine des bases ; chaque couche fournit six niveaux. »<br><span class="lex-source">Source : <a href="https://anibal-amiot.com/360-
+- `lexique.html:1380` — "@id": "https://anibal-amiot.com/lexique.html#couche-sens-abandonne",
+- `lexique.html:1381` — "name": "couche (sens abandonné)",
+- `lexique.html:1382` — "description": "Chaque ligne d'un hexagramme (Yin fixe, Yin mutant, Yang fixe, Yang mutant) correspond à un calque — une couche visuelle précise.",
+- `lexique.html:1384` — "url": "https://anibal-amiot.com/lexique.html#couche-sens-abandonne",
+- `lexique.html:1563` — <p>Le système des 360 calques compose un motif par six choix binaires, un par niveau : la structure des 64 hexagrammes. Le site propose un tirage qui rend chaque hexagram
 - `llms-full.txt:18` — - 1770 paires de couches, 113 280 constructions — vérifié (journal déposé) — https://doi.org/10.5281/zenodo.22862110
 - `llms-full.txt:202` — - 1770 paires de couches, 113 280 constructions — verified (deposited log) — https://doi.org/10.5281/zenodo.22862110
 - `pour-les-agents.html:193` — <tr><td>1770 paires de couches, 113 280 constructions</td><td><a href="https://anibal-amiot.com/docs/sources/2026-10-08/half-shift-cube-v3/tools/croisements.py">docs/sour
@@ -487,8 +493,8 @@ Liste produite par `python3 -I tools/lexique_depuis_depot.py --reprendre`. **Auc
 - `tools/registre.json:2304` — "role": "la lecture binaire du corpus (assets/lecture-binaire.js) appliquée aux couples de couches à quatre axes de data/couches-quatre-axes.json (tools/formes_quatre_axe
 - `tools/registre.json:2307` — "data/couches-quatre-axes.json",
 - `tools/registre.json:2340` — "role": "Générateur de data/fonds_ecran_v1.json Lit data/referent_360_v3.json (360 cartes, 15 familles × 4 natures × 6 niveaux — la source complète, celle que la note \"A
-- `tools/registre.json:2936` — "role": "garder le miroir sur d'autres jeux de couches (suite de tools/corpus_miroir.py).",
-- `tools/registre.json:4172` — "data/couches-quatre-axes.json",
+- `tools/registre.json:2940` — "role": "garder le miroir sur d'autres jeux de couches (suite de tools/corpus_miroir.py).",
+- `tools/registre.json:4177` — "data/couches-quatre-axes.json",
 - `tools/spectre_et_cube.py:36` — simplement, toutes paires de couches confondues, y compris inter-familles. Là,
 - `tools/spectre_et_cube.py:159` — # ── Couches et grilles ─────────────────────────────────────────────────
 - `tools/spectre_et_cube.py:181` — raise ValueError("couches incomplètes")
