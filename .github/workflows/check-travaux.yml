@@ -37,6 +37,8 @@ jobs:
       - run: python3 -I tools/test_pages_questions.py
       # les alt des images engendrées : pas plus de 2 identiques par page, aucun terme hors de data/synonymes.json
       - run: python3 -I tools/test_alt_doublons.py
+      # les images de carrés écrites à la main portent « carré magique, stéganographie, cryptologie » dans leur alt
+      - run: python3 -I tools/ajouter_termes_images.py --verifie
       # le registre dit-il ce que Zenodo enregistre ? (instantané data/zenodo/, récupéré hors CI)
       - run: node tools/check_zenodo_registre.mjs
       - run: node tools/check_zenodo_registre.mjs --essai
