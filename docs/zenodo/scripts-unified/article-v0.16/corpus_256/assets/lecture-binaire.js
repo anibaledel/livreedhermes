@@ -1,5 +1,5 @@
 // lecture-binaire.js — La Livrée d'Hermès
-// © Anibal Edelberto Amiot 2026 — AGPL v3 / licence commerciale sur demande : anibaledel@gmail.com
+// © Anibal Edelberto Amiot 2026 — AGPL v3 / licence commerciale sur demande
 //
 // Lecture binaire d'un motif tricolore (règle d'Anibal, 3 octobre 2026) :
 // les cases jaunes deviennent des triangles qui complètent la couleur la
