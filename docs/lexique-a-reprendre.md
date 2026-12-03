@@ -10,7 +10,7 @@ Liste produite par `python3 -I tools/lexique_depuis_depot.py --reprendre`. **Auc
 - `articles/axes-lignes-nodales.html:319` — <p>Une plaque <b>encastrée</b> ne peut pas bouger à ses bords : ils sont des nœuds. Une plaque <b>libre</b> y vibre au maximum : ils sont des ventres. Les deux plaques on
 - `en/articles/axes-are-nodal-lines.html:319` — <p>The system distinguishes each family of axes from its <b>mutant</b>: the same figure shifted by a quarter period, that is, three units out of twelve.</p>
 - `en/articles/axes-are-nodal-lines.html:323` — <p>A <b>clamped</b> plate cannot move at its edges: they are nodes. A <b>free</b> plate vibrates there at its maximum: they are antinodes. The two plates have the same mo
-- `lexique.html:734` — <p class="profile-text lex-note">Décision : mut = décalage d'une demi-période. À reprendre (non modifié) : les occurrences de « quart de période / trois unités sur douze 
+- `lexique.html:736` — <p class="profile-text lex-note">Décision : mut = décalage d'une demi-période. À reprendre (non modifié) : les occurrences de « quart de période / trois unités sur douze 
 
 ## unifié : formulation « centre et quatre coins » (intuition) à ne plus donner comme définition
 
@@ -32,8 +32,8 @@ Liste produite par `python3 -I tools/lexique_depuis_depot.py --reprendre`. **Auc
 - `galerie-patterns-unifies.html:424` — <p>Un seul critère décide : le critère du demi-décalage. Un motif est unifié lorsque son décalage de six cases, horizontalement et verticalement, produit exactement la gr
 - `lexique.html:28` — { "@type": "DefinedTerm", "name": "Pattern unifié", "description": "Carré magique d'ordre 12 dont le motif central et celui des quatre coins, une fois pavé, sont rigoureu
 - `lexique.html:35` — { "@type": "DefinedTerm", "name": "Unified Patterns", "description": "Cellules de tessellation où les coins font écho au centre, afin de générer la fréquence d'un seul mo
-- `lexique.html:465` — <p class="profile-text">En assemblant quatre carrés d'ordre 6 (quatre croix ansées), on obtient un carré d'ordre 12 — la structure sur laquelle reposent la plupart des mo
-- `lexique.html:744` — <p class="profile-text lex-note">Décision : la définition de la note JMA fait foi (translation d'une demi-période = échange des deux images génératrices). Le texte de la 
+- `lexique.html:466` — <p class="profile-text">En assemblant quatre carrés d'ordre 6 (quatre croix ansées), on obtient un carré d'ordre 12 — la structure sur laquelle reposent la plupart des mo
+- `lexique.html:746` — <p class="profile-text lex-note">Décision : la définition de la note JMA fait foi (translation d'une demi-période = échange des deux images génératrices). Le texte de la 
 - `llms-full.txt:158` — Un carré magique d'ordre 12 dont le motif central et celui des quatre coins, une fois pavé, sont identiques à un échange de teinte près. Les 256 motifs qui ont une page n
 - `tools/tous_croisements.py:32` — La jonction des quatre coins reproduit alors le centre, et le pavage
 - `unified-patterns.html:269` — "text": "Les Unified Patterns sont des cellules de tessellation où les coins font écho au centre, afin de générer la fréquence d'un seul motif."
@@ -47,10 +47,10 @@ Liste produite par `python3 -I tools/lexique_depuis_depot.py --reprendre`. **Auc
 
 - `data/lexique.json:495` — "description": "Chaque ligne d'un hexagramme (Yin fixe, Yin mutant, Yang fixe, Yang mutant) correspond à un calque — une couche visuelle précise.",
 - `fr/livre/chapitre-7/index.html:325` — <p>Chacune de ces 15 natures engendre des échéquiers d’images à partir d’une image correspondante et de son antipode(image inversant les trois teintes). L’ensemble des im
-- `lexique.html:470` — <p class="profile-text">Chaque ligne d'un hexagramme (Yin fixe, Yin mutant, Yang fixe, Yang mutant) correspond à un <b>calque</b> — une couche visuelle précise. Un <b>tir
-- `lexique.html:715` — <p class="profile-text lex-note">Décision : un calque est l'un des 360 (60 images × 6 niveaux). Formulations à reprendre pour s'y conformer (non modifiées) : lexique.html
-- `lexique.html:721` — <p class="profile-text">« Chaque ligne d'un hexagramme (Yin fixe, Yin mutant, Yang fixe, Yang mutant) correspond à un calque — une couche visuelle précise. »<br><span cla
-- `lexique.html:1439` — "description": "Chaque ligne d'un hexagramme (Yin fixe, Yin mutant, Yang fixe, Yang mutant) correspond à un calque — une couche visuelle précise.",
+- `lexique.html:471` — <p class="profile-text">Chaque ligne d'un hexagramme (Yin fixe, Yin mutant, Yang fixe, Yang mutant) correspond à un <b>calque</b> — une couche visuelle précise. Un <b>tir
+- `lexique.html:717` — <p class="profile-text lex-note">Décision : un calque est l'un des 360 (60 images × 6 niveaux). Formulations à reprendre pour s'y conformer (non modifiées) : lexique.html
+- `lexique.html:723` — <p class="profile-text">« Chaque ligne d'un hexagramme (Yin fixe, Yin mutant, Yang fixe, Yang mutant) correspond à un calque — une couche visuelle précise. »<br><span cla
+- `lexique.html:1450` — "description": "Chaque ligne d'un hexagramme (Yin fixe, Yin mutant, Yang fixe, Yang mutant) correspond à un calque — une couche visuelle précise.",
 
 ## couche : sens « calque / base » à reprendre (hors couche cryptographique, gnomon, etc.)
 
@@ -98,11 +98,11 @@ Liste produite par `python3 -I tools/lexique_depuis_depot.py --reprendre`. **Auc
 - `assets/pavane-ui.js:166` — const prochaine = couches[1 - couche], actuelle = couches[couche];
 - `assets/pavane-ui.js:169` — prochaine.classList.add('visible'); actuelle.classList.remove('visible'); couche = 1 - couche;
 - `data/codes.json:519` — "role": "Vérification de la Section 7 (« Beyond the corpus: crossing families ») : toutes les paires de couches, pavage simple, orbites de Γ, condition de sommet (Proposi
-- `data/codes.json:2670` — "role": "Garde-fou : data/fonds_ecran_v1.json porte bien les 15 familles × 4 natures (60 couches) et le corpus qui en découle, sur le modèle de tools/check_referent_bande
-- `data/codes.json:4602` — "role": "la lecture binaire du corpus (assets/lecture-binaire.js) appliquée aux couples de couches à quatre axes de data/couches-quatre-axes.json (tools/formes_quatre_axe
-- `data/codes.json:4667` — "role": "Générateur de data/fonds_ecran_v1.json Lit data/referent_360_v3.json (360 cartes, 15 familles × 4 natures × 6 niveaux — la source complète, celle que la note \"A
-- `data/codes.json:4998` — "docs/lexique-couche-tri.md",
-- `data/codes.json:5308` — "role": "garder le miroir sur d'autres jeux de couches (suite de tools/corpus_miroir.py).",
+- `data/codes.json:2685` — "role": "Garde-fou : data/fonds_ecran_v1.json porte bien les 15 familles × 4 natures (60 couches) et le corpus qui en découle, sur le modèle de tools/check_referent_bande
+- `data/codes.json:4617` — "role": "la lecture binaire du corpus (assets/lecture-binaire.js) appliquée aux couples de couches à quatre axes de data/couches-quatre-axes.json (tools/formes_quatre_axe
+- `data/codes.json:4682` — "role": "Générateur de data/fonds_ecran_v1.json Lit data/referent_360_v3.json (360 cartes, 15 familles × 4 natures × 6 niveaux — la source complète, celle que la note \"A
+- `data/codes.json:5013` — "docs/lexique-couche-tri.md",
+- `data/codes.json:5323` — "role": "garder le miroir sur d'autres jeux de couches (suite de tools/corpus_miroir.py).",
 - `data/couches-quatre-axes.json:2` — "_doc": "Les couples de couches {A, B = π∘A} symétriques par les quatre réflexions de la carte des six niveaux, avec A∘σ = π∘A et 48 / 48 / 48 (python3 tools/formes_quatr
 - `data/formes-quatre-axes-288.json:1` — {"_doc":"Les formes à quatre axes de miroir dont le couple de couches a ses 64 grilles parfaites à la lecture binaire (node tools/formes_quatre_axes_lecture.mjs, depuis d
 - `data/jeu-unifie-96.json:293` — "couche": "YANG",
@@ -248,38 +248,38 @@ Liste produite par `python3 -I tools/lexique_depuis_depot.py --reprendre`. **Auc
 - `docs/voir-sa-musique-reactivite-rapport.md:50` — L'objectif du prompt (sous 100 ms) est atteint par le mode image et par la couche continue ; **les modes à attaque restent à environ 104 ms de décision (≈ 121 ms jusqu'au
 - `docs/voir-sa-musique-reactivite-rapport.md:77` — - **Couche continue** : à chaque image, échelle (1 à 1,06), rotation (±0,06 rad), teinte et luminosité qui suivent les graves et les aigus ; l'image est agrandie de 8 % p
 - `docs/voir-sa-musique-reactivite-rapport.md:84` — 3. **Mesure photosensible du mode VJ** : `tools/check_pavane_photosensible.mjs` est celui du site pour les trois modes ; le mode VJ et sa couche continue n'y sont pas, je
-- `en/360-layers/index.html:702` — juIntro:"Un sous-ensemble des 360 calques qui ne produit que des motifs unifiés : 96 plaques, 512 grilles, 256 pavages. Les bases : YANG (X), YANG-MUT (losange), YIN (gri
-- `en/360-layers/index.html:717` — juStNiveau:"Niveau {i} : {p} → plaque {couche} ({bit}).",
-- `en/360-layers/index.html:732` — juPlaque:"{f} · {couche} · niveau {i}",
-- `en/360-layers/index.html:778` — juStNiveau:"Level {i}: {p} → {couche} plate ({bit}).",
-- `en/360-layers/index.html:793` — juPlaque:"{f} · {couche} · level {i}",
-- `en/360-layers/index.html:840` — juStNiveau:"Nivel {i}: {p} → placa {couche} ({bit}).",
-- `en/360-layers/index.html:855` — juPlaque:"{f} · {couche} · nivel {i}",
-- `en/360-layers/index.html:900` — juStNiveau:"ระดับ {i}: {p} → แผ่น {couche} ({bit})",
-- `en/360-layers/index.html:915` — juPlaque:"{f} · {couche} · ระดับ {i}",
-- `en/360-layers/index.html:1268` — 46:"Au sein de la Terre croît le bois : l'image de la poussée vers le haut. La graine, invisible sous la surface, pousse patiemment vers la lumière sans jamais brûler les
-- `en/360-layers/index.html:2091` — for(const p of donnees.plaques){ const li = document.createElement('li'); li.textContent = remplir(t('juPlaque'), { f: FAMILLES_AFFICHEES[p.famille], couche: p.couche, i:
-- `en/360-layers/index.html:2102` — lancers.forEach((b, i) => statut.push(remplir(t('juStNiveau'), { i: i + 1, p: t(b ? 'juFace' : 'juPile'), couche: couples[couple][b ? 0 : 1], bit: b })));
+- `en/360-layers/index.html:643` — juIntro:"Un sous-ensemble des 360 calques qui ne produit que des motifs unifiés : 96 plaques, 512 grilles, 256 pavages. Les bases : YANG (X), YANG-MUT (losange), YIN (gri
+- `en/360-layers/index.html:658` — juStNiveau:"Niveau {i} : {p} → plaque {couche} ({bit}).",
+- `en/360-layers/index.html:673` — juPlaque:"{f} · {couche} · niveau {i}",
+- `en/360-layers/index.html:719` — juStNiveau:"Level {i}: {p} → {couche} plate ({bit}).",
+- `en/360-layers/index.html:734` — juPlaque:"{f} · {couche} · level {i}",
+- `en/360-layers/index.html:781` — juStNiveau:"Nivel {i}: {p} → placa {couche} ({bit}).",
+- `en/360-layers/index.html:796` — juPlaque:"{f} · {couche} · nivel {i}",
+- `en/360-layers/index.html:841` — juStNiveau:"ระดับ {i}: {p} → แผ่น {couche} ({bit})",
+- `en/360-layers/index.html:856` — juPlaque:"{f} · {couche} · ระดับ {i}",
+- `en/360-layers/index.html:1209` — 46:"Au sein de la Terre croît le bois : l'image de la poussée vers le haut. La graine, invisible sous la surface, pousse patiemment vers la lumière sans jamais brûler les
+- `en/360-layers/index.html:2032` — for(const p of donnees.plaques){ const li = document.createElement('li'); li.textContent = remplir(t('juPlaque'), { f: FAMILLES_AFFICHEES[p.famille], couche: p.couche, i:
+- `en/360-layers/index.html:2043` — lancers.forEach((b, i) => statut.push(remplir(t('juStNiveau'), { i: i + 1, p: t(b ? 'juFace' : 'juPile'), couche: couples[couple][b ? 0 : 1], bit: b })));
 - `en/encoder/index.html:1147` — // Couche de confort passphrase → clé maître (PBKDF2-SHA256, 300 000
 - `en/encoder/index.html:1836` — // Python (seule la couche AEAD qui suit diverge, voir plus haut).
-- `en/three-colour-gallery/index.html:576` — // famille, donc le type se lit une fois, pas par couche).
+- `en/three-colour-gallery/index.html:573` — // famille, donc le type se lit une fois, pas par couche).
 - `en/works/index.html:1216` — <li><a href="https://github.com/anibaledel/livreedhermes/blob/main/tools/formes_quatre_axes.py">tools/formes_quatre_axes.py</a> — <code>python3 tools/formes_quatre_axes.p
 - `en/yi-king-draw/index.html:980` — 46:"Au sein de la Terre croît le bois : l'image de la poussée vers le haut. La graine, invisible sous la surface, pousse patiemment vers la lumière sans jamais brûler les
-- `es/360-capas/index.html:702` — juIntro:"Un sous-ensemble des 360 calques qui ne produit que des motifs unifiés : 96 plaques, 512 grilles, 256 pavages. Les bases : YANG (X), YANG-MUT (losange), YIN (gri
-- `es/360-capas/index.html:717` — juStNiveau:"Niveau {i} : {p} → plaque {couche} ({bit}).",
-- `es/360-capas/index.html:732` — juPlaque:"{f} · {couche} · niveau {i}",
-- `es/360-capas/index.html:778` — juStNiveau:"Level {i}: {p} → {couche} plate ({bit}).",
-- `es/360-capas/index.html:793` — juPlaque:"{f} · {couche} · level {i}",
-- `es/360-capas/index.html:840` — juStNiveau:"Nivel {i}: {p} → placa {couche} ({bit}).",
-- `es/360-capas/index.html:855` — juPlaque:"{f} · {couche} · nivel {i}",
-- `es/360-capas/index.html:900` — juStNiveau:"ระดับ {i}: {p} → แผ่น {couche} ({bit})",
-- `es/360-capas/index.html:915` — juPlaque:"{f} · {couche} · ระดับ {i}",
-- `es/360-capas/index.html:1268` — 46:"Au sein de la Terre croît le bois : l'image de la poussée vers le haut. La graine, invisible sous la surface, pousse patiemment vers la lumière sans jamais brûler les
-- `es/360-capas/index.html:2091` — for(const p of donnees.plaques){ const li = document.createElement('li'); li.textContent = remplir(t('juPlaque'), { f: FAMILLES_AFFICHEES[p.famille], couche: p.couche, i:
-- `es/360-capas/index.html:2102` — lancers.forEach((b, i) => statut.push(remplir(t('juStNiveau'), { i: i + 1, p: t(b ? 'juFace' : 'juPile'), couche: couples[couple][b ? 0 : 1], bit: b })));
+- `es/360-capas/index.html:643` — juIntro:"Un sous-ensemble des 360 calques qui ne produit que des motifs unifiés : 96 plaques, 512 grilles, 256 pavages. Les bases : YANG (X), YANG-MUT (losange), YIN (gri
+- `es/360-capas/index.html:658` — juStNiveau:"Niveau {i} : {p} → plaque {couche} ({bit}).",
+- `es/360-capas/index.html:673` — juPlaque:"{f} · {couche} · niveau {i}",
+- `es/360-capas/index.html:719` — juStNiveau:"Level {i}: {p} → {couche} plate ({bit}).",
+- `es/360-capas/index.html:734` — juPlaque:"{f} · {couche} · level {i}",
+- `es/360-capas/index.html:781` — juStNiveau:"Nivel {i}: {p} → placa {couche} ({bit}).",
+- `es/360-capas/index.html:796` — juPlaque:"{f} · {couche} · nivel {i}",
+- `es/360-capas/index.html:841` — juStNiveau:"ระดับ {i}: {p} → แผ่น {couche} ({bit})",
+- `es/360-capas/index.html:856` — juPlaque:"{f} · {couche} · ระดับ {i}",
+- `es/360-capas/index.html:1209` — 46:"Au sein de la Terre croît le bois : l'image de la poussée vers le haut. La graine, invisible sous la surface, pousse patiemment vers la lumière sans jamais brûler les
+- `es/360-capas/index.html:2032` — for(const p of donnees.plaques){ const li = document.createElement('li'); li.textContent = remplir(t('juPlaque'), { f: FAMILLES_AFFICHEES[p.famille], couche: p.couche, i:
+- `es/360-capas/index.html:2043` — lancers.forEach((b, i) => statut.push(remplir(t('juStNiveau'), { i: i + 1, p: t(b ? 'juFace' : 'juPile'), couche: couples[couple][b ? 0 : 1], bit: b })));
 - `es/codificador/index.html:1147` — // Couche de confort passphrase → clé maître (PBKDF2-SHA256, 300 000
 - `es/codificador/index.html:1836` — // Python (seule la couche AEAD qui suit diverge, voir plus haut).
-- `es/galeria-tricolor/index.html:576` — // famille, donc le type se lit une fois, pas par couche).
+- `es/galeria-tricolor/index.html:573` — // famille, donc le type se lit une fois, pas par couche).
 - `fr/formes/forme-007.html:199` — <p><strong>Image.</strong> Au sein de la Terre croît le bois : l'image de la poussée vers le haut. La graine, invisible sous la surface, pousse patiemment vers la lumière
 - `fr/formes/forme-039.html:200` — <p><strong>Image.</strong> Au sein de la Terre croît le bois : l'image de la poussée vers le haut. La graine, invisible sous la surface, pousse patiemment vers la lumière
 - `fr/formes/forme-071.html:199` — <p><strong>Image.</strong> Au sein de la Terre croît le bois : l'image de la poussée vers le haut. La graine, invisible sous la surface, pousse patiemment vers la lumière
@@ -299,41 +299,41 @@ Liste produite par `python3 -I tools/lexique_depuis_depot.py --reprendre`. **Auc
 - `ja/works/index.html:1203` — <li><a href="https://github.com/anibaledel/livreedhermes/blob/main/tools/formes_quatre_axes.py">tools/formes_quatre_axes.py</a> — <code>python3 tools/formes_quatre_axes.p
 - `js/xchacha20poly1305.js:6` — * Port JS v3 — Étape 1.5, dernière primitive avant la couche format
 - `lexique.html:138` — "text": "Le système des 360 calques compose un motif par six choix binaires, un par niveau : la structure des 64 hexagrammes. Le site propose un tirage qui rend chaque he
-- `lexique.html:470` — <p class="profile-text">Chaque ligne d'un hexagramme (Yin fixe, Yin mutant, Yang fixe, Yang mutant) correspond à un <b>calque</b> — une couche visuelle précise. Un <b>tir
-- `lexique.html:715` — <p class="profile-text lex-note">Décision : un calque est l'un des 360 (60 images × 6 niveaux). Formulations à reprendre pour s'y conformer (non modifiées) : lexique.html
-- `lexique.html:718` — <section class="profile-section lex-terme" id="couche-sens-abandonne">
-- `lexique.html:719` — <h2>couche (sens abandonné)</h2>
-- `lexique.html:721` — <p class="profile-text">« Chaque ligne d'un hexagramme (Yin fixe, Yin mutant, Yang fixe, Yang mutant) correspond à un calque — une couche visuelle précise. »<br><span cla
-- `lexique.html:722` — <p class="profile-text">« Une famille combine des bases ; chaque couche fournit six niveaux. »<br><span class="lex-source">Source : <a href="https://anibal-amiot.com/360-
-- `lexique.html:723` — <p class="profile-text">« chaque famille porte une couche par base (les « teintes » du référent) »<br><span class="lex-source">Source : <a href="https://anibal-amiot.com/
-- `lexique.html:725` — <p class="profile-text lex-note">Décision : « couche » est abandonné dans ce sens (calque, base). Tri des occurrences en code / pages du site / notes publiées, avec rempl
-- `lexique.html:751` — <p class="profile-text">« Une famille combine des bases ; chaque couche fournit six niveaux. »<br><span class="lex-source">Source : <a href="https://anibal-amiot.com/360-
-- `lexique.html:1437` — "@id": "https://anibal-amiot.com/lexique.html#couche-sens-abandonne",
-- `lexique.html:1438` — "name": "couche (sens abandonné)",
-- `lexique.html:1439` — "description": "Chaque ligne d'un hexagramme (Yin fixe, Yin mutant, Yang fixe, Yang mutant) correspond à un calque — une couche visuelle précise.",
-- `lexique.html:1441` — "url": "https://anibal-amiot.com/lexique.html#couche-sens-abandonne",
-- `lexique.html:1892` — <p>Le système des 360 calques compose un motif par six choix binaires, un par niveau : la structure des 64 hexagrammes. Le site propose un tirage qui rend chaque hexagram
+- `lexique.html:471` — <p class="profile-text">Chaque ligne d'un hexagramme (Yin fixe, Yin mutant, Yang fixe, Yang mutant) correspond à un <b>calque</b> — une couche visuelle précise. Un <b>tir
+- `lexique.html:717` — <p class="profile-text lex-note">Décision : un calque est l'un des 360 (60 images × 6 niveaux). Formulations à reprendre pour s'y conformer (non modifiées) : lexique.html
+- `lexique.html:720` — <section class="profile-section lex-terme" id="couche-sens-abandonne">
+- `lexique.html:721` — <h2>couche (sens abandonné)</h2>
+- `lexique.html:723` — <p class="profile-text">« Chaque ligne d'un hexagramme (Yin fixe, Yin mutant, Yang fixe, Yang mutant) correspond à un calque — une couche visuelle précise. »<br><span cla
+- `lexique.html:724` — <p class="profile-text">« Une famille combine des bases ; chaque couche fournit six niveaux. »<br><span class="lex-source">Source : <a href="https://anibal-amiot.com/360-
+- `lexique.html:725` — <p class="profile-text">« chaque famille porte une couche par base (les « teintes » du référent) »<br><span class="lex-source">Source : <a href="https://anibal-amiot.com/
+- `lexique.html:727` — <p class="profile-text lex-note">Décision : « couche » est abandonné dans ce sens (calque, base). Tri des occurrences en code / pages du site / notes publiées, avec rempl
+- `lexique.html:753` — <p class="profile-text">« Une famille combine des bases ; chaque couche fournit six niveaux. »<br><span class="lex-source">Source : <a href="https://anibal-amiot.com/360-
+- `lexique.html:1448` — "@id": "https://anibal-amiot.com/lexique.html#couche-sens-abandonne",
+- `lexique.html:1449` — "name": "couche (sens abandonné)",
+- `lexique.html:1450` — "description": "Chaque ligne d'un hexagramme (Yin fixe, Yin mutant, Yang fixe, Yang mutant) correspond à un calque — une couche visuelle précise.",
+- `lexique.html:1452` — "url": "https://anibal-amiot.com/lexique.html#couche-sens-abandonne",
+- `lexique.html:1920` — <p>Le système des 360 calques compose un motif par six choix binaires, un par niveau : la structure des 64 hexagrammes. Le site propose un tirage qui rend chaque hexagram
 - `llms-full.txt:18` — - 1770 paires de couches, 113 280 constructions — vérifié (journal déposé) — https://doi.org/10.5281/zenodo.22862110
 - `llms-full.txt:202` — - 1770 paires de couches, 113 280 constructions — verified (deposited log) — https://doi.org/10.5281/zenodo.22862110
 - `pour-les-agents.html:193` — <tr><td>1770 paires de couches, 113 280 constructions</td><td><a href="https://anibal-amiot.com/docs/sources/2026-10-08/half-shift-cube-v3/tools/croisements.py">docs/sour
 - `pour-les-agents.html:273` — <tr><td>Les formes à quatre axes de miroir : 7 104 couches centrées sur la carte, 3 552 formes, dont les 32 du corpus</td><td><a href="https://anibal-amiot.com/tools/form
 - `pt/works/index.html:1212` — <li><a href="https://github.com/anibaledel/livreedhermes/blob/main/tools/formes_quatre_axes.py">tools/formes_quatre_axes.py</a> — <code>python3 tools/formes_quatre_axes.p
 - `ru/works/index.html:1212` — <li><a href="https://github.com/anibaledel/livreedhermes/blob/main/tools/formes_quatre_axes.py">tools/formes_quatre_axes.py</a> — <code>python3 tools/formes_quatre_axes.p
-- `th/360-layers/index.html:702` — juIntro:"Un sous-ensemble des 360 calques qui ne produit que des motifs unifiés : 96 plaques, 512 grilles, 256 pavages. Les bases : YANG (X), YANG-MUT (losange), YIN (gri
-- `th/360-layers/index.html:717` — juStNiveau:"Niveau {i} : {p} → plaque {couche} ({bit}).",
-- `th/360-layers/index.html:732` — juPlaque:"{f} · {couche} · niveau {i}",
-- `th/360-layers/index.html:778` — juStNiveau:"Level {i}: {p} → {couche} plate ({bit}).",
-- `th/360-layers/index.html:793` — juPlaque:"{f} · {couche} · level {i}",
-- `th/360-layers/index.html:840` — juStNiveau:"Nivel {i}: {p} → placa {couche} ({bit}).",
-- `th/360-layers/index.html:855` — juPlaque:"{f} · {couche} · nivel {i}",
-- `th/360-layers/index.html:900` — juStNiveau:"ระดับ {i}: {p} → แผ่น {couche} ({bit})",
-- `th/360-layers/index.html:915` — juPlaque:"{f} · {couche} · ระดับ {i}",
-- `th/360-layers/index.html:1268` — 46:"Au sein de la Terre croît le bois : l'image de la poussée vers le haut. La graine, invisible sous la surface, pousse patiemment vers la lumière sans jamais brûler les
-- `th/360-layers/index.html:2091` — for(const p of donnees.plaques){ const li = document.createElement('li'); li.textContent = remplir(t('juPlaque'), { f: FAMILLES_AFFICHEES[p.famille], couche: p.couche, i:
-- `th/360-layers/index.html:2102` — lancers.forEach((b, i) => statut.push(remplir(t('juStNiveau'), { i: i + 1, p: t(b ? 'juFace' : 'juPile'), couche: couples[couple][b ? 0 : 1], bit: b })));
+- `th/360-layers/index.html:643` — juIntro:"Un sous-ensemble des 360 calques qui ne produit que des motifs unifiés : 96 plaques, 512 grilles, 256 pavages. Les bases : YANG (X), YANG-MUT (losange), YIN (gri
+- `th/360-layers/index.html:658` — juStNiveau:"Niveau {i} : {p} → plaque {couche} ({bit}).",
+- `th/360-layers/index.html:673` — juPlaque:"{f} · {couche} · niveau {i}",
+- `th/360-layers/index.html:719` — juStNiveau:"Level {i}: {p} → {couche} plate ({bit}).",
+- `th/360-layers/index.html:734` — juPlaque:"{f} · {couche} · level {i}",
+- `th/360-layers/index.html:781` — juStNiveau:"Nivel {i}: {p} → placa {couche} ({bit}).",
+- `th/360-layers/index.html:796` — juPlaque:"{f} · {couche} · nivel {i}",
+- `th/360-layers/index.html:841` — juStNiveau:"ระดับ {i}: {p} → แผ่น {couche} ({bit})",
+- `th/360-layers/index.html:856` — juPlaque:"{f} · {couche} · ระดับ {i}",
+- `th/360-layers/index.html:1209` — 46:"Au sein de la Terre croît le bois : l'image de la poussée vers le haut. La graine, invisible sous la surface, pousse patiemment vers la lumière sans jamais brûler les
+- `th/360-layers/index.html:2032` — for(const p of donnees.plaques){ const li = document.createElement('li'); li.textContent = remplir(t('juPlaque'), { f: FAMILLES_AFFICHEES[p.famille], couche: p.couche, i:
+- `th/360-layers/index.html:2043` — lancers.forEach((b, i) => statut.push(remplir(t('juStNiveau'), { i: i + 1, p: t(b ? 'juFace' : 'juPile'), couche: couples[couple][b ? 0 : 1], bit: b })));
 - `th/encoder/index.html:1147` — // Couche de confort passphrase → clé maître (PBKDF2-SHA256, 300 000
 - `th/encoder/index.html:1836` — // Python (seule la couche AEAD qui suit diverge, voir plus haut).
-- `th/three-colour-gallery/index.html:576` — // famille, donc le type se lit une fois, pas par couche).
+- `th/three-colour-gallery/index.html:573` — // famille, donc le type se lit une fois, pas par couche).
 - `tirage-livree-hermes.html:985` — 46:"Au sein de la Terre croît le bois : l'image de la poussée vers le haut. La graine, invisible sous la surface, pousse patiemment vers la lumière sans jamais brûler les
 - `tools/check_fiches_unifies.py:10` — magenta = YIN) ; pour chaque niveau, les 16 cases mobiles valent la couche A (bit 1) ou B (bit 0) de la famille ; la famille représentante est celle SANS YIN-MUT ; les fa
 - `tools/check_fonds_ecran_completude.py:6` — porte bien les 15 familles × 4 natures (60 couches) et le corpus qui en

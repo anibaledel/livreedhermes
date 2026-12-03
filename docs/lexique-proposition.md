@@ -5,8 +5,8 @@ Produit par `tools/lexique_depuis_depot.py --ecrire` ; chaque citation est retro
 ## Rapport
 
 - Termes inventoriés (data/lexique-termes.json) : **61**.
-- Termes avec une entrée sourcée ci-dessous : **51** — 42 définis par l'auteur (dont les décisions du 3 déc. 2026), 4 définis dans le code ou les données, 5 sans définition formelle, 0 avec plusieurs définitions non tranchées.
-- Termes inventoriés sans entrée (à définir avec l'auteur) : **2**.
+- Termes avec une entrée sourcée ci-dessous : **52** — 43 définis par l'auteur (dont les décisions du 3 déc. 2026), 4 définis dans le code ou les données, 5 sans définition formelle, 0 avec plusieurs définitions non tranchées.
+- Termes inventoriés sans entrée (à définir avec l'auteur) : **1**.
 
 ## Tableau
 
@@ -116,6 +116,8 @@ Produit par `tools/lexique_depuis_depot.py --ecrire` ; chaque citation est retro
 |  |  | « Source indiquée par l'auteur : dépôt Zenodo « Chapitre VIII — Le Jeu », DOI 10.5281/zenodo.23189276. » | `https://doi.org/10.5281/zenodo.23189276` | non commité | Anibal Amiot |
 | figures de Chladni | défini par l'auteur, Anibal Amiot, 3 déc. 2026 | « Dessins que forme du sable sur une plaque vibrante, rassemblé le long des lignes nodales (E. Chladni, 1787) ; dans mes notes, les axes du système sont les lignes nodales de modes d'une plaque carrée. » | `message de l'auteur (prompt 337, 3 décembre 2026)` | non commité | Anibal Amiot |
 |  |  | « Source indiquée par l'auteur : note Chladni v2.16, notes sur les axes du 25 septembre 2026. Règle du 1er octobre 2026 : « figures de Chladni » et « lignes de niveau » dans les articles. » | `message de l'auteur (prompt 337, 3 décembre 2026)` | non commité | Anibal Amiot |
+| cymatique | défini par l'auteur, Anibal Amiot, 3 déc. 2026 | « Étude des figures produites par les vibrations sonores ; mot réservé au site (pages de visualisation du son) ; les articles disent « figures de Chladni » et « lignes de niveau ». » | `message de l'auteur (prompt 337, 3 décembre 2026)` | non commité | Anibal Amiot |
+|  |  | « Source indiquée par l'auteur : règle de l'auteur du 1er octobre 2026 (cymatique.html est une redirection). » | `message de l'auteur (prompt 337, 3 décembre 2026)` | non commité | Anibal Amiot |
 
 ## Contradictions et définitions multiples (je ne tranche pas)
 
@@ -146,6 +148,7 @@ Produit par `tools/lexique_depuis_depot.py --ecrire` ; chaque citation est retro
 - **teinte** : Définition de l'auteur, 3 décembre 2026, reprise telle quelle.
 - **plaque** : Définition de l'auteur, 3 décembre 2026, reprise telle quelle.
 - **figures de Chladni** : Définition de l'auteur, 3 décembre 2026, reprise telle quelle. Le terme « cymatique » reste à définir : la liste du prompt 337 en annonce huit et n'en donne que sept.
+- **cymatique** : Définition de l'auteur, 3 décembre 2026 (prompt 337, §3), reprise telle quelle. Dernier des huit termes de la liste du prompt 337.
 
 ## Notes sur les autres termes
 
@@ -185,11 +188,11 @@ Produit par `tools/lexique_depuis_depot.py --ecrire` ; chaque citation est retro
 - **teinte** (défini par l'auteur, Anibal Amiot, 3 déc. 2026) : Définition de l'auteur, 3 décembre 2026, reprise telle quelle.
 - **plaque** (défini par l'auteur, Anibal Amiot, 3 déc. 2026) : Définition de l'auteur, 3 décembre 2026, reprise telle quelle.
 - **figures de Chladni** (défini par l'auteur, Anibal Amiot, 3 déc. 2026) : Définition de l'auteur, 3 décembre 2026, reprise telle quelle. Le terme « cymatique » reste à définir : la liste du prompt 337 en annonce huit et n'en donne que sept.
+- **cymatique** (défini par l'auteur, Anibal Amiot, 3 déc. 2026) : Définition de l'auteur, 3 décembre 2026 (prompt 337, §3), reprise telle quelle. Dernier des huit termes de la liste du prompt 337.
 
 ## À définir avec l'auteur (inventoriés, sans entrée sourcée)
 
 - lecture binaire — 104 occurrence(s), 44 page(s)
-- cymatique — 102 occurrence(s), 38 page(s)
 
 ## Limites
 
