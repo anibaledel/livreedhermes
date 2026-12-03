@@ -1,0 +1,189 @@
+{
+  "audit297": {
+    "between_cells": {
+      "cubes": 5,
+      "distinct_readings": 516,
+      "forms": 288,
+      "perfect_grids": 576
+    },
+    "cell_centres": {
+      "cubes": 15,
+      "distinct_readings": 5702,
+      "forms": 3200,
+      "perfect_grids": 6400
+    },
+    "common_readings": 0,
+    "pairs_with_repetition": {
+      "between_cells": 133386,
+      "cell_centres": 16259253
+    }
+  },
+  "geo_pad_protocol": {
+    "modes": [
+      "random",
+      "row",
+      "block"
+    ],
+    "pool_size": 96,
+    "tests_passed": [
+      "key material",
+      "accepts seven-cell corruption: random, row, block",
+      "rejects replay, index reuse, wrong key id, cube, forged tag",
+      "restart: sender never reuses an index; receiver keeps rejecting replays",
+      "exhaustion raises; rotation rejects old-key tags; retired material erased"
+    ]
+  },
+  "verify_families_triangles": {
+    "families": {
+      "by_placement": {
+        "0": 100,
+        "11": 9
+      },
+      "families": 109,
+      "forms": 3488
+    },
+    "triangles": {
+      "B": {
+        "pair": [
+          "B1",
+          "B5"
+        ],
+        "spanning_tree": true,
+        "triangles": 13,
+        "units": {
+          "B1": 7,
+          "B5": 7
+        }
+      },
+      "C": {
+        "pair": [
+          "C1",
+          "C6"
+        ],
+        "spanning_tree": true,
+        "triangles": 15,
+        "units": {
+          "C1": 8,
+          "C6": 8
+        }
+      }
+    }
+  },
+  "verify_geometric_grids": {
+    "authentication_demo": "accepted correction; rejected substitution, order, key id, cube, tag, truncation",
+    "codewords": 1760,
+    "demo_key": "public test value, not for production",
+    "min_distance": 16,
+    "perfect_grids": 6976,
+    "seven_cell_trials": {
+      "block": 1760,
+      "random": 1760,
+      "row": 1760
+    },
+    "within_cube_pairs": 93840
+  },
+  "verify_geometric_pad": {
+    "full_code": {
+      "profiles": {
+        "0x8+6x16": {
+          "min_distance": 16,
+          "pairs": 4096,
+          "words": 64
+        },
+        "2x8+5x16": {
+          "min_distance": 16,
+          "pairs": 4096,
+          "words": 64
+        },
+        "4x8+4x16": {
+          "min_distance": 16,
+          "pairs": 16384,
+          "words": 128
+        },
+        "6x8+3x16": {
+          "min_distance": 16,
+          "pairs": 65536,
+          "words": 256
+        }
+      },
+      "total_pairs": 90112
+    },
+    "representative_code": {
+      "profiles": {
+        "0x8+6x16": {
+          "min_distance": 16,
+          "pairs": 1024,
+          "words": 32
+        },
+        "2x8+5x16": {
+          "min_distance": 16,
+          "pairs": 1024,
+          "words": 32
+        },
+        "4x8+4x16": {
+          "min_distance": 16,
+          "pairs": 4096,
+          "words": 64
+        },
+        "6x8+3x16": {
+          "min_distance": 16,
+          "pairs": 16384,
+          "words": 128
+        }
+      },
+      "total_pairs": 22528
+    }
+  },
+  "verify_large": {
+    "18": {
+      "copies": 32,
+      "distance": 32,
+      "grids": 7,
+      "local_bits": 27,
+      "mask_bits": 140,
+      "side": 36,
+      "tested_errors": [
+        7,
+        15
+      ],
+      "width": 20
+    },
+    "30": {
+      "copies": 32,
+      "distance": 32,
+      "grids": 3,
+      "local_bits": 75,
+      "mask_bits": 162,
+      "side": 60,
+      "tested_errors": [
+        7,
+        15
+      ],
+      "width": 54
+    }
+  },
+  "verify_multicube_frame": {
+    "alphabet_identifier": "multi-cube-10-v1-75e636fb98af4b11490f39d1d3b016f99fb80c471669dc56ccae79880da11ff9",
+    "alphabet_size": 1024,
+    "compared_pairs": 523776,
+    "grids_per_frame": 13,
+    "hmac_tag_bytes": 32,
+    "mask_bits_per_frame": 130,
+    "minimum_distance": 16,
+    "payload_bits": 128
+  },
+  "verify_phase_and_restart": {
+    "form_pairs": 93840,
+    "minimum_distance": 16,
+    "receiver_interruption": true,
+    "sender_interruption": true,
+    "shifted_trials": 1760
+  },
+  "verify_reference_and_concurrency": {
+    "concurrent_receivers": 2,
+    "concurrent_senders": 2,
+    "distinct_reserved_indices": 4,
+    "plaintext_deliveries": 1,
+    "reference_matches": true
+  }
+}
