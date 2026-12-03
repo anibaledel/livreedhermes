@@ -37,6 +37,7 @@ const { pathToFileURL } = require('url');
 const ROOT = path.resolve(__dirname, '..');
 const SITE = 'https://anibal-amiot.com';
 const { LANGUES, annoncerLiens, adresseDans } = require('./langues.js');
+const { lienDefinitions } = require('./synonymes.js');
 const G = JSON.parse(fs.readFileSync(path.join(ROOT, 'data/galerie-animations.json'), 'utf8'));
 const REGISTRE_COMPLET = JSON.parse(fs.readFileSync(path.join(ROOT, 'data/fonds/collections-pinterest.json'), 'utf8'));
 const REGISTRE = REGISTRE_COMPLET.collections;
@@ -183,6 +184,7 @@ async function main() {
   </nav>
   <h1>${esc(h1)}</h1>
   <p>${esc(sousTitre)}</p>
+  ${lienDefinitions(l)}
 </header>
 </div>`;
   const synonymes = (T, codes) => Object.entries(G.synonymes).filter(([, c]) => !codes || codes.includes(c))

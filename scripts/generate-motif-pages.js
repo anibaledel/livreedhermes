@@ -484,7 +484,7 @@ ${ICONES[lang]}
   .article-sub{ max-width:64ch; margin:12px auto 26px; color:var(--dim); font-size:calc(13px + var(--fs-bump)); text-align:center; line-height:1.7; }
   .article-sub a{ color:var(--gold); text-decoration:underline; text-decoration-color:rgba(201,161,90,.45); text-underline-offset:3px; }
   .article-sub a:hover{ text-decoration-color:currentColor; }
-  .article-terms, .render-keys{ max-width:64ch; margin:0 auto 18px; color:var(--dim); font-size:calc(12px + var(--fs-bump)); line-height:1.7; text-align:center; }
+  .article-terms, .render-keys, .lex-defs{ max-width:64ch; margin:0 auto 18px; color:var(--dim); font-size:calc(12px + var(--fs-bump)); line-height:1.7; text-align:center; }
 
   .views-block{ margin:0 0 32px; }
   .color-tool{ text-align:center; margin:0 0 16px; }
@@ -632,6 +632,7 @@ ${EN_TETE[lang]}
 </div>
 
 <p class="render-keys"><strong>${s.keysLabel} :</strong> ${keyTerms.join(', ')}.</p>
+${SYN.lienDefinitions(lang)}
 
 <section class="views-block vue-fond" id="vueFond"></section>
 
