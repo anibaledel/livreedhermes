@@ -205,6 +205,14 @@ STYLE = '''<style>
 </style>'''
 
 
+# prompt 332 : les planches du livre sont des carrés magiques (décision de l'auteur, 2026-12-01) ; la queue de l'alt les dit, dans la langue de l'édition
+QUEUE_ALT = {'fr': 'carré magique, stéganographie, cryptologie', 'en': 'magic square, steganography, cryptology'}
+
+
+def alt_image(langue, leg):
+    return f"{leg} — {QUEUE_ALT[langue]}" if leg and langue in QUEUE_ALT else leg
+
+
 def page(langue, ch, chapitres, codes, legendes, textes, n_pdf):
     t = T[langue]
     m = ch[langue]
@@ -267,7 +275,7 @@ def page(langue, ch, chapitres, codes, legendes, textes, n_pdf):
         sections.append(
             f'<section class="page-livre" id="p{code}" data-code="{code}" aria-label="{esc(t["texte"].format(code=code))}">\n'
             f'<figure>\n'
-            f'<img src="{pre}book-viewer/pages/{langue}/{code}.webp" width="1920" height="1080" alt="{esc(leg)}" loading="{charge}" decoding="async">\n'
+            f'<img src="{pre}book-viewer/pages/{langue}/{code}.webp" width="1920" height="1080" alt="{esc(alt_image(langue, leg))}" loading="{charge}" decoding="async">\n'
             f'<figcaption><span class="legende">{esc(leg)}</span><a href="{lien}">{esc(t["ouvrir"].format(code=code_servi(code, langue)))}</a></figcaption>\n'
             f'</figure>\n'
             f'<div class="texte-page" lang="{langue}">\n{rendre_texte(textes[code], langue)}\n</div>\n'

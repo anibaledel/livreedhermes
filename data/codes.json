@@ -1,6 +1,6 @@
 {
  "format_version": "1.0",
- "generated_at_utc": "2026-12-01T16:18:46Z",
+ "generated_at_utc": "2026-12-03T07:09:52Z",
  "generator_tool": "tools/index_codes.mjs",
  "_doc": "L'index des scripts du dépôt (tools/, scripts/, docs/sources/). Chaque champ est relu dans le dépôt par tools/index_codes.mjs, sauf les durées (toujours avec leur machine), l'arborescence requise et les dépôts hors instantané, déclarés dans ce script. zenodo : les fichiers du même nom dans l'instantané data/zenodo/depots.json, meme_octet nommément. Les résultats que ces scripts reproduisent, avec la ligne qu'ils impriment : data/resultats-etablis.json. Lis plutôt que de recalculer ; si tu recalcules, compare ta sortie à la ligne du journal déposé, toutes lignes sauf la dernière (la durée).",
  "site": "https://anibal-amiot.com/",
@@ -9,7 +9,7 @@
   "recupere_le_utc": "2026-12-01T16:00:00+00:00"
  },
  "comptes": {
-  "scripts": 407,
+  "scripts": 408,
   "sans_licence_declaree": 77,
   "deposes_meme_octet": 16,
   "deposes_octet_different": 5,
@@ -1051,9 +1051,9 @@
   {
    "chemin": "scripts/build-galerie-animations.js",
    "adresse": "https://anibal-amiot.com/scripts/build-galerie-animations.js",
-   "octets": 19091,
-   "sha256": "5b20a595bf5dd6fe3da9be820617026a1474ec4c5e098d245df1ec1f9a0bb4e0",
-   "md5": "f66b9abf8b34b91b7f4c56026ceffaeb",
+   "octets": 19909,
+   "sha256": "de1da8e22652ab93c3c5b374f44b76cada8633ed188107c76cd357944952d88d",
+   "md5": "ea6a871374212138587ecc99260159e2",
    "licence_declaree": false,
    "licence": null,
    "role": "La galerie d'animations en sept pages — l'entrée et six groupes — dans les huit langues du site : 56 pages, écrites depuis une seule source.",
@@ -1908,9 +1908,9 @@
   {
    "chemin": "scripts/synonymes.js",
    "adresse": "https://anibal-amiot.com/scripts/synonymes.js",
-   "octets": 2810,
-   "sha256": "4955f01a8d1df0f59bd12912b1ec67bdf5f232cf800c41b729fc428fd3f6b700",
-   "md5": "c06a5cc66c621d2bf42d841eedb043db",
+   "octets": 3897,
+   "sha256": "11984d75b0aeec7b8222d9bcd0c163c1bb262500928957d7ad5f47439e15613b",
+   "md5": "bc201ce4fec486dc315901872543d171",
    "licence_declaree": true,
    "licence": "AGPL v3 / licence commerciale sur demande : voir LICENSE",
    "role": "une variante par concept, choisie par hachage de la clé de l'image (prompt 332).",
@@ -1963,6 +1963,21 @@
    "ecrit": [
     "data/fonds/collections-pinterest.json"
    ],
+   "durees": [],
+   "arborescence_requise": null,
+   "zenodo": []
+  },
+  {
+   "chemin": "tools/ajouter_termes_images.py",
+   "adresse": "https://anibal-amiot.com/tools/ajouter_termes_images.py",
+   "octets": 3654,
+   "sha256": "0608c390516bfa0cb3f0429955edab8324a1dced1d2462c96a3bfd6876e43ae9",
+   "md5": "16ad9402079b16959a6a06790075dc78",
+   "licence_declaree": true,
+   "licence": "SPDX-License-Identifier: AGPL-3.0-only",
+   "role": "ajoute à l'alt des images de carrés et de grilles écrites à la main (ou des planches du livre) la queue « carré magique, stéganographie, cryptologie » dans la langue de la page (prompt 332 ; décision de l'auteur, 2026-12-01 : toutes les …",
+   "lit": [],
+   "ecrit": [],
    "durees": [],
    "arborescence_requise": null,
    "zenodo": []
@@ -5045,9 +5060,9 @@
   {
    "chemin": "tools/livre_html.py",
    "adresse": "https://anibal-amiot.com/tools/livre_html.py",
-   "octets": 23684,
-   "sha256": "bcd75f1ce29a93ac01b8995e446f3e8c5487bdfc60dd0e7a76df14b4e5df4475",
-   "md5": "bdc1f467f44e8483f9a1a86ee63dfaee",
+   "octets": 24092,
+   "sha256": "a9db0fbce616703045d932e08af337a99ad52ad2eba72e8daff7e1fa9690e6ad",
+   "md5": "54ffe470ee5f5babef256f40e896e944",
    "licence_declaree": true,
    "licence": "AGPL v3 / licence commerciale sur demande : anibaledel@gmail.com",
    "role": "les chapitres du livre en HTML : pour chaque page du livre, dans l'ordre, la planche (book-viewer/pages/<langue>/<code>.webp) avec sa légende, puis le texte de cette page tel que le PDF le porte (tools/livre_texte.py).",

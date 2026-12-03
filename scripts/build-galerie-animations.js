@@ -126,9 +126,16 @@ async function main() {
   };
 
   const vignette = (code, p, T, taille) => `${p}assets/animations/vignettes/${code}-${taille}.webp`;
+  // prompt 332 : les images de carrés relèvent aussi de la stéganographie et de la cryptologie (décision de l'auteur, 2026-12-01) ; le dernier terme de l'alt tourne,
+  // par hachage du code, entre « Yi King » et ces deux termes (data/synonymes.json, secret_liste)
+  const SECRET = JSON.parse(fs.readFileSync(path.join(ROOT, 'data/synonymes.json'), 'utf8')).concepts.secret_liste;
+  const tourneSecret = (code, l, dernier) => {
+    const choix = [dernier.trim(), ...SECRET[l]];
+    return (dernier.match(/^\s*/)[0]) + choix[require('crypto').createHash('sha1').update(`secret|${code}`).digest().readUInt32BE(0) % choix.length];
+  };
   const image = (code, p, T, l) => {
     if (!VIGNETTES[code]) return '';
-    return `<img src="${vignette(code, p, T, 360)}" srcset="${vignette(code, p, T, 360)} 360w, ${vignette(code, p, T, 720)} 720w" sizes="(max-width: 420px) 88vw, 360px" width="360" height="640" loading="lazy" alt="${esc((decomposer(code).superposition ? remplir(T.altAssemblage, { code, libelle: libelle(code, l, T) }).split(/\s*[:：]\s*/)[0] : remplir(T.altVignette, { code }).split(/\s*[:：]\s*/)[0] + (nomFond(code, l) ? ` — ${nomFond(code, l)}` : '')) + ` — ${remplir(T.altMots, { n: REGISTRE[code].recette.motifs.length }).split(/\s*(?:——|—)\s*/).pop()}`)}">`;
+    return `<img src="${vignette(code, p, T, 360)}" srcset="${vignette(code, p, T, 360)} 360w, ${vignette(code, p, T, 720)} 720w" sizes="(max-width: 420px) 88vw, 360px" width="360" height="640" loading="lazy" alt="${esc((decomposer(code).superposition ? remplir(T.altAssemblage, { code, libelle: libelle(code, l, T) }).split(/\s*[:：]\s*/)[0] : remplir(T.altVignette, { code }).split(/\s*[:：]\s*/)[0] + (nomFond(code, l) ? ` — ${nomFond(code, l)}` : '')) + ` — ${remplir(T.altMots, { n: REGISTRE[code].recette.motifs.length }).split(/\s*(?:——|—)\s*/).pop().replace(/([^,、]+)$/, (dernier) => tourneSecret(code, l, dernier))}`)}">`;
   };
   const meta = (code, l, T) => {
     const col = REGISTRE[code];
@@ -238,7 +245,7 @@ ${Object.entries(CORPUS).map(([code, c]) => {
     const cartes = g.codes.map((code) => `<article class="anim-carte" id="${code}" data-code="${code}"${affiche720(code)}>
   <h2>${esc(remplir(T.collection, { code }))}</h2>
   <p class="anim-meta">${meta(code, l, T)}</p>
-  <p class="anim-cles">${esc(remplir(T.altMots, { n: REGISTRE[code].recette.motifs.length }).split(/\s*(?:——|—)\s*/)[0])} · ${esc(T.motsCles)}</p>
+  <p class="anim-cles">${esc(remplir(T.altMots, { n: REGISTRE[code].recette.motifs.length }).split(/\s*(?:——|—)\s*/)[0])} · ${esc(T.motsCles)}${esc(l === 'ja' || l === 'zh' ? '、' : ', ')}${esc(SECRET[l].join(l === 'ja' || l === 'zh' ? '、' : ', '))}</p>
   <div class="anim-ecran">${image(code, p, T, l)}</div>
 </article>`).join('\n');
     const liste = G.groupes.map((h, j) => `<li><a href="${SITE}/${urlGroupe(l, h)}"${j === i ? ' aria-current="page"' : ''}>${j + 1}. ${esc(h.nom[l])}</a></li>`).join('');

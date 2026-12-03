@@ -35,6 +35,20 @@
    "sait_echouer": true
   },
   {
+   "fichier": "tools/ajouter_termes_images.py",
+   "role": "ajoute à l'alt des images de carrés et de grilles écrites à la main (ou des planches du livre) la queue « carré magique, stéganographie, cryptologie » dans la langue de la page (prompt 332 ; décision de l'auteur, 2026-12-01 : toutes les …",
+   "lit": [
+    "data/synonymes.json"
+   ],
+   "ecrit": [],
+   "appele_par": [
+    "check-travaux.yml"
+   ],
+   "utilise_par": [],
+   "etat": "actif",
+   "sait_echouer": false
+  },
+  {
    "fichier": "tools/alleger_pdf.py",
    "role": "Allège un PDF SANS TOUCHER À UNE IMAGE, puis le linéarise.",
    "lit": [],

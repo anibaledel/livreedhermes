@@ -1,14 +1,22 @@
 {
- "_doc": "Synonymes et équivalents vrais (333 §7, validés par l'auteur le 2026-12-01), par concept et par langue. scripts/synonymes.js en tire, pour chaque image, UNE variante par concept, choisie de façon déterministe par hachage (SHA-1) de la clé de l'image (nom de fichier, numéro) : deux images voisines n'ont pas le même alt, le résultat est stable d'une construction à l'autre, et l'ensemble des variantes est couvert sur le site. Une seule variante dans une langue = pas de variation dans cette langue (les variantes th, es, de, it, ja sont à ajouter par un lecteur de la langue). « Yi King (art divinatoire) » n'est réservé qu'aux images liées au Yi King. Stéganographie et cryptologie (décision de l'auteur, 2026-12-01) : vraies pour toutes les grilles et formes ; elles tournent dans le dernier terme de l'alt avec « Yi King » (yi_secret), figurent dans les mots-clés JSON-LD et dans une phrase visible qui cite, d'après data/travaux.json, la note et le code du masque à usage unique géométrique.",
+ "_doc": "Synonymes et équivalents vrais (333 §7, validés par l'auteur le 2026-12-01), par concept et par langue. scripts/synonymes.js en tire, pour chaque image, UNE variante par concept, choisie de façon déterministe par hachage (SHA-1) de la clé de l'image (nom de fichier, numéro) : deux images voisines n'ont pas le même alt, le résultat est stable d'une construction à l'autre, et l'ensemble des variantes est couvert sur le site. Une seule variante dans une langue = pas de variation dans cette langue (les variantes th, es, de, it, ja sont à ajouter par un lecteur de la langue). « Yi King (art divinatoire) » n'est réservé qu'aux images liées au Yi King. Stéganographie et cryptologie (décision de l'auteur, 2026-12-01) : vraies pour toutes les grilles et formes ; elles tournent dans le dernier terme de l'alt avec « Yi King » (yi_secret), figurent dans les mots-clés JSON-LD et dans une phrase visible qui cite, d'après data/travaux.json, la note et le code du masque à usage unique géométrique. Les termes zh, ru, pt, hi de « carre » et « secret_liste » ont été ajoutés le 2026-12-01 pour les images de carrés des pages écrites à la main (outil tools/ajouter_termes_images.py) : à relire. Mise à jour du 2026-12-02 : variantes élargies (mathématiques, art géométrique, langage géométrique, design, répétition sans raccord, demi-décalage, motif équilibré, miroir, unifié…) d'après le tableau de mots-clés de l'auteur, en français et en anglais ; « pool » = expressions supplémentaires pour la ligne de mots-clés visible et le JSON-LD. Les autres langues gardent leurs variantes initiales.",
  "concepts": {
   "motif": {
    "fr": [
     "motif unifié",
-    "pattern unifié"
+    "pattern unifié",
+    "motif équilibré",
+    "motif symétrique",
+    "motif géométrique",
+    "motif tricolore"
    ],
    "en": [
     "unified pattern",
-    "unified motif"
+    "unified motif",
+    "balanced pattern",
+    "symmetric pattern",
+    "geometric pattern",
+    "three-colour pattern"
    ],
    "es": [
     "patrón unificado"
@@ -28,9 +36,15 @@
   },
   "tissage": {
    "fr": [
+    "tissage Jacquard",
+    "motif Jacquard",
+    "dessin textile",
     "tissage Jacquard"
    ],
    "en": [
+    "Jacquard weaving",
+    "Jacquard pattern",
+    "textile design",
     "Jacquard weaving"
    ],
    "es": [
@@ -52,11 +66,15 @@
   "art": {
    "fr": [
     "art génératif",
-    "art algorithmique"
+    "art algorithmique",
+    "art géométrique",
+    "langage géométrique"
    ],
    "en": [
     "generative art",
-    "algorithmic art"
+    "algorithmic art",
+    "geometric art",
+    "geometric language"
    ],
    "es": [
     "arte generativo"
@@ -76,10 +94,14 @@
   },
   "design": {
    "fr": [
-    "design de motifs"
+    "design de motifs",
+    "design textile",
+    "création de motifs textiles"
    ],
    "en": [
-    "pattern design"
+    "pattern design",
+    "textile design",
+    "textile pattern creation"
    ],
    "es": [
     "diseño de patrones"
@@ -99,9 +121,17 @@
   },
   "carre": {
    "fr": [
+    "carré magique",
+    "mathématiques",
+    "carré magique d'ordre pair",
+    "arithmogéométrie",
     "carré magique"
    ],
    "en": [
+    "magic square",
+    "mathematics",
+    "even-order magic square",
+    "arithmogeometry",
     "magic square"
    ],
    "es": [
@@ -118,6 +148,18 @@
    ],
    "ja": [
     "魔方陣"
+   ],
+   "zh": [
+    "幻方"
+   ],
+   "ru": [
+    "магический квадрат"
+   ],
+   "pt": [
+    "quadrado mágico"
+   ],
+   "hi": [
+    "जादुई वर्ग"
    ]
   },
   "yi": {
@@ -218,12 +260,22 @@
    "fr": [
     "Yi King",
     "stéganographie",
-    "cryptologie"
+    "cryptologie",
+    "demi-décalage",
+    "symétrie par miroir",
+    "répétition sans raccord",
+    "équilibre des couleurs",
+    "design"
    ],
    "en": [
     "Yi King",
     "steganography",
-    "cryptology"
+    "cryptology",
+    "half-shift",
+    "mirror symmetry",
+    "seamless repeat",
+    "colour balance",
+    "design"
    ],
    "es": [
     "Yi King",
@@ -277,6 +329,76 @@
    "ja": [
     "ステガノグラフィー",
     "暗号学"
+   ],
+   "zh": [
+    "隐写术",
+    "密码学"
+   ],
+   "ru": [
+    "стеганография",
+    "криптология"
+   ],
+   "pt": [
+    "esteganografia",
+    "criptologia"
+   ],
+   "hi": [
+    "स्टेगनोग्राफी",
+    "क्रिप्टोलॉजी"
+   ]
+  },
+  "pool": {
+   "fr": [
+    "motifs géométriques répétitifs",
+    "motif périodique",
+    "pavage du plan",
+    "cellule de répétition",
+    "symétrie axiale",
+    "symétrie centrale",
+    "symétrie de couleur",
+    "translation de demi-période",
+    "classification des motifs",
+    "familles d'axes",
+    "motifs des hexagrammes",
+    "64 hexagrammes",
+    "classement binaire des hexagrammes",
+    "combinatoire du Yi King",
+    "des carrés magiques au tissage",
+    "philosophie et géométrie",
+    "Hermès et géométrie",
+    "motifs textiles géométriques",
+    "Unified Patterns",
+    "carré solaire",
+    "croix ansée",
+    "art et mathématiques",
+    "design textile génératif",
+    "construction géométrique de carrés magiques"
+   ],
+   "en": [
+    "repeating geometric patterns",
+    "periodic pattern",
+    "plane tiling",
+    "repeat cell",
+    "axial symmetry",
+    "central symmetry",
+    "colour symmetry",
+    "half-period translation",
+    "pattern classification",
+    "axis families",
+    "hexagram patterns",
+    "64 hexagrams",
+    "binary ordering of hexagrams",
+    "combinatorics of the Yi King",
+    "from magic squares to weaving",
+    "philosophy and geometry",
+    "Hermes and geometry",
+    "geometric textile patterns",
+    "Unified Patterns",
+    "solar square",
+    "ansate cross",
+    "art and mathematics",
+    "generative textile design",
+    "geometric construction of magic squares"
    ]
   }
  },
