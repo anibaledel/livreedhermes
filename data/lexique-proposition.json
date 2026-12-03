@@ -615,90 +615,6 @@
    "decision": "Décision de l'auteur, 3 décembre 2026."
   },
   {
-   "terme": "arithmogéométrie",
-   "statut": "défini par l'auteur, Anibal Amiot, 3 déc. 2026",
-   "couvre": [
-    "arithmogéométrie"
-   ],
-   "entrees": [
-    {
-     "citation": "Arithmogéométrie : la combinaison de la géométrie et de l'arithmétique. Notion sans définition classique unique, dont la source remonte aux pythagoriciens (nombres figurés, gnomons, tétraktys). À ne pas confondre avec la géométrie arithmétique de la théorie des nombres.",
-     "source": "message de l'auteur (prompt 335, 3 décembre 2026)",
-     "locator": "",
-     "nature": "message"
-    },
-    {
-     "citation": "Elle n'a pas de définition classique unique ; son origine est pythagoricienne (nombres figurés, gnomons, tétraktys).",
-     "source": "arithmogeometrie.html",
-     "locator": "",
-     "nature": "auteur"
-    },
-    {
-     "citation": "L'arithmogéométrie est la combinaison de la géométrie et de l'arithmétique, où l'une valide l'autre.",
-     "source": "lexique.html",
-     "locator": "",
-     "nature": "auteur"
-    },
-    {
-     "citation": "L'arithmogéométrie est la combinaison de la géométrie et de l'arithmétique. Elle n'a pas de définition classique unique ; son origine est pythagoricienne. Elle étudie les nombres par leur disposition dans l'espace : un nombre est un arrangement de points, une somme est une figure.",
-     "source": "lexique.html",
-     "locator": "",
-     "nature": "auteur"
-    },
-    {
-     "citation": "L'arithmogéométrie est une branche des mathématiques qui étudie les relations entre l'arithmétique et la géométrie.",
-     "source": "https://lalanguefrancaise.com/dictionnaire/definition/arithmogeometrie",
-     "locator": "",
-     "nature": "externe"
-    },
-    {
-     "citation": "Britannica, article « Pythagoreanism », section « Metaphysics and number theory » : nombres carrés par gnomons impairs, nombres oblongs, nombres triangulaires, tétraktys. Source pour l'origine pythagoricienne seulement, pas pour le mot.",
-     "source": "https://www.britannica.com/topic/Pythagoreanism",
-     "locator": "",
-     "nature": "reference"
-    }
-   ],
-   "note": "Définition de l'auteur, 3 décembre 2026, alignée dans arithmogeometrie.html et dans les deux formulations du lexique (réponse de la FAQ et « définitions de référence »). La 3e formulation du lexique (section « Arithmogéométrie » des dix notions : « faire apparaître des vérités mathématiques par l'observation de formes géométriques… ») n'est pas modifiée : à décider. Citation secondaire : La langue française (ni date ni étymologie, indication de l'auteur). À ne pas confondre avec la géométrie arithmétique de la théorie des nombres.",
-   "decision": "Décision de l'auteur, 3 décembre 2026."
-  },
-  {
-   "terme": "loi du tiers",
-   "statut": "défini par l'auteur, Anibal Amiot, 3 déc. 2026",
-   "couvre": [
-    "loi du tiers",
-    "harmonisation par tiers"
-   ],
-   "entrees": [
-    {
-     "citation": "mon expression d'un principe pour le choix du 6/6/12/12 dans un carré de six et aboutir à mes 8 ou 16 carrés magiques unified patterns, qui généralise et un critère des unified patterns",
-     "source": "message de l'auteur (prompt 335, 3 décembre 2026)",
-     "locator": "",
-     "nature": "message"
-    },
-    {
-     "citation": "Les 256 carrés de data/referent_256_v3.json ont 6 rouges, 6 bleus, 12 verts (« gris » dans le texte de l'auteur) et 12 jaunes ; rouge et bleu fusionnés donnent 12 / 12 / 12, trois classes égales.",
-     "source": "data/referent_256_v3.json",
-     "locator": "",
-     "nature": "calcul",
-     "calcul": "referent256_6_6_12_12"
-    },
-    {
-     "citation": "Le système d'encodage a été étudié et vérifié pour l'harmonie 12/12/6/6 (quatre matrices de remplissage réparties en deux paires de 12 et deux paires de 6 éléments).",
-     "source": "unified-patterns.html",
-     "locator": "",
-     "nature": "auteur"
-    },
-    {
-     "citation": "carrés d'ordre 6 : rouge 6, bleu 6, vert 12, jaune 12 — 256/256",
-     "source": "data/resultats-etablis.json",
-     "locator": "",
-     "nature": "code"
-    }
-   ],
-   "note": "Définition de l'auteur, 3 décembre 2026 : « mon expression d'un principe pour le choix du 6/6/12/12 dans un carré de six et aboutir à mes 8 ou 16 carrés magiques unified patterns, qui généralise et un critère des unified patterns ». Vérification refaite à chaque --verifie sur data/referent_256_v3.json : 256 formes sur 256 à 6 / 6 / 12 / 12 ; la troisième couleur s'appelle « vert » dans les données (« gris » dans le texte de l'auteur et dans le livre p. 58 : « une grise à une bleue ») : à harmoniser par l'auteur. À distinguer des « tiers sectoriels » (entrée suivante).",
-   "decision": "Décision de l'auteur, 3 décembre 2026."
-  },
-  {
    "terme": "tiers sectoriels (Unified Patterns v2.19)",
    "statut": "sans définition formelle",
    "couvre": [],
@@ -812,30 +728,6 @@
    "decision": "Décision de l'auteur, 3 décembre 2026."
   },
   {
-   "terme": "famille d'axes",
-   "statut": "défini par l'auteur, Anibal Amiot, 3 déc. 2026",
-   "couvre": [
-    "famille",
-    "famille d'axes"
-   ],
-   "entrees": [
-    {
-     "citation": "15 familles d'axes × 4 bases",
-     "source": "lexique.html",
-     "locator": "",
-     "nature": "auteur"
-    },
-    {
-     "citation": "les seize familles d'axes",
-     "source": "docs/sources/2026-10-01/axes-niveaux-archive-v1.1/README.md",
-     "locator": "",
-     "nature": "code"
-    }
-   ],
-   "note": "Entrée 1 sur 4. COMPTE À VÉRIFIER : quinze dans le lexique et le livre (15 natures, p. 88), seize dans le README de l'archive des axes v1.1. Je ne tranche pas.",
-   "decision": "Décision de l'auteur, 3 décembre 2026."
-  },
-  {
    "terme": "famille du jeu unifié",
    "statut": "défini par l'auteur, Anibal Amiot, 3 déc. 2026",
    "couvre": [],
@@ -892,6 +784,214 @@
     }
    ],
    "note": "Entrée 4 sur 4 : les 64 grilles d'une famille de cube donnent 32 formes ; 109 familles de 32 formes (9 entre les cases + 100 sur le milieu des cases, d'après le README des scripts de l'archive v1.3).",
+   "decision": "Décision de l'auteur, 3 décembre 2026."
+  },
+  {
+   "terme": "arithmogéométrie",
+   "statut": "défini par l'auteur, Anibal Amiot, 3 déc. 2026",
+   "couvre": [
+    "arithmogéométrie"
+   ],
+   "entrees": [
+    {
+     "citation": "Arithmogéométrie : la combinaison de la géométrie et de l'arithmétique. Notion sans définition classique unique, dont la source remonte aux pythagoriciens (nombres figurés, gnomons, tétraktys). À ne pas confondre avec la géométrie arithmétique de la théorie des nombres.",
+     "source": "message de l'auteur (prompt 335, 3 décembre 2026)",
+     "locator": "",
+     "nature": "message"
+    },
+    {
+     "citation": "Elle n'a pas de définition classique unique ; son origine est pythagoricienne (nombres figurés, gnomons, tétraktys).",
+     "source": "arithmogeometrie.html",
+     "locator": "",
+     "nature": "auteur"
+    },
+    {
+     "citation": "L'arithmogéométrie est la combinaison de la géométrie et de l'arithmétique, où l'une valide l'autre.",
+     "source": "lexique.html",
+     "locator": "",
+     "nature": "auteur"
+    },
+    {
+     "citation": "L'arithmogéométrie est la combinaison de la géométrie et de l'arithmétique. Elle n'a pas de définition classique unique ; son origine est pythagoricienne. Elle étudie les nombres par leur disposition dans l'espace : un nombre est un arrangement de points, une somme est une figure.",
+     "source": "lexique.html",
+     "locator": "",
+     "nature": "auteur"
+    },
+    {
+     "citation": "En pratique, c'est la discipline au cœur du livre : faire apparaître des vérités mathématiques par l'observation de formes géométriques, plutôt que par le seul calcul.",
+     "source": "lexique.html",
+     "locator": "",
+     "nature": "auteur"
+    },
+    {
+     "citation": "L'arithmogéométrie est une branche des mathématiques qui étudie les relations entre l'arithmétique et la géométrie.",
+     "source": "https://lalanguefrancaise.com/dictionnaire/definition/arithmogeometrie",
+     "locator": "",
+     "nature": "externe"
+    },
+    {
+     "citation": "Britannica, article « Pythagoreanism », section « Metaphysics and number theory » : nombres carrés par gnomons impairs, nombres oblongs, nombres triangulaires, tétraktys. Source pour l'origine pythagoricienne seulement, pas pour le mot.",
+     "source": "https://www.britannica.com/topic/Pythagoreanism",
+     "locator": "",
+     "nature": "reference"
+    }
+   ],
+   "note": "Définition de l'auteur, 3 décembre 2026, alignée dans arithmogeometrie.html et dans les formulations du lexique. Décision du 3 décembre : la troisième formulation (section « Arithmogéométrie » des dix notions) est gardée en seconde phrase, introduite par « En pratique ». Citation secondaire : La langue française (ni date ni étymologie, indication de l'auteur). À ne pas confondre avec la géométrie arithmétique de la théorie des nombres.",
+   "decision": "Décision de l'auteur, 3 décembre 2026."
+  },
+  {
+   "terme": "loi du tiers",
+   "statut": "défini par l'auteur, Anibal Amiot, 3 déc. 2026",
+   "couvre": [
+    "loi du tiers",
+    "harmonisation par tiers"
+   ],
+   "entrees": [
+    {
+     "citation": "mon expression d'un principe pour le choix du 6/6/12/12 dans un carré de six et aboutir à mes 8 ou 16 carrés magiques unified patterns, qui généralise et un critère des unified patterns",
+     "source": "message de l'auteur (prompt 335, 3 décembre 2026)",
+     "locator": "",
+     "nature": "message"
+    },
+    {
+     "citation": "Les 256 carrés de data/referent_256_v3.json ont 6 rouges, 6 bleus, 12 gris (clé « vert » dans les données) et 12 jaunes ; rouge et bleu fusionnés donnent 12 / 12 / 12, trois classes égales.",
+     "source": "data/referent_256_v3.json",
+     "locator": "",
+     "nature": "calcul",
+     "calcul": "referent256_6_6_12_12"
+    },
+    {
+     "citation": "Le système d'encodage a été étudié et vérifié pour l'harmonie 12/12/6/6 (quatre matrices de remplissage réparties en deux paires de 12 et deux paires de 6 éléments).",
+     "source": "unified-patterns.html",
+     "locator": "",
+     "nature": "auteur"
+    },
+    {
+     "citation": "carrés d'ordre 6 : rouge 6, bleu 6, gris 12, jaune 12 — 256/256",
+     "source": "data/resultats-etablis.json",
+     "locator": "",
+     "nature": "code"
+    }
+   ],
+   "note": "Définition de l'auteur, 3 décembre 2026 : « mon expression d'un principe pour le choix du 6/6/12/12 dans un carré de six et aboutir à mes 8 ou 16 carrés magiques unified patterns, qui généralise et un critère des unified patterns ». Vérification refaite à chaque --verifie sur data/referent_256_v3.json : 256 formes sur 256 à 6 / 6 / 12 / 12. Couleur : la clé « vert » des données est le gris (décision de l'auteur du 8 octobre, confirmée le 3 décembre ; livre p. 58 : « une grise à une bleue ») : on écrit « gris » dans les textes et les libellés, la clé « vert » reste dans les fichiers de données. À distinguer des « tiers sectoriels » (entrée suivante).",
+   "decision": "Décision de l'auteur, 3 décembre 2026."
+  },
+  {
+   "terme": "famille d'axes (15 : combinaisons des 4 bases)",
+   "statut": "défini par l'auteur, Anibal Amiot, 3 déc. 2026",
+   "couvre": [
+    "famille",
+    "famille d'axes"
+   ],
+   "entrees": [
+    {
+     "citation": "15 familles d'axes × 4 bases",
+     "source": "lexique.html",
+     "locator": "",
+     "nature": "auteur"
+    },
+    {
+     "citation": "Chacune de ces 15 natures engendre des échéquiers d’images",
+     "source": "book-viewer/la-livree-d-hermes-anibal-amiot-fr.pdf",
+     "locator": "p. 88",
+     "nature": "auteur"
+    }
+   ],
+   "note": "Entrée 1 sur 5. Décision du 3 décembre : 15 = les combinaisons des 4 bases T0 (YANG, YANG-MUT, YIN, YIN-MUT). À CONFIRMER par l'auteur.",
+   "decision": "Décision de l'auteur, 3 décembre 2026."
+  },
+  {
+   "terme": "famille d'axes (16 : niveaux T0–T3 × natures)",
+   "statut": "défini par l'auteur, Anibal Amiot, 3 déc. 2026",
+   "couvre": [],
+   "entrees": [
+    {
+     "citation": "les seize familles d'axes",
+     "source": "docs/sources/2026-10-01/axes-niveaux-archive-v1.1/README.md",
+     "locator": "",
+     "nature": "code"
+    }
+   ],
+   "note": "Entrée 2 sur 5. Décision du 3 décembre : 16 = les niveaux T0 à T3 × les natures (archive des axes v1.1). À CONFIRMER par l'auteur.",
+   "decision": "Décision de l'auteur, 3 décembre 2026."
+  },
+  {
+   "terme": "gamme",
+   "statut": "défini par l'auteur, Anibal Amiot, 3 déc. 2026",
+   "couvre": [
+    "gamme"
+   ],
+   "entrees": [
+    {
+     "citation": "Gamme = motifs (64 motifs, six lectures)",
+     "source": "message de l'auteur (prompt 335, 3 décembre 2026)",
+     "locator": "",
+     "nature": "message"
+    },
+    {
+     "citation": "Soixante-quatre motifs : le représentant de chacune des 64 classes du corpus de 256 grilles de 12 × 12 cases, rangés dans l'ordre King Wen.",
+     "source": "gammes.html",
+     "locator": "",
+     "nature": "auteur"
+    },
+    {
+     "citation": "Chaque affiche les lit d'une manière différente : une en trois tons, cinq en deux tons.",
+     "source": "gammes.html",
+     "locator": "",
+     "nature": "auteur"
+    }
+   ],
+   "note": "Décision de l'auteur : une gamme est un ensemble de motifs (64 motifs, six lectures), cité d'après gammes.html. Le mot a aussi un sens musical dans les pages Chladni (« figures, gammes, fréquences ») : ce sens n'est pas défini ici.",
+   "decision": "Décision de l'auteur, 3 décembre 2026."
+  },
+  {
+   "terme": "unified patterns (définition de l'auteur)",
+   "statut": "défini par l'auteur, Anibal Amiot, 3 déc. 2026",
+   "couvre": [],
+   "entrees": [
+    {
+     "citation": "Pattern équilibré avec demi-décalage.",
+     "source": "message de l'auteur (336, 3 décembre 2026)",
+     "locator": "",
+     "nature": "message"
+    },
+    {
+     "citation": "La loi de parité, à partir du tricolore, engendre le 72/72 (72 cases claires, 72 foncées sur 144), et cela ne s'applique pas qu'à l'ordre 6 : la règle s'étend aux ordres 18, 30… (méthode décrite le 1er déc. 2026).",
+     "source": "message de l'auteur (336, 3 décembre 2026)",
+     "locator": "",
+     "nature": "message"
+    }
+   ],
+   "note": "Définition de l'auteur, 3 décembre 2026, à entrer telle quelle. Elle s'ajoute à l'entrée « unifié / pattern unifié » (critère de demi-période de la note JMA). Remarque de la proposition 336 : l'article à quatre miroirs démontre le 72/72 comme conséquence de la lecture binaire définie (Théorème 3, par l'aire) ; les deux énoncés ne se contredisent pas, la route est différente : à relier, sans les confondre.",
+   "decision": "Décision de l'auteur, 3 décembre 2026."
+  },
+  {
+   "terme": "grille parfaite",
+   "statut": "défini par l'auteur, Anibal Amiot, 3 déc. 2026",
+   "couvre": [
+    "grille parfaite"
+   ],
+   "entrees": [
+    {
+     "citation": "Cas particulier d'unified pattern, en trois niveaux : (1) unifié : g ∘ σ = π ∘ g ; (2) admissible : unifié, invariant par les quatre miroirs (groupe H d'ordre 8) et 48 cases de chaque teinte ; (3) parfaite : admissible avec une lecture binaire de 576 bits définie, ce qui force 72 cases claires et 72 foncées.",
+     "source": "message de l'auteur (336, 3 décembre 2026)",
+     "locator": "",
+     "nature": "message"
+    },
+    {
+     "citation": "0 {'supports': 63, 'admissibles': 23296, 'parfaites': 6400} cubes 15 lectures distinctes 5702",
+     "source": "data/resultats-etablis.json",
+     "locator": "",
+     "nature": "code"
+    },
+    {
+     "citation": "11 {'supports': 19, 'admissibles': 2368, 'parfaites': 576} cubes 5 lectures distinctes 516",
+     "source": "data/resultats-etablis.json",
+     "locator": "",
+     "nature": "code"
+    }
+   ],
+   "note": "Définition de l'auteur, 3 décembre 2026 (article à quatre miroirs, brouillon 11), à entrer telle quelle. Chiffres cités avec les lignes imprimées par audit297.py : 2 368 et 23 296 admissibles, 576 et 6 400 parfaites ; une forme est une classe de grilles parfaites au demi-décalage près (288 et 3 200, soit 3 488). Les 512 grilles de la note JMA viennent d'un autre corpus (les 360 calques, 8 familles).",
    "decision": "Décision de l'auteur, 3 décembre 2026."
   }
  ]

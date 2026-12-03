@@ -630,12 +630,12 @@
     {
      "ci": ".github/workflows/check-referents.yml",
      "lignes": [
-      "carrés d'ordre 6 : rouge 6, bleu 6, vert 12, jaune 12 — 256/256"
+      "carrés d'ordre 6 : rouge 6, bleu 6, gris 12, jaune 12 — 256/256"
      ]
     }
    ],
    "statut": "verifie_ci",
-   "note": "Relu dans data/referent_256_v3.json : chacun des 256 carrés répartit ses 36 cases en 6 rouges, 6 bleues, 12 vertes, 12 jaunes ; le script échoue sinon."
+   "note": "Relu dans data/referent_256_v3.json : chacun des 256 carrés répartit ses 36 cases en 6 rouges, 6 bleues, 12 grises (clé « vert » dans les données), 12 jaunes ; le script échoue sinon."
   },
   {
    "id": "figures-note-octet-pour-octet",
