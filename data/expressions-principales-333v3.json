@@ -1,0 +1,178 @@
+{
+ "_doc": "Le tableau « page → expression principale » du fichier 333 v3 (3 décembre 2026), TEL QUEL (titres actuels d'alors et expressions de l'auteur), branché sur le prompt 332. Décision de l'auteur, 3 décembre 2026 : tableau accepté tel quel ; deux conditions — (1) « Jacquard » sur les pages de motifs et d'animations seulement ; (2) pas d'annonce « motifs textiles sur mesure » (la ligne contact.html du tableau n'est donc PAS reprise). tools/expressions_principales.py contrôle les trois points.",
+ "conditions": {
+  "jacquard_seulement_sur": [
+   "motifs/",
+   "fr/motifs/",
+   "forms/",
+   "fr/formes/",
+   "hexagrammes/",
+   "galerie-animations.html",
+   "galerie-patterns-unifies.html",
+   "galerie-bicolore.html",
+   "gammes.html",
+   "fonds-ecran.html",
+   "360-calques.html",
+   "creation-motifs-yi-king.html",
+   "creation-bicolore-v2.html",
+   "bicolore.html",
+   "unified-patterns.html",
+   "tirage-livree-hermes.html",
+   "telechargements.html",
+   "galerie-768-patterns-unifies.html"
+  ],
+  "expressions_interdites": [
+   "motifs textiles sur mesure",
+   "motif textile sur mesure",
+   "textiles sur mesure"
+  ],
+  "jacquard_seulement_sur_motifif": "préfixes de dossiers de pages de motifs et d'animations dans toutes les langues : */hexagrams/, */hexagramas/, */esagrammi/, */hexagramme/, */animations/, */animaciones/, */360-layers/, */360-capas/",
+  "exceptions_a_valider": {
+   "lexique.html": "définitions et citations du lexique (le terme « Tissage Jacquard » y est défini ; « Le Référent 360 vient du métier Jacquard… » est une citation)",
+   "pour-les-agents.html": "titres de dépôts Zenodo qui contiennent « Jacquard » (« Axes and Level Sets of a Jacquard Pattern System… »), cités tels quels"
+  },
+  "exclus_du_controle": [
+   "docs/"
+  ]
+ },
+ "pages": [
+  {
+   "page": "index.html",
+   "titre_d_alors": "La Livrée d'Hermès — traité en 111 pages",
+   "expression_principale": "carrés magiques et motifs",
+   "termes_proches": "La Livrée d'Hermès, arithmogéométrie, art et mathématiques"
+  },
+  {
+   "page": "carre-magique-ordre-6.html",
+   "titre_d_alors": "Carré magique d'ordre 6 : construction géométrique, somme 111 et croix ansée",
+   "expression_principale": "construction d'un carré magique d'ordre 6",
+   "termes_proches": "somme 111, croix ansée, méthode géométrique"
+  },
+  {
+   "page": "carres-magiques-ordre-pair.html",
+   "titre_d_alors": "Carrés magiques d'ordre pair — une construction pour tout ordre pair",
+   "expression_principale": "carré magique d'ordre pair",
+   "termes_proches": "ordre 12, 18, 30, carré simplement pair"
+  },
+  {
+   "page": "arithmogeometrie.html",
+   "titre_d_alors": "Qu'est-ce que l'arithmogéométrie ? Définition et exemple",
+   "expression_principale": "arithmogéométrie",
+   "termes_proches": "définition, nombres figurés ; à aligner sur l'entrée du lexique"
+  },
+  {
+   "page": "galerie-patterns-unifies.html",
+   "titre_d_alors": "Galerie des Patterns Unifiés",
+   "expression_principale": "patterns unifiés (motifs unifiés)",
+   "termes_proches": "demi-décalage, pavage, 512 grilles"
+  },
+  {
+   "page": "unified-patterns.html",
+   "titre_d_alors": "Magic quadricolore — les 64 motifs des hexagrammes",
+   "expression_principale": "motifs des hexagrammes",
+   "termes_proches": "quadricolore, Yi King, pavage"
+  },
+  {
+   "page": "galerie-bicolore.html",
+   "titre_d_alors": "142 motifs bicolores, SVG, broderie",
+   "expression_principale": "motifs géométriques bicolores",
+   "termes_proches": "SVG, broderie, symétrie"
+  },
+  {
+   "page": "bicolore.html",
+   "titre_d_alors": "Composer / Générateur bicolore",
+   "expression_principale": "générateur de motifs géométriques",
+   "termes_proches": "cellule 12×12, personnaliser un motif"
+  },
+  {
+   "page": "creation-bicolore-v2.html",
+   "titre_d_alors": "Composer / Générateur bicolore",
+   "expression_principale": "générateur de motifs géométriques",
+   "termes_proches": "cellule 12×12, personnaliser un motif"
+  },
+  {
+   "page": "creation-motifs-yi-king.html",
+   "titre_d_alors": "Créer un motif Yi King",
+   "expression_principale": "créer un motif Yi King",
+   "termes_proches": "hexagrammes, tissage, SVG"
+  },
+  {
+   "page": "360-calques.html",
+   "titre_d_alors": "360 calques à tirer, SVG à imprimer",
+   "expression_principale": "calques de motifs (SVG à imprimer)",
+   "termes_proches": "360 calques, six niveaux, impression"
+  },
+  {
+   "page": "fonds-ecran.html",
+   "titre_d_alors": "Défilé : fonds d'écran textiles réactifs au son",
+   "expression_principale": "fonds d'écran animés réactifs au son",
+   "termes_proches": "animation contemplative, plein écran"
+  },
+  {
+   "page": "galerie-animations.html",
+   "titre_d_alors": "Animations des collections",
+   "expression_principale": "animations géométriques",
+   "termes_proches": "animation générative, symétrie"
+  },
+  {
+   "page": "musique-chladni.html",
+   "titre_d_alors": "Voir sa musique : figure de Chladni",
+   "expression_principale": "visualiseur musical (Voir sa musique)",
+   "termes_proches": "motifs réactifs au son, figures de Chladni"
+  },
+  {
+   "page": "chladni.html",
+   "titre_d_alors": "Chladni : figures, gammes, fréquences",
+   "expression_principale": "figures de Chladni et fréquences",
+   "termes_proches": "lignes nodales, géométrie du son"
+  },
+  {
+   "page": "tirage-livree-hermes.html",
+   "titre_d_alors": "Tirage du Yi King gratuit : hexagramme, jugement et carré",
+   "expression_principale": "tirage du Yi King gratuit",
+   "termes_proches": "hexagramme, jugement, carré magique"
+  },
+  {
+   "page": "la-livree-d-hermes.html",
+   "titre_d_alors": "Le traité et les 64 hexagrammes",
+   "expression_principale": "les 64 hexagrammes du Yi King",
+   "termes_proches": "traité, arithmogéométrie, binaire"
+  },
+  {
+   "page": "gammes.html",
+   "titre_d_alors": "Les gammes : 64 motifs, six lectures",
+   "expression_principale": "gammes de motifs (64 motifs, six lectures)",
+   "termes_proches": "lecture binaire, six niveaux"
+  },
+  {
+   "page": "encodeur.html",
+   "titre_d_alors": "Encodeur stéganographique / Carter Random",
+   "expression_principale": "stéganographie par motifs géométriques",
+   "termes_proches": "chiffrement, carrés magiques"
+  },
+  {
+   "page": "carter-demo.html",
+   "titre_d_alors": "Encodeur stéganographique / Carter Random",
+   "expression_principale": "stéganographie par motifs géométriques",
+   "termes_proches": "chiffrement, carrés magiques"
+  },
+  {
+   "page": "travaux.html",
+   "titre_d_alors": "Travaux / Chiffres et sources",
+   "expression_principale": "recherche vérifiable : travaux horodatés",
+   "termes_proches": "DOI, scripts, résultats"
+  },
+  {
+   "page": "chiffres-et-sources.html",
+   "titre_d_alors": "Travaux / Chiffres et sources",
+   "expression_principale": "recherche vérifiable : travaux horodatés",
+   "termes_proches": "DOI, scripts, résultats"
+  },
+  {
+   "page": "lexique.html",
+   "titre_d_alors": "Lexique en dix notions clés",
+   "expression_principale": "lexique de La Livrée d'Hermès",
+   "termes_proches": "définitions sourcées"
+  }
+ ]
+}

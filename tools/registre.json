@@ -2166,6 +2166,19 @@
    "sait_echouer": false
   },
   {
+   "fichier": "tools/expressions_principales.py",
+   "role": "le tableau « page → expression principale » du 333 v3, branché sur le site (prompt 332), en LECTURE SEULE.",
+   "lit": [
+    "data/expressions-principales-333v3.json",
+    "data/expressions-principales-baseline.json"
+   ],
+   "ecrit": [],
+   "appele_par": [],
+   "utilise_par": [],
+   "etat": "ponctuel",
+   "sait_echouer": false
+  },
+  {
    "fichier": "tools/extract_exemples_plate.mjs",
    "role": "Lit une planche coloriée de data/EXEMPLES/ (T2 ou T3, quinze images par génération) et en tire le masque brut des 1152 triangles C8, par lecture de couleur — jamais par nom de classe (protocole-axes.md §2.3 : \"Les bases...",
    "lit": [],
@@ -2636,20 +2649,25 @@
    "role": "le lexique du site construit depuis ce que le dépôt contient vraiment (prompt 335).",
    "lit": [
     "book-viewer/la-livree-d-hermes-anibal-amiot-fr.pdf",
+    "data/codes.json",
     "data/lexique-proposition.json",
     "data/lexique-termes.json",
     "data/lexique.json",
+    "data/referent_256_v3.json",
     "data/zenodo",
     "docs/i18n",
     "docs/journaux",
     "docs/sources",
+    "docs/zenodo",
     "fr/formes/forme-001.html",
     "fr/motifs/bases-yang-h0.html",
-    "hexagrammes/0-kun-le-receptif.html"
+    "hexagrammes/0-kun-le-receptif.html",
+    "tools/registre.json"
    ],
    "ecrit": [
     "data/lexique.json",
     "docs/lexique-a-reprendre.md",
+    "docs/lexique-couche-tri.md",
     "docs/lexique-proposition.diff",
     "docs/lexique-proposition.md"
    ],
