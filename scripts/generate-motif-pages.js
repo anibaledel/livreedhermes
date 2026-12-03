@@ -218,7 +218,7 @@ const STR = {
     articleSub: (hexHref, hexName) => `One of 256 distinct Unified Patterns — a 12×12 Jacquard construction where every cell's colour is read off a single hexagram of the <em>Yi King</em>, hexagram <a href="${hexHref}">${escapeHtml(hexName)}</a>. <span class="convention-hex">Binary numbering 0–63; in brackets, the traditional King Wen number.</span>`,
     classification: (familyLabel, lexiqueHref) => `Family <strong>${escapeHtml(familyLabel)}</strong>, one of the 8 admissible families (out of 15) in the system's classification — see the <a href="${lexiqueHref}">lexicon</a> for how families are built and admitted.`,
     cell: 'Cell', tiling: 'Tiling',
-    termsPara: (n) => `This unified 12×12 pattern is generative, geometric design: drawn by code from a magic square and from the six-level binary coding of Yi King hexagram ${n} (a divinatory art), it repeats as a tiling (tessellation) for Jacquard weaving, with three colours and the symmetries listed below.`,
+    termsPara: (n, kw) => `This unified 12×12 pattern is generative, geometric design: drawn by code from a magic square and from the six-level binary coding of Yi King hexagram ${n} (King Wen no. ${kw}; a divinatory art), it repeats as a tiling (tessellation) for Jacquard weaving, with three colours and the symmetries listed below.`,
     keysLabel: 'Keywords',
     triHeading: 'Tricolour — three independent colours',
     triCaption: "The pattern's three colour classes, set independently — change one, the other two stay put.",
@@ -280,7 +280,7 @@ const STR = {
     articleSub: (hexHref, hexName) => `Un des 256 patterns unifiés distincts — une construction Jacquard 12×12 où la couleur de chaque cellule se lit sur un seul hexagramme du <em>Yi King</em>, l'hexagramme <a href="${hexHref}">${escapeHtml(hexName)}</a>. <span class="convention-hex">Numérotation binaire 0–63 ; entre parenthèses, n° traditionnel King Wen.</span>`,
     classification: (familyLabel, lexiqueHref) => `Famille <strong>${escapeHtml(familyLabel)}</strong>, une des 8 familles admissibles (sur 15) dans la classification du système — voir le <a href="${lexiqueHref}">lexique</a> pour la construction et l'admission des familles.`,
     cell: 'Cellule', tiling: 'Pavage',
-    termsPara: (n) => `Ce motif unifié 12×12 relève du design géométrique et de l'art génératif : dessiné par code à partir d'un carré magique et du codage binaire en six niveaux de l'hexagramme ${n} du Yi King (un art divinatoire), il se répète en tuilage (pavage) pour le tissage Jacquard, avec trois couleurs et les symétries indiquées plus bas.`,
+    termsPara: (n, kw) => `Ce motif unifié 12×12 relève du design géométrique et de l'art génératif : dessiné par code à partir d'un carré magique et du codage binaire en six niveaux de l'hexagramme ${n} (n° King Wen ${kw}) du Yi King (un art divinatoire), il se répète en tuilage (pavage) pour le tissage Jacquard, avec trois couleurs et les symétries indiquées plus bas.`,
     keysLabel: 'Mots-clés',
     triHeading: 'Tricolore — trois couleurs indépendantes',
     triCaption: "Les trois classes de couleur du motif, réglées indépendamment — changer l'une ne déplace pas les deux autres.",
@@ -576,7 +576,7 @@ ${EN_TETE[lang]}
   ${s.articleSub(hexHref, hexName)}
 </p>
 
-<p class="article-terms">${s.termsPara(n)}</p>
+<p class="article-terms">${s.termsPara(n, kingWenDe(n))}</p>
 <p class="article-terms">${SYN.phraseSecret(lang)}</p>
 
 <p class="classification">
