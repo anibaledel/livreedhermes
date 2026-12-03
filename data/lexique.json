@@ -14,23 +14,6 @@
   "hasDefinedTerm": [
     {
       "@type": "DefinedTerm",
-      "@id": "https://anibal-amiot.com/lexique.html#niveau",
-      "name": "niveau",
-      "description": "un carré de 12 × 12 cases est partagé en six niveaux de 24 cases",
-      "inDefinedTermSet": "https://anibal-amiot.com/lexique.html#lexique-du-depot",
-      "url": "https://anibal-amiot.com/lexique.html#niveau",
-      "author": {
-        "@type": "Person",
-        "name": "Anibal Amiot",
-        "url": "https://orcid.org/0009-0002-6414-9448",
-        "identifier": "https://orcid.org/0009-0002-6414-9448"
-      },
-      "dateCreated": "2026-12-03",
-      "inLanguage": "fr",
-      "termCode": "défini par l'auteur"
-    },
-    {
-      "@type": "DefinedTerm",
       "@id": "https://anibal-amiot.com/lexique.html#image-60-images-du-yi-king",
       "name": "image (« 60 images du Yi King »)",
       "description": "chaque niveau reçoit l'une des 60 images (15 familles d'axes × 4 bases)",
@@ -490,23 +473,6 @@
     },
     {
       "@type": "DefinedTerm",
-      "@id": "https://anibal-amiot.com/lexique.html#tiers-sectoriels-unified-patterns-v2-19",
-      "name": "tiers sectoriels (Unified Patterns v2.19)",
-      "description": "Terme cité par l'auteur ; aucune définition dans le dépôt : à fournir.",
-      "inDefinedTermSet": "https://anibal-amiot.com/lexique.html#lexique-du-depot",
-      "url": "https://anibal-amiot.com/lexique.html#tiers-sectoriels-unified-patterns-v2-19",
-      "author": {
-        "@type": "Person",
-        "name": "Anibal Amiot",
-        "url": "https://orcid.org/0009-0002-6414-9448",
-        "identifier": "https://orcid.org/0009-0002-6414-9448"
-      },
-      "dateCreated": "2026-12-03",
-      "inLanguage": "fr",
-      "termCode": "sans définition formelle"
-    },
-    {
-      "@type": "DefinedTerm",
       "@id": "https://anibal-amiot.com/lexique.html#calque",
       "name": "calque",
       "description": "chaque niveau reçoit l'une des 60 images (15 familles d'axes × 4 bases), soit 360 calques en tout",
@@ -643,57 +609,6 @@
     },
     {
       "@type": "DefinedTerm",
-      "@id": "https://anibal-amiot.com/lexique.html#loi-du-tiers",
-      "name": "loi du tiers",
-      "description": "mon expression d'un principe pour le choix du 6/6/12/12 dans un carré de six et aboutir à mes 8 ou 16 carrés magiques unified patterns, qui généralise et un critère des unified patterns",
-      "inDefinedTermSet": "https://anibal-amiot.com/lexique.html#lexique-du-depot",
-      "url": "https://anibal-amiot.com/lexique.html#loi-du-tiers",
-      "author": {
-        "@type": "Person",
-        "name": "Anibal Amiot",
-        "url": "https://orcid.org/0009-0002-6414-9448",
-        "identifier": "https://orcid.org/0009-0002-6414-9448"
-      },
-      "dateCreated": "2026-12-03",
-      "inLanguage": "fr",
-      "termCode": "défini par l'auteur, Anibal Amiot, 3 déc. 2026"
-    },
-    {
-      "@type": "DefinedTerm",
-      "@id": "https://anibal-amiot.com/lexique.html#famille-d-axes-15-combinaisons-des-4-bases",
-      "name": "famille d'axes (15 : combinaisons des 4 bases)",
-      "description": "15 familles d'axes × 4 bases",
-      "inDefinedTermSet": "https://anibal-amiot.com/lexique.html#lexique-du-depot",
-      "url": "https://anibal-amiot.com/lexique.html#famille-d-axes-15-combinaisons-des-4-bases",
-      "author": {
-        "@type": "Person",
-        "name": "Anibal Amiot",
-        "url": "https://orcid.org/0009-0002-6414-9448",
-        "identifier": "https://orcid.org/0009-0002-6414-9448"
-      },
-      "dateCreated": "2026-12-03",
-      "inLanguage": "fr",
-      "termCode": "défini par l'auteur, Anibal Amiot, 3 déc. 2026"
-    },
-    {
-      "@type": "DefinedTerm",
-      "@id": "https://anibal-amiot.com/lexique.html#famille-d-axes-16-niveaux-t0-t3-natures",
-      "name": "famille d'axes (16 : niveaux T0–T3 × natures)",
-      "description": "les seize familles d'axes",
-      "inDefinedTermSet": "https://anibal-amiot.com/lexique.html#lexique-du-depot",
-      "url": "https://anibal-amiot.com/lexique.html#famille-d-axes-16-niveaux-t0-t3-natures",
-      "author": {
-        "@type": "Person",
-        "name": "Anibal Amiot",
-        "url": "https://orcid.org/0009-0002-6414-9448",
-        "identifier": "https://orcid.org/0009-0002-6414-9448"
-      },
-      "dateCreated": "2026-10-01",
-      "inLanguage": "fr",
-      "termCode": "défini par l'auteur, Anibal Amiot, 3 déc. 2026"
-    },
-    {
-      "@type": "DefinedTerm",
       "@id": "https://anibal-amiot.com/lexique.html#gamme",
       "name": "gamme",
       "description": "Gamme = motifs (64 motifs, six lectures)",
@@ -733,6 +648,227 @@
       "description": "Cas particulier d'unified pattern, en trois niveaux : (1) unifié : g ∘ σ = π ∘ g ; (2) admissible : unifié, invariant par les quatre miroirs (groupe H d'ordre 8) et 48 cases de chaque teinte ; (3) parfaite : admissible avec une lecture binaire de 576 bits définie, ce qui force 72 cases claires et 72 foncées.",
       "inDefinedTermSet": "https://anibal-amiot.com/lexique.html#lexique-du-depot",
       "url": "https://anibal-amiot.com/lexique.html#grille-parfaite",
+      "author": {
+        "@type": "Person",
+        "name": "Anibal Amiot",
+        "url": "https://orcid.org/0009-0002-6414-9448",
+        "identifier": "https://orcid.org/0009-0002-6414-9448"
+      },
+      "dateCreated": "2026-12-03",
+      "inLanguage": "fr",
+      "termCode": "défini par l'auteur, Anibal Amiot, 3 déc. 2026"
+    },
+    {
+      "@type": "DefinedTerm",
+      "@id": "https://anibal-amiot.com/lexique.html#niveau",
+      "name": "niveau",
+      "description": "un carré de 12 × 12 cases est partagé en six niveaux de 24 cases",
+      "inDefinedTermSet": "https://anibal-amiot.com/lexique.html#lexique-du-depot",
+      "url": "https://anibal-amiot.com/lexique.html#niveau",
+      "author": {
+        "@type": "Person",
+        "name": "Anibal Amiot",
+        "url": "https://orcid.org/0009-0002-6414-9448",
+        "identifier": "https://orcid.org/0009-0002-6414-9448"
+      },
+      "dateCreated": "2026-12-03",
+      "inLanguage": "fr",
+      "termCode": "défini par l'auteur, Anibal Amiot, 3 déc. 2026"
+    },
+    {
+      "@type": "DefinedTerm",
+      "@id": "https://anibal-amiot.com/lexique.html#loi-du-tiers",
+      "name": "loi du tiers",
+      "description": "mon expression d'un principe pour le choix du 6/6/12/12 dans un carré de six et aboutir à mes 8 ou 16 carrés magiques unified patterns, qui généralise et un critère des unified patterns",
+      "inDefinedTermSet": "https://anibal-amiot.com/lexique.html#lexique-du-depot",
+      "url": "https://anibal-amiot.com/lexique.html#loi-du-tiers",
+      "author": {
+        "@type": "Person",
+        "name": "Anibal Amiot",
+        "url": "https://orcid.org/0009-0002-6414-9448",
+        "identifier": "https://orcid.org/0009-0002-6414-9448"
+      },
+      "dateCreated": "2026-12-03",
+      "inLanguage": "fr",
+      "termCode": "défini par l'auteur, Anibal Amiot, 3 déc. 2026"
+    },
+    {
+      "@type": "DefinedTerm",
+      "@id": "https://anibal-amiot.com/lexique.html#tiers-sectoriels",
+      "name": "tiers sectoriels",
+      "description": "On partage l'octant 0 ≤ y ≤ x, x + y ≤ n par des rayons issus du centre. Dans chaque secteur, les trois teintes occupent trois aires égales, avec une dominance périphérique non constante. Les coupes font partie de la définition du corpus (à l'ordre 18, y = x/2 ; à l'ordre 30, coupes en (24,6), (21,9), (18,12)). À distinguer des tiers régionaux (un tiers de l'aire par teinte dans le losange |x|+|y| ≤ r, Proposition 19) et de la loi du tiers (6/6/12/12 → 12/12/12). Comptes : ordre 18, 172 motifs ; ordre 30, 379 920 = 16 × 23 745.",
+      "inDefinedTermSet": "https://anibal-amiot.com/lexique.html#lexique-du-depot",
+      "url": "https://anibal-amiot.com/lexique.html#tiers-sectoriels",
+      "author": {
+        "@type": "Person",
+        "name": "Anibal Amiot",
+        "url": "https://orcid.org/0009-0002-6414-9448",
+        "identifier": "https://orcid.org/0009-0002-6414-9448"
+      },
+      "dateCreated": "2026-12-03",
+      "inLanguage": "fr",
+      "termCode": "défini par l'auteur, Anibal Amiot, 3 déc. 2026 — version de travail, non publiée"
+    },
+    {
+      "@type": "DefinedTerm",
+      "@id": "https://anibal-amiot.com/lexique.html#tiers-regionaux",
+      "name": "tiers régionaux",
+      "description": "un tiers de l'aire par teinte dans le losange |x|+|y| ≤ r, Proposition 19",
+      "inDefinedTermSet": "https://anibal-amiot.com/lexique.html#lexique-du-depot",
+      "url": "https://anibal-amiot.com/lexique.html#tiers-regionaux",
+      "author": {
+        "@type": "Person",
+        "name": "Anibal Amiot",
+        "url": "https://orcid.org/0009-0002-6414-9448",
+        "identifier": "https://orcid.org/0009-0002-6414-9448"
+      },
+      "dateCreated": "2026-12-03",
+      "inLanguage": "fr",
+      "termCode": "défini par l'auteur, Anibal Amiot, 3 déc. 2026 — version de travail, non publiée"
+    },
+    {
+      "@type": "DefinedTerm",
+      "@id": "https://anibal-amiot.com/lexique.html#famille-d-axes-15-combinaisons-des-4-bases",
+      "name": "famille d'axes (15 : combinaisons des 4 bases)",
+      "description": "15 familles d'axes × 4 bases",
+      "inDefinedTermSet": "https://anibal-amiot.com/lexique.html#lexique-du-depot",
+      "url": "https://anibal-amiot.com/lexique.html#famille-d-axes-15-combinaisons-des-4-bases",
+      "author": {
+        "@type": "Person",
+        "name": "Anibal Amiot",
+        "url": "https://orcid.org/0009-0002-6414-9448",
+        "identifier": "https://orcid.org/0009-0002-6414-9448"
+      },
+      "dateCreated": "2026-12-03",
+      "inLanguage": "fr",
+      "termCode": "défini par l'auteur, Anibal Amiot, 3 déc. 2026"
+    },
+    {
+      "@type": "DefinedTerm",
+      "@id": "https://anibal-amiot.com/lexique.html#famille-d-axes-16-niveaux-t0-t3-natures",
+      "name": "famille d'axes (16 : niveaux T0–T3 × natures)",
+      "description": "les seize familles d'axes",
+      "inDefinedTermSet": "https://anibal-amiot.com/lexique.html#lexique-du-depot",
+      "url": "https://anibal-amiot.com/lexique.html#famille-d-axes-16-niveaux-t0-t3-natures",
+      "author": {
+        "@type": "Person",
+        "name": "Anibal Amiot",
+        "url": "https://orcid.org/0009-0002-6414-9448",
+        "identifier": "https://orcid.org/0009-0002-6414-9448"
+      },
+      "dateCreated": "2026-10-01",
+      "inLanguage": "fr",
+      "termCode": "défini par l'auteur, Anibal Amiot, 3 déc. 2026"
+    },
+    {
+      "@type": "DefinedTerm",
+      "@id": "https://anibal-amiot.com/lexique.html#trigramme",
+      "name": "trigramme",
+      "description": "Groupe de trois traits (trois niveaux), moitié d'un hexagramme ; huit trigrammes, trois bits.",
+      "inDefinedTermSet": "https://anibal-amiot.com/lexique.html#lexique-du-depot",
+      "url": "https://anibal-amiot.com/lexique.html#trigramme",
+      "author": {
+        "@type": "Person",
+        "name": "Anibal Amiot",
+        "url": "https://orcid.org/0009-0002-6414-9448",
+        "identifier": "https://orcid.org/0009-0002-6414-9448"
+      },
+      "dateCreated": "2026-12-03",
+      "inLanguage": "fr",
+      "termCode": "défini par l'auteur, Anibal Amiot, 3 déc. 2026"
+    },
+    {
+      "@type": "DefinedTerm",
+      "@id": "https://anibal-amiot.com/lexique.html#steganographie",
+      "name": "stéganographie",
+      "description": "Cacher l'existence d'un message dans un autre support ; dans le projet : placer une information dans une grille de carrés selon un référent, lisible avec la clé, illisible sans. À distinguer de la cryptologie (rendre le contenu illisible, même visible).",
+      "inDefinedTermSet": "https://anibal-amiot.com/lexique.html#lexique-du-depot",
+      "url": "https://anibal-amiot.com/lexique.html#steganographie",
+      "author": {
+        "@type": "Person",
+        "name": "Anibal Amiot",
+        "url": "https://orcid.org/0009-0002-6414-9448",
+        "identifier": "https://orcid.org/0009-0002-6414-9448"
+      },
+      "dateCreated": "2026-12-03",
+      "inLanguage": "fr",
+      "termCode": "défini par l'auteur, Anibal Amiot, 3 déc. 2026"
+    },
+    {
+      "@type": "DefinedTerm",
+      "@id": "https://anibal-amiot.com/lexique.html#pavage-tessellation",
+      "name": "pavage (tessellation)",
+      "description": "Recouvrement du plan par répétition d'une cellule ; ici la cellule 12×12 se répète par translation ; deux grilles qui diffèrent d'un demi-décalage donnent le même pavage (512 grilles, 256 pavages).",
+      "inDefinedTermSet": "https://anibal-amiot.com/lexique.html#lexique-du-depot",
+      "url": "https://anibal-amiot.com/lexique.html#pavage-tessellation",
+      "author": {
+        "@type": "Person",
+        "name": "Anibal Amiot",
+        "url": "https://orcid.org/0009-0002-6414-9448",
+        "identifier": "https://orcid.org/0009-0002-6414-9448"
+      },
+      "dateCreated": "2026-12-03",
+      "inLanguage": "fr",
+      "termCode": "défini par l'auteur, Anibal Amiot, 3 déc. 2026"
+    },
+    {
+      "@type": "DefinedTerm",
+      "@id": "https://anibal-amiot.com/lexique.html#cellule",
+      "name": "cellule",
+      "description": "Le carré 12×12 (144 cases) qui se répète pour former le pavage ; une « case » est un des 144 carrés élémentaires.",
+      "inDefinedTermSet": "https://anibal-amiot.com/lexique.html#lexique-du-depot",
+      "url": "https://anibal-amiot.com/lexique.html#cellule",
+      "author": {
+        "@type": "Person",
+        "name": "Anibal Amiot",
+        "url": "https://orcid.org/0009-0002-6414-9448",
+        "identifier": "https://orcid.org/0009-0002-6414-9448"
+      },
+      "dateCreated": "2026-12-03",
+      "inLanguage": "fr",
+      "termCode": "défini par l'auteur, Anibal Amiot, 3 déc. 2026"
+    },
+    {
+      "@type": "DefinedTerm",
+      "@id": "https://anibal-amiot.com/lexique.html#teinte",
+      "name": "teinte",
+      "description": "Une des classes de couleur d'un motif : trois dans le tricolore, une dans le monochrome ; la teinte fixe reste en place au demi-décalage, les autres s'échangent.",
+      "inDefinedTermSet": "https://anibal-amiot.com/lexique.html#lexique-du-depot",
+      "url": "https://anibal-amiot.com/lexique.html#teinte",
+      "author": {
+        "@type": "Person",
+        "name": "Anibal Amiot",
+        "url": "https://orcid.org/0009-0002-6414-9448",
+        "identifier": "https://orcid.org/0009-0002-6414-9448"
+      },
+      "dateCreated": "2026-12-03",
+      "inLanguage": "fr",
+      "termCode": "défini par l'auteur, Anibal Amiot, 3 déc. 2026"
+    },
+    {
+      "@type": "DefinedTerm",
+      "@id": "https://anibal-amiot.com/lexique.html#plaque",
+      "name": "plaque",
+      "description": "Une des 360 plaques ajourées du Chapitre VIII (Le Jeu), empilées sur trois tiges, une par niveau ; 360 = 60 images × 6 niveaux, 24 cases par niveau.",
+      "inDefinedTermSet": "https://anibal-amiot.com/lexique.html#lexique-du-depot",
+      "url": "https://anibal-amiot.com/lexique.html#plaque",
+      "author": {
+        "@type": "Person",
+        "name": "Anibal Amiot",
+        "url": "https://orcid.org/0009-0002-6414-9448",
+        "identifier": "https://orcid.org/0009-0002-6414-9448"
+      },
+      "dateCreated": "2026-12-03",
+      "inLanguage": "fr",
+      "termCode": "défini par l'auteur, Anibal Amiot, 3 déc. 2026"
+    },
+    {
+      "@type": "DefinedTerm",
+      "@id": "https://anibal-amiot.com/lexique.html#figures-de-chladni",
+      "name": "figures de Chladni",
+      "description": "Dessins que forme du sable sur une plaque vibrante, rassemblé le long des lignes nodales (E. Chladni, 1787) ; dans mes notes, les axes du système sont les lignes nodales de modes d'une plaque carrée.",
+      "inDefinedTermSet": "https://anibal-amiot.com/lexique.html#lexique-du-depot",
+      "url": "https://anibal-amiot.com/lexique.html#figures-de-chladni",
       "author": {
         "@type": "Person",
         "name": "Anibal Amiot",

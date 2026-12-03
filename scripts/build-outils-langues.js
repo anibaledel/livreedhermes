@@ -394,6 +394,16 @@ function pageTraduite(p, lang, cfg, src) {
   const fichier = `${cfg.dossier}index.html`;
   const prefixe = '../'.repeat(cfg.dossier.split('/').filter(Boolean).length);
   let s = src;
+  // prompt 332 : l'alt des images de carrés porte la queue « carré magique, stéganographie, cryptologie » (tools/ajouter_termes_images.py). La table des textes décrit
+  // l'alt SANS elle : on la retire des images qui la portent (on retient leur rang), puis on la repose dans la langue de la page, sur les mêmes images.
+  // prompt 332 : la phrase-réponse et le bloc de questions (tools/appliquer_pages_questions.py) sont écrits en français pour la page française ; la page traduite ne les reprend pas
+  // (leurs liens visent les pages françaises) en attendant leur traduction
+  s = s.replace(/\n?[ \t]*<!-- @reponse:start[\s\S]*?<!-- @reponse:end -->/, '').replace(/\n?<!-- @faq:start[\s\S]*?<!-- @faq:end -->/, '');
+  // la ligne « Définitions au lexique » (liens vers les ancres françaises) devient, dans la page traduite, le lien vers le lexique de sa langue (règle de tools/check_langue_des_liens.mjs)
+  s = s.replace(/<p class="lex-defs"[^>]*>[\s\S]*?<\/p>/, () => require('./synonymes.js').lienDefinitions(lang));
+  const QUEUE_FR = ' — carré magique, stéganographie, cryptologie';
+  const rangsQueue = [];
+  s = s.replace(/<img\b[^>]*>/g, (tag) => { const k = rangsQueue.length; const avec = tag.includes(`${QUEUE_FR}"`); rangsQueue.push(avec); return avec ? tag.replace(`${QUEUE_FR}"`, '"') : tag; });
   s = s.replace(/<html([^>]*)\slang="fr"/, `<html$1 lang="${hreflangDeCode(lang)}"`);
 
   // 1 et 2 — pages À DICTIONNAIRE (étape 1) : la langue fixée, et le texte que
@@ -476,6 +486,10 @@ function pageTraduite(p, lang, cfg, src) {
     const courant = l === lang ? ' active" aria-current="page' : '';
     return `<a class="app-lang-btn${courant}" href="${cible}" hreflang="${hreflangDeCode(l)}" lang="${hreflangDeCode(l)}">${txt}</a>`;
   });
+
+  // 5 bis — la queue des alt, dans la langue de la page (data/synonymes.json : carre, secret_liste)
+  { const SYN = require(path.join(ROOT, 'data/synonymes.json')).concepts; const queue = [SYN.carre[lang][0], ...SYN.secret_liste[lang]].join(', '); let k = 0;
+    s = s.replace(/<img\b[^>]*>/g, (tag) => (rangsQueue[k++] ? tag.replace(/\balt="([^"]*)"/, (m, alt) => `alt="${alt} — ${queue}"`) : tag)); }
 
   // 6. les chemins
   s = prefixer(s, prefixe, lang);

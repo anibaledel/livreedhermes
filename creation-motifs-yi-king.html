@@ -839,7 +839,7 @@ function familyGroupOf(layerKey){ return layerKey.slice(0, layerKey.lastIndexOf(
 function familyTypeOf(layerKey){ return PAIRES_1770.familles[familyGroupOf(layerKey)] ?? null; }
 // Théorèmes 3 et 4 : formule fermée, pas une table. 'ALL'/'NONE' pour les paires
 // de même type ; un tableau de 4 indices pour les types opposés, selon le type de
-// la couche qui joue le rôle de A (celle qui reçoit trait=1, ici gridYang/Créateur).
+// la base qui joue le rôle de A (celle qui reçoit trait=1, ici gridYang/Créateur).
 function closingSet(typeA, typeB){
   if(!typeA || !typeB) return null;
   if(typeA === typeB) return typeA === 'yang' ? 'ALL' : 'NONE';

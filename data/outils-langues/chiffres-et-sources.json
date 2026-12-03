@@ -9,7 +9,7 @@
    "source": "nav-tiles (chiffres-et-sources)"
   },
   {
-   "fr": "Chaque chiffre du site, le script du dépôt qui le reproduit et la ligne qu'il imprime : 2 croix ansées, 256 carrés solaires, 360 calques, 512 grilles unifiées.",
+   "fr": "Recherche vérifiable : travaux horodatés. Chaque chiffre du site, le script du dépôt qui le reproduit et la ligne qu'il imprime : 2 croix ansées, 256 carrés solaires, 360 calques, 512 grilles unifiées.",
    "en": "Every figure on the site, the repository script that reproduces it and the line it prints: 2 ansate crosses, 256 solar squares, 360 layers, 512 unified grids.",
    "es": "Cada cifra del sitio, el script del repositorio que la reproduce y la línea que imprime: 2 cruces ansadas, 256 cuadrados solares, 360 capas, 512 rejillas unificadas.",
    "th": "ตัวเลขทุกตัวบนเว็บไซต์ สคริปต์ในคลังโค้ดที่สร้างซ้ำได้ และบรรทัดที่สคริปต์พิมพ์ออกมา: กางเขนหูหิ้ว 2 แบบ จัตุรัสสุริยะ 256 แบบ แผ่นลาย 360 แผ่น ตารางรวมเป็นหนึ่ง 512 แบบ",
@@ -156,11 +156,11 @@
    "source": "SANS SOURCE"
   },
   {
-   "fr": "<td>normes AES-256-GCM et XChaCha20-Poly1305</td>",
-   "en": "<td>AES-256-GCM and XChaCha20-Poly1305 standards</td>",
-   "es": "<td>normas AES-256-GCM y XChaCha20-Poly1305</td>",
+   "fr": "<td>taille standard, pas de script : normes AES-256-GCM et XChaCha20-Poly1305</td>",
+   "en": "<td>standard size, no script: AES-256-GCM and XChaCha20-Poly1305 standards</td>",
+   "es": "<td>tamaño estándar, sin script: normas AES-256-GCM y XChaCha20-Poly1305</td>",
    "th": "<td>มาตรฐาน AES-256-GCM และ XChaCha20-Poly1305</td>",
-   "source": "SANS SOURCE"
+   "source": "SANS SOURCE : fr mis à jour avec la page (décision de l'auteur du 3 déc. 2026 : « taille standard ») ; en, es écrits pour ce lot ; th inchangé (ancien texte) — à relire"
   },
   {
    "fr": "<td>figures bicolores distinctes par XOR de 16 instances d'axes, grain triangle / grain case</td>",
@@ -399,6 +399,118 @@
    "es": "<td>distancia mínima al centro de la celda 12×12 de los seis niveles, estrictamente creciente (0,71; 2,12; 2,55; 3,54; 3,81; 4,53): el trazo 1 de un hexagrama es el nivel 1, que contiene el centro, el trazo 6 el nivel 6, el más periférico; casillas en el borde: 12, 0, 8, 8, 0, 16 (solo los trazos 2 y 5 no tocan el borde); los trazos 1 a 3 forman el trigrama inferior («interior»), los trazos 4 a 6 el superior («exterior»)</td>",
    "th": "<td>ระยะต่ำสุดจากจุดศูนย์กลางของเซลล์ 12×12 ของทั้งหกระดับ เพิ่มขึ้นอย่างเคร่งครัด (0.71; 2.12; 2.55; 3.54; 3.81; 4.53): เส้นที่ 1 ของฉักลักษณ์คือระดับ 1 ซึ่งมีจุดศูนย์กลาง เส้นที่ 6 คือระดับ 6 ซึ่งอยู่รอบนอกที่สุด; ช่องที่อยู่ขอบ: 12, 0, 8, 8, 0, 16 (เฉพาะเส้นที่ 2 และ 5 ที่ไม่แตะขอบ); เส้นที่ 1–3 เป็นไตรแกรมล่าง («ภายใน») เส้นที่ 4–6 เป็นไตรแกรมบน («ภายนอก»)</td>",
    "source": "SANS SOURCE"
+  },
+  {
+   "fr": "<td>donnée de définition (le livre ; <code>check_livres.py</code> échoue si elle change) — <a href=\"https://doi.org/10.5281/zenodo.22722485\">Zenodo</a></td>",
+   "en": "<td>defining datum (the book; <code>check_livres.py</code> fails if it changes) — <a href=\"https://doi.org/10.5281/zenodo.22722485\">Zenodo</a></td>",
+   "es": "<td>donnée de définition (le livre ; <code>check_livres.py</code> échoue si elle change) — <a href=\"https://doi.org/10.5281/zenodo.22722485\">Zenodo</a></td>",
+   "th": "<td>donnée de définition (le livre ; <code>check_livres.py</code> échoue si elle change) — <a href=\"https://doi.org/10.5281/zenodo.22722485\">Zenodo</a></td>",
+   "source": "SANS SOURCE : en = texte écrit pour le lot 330 (3 décembre 2026) ; es et th = français conservé en attendant la traduction (à traduire, TODO-RELECTURE.md)"
+  },
+  {
+   "fr": "<td>6 400</td>",
+   "en": "<td>6,400</td>",
+   "es": "<td>6 400</td>",
+   "th": "<td>6 400</td>",
+   "source": "SANS SOURCE : en = texte écrit pour le lot 330 (3 décembre 2026) ; es et th = français conservé en attendant la traduction (à traduire, TODO-RELECTURE.md)"
+  },
+  {
+   "fr": "<td>grilles parfaites sur 15 cubes : 63 supports, 23 296 grilles admissibles, 5 702 lectures distinctes</td>",
+   "en": "<td>perfect grids on 15 cubes: 63 supports, 23,296 admissible grids, 5,702 distinct readings</td>",
+   "es": "<td>grilles parfaites sur 15 cubes : 63 supports, 23 296 grilles admissibles, 5 702 lectures distinctes</td>",
+   "th": "<td>grilles parfaites sur 15 cubes : 63 supports, 23 296 grilles admissibles, 5 702 lectures distinctes</td>",
+   "source": "SANS SOURCE : en = texte écrit pour le lot 330 (3 décembre 2026) ; es et th = français conservé en attendant la traduction (à traduire, TODO-RELECTURE.md)"
+  },
+  {
+   "fr": "<td>grilles parfaites sur 5 cubes : 19 supports, 2 368 grilles admissibles, 516 lectures distinctes</td>",
+   "en": "<td>perfect grids on 5 cubes: 19 supports, 2,368 admissible grids, 516 distinct readings</td>",
+   "es": "<td>grilles parfaites sur 5 cubes : 19 supports, 2 368 grilles admissibles, 516 lectures distinctes</td>",
+   "th": "<td>grilles parfaites sur 5 cubes : 19 supports, 2 368 grilles admissibles, 516 lectures distinctes</td>",
+   "source": "SANS SOURCE : en = texte écrit pour le lot 330 (3 décembre 2026) ; es et th = français conservé en attendant la traduction (à traduire, TODO-RELECTURE.md)"
+  },
+  {
+   "fr": "<td>3 488</td>",
+   "en": "<td>3,488</td>",
+   "es": "<td>3 488</td>",
+   "th": "<td>3 488</td>",
+   "source": "SANS SOURCE : en = texte écrit pour le lot 330 (3 décembre 2026) ; es et th = français conservé en attendant la traduction (à traduire, TODO-RELECTURE.md)"
+  },
+  {
+   "fr": "<td>formes distinctes, les deux placements réunis (6 976 grilles)</td>",
+   "en": "<td>distinct forms, both placements together (6,976 grids)</td>",
+   "es": "<td>formes distinctes, les deux placements réunis (6 976 grilles)</td>",
+   "th": "<td>formes distinctes, les deux placements réunis (6 976 grilles)</td>",
+   "source": "SANS SOURCE : en = texte écrit pour le lot 330 (3 décembre 2026) ; es et th = français conservé en attendant la traduction (à traduire, TODO-RELECTURE.md)"
+  },
+  {
+   "fr": "<td>3 200</td>",
+   "en": "<td>3,200</td>",
+   "es": "<td>3 200</td>",
+   "th": "<td>3 200</td>",
+   "source": "SANS SOURCE : en = texte écrit pour le lot 330 (3 décembre 2026) ; es et th = français conservé en attendant la traduction (à traduire, TODO-RELECTURE.md)"
+  },
+  {
+   "fr": "<td>Les 3 200 formes 12 × 12 à trois couleurs dont les quatre axes de miroir passent par le centre des cases</td>",
+   "en": "<td>three-colour forms with four mirror axes through cell centres (data deposit, version 1.0.0)</td>",
+   "es": "<td>Les 3 200 formes 12 × 12 à trois couleurs dont les quatre axes de miroir passent par le centre des cases</td>",
+   "th": "<td>Les 3 200 formes 12 × 12 à trois couleurs dont les quatre axes de miroir passent par le centre des cases</td>",
+   "source": "SANS SOURCE : en = texte écrit pour le lot 330 (3 décembre 2026) ; es et th = français conservé en attendant la traduction (à traduire, TODO-RELECTURE.md)"
+  },
+  {
+   "fr": "<td>La famille des 288 pavages 12 × 12 à trois couleurs qui ont quatre axes de miroir, un seul motif, 48 / 48 / 48 cases par couleur, lisibles par la lecture binaire du corpus : 32 formes du corpus et 256 nouvelles</td>",
+   "en": "<td>four-mirror-axis forms with a single motif, 48 / 48 / 48 cells per colour: 32 from the corpus and 256 new (deposit v1.3)</td>",
+   "es": "<td>La famille des 288 pavages 12 × 12 à trois couleurs qui ont quatre axes de miroir, un seul motif, 48 / 48 / 48 cases par couleur, lisibles par la lecture binaire du corpus : 32 formes du corpus et 256 nouvelles</td>",
+   "th": "<td>La famille des 288 pavages 12 × 12 à trois couleurs qui ont quatre axes de miroir, un seul motif, 48 / 48 / 48 cases par couleur, lisibles par la lecture binaire du corpus : 32 formes du corpus et 256 nouvelles</td>",
+   "source": "SANS SOURCE : en = texte écrit pour le lot 330 (3 décembre 2026) ; es et th = français conservé en attendant la traduction (à traduire, TODO-RELECTURE.md)"
+  },
+  {
+   "fr": "<td>spectres : coque K = 32 de la teinte fixe du corpus (poids 0,5) — affirmé, sans ligne imprimée ici</td>",
+   "en": "<td>spectra: shell K = 32 of the corpus fixed tint (weight 0.5) — asserted, no printed line here</td>",
+   "es": "<td>spectres : coque K = 32 de la teinte fixe du corpus (poids 0,5) — affirmé, sans ligne imprimée ici</td>",
+   "th": "<td>spectres : coque K = 32 de la teinte fixe du corpus (poids 0,5) — affirmé, sans ligne imprimée ici</td>",
+   "source": "SANS SOURCE : en = texte écrit pour le lot 330 (3 décembre 2026) ; es et th = français conservé en attendant la traduction (à traduire, TODO-RELECTURE.md)"
+  },
+  {
+   "fr": "<td>affirmé : <a href=\"https://zenodo.org/doi/10.5281/zenodo.24631961\">archive Zenodo v2.16</a></td>",
+   "en": "<td>asserted: <a href=\"https://zenodo.org/doi/10.5281/zenodo.24631961\">Zenodo v2.16 archive</a></td>",
+   "es": "<td>affirmé : <a href=\"https://zenodo.org/doi/10.5281/zenodo.24631961\">archive Zenodo v2.16</a></td>",
+   "th": "<td>affirmé : <a href=\"https://zenodo.org/doi/10.5281/zenodo.24631961\">archive Zenodo v2.16</a></td>",
+   "source": "SANS SOURCE : en = texte écrit pour le lot 330 (3 décembre 2026) ; es et th = français conservé en attendant la traduction (à traduire, TODO-RELECTURE.md)"
+  },
+  {
+   "fr": "<td>spectres : coque K = 128 de la teinte fixe du corpus (poids 0,5) — affirmé, sans ligne imprimée ici</td>",
+   "en": "<td>spectra: shell K = 128 of the corpus fixed tint (weight 0.5) — asserted, no printed line here</td>",
+   "es": "<td>spectres : coque K = 128 de la teinte fixe du corpus (poids 0,5) — affirmé, sans ligne imprimée ici</td>",
+   "th": "<td>spectres : coque K = 128 de la teinte fixe du corpus (poids 0,5) — affirmé, sans ligne imprimée ici</td>",
+   "source": "SANS SOURCE : en = texte écrit pour le lot 330 (3 décembre 2026) ; es et th = français conservé en attendant la traduction (à traduire, TODO-RELECTURE.md)"
+  },
+  {
+   "fr": "<td>spectres de contraste distincts : 96 pour le corpus de 512 grilles, 285 pour les 288 formes, 3 200 pour les 3 200 formes ; teintes fixes distinctes : 1, 5 et 15</td>",
+   "en": "<td>distinct contrast spectra: 96 for the 512-grid corpus, 285 for the 288 forms, 3,200 for the 3,200 forms; distinct fixed tints: 1, 5 and 15</td>",
+   "es": "<td>spectres de contraste distincts : 96 pour le corpus de 512 grilles, 285 pour les 288 formes, 3 200 pour les 3 200 formes ; teintes fixes distinctes : 1, 5 et 15</td>",
+   "th": "<td>spectres de contraste distincts : 96 pour le corpus de 512 grilles, 285 pour les 288 formes, 3 200 pour les 3 200 formes ; teintes fixes distinctes : 1, 5 et 15</td>",
+   "source": "SANS SOURCE : en = texte écrit pour le lot 330 (3 décembre 2026) ; es et th = français conservé en attendant la traduction (à traduire, TODO-RELECTURE.md)"
+  },
+  {
+   "fr": "<h2>Les grilles unifiées 12 × 12 (code geo-pad v1.0.5)</h2>",
+   "en": "<h2>The unified 12 × 12 grids (geo-pad code v1.0.5)</h2>",
+   "es": "<h2>Les grilles unifiées 12 × 12 (code geo-pad v1.0.5)</h2>",
+   "th": "<h2>Les grilles unifiées 12 × 12 (code geo-pad v1.0.5)</h2>",
+   "source": "SANS SOURCE : en = texte écrit pour le lot 330 (3 décembre 2026) ; es et th = français conservé en attendant la traduction (à traduire, TODO-RELECTURE.md)"
+  },
+  {
+   "fr": "<p class=\"profile-text\">Le script audit297.py du paquet geo-pad (Zenodo 10.5281/zenodo.24708069, version 1.0.5) recompte les grilles parfaites sur 15 cubes et sur 5 cubes, leurs supports, leurs lectures distinctes et les formes. Sa sortie est copiée ci-dessous, lignes choisies ; le journal complet est dans le dépôt.</p>",
+   "en": "<p class=\"profile-text\">The audit297.py script of the geo-pad package (Zenodo 10.5281/zenodo.24708069, version 1.0.5) recounts the perfect grids on 15 cubes and on 5 cubes, their supports, distinct readings and forms. Its output is copied below, selected lines; the full log is in the repository.</p>",
+   "es": "<p class=\"profile-text\">Le script audit297.py du paquet geo-pad (Zenodo 10.5281/zenodo.24708069, version 1.0.5) recompte les grilles parfaites sur 15 cubes et sur 5 cubes, leurs supports, leurs lectures distinctes et les formes. Sa sortie est copiée ci-dessous, lignes choisies ; le journal complet est dans le dépôt.</p>",
+   "th": "<p class=\"profile-text\">Le script audit297.py du paquet geo-pad (Zenodo 10.5281/zenodo.24708069, version 1.0.5) recompte les grilles parfaites sur 15 cubes et sur 5 cubes, leurs supports, leurs lectures distinctes et les formes. Sa sortie est copiée ci-dessous, lignes choisies ; le journal complet est dans le dépôt.</p>",
+   "source": "SANS SOURCE : en = texte écrit pour le lot 330 (3 décembre 2026) ; es et th = français conservé en attendant la traduction (à traduire, TODO-RELECTURE.md)"
+  },
+  {
+   "fr": "<p class=\"duree\">environ 9 secondes (conteneur de session, Intel Xeon 2,10 GHz) ; journal complet : <a href=\"https://github.com/anibaledel/livreedhermes/blob/main/docs/journaux/2026-12-01/audit297-geo-pad-v1.0.5.log\">docs/journaux/2026-12-01/audit297-geo-pad-v1.0.5.log</a></p>",
+   "en": "<p class=\"duree\">about 9 seconds (session container, Intel Xeon 2.10 GHz); full log: <a href=\"https://github.com/anibaledel/livreedhermes/blob/main/docs/journaux/2026-12-01/audit297-geo-pad-v1.0.5.log\">docs/journaux/2026-12-01/audit297-geo-pad-v1.0.5.log</a></p>",
+   "es": "<p class=\"duree\">environ 9 secondes (conteneur de session, Intel Xeon 2,10 GHz) ; journal complet : <a href=\"https://github.com/anibaledel/livreedhermes/blob/main/docs/journaux/2026-12-01/audit297-geo-pad-v1.0.5.log\">docs/journaux/2026-12-01/audit297-geo-pad-v1.0.5.log</a></p>",
+   "th": "<p class=\"duree\">environ 9 secondes (conteneur de session, Intel Xeon 2,10 GHz) ; journal complet : <a href=\"https://github.com/anibaledel/livreedhermes/blob/main/docs/journaux/2026-12-01/audit297-geo-pad-v1.0.5.log\">docs/journaux/2026-12-01/audit297-geo-pad-v1.0.5.log</a></p>",
+   "source": "SANS SOURCE : en = texte écrit pour le lot 330 (3 décembre 2026) ; es et th = français conservé en attendant la traduction (à traduire, TODO-RELECTURE.md)"
   }
  ]
 }

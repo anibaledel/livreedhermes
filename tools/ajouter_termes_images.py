@@ -8,7 +8,7 @@ dans la langue de la page (prompt 332 ; décision de l'auteur, 2026-12-01 : tout
   python3 -I tools/ajouter_termes_images.py [--verifie]
 
 Images visées : (1) les planches du livre (src book-viewer/pages/<fr|en>/…), langue = celle du dossier de la planche ; (2) les autres <img> à alt non vide dont le texte parle de carré,
-grille, cases, damier, motif, pavage, hexagramme, plaque ou calque (mots anglais compris), langue = préfixe de la page. Jamais : logos, icônes, alt vide, pages engendrées de motifs,
+grille, cases, damier, motif, pavage, hexagramme, plaque ou calque (mots anglais compris), langue = préfixe de la page. Jamais : les pages d'outils traduites (engendrées par scripts/build-outils-langues.js, qui pose la queue dans la langue de la page), logos, icônes, alt vide, pages engendrées de motifs,
 formes, hexagrammes et animations (elles ont leur propre gabarit). Idempotent : une image qui porte déjà la queue n'est pas retouchée. --verifie : n'écrit rien, sort en erreur s'il reste une image visée sans la queue.
 Les termes viennent de data/synonymes.json (carre, secret_liste) ; zh, ru, pt et hi sont à relire.
 """
@@ -22,7 +22,7 @@ RACINE = Path(__file__).resolve().parent.parent
 S = json.loads((RACINE / 'data/synonymes.json').read_text(encoding='utf-8'))['concepts']
 LANGUES = ('fr', 'en', 'es', 'th', 'zh', 'ru', 'pt', 'hi', 'de', 'it', 'ja')
 RX = re.compile(r'carr[ée]|grille|cases|damier|square|grid|cells|motif|pattern|pavage|tiling|hexagram|plaque|calque|quadrat|cuadrado|cuadrícula|patrón', re.I)
-EXCLUS = re.compile(r'^(node_modules|pagefind|includes)/|^(fr/)?motifs/|^(forms|fr/formes)/|^hexagrammes/|/(hexagrams|hexagramas|esagrammi|hexagramme)/|(^|/)(animations|animaciones)/|^galerie-animations\.html$')
+EXCLUS = re.compile(r'^(node_modules|pagefind|includes)/|^(en/)?articles(\.html|/index\.html)$|^gammes\.html$|^(fr/)?motifs/|^(forms|fr/formes)/|^hexagrammes/|/(hexagrams|hexagramas|esagrammi|hexagramme)/|(^|/)(animations|animaciones)/|^galerie-animations\.html$')
 
 
 def queue(lang):
@@ -68,6 +68,8 @@ def main():
         if EXCLUS.search(rel):
             continue
         t = f.read_text(encoding='utf-8', errors='ignore')
+        if 'build-outils-langues' in t:
+            continue  # page d'outil TRADUITE : la queue des alt est posée par scripts/build-outils-langues.js d'après la page française, dans la langue de la page
         nouveau, n = traiter(rel, t)
         if n:
             total += n
