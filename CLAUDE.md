@@ -34,9 +34,10 @@ Une livraison complète contient toujours trois choses, pas seulement la version
 3. la **réponse à l'éditeur** : une lettre point par point, qui reprend chaque demande de la lettre de l'éditrice (lettre du 22 novembre, Joy Ko) et dit où et comment elle est traitée dans la nouvelle version, ou pourquoi elle ne l'est pas.
 Le PDF compilé du manuscrit est aussi attendu ; s'il n'a pas pu être compilé, la livraison le dit. Chaque pièce se livre directement à l'auteur (téléchargement), pas seulement dans le dépôt.
 
-## Quatre règles du projet
+## Cinq règles du projet
 
 - Aucune IA n'est coauteur : pas de `Co-Authored-By`, pas de lien de session ni de nom d'IA dans les commits, les descriptions de PR, les documents ou leurs métadonnées de révision (auteur des modifications suivies : « Relecture »).
 - Rien ne se supprime.
 - Rien ne se dépose ni ne se modifie sur Zenodo depuis ce dépôt : c'est le compte d'Anibal et son geste.
 - Un contrôle échoue, il ne corrige pas : l'écart est l'information.
+- On ne modifie jamais à la main une page qu'un générateur réécrit : on modifie sa source (le script `scripts/build-*.js` ou `generate-*.js`, ou le fichier de données qu'il lit), puis on relance **tous** les contrôles qui rejouent un générateur (`--verifie`), `tools/test_lisibilite_agents.mjs` et `tools/check_*`, avant tout merge. Une page qui porte un marqueur `@…:start` / `engendré par` ou qui figure dans un `--verifie` est engendrée. Le 3 décembre 2026, des alt, des descriptions et des titres écrits à la main sur des pages engendrées ont fait échouer la CI de `main` jusqu'à leur report dans les sources.

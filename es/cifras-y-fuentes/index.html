@@ -286,7 +286,7 @@
     <table class="chiffres">
       <thead><tr><th>Cifra</th><th>Lo que enuncia</th><th>Dónde se verifica</th></tr></thead>
       <tbody>
-        <tr><td>111</td><td>páginas del tratado</td><td><a href="https://doi.org/10.5281/zenodo.22722485">Zenodo</a></td></tr>
+        <tr><td>111</td><td>páginas del tratado</td><td>donnée de définition (le livre ; <code>check_livres.py</code> échoue si elle change) — <a href="https://doi.org/10.5281/zenodo.22722485">Zenodo</a></td></tr>
         <tr><td>2</td><td>cruces ansadas de orden 6</td><td><code>croix_ansee.py</code></td></tr>
         <tr><td>256</td><td>cuadrados solares de orden 6: las 256 coloraciones compatibles de las dos cruces ansadas (criterios I–IV y condición (b)), 128 por cruz — no todos los cuadrados mágicos de orden 6</td><td><code>enum_criteres.py</code>, <code>verif_protocole.py</code></td></tr>
         <tr><td>256 / 128 / 64</td><td>Corpus de referencia de las animaciones, fijado con Anibal el 19 de noviembre de 2026: 256 cuadrículas tricolores del par yang / yang_mut (4 pares de familias × 64 hexagramas), unificadas, legibles, con una lectura binaria de 72 oscuras / 72 claras que el desplazamiento (6, 6) invierte; 128 pares {motivo, negativo}; 64 clases salvo traslación toroidal. Depositado en Zenodo (versión 1.0, 20 de noviembre de 2026, CC BY-NC 4.0): DOI 10.5281/zenodo.24396534 (todas las versiones), 10.5281/zenodo.24396535 (versión 1.0).</td><td><code>corpus_256.mjs</code></td></tr>
@@ -296,17 +296,35 @@
         <tr><td>8 de 15</td><td>familias admitidas por el criterio de semidesplazamiento</td><td><code>cube_edges.py</code></td></tr>
         <tr><td>512 / 256 / 128</td><td>rejillas unificadas, teselados del plano, órbitas de simetría</td><td><code>cube_edges.py</code></td></tr>
         <tr><td>256 / 128 / 64</td><td>entre ellas, las que se cierran sobre el cubo</td><td><code>cube_edges.py</code></td></tr>
-        <tr><td>256 bits</td><td>tamaño de clave de Carter; la geometría no añade nada</td><td>normas AES-256-GCM y XChaCha20-Poly1305</td></tr>
+        <tr><td>256 bits</td><td>tamaño de clave de Carter; la geometría no añade nada</td><td>tamaño estándar, sin script: normas AES-256-GCM y XChaCha20-Poly1305</td></tr>
         <tr><td>8191 / 4095</td><td>figuras bicolores distintas por XOR de 16 instancias de ejes, grano de lectura triángulo / grano de lectura casilla</td><td><code>tools/bicolore_galerie_comptes.mjs</code></td></tr>
         <tr><td>13 / 12</td><td>rango GF(2) de las 16 instancias, grano de lectura triángulo / grano de lectura casilla — sobre C1, 12 si las figuras conservan la polaridad que la regla les da (11 si se impone clara una región de referencia, [A] §5.4); sobre C8 nada depende de la convención</td><td><code>tools/bicolore_galerie_comptes.mjs</code></td></tr>
         <tr><td>144</td><td>figuras bicolores que cierran sobre el cubo con grano de lectura casilla (π = identidad)</td><td><code>assets/bicolore-cube-c1.mjs</code></td></tr>
         <tr><td>142</td><td>motivos de la galería bicolor: las 144 cerradas, menos el liso claro y el liso oscuro</td><td><code>tools/bicolore_galerie_data.mjs</code>, <code>data/bicolore_galerie_v1.json</code></td></tr>
         <tr><td>7</td><td>familias bicolores (YIN/YIN mutante) que cierran solas sobre el cubo, acorde mínimo = 1 instancia — no confundir con otro «7» del repositorio que trata de familias YANG/YANG mutante y de una propiedad completamente distinta (rectas trazadas frente a sistemas de bandas)</td><td><code>tools/bicolore_galerie_comptes.mjs</code></td></tr>
+        <tr><td>6 400</td><td>grilles parfaites sur 15 cubes : 63 supports, 23 296 grilles admissibles, 5 702 lectures distinctes</td><td><code>audit297.py</code></td></tr>
+        <tr><td>576</td><td>grilles parfaites sur 5 cubes : 19 supports, 2 368 grilles admissibles, 516 lectures distinctes</td><td><code>audit297.py</code></td></tr>
+        <tr><td>3 488</td><td>formes distinctes, les deux placements réunis (6 976 grilles)</td><td><code>audit297.py</code></td></tr>
+        <tr><td>3 200</td><td>Les 3 200 formes 12 × 12 à trois couleurs dont les quatre axes de miroir passent par le centre des cases</td><td><code>couverture_quatre_axes.py</code></td></tr>
+        <tr><td>288</td><td>La famille des 288 pavages 12 × 12 à trois couleurs qui ont quatre axes de miroir, un seul motif, 48 / 48 / 48 cases par couleur, lisibles par la lecture binaire du corpus : 32 formes du corpus et 256 nouvelles</td><td><code>couverture_quatre_axes.py</code></td></tr>
+        <tr><td>K = 32</td><td>spectres : coque K = 32 de la teinte fixe du corpus (poids 0,5) — affirmé, sans ligne imprimée ici</td><td>affirmé : <a href="https://zenodo.org/doi/10.5281/zenodo.24631961">archive Zenodo v2.16</a></td></tr>
+        <tr><td>K = 128</td><td>spectres : coque K = 128 de la teinte fixe du corpus (poids 0,5) — affirmé, sans ligne imprimée ici</td><td>affirmé : <a href="https://zenodo.org/doi/10.5281/zenodo.24631961">archive Zenodo v2.16</a></td></tr>
+        <tr><td>96 / 285 / 3 200</td><td>spectres de contraste distincts : 96 pour le corpus de 512 grilles, 285 pour les 288 formes, 3 200 pour les 3 200 formes ; teintes fixes distinctes : 1, 5 et 15</td><td><code>spectres_de_son_unified.py</code></td></tr>
       </tbody>
     </table>
     <p class="duree">La misma tabla, legible por una máquina, con la línea impresa y el estado de cada resultado — verificado en un registro depositado en Zenodo, en un registro guardado en el repositorio, por la CI, o solo afirmado: <a href="https://anibal-amiot.com/data/resultats-etablis.json">data/resultats-etablis.json</a>.</p>
 
     <p class="faq-block-title" style="max-width:64ch;margin:46px auto 26px;padding-top:34px;border-top:1px solid var(--line);">Lo que imprime cada script</p>
+
+    <section class="profile-section">
+      <h2>Les grilles unifiées 12 × 12 (code geo-pad v1.0.5)</h2>
+      <p class="profile-text">Le script audit297.py du paquet geo-pad (Zenodo 10.5281/zenodo.24708069, version 1.0.5) recompte les grilles parfaites sur 15 cubes et sur 5 cubes, leurs supports, leurs lectures distinctes et les formes. Sa sortie est copiée ci-dessous, lignes choisies ; le journal complet est dans le dépôt.</p>
+    </section>
+    <p class="commande">python3 docs/sources/2026-12-01/geo-pad-protocole-v1.0.5/audit297.py</p>
+    <pre class="sortie">11 {'supports': 19, 'admissibles': 2368, 'parfaites': 576} cubes 5 lectures distinctes 516
+0 {'supports': 63, 'admissibles': 23296, 'parfaites': 6400} cubes 15 lectures distinctes 5702
+Grilles et formes distinctes, deux placements reunis 6976 3488</pre>
+    <p class="duree">environ 9 secondes (conteneur de session, Intel Xeon 2,10 GHz) ; journal complet : <a href="https://github.com/anibaledel/livreedhermes/blob/main/docs/journaux/2026-12-01/audit297-geo-pad-v1.0.5.log">docs/journaux/2026-12-01/audit297-geo-pad-v1.0.5.log</a></p>
 
     <section class="profile-section">
       <h2>Las dos cruces ansadas</h2>

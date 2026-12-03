@@ -1,391 +1,59 @@
 diff --git a/data/lexique.json b/data/lexique.json
-index a32aaac34..6d453134d 100644
+index 6d453134d..7793e3ac7 100644
 --- a/data/lexique.json
 +++ b/data/lexique.json
-@@ -25,7 +25,7 @@
-         "url": "https://orcid.org/0009-0002-6414-9448",
-         "identifier": "https://orcid.org/0009-0002-6414-9448"
-       },
--      "dateCreated": "2026-12-01",
-+      "dateCreated": "2026-12-03",
-       "inLanguage": "fr",
-       "termCode": "défini par l'auteur"
-     },
-@@ -42,7 +42,7 @@
-         "url": "https://orcid.org/0009-0002-6414-9448",
-         "identifier": "https://orcid.org/0009-0002-6414-9448"
-       },
--      "dateCreated": "2026-12-01",
-+      "dateCreated": "2026-12-03",
-       "inLanguage": "fr",
-       "termCode": "défini par l'auteur"
-     },
-@@ -59,23 +59,6 @@
-         "url": "https://orcid.org/0009-0002-6414-9448",
-         "identifier": "https://orcid.org/0009-0002-6414-9448"
-       },
--      "dateCreated": "2026-12-01",
--      "inLanguage": "fr",
--      "termCode": "défini par l'auteur"
--    },
+@@ -12,23 +12,6 @@
+     "identifier": "https://orcid.org/0009-0002-6414-9448"
+   },
+   "hasDefinedTerm": [
 -    {
 -      "@type": "DefinedTerm",
--      "@id": "https://anibal-amiot.com/lexique.html#monochrome",
--      "name": "monochrome",
--      "description": "Monochrome — une teinte",
+-      "@id": "https://anibal-amiot.com/lexique.html#niveau",
+-      "name": "niveau",
+-      "description": "un carré de 12 × 12 cases est partagé en six niveaux de 24 cases",
 -      "inDefinedTermSet": "https://anibal-amiot.com/lexique.html#lexique-du-depot",
--      "url": "https://anibal-amiot.com/lexique.html#monochrome",
+-      "url": "https://anibal-amiot.com/lexique.html#niveau",
 -      "author": {
 -        "@type": "Person",
 -        "name": "Anibal Amiot",
 -        "url": "https://orcid.org/0009-0002-6414-9448",
 -        "identifier": "https://orcid.org/0009-0002-6414-9448"
 -      },
-       "dateCreated": "2026-12-03",
-       "inLanguage": "fr",
-       "termCode": "défini par l'auteur"
-@@ -93,7 +76,7 @@
-         "url": "https://orcid.org/0009-0002-6414-9448",
-         "identifier": "https://orcid.org/0009-0002-6414-9448"
-       },
--      "dateCreated": "2026-12-01",
-+      "dateCreated": "2026-12-03",
-       "inLanguage": "fr",
-       "termCode": "sans définition formelle"
-     },
-@@ -144,7 +127,7 @@
-         "url": "https://orcid.org/0009-0002-6414-9448",
-         "identifier": "https://orcid.org/0009-0002-6414-9448"
-       },
--      "dateCreated": "2026-12-01",
-+      "dateCreated": "2026-12-03",
-       "inLanguage": "fr",
-       "termCode": "défini par l'auteur"
-     },
-@@ -161,7 +144,7 @@
-         "url": "https://orcid.org/0009-0002-6414-9448",
-         "identifier": "https://orcid.org/0009-0002-6414-9448"
-       },
--      "dateCreated": "2026-12-01",
-+      "dateCreated": "2026-12-03",
-       "inLanguage": "fr",
-       "termCode": "défini par l'auteur"
-     },
-@@ -280,7 +263,7 @@
-         "url": "https://orcid.org/0009-0002-6414-9448",
-         "identifier": "https://orcid.org/0009-0002-6414-9448"
-       },
--      "dateCreated": "2026-12-01",
-+      "dateCreated": "2026-12-03",
-       "inLanguage": "fr",
-       "termCode": "défini par l'auteur"
-     },
-@@ -297,7 +280,7 @@
-         "url": "https://orcid.org/0009-0002-6414-9448",
-         "identifier": "https://orcid.org/0009-0002-6414-9448"
-       },
--      "dateCreated": "2026-12-01",
-+      "dateCreated": "2026-12-03",
-       "inLanguage": "fr",
-       "termCode": "sans définition formelle"
-     },
-@@ -314,7 +297,7 @@
-         "url": "https://orcid.org/0009-0002-6414-9448",
-         "identifier": "https://orcid.org/0009-0002-6414-9448"
-       },
--      "dateCreated": "2026-12-01",
-+      "dateCreated": "2026-12-03",
-       "inLanguage": "fr",
-       "termCode": "défini par l'auteur"
-     },
-@@ -348,7 +331,7 @@
-         "url": "https://orcid.org/0009-0002-6414-9448",
-         "identifier": "https://orcid.org/0009-0002-6414-9448"
-       },
--      "dateCreated": "2026-12-01",
-+      "dateCreated": "2026-12-03",
-       "inLanguage": "fr",
-       "termCode": "défini par l'auteur"
-     },
-@@ -365,7 +348,7 @@
-         "url": "https://orcid.org/0009-0002-6414-9448",
-         "identifier": "https://orcid.org/0009-0002-6414-9448"
-       },
--      "dateCreated": "2026-12-01",
-+      "dateCreated": "2026-12-03",
-       "inLanguage": "fr",
-       "termCode": "défini par l'auteur"
-     },
-@@ -382,7 +365,7 @@
-         "url": "https://orcid.org/0009-0002-6414-9448",
-         "identifier": "https://orcid.org/0009-0002-6414-9448"
-       },
--      "dateCreated": "2026-12-01",
-+      "dateCreated": "2026-12-03",
-       "inLanguage": "fr",
-       "termCode": "défini par l'auteur"
-     },
-@@ -399,7 +382,7 @@
-         "url": "https://orcid.org/0009-0002-6414-9448",
-         "identifier": "https://orcid.org/0009-0002-6414-9448"
-       },
--      "dateCreated": "2026-12-01",
-+      "dateCreated": "2026-12-03",
-       "inLanguage": "fr",
-       "termCode": "défini par l'auteur"
-     },
-@@ -416,7 +399,7 @@
-         "url": "https://orcid.org/0009-0002-6414-9448",
-         "identifier": "https://orcid.org/0009-0002-6414-9448"
-       },
--      "dateCreated": "2026-12-01",
-+      "dateCreated": "2026-12-03",
-       "inLanguage": "fr",
-       "termCode": "défini par l'auteur"
-     },
-@@ -433,7 +416,7 @@
-         "url": "https://orcid.org/0009-0002-6414-9448",
-         "identifier": "https://orcid.org/0009-0002-6414-9448"
-       },
--      "dateCreated": "2026-12-01",
-+      "dateCreated": "2026-12-03",
-       "inLanguage": "fr",
-       "termCode": "défini par l'auteur"
-     },
-@@ -450,7 +433,7 @@
-         "url": "https://orcid.org/0009-0002-6414-9448",
-         "identifier": "https://orcid.org/0009-0002-6414-9448"
-       },
--      "dateCreated": "2026-12-01",
-+      "dateCreated": "2026-12-03",
-       "inLanguage": "fr",
-       "termCode": "défini par l'auteur"
-     },
-@@ -467,7 +450,7 @@
-         "url": "https://orcid.org/0009-0002-6414-9448",
-         "identifier": "https://orcid.org/0009-0002-6414-9448"
-       },
--      "dateCreated": "2026-12-01",
-+      "dateCreated": "2026-12-03",
-       "inLanguage": "fr",
-       "termCode": "défini par l'auteur"
-     },
-@@ -484,17 +467,17 @@
-         "url": "https://orcid.org/0009-0002-6414-9448",
-         "identifier": "https://orcid.org/0009-0002-6414-9448"
-       },
--      "dateCreated": "2026-12-01",
-+      "dateCreated": "2026-12-03",
-       "inLanguage": "fr",
-       "termCode": "défini par l'auteur"
-     },
-     {
-       "@type": "DefinedTerm",
--      "@id": "https://anibal-amiot.com/lexique.html#arithmogeometrie",
--      "name": "arithmogéométrie",
--      "description": "Arithmogéométrie : la combinaison de la géométrie et de l'arithmétique. Notion sans définition classique unique, dont la source remonte aux pythagoriciens (nombres figurés, gnomons, tétraktys). À ne pas confondre avec la géométrie arithmétique de la théorie des nombres.",
-+      "@id": "https://anibal-amiot.com/lexique.html#monochrome",
-+      "name": "monochrome",
-+      "description": "Monochrome — une teinte",
-       "inDefinedTermSet": "https://anibal-amiot.com/lexique.html#lexique-du-depot",
--      "url": "https://anibal-amiot.com/lexique.html#arithmogeometrie",
-+      "url": "https://anibal-amiot.com/lexique.html#monochrome",
-       "author": {
-         "@type": "Person",
-         "name": "Anibal Amiot",
-@@ -503,24 +486,24 @@
-       },
-       "dateCreated": "2026-12-03",
-       "inLanguage": "fr",
--      "termCode": "défini par l'auteur"
-+      "termCode": "défini par l'auteur, Anibal Amiot, 3 déc. 2026"
-     },
-     {
-       "@type": "DefinedTerm",
--      "@id": "https://anibal-amiot.com/lexique.html#loi-du-tiers",
--      "name": "loi du tiers",
--      "description": "Le système d'encodage a été étudié et vérifié pour l'harmonie 12/12/6/6 (quatre matrices de remplissage réparties en deux paires de 12 et deux paires de 6 éléments).",
-+      "@id": "https://anibal-amiot.com/lexique.html#tiers-sectoriels-unified-patterns-v2-19",
-+      "name": "tiers sectoriels (Unified Patterns v2.19)",
-+      "description": "Terme cité par l'auteur ; aucune définition dans le dépôt : à fournir.",
-       "inDefinedTermSet": "https://anibal-amiot.com/lexique.html#lexique-du-depot",
--      "url": "https://anibal-amiot.com/lexique.html#loi-du-tiers",
-+      "url": "https://anibal-amiot.com/lexique.html#tiers-sectoriels-unified-patterns-v2-19",
-       "author": {
-         "@type": "Person",
-         "name": "Anibal Amiot",
-         "url": "https://orcid.org/0009-0002-6414-9448",
-         "identifier": "https://orcid.org/0009-0002-6414-9448"
-       },
--      "dateCreated": "2026-12-01",
-+      "dateCreated": "2026-12-03",
-       "inLanguage": "fr",
--      "termCode": "défini par l'auteur"
-+      "termCode": "sans définition formelle"
-     },
-     {
-       "@type": "DefinedTerm",
-@@ -535,9 +518,9 @@
-         "url": "https://orcid.org/0009-0002-6414-9448",
-         "identifier": "https://orcid.org/0009-0002-6414-9448"
-       },
--      "dateCreated": "2026-12-01",
-+      "dateCreated": "2026-12-03",
-       "inLanguage": "fr",
--      "termCode": "défini par l'auteur"
-+      "termCode": "défini par l'auteur, Anibal Amiot, 3 déc. 2026"
-     },
-     {
-       "@type": "DefinedTerm",
-@@ -552,9 +535,9 @@
-         "url": "https://orcid.org/0009-0002-6414-9448",
-         "identifier": "https://orcid.org/0009-0002-6414-9448"
-       },
--      "dateCreated": "2026-12-01",
-+      "dateCreated": "2026-12-03",
-       "inLanguage": "fr",
--      "termCode": "défini par l'auteur"
-+      "termCode": "défini par l'auteur, Anibal Amiot, 3 déc. 2026"
-     },
-     {
-       "@type": "DefinedTerm",
-@@ -571,7 +554,7 @@
-       },
-       "dateCreated": "2026-11-24",
-       "inLanguage": "fr",
--      "termCode": "défini par l'auteur"
-+      "termCode": "défini par l'auteur, Anibal Amiot, 3 déc. 2026"
-     },
-     {
-       "@type": "DefinedTerm",
-@@ -586,26 +569,9 @@
-         "url": "https://orcid.org/0009-0002-6414-9448",
-         "identifier": "https://orcid.org/0009-0002-6414-9448"
-       },
--      "dateCreated": "2026-12-01",
+-      "dateCreated": "2026-12-03",
 -      "inLanguage": "fr",
 -      "termCode": "défini par l'auteur"
 -    },
+     {
+       "@type": "DefinedTerm",
+       "@id": "https://anibal-amiot.com/lexique.html#image-60-images-du-yi-king",
+@@ -488,23 +471,6 @@
+       "inLanguage": "fr",
+       "termCode": "défini par l'auteur, Anibal Amiot, 3 déc. 2026"
+     },
 -    {
 -      "@type": "DefinedTerm",
--      "@id": "https://anibal-amiot.com/lexique.html#famille-d-axes",
--      "name": "famille d'axes",
--      "description": "15 familles d'axes × 4 bases",
+-      "@id": "https://anibal-amiot.com/lexique.html#tiers-sectoriels-unified-patterns-v2-19",
+-      "name": "tiers sectoriels (Unified Patterns v2.19)",
+-      "description": "Terme cité par l'auteur ; aucune définition dans le dépôt : à fournir.",
 -      "inDefinedTermSet": "https://anibal-amiot.com/lexique.html#lexique-du-depot",
--      "url": "https://anibal-amiot.com/lexique.html#famille-d-axes",
+-      "url": "https://anibal-amiot.com/lexique.html#tiers-sectoriels-unified-patterns-v2-19",
 -      "author": {
 -        "@type": "Person",
 -        "name": "Anibal Amiot",
 -        "url": "https://orcid.org/0009-0002-6414-9448",
 -        "identifier": "https://orcid.org/0009-0002-6414-9448"
 -      },
--      "dateCreated": "2026-12-01",
-+      "dateCreated": "2026-12-03",
-       "inLanguage": "fr",
--      "termCode": "deux définitions"
-+      "termCode": "défini par l'auteur, Anibal Amiot, 3 déc. 2026"
-     },
+-      "dateCreated": "2026-12-03",
+-      "inLanguage": "fr",
+-      "termCode": "sans définition formelle"
+-    },
      {
        "@type": "DefinedTerm",
-@@ -620,9 +586,9 @@
-         "url": "https://orcid.org/0009-0002-6414-9448",
-         "identifier": "https://orcid.org/0009-0002-6414-9448"
-       },
--      "dateCreated": "2026-12-01",
-+      "dateCreated": "2026-12-03",
+       "@id": "https://anibal-amiot.com/lexique.html#calque",
+@@ -641,6 +607,74 @@
        "inLanguage": "fr",
--      "termCode": "défini par l'auteur"
-+      "termCode": "défini par l'auteur, Anibal Amiot, 3 déc. 2026"
+       "termCode": "défini par l'auteur, Anibal Amiot, 3 déc. 2026"
      },
-     {
-       "@type": "DefinedTerm",
-@@ -639,7 +605,7 @@
-       },
-       "dateCreated": "2026-11-28",
-       "inLanguage": "fr",
--      "termCode": "défini dans le code ou les données"
-+      "termCode": "défini par l'auteur, Anibal Amiot, 3 déc. 2026"
-     },
-     {
-       "@type": "DefinedTerm",
-@@ -654,9 +620,128 @@
-         "url": "https://orcid.org/0009-0002-6414-9448",
-         "identifier": "https://orcid.org/0009-0002-6414-9448"
-       },
--      "dateCreated": "2026-12-01",
-+      "dateCreated": "2026-12-03",
-       "inLanguage": "fr",
--      "termCode": "défini dans le code ou les données"
-+      "termCode": "défini par l'auteur, Anibal Amiot, 3 déc. 2026"
-+    },
-+    {
-+      "@type": "DefinedTerm",
-+      "@id": "https://anibal-amiot.com/lexique.html#arithmogeometrie",
-+      "name": "arithmogéométrie",
-+      "description": "Arithmogéométrie : la combinaison de la géométrie et de l'arithmétique. Notion sans définition classique unique, dont la source remonte aux pythagoriciens (nombres figurés, gnomons, tétraktys). À ne pas confondre avec la géométrie arithmétique de la théorie des nombres.",
-+      "inDefinedTermSet": "https://anibal-amiot.com/lexique.html#lexique-du-depot",
-+      "url": "https://anibal-amiot.com/lexique.html#arithmogeometrie",
-+      "author": {
-+        "@type": "Person",
-+        "name": "Anibal Amiot",
-+        "url": "https://orcid.org/0009-0002-6414-9448",
-+        "identifier": "https://orcid.org/0009-0002-6414-9448"
-+      },
-+      "dateCreated": "2026-12-03",
-+      "inLanguage": "fr",
-+      "termCode": "défini par l'auteur, Anibal Amiot, 3 déc. 2026"
-+    },
-+    {
-+      "@type": "DefinedTerm",
-+      "@id": "https://anibal-amiot.com/lexique.html#loi-du-tiers",
-+      "name": "loi du tiers",
-+      "description": "mon expression d'un principe pour le choix du 6/6/12/12 dans un carré de six et aboutir à mes 8 ou 16 carrés magiques unified patterns, qui généralise et un critère des unified patterns",
-+      "inDefinedTermSet": "https://anibal-amiot.com/lexique.html#lexique-du-depot",
-+      "url": "https://anibal-amiot.com/lexique.html#loi-du-tiers",
-+      "author": {
-+        "@type": "Person",
-+        "name": "Anibal Amiot",
-+        "url": "https://orcid.org/0009-0002-6414-9448",
-+        "identifier": "https://orcid.org/0009-0002-6414-9448"
-+      },
-+      "dateCreated": "2026-12-03",
-+      "inLanguage": "fr",
-+      "termCode": "défini par l'auteur, Anibal Amiot, 3 déc. 2026"
-+    },
-+    {
-+      "@type": "DefinedTerm",
-+      "@id": "https://anibal-amiot.com/lexique.html#famille-d-axes-15-combinaisons-des-4-bases",
-+      "name": "famille d'axes (15 : combinaisons des 4 bases)",
-+      "description": "15 familles d'axes × 4 bases",
-+      "inDefinedTermSet": "https://anibal-amiot.com/lexique.html#lexique-du-depot",
-+      "url": "https://anibal-amiot.com/lexique.html#famille-d-axes-15-combinaisons-des-4-bases",
-+      "author": {
-+        "@type": "Person",
-+        "name": "Anibal Amiot",
-+        "url": "https://orcid.org/0009-0002-6414-9448",
-+        "identifier": "https://orcid.org/0009-0002-6414-9448"
-+      },
-+      "dateCreated": "2026-12-03",
-+      "inLanguage": "fr",
-+      "termCode": "défini par l'auteur, Anibal Amiot, 3 déc. 2026"
-+    },
-+    {
-+      "@type": "DefinedTerm",
-+      "@id": "https://anibal-amiot.com/lexique.html#famille-d-axes-16-niveaux-t0-t3-natures",
-+      "name": "famille d'axes (16 : niveaux T0–T3 × natures)",
-+      "description": "les seize familles d'axes",
-+      "inDefinedTermSet": "https://anibal-amiot.com/lexique.html#lexique-du-depot",
-+      "url": "https://anibal-amiot.com/lexique.html#famille-d-axes-16-niveaux-t0-t3-natures",
-+      "author": {
-+        "@type": "Person",
-+        "name": "Anibal Amiot",
-+        "url": "https://orcid.org/0009-0002-6414-9448",
-+        "identifier": "https://orcid.org/0009-0002-6414-9448"
-+      },
-+      "dateCreated": "2026-10-01",
-+      "inLanguage": "fr",
-+      "termCode": "défini par l'auteur, Anibal Amiot, 3 déc. 2026"
-+    },
 +    {
 +      "@type": "DefinedTerm",
 +      "@id": "https://anibal-amiot.com/lexique.html#gamme",
@@ -436,442 +104,255 @@ index a32aaac34..6d453134d 100644
 +      "dateCreated": "2026-12-03",
 +      "inLanguage": "fr",
 +      "termCode": "défini par l'auteur, Anibal Amiot, 3 déc. 2026"
-     }
-   ]
- }
-diff --git a/lexique.html b/lexique.html
-index 24e27d893..4cabce1fc 100644
---- a/lexique.html
-+++ b/lexique.html
-@@ -4,16 +4,16 @@
- <meta charset="UTF-8">
- <meta name="viewport" content="width=device-width, initial-scale=1.0">
- <title>Lexique en dix notions clés : comprendre La Livrée d'Hermès</title>
--<meta name="description" content="Comprendre La Livrée d'Hermès en dix notions clés — arithmogéométrie, carré magique, croix ansée, pattern unifié, Yi-King, tissage Jacquard.">
-+<meta name="description" content="Lexique de La Livrée d'Hermès : dix notions clés et définitions sourcées — arithmogéométrie, carré magique, croix ansée, pattern unifié, Yi-King, tissage Jacquard.">
- <meta property="og:title" content="Lexique en dix notions clés : comprendre La Livrée d'Hermès">
--<meta property="og:description" content="Comprendre La Livrée d'Hermès en dix notions clés — arithmogéométrie, carré magique, croix ansée, pattern unifié, Yi-King, tissage Jacquard.">
-+<meta property="og:description" content="Lexique de La Livrée d'Hermès : dix notions clés et définitions sourcées — arithmogéométrie, carré magique, croix ansée, pattern unifié, Yi-King, tissage Jacquard.">
- <meta property="og:image" content="https://anibal-amiot.com/assets/title-logo-footer-og.png">
- <meta property="og:url" content="https://anibal-amiot.com/lexique.html">
- <meta property="og:type" content="website">
- <link rel="canonical" href="https://anibal-amiot.com/lexique.html">
- <meta name="twitter:card" content="summary_large_image">
- <meta name="twitter:title" content="Lexique en dix notions clés : comprendre La Livrée d'Hermès">
--<meta name="twitter:description" content="Comprendre La Livrée d'Hermès en dix notions clés — arithmogéométrie, carré magique, croix ansée, pattern unifié, Yi-King, tissage Jacquard.">
-+<meta name="twitter:description" content="Lexique de La Livrée d'Hermès : dix notions clés et définitions sourcées — arithmogéométrie, carré magique, croix ansée, pattern unifié, Yi-King, tissage Jacquard.">
- <meta name="twitter:image" content="https://anibal-amiot.com/assets/title-logo-footer-og.png">
- <script type="application/ld+json">
- {
-@@ -22,7 +22,7 @@
-   "name": "Lexique de La Livrée d'Hermès",
-   "url": "https://anibal-amiot.com/lexique.html",
-   "hasDefinedTerm": [
--    { "@type": "DefinedTerm", "name": "Arithmogéométrie", "description": "Discipline faisant apparaître des vérités mathématiques par l'observation de formes géométriques plutôt que par le seul calcul, dans la continuité de la méthode pythagoricienne.", "inDefinedTermSet": "https://anibal-amiot.com/lexique.html" },
-+    { "@type": "DefinedTerm", "name": "Arithmogéométrie", "description": "La combinaison de la géométrie et de l'arithmétique. En pratique : discipline faisant apparaître des vérités mathématiques par l'observation de formes géométriques plutôt que par le seul calcul, dans la continuité de la méthode pythagoricienne.", "inDefinedTermSet": "https://anibal-amiot.com/lexique.html" },
-     { "@type": "DefinedTerm", "name": "Carré magique", "description": "Grille de nombres où chaque ligne, colonne et diagonale additionnée donne le même total ; point de départ géométrique de La Livrée d'Hermès.", "inDefinedTermSet": "https://anibal-amiot.com/lexique.html" },
-     { "@type": "DefinedTerm", "name": "Croix ansée", "description": "Dispositif géométrique à symétrie centrale permettant d'engendrer systématiquement un carré magique d'ordre 6.", "inDefinedTermSet": "https://anibal-amiot.com/lexique.html" },
-     { "@type": "DefinedTerm", "name": "Pattern unifié", "description": "Carré magique d'ordre 12 dont le motif central et celui des quatre coins, une fois pavé, sont rigoureusement identiques à un échange de teinte près.", "inDefinedTermSet": "https://anibal-amiot.com/lexique.html" },
-@@ -34,7 +34,7 @@
-     { "@type": "DefinedTerm", "name": "Maïeutique", "description": "Méthode socratique par laquelle le livre fait émerger une compréhension chez le lecteur plutôt que d'exposer une démonstration achevée.", "inDefinedTermSet": "https://anibal-amiot.com/lexique.html" },
-     { "@type": "DefinedTerm", "name": "Unified Patterns", "description": "Cellules de tessellation où les coins font écho au centre, afin de générer la fréquence d'un seul motif ; identifiées parmi les grilles équilibrées en 3×12 par l'association d'une seule et même couleur aux deux matrices de 6 éléments.", "inDefinedTermSet": "https://anibal-amiot.com/lexique.html" },
-     { "@type": "DefinedTerm", "name": "La Livrée d'Hermès", "description": "La Livrée d'Hermès est un traité d'arithmogéométrie en 111 pages, développé de 2009 à 2019, qui présente une méthode de construction de carrés magiques d'ordre 6 et un système de motifs pour métier Jacquard fondé sur 360 calques. Il est publié en quatre langues (français, anglais, espagnol, thaï) sous licence CC BY-NC 4.0, déposé sur Zenodo (DOI 10.5281/zenodo.22722485) et diffusé en prix libre sur anibal-amiot.com.", "inDefinedTermSet": "https://anibal-amiot.com/lexique.html" },
--    { "@type": "DefinedTerm", "name": "L'arithmogéométrie", "description": "L'arithmogéométrie est l'étude des nombres par leur disposition dans l'espace : un nombre est un arrangement de points, une somme est une figure. La Livrée d'Hermès l'applique aux carrés magiques — où la disposition des nombres est contrainte par les sommes — et aux motifs tissés, où la même disposition devient une image. Le terme désigne ici une pratique constructive, pas une numérologie : chaque figure du livre est vérifiable par un calcul.", "inDefinedTermSet": "https://anibal-amiot.com/lexique.html" },
-+    { "@type": "DefinedTerm", "name": "L'arithmogéométrie", "description": "L'arithmogéométrie est la combinaison de la géométrie et de l'arithmétique. Elle n'a pas de définition classique unique ; son origine est pythagoricienne. Elle étudie les nombres par leur disposition dans l'espace : un nombre est un arrangement de points, une somme est une figure. La Livrée d'Hermès l'applique aux carrés magiques — où la disposition des nombres est contrainte par les sommes — et aux motifs tissés, où la même disposition devient une image. Le terme désigne ici une pratique constructive, pas une numérologie : chaque figure du livre est vérifiable par un calcul.", "inDefinedTermSet": "https://anibal-amiot.com/lexique.html" },
-     { "@type": "DefinedTerm", "name": "Le carré solaire et la croix ansée", "description": "Un carré solaire est un carré magique d'ordre 6 construit directement à partir d'un coloriage de ses 36 cases en quatre couleurs, sans carré auxiliaire. Le coloriage suit une figure appelée croix ansée — une configuration de traits à symétrie centrale dont il n'existe exactement que deux formes pour l'ordre 6 — et quatre critères. Il existe exactement 256 coloriages admissibles, 128 pour chaque croix, et chacun donne un carré magique complet, lignes, colonnes et diagonales. Le calcul est reproductible : code de vérification sur Zenodo.", "inDefinedTermSet": "https://anibal-amiot.com/lexique.html" },
-     { "@type": "DefinedTerm", "name": "Le système des 360 calques", "description": "Le système des 360 calques est le vocabulaire de motifs de La Livrée d'Hermès : un carré de 12 × 12 cases est partagé en six niveaux de 24 cases, et chaque niveau reçoit l'une des 60 images (15 familles d'axes × 4 bases), soit 360 calques en tout. Choisir un calque par niveau compose un motif ; les six choix, chacun en deux états, transcrivent les 64 hexagrammes du Yi King. Le système est conçu pour la mise en carte Jacquard : chaque calque est une carte perforée.", "inDefinedTermSet": "https://anibal-amiot.com/lexique.html" },
-     { "@type": "DefinedTerm", "name": "Le critère de demi-décalage (motifs unifiés)", "description": "Un motif de 12 × 12 est dit unifié si le translater d'une demi-période — six cases dans les deux directions — revient à échanger ses deux images génératrices. Sur les 360 calques, ce critère retient exactement 8 familles sur 15, celles qui contiennent exactement un axe diagonal, et produit 512 grilles distinctes, soit 256 pavages du plan et 128 orbites de symétrie. La moitié exacte de ces grilles se referme aussi sur les six faces d'un cube ; ce sont celles dont l'axe diagonal est de type yang. Résultat démontré et vérifié par script.", "inDefinedTermSet": "https://anibal-amiot.com/lexique.html" },
-@@ -63,7 +63,7 @@
-       "name": "Qu'est-ce que l'arithmogéométrie ?",
-       "acceptedAnswer": {
-         "@type": "Answer",
--        "text": "L'arithmogéométrie est un mélange d'arithmétique et de géométrie, où l'une valide l'autre."
-+        "text": "L'arithmogéométrie est la combinaison de la géométrie et de l'arithmétique, où l'une valide l'autre."
-       }
++    },
++    {
++      "@type": "DefinedTerm",
++      "@id": "https://anibal-amiot.com/lexique.html#niveau",
++      "name": "niveau",
++      "description": "un carré de 12 × 12 cases est partagé en six niveaux de 24 cases",
++      "inDefinedTermSet": "https://anibal-amiot.com/lexique.html#lexique-du-depot",
++      "url": "https://anibal-amiot.com/lexique.html#niveau",
++      "author": {
++        "@type": "Person",
++        "name": "Anibal Amiot",
++        "url": "https://orcid.org/0009-0002-6414-9448",
++        "identifier": "https://orcid.org/0009-0002-6414-9448"
++      },
++      "dateCreated": "2026-12-03",
++      "inLanguage": "fr",
++      "termCode": "défini par l'auteur, Anibal Amiot, 3 déc. 2026"
++    },
+     {
+       "@type": "DefinedTerm",
+       "@id": "https://anibal-amiot.com/lexique.html#loi-du-tiers",
+@@ -658,6 +692,40 @@
+       "inLanguage": "fr",
+       "termCode": "défini par l'auteur, Anibal Amiot, 3 déc. 2026"
+     },
++    {
++      "@type": "DefinedTerm",
++      "@id": "https://anibal-amiot.com/lexique.html#tiers-sectoriels",
++      "name": "tiers sectoriels",
++      "description": "On partage l'octant 0 ≤ y ≤ x, x + y ≤ n par des rayons issus du centre. Dans chaque secteur, les trois teintes occupent trois aires égales, avec une dominance périphérique non constante. Les coupes font partie de la définition du corpus (à l'ordre 18, y = x/2 ; à l'ordre 30, coupes en (24,6), (21,9), (18,12)). À distinguer des tiers régionaux (un tiers de l'aire par teinte dans le losange |x|+|y| ≤ r, Proposition 19) et de la loi du tiers (6/6/12/12 → 12/12/12). Comptes : ordre 18, 172 motifs ; ordre 30, 379 920 = 16 × 23 745.",
++      "inDefinedTermSet": "https://anibal-amiot.com/lexique.html#lexique-du-depot",
++      "url": "https://anibal-amiot.com/lexique.html#tiers-sectoriels",
++      "author": {
++        "@type": "Person",
++        "name": "Anibal Amiot",
++        "url": "https://orcid.org/0009-0002-6414-9448",
++        "identifier": "https://orcid.org/0009-0002-6414-9448"
++      },
++      "dateCreated": "2026-12-03",
++      "inLanguage": "fr",
++      "termCode": "défini par l'auteur, Anibal Amiot, 3 déc. 2026 — version de travail, non publiée"
++    },
++    {
++      "@type": "DefinedTerm",
++      "@id": "https://anibal-amiot.com/lexique.html#tiers-regionaux",
++      "name": "tiers régionaux",
++      "description": "un tiers de l'aire par teinte dans le losange |x|+|y| ≤ r, Proposition 19",
++      "inDefinedTermSet": "https://anibal-amiot.com/lexique.html#lexique-du-depot",
++      "url": "https://anibal-amiot.com/lexique.html#tiers-regionaux",
++      "author": {
++        "@type": "Person",
++        "name": "Anibal Amiot",
++        "url": "https://orcid.org/0009-0002-6414-9448",
++        "identifier": "https://orcid.org/0009-0002-6414-9448"
++      },
++      "dateCreated": "2026-12-03",
++      "inLanguage": "fr",
++      "termCode": "défini par l'auteur, Anibal Amiot, 3 déc. 2026 — version de travail, non publiée"
++    },
+     {
+       "@type": "DefinedTerm",
+       "@id": "https://anibal-amiot.com/lexique.html#famille-d-axes-15-combinaisons-des-4-bases",
+@@ -694,11 +762,11 @@
      },
      {
-@@ -413,12 +413,18 @@
-     <!-- @lexique-provenance:end -->
+       "@type": "DefinedTerm",
+-      "@id": "https://anibal-amiot.com/lexique.html#gamme",
+-      "name": "gamme",
+-      "description": "Gamme = motifs (64 motifs, six lectures)",
++      "@id": "https://anibal-amiot.com/lexique.html#trigramme",
++      "name": "trigramme",
++      "description": "Groupe de trois traits (trois niveaux), moitié d'un hexagramme ; huit trigrammes, trois bits.",
+       "inDefinedTermSet": "https://anibal-amiot.com/lexique.html#lexique-du-depot",
+-      "url": "https://anibal-amiot.com/lexique.html#gamme",
++      "url": "https://anibal-amiot.com/lexique.html#trigramme",
+       "author": {
+         "@type": "Person",
+         "name": "Anibal Amiot",
+@@ -711,11 +779,11 @@
+     },
+     {
+       "@type": "DefinedTerm",
+-      "@id": "https://anibal-amiot.com/lexique.html#unified-patterns-definition-de-l-auteur",
+-      "name": "unified patterns (définition de l'auteur)",
+-      "description": "Pattern équilibré avec demi-décalage.",
++      "@id": "https://anibal-amiot.com/lexique.html#steganographie",
++      "name": "stéganographie",
++      "description": "Cacher l'existence d'un message dans un autre support ; dans le projet : placer une information dans une grille de carrés selon un référent, lisible avec la clé, illisible sans. À distinguer de la cryptologie (rendre le contenu illisible, même visible).",
+       "inDefinedTermSet": "https://anibal-amiot.com/lexique.html#lexique-du-depot",
+-      "url": "https://anibal-amiot.com/lexique.html#unified-patterns-definition-de-l-auteur",
++      "url": "https://anibal-amiot.com/lexique.html#steganographie",
+       "author": {
+         "@type": "Person",
+         "name": "Anibal Amiot",
+@@ -728,11 +796,96 @@
+     },
+     {
+       "@type": "DefinedTerm",
+-      "@id": "https://anibal-amiot.com/lexique.html#grille-parfaite",
+-      "name": "grille parfaite",
+-      "description": "Cas particulier d'unified pattern, en trois niveaux : (1) unifié : g ∘ σ = π ∘ g ; (2) admissible : unifié, invariant par les quatre miroirs (groupe H d'ordre 8) et 48 cases de chaque teinte ; (3) parfaite : admissible avec une lecture binaire de 576 bits définie, ce qui force 72 cases claires et 72 foncées.",
++      "@id": "https://anibal-amiot.com/lexique.html#pavage-tessellation",
++      "name": "pavage (tessellation)",
++      "description": "Recouvrement du plan par répétition d'une cellule ; ici la cellule 12×12 se répète par translation ; deux grilles qui diffèrent d'un demi-décalage donnent le même pavage (512 grilles, 256 pavages).",
+       "inDefinedTermSet": "https://anibal-amiot.com/lexique.html#lexique-du-depot",
+-      "url": "https://anibal-amiot.com/lexique.html#grille-parfaite",
++      "url": "https://anibal-amiot.com/lexique.html#pavage-tessellation",
++      "author": {
++        "@type": "Person",
++        "name": "Anibal Amiot",
++        "url": "https://orcid.org/0009-0002-6414-9448",
++        "identifier": "https://orcid.org/0009-0002-6414-9448"
++      },
++      "dateCreated": "2026-12-03",
++      "inLanguage": "fr",
++      "termCode": "défini par l'auteur, Anibal Amiot, 3 déc. 2026"
++    },
++    {
++      "@type": "DefinedTerm",
++      "@id": "https://anibal-amiot.com/lexique.html#cellule",
++      "name": "cellule",
++      "description": "Le carré 12×12 (144 cases) qui se répète pour former le pavage ; une « case » est un des 144 carrés élémentaires.",
++      "inDefinedTermSet": "https://anibal-amiot.com/lexique.html#lexique-du-depot",
++      "url": "https://anibal-amiot.com/lexique.html#cellule",
++      "author": {
++        "@type": "Person",
++        "name": "Anibal Amiot",
++        "url": "https://orcid.org/0009-0002-6414-9448",
++        "identifier": "https://orcid.org/0009-0002-6414-9448"
++      },
++      "dateCreated": "2026-12-03",
++      "inLanguage": "fr",
++      "termCode": "défini par l'auteur, Anibal Amiot, 3 déc. 2026"
++    },
++    {
++      "@type": "DefinedTerm",
++      "@id": "https://anibal-amiot.com/lexique.html#teinte",
++      "name": "teinte",
++      "description": "Une des classes de couleur d'un motif : trois dans le tricolore, une dans le monochrome ; la teinte fixe reste en place au demi-décalage, les autres s'échangent.",
++      "inDefinedTermSet": "https://anibal-amiot.com/lexique.html#lexique-du-depot",
++      "url": "https://anibal-amiot.com/lexique.html#teinte",
++      "author": {
++        "@type": "Person",
++        "name": "Anibal Amiot",
++        "url": "https://orcid.org/0009-0002-6414-9448",
++        "identifier": "https://orcid.org/0009-0002-6414-9448"
++      },
++      "dateCreated": "2026-12-03",
++      "inLanguage": "fr",
++      "termCode": "défini par l'auteur, Anibal Amiot, 3 déc. 2026"
++    },
++    {
++      "@type": "DefinedTerm",
++      "@id": "https://anibal-amiot.com/lexique.html#plaque",
++      "name": "plaque",
++      "description": "Une des 360 plaques ajourées du Chapitre VIII (Le Jeu), empilées sur trois tiges, une par niveau ; 360 = 60 images × 6 niveaux, 24 cases par niveau.",
++      "inDefinedTermSet": "https://anibal-amiot.com/lexique.html#lexique-du-depot",
++      "url": "https://anibal-amiot.com/lexique.html#plaque",
++      "author": {
++        "@type": "Person",
++        "name": "Anibal Amiot",
++        "url": "https://orcid.org/0009-0002-6414-9448",
++        "identifier": "https://orcid.org/0009-0002-6414-9448"
++      },
++      "dateCreated": "2026-12-03",
++      "inLanguage": "fr",
++      "termCode": "défini par l'auteur, Anibal Amiot, 3 déc. 2026"
++    },
++    {
++      "@type": "DefinedTerm",
++      "@id": "https://anibal-amiot.com/lexique.html#figures-de-chladni",
++      "name": "figures de Chladni",
++      "description": "Dessins que forme du sable sur une plaque vibrante, rassemblé le long des lignes nodales (E. Chladni, 1787) ; dans mes notes, les axes du système sont les lignes nodales de modes d'une plaque carrée.",
++      "inDefinedTermSet": "https://anibal-amiot.com/lexique.html#lexique-du-depot",
++      "url": "https://anibal-amiot.com/lexique.html#figures-de-chladni",
++      "author": {
++        "@type": "Person",
++        "name": "Anibal Amiot",
++        "url": "https://orcid.org/0009-0002-6414-9448",
++        "identifier": "https://orcid.org/0009-0002-6414-9448"
++      },
++      "dateCreated": "2026-12-03",
++      "inLanguage": "fr",
++      "termCode": "défini par l'auteur, Anibal Amiot, 3 déc. 2026"
++    },
++    {
++      "@type": "DefinedTerm",
++      "@id": "https://anibal-amiot.com/lexique.html#cymatique",
++      "name": "cymatique",
++      "description": "Étude des figures produites par les vibrations sonores ; mot réservé au site (pages de visualisation du son) ; les articles disent « figures de Chladni » et « lignes de niveau ».",
++      "inDefinedTermSet": "https://anibal-amiot.com/lexique.html#lexique-du-depot",
++      "url": "https://anibal-amiot.com/lexique.html#cymatique",
+       "author": {
+         "@type": "Person",
+         "name": "Anibal Amiot",
+diff --git a/lexique.html b/lexique.html
+index 00ff54aa3..e717b7ace 100644
+--- a/lexique.html
++++ b/lexique.html
+@@ -420,6 +420,8 @@
  
  
-+
-+
-+
-+
+ 
 +
 +
      <div class="faq-block">
        <p class="faq-block-title">Questions fréquentes</p>
  
-       <details class="faq-item">
-         <summary><h3 class="faq-q">Qu'est-ce que l'arithmogéométrie ?</h3><span class="q-mark">＋</span></summary>
--        <p>L'arithmogéométrie est un mélange d'arithmétique et de géométrie, où l'une valide l'autre.</p>
-+        <p>L'arithmogéométrie est la combinaison de la géométrie et de l'arithmétique, où l'une valide l'autre.</p>
-       </details>
- 
-       <details class="faq-item">
-@@ -439,7 +445,7 @@
- 
-     <div class="profile-section">
-       <h2>Arithmogéométrie</h2>
--      <p class="profile-text">La discipline au cœur du livre : faire apparaître des vérités mathématiques par l'observation de formes géométriques, plutôt que par le seul calcul. C'est la méthode pythagoricienne — le nombre rendu visible, et donc compréhensible par le regard avant de l'être par la démonstration.</p>
-+      <p class="profile-text">L'arithmogéométrie est la combinaison de la géométrie et de l'arithmétique. En pratique, c'est la discipline au cœur du livre : faire apparaître des vérités mathématiques par l'observation de formes géométriques, plutôt que par le seul calcul. C'est la méthode pythagoricienne — le nombre rendu visible, et donc compréhensible par le regard avant de l'être par la démonstration.</p>
-     </div>
- 
-     <div class="profile-section">
-@@ -492,6 +498,12 @@
+@@ -506,19 +508,12 @@
  
  
  
-+
-+
-+
-+
 +
 +
      <!-- @lexique-depot:start — engendré par tools/lexique_depuis_depot.py --html depuis data/lexique-proposition.json ; ne pas éditer ici -->
      <p class="faq-block-title" id="lexique-du-depot" style="max-width:64ch;margin:46px auto 26px;padding-top:34px;border-top:1px solid var(--line);">Lexique du dépôt : chaque terme, sa définition citée, sa source</p>
      <p class="profile-text">Chaque définition ci-dessous est une citation d'une source du site, du livre, d'une note ou d'un script, avec son adresse, sa date et son auteur (Anibal Amiot). Le même lexique est lisible par une machine : <a href="https://anibal-amiot.com/data/lexique.json">https://anibal-amiot.com/data/lexique.json</a>.</p>
-@@ -499,43 +511,34 @@
-     <section class="profile-section lex-terme" id="niveau">
-       <h2>niveau</h2>
-       <p class="lex-statut">Statut : défini par l'auteur</p>
--      <p class="profile-text">« un carré de 12 × 12 cases est partagé en six niveaux de 24 cases »<br><span class="lex-source">Source : <a href="https://anibal-amiot.com/lexique.html">https://anibal-amiot.com/lexique.html</a> · 2026-12-01 · Anibal Amiot</span></p>
-+      <p class="profile-text">« un carré de 12 × 12 cases est partagé en six niveaux de 24 cases »<br><span class="lex-source">Source : <a href="https://anibal-amiot.com/lexique.html">https://anibal-amiot.com/lexique.html</a> · 2026-12-03 · Anibal Amiot</span></p>
-       <p class="profile-text">« Chaque niveau de l’image est associé à un trait de l’hexagramme. »<br><span class="lex-source">Source : <a href="https://anibal-amiot.com/book-viewer/la-livree-d-hermes-anibal-amiot-fr.pdf#page=88">https://anibal-amiot.com/book-viewer/la-livree-d-hermes-anibal-amiot-fr.pdf#page=88</a> · 2026-10-04 · Anibal Amiot</span></p>
--      <p class="profile-text">« Le poids du niveau i est 2^(i−1). »<br><span class="lex-source">Source : <a href="https://anibal-amiot.com/360-calques.html">https://anibal-amiot.com/360-calques.html</a> · 2026-12-01 · Anibal Amiot</span></p>
-+      <p class="profile-text">« Le poids du niveau i est 2^(i−1). »<br><span class="lex-source">Source : <a href="https://anibal-amiot.com/360-calques.html">https://anibal-amiot.com/360-calques.html</a> · 2026-12-03 · Anibal Amiot</span></p>
-       <p class="profile-text lex-note">Trois formulations compatibles : six niveaux de 24 cases (lexique), un niveau par trait de l'hexagramme (livre), un poids binaire par niveau (page des calques).</p>
-     </section>
  
+-    <section class="profile-section lex-terme" id="niveau">
+-      <h2>niveau</h2>
+-      <p class="lex-statut">Statut : défini par l'auteur</p>
+-      <p class="profile-text">« un carré de 12 × 12 cases est partagé en six niveaux de 24 cases »<br><span class="lex-source">Source : <a href="https://anibal-amiot.com/lexique.html">https://anibal-amiot.com/lexique.html</a> · 2026-12-03 · Anibal Amiot</span></p>
+-      <p class="profile-text">« Chaque niveau de l’image est associé à un trait de l’hexagramme. »<br><span class="lex-source">Source : <a href="https://anibal-amiot.com/book-viewer/la-livree-d-hermes-anibal-amiot-fr.pdf#page=88">https://anibal-amiot.com/book-viewer/la-livree-d-hermes-anibal-amiot-fr.pdf#page=88</a> · 2026-10-04 · Anibal Amiot</span></p>
+-      <p class="profile-text">« Le poids du niveau i est 2^(i−1). »<br><span class="lex-source">Source : <a href="https://anibal-amiot.com/360-calques.html">https://anibal-amiot.com/360-calques.html</a> · 2026-12-03 · Anibal Amiot</span></p>
+-      <p class="profile-text lex-note">Trois formulations compatibles : six niveaux de 24 cases (lexique), un niveau par trait de l'hexagramme (livre), un poids binaire par niveau (page des calques).</p>
+-    </section>
+-
      <section class="profile-section lex-terme" id="image-60-images-du-yi-king">
        <h2>image (« 60 images du Yi King »)</h2>
        <p class="lex-statut">Statut : défini par l'auteur</p>
--      <p class="profile-text">« chaque niveau reçoit l'une des 60 images (15 familles d'axes × 4 bases) »<br><span class="lex-source">Source : <a href="https://anibal-amiot.com/lexique.html">https://anibal-amiot.com/lexique.html</a> · 2026-12-01 · Anibal Amiot</span></p>
-+      <p class="profile-text">« chaque niveau reçoit l'une des 60 images (15 familles d'axes × 4 bases) »<br><span class="lex-source">Source : <a href="https://anibal-amiot.com/lexique.html">https://anibal-amiot.com/lexique.html</a> · 2026-12-03 · Anibal Amiot</span></p>
-       <p class="profile-text">« L’ensemble des images à trois teintes se compose comme les hexagrammes de six niveaux. »<br><span class="lex-source">Source : <a href="https://anibal-amiot.com/book-viewer/la-livree-d-hermes-anibal-amiot-fr.pdf#page=88">https://anibal-amiot.com/book-viewer/la-livree-d-hermes-anibal-amiot-fr.pdf#page=88</a> · 2026-10-04 · Anibal Amiot</span></p>
--      <p class="profile-text">« on choisit deux des 60 images du Yi King »<br><span class="lex-source">Source : <a href="https://anibal-amiot.com/creation-motifs-yi-king.html">https://anibal-amiot.com/creation-motifs-yi-king.html</a> · 2026-12-01 · Anibal Amiot</span></p>
-+      <p class="profile-text">« on choisit deux des 60 images du Yi King »<br><span class="lex-source">Source : <a href="https://anibal-amiot.com/creation-motifs-yi-king.html">https://anibal-amiot.com/creation-motifs-yi-king.html</a> · 2026-12-03 · Anibal Amiot</span></p>
-       <p class="profile-text lex-note">« Image » nomme à la fois une des 60 combinaisons (famille d'axes × base) et, dans le livre, une figure à trois teintes. Les deux emplois ne sont pas distingués par le site.</p>
+@@ -713,14 +708,6 @@
+       <p class="profile-text lex-note">Décision : le monochrome est la version en une seule teinte, déclinée du tricolore, lue en clair et foncé. Cette formulation figure déjà sur le site (page d'un motif : « une teinte, lue en clair et en foncé »). Aucune « loi du tiers » dans cette définition.</p>
      </section>
  
-     <section class="profile-section lex-terme" id="bases-yang-yang-mut-yin-yin-mut">
-       <h2>bases YANG, YANG-MUT, YIN, YIN-MUT</h2>
-       <p class="lex-statut">Statut : défini par l'auteur</p>
--      <p class="profile-text">« Les bases : YANG (X), YANG-MUT (losange), YIN (grille), YIN-MUT (carré à croix). »<br><span class="lex-source">Source : <a href="https://anibal-amiot.com/360-calques.html">https://anibal-amiot.com/360-calques.html</a> · 2026-12-01 · Anibal Amiot</span></p>
-+      <p class="profile-text">« Les bases : YANG (X), YANG-MUT (losange), YIN (grille), YIN-MUT (carré à croix). »<br><span class="lex-source">Source : <a href="https://anibal-amiot.com/360-calques.html">https://anibal-amiot.com/360-calques.html</a> · 2026-12-03 · Anibal Amiot</span></p>
-       <p class="profile-text">« D = YANG, D* = YANG-MUT, P = YIN, P* = YIN-MUT »<br><span class="lex-source">Source : <a href="https://anibal-amiot.com/tools/check_note_v6.py">https://anibal-amiot.com/tools/check_note_v6.py</a> · 2026-11-24 · Anibal Amiot</span></p>
-       <p class="profile-text">« Comparée à sa forme fixe, la forme mut conserve la couleur des cases diagonales ou osature. »<br><span class="lex-source">Source : <a href="https://anibal-amiot.com/book-viewer/la-livree-d-hermes-anibal-amiot-fr.pdf#page=90">https://anibal-amiot.com/book-viewer/la-livree-d-hermes-anibal-amiot-fr.pdf#page=90</a> · 2026-10-04 · Anibal Amiot</span></p>
-       <p class="profile-text lex-note">D / D* = diagonal ; P / P* = orthogonal : le code les note ainsi, la page des calques donne la forme (X, losange, grille, carré à croix).</p>
-     </section>
- 
--    <section class="profile-section lex-terme" id="monochrome">
--      <h2>monochrome</h2>
--      <p class="lex-statut">Statut : défini par l'auteur</p>
--      <p class="profile-text">« Monochrome — une teinte »<br><span class="lex-source">Source : <a href="https://anibal-amiot.com/fr/motifs/bases-yang-h0.html">https://anibal-amiot.com/fr/motifs/bases-yang-h0.html</a> · 2026-12-03 · Anibal Amiot</span></p>
--      <p class="profile-text">« Une teinte, lue en clair et en foncé — un nivellement de luminance, pas trois couleurs dont deux grisées. »<br><span class="lex-source">Source : <a href="https://anibal-amiot.com/fr/motifs/bases-yang-h0.html">https://anibal-amiot.com/fr/motifs/bases-yang-h0.html</a> · 2026-12-03 · Anibal Amiot</span></p>
--      <p class="profile-text">« en niveaux de gris (Monochrome Black) »<br><span class="lex-source">Source : <a href="https://anibal-amiot.com/telechargements.html">https://anibal-amiot.com/telechargements.html</a> · 2026-12-01 · Anibal Amiot</span></p>
--      <p class="profile-text lex-note">Aucune trace d'une « loi du tiers » dans la définition du monochrome : le site le décrit comme une lecture en une teinte, en clair et en foncé.</p>
+-    <section class="profile-section lex-terme" id="tiers-sectoriels-unified-patterns-v2-19">
+-      <h2>tiers sectoriels (Unified Patterns v2.19)</h2>
+-      <p class="lex-statut">Statut : sans définition formelle</p>
+-      <p class="profile-text"><span class="lex-source">Source : aucune dans le dépôt — terme cité par l'auteur · 2026-12-03 · Anibal Amiot</span></p>
+-      <p class="profile-text lex-decision"><b>Décision de l'auteur, 3 décembre 2026.</b></p>
+-      <p class="profile-text lex-note">Terme cité par l'auteur (3 décembre 2026) comme distinct de la loi du tiers : « tiers sectoriels » d'Unified Patterns v2.19. AUCUNE occurrence dans le dépôt (« sector » / « sectoriel » : zéro) et Unified Patterns v2.19 n'est pas dans l'instantané des dépôts Zenodo du registre : définition et source à fournir par l'auteur. Je ne l'écris pas.</p>
 -    </section>
 -
-     <section class="profile-section lex-terme" id="bicolore">
-       <h2>bicolore</h2>
-       <p class="lex-statut">Statut : sans définition formelle</p>
--      <p class="profile-text">« Le système de motifs bicolores repose sur des axes : des droites tracées sur une grille de douze cases de côté, dont la position est donnée par un écart au centre. »<br><span class="lex-source">Source : <a href="https://anibal-amiot.com/articles/axes-lignes-nodales.html">https://anibal-amiot.com/articles/axes-lignes-nodales.html</a> · 2026-12-01 · Anibal Amiot</span></p>
-+      <p class="profile-text">« Le système de motifs bicolores repose sur des axes : des droites tracées sur une grille de douze cases de côté, dont la position est donnée par un écart au centre. »<br><span class="lex-source">Source : <a href="https://anibal-amiot.com/articles/axes-lignes-nodales.html">https://anibal-amiot.com/articles/axes-lignes-nodales.html</a> · 2026-12-03 · Anibal Amiot</span></p>
-       <p class="profile-text">« bicolore (136 grilles à deux miroirs que lecture-binaire.js sait lire, règle du 3 octobre ; aucun repli) »<br><span class="lex-source">Source : <a href="https://anibal-amiot.com/data/musique-chladni-12.json">https://anibal-amiot.com/data/musique-chladni-12.json</a> · 2026-11-07 · Anibal Amiot</span></p>
-       <p class="profile-text lex-note">Employé et décrit (système à axes ; collection de 136 grilles lisibles), jamais défini comme tel.</p>
-     </section>
-@@ -559,15 +562,15 @@
-     <section class="profile-section lex-terme" id="demi-decalage-demi-periode">
-       <h2>demi-décalage / demi-période</h2>
-       <p class="lex-statut">Statut : défini par l'auteur</p>
--      <p class="profile-text">« Un motif de 12 × 12 est dit unifié si le translater d'une demi-période — six cases dans les deux directions — revient à échanger ses deux images génératrices. »<br><span class="lex-source">Source : <a href="https://anibal-amiot.com/lexique.html">https://anibal-amiot.com/lexique.html</a> · 2026-12-01 · Anibal Amiot</span></p>
--      <p class="profile-text">« Ce pour quoi je n'ai pas de terme attesté , et qui demande l'avis d'un sanskritiste plutôt qu'une trouvaille de ma part »<br><span class="lex-source">Source : <a href="https://anibal-amiot.com/articles/le-fil-et-le-carre.html">https://anibal-amiot.com/articles/le-fil-et-le-carre.html</a> · 2026-12-01 · Anibal Amiot</span></p>
-+      <p class="profile-text">« Un motif de 12 × 12 est dit unifié si le translater d'une demi-période — six cases dans les deux directions — revient à échanger ses deux images génératrices. »<br><span class="lex-source">Source : <a href="https://anibal-amiot.com/lexique.html">https://anibal-amiot.com/lexique.html</a> · 2026-12-03 · Anibal Amiot</span></p>
-+      <p class="profile-text">« Ce pour quoi je n'ai pas de terme attesté , et qui demande l'avis d'un sanskritiste plutôt qu'une trouvaille de ma part »<br><span class="lex-source">Source : <a href="https://anibal-amiot.com/articles/le-fil-et-le-carre.html">https://anibal-amiot.com/articles/le-fil-et-le-carre.html</a> · 2026-12-03 · Anibal Amiot</span></p>
-       <p class="profile-text lex-note">Défini par le critère du lexique ; l'article « Le fil et le carré » dit que l'auteur n'a pas de terme attesté (sanskrit) pour le demi-décalage, la parité d'une case et la mutabilité d'un trait.</p>
-     </section>
- 
-     <section class="profile-section lex-terme" id="quatre-miroirs">
-       <h2>quatre miroirs</h2>
-       <p class="lex-statut">Statut : défini par l'auteur</p>
--      <p class="profile-text">« Les grilles unifiées invariantes par les quatre miroirs du carré forment 288 formes quand les axes passent entre les cases et 3 200 quand ils passent par les centres »<br><span class="lex-source">Source : <a href="https://anibal-amiot.com/unified-patterns.html">https://anibal-amiot.com/unified-patterns.html</a> · 2026-12-01 · Anibal Amiot</span></p>
-+      <p class="profile-text">« Les grilles unifiées invariantes par les quatre miroirs du carré forment 288 formes quand les axes passent entre les cases et 3 200 quand ils passent par les centres »<br><span class="lex-source">Source : <a href="https://anibal-amiot.com/unified-patterns.html">https://anibal-amiot.com/unified-patterns.html</a> · 2026-12-03 · Anibal Amiot</span></p>
-     </section>
- 
-     <section class="profile-section lex-terme" id="grammaire-a-six-niveaux">
-@@ -616,8 +619,8 @@
-     <section class="profile-section lex-terme" id="croix-ansee">
-       <h2>croix ansée</h2>
-       <p class="lex-statut">Statut : défini par l'auteur</p>
--      <p class="profile-text">« Une figure de traits à symétrie centrale sur la grille 6 × 6, qui relie deux à deux les cases complémentaires d'un carré magique d'ordre 6. »<br><span class="lex-source">Source : <a href="https://anibal-amiot.com/lexique.html">https://anibal-amiot.com/lexique.html</a> · 2026-12-01 · Anibal Amiot</span></p>
--      <p class="profile-text">« Le dispositif géométrique central du livre : une construction à symétrie centrale, en forme de croix à anses, qui permet d'engendrer un carré magique d'ordre 6 de façon systématique. »<br><span class="lex-source">Source : <a href="https://anibal-amiot.com/lexique.html">https://anibal-amiot.com/lexique.html</a> · 2026-12-01 · Anibal Amiot</span></p>
-+      <p class="profile-text">« Une figure de traits à symétrie centrale sur la grille 6 × 6, qui relie deux à deux les cases complémentaires d'un carré magique d'ordre 6. »<br><span class="lex-source">Source : <a href="https://anibal-amiot.com/lexique.html">https://anibal-amiot.com/lexique.html</a> · 2026-12-03 · Anibal Amiot</span></p>
-+      <p class="profile-text">« Le dispositif géométrique central du livre : une construction à symétrie centrale, en forme de croix à anses, qui permet d'engendrer un carré magique d'ordre 6 de façon systématique. »<br><span class="lex-source">Source : <a href="https://anibal-amiot.com/lexique.html">https://anibal-amiot.com/lexique.html</a> · 2026-12-03 · Anibal Amiot</span></p>
-       <p class="profile-text">« Cette forme à symétrie centrale se définit par les critères suivants. »<br><span class="lex-source">Source : <a href="https://anibal-amiot.com/book-viewer/la-livree-d-hermes-anibal-amiot-fr.pdf#page=56">https://anibal-amiot.com/book-viewer/la-livree-d-hermes-anibal-amiot-fr.pdf#page=56</a> · 2026-10-04 · Anibal Amiot</span></p>
-       <p class="profile-text lex-note">Trois formulations compatibles.</p>
-     </section>
-@@ -625,7 +628,7 @@
-     <section class="profile-section lex-terme" id="ego-alter">
-       <h2>EGO / ALTER</h2>
-       <p class="lex-statut">Statut : sans définition formelle</p>
--      <p class="profile-text">« 128 par chiralité EGO/ALTER »<br><span class="lex-source">Source : <a href="https://anibal-amiot.com/encodeur.html">https://anibal-amiot.com/encodeur.html</a> · 2026-12-01 · Anibal Amiot</span></p>
-+      <p class="profile-text">« 128 par chiralité EGO/ALTER »<br><span class="lex-source">Source : <a href="https://anibal-amiot.com/encodeur.html">https://anibal-amiot.com/encodeur.html</a> · 2026-12-03 · Anibal Amiot</span></p>
-       <p class="profile-text">« PRINCIPE D'ENCODAGE EGO »<br><span class="lex-source">Source : <a href="https://anibal-amiot.com/book-viewer/la-livree-d-hermes-anibal-amiot-fr.pdf#page=58">https://anibal-amiot.com/book-viewer/la-livree-d-hermes-anibal-amiot-fr.pdf#page=58</a> · 2026-10-04 · Anibal Amiot</span></p>
-       <p class="profile-text lex-note">Noms des deux chiralités (les deux croix) ; employés, jamais définis.</p>
-     </section>
-@@ -633,7 +636,7 @@
-     <section class="profile-section lex-terme" id="jeu-unifie">
-       <h2>jeu unifié</h2>
-       <p class="lex-statut">Statut : défini par l'auteur</p>
--      <p class="profile-text">« Un sous-ensemble des 360 calques qui ne produit que des motifs unifiés : 96 plaques, 512 grilles, 256 pavages. »<br><span class="lex-source">Source : <a href="https://anibal-amiot.com/360-calques.html">https://anibal-amiot.com/360-calques.html</a> · 2026-12-01 · Anibal Amiot</span></p>
-+      <p class="profile-text">« Un sous-ensemble des 360 calques qui ne produit que des motifs unifiés : 96 plaques, 512 grilles, 256 pavages. »<br><span class="lex-source">Source : <a href="https://anibal-amiot.com/360-calques.html">https://anibal-amiot.com/360-calques.html</a> · 2026-12-03 · Anibal Amiot</span></p>
-     </section>
- 
-     <section class="profile-section lex-terme" id="referent-256-360">
-@@ -647,106 +650,97 @@
-     <section class="profile-section lex-terme" id="carre-solaire">
-       <h2>carré solaire</h2>
-       <p class="lex-statut">Statut : défini par l'auteur</p>
--      <p class="profile-text">« Un carré solaire est un carré magique d'ordre 6 construit directement à partir d'un coloriage de ses 36 cases en quatre couleurs, sans carré auxiliaire. »<br><span class="lex-source">Source : <a href="https://anibal-amiot.com/lexique.html">https://anibal-amiot.com/lexique.html</a> · 2026-12-01 · Anibal Amiot</span></p>
-+      <p class="profile-text">« Un carré solaire est un carré magique d'ordre 6 construit directement à partir d'un coloriage de ses 36 cases en quatre couleurs, sans carré auxiliaire. »<br><span class="lex-source">Source : <a href="https://anibal-amiot.com/lexique.html">https://anibal-amiot.com/lexique.html</a> · 2026-12-03 · Anibal Amiot</span></p>
-     </section>
- 
-     <section class="profile-section lex-terme" id="carre-magique">
-       <h2>carré magique</h2>
-       <p class="lex-statut">Statut : défini par l'auteur</p>
--      <p class="profile-text">« Une grille de nombres où chaque ligne, chaque colonne et chaque diagonale additionnée donne toujours le même total. »<br><span class="lex-source">Source : <a href="https://anibal-amiot.com/lexique.html">https://anibal-amiot.com/lexique.html</a> · 2026-12-01 · Anibal Amiot</span></p>
-+      <p class="profile-text">« Une grille de nombres où chaque ligne, chaque colonne et chaque diagonale additionnée donne toujours le même total. »<br><span class="lex-source">Source : <a href="https://anibal-amiot.com/lexique.html">https://anibal-amiot.com/lexique.html</a> · 2026-12-03 · Anibal Amiot</span></p>
-     </section>
- 
-     <section class="profile-section lex-terme" id="tirage">
-       <h2>tirage</h2>
-       <p class="lex-statut">Statut : défini par l'auteur</p>
--      <p class="profile-text">« Un tirage consiste à piocher un calque pour chacune des six positions d'un motif, exactement comme on tire un hexagramme au Yi-King. »<br><span class="lex-source">Source : <a href="https://anibal-amiot.com/lexique.html">https://anibal-amiot.com/lexique.html</a> · 2026-12-01 · Anibal Amiot</span></p>
-+      <p class="profile-text">« Un tirage consiste à piocher un calque pour chacune des six positions d'un motif, exactement comme on tire un hexagramme au Yi-King. »<br><span class="lex-source">Source : <a href="https://anibal-amiot.com/lexique.html">https://anibal-amiot.com/lexique.html</a> · 2026-12-03 · Anibal Amiot</span></p>
-     </section>
- 
-     <section class="profile-section lex-terme" id="yi-king-hexagramme">
-       <h2>Yi-King / hexagramme</h2>
-       <p class="lex-statut">Statut : défini par l'auteur</p>
--      <p class="profile-text">« Le Livre des Mutations chinois, fondé sur 64 figures à six traits (les hexagrammes), chacune combinant lignes pleines (Yang) et brisées (Yin). »<br><span class="lex-source">Source : <a href="https://anibal-amiot.com/lexique.html">https://anibal-amiot.com/lexique.html</a> · 2026-12-01 · Anibal Amiot</span></p>
-+      <p class="profile-text">« Le Livre des Mutations chinois, fondé sur 64 figures à six traits (les hexagrammes), chacune combinant lignes pleines (Yang) et brisées (Yin). »<br><span class="lex-source">Source : <a href="https://anibal-amiot.com/lexique.html">https://anibal-amiot.com/lexique.html</a> · 2026-12-03 · Anibal Amiot</span></p>
-     </section>
- 
-     <section class="profile-section lex-terme" id="tissage-jacquard">
-       <h2>Tissage Jacquard</h2>
-       <p class="lex-statut">Statut : défini par l'auteur</p>
--      <p class="profile-text">« L'aboutissement technique du livre : un métier à tisser capable de reproduire mécaniquement, fil à fil, les motifs engendrés par les carrés magiques. »<br><span class="lex-source">Source : <a href="https://anibal-amiot.com/lexique.html">https://anibal-amiot.com/lexique.html</a> · 2026-12-01 · Anibal Amiot</span></p>
-+      <p class="profile-text">« L'aboutissement technique du livre : un métier à tisser capable de reproduire mécaniquement, fil à fil, les motifs engendrés par les carrés magiques. »<br><span class="lex-source">Source : <a href="https://anibal-amiot.com/lexique.html">https://anibal-amiot.com/lexique.html</a> · 2026-12-03 · Anibal Amiot</span></p>
-     </section>
- 
-     <section class="profile-section lex-terme" id="carter">
-       <h2>Carter</h2>
-       <p class="lex-statut">Statut : défini par l'auteur</p>
--      <p class="profile-text">« Carter est un encodage stéganographique qui écrit un message chiffré dans une grille de symboles, aux positions désignées par un référent public — les carrés solaires ou les 360 calques. »<br><span class="lex-source">Source : <a href="https://anibal-amiot.com/lexique.html">https://anibal-amiot.com/lexique.html</a> · 2026-12-01 · Anibal Amiot</span></p>
-+      <p class="profile-text">« Carter est un encodage stéganographique qui écrit un message chiffré dans une grille de symboles, aux positions désignées par un référent public — les carrés solaires ou les 360 calques. »<br><span class="lex-source">Source : <a href="https://anibal-amiot.com/lexique.html">https://anibal-amiot.com/lexique.html</a> · 2026-12-03 · Anibal Amiot</span></p>
-     </section>
- 
-     <section class="profile-section lex-terme" id="livree">
-       <h2>Livrée</h2>
-       <p class="lex-statut">Statut : défini par l'auteur</p>
--      <p class="profile-text">« Au sens ancien du terme : l'habit distinctif porté en signe d'appartenance »<br><span class="lex-source">Source : <a href="https://anibal-amiot.com/lexique.html">https://anibal-amiot.com/lexique.html</a> · 2026-12-01 · Anibal Amiot</span></p>
-+      <p class="profile-text">« Au sens ancien du terme : l'habit distinctif porté en signe d'appartenance »<br><span class="lex-source">Source : <a href="https://anibal-amiot.com/lexique.html">https://anibal-amiot.com/lexique.html</a> · 2026-12-03 · Anibal Amiot</span></p>
-     </section>
- 
-     <section class="profile-section lex-terme" id="verticalite">
-       <h2>Verticalité</h2>
-       <p class="lex-statut">Statut : défini par l'auteur</p>
--      <p class="profile-text">« La notion philosophique qui traverse tout l'ouvrage : une élévation par paliers, où chaque forme géométrique se déploie à partir de la précédente. »<br><span class="lex-source">Source : <a href="https://anibal-amiot.com/lexique.html">https://anibal-amiot.com/lexique.html</a> · 2026-12-01 · Anibal Amiot</span></p>
-+      <p class="profile-text">« La notion philosophique qui traverse tout l'ouvrage : une élévation par paliers, où chaque forme géométrique se déploie à partir de la précédente. »<br><span class="lex-source">Source : <a href="https://anibal-amiot.com/lexique.html">https://anibal-amiot.com/lexique.html</a> · 2026-12-03 · Anibal Amiot</span></p>
-     </section>
- 
-     <section class="profile-section lex-terme" id="maieutique">
-       <h2>Maïeutique</h2>
-       <p class="lex-statut">Statut : défini par l'auteur</p>
--      <p class="profile-text">« La méthode socratique par laquelle le livre transmet son savoir »<br><span class="lex-source">Source : <a href="https://anibal-amiot.com/lexique.html">https://anibal-amiot.com/lexique.html</a> · 2026-12-01 · Anibal Amiot</span></p>
-+      <p class="profile-text">« La méthode socratique par laquelle le livre transmet son savoir »<br><span class="lex-source">Source : <a href="https://anibal-amiot.com/lexique.html">https://anibal-amiot.com/lexique.html</a> · 2026-12-03 · Anibal Amiot</span></p>
-     </section>
- 
--    <section class="profile-section lex-terme" id="arithmogeometrie">
--      <h2>arithmogéométrie</h2>
--      <p class="lex-statut">Statut : défini par l'auteur</p>
--      <p class="profile-text">« Arithmogéométrie : la combinaison de la géométrie et de l'arithmétique. Notion sans définition classique unique, dont la source remonte aux pythagoriciens (nombres figurés, gnomons, tétraktys). À ne pas confondre avec la géométrie arithmétique de la théorie des nombres. »<br><span class="lex-source">Source : message de l&#x27;auteur (prompt 335, 3 décembre 2026) · message de l'auteur · 2026-12-03 · Anibal Amiot</span></p>
--      <p class="profile-text">« L'arithmogéométrie est une branche des mathématiques qui étudie les relations entre l'arithmétique et la géométrie. »<br><span class="lex-source">Source : <a href="https://lalanguefrancaise.com/dictionnaire/definition/arithmogeometrie">https://lalanguefrancaise.com/dictionnaire/definition/arithmogeometrie</a> · source externe (citation fournie par l'auteur, non relue sur le site cité) · 2026-12-03 · Anibal Amiot</span></p>
--      <p class="profile-text">« L'arithmogéométrie est un mélange d'arithmétique et de géométrie, où l'une valide l'autre. »<br><span class="lex-source">Source : <a href="https://anibal-amiot.com/lexique.html">https://anibal-amiot.com/lexique.html</a> · 2026-12-01 · Anibal Amiot</span></p>
--      <p class="profile-text">« L'arithmogéométrie est l'étude des nombres par leur disposition dans l'espace : un nombre est un arrangement de points, une somme est une figure. »<br><span class="lex-source">Source : <a href="https://anibal-amiot.com/lexique.html">https://anibal-amiot.com/lexique.html</a> · 2026-12-01 · Anibal Amiot</span></p>
--      <p class="profile-text">Britannica, article « Pythagoreanism », section « Metaphysics and number theory » : nombres carrés par gnomons impairs, nombres oblongs, nombres triangulaires, tétraktys. Source pour l'origine pythagoricienne seulement, pas pour le mot.<br><span class="lex-source">Source : <a href="https://www.britannica.com/topic/Pythagoreanism">https://www.britannica.com/topic/Pythagoreanism</a> · référence indiquée par l'auteur (non relue sur le site cité) · 2026-12-03 · Anibal Amiot</span></p>
--      <p class="profile-text"><a href="https://anibal-amiot.com/lexique.html#geometrie-arithmetique">géométrie arithmétique ≠ arithmogéométrie</a></p>
-+    <section class="profile-section lex-terme" id="monochrome">
-+      <h2>monochrome</h2>
-+      <p class="lex-statut">Statut : défini par l'auteur, Anibal Amiot, 3 déc. 2026</p>
-+      <p class="profile-text">« Monochrome — une teinte »<br><span class="lex-source">Source : <a href="https://anibal-amiot.com/fr/motifs/bases-yang-h0.html">https://anibal-amiot.com/fr/motifs/bases-yang-h0.html</a> · 2026-12-03 · Anibal Amiot</span></p>
-+      <p class="profile-text">« Une teinte, lue en clair et en foncé — un nivellement de luminance, pas trois couleurs dont deux grisées. »<br><span class="lex-source">Source : <a href="https://anibal-amiot.com/fr/motifs/bases-yang-h0.html">https://anibal-amiot.com/fr/motifs/bases-yang-h0.html</a> · 2026-12-03 · Anibal Amiot</span></p>
-+      <p class="profile-text">« en niveaux de gris (Monochrome Black) »<br><span class="lex-source">Source : <a href="https://anibal-amiot.com/telechargements.html">https://anibal-amiot.com/telechargements.html</a> · 2026-12-03 · Anibal Amiot</span></p>
-       <p class="profile-text lex-decision"><b>Décision de l'auteur, 3 décembre 2026.</b></p>
--      <p class="profile-text lex-note">Définition principale : celle de l'auteur (3 décembre 2026). Les citations qui suivent sont secondaires : le dictionnaire cité ne donne ni date ni étymologie (indication de l'auteur) ; les deux formulations actuelles du lexique sont gardées avec leur source ; Britannica ne sert que pour l'origine pythagoricienne, pas pour le mot. À ne pas confondre avec la géométrie arithmétique (théorie des nombres).</p>
-+      <p class="profile-text lex-note">Décision : le monochrome est la version en une seule teinte, déclinée du tricolore, lue en clair et foncé. Cette formulation figure déjà sur le site (page d'un motif : « une teinte, lue en clair et en foncé »). Aucune « loi du tiers » dans cette définition.</p>
-     </section>
- 
--    <section class="profile-section" id="geometrie-arithmetique">
--      <h2>géométrie arithmétique ≠ arithmogéométrie</h2>
--      <p class="profile-text">L'arithmogéométrie n'est pas la géométrie arithmétique de la théorie des nombres (indication de l'auteur, Anibal Amiot, 3 décembre 2026). Voir <a href="https://anibal-amiot.com/lexique.html#arithmogeometrie">https://anibal-amiot.com/lexique.html#arithmogeometrie</a>.</p>
--    </section>
--
--    <section class="profile-section lex-terme" id="loi-du-tiers">
--      <h2>loi du tiers</h2>
--      <p class="lex-statut">Statut : défini par l'auteur</p>
--      <p class="profile-text">« Le système d'encodage a été étudié et vérifié pour l'harmonie 12/12/6/6 (quatre matrices de remplissage réparties en deux paires de 12 et deux paires de 6 éléments). »<br><span class="lex-source">Source : <a href="https://anibal-amiot.com/unified-patterns.html">https://anibal-amiot.com/unified-patterns.html</a> · 2026-12-01 · Anibal Amiot</span></p>
--      <p class="profile-text">« carrés d'ordre 6 : rouge 6, bleu 6, vert 12, jaune 12 — 256/256 »<br><span class="lex-source">Source : <a href="https://anibal-amiot.com/data/resultats-etablis.json">https://anibal-amiot.com/data/resultats-etablis.json</a> · 2026-12-01 · Anibal Amiot</span></p>
-+    <section class="profile-section lex-terme" id="tiers-sectoriels-unified-patterns-v2-19">
-+      <h2>tiers sectoriels (Unified Patterns v2.19)</h2>
-+      <p class="lex-statut">Statut : sans définition formelle</p>
-+      <p class="profile-text"><span class="lex-source">Source : aucune dans le dépôt — terme cité par l'auteur · 2026-12-03 · Anibal Amiot</span></p>
-       <p class="profile-text lex-decision"><b>Décision de l'auteur, 3 décembre 2026.</b></p>
--      <p class="profile-text lex-note">Décision : « loi du tiers = définition donnée par l'auteur, avec le décompte 6/6/12/12 du référent 256 ». Le décompte est cité (script tools/verify_comptes_couleurs.mjs, 256/256). LE TEXTE DE LA DÉFINITION lui-même n'est pas dans le dépôt : à fournir par l'auteur, je ne l'écris pas. Les mots « loi du tiers » et « harmonisation par tiers » n'ont aucune occurrence dans le dépôt.</p>
-+      <p class="profile-text lex-note">Terme cité par l'auteur (3 décembre 2026) comme distinct de la loi du tiers : « tiers sectoriels » d'Unified Patterns v2.19. AUCUNE occurrence dans le dépôt (« sector » / « sectoriel » : zéro) et Unified Patterns v2.19 n'est pas dans l'instantané des dépôts Zenodo du registre : définition et source à fournir par l'auteur. Je ne l'écris pas.</p>
-     </section>
- 
      <section class="profile-section lex-terme" id="calque">
        <h2>calque</h2>
--      <p class="lex-statut">Statut : défini par l'auteur</p>
--      <p class="profile-text">« chaque niveau reçoit l'une des 60 images (15 familles d'axes × 4 bases), soit 360 calques en tout »<br><span class="lex-source">Source : <a href="https://anibal-amiot.com/lexique.html">https://anibal-amiot.com/lexique.html</a> · 2026-12-01 · Anibal Amiot</span></p>
--      <p class="profile-text">« Les 360 calques — 15 familles d'axes × 4 bases × 6 niveaux — forment 15 jeux de 24. »<br><span class="lex-source">Source : <a href="https://anibal-amiot.com/360-calques.html">https://anibal-amiot.com/360-calques.html</a> · 2026-12-01 · Anibal Amiot</span></p>
-+      <p class="lex-statut">Statut : défini par l'auteur, Anibal Amiot, 3 déc. 2026</p>
-+      <p class="profile-text">« chaque niveau reçoit l'une des 60 images (15 familles d'axes × 4 bases), soit 360 calques en tout »<br><span class="lex-source">Source : <a href="https://anibal-amiot.com/lexique.html">https://anibal-amiot.com/lexique.html</a> · 2026-12-03 · Anibal Amiot</span></p>
-+      <p class="profile-text">« Les 360 calques — 15 familles d'axes × 4 bases × 6 niveaux — forment 15 jeux de 24. »<br><span class="lex-source">Source : <a href="https://anibal-amiot.com/360-calques.html">https://anibal-amiot.com/360-calques.html</a> · 2026-12-03 · Anibal Amiot</span></p>
-       <p class="profile-text lex-decision"><b>Décision de l'auteur, 3 décembre 2026.</b></p>
-       <p class="profile-text lex-note">Décision : un calque est l'un des 360 (60 images × 6 niveaux). Formulations à reprendre pour s'y conformer (non modifiées) : lexique.html « Chaque ligne d'un hexagramme (Yin fixe, Yin mutant, Yang fixe, Yang mutant) correspond à un calque — une couche visuelle précise » ; livre p. 88 « le mélange de ces 12 niveaux ou calques engendre un échequier d’images » (texte du livre : à signaler, non modifiable).</p>
+       <p class="lex-statut">Statut : défini par l'auteur, Anibal Amiot, 3 déc. 2026</p>
+@@ -805,15 +792,73 @@
+       <p class="profile-text">L'arithmogéométrie n'est pas la géométrie arithmétique de la théorie des nombres (indication de l'auteur, Anibal Amiot, 3 décembre 2026). Voir <a href="https://anibal-amiot.com/lexique.html#arithmogeometrie">https://anibal-amiot.com/lexique.html#arithmogeometrie</a>.</p>
      </section>
  
-     <section class="profile-section lex-terme" id="couche-sens-abandonne">
-       <h2>couche (sens abandonné)</h2>
--      <p class="lex-statut">Statut : défini par l'auteur</p>
--      <p class="profile-text">« Chaque ligne d'un hexagramme (Yin fixe, Yin mutant, Yang fixe, Yang mutant) correspond à un calque — une couche visuelle précise. »<br><span class="lex-source">Source : <a href="https://anibal-amiot.com/lexique.html">https://anibal-amiot.com/lexique.html</a> · 2026-12-01 · Anibal Amiot</span></p>
--      <p class="profile-text">« Une famille combine des bases ; chaque couche fournit six niveaux. »<br><span class="lex-source">Source : <a href="https://anibal-amiot.com/360-calques.html">https://anibal-amiot.com/360-calques.html</a> · 2026-12-01 · Anibal Amiot</span></p>
-+      <p class="lex-statut">Statut : défini par l'auteur, Anibal Amiot, 3 déc. 2026</p>
-+      <p class="profile-text">« Chaque ligne d'un hexagramme (Yin fixe, Yin mutant, Yang fixe, Yang mutant) correspond à un calque — une couche visuelle précise. »<br><span class="lex-source">Source : <a href="https://anibal-amiot.com/lexique.html">https://anibal-amiot.com/lexique.html</a> · 2026-12-03 · Anibal Amiot</span></p>
-+      <p class="profile-text">« Une famille combine des bases ; chaque couche fournit six niveaux. »<br><span class="lex-source">Source : <a href="https://anibal-amiot.com/360-calques.html">https://anibal-amiot.com/360-calques.html</a> · 2026-12-03 · Anibal Amiot</span></p>
-       <p class="profile-text">« chaque famille porte une couche par base (les « teintes » du référent) »<br><span class="lex-source">Source : <a href="https://anibal-amiot.com/tools/check_note_v6.py">https://anibal-amiot.com/tools/check_note_v6.py</a> · 2026-11-24 · Anibal Amiot</span></p>
-       <p class="profile-text lex-decision"><b>Décision de l'auteur, 3 décembre 2026.</b></p>
--      <p class="profile-text lex-note">Décision : « couche » est abandonné dans ce sens (calque, base). Les endroits à reprendre sont listés avec fichier et ligne dans docs/lexique-a-reprendre.md (aucun n'est modifié). Les sens sans rapport (couche cryptographique, couche d'un chiffrement, couches successives d'un gnomon) ne sont pas concernés.</p>
-+      <p class="profile-text lex-note">Décision : « couche » est abandonné dans ce sens (calque, base). Tri des occurrences en code / pages du site / notes publiées, avec remplacement proposé pour les deux premières catégories : docs/lexique-couche-tri.md (rien n'est appliqué ; les notes publiées, dont la note JMA qui dit « layer », ne changent pas sans nouvelle version).</p>
-     </section>
- 
-     <section class="profile-section lex-terme" id="mut-mutant">
-       <h2>mut (mutant)</h2>
--      <p class="lex-statut">Statut : défini par l'auteur</p>
-+      <p class="lex-statut">Statut : défini par l'auteur, Anibal Amiot, 3 déc. 2026</p>
-       <p class="profile-text">« MUT = décalée d'une demi-période (6 cases sur 12) »<br><span class="lex-source">Source : <a href="https://anibal-amiot.com/tools/check_note_v6.py">https://anibal-amiot.com/tools/check_note_v6.py</a> · 2026-11-24 · Anibal Amiot</span></p>
-       <p class="profile-text">« Comparée à sa forme fixe, la forme mut conserve la couleur des cases diagonales ou osature. »<br><span class="lex-source">Source : <a href="https://anibal-amiot.com/book-viewer/la-livree-d-hermes-anibal-amiot-fr.pdf#page=90">https://anibal-amiot.com/book-viewer/la-livree-d-hermes-anibal-amiot-fr.pdf#page=90</a> · 2026-10-04 · Anibal Amiot</span></p>
-       <p class="profile-text lex-decision"><b>Décision de l'auteur, 3 décembre 2026.</b></p>
-@@ -755,36 +749,27 @@
- 
-     <section class="profile-section lex-terme" id="unifie-pattern-unifie">
-       <h2>unifié / pattern unifié</h2>
--      <p class="lex-statut">Statut : défini par l'auteur</p>
--      <p class="profile-text">« Un motif de 12 × 12 est dit unifié si le translater d'une demi-période — six cases dans les deux directions — revient à échanger ses deux images génératrices. »<br><span class="lex-source">Source : <a href="https://anibal-amiot.com/lexique.html">https://anibal-amiot.com/lexique.html</a> · 2026-12-01 · Anibal Amiot</span></p>
--      <p class="profile-text">« Un seul critère décide : le critère du demi-décalage. »<br><span class="lex-source">Source : <a href="https://anibal-amiot.com/unified-patterns.html">https://anibal-amiot.com/unified-patterns.html</a> · 2026-12-01 · Anibal Amiot</span></p>
-+      <p class="lex-statut">Statut : défini par l'auteur, Anibal Amiot, 3 déc. 2026</p>
-+      <p class="profile-text">« Un motif de 12 × 12 est dit unifié si le translater d'une demi-période — six cases dans les deux directions — revient à échanger ses deux images génératrices. »<br><span class="lex-source">Source : <a href="https://anibal-amiot.com/lexique.html">https://anibal-amiot.com/lexique.html</a> · 2026-12-03 · Anibal Amiot</span></p>
-+      <p class="profile-text">« Un seul critère décide : le critère du demi-décalage. »<br><span class="lex-source">Source : <a href="https://anibal-amiot.com/unified-patterns.html">https://anibal-amiot.com/unified-patterns.html</a> · 2026-12-03 · Anibal Amiot</span></p>
-       <p class="profile-text">« Un assemblage est un unified pattern quand il garde sa forme en se décalant d'une demi-période en ligne et en colonne, à une transposition de teinte près. »<br><span class="lex-source">Source : <a href="https://anibal-amiot.com/articles/formes-et-figures-transcription.html">https://anibal-amiot.com/articles/formes-et-figures-transcription.html</a> · 2026-12-03 · Anibal Amiot</span></p>
-       <p class="profile-text lex-decision"><b>Décision de l'auteur, 3 décembre 2026.</b></p>
-       <p class="profile-text lex-note">Décision : la définition de la note JMA fait foi (translation d'une demi-période = échange des deux images génératrices). Le texte de la note JMA n'est pas dans le dépôt (voir figures-note-octet-pour-octet) : la formulation citée est celle du lexique, qui la reprend ; à comparer à la note. La formulation « centre et quatre coins » (lexique, « Carré d'ordre 12 et pattern unifié » ; unified-patterns.html : « Les coins font écho au centre ») est une intuition : à reprendre comme telle.</p>
-     </section>
- 
--    <section class="profile-section lex-terme" id="famille-d-axes">
--      <h2>famille d'axes</h2>
--      <p class="lex-statut">Statut : deux définitions</p>
--      <p class="profile-text">« 15 familles d'axes × 4 bases »<br><span class="lex-source">Source : <a href="https://anibal-amiot.com/lexique.html">https://anibal-amiot.com/lexique.html</a> · 2026-12-01 · Anibal Amiot</span></p>
--      <p class="profile-text">« les seize familles d'axes »<br><span class="lex-source">Source : <a href="https://anibal-amiot.com/docs/sources/2026-10-01/axes-niveaux-archive-v1.1/README.md">https://anibal-amiot.com/docs/sources/2026-10-01/axes-niveaux-archive-v1.1/README.md</a> · 2026-10-01 · Anibal Amiot</span></p>
--      <p class="profile-text lex-decision"><b>Décision de l'auteur, 3 décembre 2026.</b></p>
--      <p class="profile-text lex-note">Entrée 1 sur 4. COMPTE À VÉRIFIER : quinze dans le lexique et le livre (15 natures, p. 88), seize dans le README de l'archive des axes v1.1. Je ne tranche pas.</p>
--    </section>
--
-     <section class="profile-section lex-terme" id="famille-du-jeu-unifie">
-       <h2>famille du jeu unifié</h2>
--      <p class="lex-statut">Statut : défini par l'auteur</p>
--      <p class="profile-text">« Lancez le dé à quatre faces : il choisit la famille. »<br><span class="lex-source">Source : <a href="https://anibal-amiot.com/360-calques.html">https://anibal-amiot.com/360-calques.html</a> · 2026-12-01 · Anibal Amiot</span></p>
--      <p class="profile-text">« Une famille combine des bases ; chaque couche fournit six niveaux. »<br><span class="lex-source">Source : <a href="https://anibal-amiot.com/360-calques.html">https://anibal-amiot.com/360-calques.html</a> · 2026-12-01 · Anibal Amiot</span></p>
--      <p class="profile-text">« 1 : {YANG} ; 2 : {YANG-MUT} ; 3 : {YIN, YANG} ; 4 : {YIN, YANG-MUT}. »<br><span class="lex-source">Source : <a href="https://anibal-amiot.com/360-calques.html">https://anibal-amiot.com/360-calques.html</a> · 2026-12-01 · Anibal Amiot</span></p>
-+      <p class="lex-statut">Statut : défini par l'auteur, Anibal Amiot, 3 déc. 2026</p>
-+      <p class="profile-text">« Lancez le dé à quatre faces : il choisit la famille. »<br><span class="lex-source">Source : <a href="https://anibal-amiot.com/360-calques.html">https://anibal-amiot.com/360-calques.html</a> · 2026-12-03 · Anibal Amiot</span></p>
-+      <p class="profile-text">« Une famille combine des bases ; chaque couche fournit six niveaux. »<br><span class="lex-source">Source : <a href="https://anibal-amiot.com/360-calques.html">https://anibal-amiot.com/360-calques.html</a> · 2026-12-03 · Anibal Amiot</span></p>
-+      <p class="profile-text">« 1 : {YANG} ; 2 : {YANG-MUT} ; 3 : {YIN, YANG} ; 4 : {YIN, YANG-MUT}. »<br><span class="lex-source">Source : <a href="https://anibal-amiot.com/360-calques.html">https://anibal-amiot.com/360-calques.html</a> · 2026-12-03 · Anibal Amiot</span></p>
-       <p class="profile-text lex-decision"><b>Décision de l'auteur, 3 décembre 2026.</b></p>
-       <p class="profile-text lex-note">Entrée 2 sur 4 : quatre familles de bases dans le jeu unifié.</p>
-     </section>
- 
-     <section class="profile-section lex-terme" id="famille-d-un-cube-64-grilles">
-       <h2>famille d'un cube (64 grilles)</h2>
--      <p class="lex-statut">Statut : défini dans le code ou les données</p>
-+      <p class="lex-statut">Statut : défini par l'auteur, Anibal Amiot, 3 déc. 2026</p>
-       <p class="profile-text">« Une FAMILLE est l'ensemble des grilles d'un cube que les 64 mots joignent entre elles (64 grilles). »<br><span class="lex-source">Source : <a href="https://anibal-amiot.com/tools/codage_six_traits_quatre_axes.py">https://anibal-amiot.com/tools/codage_six_traits_quatre_axes.py</a> · 2026-11-28 · Anibal Amiot</span></p>
-       <p class="profile-text lex-decision"><b>Décision de l'auteur, 3 décembre 2026.</b></p>
-       <p class="profile-text lex-note">Entrée 3 sur 4 : 109 familles de 64 grilles.</p>
-@@ -792,10 +777,87 @@
- 
-     <section class="profile-section lex-terme" id="famille-de-32-formes">
-       <h2>famille de 32 formes</h2>
--      <p class="lex-statut">Statut : défini dans le code ou les données</p>
--      <p class="profile-text">« rangées par le code à six traits en 100 familles de 32 formes »<br><span class="lex-source">Source : <a href="https://anibal-amiot.com/research/index.html" hreflang="en">https://anibal-amiot.com/research/index.html</a> (en) · 2026-12-01 · Anibal Amiot</span></p>
-+      <p class="lex-statut">Statut : défini par l'auteur, Anibal Amiot, 3 déc. 2026</p>
-+      <p class="profile-text">« rangées par le code à six traits en 100 familles de 32 formes »<br><span class="lex-source">Source : <a href="https://anibal-amiot.com/research/index.html" hreflang="en">https://anibal-amiot.com/research/index.html</a> (en) · 2026-12-03 · Anibal Amiot</span></p>
-       <p class="profile-text lex-decision"><b>Décision de l'auteur, 3 décembre 2026.</b></p>
--      <p class="profile-text lex-note">Entrée 4 sur 4 : les 64 grilles d'une famille de cube donnent 32 formes ; 109 familles de 32 formes (9 entre les cases + 100 sur le milieu des cases, d'après le README des scripts de l'archive v1.3). Le chiffre 109 vient de ce README, pas de la page.</p>
-+      <p class="profile-text lex-note">Entrée 4 sur 4 : les 64 grilles d'une famille de cube donnent 32 formes ; 109 familles de 32 formes (9 entre les cases + 100 sur le milieu des cases, d'après le README des scripts de l'archive v1.3).</p>
-+    </section>
-+
-+    <section class="profile-section lex-terme" id="arithmogeometrie">
-+      <h2>arithmogéométrie</h2>
-+      <p class="lex-statut">Statut : défini par l'auteur, Anibal Amiot, 3 déc. 2026</p>
-+      <p class="profile-text">« Arithmogéométrie : la combinaison de la géométrie et de l'arithmétique. Notion sans définition classique unique, dont la source remonte aux pythagoriciens (nombres figurés, gnomons, tétraktys). À ne pas confondre avec la géométrie arithmétique de la théorie des nombres. »<br><span class="lex-source">Source : message de l&#x27;auteur (prompt 335, 3 décembre 2026) · message de l'auteur · 2026-12-03 · Anibal Amiot</span></p>
-+      <p class="profile-text">« Elle n'a pas de définition classique unique ; son origine est pythagoricienne (nombres figurés, gnomons, tétraktys). »<br><span class="lex-source">Source : <a href="https://anibal-amiot.com/arithmogeometrie.html">https://anibal-amiot.com/arithmogeometrie.html</a> · 2026-12-03 · Anibal Amiot</span></p>
-+      <p class="profile-text">« L'arithmogéométrie est la combinaison de la géométrie et de l'arithmétique, où l'une valide l'autre. »<br><span class="lex-source">Source : <a href="https://anibal-amiot.com/lexique.html">https://anibal-amiot.com/lexique.html</a> · 2026-12-03 · Anibal Amiot</span></p>
-+      <p class="profile-text">« L'arithmogéométrie est la combinaison de la géométrie et de l'arithmétique. Elle n'a pas de définition classique unique ; son origine est pythagoricienne. Elle étudie les nombres par leur disposition dans l'espace : un nombre est un arrangement de points, une somme est une figure. »<br><span class="lex-source">Source : <a href="https://anibal-amiot.com/lexique.html">https://anibal-amiot.com/lexique.html</a> · 2026-12-03 · Anibal Amiot</span></p>
-+      <p class="profile-text">« En pratique, c'est la discipline au cœur du livre : faire apparaître des vérités mathématiques par l'observation de formes géométriques, plutôt que par le seul calcul. »<br><span class="lex-source">Source : <a href="https://anibal-amiot.com/lexique.html">https://anibal-amiot.com/lexique.html</a> · 2026-12-03 · Anibal Amiot</span></p>
-+      <p class="profile-text">« L'arithmogéométrie est une branche des mathématiques qui étudie les relations entre l'arithmétique et la géométrie. »<br><span class="lex-source">Source : <a href="https://lalanguefrancaise.com/dictionnaire/definition/arithmogeometrie">https://lalanguefrancaise.com/dictionnaire/definition/arithmogeometrie</a> · source externe (citation fournie par l'auteur, non relue sur le site cité) · 2026-12-03 · Anibal Amiot</span></p>
-+      <p class="profile-text">Britannica, article « Pythagoreanism », section « Metaphysics and number theory » : nombres carrés par gnomons impairs, nombres oblongs, nombres triangulaires, tétraktys. Source pour l'origine pythagoricienne seulement, pas pour le mot.<br><span class="lex-source">Source : <a href="https://www.britannica.com/topic/Pythagoreanism">https://www.britannica.com/topic/Pythagoreanism</a> · référence indiquée par l'auteur (non relue sur le site cité) · 2026-12-03 · Anibal Amiot</span></p>
-+      <p class="profile-text"><a href="https://anibal-amiot.com/lexique.html#geometrie-arithmetique">géométrie arithmétique ≠ arithmogéométrie</a></p>
-+      <p class="profile-text lex-decision"><b>Décision de l'auteur, 3 décembre 2026.</b></p>
-+      <p class="profile-text lex-note">Définition de l'auteur, 3 décembre 2026, alignée dans arithmogeometrie.html et dans les formulations du lexique. Décision du 3 décembre : la troisième formulation (section « Arithmogéométrie » des dix notions) est gardée en seconde phrase, introduite par « En pratique ». Citation secondaire : La langue française (ni date ni étymologie, indication de l'auteur). À ne pas confondre avec la géométrie arithmétique de la théorie des nombres.</p>
-+    </section>
-+
-+    <section class="profile-section" id="geometrie-arithmetique">
-+      <h2>géométrie arithmétique ≠ arithmogéométrie</h2>
-+      <p class="profile-text">L'arithmogéométrie n'est pas la géométrie arithmétique de la théorie des nombres (indication de l'auteur, Anibal Amiot, 3 décembre 2026). Voir <a href="https://anibal-amiot.com/lexique.html#arithmogeometrie">https://anibal-amiot.com/lexique.html#arithmogeometrie</a>.</p>
-+    </section>
-+
-+    <section class="profile-section lex-terme" id="loi-du-tiers">
-+      <h2>loi du tiers</h2>
-+      <p class="lex-statut">Statut : défini par l'auteur, Anibal Amiot, 3 déc. 2026</p>
-+      <p class="profile-text">« mon expression d'un principe pour le choix du 6/6/12/12 dans un carré de six et aboutir à mes 8 ou 16 carrés magiques unified patterns, qui généralise et un critère des unified patterns »<br><span class="lex-source">Source : message de l&#x27;auteur (prompt 335, 3 décembre 2026) · message de l'auteur · 2026-12-03 · Anibal Amiot</span></p>
-+      <p class="profile-text">« Les 256 carrés de data/referent_256_v3.json ont 6 rouges, 6 bleus, 12 gris (clé « vert » dans les données) et 12 jaunes ; rouge et bleu fusionnés donnent 12 / 12 / 12, trois classes égales. »<br><span class="lex-source">Source : <a href="https://anibal-amiot.com/data/referent_256_v3.json">https://anibal-amiot.com/data/referent_256_v3.json</a> · recompté à chaque vérification par tools/lexique_depuis_depot.py --verifie · 2026-09-12 · Anibal Amiot</span></p>
-+      <p class="profile-text">« Le système d'encodage a été étudié et vérifié pour l'harmonie 12/12/6/6 (quatre matrices de remplissage réparties en deux paires de 12 et deux paires de 6 éléments). »<br><span class="lex-source">Source : <a href="https://anibal-amiot.com/unified-patterns.html">https://anibal-amiot.com/unified-patterns.html</a> · 2026-12-03 · Anibal Amiot</span></p>
-+      <p class="profile-text">« carrés d'ordre 6 : rouge 6, bleu 6, gris 12, jaune 12 — 256/256 »<br><span class="lex-source">Source : <a href="https://anibal-amiot.com/data/resultats-etablis.json">https://anibal-amiot.com/data/resultats-etablis.json</a> · 2026-12-01 · Anibal Amiot</span></p>
-+      <p class="profile-text lex-decision"><b>Décision de l'auteur, 3 décembre 2026.</b></p>
-+      <p class="profile-text lex-note">Définition de l'auteur, 3 décembre 2026 : « mon expression d'un principe pour le choix du 6/6/12/12 dans un carré de six et aboutir à mes 8 ou 16 carrés magiques unified patterns, qui généralise et un critère des unified patterns ». Vérification refaite à chaque --verifie sur data/referent_256_v3.json : 256 formes sur 256 à 6 / 6 / 12 / 12. Couleur : la clé « vert » des données est le gris (décision de l'auteur du 8 octobre, confirmée le 3 décembre ; livre p. 58 : « une grise à une bleue ») : on écrit « gris » dans les textes et les libellés, la clé « vert » reste dans les fichiers de données. À distinguer des « tiers sectoriels » (entrée suivante).</p>
-+    </section>
-+
-+    <section class="profile-section lex-terme" id="famille-d-axes-15-combinaisons-des-4-bases">
-+      <h2>famille d'axes (15 : combinaisons des 4 bases)</h2>
-+      <p class="lex-statut">Statut : défini par l'auteur, Anibal Amiot, 3 déc. 2026</p>
-+      <p class="profile-text">« 15 familles d'axes × 4 bases »<br><span class="lex-source">Source : <a href="https://anibal-amiot.com/lexique.html">https://anibal-amiot.com/lexique.html</a> · 2026-12-03 · Anibal Amiot</span></p>
-+      <p class="profile-text">« Chacune de ces 15 natures engendre des échéquiers d’images »<br><span class="lex-source">Source : <a href="https://anibal-amiot.com/book-viewer/la-livree-d-hermes-anibal-amiot-fr.pdf#page=88">https://anibal-amiot.com/book-viewer/la-livree-d-hermes-anibal-amiot-fr.pdf#page=88</a> · 2026-10-04 · Anibal Amiot</span></p>
-+      <p class="profile-text lex-decision"><b>Décision de l'auteur, 3 décembre 2026.</b></p>
-+      <p class="profile-text lex-note">Entrée 1 sur 5. Décision du 3 décembre : 15 = les combinaisons des 4 bases T0 (YANG, YANG-MUT, YIN, YIN-MUT). À CONFIRMER par l'auteur.</p>
-+    </section>
-+
-+    <section class="profile-section lex-terme" id="famille-d-axes-16-niveaux-t0-t3-natures">
-+      <h2>famille d'axes (16 : niveaux T0–T3 × natures)</h2>
-+      <p class="lex-statut">Statut : défini par l'auteur, Anibal Amiot, 3 déc. 2026</p>
-+      <p class="profile-text">« les seize familles d'axes »<br><span class="lex-source">Source : <a href="https://anibal-amiot.com/docs/sources/2026-10-01/axes-niveaux-archive-v1.1/README.md">https://anibal-amiot.com/docs/sources/2026-10-01/axes-niveaux-archive-v1.1/README.md</a> · 2026-10-01 · Anibal Amiot</span></p>
-+      <p class="profile-text lex-decision"><b>Décision de l'auteur, 3 décembre 2026.</b></p>
-+      <p class="profile-text lex-note">Entrée 2 sur 5. Décision du 3 décembre : 16 = les niveaux T0 à T3 × les natures (archive des axes v1.1). À CONFIRMER par l'auteur.</p>
-+    </section>
-+
 +    <section class="profile-section lex-terme" id="gamme">
 +      <h2>gamme</h2>
 +      <p class="lex-statut">Statut : défini par l'auteur, Anibal Amiot, 3 déc. 2026</p>
@@ -895,397 +376,216 @@ index 24e27d893..4cabce1fc 100644
 +      <h2>grille parfaite</h2>
 +      <p class="lex-statut">Statut : défini par l'auteur, Anibal Amiot, 3 déc. 2026</p>
 +      <p class="profile-text">« Cas particulier d'unified pattern, en trois niveaux : (1) unifié : g ∘ σ = π ∘ g ; (2) admissible : unifié, invariant par les quatre miroirs (groupe H d'ordre 8) et 48 cases de chaque teinte ; (3) parfaite : admissible avec une lecture binaire de 576 bits définie, ce qui force 72 cases claires et 72 foncées. »<br><span class="lex-source">Source : message de l&#x27;auteur (336, 3 décembre 2026) · message de l'auteur · 2026-12-03 · Anibal Amiot</span></p>
-+      <p class="profile-text">« 0 {'supports': 63, 'admissibles': 23296, 'parfaites': 6400} cubes 15 lectures distinctes 5702 »<br><span class="lex-source">Source : <a href="https://anibal-amiot.com/data/resultats-etablis.json">https://anibal-amiot.com/data/resultats-etablis.json</a> · 2026-12-01 · Anibal Amiot</span></p>
-+      <p class="profile-text">« 11 {'supports': 19, 'admissibles': 2368, 'parfaites': 576} cubes 5 lectures distinctes 516 »<br><span class="lex-source">Source : <a href="https://anibal-amiot.com/data/resultats-etablis.json">https://anibal-amiot.com/data/resultats-etablis.json</a> · 2026-12-01 · Anibal Amiot</span></p>
++      <p class="profile-text">« 0 {'supports': 63, 'admissibles': 23296, 'parfaites': 6400} cubes 15 lectures distinctes 5702 »<br><span class="lex-source">Source : <a href="https://anibal-amiot.com/data/resultats-etablis.json">https://anibal-amiot.com/data/resultats-etablis.json</a> · 2026-12-03 · Anibal Amiot</span></p>
++      <p class="profile-text">« 11 {'supports': 19, 'admissibles': 2368, 'parfaites': 576} cubes 5 lectures distinctes 516 »<br><span class="lex-source">Source : <a href="https://anibal-amiot.com/data/resultats-etablis.json">https://anibal-amiot.com/data/resultats-etablis.json</a> · 2026-12-03 · Anibal Amiot</span></p>
 +      <p class="profile-text lex-decision"><b>Décision de l'auteur, 3 décembre 2026.</b></p>
 +      <p class="profile-text lex-note">Définition de l'auteur, 3 décembre 2026 (article à quatre miroirs, brouillon 11), à entrer telle quelle. Chiffres cités avec les lignes imprimées par audit297.py : 2 368 et 23 296 admissibles, 576 et 6 400 parfaites ; une forme est une classe de grilles parfaites au demi-décalage près (288 et 3 200, soit 3 488). Les 512 grilles de la note JMA viennent d'un autre corpus (les 360 calques, 8 familles).</p>
++    </section>
++
++    <section class="profile-section lex-terme" id="niveau">
++      <h2>niveau</h2>
++      <p class="lex-statut">Statut : défini par l'auteur, Anibal Amiot, 3 déc. 2026</p>
++      <p class="profile-text">« un carré de 12 × 12 cases est partagé en six niveaux de 24 cases »<br><span class="lex-source">Source : <a href="https://anibal-amiot.com/lexique.html">https://anibal-amiot.com/lexique.html</a> · 2026-12-03 · Anibal Amiot</span></p>
++      <p class="profile-text">« Chaque niveau de l’image est associé à un trait de l’hexagramme. »<br><span class="lex-source">Source : <a href="https://anibal-amiot.com/book-viewer/la-livree-d-hermes-anibal-amiot-fr.pdf#page=88">https://anibal-amiot.com/book-viewer/la-livree-d-hermes-anibal-amiot-fr.pdf#page=88</a> · 2026-10-04 · Anibal Amiot</span></p>
++      <p class="profile-text">« Le poids du niveau i est 2^(i−1). »<br><span class="lex-source">Source : <a href="https://anibal-amiot.com/360-calques.html">https://anibal-amiot.com/360-calques.html</a> · 2026-12-03 · Anibal Amiot</span></p>
++      <p class="profile-text lex-decision"><b>Décision de l'auteur, 3 décembre 2026.</b></p>
++      <p class="profile-text lex-note">Décision de l'auteur (prompt 337, 3 décembre 2026) : « niveau » et « trait » désignent la même chose dans ce lexique. Trois formulations compatibles : six niveaux de 24 cases (lexique), un niveau par trait de l'hexagramme (livre), un poids binaire par niveau (page des calques).</p>
++    </section>
++
+     <section class="profile-section lex-terme" id="loi-du-tiers">
+       <h2>loi du tiers</h2>
+       <p class="lex-statut">Statut : défini par l'auteur, Anibal Amiot, 3 déc. 2026</p>
+       <p class="profile-text">« mon expression d'un principe pour le choix du 6/6/12/12 dans un carré de six et aboutir à mes 8 ou 16 carrés magiques unified patterns, qui généralise et un critère des unified patterns »<br><span class="lex-source">Source : message de l&#x27;auteur (prompt 335, 3 décembre 2026) · message de l'auteur · 2026-12-03 · Anibal Amiot</span></p>
+       <p class="profile-text">« Les 256 carrés de data/referent_256_v3.json ont 6 rouges, 6 bleus, 12 gris (clé « vert » dans les données) et 12 jaunes ; rouge et bleu fusionnés donnent 12 / 12 / 12, trois classes égales. »<br><span class="lex-source">Source : <a href="https://anibal-amiot.com/data/referent_256_v3.json">https://anibal-amiot.com/data/referent_256_v3.json</a> · recompté à chaque vérification par tools/lexique_depuis_depot.py --verifie · 2026-09-12 · Anibal Amiot</span></p>
+       <p class="profile-text">« Le système d'encodage a été étudié et vérifié pour l'harmonie 12/12/6/6 (quatre matrices de remplissage réparties en deux paires de 12 et deux paires de 6 éléments). »<br><span class="lex-source">Source : <a href="https://anibal-amiot.com/unified-patterns.html">https://anibal-amiot.com/unified-patterns.html</a> · 2026-12-03 · Anibal Amiot</span></p>
+-      <p class="profile-text">« carrés d'ordre 6 : rouge 6, bleu 6, gris 12, jaune 12 — 256/256 »<br><span class="lex-source">Source : <a href="https://anibal-amiot.com/data/resultats-etablis.json">https://anibal-amiot.com/data/resultats-etablis.json</a> · 2026-12-01 · Anibal Amiot</span></p>
++      <p class="profile-text">« carrés d'ordre 6 : rouge 6, bleu 6, gris 12, jaune 12 — 256/256 »<br><span class="lex-source">Source : <a href="https://anibal-amiot.com/data/resultats-etablis.json">https://anibal-amiot.com/data/resultats-etablis.json</a> · 2026-12-03 · Anibal Amiot</span></p>
+       <p class="profile-text lex-decision"><b>Décision de l'auteur, 3 décembre 2026.</b></p>
+-      <p class="profile-text lex-note">Définition de l'auteur, 3 décembre 2026 : « mon expression d'un principe pour le choix du 6/6/12/12 dans un carré de six et aboutir à mes 8 ou 16 carrés magiques unified patterns, qui généralise et un critère des unified patterns ». Vérification refaite à chaque --verifie sur data/referent_256_v3.json : 256 formes sur 256 à 6 / 6 / 12 / 12. Couleur : la clé « vert » des données est le gris (décision de l'auteur du 8 octobre, confirmée le 3 décembre ; livre p. 58 : « une grise à une bleue ») : on écrit « gris » dans les textes et les libellés, la clé « vert » reste dans les fichiers de données. À distinguer des « tiers sectoriels » (entrée suivante).</p>
++      <p class="profile-text lex-note">Définition de l'auteur, 3 décembre 2026. Vérification refaite à chaque --verifie sur data/referent_256_v3.json : 256 formes sur 256 à 6 / 6 / 12 / 12. Couleur : la clé « vert » des données est le gris (décision de l'auteur du 8 octobre, confirmée le 3 décembre ; livre p. 58 : « une grise à une bleue ») : on écrit « gris » dans les textes et les libellés, la clé « vert » reste dans les fichiers de données. Le mot « tiers » a trois sens distincts, voir plus bas.</p>
++      <p class="profile-text lex-voir">Voir aussi (autres sens du mot « tiers ») : <a href="https://anibal-amiot.com/lexique.html#tiers-sectoriels">tiers sectoriels</a> · <a href="https://anibal-amiot.com/lexique.html#tiers-regionaux">tiers régionaux</a></p>
++    </section>
++
++    <section class="profile-section lex-terme" id="tiers-sectoriels">
++      <h2>tiers sectoriels</h2>
++      <p class="lex-statut">Statut : défini par l'auteur, Anibal Amiot, 3 déc. 2026 — version de travail, non publiée</p>
++      <p class="profile-text">« On partage l'octant 0 ≤ y ≤ x, x + y ≤ n par des rayons issus du centre. Dans chaque secteur, les trois teintes occupent trois aires égales, avec une dominance périphérique non constante. Les coupes font partie de la définition du corpus (à l'ordre 18, y = x/2 ; à l'ordre 30, coupes en (24,6), (21,9), (18,12)). À distinguer des tiers régionaux (un tiers de l'aire par teinte dans le losange |x|+|y| ≤ r, Proposition 19) et de la loi du tiers (6/6/12/12 → 12/12/12). Comptes : ordre 18, 172 motifs ; ordre 30, 379 920 = 16 × 23 745. »<br><span class="lex-source">Source : Unified Patterns v2.19 (version de travail, non publiée), §22–23 (Proposition 20) ; les comptes sont aux §23–24 · texte de travail de l'auteur, non publié · 2026-12-03 · Anibal Amiot</span></p>
++      <p class="profile-text lex-decision"><b>Décision de l'auteur, 3 décembre 2026.</b></p>
++      <p class="profile-text lex-note">Définition de l'auteur, 3 décembre 2026, reprise mot pour mot (prompt 337). Statut : version de travail, non publiée. Les comptes (ordre 18 : 172 motifs ; ordre 30 : 379 920 = 16 × 23 745) viennent du texte de travail de l'auteur : comptes de l'auteur, non reproduits par un script du dépôt. Le texte de travail v2.19 les porte dans la ligne « Thirds in every sector and dominance in every sector » du §23. Aucun script du dépôt ne les a reproduits : ils ne sont pas dans Chiffres et sources.</p>
++      <p class="profile-text lex-voir">Voir aussi (autres sens du mot « tiers ») : <a href="https://anibal-amiot.com/lexique.html#loi-du-tiers">loi du tiers</a> · <a href="https://anibal-amiot.com/lexique.html#tiers-regionaux">tiers régionaux</a></p>
++    </section>
++
++    <section class="profile-section lex-terme" id="tiers-regionaux">
++      <h2>tiers régionaux</h2>
++      <p class="lex-statut">Statut : défini par l'auteur, Anibal Amiot, 3 déc. 2026 — version de travail, non publiée</p>
++      <p class="profile-text">« un tiers de l'aire par teinte dans le losange |x|+|y| ≤ r, Proposition 19 »<br><span class="lex-source">Source : Unified Patterns v2.19 (version de travail, non publiée), §22 (Proposition 19) · texte de travail de l'auteur, non publié · 2026-12-03 · Anibal Amiot</span></p>
++      <p class="profile-text lex-decision"><b>Décision de l'auteur, 3 décembre 2026.</b></p>
++      <p class="profile-text lex-note">Troisième sens du mot « tiers », cité par l'auteur (prompt 337, 3 décembre 2026) dans la définition des tiers sectoriels : « un tiers de l'aire par teinte dans le losange |x|+|y| ≤ r, Proposition 19 ». Seule cette formule est reprise ; l'énoncé complet de la Proposition 19 est dans le texte de travail v2.19 (§22), non publié.</p>
++      <p class="profile-text lex-voir">Voir aussi (autres sens du mot « tiers ») : <a href="https://anibal-amiot.com/lexique.html#loi-du-tiers">loi du tiers</a> · <a href="https://anibal-amiot.com/lexique.html#tiers-sectoriels">tiers sectoriels</a></p>
+     </section>
+ 
+     <section class="profile-section lex-terme" id="famille-d-axes-15-combinaisons-des-4-bases">
+@@ -822,7 +867,7 @@
+       <p class="profile-text">« 15 familles d'axes × 4 bases »<br><span class="lex-source">Source : <a href="https://anibal-amiot.com/lexique.html">https://anibal-amiot.com/lexique.html</a> · 2026-12-03 · Anibal Amiot</span></p>
+       <p class="profile-text">« Chacune de ces 15 natures engendre des échéquiers d’images »<br><span class="lex-source">Source : <a href="https://anibal-amiot.com/book-viewer/la-livree-d-hermes-anibal-amiot-fr.pdf#page=88">https://anibal-amiot.com/book-viewer/la-livree-d-hermes-anibal-amiot-fr.pdf#page=88</a> · 2026-10-04 · Anibal Amiot</span></p>
+       <p class="profile-text lex-decision"><b>Décision de l'auteur, 3 décembre 2026.</b></p>
+-      <p class="profile-text lex-note">Entrée 1 sur 5. Décision du 3 décembre : 15 = les combinaisons des 4 bases T0 (YANG, YANG-MUT, YIN, YIN-MUT). À CONFIRMER par l'auteur.</p>
++      <p class="profile-text lex-note">Entrée 1 sur 5. Confirmé par l'auteur (prompt 337, 3 décembre 2026) : 15 = les combinaisons des quatre bases T0 (YANG, YANG-MUT, YIN, YIN-MUT). Objet distinct de l'entrée suivante.</p>
+     </section>
+ 
+     <section class="profile-section lex-terme" id="famille-d-axes-16-niveaux-t0-t3-natures">
+@@ -830,36 +875,81 @@
+       <p class="lex-statut">Statut : défini par l'auteur, Anibal Amiot, 3 déc. 2026</p>
+       <p class="profile-text">« les seize familles d'axes »<br><span class="lex-source">Source : <a href="https://anibal-amiot.com/docs/sources/2026-10-01/axes-niveaux-archive-v1.1/README.md">https://anibal-amiot.com/docs/sources/2026-10-01/axes-niveaux-archive-v1.1/README.md</a> · 2026-10-01 · Anibal Amiot</span></p>
+       <p class="profile-text lex-decision"><b>Décision de l'auteur, 3 décembre 2026.</b></p>
+-      <p class="profile-text lex-note">Entrée 2 sur 5. Décision du 3 décembre : 16 = les niveaux T0 à T3 × les natures (archive des axes v1.1). À CONFIRMER par l'auteur.</p>
++      <p class="profile-text lex-note">Entrée 2 sur 5. Confirmé par l'auteur (prompt 337, 3 décembre 2026) : 16 = les niveaux T0 à T3 × les natures (archive des axes v1.1). Objet distinct de l'entrée précédente, et du sens « 109 familles de 64 grilles » (entrée 4).</p>
+     </section>
+ 
+-    <section class="profile-section lex-terme" id="gamme">
+-      <h2>gamme</h2>
++    <section class="profile-section lex-terme" id="trigramme">
++      <h2>trigramme</h2>
+       <p class="lex-statut">Statut : défini par l'auteur, Anibal Amiot, 3 déc. 2026</p>
+-      <p class="profile-text">« Gamme = motifs (64 motifs, six lectures) »<br><span class="lex-source">Source : message de l&#x27;auteur (prompt 335, 3 décembre 2026) · message de l'auteur · 2026-12-03 · Anibal Amiot</span></p>
+-      <p class="profile-text">« Soixante-quatre motifs : le représentant de chacune des 64 classes du corpus de 256 grilles de 12 × 12 cases, rangés dans l'ordre King Wen. »<br><span class="lex-source">Source : <a href="https://anibal-amiot.com/gammes.html">https://anibal-amiot.com/gammes.html</a> · 2026-12-03 · Anibal Amiot</span></p>
+-      <p class="profile-text">« Chaque affiche les lit d'une manière différente : une en trois tons, cinq en deux tons. »<br><span class="lex-source">Source : <a href="https://anibal-amiot.com/gammes.html">https://anibal-amiot.com/gammes.html</a> · 2026-12-03 · Anibal Amiot</span></p>
++      <p class="profile-text">« Groupe de trois traits (trois niveaux), moitié d'un hexagramme ; huit trigrammes, trois bits. »<br><span class="lex-source">Source : message de l&#x27;auteur (prompt 337, 3 décembre 2026) · message de l'auteur · 2026-12-03 · Anibal Amiot</span></p>
++      <p class="profile-text">Source indiquée par l'auteur : note JMA, Lemme 2 (n ↔ n⊕7 pour le trigramme du bas, n ↔ n⊕56 pour celui du haut) ; livre, chapitre VII.<br><span class="lex-source">Source : <a href="https://anibal-amiot.com/message de l&#x27;auteur (prompt 337, 3 décembre 2026)">https://anibal-amiot.com/message de l&#x27;auteur (prompt 337, 3 décembre 2026)</a> · référence indiquée par l'auteur (non relue sur le site cité) · 2026-12-03 · Anibal Amiot</span></p>
+       <p class="profile-text lex-decision"><b>Décision de l'auteur, 3 décembre 2026.</b></p>
+-      <p class="profile-text lex-note">Décision de l'auteur : une gamme est un ensemble de motifs (64 motifs, six lectures), cité d'après gammes.html. Le mot a aussi un sens musical dans les pages Chladni (« figures, gammes, fréquences ») : ce sens n'est pas défini ici.</p>
++      <p class="profile-text lex-note">Définition de l'auteur, 3 décembre 2026, reprise telle quelle. « Niveau » et « trait » : même chose dans ce lexique. La note JMA n'est pas dans le dépôt.</p>
+     </section>
+ 
+-    <section class="profile-section lex-terme" id="unified-patterns-definition-de-l-auteur">
+-      <h2>unified patterns (définition de l'auteur)</h2>
++    <section class="profile-section lex-terme" id="steganographie">
++      <h2>stéganographie</h2>
+       <p class="lex-statut">Statut : défini par l'auteur, Anibal Amiot, 3 déc. 2026</p>
+-      <p class="profile-text">« Pattern équilibré avec demi-décalage. »<br><span class="lex-source">Source : message de l&#x27;auteur (336, 3 décembre 2026) · message de l'auteur · 2026-12-03 · Anibal Amiot</span></p>
+-      <p class="profile-text">« La loi de parité, à partir du tricolore, engendre le 72/72 (72 cases claires, 72 foncées sur 144), et cela ne s'applique pas qu'à l'ordre 6 : la règle s'étend aux ordres 18, 30… (méthode décrite le 1er déc. 2026). »<br><span class="lex-source">Source : message de l&#x27;auteur (336, 3 décembre 2026) · message de l'auteur · 2026-12-03 · Anibal Amiot</span></p>
++      <p class="profile-text">« Cacher l'existence d'un message dans un autre support ; dans le projet : placer une information dans une grille de carrés selon un référent, lisible avec la clé, illisible sans. À distinguer de la cryptologie (rendre le contenu illisible, même visible). »<br><span class="lex-source">Source : message de l&#x27;auteur (prompt 337, 3 décembre 2026) · message de l'auteur · 2026-12-03 · Anibal Amiot</span></p>
++      <p class="profile-text">« Carter est un encodage stéganographique qui écrit un message chiffré dans une grille de symboles, aux positions désignées par un référent public — les carrés solaires ou les 360 calques. »<br><span class="lex-source">Source : <a href="https://anibal-amiot.com/lexique.html">https://anibal-amiot.com/lexique.html</a> · 2026-12-03 · Anibal Amiot</span></p>
++      <p class="profile-text">Source indiquée par l'auteur : articles Carter Grids (IACR ePrint, septembre 2026), encodeur.html, précisions de l'auteur du 13 septembre 2026.<br><span class="lex-source">Source : <a href="https://anibal-amiot.com/message de l&#x27;auteur (prompt 337, 3 décembre 2026)">https://anibal-amiot.com/message de l&#x27;auteur (prompt 337, 3 décembre 2026)</a> · référence indiquée par l'auteur (non relue sur le site cité) · 2026-12-03 · Anibal Amiot</span></p>
+       <p class="profile-text lex-decision"><b>Décision de l'auteur, 3 décembre 2026.</b></p>
+-      <p class="profile-text lex-note">Définition de l'auteur, 3 décembre 2026, à entrer telle quelle. Elle s'ajoute à l'entrée « unifié / pattern unifié » (critère de demi-période de la note JMA). Remarque de la proposition 336 : l'article à quatre miroirs démontre le 72/72 comme conséquence de la lecture binaire définie (Théorème 3, par l'aire) ; les deux énoncés ne se contredisent pas, la route est différente : à relier, sans les confondre.</p>
++      <p class="profile-text lex-note">Définition de l'auteur, 3 décembre 2026, reprise telle quelle. Carter Grids (IACR ePrint) n'est pas dans le dépôt.</p>
+     </section>
+ 
+-    <section class="profile-section lex-terme" id="grille-parfaite">
+-      <h2>grille parfaite</h2>
++    <section class="profile-section lex-terme" id="pavage-tessellation">
++      <h2>pavage (tessellation)</h2>
+       <p class="lex-statut">Statut : défini par l'auteur, Anibal Amiot, 3 déc. 2026</p>
+-      <p class="profile-text">« Cas particulier d'unified pattern, en trois niveaux : (1) unifié : g ∘ σ = π ∘ g ; (2) admissible : unifié, invariant par les quatre miroirs (groupe H d'ordre 8) et 48 cases de chaque teinte ; (3) parfaite : admissible avec une lecture binaire de 576 bits définie, ce qui force 72 cases claires et 72 foncées. »<br><span class="lex-source">Source : message de l&#x27;auteur (336, 3 décembre 2026) · message de l'auteur · 2026-12-03 · Anibal Amiot</span></p>
+-      <p class="profile-text">« 0 {'supports': 63, 'admissibles': 23296, 'parfaites': 6400} cubes 15 lectures distinctes 5702 »<br><span class="lex-source">Source : <a href="https://anibal-amiot.com/data/resultats-etablis.json">https://anibal-amiot.com/data/resultats-etablis.json</a> · 2026-12-01 · Anibal Amiot</span></p>
+-      <p class="profile-text">« 11 {'supports': 19, 'admissibles': 2368, 'parfaites': 576} cubes 5 lectures distinctes 516 »<br><span class="lex-source">Source : <a href="https://anibal-amiot.com/data/resultats-etablis.json">https://anibal-amiot.com/data/resultats-etablis.json</a> · 2026-12-01 · Anibal Amiot</span></p>
++      <p class="profile-text">« Recouvrement du plan par répétition d'une cellule ; ici la cellule 12×12 se répète par translation ; deux grilles qui diffèrent d'un demi-décalage donnent le même pavage (512 grilles, 256 pavages). »<br><span class="lex-source">Source : message de l&#x27;auteur (prompt 337, 3 décembre 2026) · message de l'auteur · 2026-12-03 · Anibal Amiot</span></p>
++      <p class="profile-text">« le demi-décalage d'une grille (translation d'une demi-période) laisse toujours son pavage inchangé »<br><span class="lex-source">Source : <a href="https://anibal-amiot.com/galerie-patterns-unifies.html">https://anibal-amiot.com/galerie-patterns-unifies.html</a> · 2026-12-03 · Anibal Amiot</span></p>
++      <p class="profile-text">Source indiquée par l'auteur : note JMA, galerie des Patterns Unifiés.<br><span class="lex-source">Source : <a href="https://anibal-amiot.com/message de l&#x27;auteur (prompt 337, 3 décembre 2026)">https://anibal-amiot.com/message de l&#x27;auteur (prompt 337, 3 décembre 2026)</a> · référence indiquée par l'auteur (non relue sur le site cité) · 2026-12-03 · Anibal Amiot</span></p>
+       <p class="profile-text lex-decision"><b>Décision de l'auteur, 3 décembre 2026.</b></p>
+-      <p class="profile-text lex-note">Définition de l'auteur, 3 décembre 2026 (article à quatre miroirs, brouillon 11), à entrer telle quelle. Chiffres cités avec les lignes imprimées par audit297.py : 2 368 et 23 296 admissibles, 576 et 6 400 parfaites ; une forme est une classe de grilles parfaites au demi-décalage près (288 et 3 200, soit 3 488). Les 512 grilles de la note JMA viennent d'un autre corpus (les 360 calques, 8 familles).</p>
++      <p class="profile-text lex-note">Définition de l'auteur, 3 décembre 2026, reprise telle quelle. Les nombres 512 et 256 sont ceux de Chiffres et sources.</p>
++    </section>
++
++    <section class="profile-section lex-terme" id="cellule">
++      <h2>cellule</h2>
++      <p class="lex-statut">Statut : défini par l'auteur, Anibal Amiot, 3 déc. 2026</p>
++      <p class="profile-text">« Le carré 12×12 (144 cases) qui se répète pour former le pavage ; une « case » est un des 144 carrés élémentaires. »<br><span class="lex-source">Source : message de l&#x27;auteur (prompt 337, 3 décembre 2026) · message de l'auteur · 2026-12-03 · Anibal Amiot</span></p>
++      <p class="profile-text">Source indiquée par l'auteur : pages de motifs.<br><span class="lex-source">Source : <a href="https://anibal-amiot.com/message de l&#x27;auteur (prompt 337, 3 décembre 2026)">https://anibal-amiot.com/message de l&#x27;auteur (prompt 337, 3 décembre 2026)</a> · référence indiquée par l'auteur (non relue sur le site cité) · 2026-12-03 · Anibal Amiot</span></p>
++      <p class="profile-text lex-decision"><b>Décision de l'auteur, 3 décembre 2026.</b></p>
++      <p class="profile-text lex-note">Définition de l'auteur, 3 décembre 2026, reprise telle quelle.</p>
++    </section>
++
++    <section class="profile-section lex-terme" id="teinte">
++      <h2>teinte</h2>
++      <p class="lex-statut">Statut : défini par l'auteur, Anibal Amiot, 3 déc. 2026</p>
++      <p class="profile-text">« Une des classes de couleur d'un motif : trois dans le tricolore, une dans le monochrome ; la teinte fixe reste en place au demi-décalage, les autres s'échangent. »<br><span class="lex-source">Source : message de l&#x27;auteur (prompt 337, 3 décembre 2026) · message de l'auteur · 2026-12-03 · Anibal Amiot</span></p>
++      <p class="profile-text">Source indiquée par l'auteur : notes JMA et Chladni v2.16.<br><span class="lex-source">Source : <a href="https://anibal-amiot.com/message de l&#x27;auteur (prompt 337, 3 décembre 2026)">https://anibal-amiot.com/message de l&#x27;auteur (prompt 337, 3 décembre 2026)</a> · référence indiquée par l'auteur (non relue sur le site cité) · 2026-12-03 · Anibal Amiot</span></p>
++      <p class="profile-text lex-decision"><b>Décision de l'auteur, 3 décembre 2026.</b></p>
++      <p class="profile-text lex-note">Définition de l'auteur, 3 décembre 2026, reprise telle quelle.</p>
++    </section>
++
++    <section class="profile-section lex-terme" id="plaque">
++      <h2>plaque</h2>
++      <p class="lex-statut">Statut : défini par l'auteur, Anibal Amiot, 3 déc. 2026</p>
++      <p class="profile-text">« Une des 360 plaques ajourées du Chapitre VIII (Le Jeu), empilées sur trois tiges, une par niveau ; 360 = 60 images × 6 niveaux, 24 cases par niveau. »<br><span class="lex-source">Source : message de l&#x27;auteur (prompt 337, 3 décembre 2026) · message de l'auteur · 2026-12-03 · Anibal Amiot</span></p>
++      <p class="profile-text">Source indiquée par l'auteur : dépôt Zenodo « Chapitre VIII — Le Jeu », DOI 10.5281/zenodo.23189276.<br><span class="lex-source">Source : <a href="https://doi.org/10.5281/zenodo.23189276">https://doi.org/10.5281/zenodo.23189276</a> · référence indiquée par l'auteur (non relue sur le site cité) · 2026-12-03 · Anibal Amiot</span></p>
++      <p class="profile-text lex-decision"><b>Décision de l'auteur, 3 décembre 2026.</b></p>
++      <p class="profile-text lex-note">Définition de l'auteur, 3 décembre 2026, reprise telle quelle.</p>
++    </section>
++
++    <section class="profile-section lex-terme" id="figures-de-chladni">
++      <h2>figures de Chladni</h2>
++      <p class="lex-statut">Statut : défini par l'auteur, Anibal Amiot, 3 déc. 2026</p>
++      <p class="profile-text">« Dessins que forme du sable sur une plaque vibrante, rassemblé le long des lignes nodales (E. Chladni, 1787) ; dans mes notes, les axes du système sont les lignes nodales de modes d'une plaque carrée. »<br><span class="lex-source">Source : message de l&#x27;auteur (prompt 337, 3 décembre 2026) · message de l'auteur · 2026-12-03 · Anibal Amiot</span></p>
++      <p class="profile-text">Source indiquée par l'auteur : note Chladni v2.16, notes sur les axes du 25 septembre 2026. Règle du 1er octobre 2026 : « figures de Chladni » et « lignes de niveau » dans les articles.<br><span class="lex-source">Source : <a href="https://anibal-amiot.com/message de l&#x27;auteur (prompt 337, 3 décembre 2026)">https://anibal-amiot.com/message de l&#x27;auteur (prompt 337, 3 décembre 2026)</a> · référence indiquée par l'auteur (non relue sur le site cité) · 2026-12-03 · Anibal Amiot</span></p>
++      <p class="profile-text lex-decision"><b>Décision de l'auteur, 3 décembre 2026.</b></p>
++      <p class="profile-text lex-note">Définition de l'auteur, 3 décembre 2026, reprise telle quelle. Le terme « cymatique » reste à définir : la liste du prompt 337 en annonce huit et n'en donne que sept.</p>
++    </section>
++
++    <section class="profile-section lex-terme" id="cymatique">
++      <h2>cymatique</h2>
++      <p class="lex-statut">Statut : défini par l'auteur, Anibal Amiot, 3 déc. 2026</p>
++      <p class="profile-text">« Étude des figures produites par les vibrations sonores ; mot réservé au site (pages de visualisation du son) ; les articles disent « figures de Chladni » et « lignes de niveau ». »<br><span class="lex-source">Source : message de l&#x27;auteur (prompt 337, 3 décembre 2026) · message de l'auteur · 2026-12-03 · Anibal Amiot</span></p>
++      <p class="profile-text">Source indiquée par l'auteur : règle de l'auteur du 1er octobre 2026 (cymatique.html est une redirection).<br><span class="lex-source">Source : <a href="https://anibal-amiot.com/message de l&#x27;auteur (prompt 337, 3 décembre 2026)">https://anibal-amiot.com/message de l&#x27;auteur (prompt 337, 3 décembre 2026)</a> · référence indiquée par l'auteur (non relue sur le site cité) · 2026-12-03 · Anibal Amiot</span></p>
++      <p class="profile-text lex-decision"><b>Décision de l'auteur, 3 décembre 2026.</b></p>
++      <p class="profile-text lex-note">Définition de l'auteur, 3 décembre 2026 (prompt 337, §3), reprise telle quelle. Dernier des huit termes de la liste du prompt 337.</p>
      </section>
      <!-- @lexique-depot:end -->
      <script type="application/ld+json" id="lexique-depot-jsonld">
-@@ -826,7 +888,7 @@
-         "url": "https://orcid.org/0009-0002-6414-9448",
-         "identifier": "https://orcid.org/0009-0002-6414-9448"
-       },
--      "dateCreated": "2026-12-01",
-+      "dateCreated": "2026-12-03",
-       "inLanguage": "fr",
-       "termCode": "défini par l'auteur"
-     },
-@@ -843,7 +905,7 @@
-         "url": "https://orcid.org/0009-0002-6414-9448",
-         "identifier": "https://orcid.org/0009-0002-6414-9448"
-       },
--      "dateCreated": "2026-12-01",
-+      "dateCreated": "2026-12-03",
-       "inLanguage": "fr",
-       "termCode": "défini par l'auteur"
-     },
-@@ -860,23 +922,6 @@
-         "url": "https://orcid.org/0009-0002-6414-9448",
-         "identifier": "https://orcid.org/0009-0002-6414-9448"
-       },
--      "dateCreated": "2026-12-01",
--      "inLanguage": "fr",
--      "termCode": "défini par l'auteur"
--    },
+@@ -877,23 +967,6 @@
+     "identifier": "https://orcid.org/0009-0002-6414-9448"
+   },
+   "hasDefinedTerm": [
 -    {
 -      "@type": "DefinedTerm",
--      "@id": "https://anibal-amiot.com/lexique.html#monochrome",
--      "name": "monochrome",
--      "description": "Monochrome — une teinte",
+-      "@id": "https://anibal-amiot.com/lexique.html#niveau",
+-      "name": "niveau",
+-      "description": "un carré de 12 × 12 cases est partagé en six niveaux de 24 cases",
 -      "inDefinedTermSet": "https://anibal-amiot.com/lexique.html#lexique-du-depot",
--      "url": "https://anibal-amiot.com/lexique.html#monochrome",
+-      "url": "https://anibal-amiot.com/lexique.html#niveau",
 -      "author": {
 -        "@type": "Person",
 -        "name": "Anibal Amiot",
 -        "url": "https://orcid.org/0009-0002-6414-9448",
 -        "identifier": "https://orcid.org/0009-0002-6414-9448"
 -      },
-       "dateCreated": "2026-12-03",
-       "inLanguage": "fr",
-       "termCode": "défini par l'auteur"
-@@ -894,7 +939,7 @@
-         "url": "https://orcid.org/0009-0002-6414-9448",
-         "identifier": "https://orcid.org/0009-0002-6414-9448"
-       },
--      "dateCreated": "2026-12-01",
-+      "dateCreated": "2026-12-03",
-       "inLanguage": "fr",
-       "termCode": "sans définition formelle"
-     },
-@@ -945,7 +990,7 @@
-         "url": "https://orcid.org/0009-0002-6414-9448",
-         "identifier": "https://orcid.org/0009-0002-6414-9448"
-       },
--      "dateCreated": "2026-12-01",
-+      "dateCreated": "2026-12-03",
-       "inLanguage": "fr",
-       "termCode": "défini par l'auteur"
-     },
-@@ -962,7 +1007,7 @@
-         "url": "https://orcid.org/0009-0002-6414-9448",
-         "identifier": "https://orcid.org/0009-0002-6414-9448"
-       },
--      "dateCreated": "2026-12-01",
-+      "dateCreated": "2026-12-03",
-       "inLanguage": "fr",
-       "termCode": "défini par l'auteur"
-     },
-@@ -1081,7 +1126,7 @@
-         "url": "https://orcid.org/0009-0002-6414-9448",
-         "identifier": "https://orcid.org/0009-0002-6414-9448"
-       },
--      "dateCreated": "2026-12-01",
-+      "dateCreated": "2026-12-03",
-       "inLanguage": "fr",
-       "termCode": "défini par l'auteur"
-     },
-@@ -1098,7 +1143,7 @@
-         "url": "https://orcid.org/0009-0002-6414-9448",
-         "identifier": "https://orcid.org/0009-0002-6414-9448"
-       },
--      "dateCreated": "2026-12-01",
-+      "dateCreated": "2026-12-03",
-       "inLanguage": "fr",
-       "termCode": "sans définition formelle"
-     },
-@@ -1115,7 +1160,7 @@
-         "url": "https://orcid.org/0009-0002-6414-9448",
-         "identifier": "https://orcid.org/0009-0002-6414-9448"
-       },
--      "dateCreated": "2026-12-01",
-+      "dateCreated": "2026-12-03",
-       "inLanguage": "fr",
-       "termCode": "défini par l'auteur"
-     },
-@@ -1149,7 +1194,7 @@
-         "url": "https://orcid.org/0009-0002-6414-9448",
-         "identifier": "https://orcid.org/0009-0002-6414-9448"
-       },
--      "dateCreated": "2026-12-01",
-+      "dateCreated": "2026-12-03",
-       "inLanguage": "fr",
-       "termCode": "défini par l'auteur"
-     },
-@@ -1166,7 +1211,7 @@
-         "url": "https://orcid.org/0009-0002-6414-9448",
-         "identifier": "https://orcid.org/0009-0002-6414-9448"
-       },
--      "dateCreated": "2026-12-01",
-+      "dateCreated": "2026-12-03",
-       "inLanguage": "fr",
-       "termCode": "défini par l'auteur"
-     },
-@@ -1183,7 +1228,7 @@
-         "url": "https://orcid.org/0009-0002-6414-9448",
-         "identifier": "https://orcid.org/0009-0002-6414-9448"
-       },
--      "dateCreated": "2026-12-01",
-+      "dateCreated": "2026-12-03",
-       "inLanguage": "fr",
-       "termCode": "défini par l'auteur"
-     },
-@@ -1200,7 +1245,7 @@
-         "url": "https://orcid.org/0009-0002-6414-9448",
-         "identifier": "https://orcid.org/0009-0002-6414-9448"
-       },
--      "dateCreated": "2026-12-01",
-+      "dateCreated": "2026-12-03",
-       "inLanguage": "fr",
-       "termCode": "défini par l'auteur"
-     },
-@@ -1217,7 +1262,7 @@
-         "url": "https://orcid.org/0009-0002-6414-9448",
-         "identifier": "https://orcid.org/0009-0002-6414-9448"
-       },
--      "dateCreated": "2026-12-01",
-+      "dateCreated": "2026-12-03",
-       "inLanguage": "fr",
-       "termCode": "défini par l'auteur"
-     },
-@@ -1234,7 +1279,7 @@
-         "url": "https://orcid.org/0009-0002-6414-9448",
-         "identifier": "https://orcid.org/0009-0002-6414-9448"
-       },
--      "dateCreated": "2026-12-01",
-+      "dateCreated": "2026-12-03",
-       "inLanguage": "fr",
-       "termCode": "défini par l'auteur"
-     },
-@@ -1251,7 +1296,7 @@
-         "url": "https://orcid.org/0009-0002-6414-9448",
-         "identifier": "https://orcid.org/0009-0002-6414-9448"
-       },
--      "dateCreated": "2026-12-01",
-+      "dateCreated": "2026-12-03",
-       "inLanguage": "fr",
-       "termCode": "défini par l'auteur"
-     },
-@@ -1268,7 +1313,7 @@
-         "url": "https://orcid.org/0009-0002-6414-9448",
-         "identifier": "https://orcid.org/0009-0002-6414-9448"
-       },
--      "dateCreated": "2026-12-01",
-+      "dateCreated": "2026-12-03",
-       "inLanguage": "fr",
-       "termCode": "défini par l'auteur"
-     },
-@@ -1285,17 +1330,17 @@
-         "url": "https://orcid.org/0009-0002-6414-9448",
-         "identifier": "https://orcid.org/0009-0002-6414-9448"
-       },
--      "dateCreated": "2026-12-01",
-+      "dateCreated": "2026-12-03",
-       "inLanguage": "fr",
-       "termCode": "défini par l'auteur"
-     },
-     {
-       "@type": "DefinedTerm",
--      "@id": "https://anibal-amiot.com/lexique.html#arithmogeometrie",
--      "name": "arithmogéométrie",
--      "description": "Arithmogéométrie : la combinaison de la géométrie et de l'arithmétique. Notion sans définition classique unique, dont la source remonte aux pythagoriciens (nombres figurés, gnomons, tétraktys). À ne pas confondre avec la géométrie arithmétique de la théorie des nombres.",
-+      "@id": "https://anibal-amiot.com/lexique.html#monochrome",
-+      "name": "monochrome",
-+      "description": "Monochrome — une teinte",
-       "inDefinedTermSet": "https://anibal-amiot.com/lexique.html#lexique-du-depot",
--      "url": "https://anibal-amiot.com/lexique.html#arithmogeometrie",
-+      "url": "https://anibal-amiot.com/lexique.html#monochrome",
-       "author": {
-         "@type": "Person",
-         "name": "Anibal Amiot",
-@@ -1304,24 +1349,24 @@
-       },
-       "dateCreated": "2026-12-03",
-       "inLanguage": "fr",
--      "termCode": "défini par l'auteur"
-+      "termCode": "défini par l'auteur, Anibal Amiot, 3 déc. 2026"
-     },
-     {
-       "@type": "DefinedTerm",
--      "@id": "https://anibal-amiot.com/lexique.html#loi-du-tiers",
--      "name": "loi du tiers",
--      "description": "Le système d'encodage a été étudié et vérifié pour l'harmonie 12/12/6/6 (quatre matrices de remplissage réparties en deux paires de 12 et deux paires de 6 éléments).",
-+      "@id": "https://anibal-amiot.com/lexique.html#tiers-sectoriels-unified-patterns-v2-19",
-+      "name": "tiers sectoriels (Unified Patterns v2.19)",
-+      "description": "Terme cité par l'auteur ; aucune définition dans le dépôt : à fournir.",
-       "inDefinedTermSet": "https://anibal-amiot.com/lexique.html#lexique-du-depot",
--      "url": "https://anibal-amiot.com/lexique.html#loi-du-tiers",
-+      "url": "https://anibal-amiot.com/lexique.html#tiers-sectoriels-unified-patterns-v2-19",
-       "author": {
-         "@type": "Person",
-         "name": "Anibal Amiot",
-         "url": "https://orcid.org/0009-0002-6414-9448",
-         "identifier": "https://orcid.org/0009-0002-6414-9448"
-       },
--      "dateCreated": "2026-12-01",
-+      "dateCreated": "2026-12-03",
-       "inLanguage": "fr",
--      "termCode": "défini par l'auteur"
-+      "termCode": "sans définition formelle"
-     },
-     {
-       "@type": "DefinedTerm",
-@@ -1336,9 +1381,9 @@
-         "url": "https://orcid.org/0009-0002-6414-9448",
-         "identifier": "https://orcid.org/0009-0002-6414-9448"
-       },
--      "dateCreated": "2026-12-01",
-+      "dateCreated": "2026-12-03",
-       "inLanguage": "fr",
--      "termCode": "défini par l'auteur"
-+      "termCode": "défini par l'auteur, Anibal Amiot, 3 déc. 2026"
-     },
-     {
-       "@type": "DefinedTerm",
-@@ -1353,9 +1398,9 @@
-         "url": "https://orcid.org/0009-0002-6414-9448",
-         "identifier": "https://orcid.org/0009-0002-6414-9448"
-       },
--      "dateCreated": "2026-12-01",
-+      "dateCreated": "2026-12-03",
-       "inLanguage": "fr",
--      "termCode": "défini par l'auteur"
-+      "termCode": "défini par l'auteur, Anibal Amiot, 3 déc. 2026"
-     },
-     {
-       "@type": "DefinedTerm",
-@@ -1372,7 +1417,7 @@
-       },
-       "dateCreated": "2026-11-24",
-       "inLanguage": "fr",
--      "termCode": "défini par l'auteur"
-+      "termCode": "défini par l'auteur, Anibal Amiot, 3 déc. 2026"
-     },
-     {
-       "@type": "DefinedTerm",
-@@ -1387,26 +1432,9 @@
-         "url": "https://orcid.org/0009-0002-6414-9448",
-         "identifier": "https://orcid.org/0009-0002-6414-9448"
-       },
--      "dateCreated": "2026-12-01",
+-      "dateCreated": "2026-12-03",
 -      "inLanguage": "fr",
 -      "termCode": "défini par l'auteur"
 -    },
+     {
+       "@type": "DefinedTerm",
+       "@id": "https://anibal-amiot.com/lexique.html#image-60-images-du-yi-king",
+@@ -1353,23 +1426,6 @@
+       "inLanguage": "fr",
+       "termCode": "défini par l'auteur, Anibal Amiot, 3 déc. 2026"
+     },
 -    {
 -      "@type": "DefinedTerm",
--      "@id": "https://anibal-amiot.com/lexique.html#famille-d-axes",
--      "name": "famille d'axes",
--      "description": "15 familles d'axes × 4 bases",
+-      "@id": "https://anibal-amiot.com/lexique.html#tiers-sectoriels-unified-patterns-v2-19",
+-      "name": "tiers sectoriels (Unified Patterns v2.19)",
+-      "description": "Terme cité par l'auteur ; aucune définition dans le dépôt : à fournir.",
 -      "inDefinedTermSet": "https://anibal-amiot.com/lexique.html#lexique-du-depot",
--      "url": "https://anibal-amiot.com/lexique.html#famille-d-axes",
+-      "url": "https://anibal-amiot.com/lexique.html#tiers-sectoriels-unified-patterns-v2-19",
 -      "author": {
 -        "@type": "Person",
 -        "name": "Anibal Amiot",
 -        "url": "https://orcid.org/0009-0002-6414-9448",
 -        "identifier": "https://orcid.org/0009-0002-6414-9448"
 -      },
--      "dateCreated": "2026-12-01",
-+      "dateCreated": "2026-12-03",
-       "inLanguage": "fr",
--      "termCode": "deux définitions"
-+      "termCode": "défini par l'auteur, Anibal Amiot, 3 déc. 2026"
-     },
+-      "dateCreated": "2026-12-03",
+-      "inLanguage": "fr",
+-      "termCode": "sans définition formelle"
+-    },
      {
        "@type": "DefinedTerm",
-@@ -1421,9 +1449,9 @@
-         "url": "https://orcid.org/0009-0002-6414-9448",
-         "identifier": "https://orcid.org/0009-0002-6414-9448"
-       },
--      "dateCreated": "2026-12-01",
-+      "dateCreated": "2026-12-03",
+       "@id": "https://anibal-amiot.com/lexique.html#calque",
+@@ -1506,6 +1562,74 @@
        "inLanguage": "fr",
--      "termCode": "défini par l'auteur"
-+      "termCode": "défini par l'auteur, Anibal Amiot, 3 déc. 2026"
+       "termCode": "défini par l'auteur, Anibal Amiot, 3 déc. 2026"
      },
-     {
-       "@type": "DefinedTerm",
-@@ -1440,7 +1468,7 @@
-       },
-       "dateCreated": "2026-11-28",
-       "inLanguage": "fr",
--      "termCode": "défini dans le code ou les données"
-+      "termCode": "défini par l'auteur, Anibal Amiot, 3 déc. 2026"
-     },
-     {
-       "@type": "DefinedTerm",
-@@ -1455,9 +1483,128 @@
-         "url": "https://orcid.org/0009-0002-6414-9448",
-         "identifier": "https://orcid.org/0009-0002-6414-9448"
-       },
--      "dateCreated": "2026-12-01",
-+      "dateCreated": "2026-12-03",
-+      "inLanguage": "fr",
-+      "termCode": "défini par l'auteur, Anibal Amiot, 3 déc. 2026"
-+    },
-+    {
-+      "@type": "DefinedTerm",
-+      "@id": "https://anibal-amiot.com/lexique.html#arithmogeometrie",
-+      "name": "arithmogéométrie",
-+      "description": "Arithmogéométrie : la combinaison de la géométrie et de l'arithmétique. Notion sans définition classique unique, dont la source remonte aux pythagoriciens (nombres figurés, gnomons, tétraktys). À ne pas confondre avec la géométrie arithmétique de la théorie des nombres.",
-+      "inDefinedTermSet": "https://anibal-amiot.com/lexique.html#lexique-du-depot",
-+      "url": "https://anibal-amiot.com/lexique.html#arithmogeometrie",
-+      "author": {
-+        "@type": "Person",
-+        "name": "Anibal Amiot",
-+        "url": "https://orcid.org/0009-0002-6414-9448",
-+        "identifier": "https://orcid.org/0009-0002-6414-9448"
-+      },
-+      "dateCreated": "2026-12-03",
-       "inLanguage": "fr",
--      "termCode": "défini dans le code ou les données"
-+      "termCode": "défini par l'auteur, Anibal Amiot, 3 déc. 2026"
-+    },
-+    {
-+      "@type": "DefinedTerm",
-+      "@id": "https://anibal-amiot.com/lexique.html#loi-du-tiers",
-+      "name": "loi du tiers",
-+      "description": "mon expression d'un principe pour le choix du 6/6/12/12 dans un carré de six et aboutir à mes 8 ou 16 carrés magiques unified patterns, qui généralise et un critère des unified patterns",
-+      "inDefinedTermSet": "https://anibal-amiot.com/lexique.html#lexique-du-depot",
-+      "url": "https://anibal-amiot.com/lexique.html#loi-du-tiers",
-+      "author": {
-+        "@type": "Person",
-+        "name": "Anibal Amiot",
-+        "url": "https://orcid.org/0009-0002-6414-9448",
-+        "identifier": "https://orcid.org/0009-0002-6414-9448"
-+      },
-+      "dateCreated": "2026-12-03",
-+      "inLanguage": "fr",
-+      "termCode": "défini par l'auteur, Anibal Amiot, 3 déc. 2026"
-+    },
-+    {
-+      "@type": "DefinedTerm",
-+      "@id": "https://anibal-amiot.com/lexique.html#famille-d-axes-15-combinaisons-des-4-bases",
-+      "name": "famille d'axes (15 : combinaisons des 4 bases)",
-+      "description": "15 familles d'axes × 4 bases",
-+      "inDefinedTermSet": "https://anibal-amiot.com/lexique.html#lexique-du-depot",
-+      "url": "https://anibal-amiot.com/lexique.html#famille-d-axes-15-combinaisons-des-4-bases",
-+      "author": {
-+        "@type": "Person",
-+        "name": "Anibal Amiot",
-+        "url": "https://orcid.org/0009-0002-6414-9448",
-+        "identifier": "https://orcid.org/0009-0002-6414-9448"
-+      },
-+      "dateCreated": "2026-12-03",
-+      "inLanguage": "fr",
-+      "termCode": "défini par l'auteur, Anibal Amiot, 3 déc. 2026"
-+    },
-+    {
-+      "@type": "DefinedTerm",
-+      "@id": "https://anibal-amiot.com/lexique.html#famille-d-axes-16-niveaux-t0-t3-natures",
-+      "name": "famille d'axes (16 : niveaux T0–T3 × natures)",
-+      "description": "les seize familles d'axes",
-+      "inDefinedTermSet": "https://anibal-amiot.com/lexique.html#lexique-du-depot",
-+      "url": "https://anibal-amiot.com/lexique.html#famille-d-axes-16-niveaux-t0-t3-natures",
-+      "author": {
-+        "@type": "Person",
-+        "name": "Anibal Amiot",
-+        "url": "https://orcid.org/0009-0002-6414-9448",
-+        "identifier": "https://orcid.org/0009-0002-6414-9448"
-+      },
-+      "dateCreated": "2026-10-01",
-+      "inLanguage": "fr",
-+      "termCode": "défini par l'auteur, Anibal Amiot, 3 déc. 2026"
-+    },
 +    {
 +      "@type": "DefinedTerm",
 +      "@id": "https://anibal-amiot.com/lexique.html#gamme",
@@ -1336,15 +636,198 @@ index 24e27d893..4cabce1fc 100644
 +      "dateCreated": "2026-12-03",
 +      "inLanguage": "fr",
 +      "termCode": "défini par l'auteur, Anibal Amiot, 3 déc. 2026"
-     }
-   ]
- }
-@@ -1472,7 +1619,7 @@
- 
-     <section class="profile-section answer">
-       <h2>L'arithmogéométrie</h2>
--      <p class="profile-text">L'arithmogéométrie est l'étude des nombres par leur disposition dans l'espace : un nombre est un arrangement de points, une somme est une figure. <i>La Livrée d'Hermès</i> l'applique aux carrés magiques — où la disposition des nombres est contrainte par les sommes — et aux motifs tissés, où la même disposition devient une image. Le terme désigne ici une pratique constructive, pas une numérologie : chaque figure du livre est vérifiable par un calcul.</p>
-+      <p class="profile-text">L'arithmogéométrie est la combinaison de la géométrie et de l'arithmétique. Elle n'a pas de définition classique unique ; son origine est pythagoricienne. Elle étudie les nombres par leur disposition dans l'espace : un nombre est un arrangement de points, une somme est une figure. <i>La Livrée d'Hermès</i> l'applique aux carrés magiques — où la disposition des nombres est contrainte par les sommes — et aux motifs tissés, où la même disposition devient une image. Le terme désigne ici une pratique constructive, pas une numérologie : chaque figure du livre est vérifiable par un calcul.</p>
-     </section>
- 
-     <section class="profile-section answer">
++    },
++    {
++      "@type": "DefinedTerm",
++      "@id": "https://anibal-amiot.com/lexique.html#niveau",
++      "name": "niveau",
++      "description": "un carré de 12 × 12 cases est partagé en six niveaux de 24 cases",
++      "inDefinedTermSet": "https://anibal-amiot.com/lexique.html#lexique-du-depot",
++      "url": "https://anibal-amiot.com/lexique.html#niveau",
++      "author": {
++        "@type": "Person",
++        "name": "Anibal Amiot",
++        "url": "https://orcid.org/0009-0002-6414-9448",
++        "identifier": "https://orcid.org/0009-0002-6414-9448"
++      },
++      "dateCreated": "2026-12-03",
++      "inLanguage": "fr",
++      "termCode": "défini par l'auteur, Anibal Amiot, 3 déc. 2026"
++    },
+     {
+       "@type": "DefinedTerm",
+       "@id": "https://anibal-amiot.com/lexique.html#loi-du-tiers",
+@@ -1523,6 +1647,40 @@
+       "inLanguage": "fr",
+       "termCode": "défini par l'auteur, Anibal Amiot, 3 déc. 2026"
+     },
++    {
++      "@type": "DefinedTerm",
++      "@id": "https://anibal-amiot.com/lexique.html#tiers-sectoriels",
++      "name": "tiers sectoriels",
++      "description": "On partage l'octant 0 ≤ y ≤ x, x + y ≤ n par des rayons issus du centre. Dans chaque secteur, les trois teintes occupent trois aires égales, avec une dominance périphérique non constante. Les coupes font partie de la définition du corpus (à l'ordre 18, y = x/2 ; à l'ordre 30, coupes en (24,6), (21,9), (18,12)). À distinguer des tiers régionaux (un tiers de l'aire par teinte dans le losange |x|+|y| ≤ r, Proposition 19) et de la loi du tiers (6/6/12/12 → 12/12/12). Comptes : ordre 18, 172 motifs ; ordre 30, 379 920 = 16 × 23 745.",
++      "inDefinedTermSet": "https://anibal-amiot.com/lexique.html#lexique-du-depot",
++      "url": "https://anibal-amiot.com/lexique.html#tiers-sectoriels",
++      "author": {
++        "@type": "Person",
++        "name": "Anibal Amiot",
++        "url": "https://orcid.org/0009-0002-6414-9448",
++        "identifier": "https://orcid.org/0009-0002-6414-9448"
++      },
++      "dateCreated": "2026-12-03",
++      "inLanguage": "fr",
++      "termCode": "défini par l'auteur, Anibal Amiot, 3 déc. 2026 — version de travail, non publiée"
++    },
++    {
++      "@type": "DefinedTerm",
++      "@id": "https://anibal-amiot.com/lexique.html#tiers-regionaux",
++      "name": "tiers régionaux",
++      "description": "un tiers de l'aire par teinte dans le losange |x|+|y| ≤ r, Proposition 19",
++      "inDefinedTermSet": "https://anibal-amiot.com/lexique.html#lexique-du-depot",
++      "url": "https://anibal-amiot.com/lexique.html#tiers-regionaux",
++      "author": {
++        "@type": "Person",
++        "name": "Anibal Amiot",
++        "url": "https://orcid.org/0009-0002-6414-9448",
++        "identifier": "https://orcid.org/0009-0002-6414-9448"
++      },
++      "dateCreated": "2026-12-03",
++      "inLanguage": "fr",
++      "termCode": "défini par l'auteur, Anibal Amiot, 3 déc. 2026 — version de travail, non publiée"
++    },
+     {
+       "@type": "DefinedTerm",
+       "@id": "https://anibal-amiot.com/lexique.html#famille-d-axes-15-combinaisons-des-4-bases",
+@@ -1559,11 +1717,11 @@
+     },
+     {
+       "@type": "DefinedTerm",
+-      "@id": "https://anibal-amiot.com/lexique.html#gamme",
+-      "name": "gamme",
+-      "description": "Gamme = motifs (64 motifs, six lectures)",
++      "@id": "https://anibal-amiot.com/lexique.html#trigramme",
++      "name": "trigramme",
++      "description": "Groupe de trois traits (trois niveaux), moitié d'un hexagramme ; huit trigrammes, trois bits.",
+       "inDefinedTermSet": "https://anibal-amiot.com/lexique.html#lexique-du-depot",
+-      "url": "https://anibal-amiot.com/lexique.html#gamme",
++      "url": "https://anibal-amiot.com/lexique.html#trigramme",
+       "author": {
+         "@type": "Person",
+         "name": "Anibal Amiot",
+@@ -1576,11 +1734,11 @@
+     },
+     {
+       "@type": "DefinedTerm",
+-      "@id": "https://anibal-amiot.com/lexique.html#unified-patterns-definition-de-l-auteur",
+-      "name": "unified patterns (définition de l'auteur)",
+-      "description": "Pattern équilibré avec demi-décalage.",
++      "@id": "https://anibal-amiot.com/lexique.html#steganographie",
++      "name": "stéganographie",
++      "description": "Cacher l'existence d'un message dans un autre support ; dans le projet : placer une information dans une grille de carrés selon un référent, lisible avec la clé, illisible sans. À distinguer de la cryptologie (rendre le contenu illisible, même visible).",
+       "inDefinedTermSet": "https://anibal-amiot.com/lexique.html#lexique-du-depot",
+-      "url": "https://anibal-amiot.com/lexique.html#unified-patterns-definition-de-l-auteur",
++      "url": "https://anibal-amiot.com/lexique.html#steganographie",
+       "author": {
+         "@type": "Person",
+         "name": "Anibal Amiot",
+@@ -1593,11 +1751,96 @@
+     },
+     {
+       "@type": "DefinedTerm",
+-      "@id": "https://anibal-amiot.com/lexique.html#grille-parfaite",
+-      "name": "grille parfaite",
+-      "description": "Cas particulier d'unified pattern, en trois niveaux : (1) unifié : g ∘ σ = π ∘ g ; (2) admissible : unifié, invariant par les quatre miroirs (groupe H d'ordre 8) et 48 cases de chaque teinte ; (3) parfaite : admissible avec une lecture binaire de 576 bits définie, ce qui force 72 cases claires et 72 foncées.",
++      "@id": "https://anibal-amiot.com/lexique.html#pavage-tessellation",
++      "name": "pavage (tessellation)",
++      "description": "Recouvrement du plan par répétition d'une cellule ; ici la cellule 12×12 se répète par translation ; deux grilles qui diffèrent d'un demi-décalage donnent le même pavage (512 grilles, 256 pavages).",
+       "inDefinedTermSet": "https://anibal-amiot.com/lexique.html#lexique-du-depot",
+-      "url": "https://anibal-amiot.com/lexique.html#grille-parfaite",
++      "url": "https://anibal-amiot.com/lexique.html#pavage-tessellation",
++      "author": {
++        "@type": "Person",
++        "name": "Anibal Amiot",
++        "url": "https://orcid.org/0009-0002-6414-9448",
++        "identifier": "https://orcid.org/0009-0002-6414-9448"
++      },
++      "dateCreated": "2026-12-03",
++      "inLanguage": "fr",
++      "termCode": "défini par l'auteur, Anibal Amiot, 3 déc. 2026"
++    },
++    {
++      "@type": "DefinedTerm",
++      "@id": "https://anibal-amiot.com/lexique.html#cellule",
++      "name": "cellule",
++      "description": "Le carré 12×12 (144 cases) qui se répète pour former le pavage ; une « case » est un des 144 carrés élémentaires.",
++      "inDefinedTermSet": "https://anibal-amiot.com/lexique.html#lexique-du-depot",
++      "url": "https://anibal-amiot.com/lexique.html#cellule",
++      "author": {
++        "@type": "Person",
++        "name": "Anibal Amiot",
++        "url": "https://orcid.org/0009-0002-6414-9448",
++        "identifier": "https://orcid.org/0009-0002-6414-9448"
++      },
++      "dateCreated": "2026-12-03",
++      "inLanguage": "fr",
++      "termCode": "défini par l'auteur, Anibal Amiot, 3 déc. 2026"
++    },
++    {
++      "@type": "DefinedTerm",
++      "@id": "https://anibal-amiot.com/lexique.html#teinte",
++      "name": "teinte",
++      "description": "Une des classes de couleur d'un motif : trois dans le tricolore, une dans le monochrome ; la teinte fixe reste en place au demi-décalage, les autres s'échangent.",
++      "inDefinedTermSet": "https://anibal-amiot.com/lexique.html#lexique-du-depot",
++      "url": "https://anibal-amiot.com/lexique.html#teinte",
++      "author": {
++        "@type": "Person",
++        "name": "Anibal Amiot",
++        "url": "https://orcid.org/0009-0002-6414-9448",
++        "identifier": "https://orcid.org/0009-0002-6414-9448"
++      },
++      "dateCreated": "2026-12-03",
++      "inLanguage": "fr",
++      "termCode": "défini par l'auteur, Anibal Amiot, 3 déc. 2026"
++    },
++    {
++      "@type": "DefinedTerm",
++      "@id": "https://anibal-amiot.com/lexique.html#plaque",
++      "name": "plaque",
++      "description": "Une des 360 plaques ajourées du Chapitre VIII (Le Jeu), empilées sur trois tiges, une par niveau ; 360 = 60 images × 6 niveaux, 24 cases par niveau.",
++      "inDefinedTermSet": "https://anibal-amiot.com/lexique.html#lexique-du-depot",
++      "url": "https://anibal-amiot.com/lexique.html#plaque",
++      "author": {
++        "@type": "Person",
++        "name": "Anibal Amiot",
++        "url": "https://orcid.org/0009-0002-6414-9448",
++        "identifier": "https://orcid.org/0009-0002-6414-9448"
++      },
++      "dateCreated": "2026-12-03",
++      "inLanguage": "fr",
++      "termCode": "défini par l'auteur, Anibal Amiot, 3 déc. 2026"
++    },
++    {
++      "@type": "DefinedTerm",
++      "@id": "https://anibal-amiot.com/lexique.html#figures-de-chladni",
++      "name": "figures de Chladni",
++      "description": "Dessins que forme du sable sur une plaque vibrante, rassemblé le long des lignes nodales (E. Chladni, 1787) ; dans mes notes, les axes du système sont les lignes nodales de modes d'une plaque carrée.",
++      "inDefinedTermSet": "https://anibal-amiot.com/lexique.html#lexique-du-depot",
++      "url": "https://anibal-amiot.com/lexique.html#figures-de-chladni",
++      "author": {
++        "@type": "Person",
++        "name": "Anibal Amiot",
++        "url": "https://orcid.org/0009-0002-6414-9448",
++        "identifier": "https://orcid.org/0009-0002-6414-9448"
++      },
++      "dateCreated": "2026-12-03",
++      "inLanguage": "fr",
++      "termCode": "défini par l'auteur, Anibal Amiot, 3 déc. 2026"
++    },
++    {
++      "@type": "DefinedTerm",
++      "@id": "https://anibal-amiot.com/lexique.html#cymatique",
++      "name": "cymatique",
++      "description": "Étude des figures produites par les vibrations sonores ; mot réservé au site (pages de visualisation du son) ; les articles disent « figures de Chladni » et « lignes de niveau ».",
++      "inDefinedTermSet": "https://anibal-amiot.com/lexique.html#lexique-du-depot",
++      "url": "https://anibal-amiot.com/lexique.html#cymatique",
+       "author": {
+         "@type": "Person",
+         "name": "Anibal Amiot",

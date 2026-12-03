@@ -203,7 +203,7 @@ def verifie():
             if e.get('calcul') == 'referent256_6_6_12_12':
                 ecarts += verifie_referent256(term['terme'])
                 continue
-            if e.get('nature') in ('message', 'externe', 'reference'):
+            if e.get('nature') in ('message', 'externe', 'reference', 'travail'):
                 continue  # message de l'auteur ou page externe (hôte bloqué ici) : non vérifiable dans le dépôt, marqué comme tel dans le tableau
             blocs = index.get(e['source'], [])
             if e['locator']:
@@ -326,7 +326,7 @@ def adresse_source(e):
     s = e['source']
     if s.startswith('http'):
         return s
-    if e['nature'] == 'message':
+    if e['nature'] in ('message', 'travail'):
         return None
     suffixe = ''
     m = re.match(r'p\. (\d+)', e.get('locator') or '')
@@ -349,7 +349,7 @@ def provenance():
 def html_lexique():
     prop = charger_proposition()
     lex = (RACINE / 'lexique.html').read_text(encoding='utf-8')
-    dc = {x['terme']: date_fichier(x['entrees'][0]['source']) if x['entrees'] and x['entrees'][0]['nature'] not in ('message', 'externe', 'reference') else '2026-12-03' for x in prop}
+    dc = {x['terme']: date_fichier(x['entrees'][0]['source']) if x['entrees'] and x['entrees'][0]['nature'] not in ('message', 'externe', 'reference', 'travail') else '2026-12-03' for x in prop}
     noeuds, sections = [], []
     for x in prop:
         a = ancre(x['terme'])
@@ -363,8 +363,8 @@ def html_lexique():
             nom = e['source'] + (f" {e['locator']}" if e['locator'] else '')
             en = bool(adr) and adr.startswith(f'{SITE}/research/')  # page en anglais : le lien l'annonce
             src = (f'<a href="{html.escape(adr)}"' + (' hreflang="en"' if en else '') + f'>{html.escape(adr)}</a>' + (' (en)' if en else '')) if adr else html.escape(nom)
-            nat = {'message': ' · message de l\'auteur', 'externe': ' · source externe (citation fournie par l\'auteur, non relue sur le site cité)', 'reference': ' · référence indiquée par l\'auteur (non relue sur le site cité)', 'calcul': ' · recompté à chaque vérification par tools/lexique_depuis_depot.py --verifie'}.get(e['nature'], '')
-            d = '2026-12-03' if e['nature'] in ('message', 'externe', 'reference') else date_fichier(e['source'])
+            nat = {'message': ' · message de l\'auteur', 'externe': ' · source externe (citation fournie par l\'auteur, non relue sur le site cité)', 'reference': ' · référence indiquée par l\'auteur (non relue sur le site cité)', 'calcul': ' · recompté à chaque vérification par tools/lexique_depuis_depot.py --verifie', 'travail': ' · texte de travail de l\'auteur, non publié'}.get(e['nature'], '')
+            d = '2026-12-03' if e['nature'] in ('message', 'externe', 'reference', 'travail') else date_fichier(e['source'])
             cit = html.escape(e['citation'], quote=False)
             cit = cit if e['nature'] == 'reference' else f'« {cit} »'
             items.append(f"      <p class=\"profile-text\">{cit}<br><span class=\"lex-source\">Source : {src}{nat} · {d} · Anibal Amiot</span></p>")
@@ -374,10 +374,13 @@ def html_lexique():
         if x['terme'] == 'arithmogéométrie':
             extra = f"\n      <p class=\"profile-text\"><a href=\"{SITE}/lexique.html#geometrie-arithmetique\">géométrie arithmétique ≠ arithmogéométrie</a></p>"
         note = f"\n      <p class=\"profile-text lex-note\">{html.escape(x['note'], quote=False)}</p>" if x['note'] else ''
+        voir = ''
+        if x.get('voir'):
+            voir = '\n      <p class="profile-text lex-voir">Voir aussi (autres sens du mot « tiers ») : ' + ' · '.join(f'<a href="{SITE}/lexique.html#{ancre(v)}">{html.escape(v, quote=False)}</a>' for v in x['voir']) + '</p>'
         dec = f"\n      <p class=\"profile-text lex-decision\"><b>{html.escape(x['decision'], quote=False)}</b></p>" if x.get('decision') else ''
         if x['terme'] == 'famille de 32 formes' and False:
             pass
-        sections.append(f"    <section class=\"profile-section lex-terme\" id=\"{a}\">\n      <h2>{html.escape(x['terme'], quote=False)}</h2>\n      <p class=\"lex-statut\">Statut : {html.escape(x['statut'], quote=False)}</p>\n" + '\n'.join(items) + extra + dec + note + '\n    </section>')
+        sections.append(f"    <section class=\"profile-section lex-terme\" id=\"{a}\">\n      <h2>{html.escape(x['terme'], quote=False)}</h2>\n      <p class=\"lex-statut\">Statut : {html.escape(x['statut'], quote=False)}</p>\n" + '\n'.join(items) + extra + dec + note + voir + '\n    </section>')
     # la section qui lève la confusion entre deux notions (texte de l'auteur, 3 décembre 2026)
     k = next(i for i, sct in enumerate(sections) if 'id="arithmogeometrie"' in sct)
     sections.insert(k + 1, f'    <section class="profile-section" id="geometrie-arithmetique">\n      <h2>géométrie arithmétique ≠ arithmogéométrie</h2>\n      <p class="profile-text">L\'arithmogéométrie n\'est pas la géométrie arithmétique de la théorie des nombres (indication de l\'auteur, Anibal Amiot, 3 décembre 2026). Voir <a href="{SITE}/lexique.html#arithmogeometrie">{SITE}/lexique.html#arithmogeometrie</a>.</p>\n    </section>')

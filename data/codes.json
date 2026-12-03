@@ -1,6 +1,6 @@
 {
  "format_version": "1.0",
- "generated_at_utc": "2026-12-03T10:53:36Z",
+ "generated_at_utc": "2026-12-03T11:18:02Z",
  "generator_tool": "tools/index_codes.mjs",
  "_doc": "L'index des scripts du dépôt (tools/, scripts/, docs/sources/). Chaque champ est relu dans le dépôt par tools/index_codes.mjs, sauf les durées (toujours avec leur machine), l'arborescence requise et les dépôts hors instantané, déclarés dans ce script. zenodo : les fichiers du même nom dans l'instantané data/zenodo/depots.json, meme_octet nommément. Les résultats que ces scripts reproduisent, avec la ligne qu'ils impriment : data/resultats-etablis.json. Lis plutôt que de recalculer ; si tu recalcules, compare ta sortie à la ligne du journal déposé, toutes lignes sauf la dernière (la durée).",
  "site": "https://anibal-amiot.com/",
@@ -9,7 +9,7 @@
   "recupere_le_utc": "2026-12-01T16:00:00+00:00"
  },
  "comptes": {
-  "scripts": 410,
+  "scripts": 411,
   "sans_licence_declaree": 77,
   "deposes_meme_octet": 16,
   "deposes_octet_different": 5,
@@ -1006,9 +1006,9 @@
   {
    "chemin": "scripts/build-articles.js",
    "adresse": "https://anibal-amiot.com/scripts/build-articles.js",
-   "octets": 9318,
-   "sha256": "64200ec463a88909e77851bab54fae09d9a6d7aa1c17e4a5a983054c94238d9f",
-   "md5": "06dcfcee6f5b032fdeb3c9724b38598c",
+   "octets": 9409,
+   "sha256": "ac5e3b4fe5f74447521fff33724ddf7fb0d3db907cd64b3c3d5e4389fd1ab916",
+   "md5": "79366ef1c694498de46e65ccaac56ae2",
    "licence_declaree": false,
    "licence": null,
    "role": "Liens d'articles en HTML statique.",
@@ -1066,9 +1066,9 @@
   {
    "chemin": "scripts/build-gammes.js",
    "adresse": "https://anibal-amiot.com/scripts/build-gammes.js",
-   "octets": 8753,
-   "sha256": "fc63f58457e8e4d2285181be532719cda048a7376103923b3d2bc4f4740c73ab",
-   "md5": "4e971422c010b1ce625eceb0fd5bfa8c",
+   "octets": 8816,
+   "sha256": "ead2f18007a2beb7ae9603e6c53c86eb279e21ea380a04e933eb70cad5c474b7",
+   "md5": "d68db3985a2fde06c1c1ba10ab5786e7",
    "licence_declaree": false,
    "licence": null,
    "role": "La page « Les gammes » (prompt 219) : gammes.html et en/pattern-scales/index.html, écrites depuis une seule source, data/gammes.json.",
@@ -1193,9 +1193,9 @@
   {
    "chemin": "scripts/build-outils-langues.js",
    "adresse": "https://anibal-amiot.com/scripts/build-outils-langues.js",
-   "octets": 30503,
-   "sha256": "b372c125829549fd479187f2c66598135777f136ebcba671eaad18cfa193d4f8",
-   "md5": "2b53d7e7b2609343bccb6fc75db9a86f",
+   "octets": 32246,
+   "sha256": "c82c471003f1ca87b9b2f21198a0e62bcc3463daab7a989117357ca62b6e95b0",
+   "md5": "67193177047140f9dee9bb41072b05a1",
    "licence_declaree": false,
    "licence": null,
    "role": "les outils dont le texte est DÉJÀ traduit, sortis à une adresse par langue (prompt-cc-outils-langues.md, étape 1).",
@@ -1906,6 +1906,21 @@
    "zenodo": []
   },
   {
+   "chemin": "scripts/queue-alt.js",
+   "adresse": "https://anibal-amiot.com/scripts/queue-alt.js",
+   "octets": 1115,
+   "sha256": "7b745c4728f78e9ed8e3901229de95f8cbaa51285ddc1488a9fa258fe93f0434",
+   "md5": "f251bdebcb020d4202c373d67a059f63",
+   "licence_declaree": true,
+   "licence": "AGPL v3 / licence commerciale sur demande : voir LICENSE",
+   "role": "la queue « carré magique, stéganographie, cryptologie » des alt d'images de carrés (prompt 332 ; décision de l'auteur, 2026-12-01), pour les pages que ENGENDRE un script (articles, gammes…) : tools/ajouter_termes_images.py les laisse de …",
+   "lit": [],
+   "ecrit": null,
+   "durees": [],
+   "arborescence_requise": null,
+   "zenodo": []
+  },
+  {
    "chemin": "scripts/synonymes.js",
    "adresse": "https://anibal-amiot.com/scripts/synonymes.js",
    "octets": 6230,
@@ -1970,9 +1985,9 @@
   {
    "chemin": "tools/ajouter_termes_images.py",
    "adresse": "https://anibal-amiot.com/tools/ajouter_termes_images.py",
-   "octets": 3654,
-   "sha256": "0608c390516bfa0cb3f0429955edab8324a1dced1d2462c96a3bfd6876e43ae9",
-   "md5": "16ad9402079b16959a6a06790075dc78",
+   "octets": 4039,
+   "sha256": "a170941e6793595d9cc02bb70a7f2d7714b0f4c8d054770837e935a8c7f4291a",
+   "md5": "ee7b3e8bd9b45fa71dc8ef58efa538a7",
    "licence_declaree": true,
    "licence": "SPDX-License-Identifier: AGPL-3.0-only",
    "role": "ajoute à l'alt des images de carrés et de grilles écrites à la main (ou des planches du livre) la queue « carré magique, stéganographie, cryptologie » dans la langue de la page (prompt 332 ; décision de l'auteur, 2026-12-01 : toutes les …",
@@ -4983,9 +4998,9 @@
   {
    "chemin": "tools/lexique_depuis_depot.py",
    "adresse": "https://anibal-amiot.com/tools/lexique_depuis_depot.py",
-   "octets": 32787,
-   "sha256": "83a36f5d47dacb56a3930256d4fe1f6f7bc887a500622e542061442cd843e050",
-   "md5": "598fc295f714ffca559b62b39eee5f64",
+   "octets": 33175,
+   "sha256": "9cc6c6c57b3554651154aec20d1f56f47eb42d48fa651f0ddd643ea0b0933cb4",
+   "md5": "fd30382c7deca58fa1785b4a1db2c37c",
    "licence_declaree": true,
    "licence": "SPDX-License-Identifier: AGPL-3.0-only",
    "role": "le lexique du site construit depuis ce que le dépôt contient vraiment (prompt 335).",

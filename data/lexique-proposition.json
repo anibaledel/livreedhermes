@@ -2,35 +2,6 @@
  "_doc": "Le lexique proposé (prompt 335) : chaque entrée est une CITATION d'une source du dépôt (tools/lexique_depuis_depot.py --verifie la retrouve mot pour mot). Aucune définition n'est écrite ici. Auteur de chaque ligne : Anibal Amiot ; date = celle du dernier commit du fichier source (calculée).",
  "termes": [
   {
-   "terme": "niveau",
-   "statut": "défini par l'auteur",
-   "couvre": [
-    "niveau"
-   ],
-   "entrees": [
-    {
-     "citation": "un carré de 12 × 12 cases est partagé en six niveaux de 24 cases",
-     "source": "lexique.html",
-     "locator": "",
-     "nature": "auteur"
-    },
-    {
-     "citation": "Chaque niveau de l’image est associé à un trait de l’hexagramme.",
-     "source": "book-viewer/la-livree-d-hermes-anibal-amiot-fr.pdf",
-     "locator": "p. 88",
-     "nature": "auteur"
-    },
-    {
-     "citation": "Le poids du niveau i est 2^(i−1).",
-     "source": "360-calques.html",
-     "locator": "",
-     "nature": "auteur"
-    }
-   ],
-   "note": "Trois formulations compatibles : six niveaux de 24 cases (lexique), un niveau par trait de l'hexagramme (livre), un poids binaire par niveau (page des calques).",
-   "decision": ""
-  },
-  {
    "terme": "image (« 60 images du Yi King »)",
    "statut": "défini par l'auteur",
    "couvre": [
@@ -57,7 +28,8 @@
     }
    ],
    "note": "« Image » nomme à la fois une des 60 combinaisons (famille d'axes × base) et, dans le livre, une figure à trois teintes. Les deux emplois ne sont pas distingués par le site.",
-   "decision": ""
+   "decision": "",
+   "voir": []
   },
   {
    "terme": "bases YANG, YANG-MUT, YIN, YIN-MUT",
@@ -90,7 +62,8 @@
     }
    ],
    "note": "D / D* = diagonal ; P / P* = orthogonal : le code les note ainsi, la page des calques donne la forme (X, losange, grille, carré à croix).",
-   "decision": ""
+   "decision": "",
+   "voir": []
   },
   {
    "terme": "bicolore",
@@ -113,7 +86,8 @@
     }
    ],
    "note": "Employé et décrit (système à axes ; collection de 136 grilles lisibles), jamais défini comme tel.",
-   "decision": ""
+   "decision": "",
+   "voir": []
   },
   {
    "terme": "tricolore",
@@ -142,7 +116,8 @@
     }
    ],
    "note": "",
-   "decision": ""
+   "decision": "",
+   "voir": []
   },
   {
    "terme": "quadricolore",
@@ -165,7 +140,8 @@
     }
    ],
    "note": "Nom d'une galerie (Magic quadricolore), jamais défini comme système.",
-   "decision": ""
+   "decision": "",
+   "voir": []
   },
   {
    "terme": "demi-décalage / demi-période",
@@ -190,7 +166,8 @@
     }
    ],
    "note": "Défini par le critère du lexique ; l'article « Le fil et le carré » dit que l'auteur n'a pas de terme attesté (sanskrit) pour le demi-décalage, la parité d'une case et la mutabilité d'un trait.",
-   "decision": ""
+   "decision": "",
+   "voir": []
   },
   {
    "terme": "quatre miroirs",
@@ -208,7 +185,8 @@
     }
    ],
    "note": "",
-   "decision": ""
+   "decision": "",
+   "voir": []
   },
   {
    "terme": "grammaire à six niveaux",
@@ -225,7 +203,8 @@
     }
    ],
    "note": "",
-   "decision": ""
+   "decision": "",
+   "voir": []
   },
   {
    "terme": "code à six traits",
@@ -242,7 +221,8 @@
     }
    ],
    "note": "",
-   "decision": ""
+   "decision": "",
+   "voir": []
   },
   {
    "terme": "cubes affines",
@@ -265,7 +245,8 @@
     }
    ],
    "note": "« Cube » est défini dans le code ; « affine » n'est défini nulle part, il nomme une propriété de la lecture binaire.",
-   "decision": ""
+   "decision": "",
+   "voir": []
   },
   {
    "terme": "parité",
@@ -288,7 +269,8 @@
     }
    ],
    "note": "Plusieurs usages (parité d'une figure, d'une case, d'un trait) ; l'auteur note lui-même n'avoir pas de terme attesté pour « la parité comme fonction d'une case ».",
-   "decision": ""
+   "decision": "",
+   "voir": []
   },
   {
    "terme": "bloc de 3 × 3",
@@ -311,7 +293,8 @@
     }
    ],
    "note": "Page 034 = numéro imprimé ; c'est la page 48 du PDF.",
-   "decision": ""
+   "decision": "",
+   "voir": []
   },
   {
    "terme": "« × 25 »",
@@ -328,7 +311,8 @@
     }
    ],
    "note": "Le livre affiche « = x 25 » quatre fois (page 034, ordres 18 et 30) sans l'expliquer. Aucune autre source du dépôt ne le définit.",
-   "decision": ""
+   "decision": "",
+   "voir": []
   },
   {
    "terme": "croix ansée",
@@ -357,7 +341,8 @@
     }
    ],
    "note": "Trois formulations compatibles.",
-   "decision": ""
+   "decision": "",
+   "voir": []
   },
   {
    "terme": "EGO / ALTER",
@@ -381,7 +366,8 @@
     }
    ],
    "note": "Noms des deux chiralités (les deux croix) ; employés, jamais définis.",
-   "decision": ""
+   "decision": "",
+   "voir": []
   },
   {
    "terme": "jeu unifié",
@@ -398,7 +384,8 @@
     }
    ],
    "note": "",
-   "decision": ""
+   "decision": "",
+   "voir": []
   },
   {
    "terme": "référent 256 / 360",
@@ -429,7 +416,8 @@
     }
    ],
    "note": "",
-   "decision": ""
+   "decision": "",
+   "voir": []
   },
   {
    "terme": "carré solaire",
@@ -446,7 +434,8 @@
     }
    ],
    "note": "",
-   "decision": ""
+   "decision": "",
+   "voir": []
   },
   {
    "terme": "carré magique",
@@ -463,7 +452,8 @@
     }
    ],
    "note": "",
-   "decision": ""
+   "decision": "",
+   "voir": []
   },
   {
    "terme": "tirage",
@@ -480,7 +470,8 @@
     }
    ],
    "note": "",
-   "decision": ""
+   "decision": "",
+   "voir": []
   },
   {
    "terme": "Yi-King / hexagramme",
@@ -498,7 +489,8 @@
     }
    ],
    "note": "",
-   "decision": ""
+   "decision": "",
+   "voir": []
   },
   {
    "terme": "Tissage Jacquard",
@@ -515,7 +507,8 @@
     }
    ],
    "note": "",
-   "decision": ""
+   "decision": "",
+   "voir": []
   },
   {
    "terme": "Carter",
@@ -532,7 +525,8 @@
     }
    ],
    "note": "",
-   "decision": ""
+   "decision": "",
+   "voir": []
   },
   {
    "terme": "Livrée",
@@ -549,7 +543,8 @@
     }
    ],
    "note": "",
-   "decision": ""
+   "decision": "",
+   "voir": []
   },
   {
    "terme": "Verticalité",
@@ -566,7 +561,8 @@
     }
    ],
    "note": "",
-   "decision": ""
+   "decision": "",
+   "voir": []
   },
   {
    "terme": "Maïeutique",
@@ -583,7 +579,8 @@
     }
    ],
    "note": "",
-   "decision": ""
+   "decision": "",
+   "voir": []
   },
   {
    "terme": "monochrome",
@@ -612,15 +609,8 @@
     }
    ],
    "note": "Décision : le monochrome est la version en une seule teinte, déclinée du tricolore, lue en clair et foncé. Cette formulation figure déjà sur le site (page d'un motif : « une teinte, lue en clair et en foncé »). Aucune « loi du tiers » dans cette définition.",
-   "decision": "Décision de l'auteur, 3 décembre 2026."
-  },
-  {
-   "terme": "tiers sectoriels (Unified Patterns v2.19)",
-   "statut": "sans définition formelle",
-   "couvre": [],
-   "entrees": [],
-   "note": "Terme cité par l'auteur (3 décembre 2026) comme distinct de la loi du tiers : « tiers sectoriels » d'Unified Patterns v2.19. AUCUNE occurrence dans le dépôt (« sector » / « sectoriel » : zéro) et Unified Patterns v2.19 n'est pas dans l'instantané des dépôts Zenodo du registre : définition et source à fournir par l'auteur. Je ne l'écris pas.",
-   "decision": "Décision de l'auteur, 3 décembre 2026."
+   "decision": "Décision de l'auteur, 3 décembre 2026.",
+   "voir": []
   },
   {
    "terme": "calque",
@@ -643,7 +633,8 @@
     }
    ],
    "note": "Décision : un calque est l'un des 360 (60 images × 6 niveaux). Formulations à reprendre pour s'y conformer (non modifiées) : lexique.html « Chaque ligne d'un hexagramme (Yin fixe, Yin mutant, Yang fixe, Yang mutant) correspond à un calque — une couche visuelle précise » ; livre p. 88 « le mélange de ces 12 niveaux ou calques engendre un échequier d’images » (texte du livre : à signaler, non modifiable).",
-   "decision": "Décision de l'auteur, 3 décembre 2026."
+   "decision": "Décision de l'auteur, 3 décembre 2026.",
+   "voir": []
   },
   {
    "terme": "couche (sens abandonné)",
@@ -672,7 +663,8 @@
     }
    ],
    "note": "Décision : « couche » est abandonné dans ce sens (calque, base). Tri des occurrences en code / pages du site / notes publiées, avec remplacement proposé pour les deux premières catégories : docs/lexique-couche-tri.md (rien n'est appliqué ; les notes publiées, dont la note JMA qui dit « layer », ne changent pas sans nouvelle version).",
-   "decision": "Décision de l'auteur, 3 décembre 2026."
+   "decision": "Décision de l'auteur, 3 décembre 2026.",
+   "voir": []
   },
   {
    "terme": "mut (mutant)",
@@ -695,7 +687,8 @@
     }
    ],
    "note": "Décision : mut = décalage d'une demi-période. À reprendre (non modifié) : les occurrences de « quart de période / trois unités sur douze » (articles/axes-lignes-nodales.html lignes 315 et 319 ; en/articles/axes-are-nodal-lines.html lignes 319 et 323), listées avec fichier et ligne dans docs/lexique-a-reprendre.md.",
-   "decision": "Décision de l'auteur, 3 décembre 2026."
+   "decision": "Décision de l'auteur, 3 décembre 2026.",
+   "voir": []
   },
   {
    "terme": "unifié / pattern unifié",
@@ -725,7 +718,8 @@
     }
    ],
    "note": "Décision : la définition de la note JMA fait foi (translation d'une demi-période = échange des deux images génératrices). Le texte de la note JMA n'est pas dans le dépôt (voir figures-note-octet-pour-octet) : la formulation citée est celle du lexique, qui la reprend ; à comparer à la note. La formulation « centre et quatre coins » (lexique, « Carré d'ordre 12 et pattern unifié » ; unified-patterns.html : « Les coins font écho au centre ») est une intuition : à reprendre comme telle.",
-   "decision": "Décision de l'auteur, 3 décembre 2026."
+   "decision": "Décision de l'auteur, 3 décembre 2026.",
+   "voir": []
   },
   {
    "terme": "famille du jeu unifié",
@@ -752,7 +746,8 @@
     }
    ],
    "note": "Entrée 2 sur 4 : quatre familles de bases dans le jeu unifié.",
-   "decision": "Décision de l'auteur, 3 décembre 2026."
+   "decision": "Décision de l'auteur, 3 décembre 2026.",
+   "voir": []
   },
   {
    "terme": "famille d'un cube (64 grilles)",
@@ -769,7 +764,8 @@
     }
    ],
    "note": "Entrée 3 sur 4 : 109 familles de 64 grilles.",
-   "decision": "Décision de l'auteur, 3 décembre 2026."
+   "decision": "Décision de l'auteur, 3 décembre 2026.",
+   "voir": []
   },
   {
    "terme": "famille de 32 formes",
@@ -784,7 +780,8 @@
     }
    ],
    "note": "Entrée 4 sur 4 : les 64 grilles d'une famille de cube donnent 32 formes ; 109 familles de 32 formes (9 entre les cases + 100 sur le milieu des cases, d'après le README des scripts de l'archive v1.3).",
-   "decision": "Décision de l'auteur, 3 décembre 2026."
+   "decision": "Décision de l'auteur, 3 décembre 2026.",
+   "voir": []
   },
   {
    "terme": "arithmogéométrie",
@@ -837,7 +834,120 @@
     }
    ],
    "note": "Définition de l'auteur, 3 décembre 2026, alignée dans arithmogeometrie.html et dans les formulations du lexique. Décision du 3 décembre : la troisième formulation (section « Arithmogéométrie » des dix notions) est gardée en seconde phrase, introduite par « En pratique ». Citation secondaire : La langue française (ni date ni étymologie, indication de l'auteur). À ne pas confondre avec la géométrie arithmétique de la théorie des nombres.",
-   "decision": "Décision de l'auteur, 3 décembre 2026."
+   "decision": "Décision de l'auteur, 3 décembre 2026.",
+   "voir": []
+  },
+  {
+   "terme": "gamme",
+   "statut": "défini par l'auteur, Anibal Amiot, 3 déc. 2026",
+   "couvre": [
+    "gamme"
+   ],
+   "entrees": [
+    {
+     "citation": "Gamme = motifs (64 motifs, six lectures)",
+     "source": "message de l'auteur (prompt 335, 3 décembre 2026)",
+     "locator": "",
+     "nature": "message"
+    },
+    {
+     "citation": "Soixante-quatre motifs : le représentant de chacune des 64 classes du corpus de 256 grilles de 12 × 12 cases, rangés dans l'ordre King Wen.",
+     "source": "gammes.html",
+     "locator": "",
+     "nature": "auteur"
+    },
+    {
+     "citation": "Chaque affiche les lit d'une manière différente : une en trois tons, cinq en deux tons.",
+     "source": "gammes.html",
+     "locator": "",
+     "nature": "auteur"
+    }
+   ],
+   "note": "Décision de l'auteur : une gamme est un ensemble de motifs (64 motifs, six lectures), cité d'après gammes.html. Le mot a aussi un sens musical dans les pages Chladni (« figures, gammes, fréquences ») : ce sens n'est pas défini ici.",
+   "decision": "Décision de l'auteur, 3 décembre 2026.",
+   "voir": []
+  },
+  {
+   "terme": "unified patterns (définition de l'auteur)",
+   "statut": "défini par l'auteur, Anibal Amiot, 3 déc. 2026",
+   "couvre": [],
+   "entrees": [
+    {
+     "citation": "Pattern équilibré avec demi-décalage.",
+     "source": "message de l'auteur (336, 3 décembre 2026)",
+     "locator": "",
+     "nature": "message"
+    },
+    {
+     "citation": "La loi de parité, à partir du tricolore, engendre le 72/72 (72 cases claires, 72 foncées sur 144), et cela ne s'applique pas qu'à l'ordre 6 : la règle s'étend aux ordres 18, 30… (méthode décrite le 1er déc. 2026).",
+     "source": "message de l'auteur (336, 3 décembre 2026)",
+     "locator": "",
+     "nature": "message"
+    }
+   ],
+   "note": "Définition de l'auteur, 3 décembre 2026, à entrer telle quelle. Elle s'ajoute à l'entrée « unifié / pattern unifié » (critère de demi-période de la note JMA). Remarque de la proposition 336 : l'article à quatre miroirs démontre le 72/72 comme conséquence de la lecture binaire définie (Théorème 3, par l'aire) ; les deux énoncés ne se contredisent pas, la route est différente : à relier, sans les confondre.",
+   "decision": "Décision de l'auteur, 3 décembre 2026.",
+   "voir": []
+  },
+  {
+   "terme": "grille parfaite",
+   "statut": "défini par l'auteur, Anibal Amiot, 3 déc. 2026",
+   "couvre": [
+    "grille parfaite"
+   ],
+   "entrees": [
+    {
+     "citation": "Cas particulier d'unified pattern, en trois niveaux : (1) unifié : g ∘ σ = π ∘ g ; (2) admissible : unifié, invariant par les quatre miroirs (groupe H d'ordre 8) et 48 cases de chaque teinte ; (3) parfaite : admissible avec une lecture binaire de 576 bits définie, ce qui force 72 cases claires et 72 foncées.",
+     "source": "message de l'auteur (336, 3 décembre 2026)",
+     "locator": "",
+     "nature": "message"
+    },
+    {
+     "citation": "0 {'supports': 63, 'admissibles': 23296, 'parfaites': 6400} cubes 15 lectures distinctes 5702",
+     "source": "data/resultats-etablis.json",
+     "locator": "",
+     "nature": "code"
+    },
+    {
+     "citation": "11 {'supports': 19, 'admissibles': 2368, 'parfaites': 576} cubes 5 lectures distinctes 516",
+     "source": "data/resultats-etablis.json",
+     "locator": "",
+     "nature": "code"
+    }
+   ],
+   "note": "Définition de l'auteur, 3 décembre 2026 (article à quatre miroirs, brouillon 11), à entrer telle quelle. Chiffres cités avec les lignes imprimées par audit297.py : 2 368 et 23 296 admissibles, 576 et 6 400 parfaites ; une forme est une classe de grilles parfaites au demi-décalage près (288 et 3 200, soit 3 488). Les 512 grilles de la note JMA viennent d'un autre corpus (les 360 calques, 8 familles).",
+   "decision": "Décision de l'auteur, 3 décembre 2026.",
+   "voir": []
+  },
+  {
+   "terme": "niveau",
+   "statut": "défini par l'auteur, Anibal Amiot, 3 déc. 2026",
+   "couvre": [
+    "niveau"
+   ],
+   "entrees": [
+    {
+     "citation": "un carré de 12 × 12 cases est partagé en six niveaux de 24 cases",
+     "source": "lexique.html",
+     "locator": "",
+     "nature": "auteur"
+    },
+    {
+     "citation": "Chaque niveau de l’image est associé à un trait de l’hexagramme.",
+     "source": "book-viewer/la-livree-d-hermes-anibal-amiot-fr.pdf",
+     "locator": "p. 88",
+     "nature": "auteur"
+    },
+    {
+     "citation": "Le poids du niveau i est 2^(i−1).",
+     "source": "360-calques.html",
+     "locator": "",
+     "nature": "auteur"
+    }
+   ],
+   "note": "Décision de l'auteur (prompt 337, 3 décembre 2026) : « niveau » et « trait » désignent la même chose dans ce lexique. Trois formulations compatibles : six niveaux de 24 cases (lexique), un niveau par trait de l'hexagramme (livre), un poids binaire par niveau (page des calques).",
+   "decision": "Décision de l'auteur, 3 décembre 2026.",
+   "voir": []
   },
   {
    "terme": "loi du tiers",
@@ -873,8 +983,50 @@
      "nature": "code"
     }
    ],
-   "note": "Définition de l'auteur, 3 décembre 2026 : « mon expression d'un principe pour le choix du 6/6/12/12 dans un carré de six et aboutir à mes 8 ou 16 carrés magiques unified patterns, qui généralise et un critère des unified patterns ». Vérification refaite à chaque --verifie sur data/referent_256_v3.json : 256 formes sur 256 à 6 / 6 / 12 / 12. Couleur : la clé « vert » des données est le gris (décision de l'auteur du 8 octobre, confirmée le 3 décembre ; livre p. 58 : « une grise à une bleue ») : on écrit « gris » dans les textes et les libellés, la clé « vert » reste dans les fichiers de données. À distinguer des « tiers sectoriels » (entrée suivante).",
-   "decision": "Décision de l'auteur, 3 décembre 2026."
+   "note": "Définition de l'auteur, 3 décembre 2026. Vérification refaite à chaque --verifie sur data/referent_256_v3.json : 256 formes sur 256 à 6 / 6 / 12 / 12. Couleur : la clé « vert » des données est le gris (décision de l'auteur du 8 octobre, confirmée le 3 décembre ; livre p. 58 : « une grise à une bleue ») : on écrit « gris » dans les textes et les libellés, la clé « vert » reste dans les fichiers de données. Le mot « tiers » a trois sens distincts, voir plus bas.",
+   "decision": "Décision de l'auteur, 3 décembre 2026.",
+   "voir": [
+    "tiers sectoriels",
+    "tiers régionaux"
+   ]
+  },
+  {
+   "terme": "tiers sectoriels",
+   "statut": "défini par l'auteur, Anibal Amiot, 3 déc. 2026 — version de travail, non publiée",
+   "couvre": [],
+   "entrees": [
+    {
+     "citation": "On partage l'octant 0 ≤ y ≤ x, x + y ≤ n par des rayons issus du centre. Dans chaque secteur, les trois teintes occupent trois aires égales, avec une dominance périphérique non constante. Les coupes font partie de la définition du corpus (à l'ordre 18, y = x/2 ; à l'ordre 30, coupes en (24,6), (21,9), (18,12)). À distinguer des tiers régionaux (un tiers de l'aire par teinte dans le losange |x|+|y| ≤ r, Proposition 19) et de la loi du tiers (6/6/12/12 → 12/12/12). Comptes : ordre 18, 172 motifs ; ordre 30, 379 920 = 16 × 23 745.",
+     "source": "Unified Patterns v2.19 (version de travail, non publiée), §22–23 (Proposition 20) ; les comptes sont aux §23–24",
+     "locator": "",
+     "nature": "travail"
+    }
+   ],
+   "note": "Définition de l'auteur, 3 décembre 2026, reprise mot pour mot (prompt 337). Statut : version de travail, non publiée. Les comptes (ordre 18 : 172 motifs ; ordre 30 : 379 920 = 16 × 23 745) viennent du texte de travail de l'auteur : comptes de l'auteur, non reproduits par un script du dépôt. Le texte de travail v2.19 les porte dans la ligne « Thirds in every sector and dominance in every sector » du §23. Aucun script du dépôt ne les a reproduits : ils ne sont pas dans Chiffres et sources.",
+   "decision": "Décision de l'auteur, 3 décembre 2026.",
+   "voir": [
+    "loi du tiers",
+    "tiers régionaux"
+   ]
+  },
+  {
+   "terme": "tiers régionaux",
+   "statut": "défini par l'auteur, Anibal Amiot, 3 déc. 2026 — version de travail, non publiée",
+   "couvre": [],
+   "entrees": [
+    {
+     "citation": "un tiers de l'aire par teinte dans le losange |x|+|y| ≤ r, Proposition 19",
+     "source": "Unified Patterns v2.19 (version de travail, non publiée), §22 (Proposition 19)",
+     "locator": "",
+     "nature": "travail"
+    }
+   ],
+   "note": "Troisième sens du mot « tiers », cité par l'auteur (prompt 337, 3 décembre 2026) dans la définition des tiers sectoriels : « un tiers de l'aire par teinte dans le losange |x|+|y| ≤ r, Proposition 19 ». Seule cette formule est reprise ; l'énoncé complet de la Proposition 19 est dans le texte de travail v2.19 (§22), non publié.",
+   "decision": "Décision de l'auteur, 3 décembre 2026.",
+   "voir": [
+    "loi du tiers",
+    "tiers sectoriels"
+   ]
   },
   {
    "terme": "famille d'axes (15 : combinaisons des 4 bases)",
@@ -897,8 +1049,9 @@
      "nature": "auteur"
     }
    ],
-   "note": "Entrée 1 sur 5. Décision du 3 décembre : 15 = les combinaisons des 4 bases T0 (YANG, YANG-MUT, YIN, YIN-MUT). À CONFIRMER par l'auteur.",
-   "decision": "Décision de l'auteur, 3 décembre 2026."
+   "note": "Entrée 1 sur 5. Confirmé par l'auteur (prompt 337, 3 décembre 2026) : 15 = les combinaisons des quatre bases T0 (YANG, YANG-MUT, YIN, YIN-MUT). Objet distinct de l'entrée suivante.",
+   "decision": "Décision de l'auteur, 3 décembre 2026.",
+   "voir": []
   },
   {
    "terme": "famille d'axes (16 : niveaux T0–T3 × natures)",
@@ -912,87 +1065,213 @@
      "nature": "code"
     }
    ],
-   "note": "Entrée 2 sur 5. Décision du 3 décembre : 16 = les niveaux T0 à T3 × les natures (archive des axes v1.1). À CONFIRMER par l'auteur.",
-   "decision": "Décision de l'auteur, 3 décembre 2026."
+   "note": "Entrée 2 sur 5. Confirmé par l'auteur (prompt 337, 3 décembre 2026) : 16 = les niveaux T0 à T3 × les natures (archive des axes v1.1). Objet distinct de l'entrée précédente, et du sens « 109 familles de 64 grilles » (entrée 4).",
+   "decision": "Décision de l'auteur, 3 décembre 2026.",
+   "voir": []
   },
   {
-   "terme": "gamme",
+   "terme": "trigramme",
    "statut": "défini par l'auteur, Anibal Amiot, 3 déc. 2026",
    "couvre": [
-    "gamme"
+    "trigramme"
    ],
    "entrees": [
     {
-     "citation": "Gamme = motifs (64 motifs, six lectures)",
-     "source": "message de l'auteur (prompt 335, 3 décembre 2026)",
+     "citation": "Groupe de trois traits (trois niveaux), moitié d'un hexagramme ; huit trigrammes, trois bits.",
+     "source": "message de l'auteur (prompt 337, 3 décembre 2026)",
      "locator": "",
      "nature": "message"
     },
     {
-     "citation": "Soixante-quatre motifs : le représentant de chacune des 64 classes du corpus de 256 grilles de 12 × 12 cases, rangés dans l'ordre King Wen.",
-     "source": "gammes.html",
+     "citation": "Source indiquée par l'auteur : note JMA, Lemme 2 (n ↔ n⊕7 pour le trigramme du bas, n ↔ n⊕56 pour celui du haut) ; livre, chapitre VII.",
+     "source": "message de l'auteur (prompt 337, 3 décembre 2026)",
+     "locator": "",
+     "nature": "reference"
+    }
+   ],
+   "note": "Définition de l'auteur, 3 décembre 2026, reprise telle quelle. « Niveau » et « trait » : même chose dans ce lexique. La note JMA n'est pas dans le dépôt.",
+   "decision": "Décision de l'auteur, 3 décembre 2026.",
+   "voir": []
+  },
+  {
+   "terme": "stéganographie",
+   "statut": "défini par l'auteur, Anibal Amiot, 3 déc. 2026",
+   "couvre": [
+    "stéganographie"
+   ],
+   "entrees": [
+    {
+     "citation": "Cacher l'existence d'un message dans un autre support ; dans le projet : placer une information dans une grille de carrés selon un référent, lisible avec la clé, illisible sans. À distinguer de la cryptologie (rendre le contenu illisible, même visible).",
+     "source": "message de l'auteur (prompt 337, 3 décembre 2026)",
+     "locator": "",
+     "nature": "message"
+    },
+    {
+     "citation": "Carter est un encodage stéganographique qui écrit un message chiffré dans une grille de symboles, aux positions désignées par un référent public — les carrés solaires ou les 360 calques.",
+     "source": "lexique.html",
      "locator": "",
      "nature": "auteur"
     },
     {
-     "citation": "Chaque affiche les lit d'une manière différente : une en trois tons, cinq en deux tons.",
-     "source": "gammes.html",
+     "citation": "Source indiquée par l'auteur : articles Carter Grids (IACR ePrint, septembre 2026), encodeur.html, précisions de l'auteur du 13 septembre 2026.",
+     "source": "message de l'auteur (prompt 337, 3 décembre 2026)",
      "locator": "",
-     "nature": "auteur"
+     "nature": "reference"
     }
    ],
-   "note": "Décision de l'auteur : une gamme est un ensemble de motifs (64 motifs, six lectures), cité d'après gammes.html. Le mot a aussi un sens musical dans les pages Chladni (« figures, gammes, fréquences ») : ce sens n'est pas défini ici.",
-   "decision": "Décision de l'auteur, 3 décembre 2026."
+   "note": "Définition de l'auteur, 3 décembre 2026, reprise telle quelle. Carter Grids (IACR ePrint) n'est pas dans le dépôt.",
+   "decision": "Décision de l'auteur, 3 décembre 2026.",
+   "voir": []
   },
   {
-   "terme": "unified patterns (définition de l'auteur)",
-   "statut": "défini par l'auteur, Anibal Amiot, 3 déc. 2026",
-   "couvre": [],
-   "entrees": [
-    {
-     "citation": "Pattern équilibré avec demi-décalage.",
-     "source": "message de l'auteur (336, 3 décembre 2026)",
-     "locator": "",
-     "nature": "message"
-    },
-    {
-     "citation": "La loi de parité, à partir du tricolore, engendre le 72/72 (72 cases claires, 72 foncées sur 144), et cela ne s'applique pas qu'à l'ordre 6 : la règle s'étend aux ordres 18, 30… (méthode décrite le 1er déc. 2026).",
-     "source": "message de l'auteur (336, 3 décembre 2026)",
-     "locator": "",
-     "nature": "message"
-    }
-   ],
-   "note": "Définition de l'auteur, 3 décembre 2026, à entrer telle quelle. Elle s'ajoute à l'entrée « unifié / pattern unifié » (critère de demi-période de la note JMA). Remarque de la proposition 336 : l'article à quatre miroirs démontre le 72/72 comme conséquence de la lecture binaire définie (Théorème 3, par l'aire) ; les deux énoncés ne se contredisent pas, la route est différente : à relier, sans les confondre.",
-   "decision": "Décision de l'auteur, 3 décembre 2026."
-  },
-  {
-   "terme": "grille parfaite",
+   "terme": "pavage (tessellation)",
    "statut": "défini par l'auteur, Anibal Amiot, 3 déc. 2026",
    "couvre": [
-    "grille parfaite"
+    "tessellation / pavage"
    ],
    "entrees": [
     {
-     "citation": "Cas particulier d'unified pattern, en trois niveaux : (1) unifié : g ∘ σ = π ∘ g ; (2) admissible : unifié, invariant par les quatre miroirs (groupe H d'ordre 8) et 48 cases de chaque teinte ; (3) parfaite : admissible avec une lecture binaire de 576 bits définie, ce qui force 72 cases claires et 72 foncées.",
-     "source": "message de l'auteur (336, 3 décembre 2026)",
+     "citation": "Recouvrement du plan par répétition d'une cellule ; ici la cellule 12×12 se répète par translation ; deux grilles qui diffèrent d'un demi-décalage donnent le même pavage (512 grilles, 256 pavages).",
+     "source": "message de l'auteur (prompt 337, 3 décembre 2026)",
      "locator": "",
      "nature": "message"
     },
     {
-     "citation": "0 {'supports': 63, 'admissibles': 23296, 'parfaites': 6400} cubes 15 lectures distinctes 5702",
-     "source": "data/resultats-etablis.json",
+     "citation": "le demi-décalage d'une grille (translation d'une demi-période) laisse toujours son pavage inchangé",
+     "source": "galerie-patterns-unifies.html",
      "locator": "",
-     "nature": "code"
+     "nature": "auteur"
     },
     {
-     "citation": "11 {'supports': 19, 'admissibles': 2368, 'parfaites': 576} cubes 5 lectures distinctes 516",
-     "source": "data/resultats-etablis.json",
+     "citation": "Source indiquée par l'auteur : note JMA, galerie des Patterns Unifiés.",
+     "source": "message de l'auteur (prompt 337, 3 décembre 2026)",
      "locator": "",
-     "nature": "code"
+     "nature": "reference"
     }
    ],
-   "note": "Définition de l'auteur, 3 décembre 2026 (article à quatre miroirs, brouillon 11), à entrer telle quelle. Chiffres cités avec les lignes imprimées par audit297.py : 2 368 et 23 296 admissibles, 576 et 6 400 parfaites ; une forme est une classe de grilles parfaites au demi-décalage près (288 et 3 200, soit 3 488). Les 512 grilles de la note JMA viennent d'un autre corpus (les 360 calques, 8 familles).",
-   "decision": "Décision de l'auteur, 3 décembre 2026."
+   "note": "Définition de l'auteur, 3 décembre 2026, reprise telle quelle. Les nombres 512 et 256 sont ceux de Chiffres et sources.",
+   "decision": "Décision de l'auteur, 3 décembre 2026.",
+   "voir": []
+  },
+  {
+   "terme": "cellule",
+   "statut": "défini par l'auteur, Anibal Amiot, 3 déc. 2026",
+   "couvre": [
+    "cellule"
+   ],
+   "entrees": [
+    {
+     "citation": "Le carré 12×12 (144 cases) qui se répète pour former le pavage ; une « case » est un des 144 carrés élémentaires.",
+     "source": "message de l'auteur (prompt 337, 3 décembre 2026)",
+     "locator": "",
+     "nature": "message"
+    },
+    {
+     "citation": "Source indiquée par l'auteur : pages de motifs.",
+     "source": "message de l'auteur (prompt 337, 3 décembre 2026)",
+     "locator": "",
+     "nature": "reference"
+    }
+   ],
+   "note": "Définition de l'auteur, 3 décembre 2026, reprise telle quelle.",
+   "decision": "Décision de l'auteur, 3 décembre 2026.",
+   "voir": []
+  },
+  {
+   "terme": "teinte",
+   "statut": "défini par l'auteur, Anibal Amiot, 3 déc. 2026",
+   "couvre": [
+    "teinte"
+   ],
+   "entrees": [
+    {
+     "citation": "Une des classes de couleur d'un motif : trois dans le tricolore, une dans le monochrome ; la teinte fixe reste en place au demi-décalage, les autres s'échangent.",
+     "source": "message de l'auteur (prompt 337, 3 décembre 2026)",
+     "locator": "",
+     "nature": "message"
+    },
+    {
+     "citation": "Source indiquée par l'auteur : notes JMA et Chladni v2.16.",
+     "source": "message de l'auteur (prompt 337, 3 décembre 2026)",
+     "locator": "",
+     "nature": "reference"
+    }
+   ],
+   "note": "Définition de l'auteur, 3 décembre 2026, reprise telle quelle.",
+   "decision": "Décision de l'auteur, 3 décembre 2026.",
+   "voir": []
+  },
+  {
+   "terme": "plaque",
+   "statut": "défini par l'auteur, Anibal Amiot, 3 déc. 2026",
+   "couvre": [
+    "plaque"
+   ],
+   "entrees": [
+    {
+     "citation": "Une des 360 plaques ajourées du Chapitre VIII (Le Jeu), empilées sur trois tiges, une par niveau ; 360 = 60 images × 6 niveaux, 24 cases par niveau.",
+     "source": "message de l'auteur (prompt 337, 3 décembre 2026)",
+     "locator": "",
+     "nature": "message"
+    },
+    {
+     "citation": "Source indiquée par l'auteur : dépôt Zenodo « Chapitre VIII — Le Jeu », DOI 10.5281/zenodo.23189276.",
+     "source": "https://doi.org/10.5281/zenodo.23189276",
+     "locator": "",
+     "nature": "reference"
+    }
+   ],
+   "note": "Définition de l'auteur, 3 décembre 2026, reprise telle quelle.",
+   "decision": "Décision de l'auteur, 3 décembre 2026.",
+   "voir": []
+  },
+  {
+   "terme": "figures de Chladni",
+   "statut": "défini par l'auteur, Anibal Amiot, 3 déc. 2026",
+   "couvre": [
+    "Chladni"
+   ],
+   "entrees": [
+    {
+     "citation": "Dessins que forme du sable sur une plaque vibrante, rassemblé le long des lignes nodales (E. Chladni, 1787) ; dans mes notes, les axes du système sont les lignes nodales de modes d'une plaque carrée.",
+     "source": "message de l'auteur (prompt 337, 3 décembre 2026)",
+     "locator": "",
+     "nature": "message"
+    },
+    {
+     "citation": "Source indiquée par l'auteur : note Chladni v2.16, notes sur les axes du 25 septembre 2026. Règle du 1er octobre 2026 : « figures de Chladni » et « lignes de niveau » dans les articles.",
+     "source": "message de l'auteur (prompt 337, 3 décembre 2026)",
+     "locator": "",
+     "nature": "reference"
+    }
+   ],
+   "note": "Définition de l'auteur, 3 décembre 2026, reprise telle quelle. Le terme « cymatique » reste à définir : la liste du prompt 337 en annonce huit et n'en donne que sept.",
+   "decision": "Décision de l'auteur, 3 décembre 2026.",
+   "voir": []
+  },
+  {
+   "terme": "cymatique",
+   "statut": "défini par l'auteur, Anibal Amiot, 3 déc. 2026",
+   "couvre": [
+    "cymatique"
+   ],
+   "entrees": [
+    {
+     "citation": "Étude des figures produites par les vibrations sonores ; mot réservé au site (pages de visualisation du son) ; les articles disent « figures de Chladni » et « lignes de niveau ».",
+     "source": "message de l'auteur (prompt 337, 3 décembre 2026)",
+     "locator": "",
+     "nature": "message"
+    },
+    {
+     "citation": "Source indiquée par l'auteur : règle de l'auteur du 1er octobre 2026 (cymatique.html est une redirection).",
+     "source": "message de l'auteur (prompt 337, 3 décembre 2026)",
+     "locator": "",
+     "nature": "reference"
+    }
+   ],
+   "note": "Définition de l'auteur, 3 décembre 2026 (prompt 337, §3), reprise telle quelle. Dernier des huit termes de la liste du prompt 337.",
+   "decision": "Décision de l'auteur, 3 décembre 2026.",
+   "voir": []
   }
  ]
 }

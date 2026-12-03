@@ -37,10 +37,11 @@ const escapeHtml = (s) => String(s).replace(/[&<>"']/g, (c) =>
   ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]));
 
 // Même gabarit que cardHtml() dans articles.html.
-function carte(a) {
+const { avecQueue } = require('./queue-alt.js');
+function carte(a, lang = 'fr') {
   const avif = a.cover && /\.avif$/i.test(a.cover);
   const img = a.cover
-    ? `<img class="article-cover" src="${escapeHtml(avif ? a.cover.replace(/\.avif$/i, '.jpg') : a.cover)}" alt="${escapeHtml(a.coverAlt || '')}" loading="lazy">`
+    ? `<img class="article-cover" src="${escapeHtml(avif ? a.cover.replace(/\.avif$/i, '.jpg') : a.cover)}" alt="${escapeHtml(avecQueue(a.coverAlt || '', lang))}" loading="lazy">`
     : '';
   const cover = avif ? `<picture><source srcset="${escapeHtml(a.cover)}" type="image/avif">${img}</picture>` : img;
   const badges = a.categories.map((c) => `<span class="article-badge">${escapeHtml(c)}</span>`).join('');
@@ -86,7 +87,7 @@ function ecrire(rel, avant, apres) {
   const avant = fs.readFileSync(path.join(ROOT, rel), 'utf8');
   const nl = avant.includes('\r\n') ? '\r\n' : '\n';
   const bloc = `<!-- @articles:start — engendré depuis assets/articles-data.js (scripts/build-articles.js) -->${nl}`
-    + ARTICLES.map((a) => `      ${carte(a)}`).join(nl) + `${nl}      <!-- @articles:end -->`;
+    + ARTICLES.map((a) => `      ${carte(a, 'fr')}`).join(nl) + `${nl}      <!-- @articles:end -->`;
   let apres = avant;
   if (/<!-- @articles:start/.test(avant)) {
     apres = remplacer(avant, /(<div class="article-grid" id="articleGrid"[^>]*>\s*)(<!-- @articles:start[\s\S]*?<!-- @articles:end -->)(\s*<\/div>)/, bloc, rel, 'bloc @articles');
@@ -147,7 +148,7 @@ const decode = (s) => s.replace(/&#39;/g, "'").replace(/&quot;/g, '"').replace(/
   });
   const nl = '\n';
   const cartes = `<!-- @articles:start — engendré depuis scripts/langues.js et les pages en/articles/ (scripts/build-articles.js) -->${nl}`
-    + enAnglais.map((a) => `      ${carte(a)}`).join(nl) + `${nl}      <!-- @articles:end -->`;
+    + enAnglais.map((a) => `      ${carte(a, 'en')}`).join(nl) + `${nl}      <!-- @articles:end -->`;
   const ld = {
     '@context': 'https://schema.org',
     '@type': 'Blog',

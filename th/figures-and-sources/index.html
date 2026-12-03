@@ -286,7 +286,7 @@
     <table class="chiffres">
       <thead><tr><th>ตัวเลข</th><th>สิ่งที่กล่าวอ้าง</th><th>ตรวจสอบได้ที่</th></tr></thead>
       <tbody>
-        <tr><td>111</td><td>หน้าของตำรา</td><td><a href="https://doi.org/10.5281/zenodo.22722485">Zenodo</a></td></tr>
+        <tr><td>111</td><td>หน้าของตำรา</td><td>donnée de définition (le livre ; <code>check_livres.py</code> échoue si elle change) — <a href="https://doi.org/10.5281/zenodo.22722485">Zenodo</a></td></tr>
         <tr><td>2</td><td>กางเขนหูหิ้วอันดับ 6</td><td><code>croix_ansee.py</code></td></tr>
         <tr><td>256</td><td>จัตุรัสสุริยะอันดับ 6: การระบายสี 256 แบบที่เข้ากันได้ของกางเขนหูหิ้วทั้งสอง (เกณฑ์ I–IV และเงื่อนไข (b)) กางเขนละ 128 แบบ — ไม่ใช่กำลังสองมหัศจรรย์อันดับ 6 ทั้งหมด</td><td><code>enum_criteres.py</code>, <code>verif_protocole.py</code></td></tr>
         <tr><td>256 / 128 / 64</td><td>คลังอ้างอิงของแอนิเมชัน ที่กำหนดร่วมกับ Anibal เมื่อวันที่ 19 พฤศจิกายน 2026: ตารางสามสี 256 ตารางของคู่ yang / yang_mut (4 คู่ตระกูล × 64 ฉักลักษณ์) ที่รวมเป็นหนึ่ง อ่านได้ มีการอ่านแบบไบนารีเป็นสีเข้ม 72 / สีอ่อน 72 และการเลื่อน (6, 6) สลับกลับ; 128 คู่ {ลวดลาย, ภาพกลับ}; 64 กลุ่มเมื่อถือว่าการเลื่อนบนทอรัสเป็นสิ่งเดียวกัน ฝากไว้ที่ Zenodo (เวอร์ชัน 1.0 วันที่ 20 พฤศจิกายน 2026 CC BY-NC 4.0): DOI 10.5281/zenodo.24396534 (ทุกเวอร์ชัน), 10.5281/zenodo.24396535 (เวอร์ชัน 1.0)</td><td><code>corpus_256.mjs</code></td></tr>
@@ -302,11 +302,29 @@
         <tr><td>144</td><td>รูปสองสีที่ปิดบนลูกบาศก์ที่เกรนการอ่านช่อง (π = เอกลักษณ์)</td><td><code>assets/bicolore-cube-c1.mjs</code></td></tr>
         <tr><td>142</td><td>ลวดลายในแกลเลอรีสองสี: 144 แบบที่ปิด ลบสีพื้นอ่อนและสีพื้นเข้ม</td><td><code>tools/bicolore_galerie_data.mjs</code>, <code>data/bicolore_galerie_v1.json</code></td></tr>
         <tr><td>7</td><td>ตระกูลสองสี (หยิน/หยินกลายพันธุ์) ที่ปิดบนลูกบาศก์ได้ด้วยตัวเอง คอร์ดเล็กที่สุด = 1 อินสแตนซ์ — อย่าสับสนกับ « 7 » อีกตัวในคลังโค้ดที่ว่าด้วยตระกูลหยาง/หยางกลายพันธุ์ และคุณสมบัติที่ต่างออกไปโดยสิ้นเชิง (เส้นตรงที่ลาก กับระบบแถบ)</td><td><code>tools/bicolore_galerie_comptes.mjs</code></td></tr>
+        <tr><td>6 400</td><td>grilles parfaites sur 15 cubes : 63 supports, 23 296 grilles admissibles, 5 702 lectures distinctes</td><td><code>audit297.py</code></td></tr>
+        <tr><td>576</td><td>grilles parfaites sur 5 cubes : 19 supports, 2 368 grilles admissibles, 516 lectures distinctes</td><td><code>audit297.py</code></td></tr>
+        <tr><td>3 488</td><td>formes distinctes, les deux placements réunis (6 976 grilles)</td><td><code>audit297.py</code></td></tr>
+        <tr><td>3 200</td><td>Les 3 200 formes 12 × 12 à trois couleurs dont les quatre axes de miroir passent par le centre des cases</td><td><code>couverture_quatre_axes.py</code></td></tr>
+        <tr><td>288</td><td>La famille des 288 pavages 12 × 12 à trois couleurs qui ont quatre axes de miroir, un seul motif, 48 / 48 / 48 cases par couleur, lisibles par la lecture binaire du corpus : 32 formes du corpus et 256 nouvelles</td><td><code>couverture_quatre_axes.py</code></td></tr>
+        <tr><td>K = 32</td><td>spectres : coque K = 32 de la teinte fixe du corpus (poids 0,5) — affirmé, sans ligne imprimée ici</td><td>affirmé : <a href="https://zenodo.org/doi/10.5281/zenodo.24631961">archive Zenodo v2.16</a></td></tr>
+        <tr><td>K = 128</td><td>spectres : coque K = 128 de la teinte fixe du corpus (poids 0,5) — affirmé, sans ligne imprimée ici</td><td>affirmé : <a href="https://zenodo.org/doi/10.5281/zenodo.24631961">archive Zenodo v2.16</a></td></tr>
+        <tr><td>96 / 285 / 3 200</td><td>spectres de contraste distincts : 96 pour le corpus de 512 grilles, 285 pour les 288 formes, 3 200 pour les 3 200 formes ; teintes fixes distinctes : 1, 5 et 15</td><td><code>spectres_de_son_unified.py</code></td></tr>
       </tbody>
     </table>
     <p class="duree">ตารางเดียวกันในรูปแบบที่เครื่องอ่านได้ พร้อมบรรทัดที่พิมพ์ออกมาและสถานะของผลลัพธ์แต่ละรายการ — ตรวจสอบกับบันทึกที่ฝากไว้บน Zenodo กับบันทึกที่เก็บไว้ในคลังโค้ด โดย CI หรือเพียงแต่ระบุไว้: <a href="https://anibal-amiot.com/data/resultats-etablis.json">data/resultats-etablis.json</a>.</p>
 
     <p class="faq-block-title" style="max-width:64ch;margin:46px auto 26px;padding-top:34px;border-top:1px solid var(--line);">สิ่งที่แต่ละสคริปต์พิมพ์ออกมา</p>
+
+    <section class="profile-section">
+      <h2>Les grilles unifiées 12 × 12 (code geo-pad v1.0.5)</h2>
+      <p class="profile-text">Le script audit297.py du paquet geo-pad (Zenodo 10.5281/zenodo.24708069, version 1.0.5) recompte les grilles parfaites sur 15 cubes et sur 5 cubes, leurs supports, leurs lectures distinctes et les formes. Sa sortie est copiée ci-dessous, lignes choisies ; le journal complet est dans le dépôt.</p>
+    </section>
+    <p class="commande">python3 docs/sources/2026-12-01/geo-pad-protocole-v1.0.5/audit297.py</p>
+    <pre class="sortie">11 {'supports': 19, 'admissibles': 2368, 'parfaites': 576} cubes 5 lectures distinctes 516
+0 {'supports': 63, 'admissibles': 23296, 'parfaites': 6400} cubes 15 lectures distinctes 5702
+Grilles et formes distinctes, deux placements reunis 6976 3488</pre>
+    <p class="duree">environ 9 secondes (conteneur de session, Intel Xeon 2,10 GHz) ; journal complet : <a href="https://github.com/anibaledel/livreedhermes/blob/main/docs/journaux/2026-12-01/audit297-geo-pad-v1.0.5.log">docs/journaux/2026-12-01/audit297-geo-pad-v1.0.5.log</a></p>
 
     <section class="profile-section">
       <h2>กางเขนหูหิ้วสองแบบ</h2>

@@ -50,6 +50,7 @@ if (erreurs.length) { for (const e of erreurs) console.error(`ÉCHEC ${e}`); pro
 const imageDe = (u, fichier) => (/^https?:/.test(G.images.base) ? `${G.images.base}${fichier}` : `${prefixeDe(u)}${G.images.base}${fichier}`);
 const imageAbsolue = (fichier) => (/^https?:/.test(G.images.base) ? `${G.images.base}${fichier}` : `${SITE}/${G.images.base}${fichier}`);
 
+const { avecQueue } = require('./queue-alt.js');
 function page(l) {
   const T = G.textes[l], A = G.adresses[l], u = A.page, p = prefixeDe(u), canon = `${SITE}/${u}`, partage = imageAbsolue(G.images.partage);
   const lien = (cle) => `${p}${A[cle]}`;
@@ -81,7 +82,7 @@ function page(l) {
     const alt = sept ? T.afficheSeptAlt : remplir(T.afficheAlt, { nom: a.nom, lecture: tri ? T.lectureTri : T.lectureBi });
     const src = imageDe(u, a.fichier);
     return `<figure class="gm-affiche" id="${a.id}">
-  <a href="${src}" class="gm-agrandir" aria-label="${esc(remplir(T.agrandir, { nom: a.nom }))}"><img src="${src}" width="${G.images.largeur}" height="${G.images.hauteur}" loading="lazy" decoding="async" alt="${esc(alt)}"></a>
+  <a href="${src}" class="gm-agrandir" aria-label="${esc(remplir(T.agrandir, { nom: a.nom }))}"><img src="${src}" width="${G.images.largeur}" height="${G.images.hauteur}" loading="lazy" decoding="async" alt="${esc(avecQueue(alt, l))}"></a>
   <figcaption><b lang="fr">${esc(a.nom)}</b><span>${esc(T.legendes[a.id])}</span>${a.galerie ? `<a href="${lien(a.galerie)}">${esc(T.versGalerie[a.galerie])}</a>` : ''}</figcaption>
 </figure>`;
   }).join('\n');
