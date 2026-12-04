@@ -1,0 +1,634 @@
+<!DOCTYPE html><html lang="fr"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Questions : La croix ansée : réalisation à tout ordre pair et symétrie colorée de parité simple (The Ansate Cross: Even-Order Realisation and Singly Even Colour Symmetry) — Anibal Amiot</title><meta name="description" content="29 questions sur « La croix ansée : réalisation à tout ordre pair et symétrie colorée de parité simple (The Ansate Cross: Even-Order Realisation and Singly Even Colour Symmetry) » (Anibal Edelberto Amiot, ORCID 0009-0002-6414-9448) : définitions, comptes, preuves, limites, avec statut et script.">
+<link rel="canonical" href="https://anibal-amiot.com/travaux/croix-ansee-article-questions.html"><meta name="author" content="Anibal Edelberto Amiot"><link rel="stylesheet" href="/style.css"><link rel="stylesheet" href="/assets/resumes.css">
+<!-- @head-icons:start — engendré depuis includes/, ne pas éditer ici (voir scripts/build-header.js) -->
+<link rel="icon" href="../favicon.ico" sizes="32x32">
+<link rel="icon" type="image/png" href="../assets/favicon-32.png" sizes="32x32">
+<link rel="apple-touch-icon" href="../assets/apple-touch-icon.png">
+<link rel="preload" href="../assets/fonts/barlow-semi-condensed/barlow-semi-condensed-latin-300-normal.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="../assets/fonts/barlow-semi-condensed/barlow-semi-condensed-latin-400-normal.woff2" as="font" type="font/woff2" crossorigin>
+<!-- @head-icons:end -->
+</head>
+<body>
+<div class="wrap">
+<!-- @header:start — engendré depuis includes/, ne pas éditer ici (voir scripts/build-header.js) -->
+<a class="skip-link" href="#contenu" style="position:absolute;left:-9999px;">Aller au contenu</a>
+<header class="site-header">
+  <img src="../assets/title-logo-footer.png" alt="La Livrée d'Hermès" width="264" height="65" style="width:264px;max-width:80%;height:auto;display:block;margin:0 auto 10px;">
+</header>
+<p class="site-libre"><a href="../licences.html">Accès libre et complet — rien n'est vendu sur ce site — licence CC BY-NC 4.0</a></p>
+<!-- @header:end -->
+<!-- @main:start -->
+<main id="contenu">
+<div class="profile-body"><div class="profile-section">
+<h1>Questions sur « La croix ansée : réalisation à tout ordre pair et symétrie colorée de parité simple (The Ansate Cross: Even-Order Realisation and Singly Even Colour Symmetry) »</h1>
+<p><strong>Auteur</strong> : Anibal Edelberto Amiot (<a href="https://orcid.org/0009-0002-6414-9448">ORCID 0009-0002-6414-9448</a>) · <strong>Travail</strong> : <a href="https://anibal-amiot.com/travaux/croix-ansee-article.html">La croix ansée : réalisation à tout ordre pair et symétrie colorée de parité simple (The Ansate Cross: Even-Order Realisation and Singly Even Colour Symmetry)</a> (Publié sur Zenodo, révision 223.1 du 1ᵉʳ décembre 2026 (texte de la révision 223 du 5 novembre 2026), en français et en anglais ; les révisions antérieures restent dans les versions précédentes du dépôt) · <strong>Dépôt Zenodo (DOI)</strong> : <a href="https://doi.org/10.5281/zenodo.24706412">10.5281/zenodo.24706412</a> · 29 questions, une par énoncé. Chaque réponse porte son statut (prouvé dans l'article, reproduit par un script et la date, rappelé d'un autre travail, rapporté, ouvert). Ce qui manque est signalé « à compléter par l'auteur » sur la page du travail.</p>
+<h2>Objet et résultat principal</h2>
+<h3 id="q-001">Que démontre l&#39;article sur la croix ansée ?</h3>
+<p>Quatre lectures numériques d&#39;une grille donnent un cadre commun pour construire des carrés magiques d&#39;ordre pair à partir d&#39;appariements complémentaires prescrits : théorème de réalisation suffisante, puis sélection par compatibilité locale, réflexion de couleur et équilibre géométrique. Aux ordres singulièrement pairs, l&#39;équilibre force n = 6t, t impair. Résumé, §1.</p>
+<p class="rs-statut">Statut : énoncé de l&#39;article (§ cité) · Lexique : <a href="https://anibal-amiot.com/lexique.html#croix-ansee">croix ansée</a> · <a href="https://anibal-amiot.com/travaux/croix-ansee-article-questions.html#q-001">lien vers cette question</a></p>
+<h3 id="q-002">Combien de croix ansées d&#39;ordre six l&#39;article considère-t-il ?</h3>
+<p>Deux : ce sont les deux candidats historiques de « strict I » à l&#39;ordre six (deux cycles orientés d&#39;ordre trois) ; chaque croix compte dix-huit paires complémentaires, six horizontales, six verticales et six antipodales. §1, §4.</p>
+<p class="rs-statut">Statut : énoncé de l&#39;article (§ cité) · Lexique : <a href="https://anibal-amiot.com/lexique.html#croix-ansee">croix ansée</a> · <a href="https://anibal-amiot.com/travaux/croix-ansee-article-questions.html#q-002">lien vers cette question</a></p>
+<h2>Quatre lectures et théorème de réalisation</h2>
+<h3 id="q-003">Quelles sont les quatre lectures numériques d&#39;une grille ?</h3>
+<p>Avec n = 2m et C = n² + 1 : B = nr + c + 1, R = C − B, V = nr + n − c, J = C − V (bleu, rouge, vert ou gris, jaune). Une fois l&#39;étiquette choisie, la valeur d&#39;une case ne dépend d&#39;aucune autre. §2.</p>
+<p class="rs-statut">Statut : énoncé de l&#39;article (§ cité) · <a href="https://anibal-amiot.com/travaux/croix-ansee-article-questions.html#q-003">lien vers cette question</a></p>
+<h3 id="q-004">Qu&#39;énonce le théorème de réalisation commune ?</h3>
+<p>Une figure est réalisée par un carré magique normal dans le modèle à quatre lectures si elle a d sur la diagonale du quotient, un nombre pair de v ou d dans chaque ligne du quotient et un nombre pair de h ou d dans chaque colonne. §2, théorème 1.</p>
+<p class="rs-statut">Statut : énoncé de l&#39;article (§ cité) · <a href="https://anibal-amiot.com/travaux/croix-ansee-article-questions.html#q-004">lien vers cette question</a></p>
+<h3 id="q-005">Le théorème de réalisation est-il aussi nécessaire ?</h3>
+<p>Non : c&#39;est un théorème suffisant. Les permutations données choisissent des états locaux utiles ; aucune nécessité n&#39;est affirmée pour toutes les réalisations sous I⁺. §2.</p>
+<p class="rs-statut">Statut : énoncé de l&#39;article (§ cité) · <a href="https://anibal-amiot.com/travaux/croix-ansee-article-questions.html#q-005">lien vers cette question</a></p>
+<h2>Réflexion de couleur et équilibre</h2>
+<h3 id="q-006">Qu&#39;est-ce que la réflexion de couleur ?</h3>
+<p>L(c, r) = κ(L(r, c)), où κ échange B et R et fixe V et J. Elle échange les types géométriques h et v et conserve d ; c&#39;est un énoncé sur les étiquettes et la géométrie des paires, non l&#39;égalité des valeurs numériques. §3.</p>
+<p class="rs-statut">Statut : énoncé de l&#39;article (§ cité) · <a href="https://anibal-amiot.com/travaux/croix-ansee-article-questions.html#q-006">lien vers cette question</a></p>
+<h3 id="q-007">À quelle condition la lecture est-elle un carré magique normal sous réflexion de couleur ?</h3>
+<p>Pour des mots compatibles, la réflexion de couleur et I⁺ : si et seulement si chaque ligne compte autant d&#39;étiquettes dans {B, V} que dans {R, J}. Les totaux globaux de couleur ne peuvent pas remplacer cette condition de ligne. §3, lemme 2.</p>
+<p class="rs-statut">Statut : énoncé de l&#39;article (§ cité) · <a href="https://anibal-amiot.com/travaux/croix-ansee-article-questions.html#q-007">lien vers cette question</a></p>
+<h3 id="q-008">Quand les trois aires fusionnées sont-elles égales ?</h3>
+<p>Avec d orbites antipodales du quotient : #B = #R = m² − d, #V = #J = m² + d, H = V = m² − d, D = 2d. Les aires de BR, V, J sont égales si et seulement si H = V = D, si et seulement si d = m²/3. §3, théorème 3.</p>
+<p class="rs-corpus">Autres formulations : Quelle condition donne trois aires égales ?</p><p class="rs-statut">Statut : énoncé de l&#39;article (§ cité) · Lexique : <a href="https://anibal-amiot.com/lexique.html#loi-du-tiers">loi du tiers</a> · <a href="https://anibal-amiot.com/travaux/croix-ansee-article-questions.html#q-008">lien vers cette question</a></p>
+<h3 id="q-009">Pourquoi l&#39;ordre singulièrement pair est-il de la forme 6t avec t impair ?</h3>
+<p>À l&#39;ordre singulièrement pair, m est impair et l&#39;équilibre force 3 | m, donc n = 6t avec t impair. C&#39;est une nécessité arithmétique dans la classe définie, non une caractérisation du support géométrique. §3.</p>
+<p class="rs-statut">Statut : énoncé de l&#39;article (§ cité) · <a href="https://anibal-amiot.com/travaux/croix-ansee-article-questions.html#q-009">lien vers cette question</a></p>
+<h2>Strict I et sa limite</h2>
+<h3 id="q-010">Qu&#39;est-ce que « strict I » ?</h3>
+<p>La condition I⁺ augmentée de l&#39;absence de d hors de la diagonale du quotient. Un candidat historique est une figure stricte avec un nombre impair de h dans chaque ligne du quotient et un nombre impair de v dans chaque colonne. §4.</p>
+<p class="rs-statut">Statut : énoncé de l&#39;article (§ cité) · <a href="https://anibal-amiot.com/travaux/croix-ansee-article-questions.html#q-010">lien vers cette question</a></p>
+<h3 id="q-011">Combien de candidats historiques existe-t-il, et lesquels sont réalisables ?</h3>
+<p>Pour m ≥ 3 il y en a 2^(m²−3m+1) ; tous sont réalisables si m est impair, aucun si m est pair. À m = 3, les deux candidats sont les deux cycles orientés d&#39;ordre trois, c&#39;est-à-dire les deux croix initiales. §4, théorème 4.</p>
+<p class="rs-statut">Statut : énoncé de l&#39;article (§ cité) · <a href="https://anibal-amiot.com/travaux/croix-ansee-article-questions.html#q-011">lien vers cette question</a></p>
+<h3 id="q-012">Pourquoi strict I se limite-t-il à l&#39;ordre six sous réflexion de couleur et équilibre ?</h3>
+<p>Sous strict I, d = m ; avec la compatibilité, la réflexion de couleur et l&#39;équilibre du théorème 3, m² = 3m, donc m = 3, soit l&#39;ordre six. Pour croître en gardant cette symétrie et cet équilibre, il faut élargir strict I. §4.</p>
+<p class="rs-statut">Statut : énoncé de l&#39;article (§ cité) · <a href="https://anibal-amiot.com/travaux/croix-ansee-article-questions.html#q-012">lien vers cette question</a></p>
+<h2>Extension périodique et gnomons</h2>
+<h3 id="q-013">Quels ordres singulièrement pairs retiennent des tiers égaux dans les gnomons ?</h3>
+<p>Les ordres 6, 18, 30, 42… (n_q = 12q − 6) ; les gnomons décrivent des aires, non une règle d&#39;insertion qui conserverait les anciens nombres. Pour n_q, l&#39;incrément est 288(q − 1). §5.</p>
+<p class="rs-statut">Statut : énoncé de l&#39;article (§ cité) · <a href="https://anibal-amiot.com/travaux/croix-ansee-article-questions.html#q-013">lien vers cette question</a></p>
+<h3 id="q-014">Quel est le support antipodal périodique ?</h3>
+<p>Pour n = 6t, m = 3t, avec f(r) = min(r mod 6, 5 − (r mod 6)) : d en (r, c) si et seulement si f(r) = f(c). Il occupe trois blocs t × t, avec t entrées par ligne et d = 3t² = m²/3. §5, support I₆.</p>
+<p class="rs-statut">Statut : énoncé de l&#39;article (§ cité) · <a href="https://anibal-amiot.com/travaux/croix-ansee-article-questions.html#q-014">lien vers cette question</a></p>
+<h3 id="q-015">Combien de figures périodiques réalisables existe-t-il à chaque ordre ?</h3>
+<p>Exactement F(t) = 2^(3t²−3t+1) en coordonnées fixes : 2 à l&#39;ordre 6, 2^19 = 524 288 à l&#39;ordre 18, 2^61 à l&#39;ordre 30, 2^127 à l&#39;ordre 42. Toute réalisation de cette classe a H = V = D = 6t², #B = #R = 6t², #V = #J = 12t². §5, théorème 5.</p>
+<p class="rs-corpus">Autres formulations : Combien de figures d&#39;appariement périodiques à l&#39;ordre 18 ?</p><p class="rs-statut">Statut : reproduit par le script nommé, relancé le 4 décembre 2026 depuis le paquet de scripts v1.1 : <a href="https://anibal-amiot.com/code/croix_audit_run_all.html">run_all.py</a> · <a href="https://anibal-amiot.com/travaux/croix-ansee-article-questions.html#q-015">lien vers cette question</a></p>
+<h2>Deux croix, 256 colorations et transports</h2>
+<h3 id="q-016">Combien de colorations compatibles à l&#39;ordre six ?</h3>
+<p>256 : deux figures × deux réflexions diagonales × 64 colorations magiques par figure et réflexion. La reconstruction coïncide cellule par cellule avec les données historiques, et ce sont 256 tableaux numériques distincts. §6.</p>
+<p class="rs-corpus">Autres formulations : Combien de carrés magiques d&#39;ordre 6 colorés issus de la croix ansée ?</p><p class="rs-statut">Statut : reproduit par le script nommé, relancé le 4 décembre 2026 depuis le paquet de scripts v1.1 : <a href="https://anibal-amiot.com/code/croix_verify_v35.html">verify_v35.py</a>, <a href="https://anibal-amiot.com/code/croix_audit_run_all.html">run_all.py</a> · Lexique : <a href="https://anibal-amiot.com/lexique.html#croix-ansee">croix ansée</a> · <a href="https://anibal-amiot.com/travaux/croix-ansee-article-questions.html#q-016">lien vers cette question</a></p>
+<h3 id="q-017">Comment une source d&#39;ordre six est-elle codée ?</h3>
+<p>Par huit bits indépendants : la figure, la diagonale de réflexion, trois étiquettes antipodales et trois choix locaux. C&#39;est un code pour cette famille, non un décompte de tous les carrés magiques d&#39;ordre six. §6.</p>
+<p class="rs-statut">Statut : énoncé de l&#39;article (§ cité) · <a href="https://anibal-amiot.com/travaux/croix-ansee-article-questions.html#q-017">lien vers cette question</a></p>
+<h3 id="q-018">Combien de classes de miroir les 256 colorations forment-elles ?</h3>
+<p>64 classes de miroir, ou 32 après identification de la complémentation, seize par croix : l&#39;action du groupe d&#39;ordre huit est libre. §6.</p>
+<p class="rs-statut">Statut : reproduit par le script nommé, relancé le 4 décembre 2026 depuis le paquet de scripts v1.1 : <a href="https://anibal-amiot.com/code/croix_audit_run_all.html">run_all.py</a> · <a href="https://anibal-amiot.com/travaux/croix-ansee-article-questions.html#q-018">lien vers cette question</a></p>
+<h3 id="q-019">Qu&#39;est-ce que le transport canonique ?</h3>
+<p>Pour 0 ≤ r &lt; 6t, g_t(r) = f(r) si r &lt; 3t et 5 − f(r) sinon, et T_t(S)(r, c) = S(g_t(r), g_t(c)) : 256 sources magiques normales distinctes à l&#39;ordre 6t, même réflexion de couleur et même équilibre, classes de miroir et de complémentation conservées. §6, proposition 6.</p>
+<p class="rs-statut">Statut : reproduit par le script nommé, relancé le 4 décembre 2026 depuis le paquet de scripts v1.1 : <a href="https://anibal-amiot.com/code/croix_audit_run_all.html">run_all.py</a> · <a href="https://anibal-amiot.com/travaux/croix-ansee-article-questions.html#q-019">lien vers cette question</a></p>
+<h3 id="q-020">256 est-il la taille des fibres complètes ?</h3>
+<p>Non : 256 est constant dans la famille canonique, ce n&#39;est pas la taille des fibres complètes. Une autre famille à miroirs synchronisés compte 2^(q²+7) colorations quand t = 2q − 1, soit 2 048 à dix-huit. §6.</p>
+<p class="rs-statut">Statut : reproduit par le script nommé, relancé le 4 décembre 2026 depuis le paquet de scripts v1.1 : <a href="https://anibal-amiot.com/code/croix_audit_run_all.html">run_all.py</a> · <a href="https://anibal-amiot.com/travaux/croix-ansee-article-questions.html#q-020">lien vers cette question</a></p>
+<h2>Recouvrement monochrome et fibres</h2>
+<h3 id="q-021">Combien de sources ont un recouvrement antipodal monochrome ?</h3>
+<p>64 des 256 : deux teintes de recouvrement, deux figures, deux diagonales de réflexion et 2³ choix locaux. Elles forment seize classes de miroir, ou huit après identification de la complémentation. §6.</p>
+<p class="rs-statut">Statut : reproduit par le script nommé, relancé le 4 décembre 2026 depuis le paquet de scripts v1.1 : <a href="https://anibal-amiot.com/code/croix_audit_run_all.html">run_all.py</a>, <a href="https://anibal-amiot.com/code/croix_verify_v35.html">verify_v35.py</a> · <a href="https://anibal-amiot.com/travaux/croix-ansee-article-questions.html#q-021">lien vers cette question</a></p>
+<h3 id="q-022">À quelle condition une figure admet-elle un recouvrement monochrome ?</h3>
+<p>Une figure admissible du théorème 5 admet une coloration compatible magique dont tout le support antipodal est monochrome si et seulement si elle est régulière par lignes (t orbites de chaque type par ligne du quotient) ; avec J fixé il y a alors 2^(3t²) colorations. §7, théorème 7.</p>
+<p class="rs-statut">Statut : énoncé de l&#39;article (§ cité) · <a href="https://anibal-amiot.com/travaux/croix-ansee-article-questions.html#q-022">lien vers cette question</a></p>
+<h3 id="q-023">Combien de figures régulières par lignes à l&#39;ordre dix-huit ?</h3>
+<p>17 984 parmi les 524 288 figures admissibles ; exactement deux figures admissibles sont constantes sur les blocs hors support et prolongent les deux croix initiales. §7.</p>
+<p class="rs-statut">Statut : reproduit par le script nommé, relancé le 4 décembre 2026 depuis le paquet de scripts v1.1 : <a href="https://anibal-amiot.com/code/croix_audit_run_all.html">run_all.py</a> · <a href="https://anibal-amiot.com/travaux/croix-ansee-article-questions.html#q-023">lien vers cette question</a></p>
+<h3 id="q-024">Quelle est la taille d&#39;une fibre complète à l&#39;ordre dix-huit ?</h3>
+<p>Pour une figure régulière par lignes, 2^27 · 992³ par réflexion ; les 256 transports canoniques et les 2 048 colorations à miroirs sont des sous-familles de ces fibres bien plus grandes. §7, supplément S4.</p>
+<p class="rs-statut">Statut : énoncé de l&#39;article (§ cité) · <a href="https://anibal-amiot.com/travaux/croix-ansee-article-questions.html#q-024">lien vers cette question</a></p>
+<h2>Portée, vérification, usage</h2>
+<h3 id="q-025">Comment les preuves sont-elles accompagnées de vérifications finies ?</h3>
+<p>Une reconstruction indépendante retrouve exactement les 256 sources historiques et leurs quotients ; à dix-huit, un témoin numérique par figure (524 288) vérifie valeurs, lignes, colonnes, diagonales, réflexion de couleur, comptes et appariements. C&#39;est exhaustif en figures à cet ordre, non en colorations. §8.</p>
+<p class="rs-statut">Statut : reproduit par le script nommé, relancé le 4 décembre 2026 depuis le paquet de scripts v1.1 : <a href="https://anibal-amiot.com/code/croix_audit_run_all.html">run_all.py</a> · <a href="https://anibal-amiot.com/travaux/croix-ansee-article-questions.html#q-025">lien vers cette question</a></p>
+<h3 id="q-026">La classe stricte est-elle spatialement auto-complémentaire ?</h3>
+<p>Non (supplément S1) ; cela la distingue de telles familles sans exclure tout carré produit par une construction plus large. §8.</p>
+<p class="rs-statut">Statut : énoncé de l&#39;article (§ cité) · <a href="https://anibal-amiot.com/travaux/croix-ansee-article-questions.html#q-026">lien vers cette question</a></p>
+<h3 id="q-027">L&#39;article revendique-t-il une priorité ?</h3>
+<p>Non : aucune priorité n&#39;est revendiquée pour chaque exemple individuel ; les paires complémentaires sont classiques, la classification porte sur des appariements prescrits et des ensembles de valeurs locales fixés dans le modèle à quatre lectures, en coordonnées fixes, non sur tous les carrés magiques. §1, §8.</p>
+<p class="rs-statut">Statut : énoncé de l&#39;article (§ cité) · <a href="https://anibal-amiot.com/travaux/croix-ansee-article-questions.html#q-027">lien vers cette question</a></p>
+<h3 id="q-028">Peut-on construire une croix ansée magique à tout ordre singulièrement pair ?</h3>
+<p>Le programme construction.py du dépôt de scripts 24706382 en construit une aux ordres 6, 10, 14, 18, 22, 26 et 30, sans solveur ni système sur GF(2) : carré bijectif, lignes, colonnes et diagonales magiques, figure conforme, et son complément. Relancé le 4 déc. 2026 ; cela ne démontre rien au-delà de ces sept ordres. Dépôt 24706381.</p>
+<p class="rs-statut">Statut : reproduit par le script nommé, relancé le 4 décembre 2026 depuis le paquet de scripts v1.1 : <a href="https://anibal-amiot.com/code/croix_construction.html">construction.py</a> · <a href="https://anibal-amiot.com/travaux/croix-ansee-article-questions.html#q-028">lien vers cette question</a></p>
+<h3 id="q-029">Que donne le comptage des fibres à l&#39;ordre dix ?</h3>
+<p>2 048 figures = 2^(m²−3m+1) avec m = 5 ; trois tailles de fibres dont le total recolle exactement (583 454 127 292 416) ; la projection n&#39;est pas uniforme, et les tailles sont entre elles comme 81 : 90 : 100. Programme fibres.py, relancé le 4 déc. 2026.</p>
+<p class="rs-statut">Statut : reproduit par le script nommé, relancé le 4 décembre 2026 depuis le paquet de scripts v1.1 : <a href="https://anibal-amiot.com/code/croix_fibres.html">fibres.py</a> · <a href="https://anibal-amiot.com/travaux/croix-ansee-article-questions.html#q-029">lien vers cette question</a></p>
+<hr>
+<div lang="en">
+<h2>English</h2>
+<p>29 questions, one per statement; each answer carries its status. Author: Anibal Edelberto Amiot (<a href="https://orcid.org/0009-0002-6414-9448">ORCID 0009-0002-6414-9448</a>). Work: <a href="https://anibal-amiot.com/travaux/croix-ansee-article.html">The Ansate Cross: Even-Order Realisation and Singly Even Colour Symmetry</a>.</p>
+<h2>Object and main result</h2>
+<h3 id="en-q-001">What does the article on the ansate cross prove?</h3>
+<p>Four numerical readings of a grid give a common framework for constructing even-order magic squares from prescribed complementary pairings: a sufficient realisation theorem, then the selection imposed by local compatibility, colour reflection and geometric balance. At singly even orders the balance forces n = 6t with t odd. Abstract, §1.</p>
+<p class="rs-statut">Status : statement of the article (section cited) · Lexicon : <a href="https://anibal-amiot.com/lexique.html#croix-ansee">croix ansée</a> · <a href="https://anibal-amiot.com/travaux/croix-ansee-article-questions.html#en-q-001">link to this question</a></p>
+<h3 id="en-q-002">How many order-six ansate crosses does the article consider?</h3>
+<p>Two: they are the two historical candidates of &#39;strict I&#39; at order six (two directed three-cycles); each cross has eighteen complementary pairs, six horizontal, six vertical and six antipodal. §1, §4.</p>
+<p class="rs-statut">Status : statement of the article (section cited) · Lexicon : <a href="https://anibal-amiot.com/lexique.html#croix-ansee">croix ansée</a> · <a href="https://anibal-amiot.com/travaux/croix-ansee-article-questions.html#en-q-002">link to this question</a></p>
+<h2>Four readings and realisation theorem</h2>
+<h3 id="en-q-003">What are the four numerical readings of a grid?</h3>
+<p>With n = 2m and C = n² + 1: B = nr + c + 1, R = C − B, V = nr + n − c, J = C − V (blue, red, green or grey, yellow). Once the label is chosen, a cell&#39;s value depends on no other cell. §2.</p>
+<p class="rs-statut">Status : statement of the article (section cited) · <a href="https://anibal-amiot.com/travaux/croix-ansee-article-questions.html#en-q-003">link to this question</a></p>
+<h3 id="en-q-004">What does the common realisation theorem state?</h3>
+<p>A figure is realised by a normal magic square in the four-reading model if it has d on the quotient diagonal, an even number of v or d in each quotient row and an even number of h or d in each quotient column. §2, Theorem 1.</p>
+<p class="rs-statut">Status : statement of the article (section cited) · <a href="https://anibal-amiot.com/travaux/croix-ansee-article-questions.html#en-q-004">link to this question</a></p>
+<h3 id="en-q-005">Is the realisation theorem also necessary?</h3>
+<p>No: it is a sufficient theorem. The permutations given select useful local states; no necessity is claimed for all realisations under I⁺. §2.</p>
+<p class="rs-statut">Status : statement of the article (section cited) · <a href="https://anibal-amiot.com/travaux/croix-ansee-article-questions.html#en-q-005">link to this question</a></p>
+<h2>Colour reflection and balance</h2>
+<h3 id="en-q-006">What is the colour reflection?</h3>
+<p>L(c, r) = κ(L(r, c)), where κ exchanges B and R and fixes V and J. It exchanges the geometric types h and v and preserves d; it is a statement about labels and pairing geometry, not equality of numerical entries. §3.</p>
+<p class="rs-statut">Status : statement of the article (section cited) · <a href="https://anibal-amiot.com/travaux/croix-ansee-article-questions.html#en-q-006">link to this question</a></p>
+<h3 id="en-q-007">When is the reading a normal magic square under colour reflection?</h3>
+<p>For compatible words, colour reflection and I⁺: if and only if each row has as many labels in {B, V} as in {R, J}. Global colour totals cannot replace this row condition. §3, Lemma 2.</p>
+<p class="rs-statut">Status : statement of the article (section cited) · <a href="https://anibal-amiot.com/travaux/croix-ansee-article-questions.html#en-q-007">link to this question</a></p>
+<h3 id="en-q-008">When are the three merged areas equal?</h3>
+<p>With d antipodal quotient orbits: #B = #R = m² − d, #V = #J = m² + d, H = V = m² − d, D = 2d. The areas of BR, V, J are equal if and only if H = V = D, if and only if d = m²/3. §3, Theorem 3.</p>
+<p class="rs-statut">Status : statement of the article (section cited) · Lexicon : <a href="https://anibal-amiot.com/lexique.html#loi-du-tiers">loi du tiers</a> · <a href="https://anibal-amiot.com/travaux/croix-ansee-article-questions.html#en-q-008">link to this question</a></p>
+<h3 id="en-q-009">Why is a singly even order of the form 6t with t odd?</h3>
+<p>At singly even order m is odd and the balance forces 3 | m, hence n = 6t with t odd. This is an arithmetic necessity within the defined class, not a characterisation of the geometric support. §3.</p>
+<p class="rs-statut">Status : statement of the article (section cited) · <a href="https://anibal-amiot.com/travaux/croix-ansee-article-questions.html#en-q-009">link to this question</a></p>
+<h2>Strict I and its limit</h2>
+<h3 id="en-q-010">What is &#39;strict I&#39;?</h3>
+<p>Condition I⁺ plus the absence of d off the quotient diagonal. A historical candidate is a strict figure with an odd number of h in every quotient row and an odd number of v in every quotient column. §4.</p>
+<p class="rs-statut">Status : statement of the article (section cited) · <a href="https://anibal-amiot.com/travaux/croix-ansee-article-questions.html#en-q-010">link to this question</a></p>
+<h3 id="en-q-011">How many historical candidates are there, and which are realisable?</h3>
+<p>For m ≥ 3 there are 2^(m²−3m+1); all are realisable when m is odd, none when m is even. At m = 3 the two candidates are the two directed three-cycles, i.e. the two initial crosses. §4, Theorem 4.</p>
+<p class="rs-statut">Status : statement of the article (section cited) · <a href="https://anibal-amiot.com/travaux/croix-ansee-article-questions.html#en-q-011">link to this question</a></p>
+<h3 id="en-q-012">Why is strict I limited to order six under colour reflection and balance?</h3>
+<p>Under strict I, d = m; with compatibility, colour reflection and the balance of Theorem 3, m² = 3m, hence m = 3, i.e. order six. To grow while keeping this symmetry and balance, strict I must be enlarged. §4.</p>
+<p class="rs-statut">Status : statement of the article (section cited) · <a href="https://anibal-amiot.com/travaux/croix-ansee-article-questions.html#en-q-012">link to this question</a></p>
+<h2>Periodic extension and gnomons</h2>
+<h3 id="en-q-013">Which singly even orders keep equal thirds in the gnomons?</h3>
+<p>Orders 6, 18, 30, 42… (n_q = 12q − 6); the gnomons describe areas, not an insertion rule that would keep the old numbers. For n_q the increment is 288(q − 1). §5.</p>
+<p class="rs-statut">Status : statement of the article (section cited) · <a href="https://anibal-amiot.com/travaux/croix-ansee-article-questions.html#en-q-013">link to this question</a></p>
+<h3 id="en-q-014">What is the periodic antipodal support?</h3>
+<p>For n = 6t, m = 3t, with f(r) = min(r mod 6, 5 − (r mod 6)): d at (r, c) if and only if f(r) = f(c). It occupies three t × t blocks, with t entries per row and d = 3t² = m²/3. §5, support I₆.</p>
+<p class="rs-statut">Status : statement of the article (section cited) · <a href="https://anibal-amiot.com/travaux/croix-ansee-article-questions.html#en-q-014">link to this question</a></p>
+<h3 id="en-q-015">How many realisable periodic figures are there at each order?</h3>
+<p>Exactly F(t) = 2^(3t²−3t+1) in fixed coordinates: 2 at order 6, 2^19 = 524,288 at order 18, 2^61 at order 30, 2^127 at order 42. Every realisation in this class has H = V = D = 6t², #B = #R = 6t², #V = #J = 12t². §5, Theorem 5.</p>
+<p class="rs-statut">Status : reproduced by the named script, rerun on 4 December 2026 from script package v1.1 : <a href="https://anibal-amiot.com/code/croix_audit_run_all.html">run_all.py</a> · <a href="https://anibal-amiot.com/travaux/croix-ansee-article-questions.html#en-q-015">link to this question</a></p>
+<h2>Two crosses, 256 colourings and transports</h2>
+<h3 id="en-q-016">How many compatible colourings are there at order six?</h3>
+<p>256: two figures × two diagonal reflections × 64 magic colourings per figure and reflection. The reconstruction agrees cell by cell with the historical data, and they are 256 distinct numerical arrays. §6.</p>
+<p class="rs-statut">Status : reproduced by the named script, rerun on 4 December 2026 from script package v1.1 : <a href="https://anibal-amiot.com/code/croix_verify_v35.html">verify_v35.py</a>, <a href="https://anibal-amiot.com/code/croix_audit_run_all.html">run_all.py</a> · Lexicon : <a href="https://anibal-amiot.com/lexique.html#croix-ansee">croix ansée</a> · <a href="https://anibal-amiot.com/travaux/croix-ansee-article-questions.html#en-q-016">link to this question</a></p>
+<h3 id="en-q-017">How is an order-six source coded?</h3>
+<p>By eight independent bits: the figure, the reflection diagonal, three antipodal labels and three local choices. It is a code for this family, not a count of all order-six magic squares. §6.</p>
+<p class="rs-statut">Status : statement of the article (section cited) · <a href="https://anibal-amiot.com/travaux/croix-ansee-article-questions.html#en-q-017">link to this question</a></p>
+<h3 id="en-q-018">How many mirror classes do the 256 colourings form?</h3>
+<p>64 mirror classes, or 32 after also identifying complementation, sixteen per cross: the action of the order-eight group is free. §6.</p>
+<p class="rs-statut">Status : reproduced by the named script, rerun on 4 December 2026 from script package v1.1 : <a href="https://anibal-amiot.com/code/croix_audit_run_all.html">run_all.py</a> · <a href="https://anibal-amiot.com/travaux/croix-ansee-article-questions.html#en-q-018">link to this question</a></p>
+<h3 id="en-q-019">What is the canonical transport?</h3>
+<p>For 0 ≤ r &lt; 6t, g_t(r) = f(r) if r &lt; 3t and 5 − f(r) otherwise, and T_t(S)(r, c) = S(g_t(r), g_t(c)): 256 distinct normal magic sources at order 6t, same colour reflection and balance, mirror and complementation classes preserved. §6, Proposition 6.</p>
+<p class="rs-statut">Status : reproduced by the named script, rerun on 4 December 2026 from script package v1.1 : <a href="https://anibal-amiot.com/code/croix_audit_run_all.html">run_all.py</a> · <a href="https://anibal-amiot.com/travaux/croix-ansee-article-questions.html#en-q-019">link to this question</a></p>
+<h3 id="en-q-020">Is 256 the size of the complete fibres?</h3>
+<p>No: 256 is constant in the canonical family, not the size of the complete fibres. A different synchronised-mirror family has 2^(q²+7) colourings when t = 2q − 1, i.e. 2,048 at eighteen. §6.</p>
+<p class="rs-statut">Status : reproduced by the named script, rerun on 4 December 2026 from script package v1.1 : <a href="https://anibal-amiot.com/code/croix_audit_run_all.html">run_all.py</a> · <a href="https://anibal-amiot.com/travaux/croix-ansee-article-questions.html#en-q-020">link to this question</a></p>
+<h2>Monochrome covering and fibres</h2>
+<h3 id="en-q-021">How many sources have a monochrome antipodal covering?</h3>
+<p>64 of the 256: two covering tints, two figures, two reflection diagonals and 2³ local choices. They form sixteen mirror classes, or eight after identifying complementation. §6.</p>
+<p class="rs-statut">Status : reproduced by the named script, rerun on 4 December 2026 from script package v1.1 : <a href="https://anibal-amiot.com/code/croix_audit_run_all.html">run_all.py</a>, <a href="https://anibal-amiot.com/code/croix_verify_v35.html">verify_v35.py</a> · <a href="https://anibal-amiot.com/travaux/croix-ansee-article-questions.html#en-q-021">link to this question</a></p>
+<h3 id="en-q-022">When does a figure admit a monochrome covering?</h3>
+<p>An admissible figure of Theorem 5 has a compatible magic colouring with its whole antipodal support monochrome if and only if it is row-regular (t orbits of each type in each quotient row); with J fixed there are then 2^(3t²) colourings. §7, Theorem 7.</p>
+<p class="rs-statut">Status : statement of the article (section cited) · <a href="https://anibal-amiot.com/travaux/croix-ansee-article-questions.html#en-q-022">link to this question</a></p>
+<h3 id="en-q-023">How many row-regular figures are there at order eighteen?</h3>
+<p>17,984 among the 524,288 admissible figures; exactly two admissible figures are constant on the off-support blocks and extend the two initial crosses. §7.</p>
+<p class="rs-statut">Status : reproduced by the named script, rerun on 4 December 2026 from script package v1.1 : <a href="https://anibal-amiot.com/code/croix_audit_run_all.html">run_all.py</a> · <a href="https://anibal-amiot.com/travaux/croix-ansee-article-questions.html#en-q-023">link to this question</a></p>
+<h3 id="en-q-024">What is the size of a complete fibre at order eighteen?</h3>
+<p>For a row-regular figure, 2^27 · 992³ per reflection; the 256 canonical transports and the 2,048 mirror colourings are subfamilies of these much larger fibres. §7, Supplement S4.</p>
+<p class="rs-statut">Status : statement of the article (section cited) · <a href="https://anibal-amiot.com/travaux/croix-ansee-article-questions.html#en-q-024">link to this question</a></p>
+<h2>Scope, verification, use</h2>
+<h3 id="en-q-025">How are the proofs accompanied by finite checks?</h3>
+<p>An independent reconstruction recovers exactly the 256 historical sources and their quotients; at eighteen, one numerical witness per figure (524,288) checks values, rows, columns, diagonals, colour reflection, counts and pairings. It is exhaustive in figures at that order, not in colourings. §8.</p>
+<p class="rs-statut">Status : reproduced by the named script, rerun on 4 December 2026 from script package v1.1 : <a href="https://anibal-amiot.com/code/croix_audit_run_all.html">run_all.py</a> · <a href="https://anibal-amiot.com/travaux/croix-ansee-article-questions.html#en-q-025">link to this question</a></p>
+<h3 id="en-q-026">Is the strict class spatially self-complementary?</h3>
+<p>No (Supplement S1); this distinguishes it from such families without excluding every square produced by a broader construction. §8.</p>
+<p class="rs-statut">Status : statement of the article (section cited) · <a href="https://anibal-amiot.com/travaux/croix-ansee-article-questions.html#en-q-026">link to this question</a></p>
+<h3 id="en-q-027">Does the article claim priority?</h3>
+<p>No: no priority is claimed for every individual example; complementary pairs are classical, the classification concerns prescribed pairings and fixed local value sets in the four-reading model, in fixed coordinates, not all magic squares. §1, §8.</p>
+<p class="rs-statut">Status : statement of the article (section cited) · <a href="https://anibal-amiot.com/travaux/croix-ansee-article-questions.html#en-q-027">link to this question</a></p>
+<h3 id="en-q-028">Can a magic ansate cross be built at every singly even order?</h3>
+<p>The program construction.py of script deposit 24706382 builds one at orders 6, 10, 14, 18, 22, 26 and 30, with no solver and no GF(2) system: bijective square, magic rows, columns and diagonals, conforming figure, and its complement. Rerun on 4 Dec 2026; this proves nothing beyond these seven orders. Deposit 24706381.</p>
+<p class="rs-statut">Status : reproduced by the named script, rerun on 4 December 2026 from script package v1.1 : <a href="https://anibal-amiot.com/code/croix_construction.html">construction.py</a> · <a href="https://anibal-amiot.com/travaux/croix-ansee-article-questions.html#en-q-028">link to this question</a></p>
+<h3 id="en-q-029">What does the fibre count at order ten give?</h3>
+<p>2,048 figures = 2^(m²−3m+1) with m = 5; three fibre sizes whose total sews exactly (583,454,127,292,416); the projection is not uniform, and the sizes are in the ratio 81 : 90 : 100. Program fibres.py, rerun on 4 Dec 2026.</p>
+<p class="rs-statut">Status : reproduced by the named script, rerun on 4 December 2026 from script package v1.1 : <a href="https://anibal-amiot.com/code/croix_fibres.html">fibres.py</a> · <a href="https://anibal-amiot.com/travaux/croix-ansee-article-questions.html#en-q-029">link to this question</a></p>
+</div>
+<p><a href="https://anibal-amiot.com/travaux/croix-ansee-article.html">Page du travail</a> · <a href="https://anibal-amiot.com/travaux/questions.html">Toutes les questions</a> · <a href="https://anibal-amiot.com/travaux/mots-cles.html">Mots-clés</a> · <a href="https://anibal-amiot.com/travaux/">Travaux</a></p>
+</div></div>
+</main>
+<!-- @main:end -->
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  "@id": "https://anibal-amiot.com/travaux/croix-ansee-article-questions.html",
+  "url": "https://anibal-amiot.com/travaux/croix-ansee-article-questions.html",
+  "name": "Questions sur La croix ansée : réalisation à tout ordre pair et symétrie colorée de parité simple (The Ansate Cross: Even-Order Realisation and Singly Even Colour Symmetry)",
+  "inLanguage": [
+    "fr",
+    "en"
+  ],
+  "author": {
+    "@type": "Person",
+    "name": "Anibal Edelberto Amiot",
+    "identifier": "https://orcid.org/0009-0002-6414-9448",
+    "url": "https://orcid.org/0009-0002-6414-9448",
+    "sameAs": [
+      "https://orcid.org/0009-0002-6414-9448",
+      "https://anibal-amiot.com/a-propos.html#anibal-amiot"
+    ]
+  },
+  "about": "https://anibal-amiot.com/travaux/croix-ansee-article.html",
+  "identifier": "https://doi.org/10.5281/zenodo.24706412",
+  "license": "https://creativecommons.org/licenses/by/4.0/",
+  "isAccessibleForFree": true,
+  "mainEntity": [
+    {
+      "@type": "Question",
+      "name": "Que démontre l'article sur la croix ansée ?",
+      "answerCount": 1,
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Quatre lectures numériques d'une grille donnent un cadre commun pour construire des carrés magiques d'ordre pair à partir d'appariements complémentaires prescrits : théorème de réalisation suffisante, puis sélection par compatibilité locale, réflexion de couleur et équilibre géométrique. Aux ordres singulièrement pairs, l'équilibre force n = 6t, t impair. Résumé, §1."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Combien de croix ansées d'ordre six l'article considère-t-il ?",
+      "answerCount": 1,
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Deux : ce sont les deux candidats historiques de « strict I » à l'ordre six (deux cycles orientés d'ordre trois) ; chaque croix compte dix-huit paires complémentaires, six horizontales, six verticales et six antipodales. §1, §4."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Quelles sont les quatre lectures numériques d'une grille ?",
+      "answerCount": 1,
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Avec n = 2m et C = n² + 1 : B = nr + c + 1, R = C − B, V = nr + n − c, J = C − V (bleu, rouge, vert ou gris, jaune). Une fois l'étiquette choisie, la valeur d'une case ne dépend d'aucune autre. §2."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Qu'énonce le théorème de réalisation commune ?",
+      "answerCount": 1,
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Une figure est réalisée par un carré magique normal dans le modèle à quatre lectures si elle a d sur la diagonale du quotient, un nombre pair de v ou d dans chaque ligne du quotient et un nombre pair de h ou d dans chaque colonne. §2, théorème 1."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Le théorème de réalisation est-il aussi nécessaire ?",
+      "answerCount": 1,
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Non : c'est un théorème suffisant. Les permutations données choisissent des états locaux utiles ; aucune nécessité n'est affirmée pour toutes les réalisations sous I⁺. §2."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Qu'est-ce que la réflexion de couleur ?",
+      "answerCount": 1,
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "L(c, r) = κ(L(r, c)), où κ échange B et R et fixe V et J. Elle échange les types géométriques h et v et conserve d ; c'est un énoncé sur les étiquettes et la géométrie des paires, non l'égalité des valeurs numériques. §3."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "À quelle condition la lecture est-elle un carré magique normal sous réflexion de couleur ?",
+      "answerCount": 1,
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Pour des mots compatibles, la réflexion de couleur et I⁺ : si et seulement si chaque ligne compte autant d'étiquettes dans {B, V} que dans {R, J}. Les totaux globaux de couleur ne peuvent pas remplacer cette condition de ligne. §3, lemme 2."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Quand les trois aires fusionnées sont-elles égales ?",
+      "answerCount": 1,
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Avec d orbites antipodales du quotient : #B = #R = m² − d, #V = #J = m² + d, H = V = m² − d, D = 2d. Les aires de BR, V, J sont égales si et seulement si H = V = D, si et seulement si d = m²/3. §3, théorème 3."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Pourquoi l'ordre singulièrement pair est-il de la forme 6t avec t impair ?",
+      "answerCount": 1,
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "À l'ordre singulièrement pair, m est impair et l'équilibre force 3 | m, donc n = 6t avec t impair. C'est une nécessité arithmétique dans la classe définie, non une caractérisation du support géométrique. §3."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Qu'est-ce que « strict I » ?",
+      "answerCount": 1,
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "La condition I⁺ augmentée de l'absence de d hors de la diagonale du quotient. Un candidat historique est une figure stricte avec un nombre impair de h dans chaque ligne du quotient et un nombre impair de v dans chaque colonne. §4."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Combien de candidats historiques existe-t-il, et lesquels sont réalisables ?",
+      "answerCount": 1,
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Pour m ≥ 3 il y en a 2^(m²−3m+1) ; tous sont réalisables si m est impair, aucun si m est pair. À m = 3, les deux candidats sont les deux cycles orientés d'ordre trois, c'est-à-dire les deux croix initiales. §4, théorème 4."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Pourquoi strict I se limite-t-il à l'ordre six sous réflexion de couleur et équilibre ?",
+      "answerCount": 1,
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Sous strict I, d = m ; avec la compatibilité, la réflexion de couleur et l'équilibre du théorème 3, m² = 3m, donc m = 3, soit l'ordre six. Pour croître en gardant cette symétrie et cet équilibre, il faut élargir strict I. §4."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Quels ordres singulièrement pairs retiennent des tiers égaux dans les gnomons ?",
+      "answerCount": 1,
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Les ordres 6, 18, 30, 42… (n_q = 12q − 6) ; les gnomons décrivent des aires, non une règle d'insertion qui conserverait les anciens nombres. Pour n_q, l'incrément est 288(q − 1). §5."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Quel est le support antipodal périodique ?",
+      "answerCount": 1,
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Pour n = 6t, m = 3t, avec f(r) = min(r mod 6, 5 − (r mod 6)) : d en (r, c) si et seulement si f(r) = f(c). Il occupe trois blocs t × t, avec t entrées par ligne et d = 3t² = m²/3. §5, support I₆."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Combien de figures périodiques réalisables existe-t-il à chaque ordre ?",
+      "answerCount": 1,
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Exactement F(t) = 2^(3t²−3t+1) en coordonnées fixes : 2 à l'ordre 6, 2^19 = 524 288 à l'ordre 18, 2^61 à l'ordre 30, 2^127 à l'ordre 42. Toute réalisation de cette classe a H = V = D = 6t², #B = #R = 6t², #V = #J = 12t². §5, théorème 5."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Combien de colorations compatibles à l'ordre six ?",
+      "answerCount": 1,
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "256 : deux figures × deux réflexions diagonales × 64 colorations magiques par figure et réflexion. La reconstruction coïncide cellule par cellule avec les données historiques, et ce sont 256 tableaux numériques distincts. §6."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Comment une source d'ordre six est-elle codée ?",
+      "answerCount": 1,
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Par huit bits indépendants : la figure, la diagonale de réflexion, trois étiquettes antipodales et trois choix locaux. C'est un code pour cette famille, non un décompte de tous les carrés magiques d'ordre six. §6."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Combien de classes de miroir les 256 colorations forment-elles ?",
+      "answerCount": 1,
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "64 classes de miroir, ou 32 après identification de la complémentation, seize par croix : l'action du groupe d'ordre huit est libre. §6."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Qu'est-ce que le transport canonique ?",
+      "answerCount": 1,
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Pour 0 ≤ r < 6t, g_t(r) = f(r) si r < 3t et 5 − f(r) sinon, et T_t(S)(r, c) = S(g_t(r), g_t(c)) : 256 sources magiques normales distinctes à l'ordre 6t, même réflexion de couleur et même équilibre, classes de miroir et de complémentation conservées. §6, proposition 6."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "256 est-il la taille des fibres complètes ?",
+      "answerCount": 1,
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Non : 256 est constant dans la famille canonique, ce n'est pas la taille des fibres complètes. Une autre famille à miroirs synchronisés compte 2^(q²+7) colorations quand t = 2q − 1, soit 2 048 à dix-huit. §6."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Combien de sources ont un recouvrement antipodal monochrome ?",
+      "answerCount": 1,
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "64 des 256 : deux teintes de recouvrement, deux figures, deux diagonales de réflexion et 2³ choix locaux. Elles forment seize classes de miroir, ou huit après identification de la complémentation. §6."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "À quelle condition une figure admet-elle un recouvrement monochrome ?",
+      "answerCount": 1,
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Une figure admissible du théorème 5 admet une coloration compatible magique dont tout le support antipodal est monochrome si et seulement si elle est régulière par lignes (t orbites de chaque type par ligne du quotient) ; avec J fixé il y a alors 2^(3t²) colorations. §7, théorème 7."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Combien de figures régulières par lignes à l'ordre dix-huit ?",
+      "answerCount": 1,
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "17 984 parmi les 524 288 figures admissibles ; exactement deux figures admissibles sont constantes sur les blocs hors support et prolongent les deux croix initiales. §7."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Quelle est la taille d'une fibre complète à l'ordre dix-huit ?",
+      "answerCount": 1,
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Pour une figure régulière par lignes, 2^27 · 992³ par réflexion ; les 256 transports canoniques et les 2 048 colorations à miroirs sont des sous-familles de ces fibres bien plus grandes. §7, supplément S4."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Comment les preuves sont-elles accompagnées de vérifications finies ?",
+      "answerCount": 1,
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Une reconstruction indépendante retrouve exactement les 256 sources historiques et leurs quotients ; à dix-huit, un témoin numérique par figure (524 288) vérifie valeurs, lignes, colonnes, diagonales, réflexion de couleur, comptes et appariements. C'est exhaustif en figures à cet ordre, non en colorations. §8."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "La classe stricte est-elle spatialement auto-complémentaire ?",
+      "answerCount": 1,
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Non (supplément S1) ; cela la distingue de telles familles sans exclure tout carré produit par une construction plus large. §8."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "L'article revendique-t-il une priorité ?",
+      "answerCount": 1,
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Non : aucune priorité n'est revendiquée pour chaque exemple individuel ; les paires complémentaires sont classiques, la classification porte sur des appariements prescrits et des ensembles de valeurs locales fixés dans le modèle à quatre lectures, en coordonnées fixes, non sur tous les carrés magiques. §1, §8."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Peut-on construire une croix ansée magique à tout ordre singulièrement pair ?",
+      "answerCount": 1,
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Le programme construction.py du dépôt de scripts 24706382 en construit une aux ordres 6, 10, 14, 18, 22, 26 et 30, sans solveur ni système sur GF(2) : carré bijectif, lignes, colonnes et diagonales magiques, figure conforme, et son complément. Relancé le 4 déc. 2026 ; cela ne démontre rien au-delà de ces sept ordres. Dépôt 24706381."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Que donne le comptage des fibres à l'ordre dix ?",
+      "answerCount": 1,
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "2 048 figures = 2^(m²−3m+1) avec m = 5 ; trois tailles de fibres dont le total recolle exactement (583 454 127 292 416) ; la projection n'est pas uniforme, et les tailles sont entre elles comme 81 : 90 : 100. Programme fibres.py, relancé le 4 déc. 2026."
+      }
+    }
+  ]
+}
+</script>
+</div>
+<!-- @navtiles:start — engendré depuis scripts/nav-tiles.js, ne pas éditer ici (voir scripts/build-header.js) -->
+<div class="note">
+    <div class="nav-tiles nav-tiles-accueil nav-fixes">
+      <a class="nav-tile" href="../index.html"><img class="nav-tile-icon" src="../assets/nav-icons/accueil.png" alt="" width="72" height="72" loading="lazy"><span class="nav-tile-body"><span class="nav-tile-label">Accueil</span><span class="nav-tile-excerpt">Le livre, ses planches et l'ensemble des outils.</span></span></a>
+      <a class="nav-tile" href="../articles.html"><img class="nav-tile-icon" src="../assets/nav-icons/articles.png" alt="" width="72" height="72" loading="lazy"><span class="nav-tile-body"><span class="nav-tile-label">Articles</span><span class="nav-tile-excerpt">Réflexions et recherches autour de La Livrée d'Hermès.</span></span></a>
+    </div>
+
+    <div class="footer-caduceus">
+      <picture><source srcset="../assets/logo-caducee-fixe.png" media="(prefers-reduced-motion: reduce)"><img src="../assets/logo-caducee.gif" alt="La Livrée d'Hermès" width="420" height="594" loading="lazy"></picture>
+    </div>
+    <a class="site-nav-btn" href="https://anibal-amiot.com/soutenir.html" style="display:inline-block; margin:14px 0;" title="Soutenez la Livrée d'Hermès à prix libre : tout reste libre sous CC BY-NC 4.0, votre soutien finance la suite du projet.">Devenir Soutien</a>
+
+    <nav class="nav-categories" aria-label="Pages du site">
+      <details class="nav-cat">
+        <summary><span class="nav-cat-titre">Galeries</span><span class="nav-cat-nombre">4</span></summary>
+        <ul>
+          <li><a href="../galerie-animations.html"><span class="nav-cat-label">Galerie d'animations</span><span class="nav-cat-texte">Les animations des collections de fonds, en six groupes : à regarder, à prévisualiser, à télécharger en MP4.</span></a></li>
+          <li><a href="../galerie-bicolore.html"><span class="nav-cat-label">Galerie bicolore</span><span class="nav-cat-texte">142 motifs bicolores engendrés par les axes et fermés sur le cube — maille, pavage, export.</span></a></li>
+          <li><a href="../galerie-patterns-unifies.html"><span class="nav-cat-label">Galerie tricolore</span><span class="nav-cat-texte">Patterns unifiés, engendrés par mélange de teintes — sélectionnez un motif pour voir son pavage.</span></a></li>
+          <li><a href="../fonds-ecran.html"><span class="nav-cat-label">Défilé</span><span class="nav-cat-texte">Le Défilé enchaîne les motifs en plein écran, au rythme du son ou d’un minuteur réglable : choisissez une catégorie, puis lancez.</span></a></li>
+        </ul>
+      </details>
+      <details class="nav-cat">
+        <summary><span class="nav-cat-titre">Animations</span><span class="nav-cat-nombre">3</span></summary>
+        <ul>
+          <li><a href="../galerie-animations.html"><span class="nav-cat-label">Galerie d'animations</span><span class="nav-cat-texte">Les animations des collections de fonds, en six groupes : à regarder, à prévisualiser, à télécharger en MP4.</span></a></li>
+          <li><a href="../fonds-ecran.html"><span class="nav-cat-label">Fond d'écran</span><span class="nav-cat-texte">Fonds d'écran textiles plein écran, réactifs au son ou en mode méditatif à rythme réglable.</span></a></li>
+          <li><a href="../musique-chladni.html"><span class="nav-cat-label">Voir sa musique</span><span class="nav-cat-texte">Choisissez un morceau, un fichier ou le micro : la page cherche le motif de La Livrée d’Hermès dont le spectre ressemble le plus à celui du son.</span></a></li>
+        </ul>
+      </details>
+      <details class="nav-cat">
+        <summary><span class="nav-cat-titre">Tirages</span><span class="nav-cat-nombre">4</span></summary>
+        <ul>
+          <li><a href="../tirage-livree-hermes.html"><span class="nav-cat-label">Tirage du Yi King</span><span class="nav-cat-texte">Tirez un hexagramme au hasard et découvrez son carré, ou parcourez l'échiquier des 64 mutations.</span></a></li>
+          <li><a href="../360-calques.html"><span class="nav-cat-label">360 calques</span><span class="nav-cat-texte">Tirez et téléchargez les calques d'impression, prêts à imprimer.</span></a></li>
+          <li><a href="../telechargements.html"><span class="nav-cat-label">Motifs SVG</span><span class="nav-cat-texte">Téléchargez les calques d'impression en 4 catégories de combinaisons de traits, au format SVG.</span></a></li>
+          <li><a href="../hexagrammes/"><span class="nav-cat-label">Hexagrammes</span><span class="nav-cat-texte">Les 64 hexagrammes du Yi-King : jugement, trigrammes et carré magique pour chacun.</span></a></li>
+        </ul>
+      </details>
+      <details class="nav-cat">
+        <summary><span class="nav-cat-titre">Outils créatifs</span><span class="nav-cat-nombre">8</span></summary>
+        <ul>
+          <li><a href="../creation-motifs-yi-king.html"><span class="nav-cat-label">Créer un motif</span><span class="nav-cat-texte">Composez vos propres motifs textiles à partir des 60 images du Yi King.</span></a></li>
+          <li><a href="../bicolore.html"><span class="nav-cat-label">Motifs bicolores</span><span class="nav-cat-texte">Composez une cellule 12×12, six niveaux, chacun sa famille et sa teinte.</span></a></li>
+          <li><a href="../creation-bicolore-v2.html"><span class="nav-cat-label">Motifs bicolores v2</span><span class="nav-cat-texte">La seconde découpe des diagonales (YA/AY), vocabulaire et statuts du demi-décalage — à côté de l’outil v1.</span></a></li>
+          <li><a href="../encodeur.html"><span class="nav-cat-label">Encodeur</span><span class="nav-cat-texte">Encodage stéganographique géométrique par double référent, croix ansée et Jacquard.</span></a></li>
+          <li><a href="../carter-demo.html"><span class="nav-cat-label">Carter Random</span><span class="nav-cat-texte">Démo interactive : la grille et les référents dérivés de la clé.</span></a></li>
+          <li><a href="../unified-patterns.html"><span class="nav-cat-label">Magic quadricolore</span><span class="nav-cat-texte">Les 64 motifs des hexagrammes, personnalisables et téléchargeables en haute résolution.</span></a></li>
+          <li><a href="../chladni.html"><span class="nav-cat-label">Cymatique</span><span class="nav-cat-texte">Le pavage dont la fréquence spatiale se rapproche le plus du son que vous émettez.</span></a></li>
+          <li><a href="../outils.html"><span class="nav-cat-label">Outils</span><span class="nav-cat-texte">Tous les outils interactifs du site, réunis en un seul endroit.</span></a></li>
+        </ul>
+      </details>
+      <details class="nav-cat" open>
+        <summary><span class="nav-cat-titre">À propos du projet</span><span class="nav-cat-nombre">8</span></summary>
+        <ul>
+          <li><a href="../la-livree-d-hermes.html"><span class="nav-cat-label">Le traité</span><span class="nav-cat-texte">Le traité et ses éditions traduites, les hexagrammes et le lexique.</span></a></li>
+          <li><a href="../a-propos.html"><span class="nav-cat-label">À propos</span><span class="nav-cat-texte">L'auteur et son livre, au croisement de la philosophie, des mathématiques et des sciences appliquées.</span></a></li>
+          <li><a href="../lexique.html"><span class="nav-cat-label">Lexique</span><span class="nav-cat-texte">Dix notions clés pour comprendre La Livrée d'Hermès.</span></a></li>
+          <li><a href="../profil.html"><span class="nav-cat-label">Profil documentaire</span><span class="nav-cat-texte">Brevets et 63 dessins et modèles déposés à l'INPI, couvrant les carrés d'ordre 12.</span></a></li>
+          <li><a href="../contact.html"><span class="nav-cat-label">Contact</span><span class="nav-cat-texte">Contactez l'auteur pour un projet ou une commande de motifs et tirages textiles.</span></a></li>
+          <li><a href="../soutenir.html"><span class="nav-cat-label">Soutenir</span><span class="nav-cat-texte">Soutenir La Livrée d'Hermès à prix libre : le site et son contenu restent gratuits.</span></a></li>
+          <li><a href="../chiffres-et-sources.html"><span class="nav-cat-label">Chiffres et sources</span><span class="nav-cat-texte">Chaque chiffre du site, le script qui le reproduit et la ligne qu'il imprime.</span></a></li>
+          <li><a href="../travaux.html"><span class="nav-cat-label">Travaux</span><span class="nav-cat-texte">Les dépôts, le code et les articles soumis, chacun horodaté et ouvert.</span></a></li>
+        </ul>
+      </details>
+    </nav>
+
+    <div class="center-logo-slot center-logo-slot-bottom">
+      <picture><source srcset="../assets/logo-static-fixe.png" media="(prefers-reduced-motion: reduce)"><img src="../assets/logo-static.gif" alt="La Livrée d'Hermès" width="176" height="176" loading="lazy"></picture>
+    </div>
+
+    <div class="credit-line">
+      <span>© <span id="credit-year">2026</span> Anibal Edelberto Amiot — CC BY-NC 4.0</span>
+      <span class="credit-sep">·</span>
+      <span>Créé en collaboration avec Claude</span>
+    </div>
+
+    <div class="footer-title-logo">
+      <img src="../assets/title-logo-footer.png" alt="La Livrée d'Hermès" width="264" height="65" loading="lazy">
+    </div>
+  </div>
+<!-- @navtiles:end -->
+<!-- @footer:start — engendré depuis includes/, ne pas éditer ici (voir scripts/build-header.js) -->
+<footer class="site-footer">
+  <nav class="site-footer-nav" aria-label="Pied de page">
+    <a href="../">Accueil</a>
+    <a href="../la-livree-d-hermes.html">Le traité</a>
+    <a href="../hexagrammes/">Hexagrammes</a>
+    <a href="../fr/motifs/">Motifs</a>
+    <a href="../lexique.html">Lexique</a>
+    <a href="../articles.html">Articles</a>
+    <a href="../outils.html">Outils</a>
+    <a href="../a-propos.html">À propos</a>
+    <a href="../profil.html">Profil documentaire</a>
+    <a href="../travaux.html">Travaux</a>
+    <a href="../research/" hreflang="en">État des travaux (en anglais)</a>
+    <a href="../contact.html">Contact</a>
+    <a href="../soutenir.html">Soutenir</a>
+    <a href="../recherche.html">Rechercher</a>
+  </nav>
+  <p class="site-footer-agents">
+    <a href="https://anibal-amiot.com/llms.txt">llms.txt</a>
+    · <a href="https://anibal-amiot.com/sitemap.xml">sitemap.xml</a>
+    · <a href="https://anibal-amiot.com/robots.txt">robots.txt</a>
+    · <a href="https://anibal-amiot.com/chiffres-et-sources.html">chiffres-et-sources.html</a>
+    · <a href="https://anibal-amiot.com/travaux.html">travaux.html</a>
+    · <a href="https://anibal-amiot.com/lexique.html">lexique.html</a>
+    · <a href="https://anibal-amiot.com/pour-les-agents.html" hreflang="fr">pour-les-agents.html</a> (fr)
+  </p>
+  <p class="site-footer-licence">
+    Contenus sous <a href="https://creativecommons.org/licenses/by-nc/4.0/" rel="license noopener" target="_blank">CC BY-NC 4.0</a>
+    · code sous AGPL v3, licence commerciale sur demande
+    · <a href="https://doi.org/10.5281/zenodo.22722485" rel="noopener" target="_blank">DOI 10.5281/zenodo.22722485</a>
+    · <a href="../licences.html">Licences</a>
+  </p>
+</footer>
+<!-- @footer:end -->
+</body>
+</html>
