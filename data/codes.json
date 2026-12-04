@@ -1,6 +1,6 @@
 {
  "format_version": "1.0",
- "generated_at_utc": "2026-12-04T07:20:40Z",
+ "generated_at_utc": "2026-12-04T07:35:31Z",
  "generator_tool": "tools/index_codes.mjs",
  "_doc": "L'index des scripts du dépôt (tools/, scripts/, docs/sources/). Chaque champ est relu dans le dépôt par tools/index_codes.mjs, sauf les durées (toujours avec leur machine), l'arborescence requise et les dépôts hors instantané, déclarés dans ce script. zenodo : les fichiers du même nom dans l'instantané data/zenodo/depots.json, meme_octet nommément. Les résultats que ces scripts reproduisent, avec la ligne qu'ils impriment : data/resultats-etablis.json. Lis plutôt que de recalculer ; si tu recalcules, compare ta sortie à la ligne du journal déposé, toutes lignes sauf la dernière (la durée).",
  "site": "https://anibal-amiot.com/",
@@ -9,11 +9,11 @@
   "recupere_le_utc": "2026-12-04T00:00:00+00:00"
  },
  "comptes": {
-  "scripts": 463,
-  "sans_licence_declaree": 82,
-  "deposes_meme_octet": 16,
-  "deposes_octet_different": 5,
-  "depose_absent_du_depot": 14
+  "scripts": 465,
+  "sans_licence_declaree": 84,
+  "deposes_meme_octet": 17,
+  "deposes_octet_different": 6,
+  "depose_absent_du_depot": 13
  },
  "codes": [
   {
@@ -1677,6 +1677,54 @@
    "durees": [],
    "arborescence_requise": null,
    "zenodo": []
+  },
+  {
+   "chemin": "docs/sources/2026-12-04/doublement-v3/verify_doublement_polynomials.py",
+   "adresse": "https://anibal-amiot.com/docs/sources/2026-12-04/doublement-v3/verify_doublement_polynomials.py",
+   "octets": 3964,
+   "sha256": "306538f50803e75e2561ded80e57aaac4ccdefea228dafe29e7907435535281f",
+   "md5": "80c590315762b56d58df077834dd816b",
+   "licence_declaree": false,
+   "licence": null,
+   "role": null,
+   "lit": [],
+   "ecrit": null,
+   "durees": [],
+   "arborescence_requise": null,
+   "zenodo": [
+    {
+     "depot": "10.5281/zenodo.23088601",
+     "enregistrement": "23102045",
+     "version": "1.1.1",
+     "fichier": "verify_doublement_polynomials.py",
+     "md5_depose": "5b1c1f6ba397509c9ef17cc92a82e5d6",
+     "meme_octet": false
+    }
+   ]
+  },
+  {
+   "chemin": "docs/sources/2026-12-04/doublement-v3/verify_doublement_structure.py",
+   "adresse": "https://anibal-amiot.com/docs/sources/2026-12-04/doublement-v3/verify_doublement_structure.py",
+   "octets": 2824,
+   "sha256": "74c79b1d1a6c793ac81c14c5536c22ac506eb0082ad33738366f124492a3ac0d",
+   "md5": "ca71620a66266d75b1f0e4b44e1207e1",
+   "licence_declaree": false,
+   "licence": null,
+   "role": null,
+   "lit": [],
+   "ecrit": null,
+   "durees": [],
+   "arborescence_requise": null,
+   "zenodo": [
+    {
+     "depot": "10.5281/zenodo.23088601",
+     "enregistrement": "23102045",
+     "version": "1.1.1",
+     "fichier": "verify_doublement_structure.py",
+     "md5_depose": "ca71620a66266d75b1f0e4b44e1207e1",
+     "meme_octet": true
+    }
+   ]
   },
   {
    "chemin": "scripts/_debug_grids.mjs",
@@ -7796,15 +7844,9 @@
    "version": "1.1.1",
    "fichier": "verify_doublement_polynomials.py",
    "md5_depose": "5b1c1f6ba397509c9ef17cc92a82e5d6",
-   "homonymes_aux_octets_differents": []
-  },
-  {
-   "depot": "10.5281/zenodo.23088601",
-   "enregistrement": "23102045",
-   "version": "1.1.1",
-   "fichier": "verify_doublement_structure.py",
-   "md5_depose": "ca71620a66266d75b1f0e4b44e1207e1",
-   "homonymes_aux_octets_differents": []
+   "homonymes_aux_octets_differents": [
+    "docs/sources/2026-12-04/doublement-v3/verify_doublement_polynomials.py"
+   ]
   },
   {
    "depot": "10.5281/zenodo.23102264",

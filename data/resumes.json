@@ -3286,30 +3286,40 @@
       },
       "licence": "CC BY 4.0",
       "resume": {
-        "fr": "On étudie la multiplication par 2 sur ℤ/nℤ après identification de x et −x. Pour n impair, l'application induite est une permutation dont les cycles se classent par ordre additif : pour chaque diviseur impair d > 1, la longueur du cycle est r(d) = min{r ≥ 1 : 2^r ≡ ±1 mod d} (papier I). Le papier II détermine quand r(d) vaut la moitié de l'ordre de 2 modulo d : exactement quand les valuations 2-adiques v₂(q_i) des ordres modulo les puissances premières sont toutes égales et positives. Le papier III décrit le graphe fonctionnel complet pour n = 2^s·m (m impair) : la partie impaire donne le cœur cyclique, 2^s des arbres universels, par un lemme de relèvement exact. Le papier IV énumère les sous-ensembles stables par le doublement et factorise leur polynôme générateur ; la factorisation est vérifiée pour 1 ≤ n ≤ 200. Les manuscrits sont l'état V3 conservé tel quel ; l'extension aux arbres binaires de hauteur exacte, postérieure, n'est pas injectée dans le papier III (voir le travail sur la log-concavité).",
-        "en": "The papers study multiplication by 2 on ℤ/nℤ after identifying x and −x. For odd n the induced map is a permutation whose cycles are classified by additive order: for every odd divisor d > 1 the cycle length is r(d) = min{r ≥ 1 : 2^r ≡ ±1 mod d} (paper I). Paper II determines when r(d) is half the order of 2 modulo d: exactly when the 2-adic valuations v₂(q_i) of the orders modulo the prime powers are all equal and positive. Paper III describes the full functional graph for n = 2^s·m (m odd): the odd part gives the cyclic core, 2^s gives universal trees, through an exact lifting lemma. Paper IV enumerates the subsets closed under doubling and factorises their generating polynomial; the factorisation is checked for 1 ≤ n ≤ 200. The manuscripts are the V3 state kept as it was; the later extension to binary trees of exact height is not injected in paper III (see the log-concavity work)."
+        "fr": "On étudie la multiplication par 2 sur ℤ/nℤ après identification de x et −x. Pour n impair, l'application induite est une permutation dont les cycles se classent par ordre additif : pour chaque diviseur impair d > 1, la longueur du cycle est r(d) = min{r ≥ 1 : 2^r ≡ ±1 mod d} (papier I). Le papier II détermine quand r(d) vaut la moitié de l'ordre de 2 modulo d : exactement quand les valuations 2-adiques v₂(q_i) des ordres modulo les puissances premières sont toutes égales et positives. Le papier III décrit le graphe fonctionnel complet pour n = 2^s·m (m impair) : la partie impaire donne le cœur cyclique, 2^s des arbres universels, par un lemme de relèvement exact. Le papier IV énumère les sous-ensembles stables par le doublement et factorise leur polynôme générateur ; la factorisation est vérifiée pour 1 ≤ n ≤ 200, par un script relancé le 4 décembre 2026 (200 graphes et 200 polynômes, 0 écart). Les manuscrits sont l'état V3 conservé tel quel ; l'extension aux arbres binaires de hauteur exacte, postérieure, n'est pas injectée dans le papier III (voir le travail sur la log-concavité).",
+        "en": "The papers study multiplication by 2 on ℤ/nℤ after identifying x and −x. For odd n the induced map is a permutation whose cycles are classified by additive order: for every odd divisor d > 1 the cycle length is r(d) = min{r ≥ 1 : 2^r ≡ ±1 mod d} (paper I). Paper II determines when r(d) is half the order of 2 modulo d: exactly when the 2-adic valuations v₂(q_i) of the orders modulo the prime powers are all equal and positive. Paper III describes the full functional graph for n = 2^s·m (m odd): the odd part gives the cyclic core, 2^s gives universal trees, through an exact lifting lemma. Paper IV enumerates the subsets closed under doubling and factorises their generating polynomial; the factorisation is checked for 1 ≤ n ≤ 200, by a script rerun on 4 December 2026 (200 graphs and 200 polynomials, 0 mismatch). The manuscripts are the V3 state kept as it was; the later extension to binary trees of exact height is not injected in paper III (see the log-concavity work)."
       },
       "nombres": [
         {
-          "texte": {
-            "fr": "Factorisation du polynôme générateur vérifiée pour 1 ≤ n ≤ 200, sans écart",
-            "en": "Factorisation of the generating polynomial checked for 1 ≤ n ≤ 200, no mismatch"
-          },
-          "statut": "auteur",
+          "script": "verify_doublement_structure",
+          "reproduit": 0,
+          "date": "2026-12-04",
           "corpus": {
-            "fr": "n de 1 à 200",
-            "en": "n from 1 to 200"
-          },
-          "note": "Les scripts de vérification et le fichier CSV sont dans le dépôt Zenodo ; ils n'ont pas été relancés ici."
+            "fr": "graphes de n = 1 à 200",
+            "en": "graphs for n = 1 to 200"
+          }
+        },
+        {
+          "script": "verify_doublement_polynomials",
+          "reproduit": 0,
+          "date": "2026-12-04",
+          "corpus": {
+            "fr": "polynômes de n = 1 à 200",
+            "en": "polynomials for n = 1 to 200"
+          }
         }
       ],
       "termes": [],
       "depend_de": [],
-      "scripts": [],
+      "scripts": [
+        "verify_doublement_structure",
+        "verify_doublement_polynomials"
+      ],
       "a_completer": [
         "littérature plus large et harmonisation des papiers I à IV, contrôle externe de la frontière de nouveauté (à faire d'après l'état du 1ᵉʳ octobre 2026)",
         "DOI de chaque papier pris séparément, s'il en existe",
-        "relecture par l'auteur de ce résumé"
+        "relecture par l'auteur de ce résumé",
+        "licence des scripts : les deux scripts ne portent pas d'en-tête de licence (la fiche Zenodo est en CC BY 4.0) ; à préciser"
       ]
     },
     {
