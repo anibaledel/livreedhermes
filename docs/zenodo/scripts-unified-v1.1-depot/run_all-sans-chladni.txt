@@ -1,0 +1,32 @@
+OK        verify_quotients.py : 512 grilles, 256 classes sous σ, 128 sous renommage, 128 sous Γ
+OK        check_assembly.py : 64 classes à quatre phases, 64 sources monochromes, 16 classes
+OK        correspondance16.py : 16 représentants
+OK        contre_exemple.py : source 2, aucune permutation globale
+OK        check_six_levels.py : 8 paires, 512 mots, 512 grilles, 48/48/48, 128 classes
+OK        verifier_type_motifs.py : N = 6, 12, 18, 24, 30 (graine 20261203) (octet pour octet)
+NON RELANCÉ classify_code.py : exige les données de Chladni v2.16 (argument 1 ; DOI 10.5281/zenodo.24631961)
+OK        figures_v014.py : planches-unified-patterns-v0.14.json (octet pour octet)
+OK        figures_v014.py : figure-comparaison-trois-motifs.svg (octet pour octet)
+OK        figures_v014.py : figure-huit-parametres.svg (octet pour octet)
+NON RELANCÉ figures_v014.py : export PNG des figures 4 et 5 (inkscape absent) ; SVG et JSON reproduits ci-dessus
+OK        check_sources.py : 256 sources, 64 classes de miroir, ordre 18
+OK        corpus_256.mjs --verifie : 256 grilles, 128 paires, 64 classes
+OK        verify_translations.py : 512 grilles, 256 / 128 / 128 / 64 classes, stabilisateurs triviaux
+OK        verify_translations.py : verification-translations-v019.json (octet pour octet)
+OK        check_shifted_axes.py : 256 grilles à quatre miroirs de centre commun
+OK        check_union.py : 288 + 3 200 = 3 488 formes, intersection vide
+OK        enumerate_N6.py : 76 038 144 grilles d'ordre 6 parcourues
+NON RELANCÉ verify_checks.py : exige les données de Chladni v2.16 (argument 1 ; DOI 10.5281/zenodo.24631961)
+OK        general.py : Burnside N = 6 et N = 12, 64 champs à quatre miroirs
+OK        check_burnside_graph.py : 180 comptes de points fixes
+OK        distances.py : deux échantillons de 100 000 champs (graine 20261204)
+OK        corpus_256_reproducible.py : 256 grilles, 128 paires, 64 classes sans numérotation King Wen
+NON RELANCÉ rebuild_four_axes.py : exige les données de Chladni v2.16 (argument 1)
+OK        general-results.json (octet pour octet)
+OK        burnside-cross-check.json (octet pour octet)
+OK        distance-results.json (octet pour octet)
+OK        corpus-256-mathematical.json (octet pour octet)
+
+Comptes sans script (voir LISEZMOI_statut.md) : 172 ; 379 920 = 16 × 23 745 ; 3t² − 1 ; 858 familles de 256 ; certificats ; figures 1, 2, 3 et 6.
+Résultat : 24 OK, 0 ÉCART, 4 NON RELANCÉ.
+OK : tout ce qui a été relancé concorde avec le texte.

@@ -1,0 +1,22 @@
+OK        verify_quotients.py : 512 grilles, 256 classes sous σ, 128 sous renommage, 128 sous Γ
+OK        audit_assemblage.py : 64 classes à quatre phases, 64 sources monochromes, 16 classes
+OK        correspondance16.py : 16 représentants
+OK        contre_exemple.py : source 2, aucune permutation globale
+OK        check_six_levels.py : 8 paires, 512 mots, 512 grilles, 48/48/48, 128 classes
+OK        verifier_type_motifs.py : N = 6, 12, 18, 24, 30 (graine 20261203) (octet pour octet)
+OK        classify_code.py : classification du corpus historique (octet pour octet)
+OK        figures_v014.py : planches-unified-patterns-v0.14.json (octet pour octet)
+OK        figures_v014.py : figure-comparaison-trois-motifs.svg (octet pour octet)
+OK        figures_v014.py : figure-huit-parametres.svg (octet pour octet)
+NON RELANCÉ figures_v014.py : export PNG des figures 4 et 5 (inkscape absent) ; SVG et JSON reproduits ci-dessus
+OK        audit_independent.py : 256 sources, 64 classes de miroir, ordre 18
+OK        corpus_256.mjs --verifie : 256 grilles, 128 paires, 64 classes
+OK        burnside_translations.py : N = 6 et N = 12, classes à translation près, rang du corpus
+OK        enumerer_N6_translations.c : 76 038 144 champs, classes sous les 36 translations
+OK        distances_champs.py : distance de Hamming au plus proche des 512 grilles (graine 359, numpy 2)
+OK        quatre_miroirs.py : champs invariants par H, V, D, A
+OK        indicateurs_bicolores.mjs : candidats et indicateurs régénérés, comparés à Chladni v2.16
+
+Comptes sans script (voir LISEZMOI_statut.md) : 172 ; 379 920 = 16 × 23 745 ; 3t² − 1 ; 858 familles de 256 ; certificats ; figures 1, 2, 3 et 6.
+Résultat : 17 OK, 0 ÉCART, 1 NON RELANCÉ.
+OK : tout ce qui a été relancé concorde avec le texte.
