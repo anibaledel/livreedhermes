@@ -62,6 +62,12 @@
      "identifier": "https://anibal-amiot.com/travaux/la-livree-d-hermes/",
      "relation": "isDocumentedBy",
      "scheme": "url"
+    },
+    {
+     "identifier": "https://anibal-amiot.com/travaux/livree-hermes.html",
+     "relation": "isDocumentedBy",
+     "resource_type": "other",
+     "scheme": "url"
     }
    ],
    "fichiers": [
@@ -3208,6 +3214,405 @@
      "octets": 1755084,
      "checksum": "md5:b97837e6f787ef10cbb4f9fb6259cf9c",
      "lien": "https://zenodo.org/api/records/24808801/files/scripts-unified-v1.1.zip/content"
+    }
+   ]
+  },
+  {
+   "titre_registre": "Verification code for The Ansate Cross: A Self-Constructing Method for Order-6 Magic Squares",
+   "conceptDoi": "10.5281/zenodo.22029520",
+   "versionDoi_registre": "10.5281/zenodo.22029521",
+   "versionDoi_reel": "10.5281/zenodo.22029521",
+   "ecart": "aucun",
+   "id_version": 22029521,
+   "titre": "Verification code for The Ansate Cross: A Self-Constructing Method for Order-6 Magic Squares",
+   "publication_date": "2026-08-20",
+   "version": "1.0.0",
+   "licence": "apgl-v3",
+   "type": "Software",
+   "createurs": [
+    {
+     "nom": "Amiot, Anibal Edelberto",
+     "orcid": "0009-0002-6414-9448"
+    }
+   ],
+   "description_html": "<p>GNU Affero General Public License v3.0 only, mots-cl&eacute;s carr&eacute;s magiques / combinatoire / math&eacute;matiques r&eacute;cr&eacute;atives.</p>",
+   "description_texte": "GNU Affero General Public License v3.0 only, mots-clés carrés magiques / combinatoire / mathématiques récréatives.",
+   "descriptions_additionnelles": [],
+   "titres_traduits": [],
+   "mots_cles": [],
+   "oeuvres_liees": [
+    {
+     "identifier": "10.5281/zenodo.22967302",
+     "relation": "isReferencedBy",
+     "resource_type": "software",
+     "scheme": "doi"
+    },
+    {
+     "identifier": "10.5281/zenodo.22866061",
+     "relation": "isPreviousVersionOf",
+     "resource_type": "software",
+     "scheme": "doi"
+    }
+   ],
+   "fichiers": [
+    {
+     "nom": "zenodo_deposit_AnsateCross.zip",
+     "octets": 20414,
+     "checksum": "md5:ae6000a0c70e8a203bf25f2bd93a9178",
+     "lien": "https://zenodo.org/api/records/22029521/files/zenodo_deposit_AnsateCross.zip/content"
+    }
+   ]
+  },
+  {
+   "titre_registre": "La Livrée d'Hermès",
+   "conceptDoi": "10.5281/zenodo.22786823",
+   "versionDoi_registre": "10.5281/zenodo.22786824",
+   "versionDoi_reel": "10.5281/zenodo.22786824",
+   "ecart": "aucun",
+   "id_version": 22786824,
+   "titre": "La Livrée d'Hermès",
+   "publication_date": "2026-09-16",
+   "version": null,
+   "licence": "cc-by-nc-4.0",
+   "type": "Book",
+   "createurs": [
+    {
+     "nom": "Amiot, Anibal Edelberto",
+     "orcid": "0009-0002-6414-9448"
+    }
+   ],
+   "description_html": "<p><em>La Livr&eacute;e d'Herm&egrave;s</em> &mdash; Arithmogeometry of magic squares and a weaving system</p>\n<p><em>La Livr&eacute;e d'Herm&egrave;s</em> is a work of arithmogeometry devoted to the construction of magic squares and to their transcription into a system of woven patterns.<br>The book presents a method for drawing a magic square of any order objectively, based on the law of the gnomon (each step from order 2k to order 2k+2 adds 8k+4 cells to the perimeter), and for transcribing these constructions into coloured patterns suited to a Jacquard loom. It details in particular: the construction of order-6 squares, including their validity criteria and their double chirality; the progression to order 12 and higher orders under the same law; a system of 360 layers organised in 60 stacks of six levels, each producing a grid of 144 cells in three colours with a strictly equal distribution (48/48/48); the association of these patterns with the 64 hexagrams of the <em>I Ching</em>, each level corresponding to a single line; and colour rules based on the four natures (Yin, Yang, changing Yin, changing Yang) and the fifteen families of axes.<br>The book is available in French, English, Spanish and Thai. It is distributed in open access, on a pay-what-you-want basis, on the author's website: <a href=\"https://anibal-amiot.com/\">https://anibal-amiot.com/</a><br>History. The system was developed between 2009 and 2019 under the title <em>Voyage en Orient</em>; its successive iterations were regularly registered with the Maison des Auteurs (SACD), followed by a Soleau envelope filed with the INPI in 2019. The work in its present form and its multilingual online edition date from 2026.<br>Industrial property. Two patents filed in France (systems for the automated composition of symbolic patterns and associated mechanical devices) and 63 designs registered with the INPI cover the order-12 magic squares that form the geometric basis of the work.<br>Reuse. The combinatorial system described here is released under the CC BY NC 4.0 licence: the author's aim is its dissemination rather than its exclusive exploitation. Text and figures: CC BY NC 4.0. Code: AGPL v3; commercial licence on request.</p>",
+   "description_texte": "La Livrée d'Hermès — Arithmogeometry of magic squares and a weaving system\n\nLa Livrée d'Hermès is a work of arithmogeometry devoted to the construction of magic squares and to their transcription into a system of woven patterns.\nThe book presents a method for drawing a magic square of any order objectively, based on the law of the gnomon (each step from order 2k to order 2k+2 adds 8k+4 cells to the perimeter), and for transcribing these constructions into coloured patterns suited to a Jacquard loom. It details in particular: the construction of order-6 squares, including their validity criteria and their double chirality; the progression to order 12 and higher orders under the same law; a system of 360 layers organised in 60 stacks of six levels, each producing a grid of 144 cells in three colours with a strictly equal distribution (48/48/48); the association of these patterns with the 64 hexagrams of the I Ching, each level corresponding to a single line; and colour rules based on the four natures (Yin, Yang, changing Yin, changing Yang) and the fifteen families of axes.\nThe book is available in French, English, Spanish and Thai. It is distributed in open access, on a pay-what-you-want basis, on the author's website: https://anibal-amiot.com/\nHistory. The system was developed between 2009 and 2019 under the title Voyage en Orient; its successive iterations were regularly registered with the Maison des Auteurs (SACD), followed by a Soleau envelope filed with the INPI in 2019. The work in its present form and its multilingual online edition date from 2026.\nIndustrial property. Two patents filed in France (systems for the automated composition of symbolic patterns and associated mechanical devices) and 63 designs registered with the INPI cover the order-12 magic squares that form the geometric basis of the work.\nReuse. The combinatorial system described here is released under the CC BY NC 4.0 licence: the author's aim is its dissemination rather than its exclusive exploitation. Text and figures: CC BY NC 4.0. Code: AGPL v3; commercial licence on request.",
+   "descriptions_additionnelles": [],
+   "titres_traduits": [],
+   "mots_cles": [],
+   "oeuvres_liees": [
+    {
+     "identifier": "10.5281/zenodo.22722486",
+     "relation": "isObsoletedBy",
+     "scheme": "doi"
+    },
+    {
+     "identifier": "10.5281/zenodo.22786146",
+     "relation": "isPreviousVersionOf",
+     "resource_type": "publication-book",
+     "scheme": "doi"
+    }
+   ],
+   "fichiers": [
+    {
+     "nom": "la-livree-d-hermes-anibal-amiot-fr.pdf",
+     "octets": 12381163,
+     "checksum": "md5:8a4517399ae986c12fc28830f358f063",
+     "lien": "https://zenodo.org/api/records/22786824/files/la-livree-d-hermes-anibal-amiot-fr.pdf/content"
+    },
+    {
+     "nom": "la-livree-d-hermes-anibal-amiot-th (2).pdf",
+     "octets": 17300417,
+     "checksum": "md5:d301eae9abc315b32663545a2a3f0616",
+     "lien": "https://zenodo.org/api/records/22786824/files/la-livree-d-hermes-anibal-amiot-th%20(2).pdf/content"
+    },
+    {
+     "nom": "la-livree-d-hermes-anibal-amiot-ENGLISH.pdf",
+     "octets": 13287226,
+     "checksum": "md5:41ca650642f8716995b7ccc4a7b12972",
+     "lien": "https://zenodo.org/api/records/22786824/files/la-livree-d-hermes-anibal-amiot-ENGLISH.pdf/content"
+    }
+   ]
+  },
+  {
+   "titre_registre": "One Object, Three Descriptions: Axes, Images and Grids of a Jacquard Pattern System",
+   "conceptDoi": "10.5281/zenodo.22966838",
+   "versionDoi_registre": "10.5281/zenodo.22966839",
+   "versionDoi_reel": "10.5281/zenodo.22966839",
+   "ecart": "aucun",
+   "id_version": 22966839,
+   "titre": "One Object, Three Descriptions: Axes, Images and Grids of a Jacquard Pattern System",
+   "publication_date": "2026-09-25",
+   "version": "1.0.0",
+   "licence": "cc-by-4.0",
+   "type": "Preprint",
+   "createurs": [
+    {
+     "nom": "Amiot, Anibal Edelberto",
+     "orcid": "0009-0002-6414-9448"
+    }
+   ],
+   "description_html": "<p>&lt;p&gt;A Jacquard pattern system has been described in three separate ways: as sixteen families of straight axes on a 12 &times; 12 square combined by a parity rule (note [A], doi:10.5281/zenodo.22965032); as sixty three-tint images from which 512 grids are built by a six-bit selection (paper [G], data doi:10.5281/zenodo.22862111); and as level sets of a square-plate eigenmode (note [P], same deposit as [A]). This paper shows that the three are one object, by exhaustive computation on the published data.&lt;/p&gt;</p>\n<p>&lt;p&gt;&lt;strong&gt;Theorem 1.&lt;/strong&gt; Every one of the sixty images is a parity figure of axes: forty-eight cells of lines, the same for all sixty and equal to the nodal set of the degenerate guided plate mode cos(4&pi;x/a) &minus; cos(4&pi;y/a); ninety-six cells carrying the parity of a union of the four families of level T0; and one of four tint permutations, which are the four natures of the system. The fifteen families of the loom are the fifteen non-empty subsets of the four T0 families (60/60 verified). &lt;strong&gt;Corollary.&lt;/strong&gt; The half-shift theorem of [G] &mdash; exactly eight families of fifteen admit unified pairs, those with exactly one base of yang type &mdash; follows in two lines. &lt;strong&gt;Theorem 2.&lt;/strong&gt; The parity map is injective on the 70 band systems visible on the triangle subdivision, and the sixteen family figures span a [1152, 13] binary code of minimum distance 288 with a unique minimum-weight word, T0 YANG MUT &oplus; T1 YIN (parity counted from the origin corner); on the cell reading the code is [144, 12] of distance 36. &lt;strong&gt;Theorem 3.&lt;/strong&gt; On levels, the doubling homothety terminates without cycles if and only if the period is 2^a or 3&middot;2^a, has a non-trivial fixed level (120&deg;) if and only if 3 divides the period, and 12 is the smallest period with both and depth at least two.&lt;/p&gt;</p>\n<p>&lt;p&gt;Nothing is measured on a plate; the plate reading is exact for guided edges and approximate for free ones. Every number is printed by one of five scripts from &lt;code&gt;catalogue-axes.json&lt;/code&gt; and &lt;code&gt;referent_360_v3.json&lt;/code&gt;, both included, together with the six figures (SVG) and the script that draws them.&lt;/p&gt;</p>\n<p>&lt;p&gt;&lt;strong&gt;Licences.&lt;/strong&gt; Text, figures and data: CC BY-NC 4.0. Code: AGPL v3; commercial licence on request.&lt;/p&gt;</p>\n<p class=\"MsoPlainText\"><span>&nbsp;</span></p>",
+   "description_texte": "<p>A Jacquard pattern system has been described in three separate ways: as sixteen families of straight axes on a 12 × 12 square combined by a parity rule (note [A], doi:10.5281/zenodo.22965032); as sixty three-tint images from which 512 grids are built by a six-bit selection (paper [G], data doi:10.5281/zenodo.22862111); and as level sets of a square-plate eigenmode (note [P], same deposit as [A]). This paper shows that the three are one object, by exhaustive computation on the published data.</p>\n\n<p><strong>Theorem 1.</strong> Every one of the sixty images is a parity figure of axes: forty-eight cells of lines, the same for all sixty and equal to the nodal set of the degenerate guided plate mode cos(4πx/a) − cos(4πy/a); ninety-six cells carrying the parity of a union of the four families of level T0; and one of four tint permutations, which are the four natures of the system. The fifteen families of the loom are the fifteen non-empty subsets of the four T0 families (60/60 verified). <strong>Corollary.</strong> The half-shift theorem of [G] — exactly eight families of fifteen admit unified pairs, those with exactly one base of yang type — follows in two lines. <strong>Theorem 2.</strong> The parity map is injective on the 70 band systems visible on the triangle subdivision, and the sixteen family figures span a [1152, 13] binary code of minimum distance 288 with a unique minimum-weight word, T0 YANG MUT ⊕ T1 YIN (parity counted from the origin corner); on the cell reading the code is [144, 12] of distance 36. <strong>Theorem 3.</strong> On levels, the doubling homothety terminates without cycles if and only if the period is 2^a or 3·2^a, has a non-trivial fixed level (120°) if and only if 3 divides the period, and 12 is the smallest period with both and depth at least two.</p>\n\n<p>Nothing is measured on a plate; the plate reading is exact for guided edges and approximate for free ones. Every number is printed by one of five scripts from <code>catalogue-axes.json</code> and <code>referent_360_v3.json</code>, both included, together with the six figures (SVG) and the script that draws them.</p>\n\n<p><strong>Licences.</strong> Text, figures and data: CC BY-NC 4.0. Code: AGPL v3; commercial licence on request.</p>",
+   "descriptions_additionnelles": [],
+   "titres_traduits": [],
+   "mots_cles": [
+    "Jacquard weaving",
+    "parity figures",
+    "linear codes",
+    "level sets",
+    "square plate eigenmodes",
+    "Chladni figures",
+    "half-shift criterion",
+    "doubling map",
+    "arithmogeometry"
+   ],
+   "oeuvres_liees": [
+    {
+     "identifier": "10.5281/zenodo.22965032",
+     "relation": "references",
+     "resource_type": "publication-preprint",
+     "scheme": "doi"
+    },
+    {
+     "identifier": "10.5281/zenodo.22965031",
+     "relation": "references",
+     "resource_type": "publication-preprint",
+     "scheme": "doi"
+    },
+    {
+     "identifier": "10.5281/zenodo.22862111",
+     "relation": "references",
+     "resource_type": "software",
+     "scheme": "doi"
+    },
+    {
+     "identifier": "10.5281/zenodo.22866062",
+     "relation": "references",
+     "resource_type": "software",
+     "scheme": "doi"
+    },
+    {
+     "identifier": "10.5281/zenodo.22722485",
+     "relation": "references",
+     "resource_type": "publication-book",
+     "scheme": "doi"
+    },
+    {
+     "identifier": "10.5281/zenodo.22945021",
+     "relation": "isDocumentedBy",
+     "scheme": "doi"
+    },
+    {
+     "identifier": "https://github.com/anibaledel/livreedhermes",
+     "relation": "isSupplementTo",
+     "resource_type": "software",
+     "scheme": "url"
+    },
+    {
+     "identifier": "10.5281/zenodo.22986529",
+     "relation": "isPreviousVersionOf",
+     "resource_type": "publication-preprint",
+     "scheme": "doi"
+    }
+   ],
+   "fichiers": [
+    {
+     "nom": "fig4-halfshift.svg",
+     "octets": 105006,
+     "checksum": "md5:3a499728342f409981e309f72d0e04a8",
+     "lien": "https://zenodo.org/api/records/22966839/files/fig4-halfshift.svg/content"
+    },
+    {
+     "nom": "make_figures.py",
+     "octets": 10416,
+     "checksum": "md5:44a83a3752682a32fc3885eca1617222",
+     "lien": "https://zenodo.org/api/records/22966839/files/make_figures.py/content"
+    },
+    {
+     "nom": "referent_360_v3.json",
+     "octets": 534864,
+     "checksum": "md5:8c5773512e067ca5265791e90a3715bb",
+     "lien": "https://zenodo.org/api/records/22966839/files/referent_360_v3.json/content"
+    },
+    {
+     "nom": "fig3-natures.svg",
+     "octets": 69435,
+     "checksum": "md5:6e9bc3e0c98bf7d8cd6d74954f118781",
+     "lien": "https://zenodo.org/api/records/22966839/files/fig3-natures.svg/content"
+    },
+    {
+     "nom": "verif_images_axes.log",
+     "octets": 165,
+     "checksum": "md5:8e810a2c84bf54875da88aab48024bc1",
+     "lien": "https://zenodo.org/api/records/22966839/files/verif_images_axes.log/content"
+    },
+    {
+     "nom": "one-object.md",
+     "octets": 27291,
+     "checksum": "md5:85dc5d23863fbf79f44adba18fdb0e0f",
+     "lien": "https://zenodo.org/api/records/22966839/files/one-object.md/content"
+    },
+    {
+     "nom": "fig5-code.svg",
+     "octets": 291621,
+     "checksum": "md5:4e7364ad2d2b1dc396b9697b206d7e77",
+     "lien": "https://zenodo.org/api/records/22966839/files/fig5-code.svg/content"
+    },
+    {
+     "nom": "demi_decalage.log",
+     "octets": 1064,
+     "checksum": "md5:927556ed4bfdd67430eb076c0e85b899",
+     "lien": "https://zenodo.org/api/records/22966839/files/demi_decalage.log/content"
+    },
+    {
+     "nom": "verif_images_axes.py",
+     "octets": 2824,
+     "checksum": "md5:92de83acf75aace9d580d1ffaddd51ee",
+     "lien": "https://zenodo.org/api/records/22966839/files/verif_images_axes.py/content"
+    },
+    {
+     "nom": "fig2-theorem1.svg",
+     "octets": 55959,
+     "checksum": "md5:faffc08007e19f537419921d422be04d",
+     "lien": "https://zenodo.org/api/records/22966839/files/fig2-theorem1.svg/content"
+    },
+    {
+     "nom": "zenodo-metadata.json",
+     "octets": 4124,
+     "checksum": "md5:5055791468bb384bb0ce8eab1969dad7",
+     "lien": "https://zenodo.org/api/records/22966839/files/zenodo-metadata.json/content"
+    },
+    {
+     "nom": "fig6-descent.svg",
+     "octets": 3893,
+     "checksum": "md5:7ce4345c59ce4ccee920d41e2239dcfd",
+     "lien": "https://zenodo.org/api/records/22966839/files/fig6-descent.svg/content"
+    },
+    {
+     "nom": "harmonie_N.py",
+     "octets": 1293,
+     "checksum": "md5:0538ee437a5e1008615b7194b016c80c",
+     "lien": "https://zenodo.org/api/records/22966839/files/harmonie_N.py/content"
+    },
+    {
+     "nom": "demi_decalage.py",
+     "octets": 1699,
+     "checksum": "md5:0c35bcb8bf9dc9cd030edfdaece25938",
+     "lien": "https://zenodo.org/api/records/22966839/files/demi_decalage.py/content"
+    },
+    {
+     "nom": "codes_cles.py",
+     "octets": 2474,
+     "checksum": "md5:ab4869c4015170886a84dfb4e99d254f",
+     "lien": "https://zenodo.org/api/records/22966839/files/codes_cles.py/content"
+    },
+    {
+     "nom": "common.py",
+     "octets": 2600,
+     "checksum": "md5:d799fa02b17d7f901d73411a12579929",
+     "lien": "https://zenodo.org/api/records/22966839/files/common.py/content"
+    },
+    {
+     "nom": "fig1-families.svg",
+     "octets": 49185,
+     "checksum": "md5:ab4cb7ee387c7d3b3d95ccff882dccc3",
+     "lien": "https://zenodo.org/api/records/22966839/files/fig1-families.svg/content"
+    },
+    {
+     "nom": "harmonie_N.log",
+     "octets": 896,
+     "checksum": "md5:c1ae5d340847b02afb10891f3f4f1b53",
+     "lien": "https://zenodo.org/api/records/22966839/files/harmonie_N.log/content"
+    },
+    {
+     "nom": "one-object.pdf",
+     "octets": 211200,
+     "checksum": "md5:1a43535d898bd411513b225789699aa9",
+     "lien": "https://zenodo.org/api/records/22966839/files/one-object.pdf/content"
+    },
+    {
+     "nom": "README.md",
+     "octets": 1074,
+     "checksum": "md5:ee85364b824ce523cc19fba5b51f509a",
+     "lien": "https://zenodo.org/api/records/22966839/files/README.md/content"
+    },
+    {
+     "nom": "codes_cles.log",
+     "octets": 3950,
+     "checksum": "md5:0d8c51b0a56f857e3747fa2f1e3d9e21",
+     "lien": "https://zenodo.org/api/records/22966839/files/codes_cles.log/content"
+    },
+    {
+     "nom": "catalogue-axes.json",
+     "octets": 24424,
+     "checksum": "md5:caccd7a5f58b527277798b2f10afbc94",
+     "lien": "https://zenodo.org/api/records/22966839/files/catalogue-axes.json/content"
+    }
+   ]
+  },
+  {
+   "titre_registre": "Corpus de 256 grilles unifiées 12×12 (tricolore et lecture binaire) — La Livrée d'Hermès",
+   "conceptDoi": "10.5281/zenodo.24396534",
+   "versionDoi_registre": "10.5281/zenodo.24396535",
+   "versionDoi_reel": "10.5281/zenodo.24396535",
+   "ecart": "aucun",
+   "id_version": 24396535,
+   "titre": "Corpus de 256 grilles unifiées 12×12 (tricolore et lecture binaire) — La Livrée d'Hermès",
+   "publication_date": "2026-11-20",
+   "version": "1.0",
+   "licence": "cc-by-nc-4.0",
+   "type": "Dataset",
+   "createurs": [
+    {
+     "nom": "Amiot, Anibal Edelberto",
+     "orcid": "0009-0002-6414-9448"
+    }
+   ],
+   "description_html": "<p><span>&lt;p&gt;Corpus de r&eacute;f&eacute;rence de 256 grilles tricolores 12&times;12 (teintes V, M, O) du couple &laquo; yang / yang_mut &raquo; : 4 paires de familles &times; 64 hexagrammes, 128 paires {motif, n&eacute;gatif}, 64 classes &agrave; translation torique pr&egrave;s. Le d&eacute;calage (6,6) &eacute;change les teintes V et M ; chaque grille a aussi une lecture binaire en quatre triangles par case (N, E, S, O). Fichiers : JSON de r&eacute;f&eacute;rence, CSV &agrave; plat, script de v&eacute;rification sans d&eacute;pendance, empreintes SHA-256.&lt;/p&gt;&lt;p&gt;English: reference corpus of 256 three-colour 12&times;12 grids (colours V, M, O): 4 pairs of families &times; 64 hexagrams, 128 {pattern, negative} pairs, 64 classes up to toroidal translation. The (6,6) shift swaps V and M. Includes a dependency-free verification script.&lt;/p&gt;</span></p>",
+   "description_texte": "<p>Corpus de référence de 256 grilles tricolores 12×12 (teintes V, M, O) du couple « yang / yang_mut » : 4 paires de familles × 64 hexagrammes, 128 paires {motif, négatif}, 64 classes à translation torique près. Le décalage (6,6) échange les teintes V et M ; chaque grille a aussi une lecture binaire en quatre triangles par case (N, E, S, O). Fichiers : JSON de référence, CSV à plat, script de vérification sans dépendance, empreintes SHA-256.</p><p>English: reference corpus of 256 three-colour 12×12 grids (colours V, M, O): 4 pairs of families × 64 hexagrams, 128 {pattern, negative} pairs, 64 classes up to toroidal translation. The (6,6) shift swaps V and M. Includes a dependency-free verification script.</p>",
+   "descriptions_additionnelles": [],
+   "titres_traduits": [],
+   "mots_cles": [
+    "magic squares",
+    "carrés magiques",
+    "12×12",
+    "tricolour grids",
+    "half-shift",
+    "I Ching",
+    "hexagrams",
+    "dataset",
+    "La Livrée d'Hermès"
+   ],
+   "oeuvres_liees": [
+    {
+     "identifier": "10.5281/zenodo.23184828",
+     "relation": "isSupplementedBy",
+     "resource_type": "publication-book",
+     "scheme": "doi"
+    },
+    {
+     "identifier": "https://anibal-amiot.com",
+     "relation": "isSupplementTo",
+     "scheme": "url"
+    }
+   ],
+   "fichiers": [
+    {
+     "nom": "SHA256SUMS",
+     "octets": 317,
+     "checksum": "md5:9548a3bc348740184e2c5da8332d663a",
+     "lien": "https://zenodo.org/api/records/24396535/files/SHA256SUMS/content"
+    },
+    {
+     "nom": "verifier.py",
+     "octets": 1829,
+     "checksum": "md5:ad054e710626d29c91c06e5e7bf67011",
+     "lien": "https://zenodo.org/api/records/24396535/files/verifier.py/content"
+    },
+    {
+     "nom": "corpus-256.csv",
+     "octets": 64246,
+     "checksum": "md5:67eaaa462072ccdebad52a370961b582",
+     "lien": "https://zenodo.org/api/records/24396535/files/corpus-256.csv/content"
+    },
+    {
+     "nom": "corpus-256.json",
+     "octets": 423068,
+     "checksum": "md5:26d1d43eb21f1a476f3981dfbbf57de3",
+     "lien": "https://zenodo.org/api/records/24396535/files/corpus-256.json/content"
+    },
+    {
+     "nom": "README.md",
+     "octets": 2314,
+     "checksum": "md5:a59e2034070c745e4ca8f3e30b65a663",
+     "lien": "https://zenodo.org/api/records/24396535/files/README.md/content"
     }
    ]
   }
