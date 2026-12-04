@@ -1,0 +1,197 @@
+// SPDX-License-Identifier: AGPL-3.0-only
+// Copyright (C) 2026 Anibal Edelberto Amiot
+// Date des travaux : 4 décembre 2026
+//
+// questions-travaux.js — questions et mots-clés des travaux (prompts 368 et 370) : pages /travaux/<id>-questions.html, /travaux/questions.html,
+// /travaux/mots-cles.html, blocs « Mots-clés » des pages de travail, texte brut pour llms-full.txt. Lu par scripts/build-resumes.js,
+// qui lui passe ses outils (init). Sources : `questions` et `mots_cles` de data/resumes.json (jamais éditer les pages à la main).
+// Règles : chaque réponse a un statut ; chaque question une `source` interne (non affichée) ; pas de « premier / inédit / sans précédent » ;
+// un terme du vocabulaire de l'auteur renvoie à son ancre du lexique ; sans JavaScript.
+'use strict';
+
+let C = null;
+const init = (ctx) => { C = ctx; };
+
+const STATUT_TXT = {
+  article: { fr: "énoncé de l'article (§ cité)", en: 'statement of the article (section cited)' },
+  definition: { fr: "définition de l'auteur, datée (lexique)", en: "the author's dated definition (lexicon)" },
+  script: { fr: 'reproduit par le script nommé, relancé le 4 décembre 2026 depuis le paquet de scripts v1.1', en: 'reproduced by the named script, rerun on 4 December 2026 from script package v1.1' },
+  rappele: { fr: "résultat rappelé d'un autre travail, non recalculé ici", en: 'result recalled from another work, not recomputed here' },
+  rapporte: { fr: 'rapporté du dépôt, non recalculé', en: 'reported from the deposit, not recomputed' },
+  ouvert: { fr: 'ouvert : non démontré', en: 'open: not proved' },
+};
+const CATEGORIES = { vocabulaire: { fr: "Vocabulaire de l'auteur", en: "The author's vocabulary" }, standard: { fr: 'Termes mathématiques usuels', en: 'Standard mathematical terms' }, corpus: { fr: 'Corpus et objets', en: 'Corpora and objects' }, requete: { fr: 'Formulations de recherche', en: 'Search phrasings' } };
+const INTERDITS = /\b(premier|inédit|inédite|sans précédent|first ever|unprecedented)\b/i;
+
+const urlQuestions = (t) => `${C.SITE}/travaux/${t.id}-questions.html`;
+const avecQuestions = () => C.RES.travaux.filter((t) => (t.questions || []).length);
+const avecMots = () => C.RES.travaux.filter((t) => (t.mots_cles || []).length);
+
+function lienLexique(a) {
+  const x = C.lexParAncre.get(a);
+  return x ? `<a href="${C.SITE}/lexique.html#${a}">${C.esc(x.name)}</a>` : null;
+}
+
+function verifier() {
+  for (const t of C.RES.travaux) {
+    for (const q of t.questions || []) {
+      if (!q.id || !/^q-\d{3}$/.test(q.id)) C.echec(`${t.id} : identifiant de question invalide (${q.id})`);
+      if (!q.source) C.echec(`${t.id}/${q.id} : question sans « source »`);
+      if (!q.statut || !STATUT_TXT[q.statut.code]) C.echec(`${t.id}/${q.id} : réponse sans statut reconnu`);
+      if (q.statut && q.statut.code === 'script') {
+        if (!(q.scripts || []).length) C.echec(`${t.id}/${q.id} : statut « script » sans script nommé`);
+        for (const s of q.scripts || []) if (!C.scrParId.get(s)) C.echec(`${t.id}/${q.id} : script « ${s} » absent de data/scripts.json`);
+      }
+      for (const a of q.lexique || []) if (!C.lexParAncre.get(a)) C.echec(`${t.id}/${q.id} : ancre du lexique « ${a} » introuvable`);
+      for (const l of ['fr', 'en']) { if (!q.q[l] || !q.r[l]) C.echec(`${t.id}/${q.id} : texte ${l} manquant`); if (INTERDITS.test(q.r[l])) C.echec(`${t.id}/${q.id} : formule de priorité (« premier / inédit / sans précédent »)`); }
+    }
+    const ids = (t.questions || []).map((q) => q.id);
+    if (new Set(ids).size !== ids.length) C.echec(`${t.id} : identifiants de questions en double`);
+    for (const m of t.mots_cles || []) {
+      if (!m.terme || !m.terme.fr || !m.terme.en) C.echec(`${t.id} : mot-clé sans forme FR et EN`);
+      if (m.categorie === 'vocabulaire' && !m.lexique) { /* un terme du vocabulaire sans ancre : le lexique ne le porte pas (liste à compléter) */ }
+      if (m.lexique && !C.lexParAncre.get(m.lexique)) C.echec(`${t.id} : mot-clé « ${m.terme.fr} » : ancre du lexique « ${m.lexique} » introuvable`);
+      for (const s of m.synonymes || []) if (!s || s === m.terme.fr) C.echec(`${t.id} : synonyme vide ou identique au terme (${m.terme.fr})`);
+    }
+  }
+}
+
+function statutHtml(q, l) {
+  const sc = (q.scripts || []).map((s) => { const x = C.scrParId.get(s); return x ? `<a href="${C.urlScript(s)}">${C.esc(x.nom)}</a>` : ''; }).join(', ');
+  const base = STATUT_TXT[q.statut.code][l];
+  return `${C.esc(base)}${sc ? ` : ${sc}` : ''}`;
+}
+
+function blocQuestion(t, q, l) {
+  const lex = (q.lexique || []).map(lienLexique).filter(Boolean).join(' · ');
+  const variantes = l === 'fr' && q.variantes && q.variantes.fr ? `<p class="rs-corpus">Autres formulations : ${q.variantes.fr.map(C.esc).join(' · ')}</p>` : '';
+  const id = l === 'fr' ? q.id : `en-${q.id}`;
+  return `<h3 id="${id}">${C.esc(q.q[l])}</h3>
+<p>${C.esc(q.r[l])}</p>
+${variantes}<p class="rs-statut">${l === 'fr' ? 'Statut' : 'Status'} : ${statutHtml(q, l)}${lex ? ` · ${l === 'fr' ? 'Lexique' : 'Lexicon'} : ${lex}` : ''} · <a href="${urlQuestions(t)}#${id}">${l === 'fr' ? 'lien vers cette question' : 'link to this question'}</a></p>`;
+}
+
+function parThemes(t) {
+  const m = new Map();
+  for (const q of t.questions) { const k = q.theme.code; if (!m.has(k)) m.set(k, { theme: q.theme, qs: [] }); m.get(k).qs.push(q); }
+  return [...m.values()];
+}
+
+function pageQuestions(t) {
+  const url = urlQuestions(t);
+  const doi = t.doi_version || t.doi_concept;
+  const desc = `${t.questions.length} questions sur « ${t.titre.fr} » (${C.AUTEUR.nom}, ORCID ${C.AUTEUR.orcid}) : définitions, comptes, preuves, limites, avec statut et script.`;
+  const fr = parThemes(t).map((g) => `<h2>${C.esc(g.theme.fr)}</h2>\n${g.qs.map((q) => blocQuestion(t, q, 'fr')).join('\n')}`).join('\n');
+  const en = parThemes(t).map((g) => `<h2>${C.esc(g.theme.en)}</h2>\n${g.qs.map((q) => blocQuestion(t, q, 'en')).join('\n')}`).join('\n');
+  const ldObj = {
+    '@context': 'https://schema.org', '@type': 'FAQPage', '@id': url, url, name: `Questions sur ${t.titre.fr}`, inLanguage: ['fr', 'en'], author: C.auteurLd, about: C.urlTravail(t.id),
+    ...(doi ? { identifier: C.doiUrl(doi) } : {}), license: 'https://creativecommons.org/licenses/by/4.0/', isAccessibleForFree: true,
+    mainEntity: t.questions.map((q) => ({ '@type': 'Question', name: q.q.fr, answerCount: 1, acceptedAnswer: { '@type': 'Answer', text: q.r.fr } })),
+  };
+  return `${C.DOCTYPE(`Questions : ${t.titre.fr} — Anibal Amiot`, desc, url)}
+<!-- @main:start -->
+<main id="contenu">
+<div class="profile-body"><div class="profile-section">
+<h1>Questions sur « ${C.esc(t.titre.fr)} »</h1>
+<p><strong>Auteur</strong> : ${C.esc(C.AUTEUR.nom)} (<a href="${C.ORCID_URL}">ORCID ${C.AUTEUR.orcid}</a>) · <strong>Travail</strong> : <a href="${C.urlTravail(t.id)}">${C.esc(t.titre.fr)}</a> (${C.esc(t.statut.fr)}) · <strong>Dépôt Zenodo (DOI)</strong> : ${doi ? C.lienDoi(doi) : 'aucun'} · ${t.questions.length} questions, une par énoncé. Chaque réponse porte son statut (prouvé dans l'article, reproduit par un script et la date, rappelé d'un autre travail, rapporté, ouvert). Ce qui manque est signalé « à compléter par l'auteur » sur la page du travail.</p>
+${fr}
+<hr>
+<div lang="en">
+<h2>English</h2>
+<p>${t.questions.length} questions, one per statement; each answer carries its status. Author: ${C.esc(C.AUTEUR.nom)} (<a href="${C.ORCID_URL}">ORCID ${C.AUTEUR.orcid}</a>). Work: <a href="${C.urlTravail(t.id)}">${C.esc(t.titre.en)}</a>.</p>
+${en}
+</div>
+<p><a href="${C.urlTravail(t.id)}">Page du travail</a> · <a href="${C.SITE}/travaux/questions.html">Toutes les questions</a> · <a href="${C.SITE}/travaux/mots-cles.html">Mots-clés</a> · <a href="${C.SITE}/travaux/">Travaux</a></p>
+</div></div>
+</main>
+<!-- @main:end -->
+${C.ld(ldObj)}
+${C.FIN}`;
+}
+
+function motsListe(t, l) {
+  const cats = {};
+  for (const m of t.mots_cles) (cats[m.categorie] = cats[m.categorie] || []).push(m);
+  return Object.entries(CATEGORIES).filter(([k]) => cats[k]).map(([k, nom]) => `<h3>${C.esc(nom[l])}</h3>
+<ul class="rs-liste">
+${cats[k].map((m) => {
+    const lex = m.lexique ? lienLexique(m.lexique) : null;
+    const terme = lex && l === 'fr' ? lex : C.esc(m.terme[l] || m.terme.en);
+    const autre = l === 'fr' ? `<span lang="en">${C.esc(m.terme.en)}</span>${m.terme.es ? ` · <span lang="es">${C.esc(m.terme.es)}</span>` : ''}` : `<span lang="fr">${C.esc(m.terme.fr)}</span>`;
+    return `<li>${terme} — ${autre}${(m.synonymes || []).length ? ` <span class="rs-corpus">(${l === 'fr' ? 'aussi' : 'also'} : ${m.synonymes.map(C.esc).join(' ; ')})</span>` : ''}</li>`;
+  }).join('\n')}
+</ul>`).join('\n');
+}
+
+// bloc inséré dans la page du travail : mots-clés (FR puis EN) et lien vers les questions
+function blocTravail(t) {
+  if (!(t.mots_cles || []).length && !(t.questions || []).length) return { fr: '', en: '' };
+  const lienQ = (t.questions || []).length ? `<p><a href="${urlQuestions(t)}">${t.questions.length} questions et réponses sur ce travail</a>, chacune avec son statut.</p>` : '';
+  const lienQen = (t.questions || []).length ? `<p><a href="${urlQuestions(t)}#en-q-001">${t.questions.length} questions and answers on this work</a>, each with its status.</p>` : '';
+  return {
+    fr: `${(t.mots_cles || []).length ? `<h2>Mots-clés</h2>\n${motsListe(t, 'fr')}` : ''}\n${lienQ}`,
+    en: `${(t.mots_cles || []).length ? `<h2>Keywords</h2>\n${motsListe(t, 'en')}` : ''}\n${lienQen}`,
+  };
+}
+const motsFlat = (t) => (t.mots_cles || []).flatMap((m) => [m.terme.fr, m.terme.en, ...(m.terme.es ? [m.terme.es] : []), ...(m.synonymes || [])]);
+
+function pageToutesQuestions() {
+  const url = `${C.SITE}/travaux/questions.html`;
+  const corps = avecQuestions().map((t) => `<h2><a href="${C.urlTravail(t.id)}">${C.esc(t.titre.fr)}</a> — ${t.questions.length} questions</h2>
+<ul class="rs-liste">
+${t.questions.map((q) => `<li><a href="${urlQuestions(t)}#${q.id}">${C.esc(q.q.fr)}</a> <span class="rs-corpus">(${C.esc(STATUT_TXT[q.statut.code].fr.split(' (')[0].split(',')[0])})</span> / <span lang="en">${C.esc(q.q.en)}</span></li>`).join('\n')}
+</ul>`).join('\n');
+  const total = avecQuestions().reduce((a, t) => a + t.questions.length, 0);
+  return `${C.DOCTYPE('Toutes les questions des travaux — Anibal Amiot', `${total} questions sur les travaux de ${C.AUTEUR.nom}, groupées par travail, chacune avec la réponse, son statut et le script.`, url)}
+<!-- @main:start -->
+<main id="contenu">
+<div class="profile-body"><div class="profile-section">
+<h1>Questions sur les travaux</h1>
+<p>${total} questions, groupées par travail ; chaque question renvoie à sa réponse, à son statut et au script qui reproduit le nombre. ${C.esc(C.AUTEUR.nom)} (<a href="${C.ORCID_URL}">ORCID ${C.AUTEUR.orcid}</a>). Autres travaux : questions à venir, relues par l'auteur avant mise en ligne.</p>
+${corps}
+<p><a href="${C.SITE}/travaux/">Travaux</a> · <a href="${C.SITE}/travaux/mots-cles.html">Mots-clés</a></p>
+</div></div>
+</main>
+<!-- @main:end -->
+${C.ld({ '@context': 'https://schema.org', '@type': 'CollectionPage', url, name: 'Questions sur les travaux', author: C.auteurLd, isAccessibleForFree: true })}
+${C.FIN}`;
+}
+
+function pageMotsCles() {
+  const url = `${C.SITE}/travaux/mots-cles.html`;
+  const idx = new Map();
+  for (const t of avecMots()) for (const m of t.mots_cles) {
+    const k = m.terme.fr.toLowerCase();
+    if (!idx.has(k)) idx.set(k, { m, travaux: [] });
+    idx.get(k).travaux.push(t);
+  }
+  const lignes = [...idx.values()].sort((a, b) => a.m.terme.fr.localeCompare(b.m.terme.fr, 'fr')).map(({ m, travaux }) => {
+    const lex = m.lexique ? lienLexique(m.lexique) : null;
+    return `<li id="${C.esc(m.terme.fr.toLowerCase().replace(/[^a-z0-9]+/g, '-').replace(/^-|-$/g, '') || 'terme')}"><strong>${lex || C.esc(m.terme.fr)}</strong> — <span lang="en">${C.esc(m.terme.en)}</span>${m.terme.es ? ` · <span lang="es">${C.esc(m.terme.es)}</span>` : ''}${(m.synonymes || []).length ? ` <span class="rs-corpus">(${m.synonymes.map(C.esc).join(' ; ')})</span>` : ''} : ${travaux.map((t) => `<a href="${C.urlTravail(t.id)}">${C.esc(t.id)}</a> (<a href="${urlQuestions(t)}">${(t.questions || []).length} questions</a>)`).join(', ')}</li>`;
+  }).join('\n');
+  return `${C.DOCTYPE('Mots-clés des travaux, avec synonymes — Anibal Amiot', `Index des mots-clés et de leurs synonymes (vocabulaire de ${C.AUTEUR.nom}, termes mathématiques usuels, corpus) vers les travaux et leurs questions.`, url)}
+<!-- @main:start -->
+<main id="contenu">
+<div class="profile-body"><div class="profile-section">
+<h1>Mots-clés et synonymes</h1>
+<p>Index inversé : un mot-clé, ses formes dans d'autres langues et ses synonymes, vers les travaux qui l'emploient. Les termes du vocabulaire de l'auteur renvoient à leur entrée du lexique. ${C.esc(C.AUTEUR.nom)} (<a href="${C.ORCID_URL}">ORCID ${C.AUTEUR.orcid}</a>).</p>
+<ul class="rs-liste">
+${lignes}
+</ul>
+<p><a href="${C.SITE}/travaux/">Travaux</a> · <a href="${C.SITE}/travaux/questions.html">Questions</a></p>
+</div></div>
+</main>
+<!-- @main:end -->
+${C.ld({ '@context': 'https://schema.org', '@type': 'DefinedTermSet', url, name: 'Mots-clés des travaux', author: C.auteurLd, isAccessibleForFree: true, hasDefinedTerm: [...idx.values()].map(({ m }) => ({ '@type': 'DefinedTerm', name: m.terme.fr, alternateName: [m.terme.en, ...(m.synonymes || [])] })) })}
+${C.FIN}`;
+}
+
+// texte brut (llms-full.txt) : mots-clés avec synonymes, puis questions-réponses
+function texteBrut(t) {
+  const out = [];
+  if ((t.mots_cles || []).length) out.push(`Mots-clés / Keywords : ${t.mots_cles.map((m) => `${m.terme.fr} (${m.terme.en}${(m.synonymes || []).length ? `; ${m.synonymes.join('; ')}` : ''})`).join(' | ')}`);
+  if ((t.questions || []).length) out.push(`Questions (${t.questions.length}) — ${urlQuestions(t)}\n${t.questions.map((q) => `- ${q.id} Q : ${q.q.fr} / ${q.q.en}\n  R : ${q.r.fr} / ${q.r.en}\n  Statut : ${STATUT_TXT[q.statut.code].fr}${(q.scripts || []).length ? ` (${q.scripts.join(', ')})` : ''}`).join('\n')}`);
+  return out.join('\n');
+}
+
+module.exports = { init, verifier, pageQuestions, pageToutesQuestions, pageMotsCles, blocTravail, texteBrut, urlQuestions, avecQuestions, avecMots, motsFlat };

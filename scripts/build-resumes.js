@@ -176,6 +176,7 @@ function pageTravail(t, resolus) {
     ...(doi ? { identifier: doiUrl(doi), sameAs: [doiUrl(doi), `https://zenodo.org/records/${doi.split('zenodo.')[1]}`, ...(t.doi_concept && t.doi_concept !== doi ? [doiUrl(t.doi_concept)] : []), ...(t.doi_derniere_version ? [doiUrl(t.doi_derniere_version)] : [])] } : {}),
     ...(licenceUrls(t.licence).length ? { license: licenceUrls(t.licence)[0], ...(t.licence ? { copyrightNotice: t.licence } : {}) } : {}),
     ...(t.dates.version ? { dateModified: t.dates.version } : {}), ...(t.dates.premiere ? { datePublished: t.dates.premiere } : {}),
+    ...(Q.motsFlat(t).length ? { keywords: Q.motsFlat(t) } : {}),
     ...(t.schema === 'SoftwareSourceCode' ? { programmingLanguage: 'Python' } : {}),
     ...(t.depend_de.length ? { isBasedOn: t.depend_de.map(urlTravail) } : {}),
     ...(t.scripts.length ? { hasPart: t.scripts.map(urlScript) } : {}),
@@ -190,6 +191,7 @@ function pageTravail(t, resolus) {
 <h2>Nombres clés, chacun avec son corpus et son statut</h2>
 ${nombresHtml(t, 'fr', resolus)}
 <p lang="en"><em>${esc(t.titre.en)}</em></p>
+${Q.blocTravail(t).fr}
 <h2>Termes de l'auteur</h2>
 ${termesHtml(t, 'fr')}
 ${dependances ? `<h2>Dépendances : travaux cités ou prolongés</h2>\n<ul class="rs-liste">\n${dependances}\n</ul>` : ''}
@@ -203,6 +205,7 @@ ${ac ? `<h2>À compléter par l'auteur</h2>\n${ac}` : ''}
 <p class="rs-texte">${esc(t.resume.en)}</p>
 <h2>Key numbers, each with its corpus and status</h2>
 ${nombresHtml(t, 'en', resolus)}
+${Q.blocTravail(t).en}
 </div>
 <p>Licence du texte de cette page : CC BY 4.0. Source des données : <a href="${SITE}/data/resumes.json">data/resumes.json</a>. <a href="${SITE}/travaux/tableau-resultats-scripts.html">Tableau compte → script → sortie attendue</a> · <a href="${SITE}/llms-full.txt">llms-full.txt</a></p>
 </div></div>
@@ -268,7 +271,7 @@ function pageIndexTravaux(resolusParTravail) {
   const url = `${SITE}/travaux/`;
   const liste = RES.travaux.map((t) => {
     const doi = t.doi_version || t.doi_concept;
-    return `<li><a href="${urlTravail(t.id)}">${esc(t.titre.fr)}</a> — ${TYPE_FR[t.type]} — ${esc(t.statut.fr)} — ${doi ? lienDoi(doi) : 'pas de DOI'} — ${resolusParTravail.get(t.id).length} nombre(s)${t.a_completer.length ? ` — ${t.a_completer.length} à compléter` : ''}</li>`;
+    return `<li><a href="${urlTravail(t.id)}">${esc(t.titre.fr)}</a> — ${TYPE_FR[t.type]} — ${esc(t.statut.fr)} — ${doi ? lienDoi(doi) : 'pas de DOI'} — ${resolusParTravail.get(t.id).length} nombre(s)${(t.questions || []).length ? ` — <a href="${SITE}/travaux/${t.id}-questions.html">${t.questions.length} questions</a>` : ''}${(t.mots_cles || []).length ? ` — mots-clés : ${t.mots_cles.slice(0, 6).map((m) => esc(m.terme.fr)).join(', ')}…` : ''}${t.a_completer.length ? ` — ${t.a_completer.length} à compléter` : ''}</li>`;
   }).join('\n');
   const ldObj = { '@context': 'https://schema.org', '@type': 'ItemList', name: 'Travaux d\'Anibal Edelberto Amiot', url, author: auteurLd,
     itemListElement: RES.travaux.map((t, i) => ({ '@type': 'ListItem', position: i + 1, url: urlTravail(t.id), name: t.titre.fr })) };
@@ -354,7 +357,7 @@ function texteLlms() {
   const parts = [`## Travaux et scripts (résumés, résultats chiffrés, scripts) / Works and scripts\n\nChaque travail : résumé, statut daté, DOI, nombres avec corpus et statut, dépendances, scripts. Chaque script : rôle, commande exacte, sortie attendue, SHA-256, texte brut. Pages statiques sans JavaScript : ${SITE}/travaux/ et ${SITE}/code/. Statuts d'un nombre : « reproduit par un script » (ou relevé dans un journal déposé) ; « compte de l'auteur, non reproduit par un script du dépôt ». Relevé le ${DATE}.`];
   for (const t of RES.travaux) {
     const doi = [t.doi_version && `DOI version ${t.doi_version}`, t.doi_concept && `DOI concept ${t.doi_concept}`].filter(Boolean).join(', ') || 'pas de DOI';
-    parts.push(`### ${t.titre.fr} / ${t.titre.en}\n${AUTEUR.nom} (ORCID ${AUTEUR.orcid}) — ${TYPE_FR[t.type]} — ${t.statut.fr} / ${t.statut.en} — ${doi}${t.licence ? ` — ${t.licence}` : ''}\n${urlTravail(t.id)}\n\n${t.resume.fr}\n\n${t.resume.en}\n\nNombres :\n${R.get(t.id).map((n) => `- ${n.texte.fr}${n.texte.en && n.texte.en !== n.texte.fr ? ` / ${n.texte.en}` : ''} [corpus : ${n.corpus.fr}] — ${n.statut.fr}`).join('\n') || '- (aucun)'}${t.depend_de.length ? `\n\nDépendances : ${t.depend_de.map(urlTravail).join(' ; ')}` : ''}${t.scripts.length ? `\nScripts : ${t.scripts.map(urlScript).join(' ; ')}` : ''}${t.a_completer.length ? `\n\nÀ compléter par l'auteur :\n${t.a_completer.map((x) => `- ${x}`).join('\n')}` : ''}`);
+    parts.push(`### ${t.titre.fr} / ${t.titre.en}\n${AUTEUR.nom} (ORCID ${AUTEUR.orcid}) — ${TYPE_FR[t.type]} — ${t.statut.fr} / ${t.statut.en} — ${doi}${t.licence ? ` — ${t.licence}` : ''}\n${urlTravail(t.id)}\n\n${t.resume.fr}\n\n${t.resume.en}\n\nNombres :\n${R.get(t.id).map((n) => `- ${n.texte.fr}${n.texte.en && n.texte.en !== n.texte.fr ? ` / ${n.texte.en}` : ''} [corpus : ${n.corpus.fr}] — ${n.statut.fr}`).join('\n') || '- (aucun)'}${t.depend_de.length ? `\n\nDépendances : ${t.depend_de.map(urlTravail).join(' ; ')}` : ''}${t.scripts.length ? `\nScripts : ${t.scripts.map(urlScript).join(' ; ')}` : ''}${t.a_completer.length ? `\n\nÀ compléter par l'auteur :\n${t.a_completer.map((x) => `- ${x}`).join('\n')}` : ''}${Q.texteBrut(t) ? `\n\n${Q.texteBrut(t)}` : ''}`);
   }
   parts.push(`### Scripts\n${SCR.scripts.map((s) => `- ${s.nom} — ${s.role.fr} Commande : ${s.commande} (dossier ${s.repertoire}). SHA-256 ${s.sha256}. ${urlScript(s.id)} ; texte brut ${SITE}/${s.raw}`).join('\n')}`);
   parts.push(`### Tableau compte du texte → script → sortie attendue → statut\n${SITE}/travaux/tableau-resultats-scripts.html\n\n${lire(STATUT_MD).replace(/^# .*\n+/, '')}`);
@@ -379,10 +382,17 @@ const IA = /\b(claude|anthropic|chatgpt|openai|gpt-?\d|gemini|copilot|llama|mist
 const EMAIL = /[A-Za-z0-9._%+-]+@[A-Za-z0-9.-]+\.[A-Za-z]{2,}/;
 const verifie = process.argv.includes('--verifie');
 
+const Q = require('./questions-travaux.js');
+Q.init({ SITE, RES, SCR, esc, AUTEUR, ORCID_URL, DOCTYPE, FIN, ld, auteurLd, urlTravail, urlScript, doiUrl, lienDoi, lexParAncre, scrParId, echec });
+
 function main() {
   const R = resolusTous();
+  Q.verifier();
   const pages = new Map();
   for (const t of RES.travaux) { verifierDoi(t); pages.set(`travaux/${t.id}.html`, pageTravail(t, R.get(t.id))); }
+  for (const t of Q.avecQuestions()) pages.set(`travaux/${t.id}-questions.html`, Q.pageQuestions(t));
+  if (Q.avecQuestions().length) pages.set('travaux/questions.html', Q.pageToutesQuestions());
+  if (Q.avecMots().length) pages.set('travaux/mots-cles.html', Q.pageMotsCles());
   pages.set('travaux/index.html', pageIndexTravaux(R));
   pages.set('travaux/tableau-resultats-scripts.html', pageTableau());
   for (const s of SCR.scripts) pages.set(`code/${s.id}.html`, pageScript(s));
@@ -457,4 +467,4 @@ function main() {
   console.log(verifie ? 'Résumés et scripts à jour.' : 'Pages écrites. Puis : node scripts/build-header.js');
 }
 if (require.main === module) main();
-module.exports = { texteLlms, zoneLlms, pagesUrls: () => [...RES.travaux.map((t) => `travaux/${t.id}.html`), 'travaux/index.html', 'travaux/tableau-resultats-scripts.html', ...SCR.scripts.map((s) => `code/${s.id}.html`), 'code/index.html'] };
+module.exports = { texteLlms, zoneLlms, pagesUrls: () => [...RES.travaux.map((t) => `travaux/${t.id}.html`), 'travaux/index.html', 'travaux/tableau-resultats-scripts.html', ...Q.avecQuestions().map((t) => `travaux/${t.id}-questions.html`), ...(Q.avecQuestions().length ? ['travaux/questions.html'] : []), ...(Q.avecMots().length ? ['travaux/mots-cles.html'] : []), ...SCR.scripts.map((s) => `code/${s.id}.html`), 'code/index.html'] };
