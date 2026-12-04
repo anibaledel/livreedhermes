@@ -1892,8 +1892,8 @@
       "nom": "a400466.py",
       "source": "docs/sources/2026-12-04/sous-ensembles-a400466/a400466.py",
       "role": {
-        "fr": "Calcule le nombre de sous-ensembles S de ℤ/nℤ tels que S = −S et 2S ⊆ S (suite A400466 de l'OEIS) par la formule des arbres sur le graphe fonctionnel, avec un contrôle par force brute pour n ≤ 20 et le générateur du fichier b.",
-        "en": "Computes the number of subsets S of ℤ/nℤ with S = −S and 2S ⊆ S (OEIS sequence A400466) by the tree formula over the functional graph, with a brute-force check for n ≤ 20 and the b-file generator."
+        "fr": "Calcule le nombre de sous-ensembles S de ℤ/nℤ tels que S = −S et 2S ⊆ S par la formule des arbres sur le graphe fonctionnel, avec un contrôle par force brute pour n ≤ 20 et le générateur du fichier b.",
+        "en": "Computes the number of subsets S of ℤ/nℤ with S = −S and 2S ⊆ S by the tree formula over the functional graph, with a brute-force check for n ≤ 20 and the b-file generator."
       },
       "entrees": {
         "fr": "Aucune (calcul pur) ; avec un argument, écrit le fichier b jusqu'à n.",
@@ -1907,7 +1907,7 @@
       ],
       "reproduit": [
         {
-          "corpus": "n de 1 à 45 (b-file jusqu'à 200)",
+          "corpus": "n de 1 à 45 (fichier b jusqu'à 200)",
           "fr": "termes 2, 3, 4, 4, 4, 9, 4, 7, 8, 15, 4, 24, … ; contrôle par force brute pour n ≤ 20 : ok",
           "en": "terms 2, 3, 4, 4, 4, 9, 4, 7, 8, 15, 4, 24, …; brute-force check for n ≤ 20: ok"
         }
