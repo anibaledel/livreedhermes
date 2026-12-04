@@ -1,0 +1,54 @@
+{
+  "_doc": "Soumissions à des revues, relevées le 4 déc. 2026 dans la boîte de réception de l'auteur (lecture seule, autorisée par le prompt 383) et dans le dépôt. Une entrée par travail ; chaque fait porte sa source (date et objet du message, ou fichier du dépôt). Rien n'est déduit : un travail absent d'ici est « inconnu — à demander à Anibal ». La recherche dans la boîte a porté sur les noms de revues et de plateformes (Taylor & Francis, Editorial Manager, ManuscriptCentral, IACR ePrint, OEIS, RPM) et sur les mots « manuscript » et « submission » ; elle n'est pas exhaustive. Aucune adresse de courriel n'est recopiée ici.",
+  "releve": "2026-12-04",
+  "travaux": {
+    "note-jma-demi-decalage": [
+      {"revue": "Journal of Mathematics and the Arts (Taylor & Francis)", "identifiant": "267148025", "titre_soumis": "A half-shift criterion on three-colour 12 × 12 grids, and its restriction on the cube",
+       "faits": [
+         {"date": "2026-09-20", "fait": "soumission reçue", "source": "message « Submission received for Journal of Mathematics and the Arts (Submission ID: 267148025) », 20 sept. 2026 18:43 UTC"},
+         {"date": "2026-11-22", "fait": "décision : refus en l'état, resoumission substantiellement révisée bienvenue avant le 21 mai 2027 (éditrice : Joy Ko ; cinq points : lisibilité du système Jacquard, objets, vocabulaire, littérature, sections à alléger)", "source": "message « Journal Of Mathematics And The Arts - Decision on Manuscript ID 267148025 », 22 nov. 2026"},
+         {"date": "2026-11-24", "fait": "rappel du portail : révision incomplète", "source": "message « Incomplete submission to Journal of Mathematics and the Arts, ID: 267148025 », 24 nov. 2026"},
+         {"date": "2026-11-28", "fait": "version révisée reçue sous le même identifiant ; lettre de réponse point par point envoyée à l'éditrice trois minutes plus tard", "source": "message « Submission received … (Submission ID: 267148025) », 28 nov. 2026 11:03 UTC ; réponse envoyée le même jour 11:06 UTC"}
+       ],
+       "statut": "version révisée resoumise le 28 nov. 2026 ; aucune décision lue depuis"}
+    ],
+    "croix-ansee-mm": [
+      {"revue": "Mathematics Magazine (Taylor & Francis)", "identifiant": "262890732 ; Ms. No. MATHMAG-D-26-00372R1", "titre_soumis": "The Ansate Cross: A Self-Constructing Method for Order-6 Magic Squares ; titre révisé : The Ansate Cross: Even-Order Realisation and Singly Even Colour Symmetry",
+       "faits": [
+         {"date": "2026-09-21", "fait": "soumission reçue", "source": "message « Submission received for Mathematics Magazine (Submission ID: 262890732) », 21 sept. 2026 02:02 UTC"},
+         {"date": "2026-09-26", "fait": "révision R1 reçue", "source": "message « Revised submission received … 262890732.R1 », 26 sept. 2026"},
+         {"date": "2026-10-22", "fait": "lettre de l'éditeur (Gordon Williams) : la soumission « montre quelque promesse » ; changement demandé avant l'examen par des rapporteurs : figures lisibles en noir et blanc, sans caducée ; révision due le 6 déc. 2026", "source": "lettre Editorial Manager du 22 oct. 2026, citée dans le message du 17 nov. 2026"},
+         {"date": "2026-10-23", "fait": "révision R2 reçue (titre : The Ansate Cross and the Four-Map Construction of Even-Order Magic Square)", "source": "message « Revised submission received … 262890732.R2 », 23 oct. 2026"},
+         {"date": "2026-11-01", "fait": "liste des changements envoyée (révision 222, titre révisé) ; version finale envoyée le 17 nov. avec demande d'examen le 9 déc.", "source": "messages de l'auteur à l'éditeur, 1er et 17 nov. 2026"},
+         {"date": "2026-11-17", "fait": "bureau éditorial : « le statut est : avec l'éditeur »", "source": "message « Re: Please Revise Your Submission #TrackingId:28770246 », 17 nov. 2026 ; dernier message du bureau, 18 nov. 2026 (continuer sur l'autre fil)"}
+       ],
+       "statut": "avec l'éditeur depuis le 17 nov. 2026 ; aucune décision lue ; révision due le 6 déc. 2026"}
+    ],
+    "croix-ansee-article": [
+      {"revue": "Revista do Professor de Matemática (RPM, Sociedade Brasileira de Matemática)", "identifiant": "inconnu", "titre_soumis": "« Ansate cross », remplacé le 10 oct. 2026 par « Um protocolo pontual para quadrados mágicos de ordem par » (version en portugais, DOI de concept 10.5281/zenodo.23269974)",
+       "faits": [
+         {"date": "2026-09-22", "fait": "le comité informe que l'article soumis est reporté à l'édition 115 (réunion sans date)", "source": "message « Atualização - RPM », 22 sept. 2026"},
+         {"date": "2026-10-10", "fait": "l'auteur demande de remplacer l'article par le protocole ponctuel (version 1.1, 10.5281/zenodo.23270595) ; version avec schémas envoyée le 13 oct. ; remplacement fait le 20 oct.", "source": "messages « Re: Atualização - RPM », 10, 13 et 20 oct. 2026"},
+         {"date": "2026-10-23", "fait": "l'auteur demande le retrait de l'article de l'évaluation ; le 30 oct. le comité demande de confirmer le titre à retirer", "source": "messages « Re: Atualização - RPM », 23 et 30 oct. 2026 ; confirmation du retrait : non lue"}
+       ],
+       "statut": "retrait demandé le 23 oct. 2026 ; confirmation du retrait non lue"},
+      {"revue": "voir croix-ansee-mm", "identifiant": "262890732", "titre_soumis": "la révision 222/223 porte le titre du manuscrit révisé soumis à Mathematics Magazine",
+       "faits": [{"date": "2026-11-01", "fait": "la lettre de révision du 1ᵉʳ nov. donne pour titre révisé « The Ansate Cross: Even-Order Realisation and Singly Even Colour Symmetry » (révision 222) et cite un dépôt Zenodo ; la révision 223.1 publiée sur Zenodo porte ce titre", "source": "message du 1ᵉʳ nov. 2026 à l'éditeur ; fiche Zenodo 24706412"}],
+       "statut": "même titre que le manuscrit en évaluation (voir croix-ansee-mm) : point à vérifier"}
+    ],
+    "carter-grids": [
+      {"revue": "IACR Cryptology ePrint Archive", "identifiant": "xxxx/111584 ; xxxx/111673 ; xxxx/111675", "titre_soumis": "trois titres : « Modular Geometric Steganography via Dual Referents… » ; « Carter Grids: Grammar-Based Steganographic Encoding with Key-Derived Three-Category Block Structure » ; « Carter Grids: Referent-Parameterised Steganographic Encoding with Key-Derived Block Grammar »",
+       "faits": [
+         {"date": "2026-09-10", "fait": "xxxx/111584 refusé (critères de l'archive : clair, autonome, nouveau, avec preuves)", "source": "message « Cryptology ePrint Archive: Submission xxxx/111584 rejected », 10 sept. 2026"},
+         {"date": "2026-09-13", "fait": "xxxx/111673 refusé (mêmes critères ; « ePrint n'est pas une revue »)", "source": "message « … Submission xxxx/111673 rejected », 13 sept. 2026"},
+         {"date": "2026-09-14", "fait": "xxxx/111675 refusé (« contribution à la cryptologie peu claire ou insuffisante »)", "source": "message « … Submission xxxx/111675 rejected », 14 sept. 2026"}
+       ],
+       "statut": "trois soumissions refusées par ePrint en septembre 2026"}
+    ],
+    "sous-ensembles-negation-doublement": [
+      {"revue": "OEIS", "identifiant": "suite proposée, référence retirée", "titre_soumis": "suite du nombre de sous-ensembles stables par négation et doublement",
+       "faits": [{"date": "2026-12-04", "fait": "le dépôt note que la suite OEIS a été retirée (contrôle des DOI périmés : « suite retirée de l'OEIS ») ; un compte OEIS existe dans la boîte (message de bienvenue)", "source": "tools/check_doi_perimes.mjs ; message « Welcome to the OEIS »"}],
+       "statut": "suite retirée de l'OEIS d'après le dépôt ; détails non lus dans la boîte"}
+    ]
+  }
+}
