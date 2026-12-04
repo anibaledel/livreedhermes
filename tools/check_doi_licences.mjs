@@ -59,7 +59,8 @@ const PAGES_DEPOT_BY = new Set(REGISTRE.depots.filter((r) => r.page && (r.licenc
 const RES = JSON.parse(fs.readFileSync(path.join(RACINE, 'data/resumes.json'), 'utf8'));
 const SCR = JSON.parse(fs.readFileSync(path.join(RACINE, 'data/scripts.json'), 'utf8'));
 // Décision d'Anibal (2026-12-04, prompt 373) : licences.html est la page des licences du site ; elle cite CC BY 4.0 pour les articles qui le portent.
-for (const f of ['licences.html', 'licence-commerciale.html', 'travaux/index.html', 'travaux/tableau-resultats-scripts.html', 'code/index.html', ...RES.travaux.map((x) => `travaux/${x.id}.html`), ...SCR.scripts.map((x) => `code/${x.id}.html`)]) PAGES_DEPOT_BY.add(f);
+// Décision d'Anibal (2026-12-04, prompts 368/370) : les pages de questions et de mots-clés engendrées depuis data/resumes.json portent la licence du texte (CC BY 4.0) comme les pages de résumés.
+for (const f of ['licences.html', 'licence-commerciale.html', 'travaux/questions.html', 'travaux/mots-cles.html', ...RES.travaux.filter((x) => (x.questions || []).length).map((x) => `travaux/${x.id}-questions.html`), 'travaux/index.html', 'travaux/tableau-resultats-scripts.html', 'code/index.html', ...RES.travaux.map((x) => `travaux/${x.id}.html`), ...SCR.scripts.map((x) => `code/${x.id}.html`)]) PAGES_DEPOT_BY.add(f);
 const NOUVELLES = new RegExp(`^(${Object.keys(DECLAREES).filter((c) => !DECLAREES[c].hexagrammes).join('|')})/`);
 
 function pages(dir, acc = []) {

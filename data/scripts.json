@@ -1676,6 +1676,107 @@
       "sha256": "47064f751df7ae34b08aacd70009719a470611d771ccbe1bda2852979ac8c24a",
       "octets": 3962,
       "raw": "code/raw/rebuild_four_axes.py"
+    },
+    {
+      "id": "verify_doublement_structure",
+      "nom": "verify_doublement_structure.py",
+      "source": "docs/sources/2026-12-04/doublement-v3/verify_doublement_structure.py",
+      "role": {
+        "fr": "Construit le graphe fonctionnel du doublement au quotient du signe pour 1 ≤ n ≤ 200 et le compare à la structure prédite (cœur cyclique, arbres universels).",
+        "en": "Builds the functional graph of sign-quotiented doubling for 1 ≤ n ≤ 200 and compares it with the predicted structure (cyclic core, universal trees)."
+      },
+      "entrees": {
+        "fr": "Aucune (calcul pur).",
+        "en": "None (pure computation)."
+      },
+      "repertoire": "doublement-v3",
+      "commande": "python3 verify_doublement_structure.py",
+      "sortie_attendue": [
+        "checked 200 graphs",
+        "mismatches 0",
+        "0 structural mismatches for 1 <= n <= 200"
+      ],
+      "reproduit": [
+        {
+          "corpus": "graphes de n = 1 à 200",
+          "fr": "200 graphes vérifiés, 0 écart de structure",
+          "en": "200 graphs checked, 0 structural mismatch"
+        }
+      ],
+      "duree": {
+        "valeur_s": 0.1,
+        "machine": {
+          "fr": "conteneur de session, 4 déc. 2026",
+          "en": "session container, 4 Dec 2026"
+        }
+      },
+      "dependances": [
+        "Python 3 (bibliothèque standard)"
+      ],
+      "statut": {
+        "fr": "relancé le 4 déc. 2026 (0 écart) ; script de l'auteur ; en-tête SPDX ajouté le 4 déc. 2026, code inchangé (SHA-256 sans l'en-tête : 74c79b1d1a6c…)",
+        "en": "rerun on 4 Dec 2026 (0 discrepancy); the author's script; SPDX header added on 4 Dec 2026, code unchanged (SHA-256 without the header: 74c79b1d1a6c…)"
+      },
+      "travaux": [
+        "doublement-modulo-n"
+      ],
+      "licence": "AGPL-3.0-only",
+      "notes": {},
+      "sha256": "363ab3f4826f8f9b752c1524e8657a015b8f9db275612808a82af162b96520ac",
+      "octets": 3015,
+      "raw": "code/raw/verify_doublement_structure.py"
+    },
+    {
+      "id": "verify_doublement_polynomials",
+      "nom": "verify_doublement_polynomials.py",
+      "source": "docs/sources/2026-12-04/doublement-v3/verify_doublement_polynomials.py",
+      "role": {
+        "fr": "Vérifie la factorisation du polynôme générateur des sous-ensembles stables par le doublement pour 1 ≤ n ≤ 200 et écrit le fichier CSV des degrés et totaux.",
+        "en": "Checks the factorisation of the generating polynomial of the subsets closed under doubling for 1 ≤ n ≤ 200 and writes the CSV of degrees and totals."
+      },
+      "entrees": {
+        "fr": "Aucune (calcul pur) ; sortie : doublement_polynomial_verification_n1_200.csv.",
+        "en": "None (pure computation); output: doublement_polynomial_verification_n1_200.csv."
+      },
+      "repertoire": "doublement-v3",
+      "commande": "python3 verify_doublement_polynomials.py",
+      "sortie_attendue": [
+        "checked 200 polynomials",
+        "mismatches 0",
+        "max degree 101"
+      ],
+      "reproduit": [
+        {
+          "corpus": "polynômes de n = 1 à 200",
+          "fr": "200 polynômes vérifiés, 0 écart, degré maximal 101",
+          "en": "200 polynomials checked, 0 mismatch, maximum degree 101"
+        }
+      ],
+      "duree": {
+        "valeur_s": 0.2,
+        "machine": {
+          "fr": "conteneur de session, 4 déc. 2026",
+          "en": "session container, 4 Dec 2026"
+        }
+      },
+      "dependances": [
+        "Python 3 (bibliothèque standard)"
+      ],
+      "statut": {
+        "fr": "relancé le 4 déc. 2026 (0 écart) ; script de l'auteur ; en-tête SPDX ajouté le 4 déc. 2026, code inchangé (SHA-256 sans l'en-tête : 306538f50803…)",
+        "en": "rerun on 4 Dec 2026 (0 discrepancy); the author's script; SPDX header added on 4 Dec 2026, code unchanged (SHA-256 without the header: 306538f50803…)"
+      },
+      "travaux": [
+        "doublement-modulo-n"
+      ],
+      "licence": "AGPL-3.0-only",
+      "notes": {
+        "fr": "Le script écrit son CSV sous /mnt/data/ (ligne 151 avec l'en-tête) : ce dossier doit exister, ou la ligne doit être changée. Relancé le 4 déc. 2026 avec le chemin changé : le CSV produit est identique, octet pour octet, à celui du dépôt.",
+        "en": "The script writes its CSV under /mnt/data/ (line 151 with the header): that folder must exist, or the line must be changed. Rerun on 4 Dec 2026 with the path changed: the CSV produced is identical, byte for byte, to the deposit's."
+      },
+      "sha256": "d70606482fab9822e713da1ce15f047926c28cdb336ffc50efda82ca94b139d5",
+      "octets": 4155,
+      "raw": "code/raw/verify_doublement_polynomials.py"
     }
   ]
 }

@@ -1,6 +1,6 @@
 {
  "format_version": "1.0",
- "generated_at_utc": "2026-12-04T05:46:14Z",
+ "generated_at_utc": "2026-12-04T08:22:33Z",
  "generator_tool": "tools/index_codes.mjs",
  "_doc": "L'index des scripts du dépôt (tools/, scripts/, docs/sources/). Chaque champ est relu dans le dépôt par tools/index_codes.mjs, sauf les durées (toujours avec leur machine), l'arborescence requise et les dépôts hors instantané, déclarés dans ce script. zenodo : les fichiers du même nom dans l'instantané data/zenodo/depots.json, meme_octet nommément. Les résultats que ces scripts reproduisent, avec la ligne qu'ils impriment : data/resultats-etablis.json. Lis plutôt que de recalculer ; si tu recalcules, compare ta sortie à la ligne du journal déposé, toutes lignes sauf la dernière (la durée).",
  "site": "https://anibal-amiot.com/",
@@ -9,10 +9,10 @@
   "recupere_le_utc": "2026-12-04T00:00:00+00:00"
  },
  "comptes": {
-  "scripts": 462,
+  "scripts": 465,
   "sans_licence_declaree": 82,
   "deposes_meme_octet": 16,
-  "deposes_octet_different": 5,
+  "deposes_octet_different": 7,
   "depose_absent_du_depot": 14
  },
  "codes": [
@@ -1679,6 +1679,54 @@
    "zenodo": []
   },
   {
+   "chemin": "docs/sources/2026-12-04/doublement-v3/verify_doublement_polynomials.py",
+   "adresse": "https://anibal-amiot.com/docs/sources/2026-12-04/doublement-v3/verify_doublement_polynomials.py",
+   "octets": 4155,
+   "sha256": "d70606482fab9822e713da1ce15f047926c28cdb336ffc50efda82ca94b139d5",
+   "md5": "1a00505f1fcfd6dfbcb7c1e6bd993b13",
+   "licence_declaree": true,
+   "licence": "SPDX-License-Identifier: AGPL-3.0-only",
+   "role": "Copyright (C) 2026 Anibal Edelberto Amiot Date des travaux : 1er octobre 2026 (version V3) ; en-tête ajouté le 4 décembre 2026, code inchangé",
+   "lit": [],
+   "ecrit": null,
+   "durees": [],
+   "arborescence_requise": null,
+   "zenodo": [
+    {
+     "depot": "10.5281/zenodo.23088601",
+     "enregistrement": "23102045",
+     "version": "1.1.1",
+     "fichier": "verify_doublement_polynomials.py",
+     "md5_depose": "5b1c1f6ba397509c9ef17cc92a82e5d6",
+     "meme_octet": false
+    }
+   ]
+  },
+  {
+   "chemin": "docs/sources/2026-12-04/doublement-v3/verify_doublement_structure.py",
+   "adresse": "https://anibal-amiot.com/docs/sources/2026-12-04/doublement-v3/verify_doublement_structure.py",
+   "octets": 3015,
+   "sha256": "363ab3f4826f8f9b752c1524e8657a015b8f9db275612808a82af162b96520ac",
+   "md5": "42b6802bd221229e8271a53766ae878b",
+   "licence_declaree": true,
+   "licence": "SPDX-License-Identifier: AGPL-3.0-only",
+   "role": "Copyright (C) 2026 Anibal Edelberto Amiot Date des travaux : 1er octobre 2026 (version V3) ; en-tête ajouté le 4 décembre 2026, code inchangé",
+   "lit": [],
+   "ecrit": null,
+   "durees": [],
+   "arborescence_requise": null,
+   "zenodo": [
+    {
+     "depot": "10.5281/zenodo.23088601",
+     "enregistrement": "23102045",
+     "version": "1.1.1",
+     "fichier": "verify_doublement_structure.py",
+     "md5_depose": "ca71620a66266d75b1f0e4b44e1207e1",
+     "meme_octet": false
+    }
+   ]
+  },
+  {
    "chemin": "scripts/_debug_grids.mjs",
    "adresse": "https://anibal-amiot.com/scripts/_debug_grids.mjs",
    "octets": 3052,
@@ -1965,9 +2013,9 @@
   {
    "chemin": "scripts/build-resumes.js",
    "adresse": "https://anibal-amiot.com/scripts/build-resumes.js",
-   "octets": 34658,
-   "sha256": "17225746390993d1866ff6d32b3d3dc4cb56d5794db933279a7520f752289069",
-   "md5": "21e1a8388ba1cecd422b58be155c4c72",
+   "octets": 35753,
+   "sha256": "8ed2231ae18413f11004d1c4370b4b18277fc666a3b6b09eed5def32a72d663f",
+   "md5": "c031ca580428c5e3a6d8d6e5b173965c",
    "licence_declaree": true,
    "licence": "AGPL v3 / licence commerciale sur demande",
    "role": "résumés des travaux et des scripts, lisibles par une IA sans accès à Zenodo (prompt 353).",
@@ -2641,6 +2689,21 @@
    "zenodo": []
   },
   {
+   "chemin": "scripts/questions-travaux.js",
+   "adresse": "https://anibal-amiot.com/scripts/questions-travaux.js",
+   "octets": 14303,
+   "sha256": "1052bf24a3cedf79c894d1bd2078aae450c8ffc40f185429ec7c938e171298df",
+   "md5": "96079785a5ed3558baa6c670163f82aa",
+   "licence_declaree": true,
+   "licence": "SPDX-License-Identifier: AGPL-3.0-only",
+   "role": "Copyright (C) 2026 Anibal Edelberto Amiot Date des travaux : 4 décembre 2026 questions-travaux.js — questions et mots-clés des travaux (prompts 368 et 370) : pages /travaux/<id>-questions.html, /travaux/questions.html, /travaux/mots-cles…",
+   "lit": [],
+   "ecrit": null,
+   "durees": [],
+   "arborescence_requise": null,
+   "zenodo": []
+  },
+  {
    "chemin": "scripts/queue-alt.js",
    "adresse": "https://anibal-amiot.com/scripts/queue-alt.js",
    "octets": 1115,
@@ -3213,9 +3276,9 @@
   {
    "chemin": "tools/check_doi_licences.mjs",
    "adresse": "https://anibal-amiot.com/tools/check_doi_licences.mjs",
-   "octets": 6440,
-   "sha256": "d73abc3da144ec59fa2c968001142f5a382ae66498ae48677696df11f0005dc7",
-   "md5": "abf0310e53d8b9d5d8596cab43ea4473",
+   "octets": 6796,
+   "sha256": "43952eb3c72a12d8c0bf08c674d62fb581bef5d8d216306827b20ea219ae276e",
+   "md5": "4ba6600293152f245cad6294e452f2ec",
    "licence_declaree": true,
    "licence": "AGPL v3 / licence commerciale sur demande : anibaledel@gmail.com",
    "role": "Test de non-régression écrit pour le lot « six langues » : ajouter deux - CC BY 4.0 ne figure QUE sur les listes des dépôts Zenodo (travaux.html et ses traductions, engendrées par scripts/build-travaux.js) : c'est la NE PAS « NORMALISER …",
@@ -7781,7 +7844,9 @@
    "version": "1.1.1",
    "fichier": "verify_doublement_polynomials.py",
    "md5_depose": "5b1c1f6ba397509c9ef17cc92a82e5d6",
-   "homonymes_aux_octets_differents": []
+   "homonymes_aux_octets_differents": [
+    "docs/sources/2026-12-04/doublement-v3/verify_doublement_polynomials.py"
+   ]
   },
   {
    "depot": "10.5281/zenodo.23088601",
@@ -7789,7 +7854,9 @@
    "version": "1.1.1",
    "fichier": "verify_doublement_structure.py",
    "md5_depose": "ca71620a66266d75b1f0e4b44e1207e1",
-   "homonymes_aux_octets_differents": []
+   "homonymes_aux_octets_differents": [
+    "docs/sources/2026-12-04/doublement-v3/verify_doublement_structure.py"
+   ]
   },
   {
    "depot": "10.5281/zenodo.23102264",

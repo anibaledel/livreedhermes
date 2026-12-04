@@ -816,7 +816,2004 @@
         "check_six_levels"
       ],
       "a_completer": [
-        "date de soumission et numéro : à compléter par l'auteur (« soumis le [date], n° … »)"
+        "date de soumission et numéro : à compléter par l'auteur (« soumis le [date], n° … »)",
+        "questions q-016, q-021, q-033, q-036, q-037, q-040, q-041, q-042, q-044, q-049, q-051, q-056 : le 369 écrit « [script] » sans le nommer ; le script indiqué est celui que j'ai rattaché d'après les sorties du paquet v1.1 : à confirmer"
+      ],
+      "questions": [
+        {
+          "id": "q-001",
+          "theme": {
+            "fr": "Objet et vocabulaire",
+            "en": "Object and vocabulary",
+            "code": "A"
+          },
+          "q": {
+            "fr": "Qu'est-ce qu'un « unified pattern » ?",
+            "en": "What is a 'unified pattern'?"
+          },
+          "r": {
+            "fr": "champ périodique à trois teintes, trois aires égales, tel que la translation de demi-période (σ) revient à échanger deux teintes, la troisième fixe. §1, §6.",
+            "en": "A periodic three-tint field with three equal areas such that the half-period translation (σ) amounts to exchanging two tints, the third staying fixed. §1, §6."
+          },
+          "statut": {
+            "code": "definition",
+            "brut": "[prouvé/définition datée]"
+          },
+          "scripts": [],
+          "lexique": [
+            "unifie-pattern-unifie"
+          ],
+          "source": "369-questions-unified-patterns-v0.27.md, n° 1"
+        },
+        {
+          "id": "q-002",
+          "theme": {
+            "fr": "Objet et vocabulaire",
+            "en": "Object and vocabulary",
+            "code": "A"
+          },
+          "q": {
+            "fr": "Quelle différence entre « unifié » et « équilibré par tiers » ?",
+            "en": "What is the difference between 'unified' and 'third-balanced'?"
+          },
+          "r": {
+            "fr": "l'équilibre n'implique pas la symétrie ; le témoin de la source 2 le montre. §6.",
+            "en": "Balance does not imply symmetry; the witness of source 2 shows it. §6."
+          },
+          "statut": {
+            "code": "script",
+            "brut": "[script contre_exemple.py]"
+          },
+          "scripts": [
+            "contre_exemple"
+          ],
+          "lexique": [
+            "unifie-pattern-unifie"
+          ],
+          "source": "369-questions-unified-patterns-v0.27.md, n° 2"
+        },
+        {
+          "id": "q-003",
+          "theme": {
+            "fr": "Objet et vocabulaire",
+            "en": "Object and vocabulary",
+            "code": "A"
+          },
+          "q": {
+            "fr": "Qu'est-ce que la « loi du tiers » ?",
+            "en": "What is the 'law of thirds'?"
+          },
+          "r": {
+            "fr": "6/6/12/12 d'un carré d'ordre 6 devient 12/12/12 après réunion des deux petites classes ; définition datée du 3 déc. 2026 (lexique). §4.",
+            "en": "The 6/6/12/12 split of an order-6 magic square becomes 12/12/12 once the two small classes are merged; dated definition of 3 Dec 2026 (lexicon). §4."
+          },
+          "statut": {
+            "code": "definition",
+            "brut": "[définition]"
+          },
+          "scripts": [],
+          "lexique": [
+            "loi-du-tiers"
+          ],
+          "source": "369-questions-unified-patterns-v0.27.md, n° 3"
+        },
+        {
+          "id": "q-004",
+          "theme": {
+            "fr": "Objet et vocabulaire",
+            "en": "Object and vocabulary",
+            "code": "A"
+          },
+          "q": {
+            "fr": "Quels sont les trois sens de « tiers » ?",
+            "en": "What are the three meanings of 'third'?"
+          },
+          "r": {
+            "fr": "loi du tiers (aires), tiers régionaux (losange |x|+|y| ≤ r), tiers sectoriels (article ultérieur). §4.",
+            "en": "Law of thirds (areas), regional thirds (the rhombus |x|+|y| ≤ r), sector thirds (later article). §4."
+          },
+          "statut": {
+            "code": "definition",
+            "brut": "[définition]"
+          },
+          "scripts": [],
+          "lexique": [
+            "loi-du-tiers",
+            "tiers-sectoriels"
+          ],
+          "source": "369-questions-unified-patterns-v0.27.md, n° 4"
+        },
+        {
+          "id": "q-005",
+          "theme": {
+            "fr": "Objet et vocabulaire",
+            "en": "Object and vocabulary",
+            "code": "A"
+          },
+          "q": {
+            "fr": "« Jacquard » désigne-t-il un tissage ?",
+            "en": "Does 'Jacquard' denote a weave?"
+          },
+          "r": {
+            "fr": "non : une filiation du système à cartes, pas une structure tissée. §1.",
+            "en": "No: a lineage of the card system, not a woven structure. §1."
+          },
+          "statut": {
+            "code": "article",
+            "brut": "(énoncé du texte)"
+          },
+          "scripts": [],
+          "lexique": [
+            "tissage-jacquard"
+          ],
+          "source": "369-questions-unified-patterns-v0.27.md, n° 5"
+        },
+        {
+          "id": "q-006",
+          "theme": {
+            "fr": "Objet et vocabulaire",
+            "en": "Object and vocabulary",
+            "code": "A"
+          },
+          "q": {
+            "fr": "Que veut dire « mut » ?",
+            "en": "What does 'mut' mean?"
+          },
+          "r": {
+            "fr": "décalage d'une demi-période (D*, P*). §7.",
+            "en": "A shift by half a period (D*, P*). §7."
+          },
+          "statut": {
+            "code": "definition",
+            "brut": "[définition]"
+          },
+          "scripts": [],
+          "lexique": [
+            "mut-mutant"
+          ],
+          "source": "369-questions-unified-patterns-v0.27.md, n° 6"
+        },
+        {
+          "id": "q-007",
+          "theme": {
+            "fr": "Objet et vocabulaire",
+            "en": "Object and vocabulary",
+            "code": "A"
+          },
+          "q": {
+            "fr": "Quels antécédents (Carus, symétrie colorée, tissus isonémaux, Griswold) ?",
+            "en": "What are the antecedents (Carus, colour symmetry, isonemal fabrics, Griswold)?"
+          },
+          "r": {
+            "fr": "comparaison résultat par résultat, sans prétendre à une priorité générale. §2.",
+            "en": "A result-by-result comparison, without claiming general priority. §2. (Carus: page 118, fig. 216 not checked by the author.)"
+          },
+          "statut": {
+            "code": "article",
+            "brut": "[Carus : page 118, fig. 216 non vérifiée par moi]"
+          },
+          "scripts": [],
+          "lexique": [],
+          "source": "369-questions-unified-patterns-v0.27.md, n° 7"
+        },
+        {
+          "id": "q-008",
+          "theme": {
+            "fr": "Les sources d'ordre 6",
+            "en": "The order-6 sources",
+            "code": "B"
+          },
+          "q": {
+            "fr": "Quelles sont les quatre lectures numériques B, R, G, J ?",
+            "en": "What are the four numerical readings B, R, G, J?"
+          },
+          "r": {
+            "fr": "B=nr+c+1, R=C−B, G=nr+n−c, J=C−G, C=n²+1. §3.1.",
+            "en": "B = nr+c+1, R = C−B, G = nr+n−c, J = C−G, with C = n²+1. §3.1."
+          },
+          "statut": {
+            "code": "article",
+            "brut": "[prouvé]"
+          },
+          "scripts": [],
+          "lexique": [],
+          "source": "369-questions-unified-patterns-v0.27.md, n° 8"
+        },
+        {
+          "id": "q-009",
+          "theme": {
+            "fr": "Les sources d'ordre 6",
+            "en": "The order-6 sources",
+            "code": "B"
+          },
+          "q": {
+            "fr": "Combien de figures en croix à l'ordre 6 ?",
+            "en": "How many cross figures are there at order 6?"
+          },
+          "r": {
+            "fr": "exactement deux (d h v / v d h / h v d et d v h / h d v / v h d). §3.2.",
+            "en": "Exactly two (d h v / v d h / h v d and d v h / h d v / v h d). §3.2."
+          },
+          "statut": {
+            "code": "rappele",
+            "brut": "[rappelé de Ansate Cross]"
+          },
+          "scripts": [],
+          "lexique": [
+            "croix-ansee"
+          ],
+          "source": "369-questions-unified-patterns-v0.27.md, n° 9"
+        },
+        {
+          "id": "q-010",
+          "theme": {
+            "fr": "Les sources d'ordre 6",
+            "en": "The order-6 sources",
+            "code": "B"
+          },
+          "q": {
+            "fr": "Combien de colorations compatibles ?",
+            "en": "How many compatible colourings are there?"
+          },
+          "r": {
+            "fr": "256 (2 figures × 2 réflexions diagonales × 64). §3.3.",
+            "en": "256 (2 figures × 2 diagonal reflections × 64). §3.3."
+          },
+          "statut": {
+            "code": "script",
+            "brut": "[rappelé de Ansate Cross ; script check_sources.py]"
+          },
+          "scripts": [
+            "check_sources"
+          ],
+          "lexique": [],
+          "source": "369-questions-unified-patterns-v0.27.md, n° 10",
+          "variantes": {
+            "fr": [
+              "Quel est le nombre de carrés magiques d'ordre 6 colorés issus de la croix ansée ?"
+            ]
+          }
+        },
+        {
+          "id": "q-011",
+          "theme": {
+            "fr": "Les sources d'ordre 6",
+            "en": "The order-6 sources",
+            "code": "B"
+          },
+          "q": {
+            "fr": "Chaque source est-elle un carré magique ?",
+            "en": "Is each source a magic square?"
+          },
+          "r": {
+            "fr": "oui, somme 111. §3.3.",
+            "en": "Yes, with sum 111. §3.3."
+          },
+          "statut": {
+            "code": "script",
+            "brut": "[script check_sources.py]"
+          },
+          "scripts": [
+            "check_sources"
+          ],
+          "lexique": [],
+          "source": "369-questions-unified-patterns-v0.27.md, n° 11"
+        },
+        {
+          "id": "q-012",
+          "theme": {
+            "fr": "Réunion et assemblage",
+            "en": "Merging and assembly",
+            "code": "C"
+          },
+          "q": {
+            "fr": "Quelles aires après réunion de B et R ?",
+            "en": "What are the areas after merging B and R?"
+          },
+          "r": {
+            "fr": "X=B∪R, G, J ont chacune 12 cellules sur 6×6, 48 sur 12×12. §4.",
+            "en": "X = B∪R, G and J each have 12 cells on 6×6, 48 on 12×12. §4."
+          },
+          "statut": {
+            "code": "article",
+            "brut": "[prouvé]"
+          },
+          "scripts": [],
+          "lexique": [],
+          "source": "369-questions-unified-patterns-v0.27.md, n° 12"
+        },
+        {
+          "id": "q-013",
+          "theme": {
+            "fr": "Réunion et assemblage",
+            "en": "Merging and assembly",
+            "code": "C"
+          },
+          "q": {
+            "fr": "Comment assemble-t-on la grille de 12 par repliement ?",
+            "en": "How is the 12-grid assembled by folding?"
+          },
+          "r": {
+            "fr": "T_S(r,c)=S(f(r),f(c)), f(r)=r si r<6, sinon 11−r. §5.1.",
+            "en": "T_S(r,c) = S(f(r),f(c)), with f(r) = r if r < 6, else 11−r. §5.1."
+          },
+          "statut": {
+            "code": "article",
+            "brut": "[prouvé]"
+          },
+          "scripts": [],
+          "lexique": [],
+          "source": "369-questions-unified-patterns-v0.27.md, n° 13"
+        },
+        {
+          "id": "q-014",
+          "theme": {
+            "fr": "Réunion et assemblage",
+            "en": "Merging and assembly",
+            "code": "C"
+          },
+          "q": {
+            "fr": "Que vaut T_U∘σ ?",
+            "en": "What is T_U∘σ?"
+          },
+          "r": {
+            "fr": "T_(U∘τ), τ demi-tour de la source ; donc T_U∘σ=π∘T_U ⇔ U∘τ=π∘U. §5.1.",
+            "en": "T_(U∘τ), τ being the half-turn of the source; hence T_U∘σ = π∘T_U ⇔ U∘τ = π∘U. §5.1."
+          },
+          "statut": {
+            "code": "article",
+            "brut": "[prouvé]"
+          },
+          "scripts": [],
+          "lexique": [],
+          "source": "369-questions-unified-patterns-v0.27.md, n° 14"
+        },
+        {
+          "id": "q-015",
+          "theme": {
+            "fr": "Réunion et assemblage",
+            "en": "Merging and assembly",
+            "code": "C"
+          },
+          "q": {
+            "fr": "Quand l'assemblage est-il unifié ?",
+            "en": "When is the assembly unified?"
+          },
+          "r": {
+            "fr": "exactement quand les deux diagonales de la source portent la même étiquette G ou J (couverture antipodale monochrome). §5.2.",
+            "en": "Exactly when the two diagonals of the source carry the same label G or J (monochrome antipodal cover). §5.2."
+          },
+          "statut": {
+            "code": "script",
+            "brut": "[prouvé ; script check_assembly.py sur les 256 sources]"
+          },
+          "scripts": [
+            "check_assembly"
+          ],
+          "lexique": [],
+          "source": "369-questions-unified-patterns-v0.27.md, n° 15"
+        },
+        {
+          "id": "q-016",
+          "theme": {
+            "fr": "Réunion et assemblage",
+            "en": "Merging and assembly",
+            "code": "C"
+          },
+          "q": {
+            "fr": "Combien de sources ont une couverture monochrome ?",
+            "en": "How many sources have a monochrome cover?"
+          },
+          "r": {
+            "fr": "64 (2×2×2×2³). §5.3.",
+            "en": "64 (2×2×2×2³). §5.3."
+          },
+          "statut": {
+            "code": "script",
+            "brut": "[rappelé de Ansate Cross ; script]"
+          },
+          "scripts": [
+            "check_assembly"
+          ],
+          "lexique": [],
+          "source": "369-questions-unified-patterns-v0.27.md, n° 16",
+          "script_rattache": true
+        },
+        {
+          "id": "q-017",
+          "theme": {
+            "fr": "Réunion et assemblage",
+            "en": "Merging and assembly",
+            "code": "C"
+          },
+          "q": {
+            "fr": "Combien de classes d'assemblages sous les quatre phases ?",
+            "en": "How many classes of assemblies under the four phases?"
+          },
+          "r": {
+            "fr": "64 classes (planche 47) ; 16 retenues ; 8 classes graphiques après complémentation. §5.3.",
+            "en": "64 classes (plate 47); 16 retained; 8 graphic classes after complementation. §5.3."
+          },
+          "statut": {
+            "code": "script",
+            "brut": "[script check_assembly.py]"
+          },
+          "scripts": [
+            "check_assembly"
+          ],
+          "lexique": [],
+          "source": "369-questions-unified-patterns-v0.27.md, n° 17"
+        },
+        {
+          "id": "q-018",
+          "theme": {
+            "fr": "Réunion et assemblage",
+            "en": "Merging and assembly",
+            "code": "C"
+          },
+          "q": {
+            "fr": "Pourquoi l'action des quatre phases est-elle libre ?",
+            "en": "Why is the action of the four phases free?"
+          },
+          "r": {
+            "fr": "chaque miroir est distingué par une orbite horizontale, verticale ou non antipodale. §5.3.",
+            "en": "Each mirror is distinguished by a horizontal, vertical or non-antipodal orbit. §5.3."
+          },
+          "statut": {
+            "code": "article",
+            "brut": "[prouvé]"
+          },
+          "scripts": [],
+          "lexique": [],
+          "source": "369-questions-unified-patterns-v0.27.md, n° 18"
+        },
+        {
+          "id": "q-019",
+          "theme": {
+            "fr": "Réunion et assemblage",
+            "en": "Merging and assembly",
+            "code": "C"
+          },
+          "q": {
+            "fr": "Que fait le script sur l'image de la planche 47 ?",
+            "en": "What does the script do on the image of plate 47?"
+          },
+          "r": {
+            "fr": "compare à l'image archivée ; ce n'est pas une reconstruction indépendante de la mise en page du livre. §5.3.",
+            "en": "It compares with the archived image; it is not an independent reconstruction of the book's page layout. §5.3."
+          },
+          "statut": {
+            "code": "article",
+            "brut": "[limite déclarée]"
+          },
+          "scripts": [],
+          "lexique": [],
+          "source": "369-questions-unified-patterns-v0.27.md, n° 19"
+        },
+        {
+          "id": "q-020",
+          "theme": {
+            "fr": "Réunion et assemblage",
+            "en": "Merging and assembly",
+            "code": "C"
+          },
+          "q": {
+            "fr": "Comment le premier exemple (source 0) se lit-il dans la grammaire ?",
+            "en": "How is the first example (source 0) read in the grammar?"
+          },
+          "r": {
+            "fr": "famille D*, A=D, B=D*, six choix (1,1,1,1,0,0), égalité exacte sur 144 cellules ; l'identifiant historique 15 n'est qu'une étiquette. §5.3.",
+            "en": "Family D*, A = D, B = D*, six choices (1,1,1,1,0,0), exact equality on 144 cells; the historical identifier 15 is only a label. §5.3."
+          },
+          "statut": {
+            "code": "script",
+            "brut": "[script correspondance16.py]"
+          },
+          "scripts": [
+            "correspondance16"
+          ],
+          "lexique": [],
+          "source": "369-questions-unified-patterns-v0.27.md, n° 20"
+        },
+        {
+          "id": "q-021",
+          "theme": {
+            "fr": "Réunion et assemblage",
+            "en": "Merging and assembly",
+            "code": "C"
+          },
+          "q": {
+            "fr": "Les seize représentants sont-ils tous dans la grammaire ?",
+            "en": "Are the sixteen representatives all in the grammar?"
+          },
+          "r": {
+            "fr": "oui, famille D*, 8 tableaux distincts, 8 classes sous renommage ; 8 sur 16 sont directement dans l'export à 512 grilles sous l'affectation (G,J,X)→(V,O,M). §5.3.",
+            "en": "Yes: family D*, 8 distinct tables, 8 classes under renaming; 8 of 16 are directly in the 512-grid export under the assignment (G,J,X)→(V,O,M). §5.3."
+          },
+          "statut": {
+            "code": "script",
+            "brut": "[script 16/16 ; inclusion déjà établie dans Half-shift, Proposition 3]"
+          },
+          "scripts": [
+            "correspondance16"
+          ],
+          "lexique": [],
+          "source": "369-questions-unified-patterns-v0.27.md, n° 21",
+          "script_rattache": true
+        },
+        {
+          "id": "q-022",
+          "theme": {
+            "fr": "Le critère de demi-décalage",
+            "en": "The half-shift criterion",
+            "code": "D"
+          },
+          "q": {
+            "fr": "Que dit le critère à deux images ?",
+            "en": "What does the two-image criterion say?"
+          },
+          "r": {
+            "fr": "Φ(n,A,B)∘σ=Φ(n,B,A) pour les 64 mots ⇔ B=A∘σ (carte des niveaux invariante par σ). §6.",
+            "en": "Φ(n,A,B)∘σ = Φ(n,B,A) for the 64 words ⇔ B = A∘σ (level map invariant under σ). §6."
+          },
+          "statut": {
+            "code": "rappele",
+            "brut": "[rappelé de Half-shift, Théorème 1]"
+          },
+          "scripts": [],
+          "lexique": [
+            "demi-decalage-demi-periode"
+          ],
+          "source": "369-questions-unified-patterns-v0.27.md, n° 22"
+        },
+        {
+          "id": "q-023",
+          "theme": {
+            "fr": "Le critère de demi-décalage",
+            "en": "The half-shift criterion",
+            "code": "D"
+          },
+          "q": {
+            "fr": "Quand obtient-on la symétrie colorée ?",
+            "en": "When is colour symmetry obtained?"
+          },
+          "r": {
+            "fr": "si B=π∘A pour une transposition π. §6.",
+            "en": "If B = π∘A for a transposition π. §6."
+          },
+          "statut": {
+            "code": "rappele",
+            "brut": "[rappelé, Corollaire 1]"
+          },
+          "scripts": [],
+          "lexique": [],
+          "source": "369-questions-unified-patterns-v0.27.md, n° 23"
+        },
+        {
+          "id": "q-024",
+          "theme": {
+            "fr": "Le critère de demi-décalage",
+            "en": "The half-shift criterion",
+            "code": "D"
+          },
+          "q": {
+            "fr": "Échanger les deux teintes mobiles est-il une opération spatiale ?",
+            "en": "Is exchanging the two mobile tints a spatial operation?"
+          },
+          "r": {
+            "fr": "oui : c'est la translation par σ (g∘σ=π∘g). §6.",
+            "en": "Yes: it is the translation by σ (g∘σ = π∘g). §6."
+          },
+          "statut": {
+            "code": "article",
+            "brut": "[prouvé]"
+          },
+          "scripts": [],
+          "lexique": [],
+          "source": "369-questions-unified-patterns-v0.27.md, n° 24"
+        },
+        {
+          "id": "q-025",
+          "theme": {
+            "fr": "Le critère de demi-décalage",
+            "en": "The half-shift criterion",
+            "code": "D"
+          },
+          "q": {
+            "fr": "Comment décrire tous les champs équilibrés et unifiés ?",
+            "en": "How are all balanced and unified fields described?"
+          },
+          "r": {
+            "fr": "choisir N²/6 paires de σ pour la teinte fixe C, orienter A/B sur les N²/3 paires restantes. §6.",
+            "en": "Choose N²/6 pairs of σ for the fixed tint C, then orient A/B on the remaining N²/3 pairs. §6."
+          },
+          "statut": {
+            "code": "article",
+            "brut": "[prouvé]"
+          },
+          "scripts": [],
+          "lexique": [],
+          "source": "369-questions-unified-patterns-v0.27.md, n° 25"
+        },
+        {
+          "id": "q-026",
+          "theme": {
+            "fr": "Le critère de demi-décalage",
+            "en": "The half-shift criterion",
+            "code": "D"
+          },
+          "q": {
+            "fr": "Combien de champs pour un support fixé à N=12 ?",
+            "en": "How many fields for a fixed support at N = 12?"
+          },
+          "r": {
+            "fr": "2⁴⁸ (24 paires de C, 48 paires mobiles) ; 2⁴⁷ classes après échange global A/B. §6.",
+            "en": "2⁴⁸ (24 pairs of C, 48 mobile pairs); 2⁴⁷ classes after global A/B exchange. §6."
+          },
+          "statut": {
+            "code": "script",
+            "brut": "[prouvé ; script general.py]"
+          },
+          "scripts": [
+            "general"
+          ],
+          "lexique": [],
+          "source": "369-questions-unified-patterns-v0.27.md, n° 26",
+          "variantes": {
+            "fr": [
+              "Quel est le nombre de champs unifiés de même support que le corpus ?",
+              "Combien de champs équilibrés et unifiés y a-t-il pour N = 12 sur un support fixé ?"
+            ]
+          }
+        },
+        {
+          "id": "q-027",
+          "theme": {
+            "fr": "Le critère de demi-décalage",
+            "en": "The half-shift criterion",
+            "code": "D"
+          },
+          "q": {
+            "fr": "Combien de champs au total sur la grille de côté N ?",
+            "en": "How many fields in total on the grid of side N?"
+          },
+          "r": {
+            "fr": "M(N)=C(N²/2,N²/6)·2^(N²/3) ; M(6)=76 038 144 ; M(12)=2 237 799 716 180 130 446 044 365 953 433 600. S8.4.",
+            "en": "M(N) = C(N²/2, N²/6)·2^(N²/3); M(6) = 76,038,144; M(12) = 2,237,799,716,180,130,446,044,365,953,433,600. S8.4."
+          },
+          "statut": {
+            "code": "script",
+            "brut": "[script enumerate_N6.py pour N=6 ; formule prouvée]"
+          },
+          "scripts": [
+            "enumerate_N6"
+          ],
+          "lexique": [],
+          "source": "369-questions-unified-patterns-v0.27.md, n° 27",
+          "variantes": {
+            "fr": [
+              "Quel est le nombre total de champs unifiés d'ordre 6 ?",
+              "Quelle est la formule du nombre de champs unifiés ?"
+            ]
+          }
+        },
+        {
+          "id": "q-028",
+          "theme": {
+            "fr": "Le critère de demi-décalage",
+            "en": "The half-shift criterion",
+            "code": "D"
+          },
+          "q": {
+            "fr": "Combien de classes sous translations ?",
+            "en": "How many classes under translations?"
+          },
+          "r": {
+            "fr": "N=6 : 2 112 528 ; N=12 : 15 540 275 806 806 461 722 528 378 006 720 (nom de la teinte fixe fixé). S9.3.",
+            "en": "N = 6: 2,112,528; N = 12: 15,540,275,806,806,461,722,528,378,006,720 (name of the fixed tint held fixed). S9.3."
+          },
+          "statut": {
+            "code": "script",
+            "brut": "[script general.py, contrôle indépendant check_burnside_graph.py]"
+          },
+          "scripts": [
+            "check_burnside_graph",
+            "general"
+          ],
+          "lexique": [],
+          "source": "369-questions-unified-patterns-v0.27.md, n° 28"
+        },
+        {
+          "id": "q-029",
+          "theme": {
+            "fr": "Le critère de demi-décalage",
+            "en": "The half-shift criterion",
+            "code": "D"
+          },
+          "q": {
+            "fr": "Le critère d'unification suffit-il à appartenir au corpus historique ?",
+            "en": "Does the unification criterion suffice to belong to the historical corpus?"
+          },
+          "r": {
+            "fr": "non. §8.3.",
+            "en": "No. §8.3."
+          },
+          "statut": {
+            "code": "article",
+            "brut": "[prouvé, témoins]"
+          },
+          "scripts": [],
+          "lexique": [],
+          "source": "369-questions-unified-patterns-v0.27.md, n° 29"
+        },
+        {
+          "id": "q-030",
+          "theme": {
+            "fr": "Familles et six niveaux",
+            "en": "Families and six levels",
+            "code": "E"
+          },
+          "q": {
+            "fr": "Quelles sont les quatre bases et les quinze familles ?",
+            "en": "What are the four bases and the fifteen families?"
+          },
+          "r": {
+            "fr": "D, D*, P, P* (YANG, YANG-MUT, YIN, YIN-MUT) ; 4 + 6 + 4 + 1 = 15 familles ; 360 calques. §7.",
+            "en": "D, D*, P, P* (YANG, YANG-MUT, YIN, YIN-MUT); 4 + 6 + 4 + 1 = 15 families; 360 layers. §7."
+          },
+          "statut": {
+            "code": "article",
+            "brut": "[définitions ; comptes]"
+          },
+          "scripts": [],
+          "lexique": [
+            "bases-yang-yang-mut-yin-yin-mut"
+          ],
+          "source": "369-questions-unified-patterns-v0.27.md, n° 30"
+        },
+        {
+          "id": "q-031",
+          "theme": {
+            "fr": "Familles et six niveaux",
+            "en": "Families and six levels",
+            "code": "E"
+          },
+          "q": {
+            "fr": "Combien de familles ont ε(a)=1 ?",
+            "en": "How many families have ε(a) = 1?"
+          },
+          "r": {
+            "fr": "huit des quinze. §7.",
+            "en": "Eight of the fifteen. §7."
+          },
+          "statut": {
+            "code": "rappele",
+            "brut": "[rappelé]"
+          },
+          "scripts": [],
+          "lexique": [],
+          "source": "369-questions-unified-patterns-v0.27.md, n° 31"
+        },
+        {
+          "id": "q-032",
+          "theme": {
+            "fr": "Familles et six niveaux",
+            "en": "Families and six levels",
+            "code": "E"
+          },
+          "q": {
+            "fr": "Comment génère-t-on les 512 grilles ?",
+            "en": "How are the 512 grids generated?"
+          },
+          "r": {
+            "fr": "g_w(r,c)=A(r,c) si w_ℓ=1, A′(r,c) sinon ; 8 paires × 64 mots. §8.",
+            "en": "g_w(r,c) = A(r,c) if w_ℓ = 1, A′(r,c) otherwise; 8 pairs × 64 words. §8."
+          },
+          "statut": {
+            "code": "script",
+            "brut": "[script check_six_levels.py]"
+          },
+          "scripts": [
+            "check_six_levels"
+          ],
+          "lexique": [
+            "grammaire-a-six-niveaux"
+          ],
+          "source": "369-questions-unified-patterns-v0.27.md, n° 32"
+        },
+        {
+          "id": "q-033",
+          "theme": {
+            "fr": "Familles et six niveaux",
+            "en": "Families and six levels",
+            "code": "E"
+          },
+          "q": {
+            "fr": "Pourquoi 1 024 constructions donnent-elles 512 grilles ?",
+            "en": "Why do 1,024 constructions give 512 grids?"
+          },
+          "r": {
+            "fr": "les familles jumelles produisent les mêmes grilles avec trois bits complémentés. §8.",
+            "en": "Twin families produce the same grids with three complemented bits. §8."
+          },
+          "statut": {
+            "code": "script",
+            "brut": "[rappelé de Half-shift, Théorème 2 et Lemme 1 ; script]"
+          },
+          "scripts": [
+            "check_six_levels"
+          ],
+          "lexique": [],
+          "source": "369-questions-unified-patterns-v0.27.md, n° 33",
+          "script_rattache": true
+        },
+        {
+          "id": "q-034",
+          "theme": {
+            "fr": "Familles et six niveaux",
+            "en": "Families and six levels",
+            "code": "E"
+          },
+          "q": {
+            "fr": "Combien de classes sous σ, sous renommage, sous toutes translations ?",
+            "en": "How many classes under σ, under renaming, under all translations?"
+          },
+          "r": {
+            "fr": "256 ; 128 ; 128 ; avec translations + renommage 64. §8.",
+            "en": "256; 128; 128; with translations + renaming 64. §8."
+          },
+          "statut": {
+            "code": "script",
+            "brut": "[script verify_quotients.py, verify_translations.py ; 128 sous translations aussi dans Half-shift v4]"
+          },
+          "scripts": [
+            "verify_quotients",
+            "verify_translations"
+          ],
+          "lexique": [],
+          "source": "369-questions-unified-patterns-v0.27.md, n° 34",
+          "variantes": {
+            "fr": [
+              "Quel est le nombre de classes de grilles sous le demi-décalage ?",
+              "Combien de classes de grilles à translation près ?"
+            ]
+          }
+        },
+        {
+          "id": "q-035",
+          "theme": {
+            "fr": "Familles et six niveaux",
+            "en": "Families and six levels",
+            "code": "E"
+          },
+          "q": {
+            "fr": "Les 128 classes de translations et les 128 classes de renommage sont-elles les mêmes ?",
+            "en": "Are the 128 translation classes and the 128 renaming classes the same?"
+          },
+          "r": {
+            "fr": "non : deux partitions distinctes. Chaque classe de translations compte 4 grilles et les classes communes 8 ; les 256 intersections non vides, toutes de taille 2, se déduisent de ces comptes (le script n'imprime pas les intersections). S8.3.",
+            "en": "No: two distinct partitions. Each translation class holds 4 grids and the combined classes 8; the 256 non-empty intersections of size 2 follow from these counts (not printed by the script). S8.3."
+          },
+          "statut": {
+            "code": "script",
+            "brut": "[script verify_translations.py pour les comptes ; intersections déduites]"
+          },
+          "scripts": [
+            "verify_translations"
+          ],
+          "lexique": [],
+          "source": "369-questions-unified-patterns-v0.27.md, n° 35",
+          "note_correction": "Le 369 donnait « 256 intersections non vides, toutes de taille 2 » comme sortie du script ; le script imprime 128 / 128 / 64 classes et des classes de translations de taille 4. Les intersections de taille 2 s'en déduisent (8 grilles par classe commune, 2 classes de 4 de chaque sorte) mais ne sont pas imprimées : réponse reformulée."
+        },
+        {
+          "id": "q-036",
+          "theme": {
+            "fr": "Familles et six niveaux",
+            "en": "Families and six levels",
+            "code": "E"
+          },
+          "q": {
+            "fr": "Quelle est la clôture du corpus sous translations ?",
+            "en": "What is the closure of the corpus under translations?"
+          },
+          "r": {
+            "fr": "128×144 = 18 432 grilles nommées ; stabilisateurs triviaux. S8.3, §8.",
+            "en": "128×144 = 18,432 named grids; trivial stabilisers. S8.3, §8."
+          },
+          "statut": {
+            "code": "script",
+            "brut": "[script]"
+          },
+          "scripts": [
+            "verify_translations"
+          ],
+          "lexique": [],
+          "source": "369-questions-unified-patterns-v0.27.md, n° 36",
+          "script_rattache": true
+        },
+        {
+          "id": "q-037",
+          "theme": {
+            "fr": "Familles et six niveaux",
+            "en": "Families and six levels",
+            "code": "E"
+          },
+          "q": {
+            "fr": "Le réseau de périodes exact de chaque grille est-il 12ℤ² ?",
+            "en": "Is the exact period lattice of each grid 12ℤ²?"
+          },
+          "r": {
+            "fr": "oui pour les 512 ; (6,6) est une demi-période colorée. §8.",
+            "en": "Yes for all 512; (6,6) is a coloured half-period. §8."
+          },
+          "statut": {
+            "code": "script",
+            "brut": "[script]"
+          },
+          "scripts": [
+            "verify_translations"
+          ],
+          "lexique": [],
+          "source": "369-questions-unified-patterns-v0.27.md, n° 37",
+          "script_rattache": true
+        },
+        {
+          "id": "q-038",
+          "theme": {
+            "fr": "Familles et six niveaux",
+            "en": "Families and six levels",
+            "code": "E"
+          },
+          "q": {
+            "fr": "Y a-t-il une bijection entre 256 sources et 256 classes ?",
+            "en": "Is there a bijection between 256 sources and 256 classes?"
+          },
+          "r": {
+            "fr": "non, simple égalité numérique. §5, §8.",
+            "en": "No, a mere numerical equality. §5, §8."
+          },
+          "statut": {
+            "code": "article",
+            "brut": "[prouvé]"
+          },
+          "scripts": [],
+          "lexique": [],
+          "source": "369-questions-unified-patterns-v0.27.md, n° 38"
+        },
+        {
+          "id": "q-039",
+          "theme": {
+            "fr": "Familles et six niveaux",
+            "en": "Families and six levels",
+            "code": "E"
+          },
+          "q": {
+            "fr": "Les quatre familles effectives suffisent-elles pour les 360 calques ?",
+            "en": "Do the four effective families suffice for the 360 layers?"
+          },
+          "r": {
+            "fr": "ni minimalité ni réduction exhaustive prouvées. §8.",
+            "en": "Neither minimality nor exhaustive reduction is proved. §8."
+          },
+          "statut": {
+            "code": "ouvert",
+            "brut": "[ouvert]"
+          },
+          "scripts": [],
+          "lexique": [],
+          "source": "369-questions-unified-patterns-v0.27.md, n° 39"
+        },
+        {
+          "id": "q-040",
+          "theme": {
+            "fr": "Caractérisation à huit paramètres",
+            "en": "Eight-parameter characterisation",
+            "code": "F"
+          },
+          "q": {
+            "fr": "Comment normalise-t-on les teintes ?",
+            "en": "How are tints normalised?"
+          },
+          "r": {
+            "fr": "teinte fixe → O, les deux autres en ordre croissant → V, M ; 256 grilles normalisées distinctes. §8.1.",
+            "en": "Fixed tint → O, the two others in increasing order → V, M; 256 distinct normalised grids. §8.1."
+          },
+          "statut": {
+            "code": "script",
+            "brut": "[script]"
+          },
+          "scripts": [
+            "verify_translations"
+          ],
+          "lexique": [],
+          "source": "369-questions-unified-patterns-v0.27.md, n° 40",
+          "script_rattache": true
+        },
+        {
+          "id": "q-041",
+          "theme": {
+            "fr": "Caractérisation à huit paramètres",
+            "en": "Eight-parameter characterisation",
+            "code": "F"
+          },
+          "q": {
+            "fr": "Quelle est la forme du corpus normalisé ?",
+            "en": "What is the shape of the normalised corpus?"
+          },
+          "r": {
+            "fr": "q₀ + {w₁e₁+…+w₆e₆+αu+βv}, huit paramètres indépendants. §8.1.",
+            "en": "q₀ + {w₁e₁+…+w₆e₆+αu+βv}, eight independent parameters. §8.1."
+          },
+          "statut": {
+            "code": "script",
+            "brut": "[script, exact]"
+          },
+          "scripts": [
+            "verify_translations"
+          ],
+          "lexique": [],
+          "source": "369-questions-unified-patterns-v0.27.md, n° 41",
+          "script_rattache": true
+        },
+        {
+          "id": "q-042",
+          "theme": {
+            "fr": "Caractérisation à huit paramètres",
+            "en": "Eight-parameter characterisation",
+            "code": "F"
+          },
+          "q": {
+            "fr": "Comment décide-t-on l'appartenance d'une grille ?",
+            "en": "How is membership of a grid decided?"
+          },
+          "r": {
+            "fr": "défaut constant par groupe de 4, parité paire sur les quatre groupes, mêmes deux différences d'un niveau à l'autre ; 88 relations de contrôle. §8.1, S6.",
+            "en": "Constant defect per group of 4, even parity on the four groups, same two differences from one level to the next; 88 check relations. §8.1, S6."
+          },
+          "statut": {
+            "code": "script",
+            "brut": "[script]"
+          },
+          "scripts": [
+            "verify_translations"
+          ],
+          "lexique": [],
+          "source": "369-questions-unified-patterns-v0.27.md, n° 42",
+          "script_rattache": true
+        },
+        {
+          "id": "q-043",
+          "theme": {
+            "fr": "Caractérisation à huit paramètres",
+            "en": "Eight-parameter characterisation",
+            "code": "F"
+          },
+          "q": {
+            "fr": "Quelle est la distance minimale du code de différences ?",
+            "en": "What is the minimum distance of the difference code?"
+          },
+          "r": {
+            "fr": "16 ; longueur 96, dimension 8 ; énumérateur de poids (1+z¹⁶)⁶+192z⁴⁸. §8.1.",
+            "en": "16; length 96, dimension 8; weight enumerator (1+z¹⁶)⁶+192z⁴⁸. §8.1."
+          },
+          "statut": {
+            "code": "article",
+            "brut": "[prouvé à partir des huit masques, S6]"
+          },
+          "scripts": [],
+          "lexique": [],
+          "source": "369-questions-unified-patterns-v0.27.md, n° 43",
+          "variantes": {
+            "fr": [
+              "Quelle est la distance de Hamming minimale entre deux grilles de la grammaire ?",
+              "Quelle est la distance minimale entre deux champs de la grammaire ?"
+            ]
+          }
+        },
+        {
+          "id": "q-044",
+          "theme": {
+            "fr": "Caractérisation à huit paramètres",
+            "en": "Eight-parameter characterisation",
+            "code": "F"
+          },
+          "q": {
+            "fr": "Que représentent les quatre blocs affines ?",
+            "en": "What do the four affine blocks represent?"
+          },
+          "r": {
+            "fr": "D (0,0), D* (1,0), P+D (0,1), P+D* (1,1), 64 champs chacun, disjoints. §8.1.",
+            "en": "D (0,0), D* (1,0), P+D (0,1), P+D* (1,1), 64 fields each, disjoint. §8.1."
+          },
+          "statut": {
+            "code": "script",
+            "brut": "[script]"
+          },
+          "scripts": [
+            "verify_translations"
+          ],
+          "lexique": [
+            "bases-yang-yang-mut-yin-yin-mut"
+          ],
+          "source": "369-questions-unified-patterns-v0.27.md, n° 44",
+          "script_rattache": true
+        },
+        {
+          "id": "q-045",
+          "theme": {
+            "fr": "Caractérisation à huit paramètres",
+            "en": "Eight-parameter characterisation",
+            "code": "F"
+          },
+          "q": {
+            "fr": "Chaque contrôle change combien de cellules ?",
+            "en": "How many cells does each control change?"
+          },
+          "r": {
+            "fr": "un niveau : 16 ; un masque global : 48. §8.2.",
+            "en": "One level: 16; one global mask: 48. §8.2."
+          },
+          "statut": {
+            "code": "article",
+            "brut": "[prouvé]"
+          },
+          "scripts": [],
+          "lexique": [],
+          "source": "369-questions-unified-patterns-v0.27.md, n° 45"
+        },
+        {
+          "id": "q-046",
+          "theme": {
+            "fr": "Caractérisation à huit paramètres",
+            "en": "Eight-parameter characterisation",
+            "code": "F"
+          },
+          "q": {
+            "fr": "Que sont u et v ?",
+            "en": "What are u and v?"
+          },
+          "r": {
+            "fr": "masques globaux, 8 cellules par niveau. §8.2.",
+            "en": "Global masks, 8 cells per level. §8.2."
+          },
+          "statut": {
+            "code": "article",
+            "brut": "[prouvé]"
+          },
+          "scripts": [],
+          "lexique": [],
+          "source": "369-questions-unified-patterns-v0.27.md, n° 46"
+        },
+        {
+          "id": "q-047",
+          "theme": {
+            "fr": "Quatre miroirs et position dans la classe générale",
+            "en": "Four mirrors and position in the general class",
+            "code": "G"
+          },
+          "q": {
+            "fr": "Combien de champs à quatre miroirs fixes sur le support historique ?",
+            "en": "How many fields with four fixed mirrors on the historical support?"
+          },
+          "r": {
+            "fr": "64 sur 2⁴⁸ (système de 48 bits, six composantes libres, 2⁶), ce sont exactement les 64 champs du bloc D*. §8.1, S9.4.",
+            "en": "64 out of 2⁴⁸ (48-bit system, six free components, 2⁶): exactly the 64 fields of block D*. §8.1, S9.4."
+          },
+          "statut": {
+            "code": "script",
+            "brut": "[script general.py]"
+          },
+          "scripts": [
+            "general"
+          ],
+          "lexique": [],
+          "source": "369-questions-unified-patterns-v0.27.md, n° 47",
+          "variantes": {
+            "fr": [
+              "Combien de champs à quatre miroirs sur le support historique ?"
+            ]
+          }
+        },
+        {
+          "id": "q-048",
+          "theme": {
+            "fr": "Quatre miroirs et position dans la classe générale",
+            "en": "Four mirrors and position in the general class",
+            "code": "G"
+          },
+          "q": {
+            "fr": "Combien de grilles du corpus de 512 ont les quatre miroirs ?",
+            "en": "How many grids of the 512-corpus have the four mirrors?"
+          },
+          "r": {
+            "fr": "128 (64 O fixe, 64 M fixe), soit 64 classes de translations. S8.1.",
+            "en": "128 (64 with O fixed, 64 with M fixed), i.e. 64 translation classes. S8.1."
+          },
+          "statut": {
+            "code": "script",
+            "brut": "[script check_shifted_axes.py ; recomptage indépendant de ma part]"
+          },
+          "scripts": [
+            "check_shifted_axes"
+          ],
+          "lexique": [],
+          "source": "369-questions-unified-patterns-v0.27.md, n° 48"
+        },
+        {
+          "id": "q-049",
+          "theme": {
+            "fr": "Quatre miroirs et position dans la classe générale",
+            "en": "Four mirrors and position in the general class",
+            "code": "G"
+          },
+          "q": {
+            "fr": "Et si l'on autorise les axes à se déplacer ?",
+            "en": "What if the axes may be shifted?"
+          },
+          "r": {
+            "fr": "256 grilles ont les quatre directions, 256 seulement les diagonales. S8.1.",
+            "en": "256 grids have the four directions, 256 only the diagonals. S8.1."
+          },
+          "statut": {
+            "code": "script",
+            "brut": "[script]"
+          },
+          "scripts": [
+            "check_shifted_axes"
+          ],
+          "lexique": [],
+          "source": "369-questions-unified-patterns-v0.27.md, n° 49",
+          "script_rattache": true
+        },
+        {
+          "id": "q-050",
+          "theme": {
+            "fr": "Quatre miroirs et position dans la classe générale",
+            "en": "Four mirrors and position in the general class",
+            "code": "G"
+          },
+          "q": {
+            "fr": "Quelle est la distance de Hamming moyenne d'un champ unifié tiré au hasard au corpus ?",
+            "en": "What is the mean Hamming distance of a random unified field to the corpus?"
+          },
+          "r": {
+            "fr": "30,1 cellules à support fixé (min 14, max 44), 80,2 à supports variables ; échantillons de 100 000, graine 20261204, sans translations ni renommages. §8.3, S9.5.",
+            "en": "30.1 cells on a fixed support (min 14, max 44), 80.2 on variable supports; samples of 100,000, seed 20261204, without translations or renamings. §8.3, S9.5."
+          },
+          "statut": {
+            "code": "script",
+            "brut": "[script distances.py ; statistiques, non bornes]"
+          },
+          "scripts": [
+            "distances"
+          ],
+          "lexique": [],
+          "source": "369-questions-unified-patterns-v0.27.md, n° 50",
+          "variantes": {
+            "fr": [
+              "Quelle est la distance moyenne d'un champ unifié aléatoire au corpus ?"
+            ]
+          }
+        },
+        {
+          "id": "q-051",
+          "theme": {
+            "fr": "Quatre miroirs et position dans la classe générale",
+            "en": "Four mirrors and position in the general class",
+            "code": "G"
+          },
+          "q": {
+            "fr": "Un champ unifié peut-il être hors de la grammaire ?",
+            "en": "Can a unified field lie outside the grammar?"
+          },
+          "r": {
+            "fr": "oui : échanger V et M en (0,1) et (6,7) garde l'unification, diffère en 2 cellules, hors grammaire ; second témoin (graine 358) à distance 85. §8.3, S8.4.",
+            "en": "Yes: exchanging V and M at (0,1) and (6,7) keeps unification, differs in 2 cells and is outside the grammar; second witness (seed 358) at distance 85. §8.3, S8.4."
+          },
+          "statut": {
+            "code": "script",
+            "brut": "[script]"
+          },
+          "scripts": [
+            "verify_checks"
+          ],
+          "lexique": [],
+          "source": "369-questions-unified-patterns-v0.27.md, n° 51",
+          "script_rattache": true
+        },
+        {
+          "id": "q-052",
+          "theme": {
+            "fr": "Quatre miroirs et position dans la classe générale",
+            "en": "Four mirrors and position in the general class",
+            "code": "G"
+          },
+          "q": {
+            "fr": "Quelle proportion de champs du support appartient à la grammaire ?",
+            "en": "What share of the fields of the support belongs to the grammar?"
+          },
+          "r": {
+            "fr": "2⁸/2⁴⁸ = 2⁻⁴⁰. §8.3.",
+            "en": "2⁸/2⁴⁸ = 2⁻⁴⁰. §8.3."
+          },
+          "statut": {
+            "code": "article",
+            "brut": "[prouvé]"
+          },
+          "scripts": [],
+          "lexique": [],
+          "source": "369-questions-unified-patterns-v0.27.md, n° 52"
+        },
+        {
+          "id": "q-053",
+          "theme": {
+            "fr": "Lecture à deux couleurs et extensions",
+            "en": "Two-colour reading and extensions",
+            "code": "H"
+          },
+          "q": {
+            "fr": "Qu'est-ce que la lecture triangulaire ?",
+            "en": "What is the triangular reading?"
+          },
+          "r": {
+            "fr": "V et M pleins, O découpé en quatre triangles selon le voisin faisant face ; règle de l'auteur du 3 oct. 2026 (assets/lecture-binaire.js). §9, S9.1.",
+            "en": "V and M filled, O cut into four triangles according to the facing neighbour; the author's rule of 3 Oct 2026 (assets/lecture-binaire.js). §9, S9.1."
+          },
+          "statut": {
+            "code": "article",
+            "brut": "(énoncé du texte)"
+          },
+          "scripts": [],
+          "lexique": [],
+          "source": "369-questions-unified-patterns-v0.27.md, n° 53"
+        },
+        {
+          "id": "q-054",
+          "theme": {
+            "fr": "Lecture à deux couleurs et extensions",
+            "en": "Two-colour reading and extensions",
+            "code": "H"
+          },
+          "q": {
+            "fr": "Quand est-elle compatible avec le demi-décalage ?",
+            "en": "When is it compatible with the half-shift?"
+          },
+          "r": {
+            "fr": "quand O est la teinte fixe : 256 des 512 grilles, dont 64 à quatre miroirs ; aire 72/72. §9.",
+            "en": "When O is the fixed tint: 256 of the 512 grids, 64 of them with four mirrors; area 72/72. §9."
+          },
+          "statut": {
+            "code": "script",
+            "brut": "[prouvé ; script corpus_256_reproducible.py : 256 grilles, 128 paires, 64 classes]"
+          },
+          "scripts": [
+            "corpus_256_reproducible"
+          ],
+          "lexique": [],
+          "source": "369-questions-unified-patterns-v0.27.md, n° 54"
+        },
+        {
+          "id": "q-055",
+          "theme": {
+            "fr": "Lecture à deux couleurs et extensions",
+            "en": "Two-colour reading and extensions",
+            "code": "H"
+          },
+          "q": {
+            "fr": "Combien d'extensions à quatre miroirs ?",
+            "en": "How many four-mirror extensions are there?"
+          },
+          "r": {
+            "fr": "2 368 / 23 296 candidats par teinte fixe (7 104 / 69 888 avec les trois teintes) ; 576 / 6 400 retenus, 288 / 3 200 classes sous 144 translations. S8.2, S9.2.",
+            "en": "2,368 / 23,296 candidates per fixed tint (7,104 / 69,888 with the three tints); 576 / 6,400 retained, 288 / 3,200 classes under 144 translations. S8.2, S9.2."
+          },
+          "statut": {
+            "code": "script",
+            "brut": "[script rebuild_four_axes.py : ensembles et drapeaux identiques aux archives]"
+          },
+          "scripts": [
+            "rebuild_four_axes"
+          ],
+          "lexique": [],
+          "source": "369-questions-unified-patterns-v0.27.md, n° 55",
+          "variantes": {
+            "fr": [
+              "Combien de formes à quatre axes entre les cases et par les centres ?"
+            ]
+          }
+        },
+        {
+          "id": "q-056",
+          "theme": {
+            "fr": "Lecture à deux couleurs et extensions",
+            "en": "Two-colour reading and extensions",
+            "code": "H"
+          },
+          "q": {
+            "fr": "Les extensions rencontrent-elles le corpus historique ?",
+            "en": "Do the extensions meet the historical corpus?"
+          },
+          "r": {
+            "fr": "entre cases : 64 grilles, 32 classes, historiques ; aux centres : aucune des 3 200 classes, même après translation et renommage. S8.2.",
+            "en": "Between cells: 64 grids, 32 classes, historical; through centres: none of the 3,200 classes, even after translation and renaming. S8.2."
+          },
+          "statut": {
+            "code": "script",
+            "brut": "[script]"
+          },
+          "scripts": [
+            "verify_checks"
+          ],
+          "lexique": [],
+          "source": "369-questions-unified-patterns-v0.27.md, n° 56",
+          "script_rattache": true
+        },
+        {
+          "id": "q-057",
+          "theme": {
+            "fr": "Lecture à deux couleurs et extensions",
+            "en": "Two-colour reading and extensions",
+            "code": "H"
+          },
+          "q": {
+            "fr": "Peut-on conclure qu'aucune carte ne représente les formes des centres ?",
+            "en": "Can we conclude that no map represents the forms through centres?"
+          },
+          "r": {
+            "fr": "non ; 640 formes à six niveaux équilibrés utilisent des cartes adaptées. §10.",
+            "en": "No; 640 balanced six-level forms use adapted maps. §10."
+          },
+          "statut": {
+            "code": "article",
+            "brut": "[rapporté, non recalculé]"
+          },
+          "scripts": [],
+          "lexique": [],
+          "source": "369-questions-unified-patterns-v0.27.md, n° 57"
+        },
+        {
+          "id": "q-058",
+          "theme": {
+            "fr": "Lecture à deux couleurs et extensions",
+            "en": "Two-colour reading and extensions",
+            "code": "H"
+          },
+          "q": {
+            "fr": "Les spectres, pics et familles de 64 des extensions sont-ils recalculés ?",
+            "en": "Are the spectra, peaks and families of 64 of the extensions recomputed?"
+          },
+          "r": {
+            "fr": "non (285 / 3 144 / 3 429 ; 12 / 16 / 17 pics ; 109 familles). S5.",
+            "en": "No (285 / 3,144 / 3,429; 12 / 16 / 17 peaks; 109 families). S5."
+          },
+          "statut": {
+            "code": "rapporte",
+            "brut": "[rapporté de Chladni v2.16]"
+          },
+          "scripts": [],
+          "lexique": [],
+          "source": "369-questions-unified-patterns-v0.27.md, n° 58"
+        },
+        {
+          "id": "q-059",
+          "theme": {
+            "fr": "Lecture à deux couleurs et extensions",
+            "en": "Two-colour reading and extensions",
+            "code": "H"
+          },
+          "q": {
+            "fr": "Les ordres 18 et 30 sont-ils établis ?",
+            "en": "Are orders 18 and 30 established?"
+          },
+          "r": {
+            "fr": "non, travail de brouillon non publié. §10.",
+            "en": "No, unpublished draft work. §10."
+          },
+          "statut": {
+            "code": "ouvert",
+            "brut": "[ouvert]"
+          },
+          "scripts": [],
+          "lexique": [],
+          "source": "369-questions-unified-patterns-v0.27.md, n° 59"
+        },
+        {
+          "id": "q-060",
+          "theme": {
+            "fr": "Lecture à deux couleurs et extensions",
+            "en": "Two-colour reading and extensions",
+            "code": "H"
+          },
+          "q": {
+            "fr": "La loi du tiers s'étend-elle aux carrés auto-construits ?",
+            "en": "Does the law of thirds extend to self-constructed squares?"
+          },
+          "r": {
+            "fr": "annoncé selon la méthode du 1ᵉʳ déc. 2026, non prouvé ici. §4.",
+            "en": "Announced by the method of 1 Dec 2026, not proved here. §4."
+          },
+          "statut": {
+            "code": "ouvert",
+            "brut": "[ouvert]"
+          },
+          "scripts": [],
+          "lexique": [],
+          "source": "369-questions-unified-patterns-v0.27.md, n° 60"
+        },
+        {
+          "id": "q-061",
+          "theme": {
+            "fr": "Portée, usage, limites",
+            "en": "Scope, use, limits",
+            "code": "I"
+          },
+          "q": {
+            "fr": "À quoi servent les huit contrôles pour un concepteur ?",
+            "en": "What are the eight controls for in design?"
+          },
+          "r": {
+            "fr": "fusion = équilibre des aires ; sélection des sources = continuité centre/coutures ; six bits = répartition des deux teintes mobiles ; lecture triangulaire = frontières de la troisième forme. §10.",
+            "en": "Merging = balance of areas; source selection = continuity of centre and seams; six bits = distribution of the two mobile tints; triangular reading = boundaries of the third form. §10."
+          },
+          "statut": {
+            "code": "article",
+            "brut": "(énoncé du texte)"
+          },
+          "scripts": [],
+          "lexique": [],
+          "source": "369-questions-unified-patterns-v0.27.md, n° 61"
+        },
+        {
+          "id": "q-062",
+          "theme": {
+            "fr": "Portée, usage, limites",
+            "en": "Scope, use, limits",
+            "code": "I"
+          },
+          "q": {
+            "fr": "L'article revendique-t-il une priorité générale ?",
+            "en": "Does the article claim general priority?"
+          },
+          "r": {
+            "fr": "non : opérations de superposition, codes linéaires, symétries colorées sont classiques ; priorité à évaluer théorème par théorème. §2, §8.1, §10.",
+            "en": "No: superposition operations, linear codes and colour symmetries are classical; priority is to be assessed theorem by theorem. §2, §8.1, §10."
+          },
+          "statut": {
+            "code": "article",
+            "brut": "(énoncé du texte)"
+          },
+          "scripts": [],
+          "lexique": [],
+          "source": "369-questions-unified-patterns-v0.27.md, n° 62"
+        },
+        {
+          "id": "q-063",
+          "theme": {
+            "fr": "Portée, usage, limites",
+            "en": "Scope, use, limits",
+            "code": "I"
+          },
+          "q": {
+            "fr": "Quels résultats sont rappelés d'autres travaux ?",
+            "en": "Which results are recalled from other works?"
+          },
+          "r": {
+            "fr": "classification des sources et 256 colorations ; critère à deux images, familles jumelles, comptes 512/256/128, 128 sous translations. §1.",
+            "en": "Classification of the sources and the 256 colourings [7]; the two-image criterion, twin families, counts 512/256/128, 128 under translations [12]. §1."
+          },
+          "statut": {
+            "code": "article",
+            "brut": "[7][12]"
+          },
+          "scripts": [],
+          "lexique": [],
+          "source": "369-questions-unified-patterns-v0.27.md, n° 63"
+        },
+        {
+          "id": "q-064",
+          "theme": {
+            "fr": "Portée, usage, limites",
+            "en": "Scope, use, limits",
+            "code": "I"
+          },
+          "q": {
+            "fr": "Où trouver les scripts ?",
+            "en": "Where are the scripts?"
+          },
+          "r": {
+            "fr": "paquet de scripts v1.0 (10.5281/zenodo.24789029) et v1.1 (10.5281/zenodo.24808801, publié le 4 déc. 2026) ; chaque compte du texte renvoie à un script ou est marqué non reproduit.",
+            "en": "Script deposit v1.0 (10.5281/zenodo.24789029) and v1.1 (10.5281/zenodo.24808801); each count of the text points to a script or is marked not reproduced."
+          },
+          "statut": {
+            "code": "article",
+            "brut": "(énoncé du texte)"
+          },
+          "scripts": [],
+          "lexique": [],
+          "source": "369-questions-unified-patterns-v0.27.md, n° 64",
+          "note_correction": "Le 369 disait « v1.1 (à publier) » ; la version 1.1 est publiée (4 déc. 2026)."
+        }
+      ],
+      "mots_cles": [
+        {
+          "terme": {
+            "fr": "loi du tiers",
+            "en": "law of thirds",
+            "es": "ley del tercio"
+          },
+          "categorie": "vocabulaire",
+          "synonymes": [
+            "loi des tiers",
+            "règle du tiers"
+          ],
+          "lexique": "loi-du-tiers"
+        },
+        {
+          "terme": {
+            "fr": "unified pattern",
+            "en": "unified pattern",
+            "es": "patrón unificado"
+          },
+          "categorie": "vocabulaire",
+          "synonymes": [
+            "motif unifié",
+            "pattern unifié",
+            "champ unifié",
+            "unified field"
+          ],
+          "lexique": "unifie-pattern-unifie"
+        },
+        {
+          "terme": {
+            "fr": "mut",
+            "en": "mut (shift by half a period)",
+            "es": "mut"
+          },
+          "categorie": "vocabulaire",
+          "synonymes": [
+            "mutant",
+            "D*",
+            "P*",
+            "YANG-MUT",
+            "YIN-MUT"
+          ],
+          "lexique": "mut-mutant"
+        },
+        {
+          "terme": {
+            "fr": "demi-décalage",
+            "en": "half-shift",
+            "es": "semidesplazamiento"
+          },
+          "categorie": "vocabulaire",
+          "synonymes": [
+            "demi-période",
+            "translation de demi-période",
+            "half-translation",
+            "σ"
+          ],
+          "lexique": "demi-decalage-demi-periode"
+        },
+        {
+          "terme": {
+            "fr": "tiers sectoriels",
+            "en": "sector thirds",
+            "es": "tercios sectoriales"
+          },
+          "categorie": "vocabulaire",
+          "synonymes": [
+            "tiers par secteurs"
+          ],
+          "lexique": "tiers-sectoriels"
+        },
+        {
+          "terme": {
+            "fr": "tiers régionaux",
+            "en": "regional thirds",
+            "es": "tercios regionales"
+          },
+          "categorie": "vocabulaire",
+          "synonymes": [
+            "losange |x|+|y| ≤ r"
+          ],
+          "lexique": "tiers-regionaux"
+        },
+        {
+          "terme": {
+            "fr": "croix ansée",
+            "en": "ansate cross",
+            "es": "cruz ansada"
+          },
+          "categorie": "vocabulaire",
+          "synonymes": [
+            "croix d'Isis",
+            "ankh",
+            "protocole de la croix ansée"
+          ],
+          "lexique": "croix-ansee"
+        },
+        {
+          "terme": {
+            "fr": "grammaire à six niveaux",
+            "en": "six-level grammar",
+            "es": "gramática de seis niveles"
+          },
+          "categorie": "vocabulaire",
+          "synonymes": [
+            "six niveaux",
+            "code à six traits",
+            "six bits"
+          ],
+          "lexique": "grammaire-a-six-niveaux"
+        },
+        {
+          "terme": {
+            "fr": "bases YANG, YANG-MUT, YIN, YIN-MUT",
+            "en": "bases YANG, YANG-MUT, YIN, YIN-MUT",
+            "es": "bases YANG, YANG-MUT, YIN, YIN-MUT"
+          },
+          "categorie": "vocabulaire",
+          "synonymes": [
+            "D, D*, P, P*",
+            "quatre bases",
+            "quinze familles"
+          ],
+          "lexique": "bases-yang-yang-mut-yin-yin-mut"
+        },
+        {
+          "terme": {
+            "fr": "quatre miroirs",
+            "en": "four mirrors",
+            "es": "cuatro espejos"
+          },
+          "categorie": "vocabulaire",
+          "synonymes": [
+            "quatre axes",
+            "champs à quatre axes",
+            "four axes",
+            "H, V, D, A"
+          ],
+          "lexique": "quatre-miroirs"
+        },
+        {
+          "terme": {
+            "fr": "calque",
+            "en": "layer",
+            "es": "capa"
+          },
+          "categorie": "vocabulaire",
+          "synonymes": [
+            "360 calques",
+            "layers"
+          ],
+          "lexique": "calque"
+        },
+        {
+          "terme": {
+            "fr": "Jacquard",
+            "en": "Jacquard",
+            "es": "Jacquard"
+          },
+          "categorie": "vocabulaire",
+          "synonymes": [
+            "tissage Jacquard",
+            "système à cartes",
+            "Jacquard weave"
+          ],
+          "lexique": "tissage-jacquard"
+        },
+        {
+          "terme": {
+            "fr": "symétrie colorée",
+            "en": "colour symmetry",
+            "es": "simetría cromática"
+          },
+          "categorie": "standard",
+          "synonymes": [
+            "color symmetry",
+            "symétrie de couleur",
+            "coloured half-translation",
+            "perfect colouring"
+          ]
+        },
+        {
+          "terme": {
+            "fr": "demi-translation colorée",
+            "en": "coloured half-translation",
+            "es": "semitraslación coloreada"
+          },
+          "categorie": "standard",
+          "synonymes": [
+            "half-translation",
+            "translation de demi-période échangeant deux teintes"
+          ]
+        },
+        {
+          "terme": {
+            "fr": "distance de Hamming",
+            "en": "Hamming distance",
+            "es": "distancia de Hamming"
+          },
+          "categorie": "standard",
+          "synonymes": [
+            "distance minimale",
+            "minimum distance"
+          ]
+        },
+        {
+          "terme": {
+            "fr": "code linéaire",
+            "en": "linear code",
+            "es": "código lineal"
+          },
+          "categorie": "standard",
+          "synonymes": [
+            "code de différences",
+            "énumérateur de poids",
+            "weight enumerator"
+          ]
+        },
+        {
+          "terme": {
+            "fr": "lemme de Burnside",
+            "en": "Burnside's lemma",
+            "es": "lema de Burnside"
+          },
+          "categorie": "standard",
+          "synonymes": [
+            "dénombrement de Burnside",
+            "Burnside count",
+            "orbites",
+            "orbit counting"
+          ]
+        },
+        {
+          "terme": {
+            "fr": "orbite",
+            "en": "orbit",
+            "es": "órbita"
+          },
+          "categorie": "standard",
+          "synonymes": [
+            "classes sous translations",
+            "classes modulo le groupe"
+          ]
+        },
+        {
+          "terme": {
+            "fr": "stabilisateur",
+            "en": "stabiliser",
+            "es": "estabilizador"
+          },
+          "categorie": "standard",
+          "synonymes": [
+            "stabilisateur trivial",
+            "stabilizer"
+          ]
+        },
+        {
+          "terme": {
+            "fr": "carré magique d'ordre 6",
+            "en": "magic square of order 6",
+            "es": "cuadrado mágico de orden 6"
+          },
+          "categorie": "standard",
+          "synonymes": [
+            "carré magique coloré",
+            "carré magique d'ordre six",
+            "magic square of order six"
+          ]
+        },
+        {
+          "terme": {
+            "fr": "motif périodique à trois couleurs",
+            "en": "periodic three-tint pattern",
+            "es": "patrón periódico de tres colores"
+          },
+          "categorie": "requete",
+          "synonymes": [
+            "motif périodique à trois teintes",
+            "grille 12 × 12 à trois couleurs",
+            "three-colour 12×12 grid"
+          ]
+        },
+        {
+          "terme": {
+            "fr": "carré magique d'ordre 6 coloré",
+            "en": "coloured magic square of order 6",
+            "es": "cuadrado mágico de orden 6 coloreado"
+          },
+          "categorie": "requete",
+          "synonymes": [
+            "colorier un carré magique"
+          ]
+        },
+        {
+          "terme": {
+            "fr": "512 grilles",
+            "en": "512 grids",
+            "es": "512 cuadrículas"
+          },
+          "categorie": "corpus",
+          "synonymes": [
+            "corpus de 512 grilles",
+            "jeu unifié de 96 plaques"
+          ]
+        },
+        {
+          "terme": {
+            "fr": "256 sources",
+            "en": "256 sources",
+            "es": "256 fuentes"
+          },
+          "categorie": "corpus",
+          "synonymes": [
+            "256 colorations",
+            "256 carrés d'ordre 6"
+          ]
+        },
+        {
+          "terme": {
+            "fr": "288 formes",
+            "en": "288 forms",
+            "es": "288 formas"
+          },
+          "categorie": "corpus",
+          "synonymes": [
+            "288 formes à quatre axes",
+            "entre les cases"
+          ]
+        },
+        {
+          "terme": {
+            "fr": "3 200 formes",
+            "en": "3,200 forms",
+            "es": "3200 formas"
+          },
+          "categorie": "corpus",
+          "synonymes": [
+            "3 200 formes à quatre axes",
+            "par les centres"
+          ]
+        },
+        {
+          "terme": {
+            "fr": "planche 47",
+            "en": "plate 47",
+            "es": "lámina 47"
+          },
+          "categorie": "corpus",
+          "synonymes": [
+            "64 compositions",
+            "64 classes à quatre phases"
+          ]
+        },
+        {
+          "terme": {
+            "fr": "code historique",
+            "en": "historical code",
+            "es": "código histórico"
+          },
+          "categorie": "corpus",
+          "synonymes": [
+            "corpus historique",
+            "historical corpus of Unified Patterns"
+          ]
+        },
+        {
+          "terme": {
+            "fr": "lecture triangulaire",
+            "en": "triangular reading",
+            "es": "lectura triangular"
+          },
+          "categorie": "vocabulaire",
+          "synonymes": [
+            "lecture binaire",
+            "lecture à deux couleurs",
+            "two-colour reading",
+            "binary reading"
+          ]
+        }
       ]
     },
     {
@@ -1266,6 +3263,267 @@
       ],
       "a_completer": [
         "copie du dossier 1.0.7 dans le dépôt : la révision 10 est sur la branche geo-pad-rev10, non fusionnée"
+      ]
+    },
+    {
+      "id": "doublement-modulo-n",
+      "type": "article",
+      "schema": "ScholarlyArticle",
+      "titre": {
+        "fr": "Doublement modulo n au quotient du signe : structure des cycles, synchronisation 2-adique, relèvement et sous-ensembles stables (quatre papiers de travail)",
+        "en": "Sign-Quotiented Doubling Modulo n: Cycle Structure, 2-Adic Synchronization, Lifting, and Forward-Closed Subsets — Four Working Papers"
+      },
+      "statut": {
+        "fr": "Quatre prépublications déposées sur Zenodo (version 1.1.1, 2 octobre 2026) ; manuscrits V3 du 1ᵉʳ octobre 2026, publication en revue à faire",
+        "en": "Four preprints deposited on Zenodo (version 1.1.1, 2 October 2026); V3 manuscripts of 1 October 2026, journal publication still to do",
+        "date": "2026-10-01"
+      },
+      "doi_version": "10.5281/zenodo.23102045",
+      "doi_concept": "10.5281/zenodo.23088601",
+      "dates": {
+        "premiere": "2026-10-01",
+        "version": "2026-10-02"
+      },
+      "licence": "CC BY 4.0",
+      "resume": {
+        "fr": "On étudie la multiplication par 2 sur ℤ/nℤ après identification de x et −x. Pour n impair, l'application induite est une permutation dont les cycles se classent par ordre additif : pour chaque diviseur impair d > 1, la longueur du cycle est r(d) = min{r ≥ 1 : 2^r ≡ ±1 mod d} (papier I). Le papier II détermine quand r(d) vaut la moitié de l'ordre de 2 modulo d : exactement quand les valuations 2-adiques v₂(q_i) des ordres modulo les puissances premières sont toutes égales et positives. Le papier III décrit le graphe fonctionnel complet pour n = 2^s·m (m impair) : la partie impaire donne le cœur cyclique, 2^s des arbres universels, par un lemme de relèvement exact. Le papier IV énumère les sous-ensembles stables par le doublement et factorise leur polynôme générateur ; la factorisation est vérifiée pour 1 ≤ n ≤ 200, par un script relancé le 4 décembre 2026 (200 graphes et 200 polynômes, 0 écart). Les manuscrits sont l'état V3 conservé tel quel ; l'extension aux arbres binaires de hauteur exacte, postérieure, n'est pas injectée dans le papier III (voir le travail sur la log-concavité).",
+        "en": "The papers study multiplication by 2 on ℤ/nℤ after identifying x and −x. For odd n the induced map is a permutation whose cycles are classified by additive order: for every odd divisor d > 1 the cycle length is r(d) = min{r ≥ 1 : 2^r ≡ ±1 mod d} (paper I). Paper II determines when r(d) is half the order of 2 modulo d: exactly when the 2-adic valuations v₂(q_i) of the orders modulo the prime powers are all equal and positive. Paper III describes the full functional graph for n = 2^s·m (m odd): the odd part gives the cyclic core, 2^s gives universal trees, through an exact lifting lemma. Paper IV enumerates the subsets closed under doubling and factorises their generating polynomial; the factorisation is checked for 1 ≤ n ≤ 200, by a script rerun on 4 December 2026 (200 graphs and 200 polynomials, 0 mismatch). The manuscripts are the V3 state kept as it was; the later extension to binary trees of exact height is not injected in paper III (see the log-concavity work)."
+      },
+      "nombres": [
+        {
+          "script": "verify_doublement_structure",
+          "reproduit": 0,
+          "date": "2026-12-04",
+          "corpus": {
+            "fr": "graphes de n = 1 à 200",
+            "en": "graphs for n = 1 to 200"
+          }
+        },
+        {
+          "script": "verify_doublement_polynomials",
+          "reproduit": 0,
+          "date": "2026-12-04",
+          "corpus": {
+            "fr": "polynômes de n = 1 à 200",
+            "en": "polynomials for n = 1 to 200"
+          }
+        }
+      ],
+      "termes": [],
+      "depend_de": [],
+      "scripts": [
+        "verify_doublement_structure",
+        "verify_doublement_polynomials"
+      ],
+      "a_completer": [
+        "littérature plus large et harmonisation des papiers I à IV, contrôle externe de la frontière de nouveauté (à faire d'après l'état du 1ᵉʳ octobre 2026)",
+        "DOI de chaque papier pris séparément, s'il en existe",
+        "relecture par l'auteur de ce résumé"
+      ]
+    },
+    {
+      "id": "log-concavite-hauteur-exacte",
+      "type": "article",
+      "schema": "ScholarlyArticle",
+      "titre": {
+        "fr": "Log-concavité stricte à toutes les échelles pour les arbres binaires planaires de hauteur exacte",
+        "en": "Strict Log-Concavity Across All Scales for Exact-Height Plane Binary Trees"
+      },
+      "statut": {
+        "fr": "Prépublication de travail (version 1.0.0, 2 octobre 2026) : non relue par un spécialiste de combinatoire analytique ; théorème « pour h assez grand », sans h₀ explicite",
+        "en": "Working preprint (version 1.0.0, 2 October 2026): not yet read by a specialist in analytic combinatorics; eventual theorem, no explicit h₀",
+        "date": "2026-10-02"
+      },
+      "doi_version": "10.5281/zenodo.23102265",
+      "doi_concept": "10.5281/zenodo.23102264",
+      "dates": {
+        "premiere": "2026-10-02",
+        "version": "2026-10-02"
+      },
+      "licence": "CC BY 4.0 (fiche Zenodo) ; code AGPL-3.0",
+      "resume": {
+        "fr": "Avec B₀(x) = x et B_{h+1}(x) = x(1 + B_h(x))², et N_h = B_h − B_{h−1}, le coefficient N_{k,h} compte les arbres binaires planaires enracinés à k sommets et de hauteur exacte h. Le papier démontre que, pour tout h assez grand, la colonne est strictement log-concave sur tout son intérieur : N²_{k,h} > N_{k−1,h}·N_{k+1,h} pour h+2 ≤ k ≤ 2^{h+1}−2. La preuve traverse huit régimes asymptotiques (bord gauche, sous-critique, loi critique en h², couloir de quasi-pôle, croisement en h³, régime sur-critique, bulk, bord droit) raccordés sur des fenêtres explicites. Le calcul exact confirme l'inégalité pour tout h ≤ 16. Les polynômes B_h énumèrent les sous-ensembles stables par doublement des arbres binaires complets du relèvement 2-adique (voir le travail sur le doublement modulo n). Selon la fiche, la preuve a été développée avec une aide substantielle de systèmes d'IA et n'a pas encore été relue par un spécialiste.",
+        "en": "With B₀(x) = x, B_{h+1}(x) = x(1 + B_h(x))² and N_h = B_h − B_{h−1}, the coefficient N_{k,h} counts rooted plane binary trees with k vertices and exact height h. The paper proves that for every sufficiently large h the column is strictly log-concave on its whole interior: N²_{k,h} > N_{k−1,h}·N_{k+1,h} for h+2 ≤ k ≤ 2^{h+1}−2. The proof goes through eight asymptotic regimes (left edge, subcritical, critical h² law, quasi-pole corridor, h³ crossover, supercritical, bulk, right edge) sewn together on explicit windows. Exact computation confirms the inequality for every h ≤ 16. The polynomials B_h enumerate the subsets closed under doubling of the complete binary trees of the 2-adic lifting (see the work on doubling modulo n). According to the record, the proof was developed with substantial assistance from AI systems and has not yet been read by a specialist."
+      },
+      "nombres": [
+        {
+          "texte": {
+            "fr": "Inégalité strictement log-concave confirmée par calcul exact pour tout h ≤ 16 (deux implémentations : h ≤ 12 et h ≤ 16)",
+            "en": "Strict log-concavity confirmed by exact computation for every h ≤ 16 (two implementations: h ≤ 12 and h ≤ 16)"
+          },
+          "statut": "auteur",
+          "corpus": {
+            "fr": "hauteurs h de 1 à 16",
+            "en": "heights h from 1 to 16"
+          },
+          "note": "Scripts et journaux dans le dépôt Zenodo ; non relancés ici."
+        }
+      ],
+      "termes": [],
+      "depend_de": [
+        "doublement-modulo-n"
+      ],
+      "scripts": [],
+      "a_completer": [
+        "valeur effective de h₀ (le registre des constantes à extraire est dans le dépôt Zenodo, notes/EFFECTIVE_H0_LEDGER.md)",
+        "relecture par un spécialiste (à organiser par l'auteur)"
+      ]
+    },
+    {
+      "id": "equilibre-regional-dossier-52",
+      "type": "note",
+      "schema": "ScholarlyArticle",
+      "titre": {
+        "fr": "Équilibre au tiers dans les régions délimitées par les axes (dossier 52, ordre source 6t, t impair)",
+        "en": "Third-balance in the regions cut out by the axes (file 52, source order 6t, t odd)"
+      },
+      "statut": {
+        "fr": "Dossier de travail du 30 octobre 2026, non déposé ; les modifications ne sont pas encore intégrées aux articles",
+        "en": "Working file of 30 October 2026, not deposited; the changes are not yet integrated into the articles",
+        "date": "2026-10-30"
+      },
+      "doi_version": null,
+      "doi_concept": null,
+      "dates": {
+        "premiere": null,
+        "version": "2026-10-30"
+      },
+      "licence": null,
+      "resume": {
+        "fr": "Le dossier propose un filtre supplémentaire : l'égalité des trois aires dans chaque région découpée par les axes certifiés. Pour les deux croix constantes de période 12d (d divisant t, u = t/d) et le support diagonal uniforme J, il démontre que J occupe un tiers de chaque région et que l'écart relatif des deux autres teintes vaut 2|S_d| / (9d²), où S_d est une somme de signes sur les orbites supérieures du quotient ; les trois teintes occupent donc chacune un tiers de chaque région si et seulement si S_d = 0. Le filtre régional exact est impossible dans la première croix pour d impair et réalisable dans la seconde ; cela ne remet pas en cause leur équilibre global. À l'ordre 18, 219 648 mots équilibrés sur 1 048 576 mots normalisés (seconde croix, groupe fixé), par contrôle exhaustif du dossier. Les autres figures régulières et les groupes III/IV ne sont pas couverts.",
+        "en": "The file proposes an additional filter: equality of the three areas in every region cut out by the certified axes. For the two constant crosses of period 12d (d dividing t, u = t/d) and the uniform diagonal support J, it proves that J occupies one third of each region and that the relative gap between the two other tints is 2|S_d| / (9d²), where S_d is a sum of signs over the upper orbits of the quotient; the three tints therefore each occupy one third of every region if and only if S_d = 0. The exact regional filter is impossible in the first cross for odd d and achievable in the second; this does not affect their global balance. At order 18, 219,648 balanced words out of 1,048,576 normalised words (second cross, fixed group), by exhaustive check of the file. The other regular figures and groups III/IV are not covered."
+      },
+      "nombres": [
+        {
+          "texte": {
+            "fr": "219 648 mots équilibrés parmi 1 048 576 mots normalisés à l'ordre 18 (seconde croix, groupe fixé)",
+            "en": "219,648 balanced words among 1,048,576 normalised words at order 18 (second cross, fixed group)"
+          },
+          "statut": "auteur",
+          "corpus": {
+            "fr": "ordre 18, code de blocs de trois",
+            "en": "order 18, three-block code"
+          },
+          "note": "Rapporté du dossier 52 (exhaustif18-resultat.json), non relancé ici."
+        }
+      ],
+      "termes": [
+        "tiers-regionaux",
+        "loi-du-tiers",
+        "croix-ansee"
+      ],
+      "depend_de": [
+        "croix-ansee-mm"
+      ],
+      "scripts": [],
+      "a_completer": [
+        "destination dans les articles (croix ansée, Unified Patterns, Chladni) : le journal J01–J35 du dossier liste ce qui reste à intégrer",
+        "statut de publication et DOI : aucun à ce jour"
+      ]
+    },
+    {
+      "id": "axes-lignes-nodales",
+      "type": "note",
+      "schema": "ScholarlyArticle",
+      "titre": {
+        "fr": "Les axes sont des lignes nodales : correspondance entre le système de motifs et les modes propres d'une plaque carrée",
+        "en": "Axes are nodal lines: a correspondence between the pattern system and the eigenmodes of a square plate"
+      },
+      "statut": {
+        "fr": "Texte reçu de l'auteur le 4 décembre 2026 ; date de rédaction et statut de publication à compléter",
+        "en": "Text received from the author on 4 December 2026; writing date and publication status to be completed",
+        "date": "2026-12-04"
+      },
+      "doi_version": null,
+      "doi_concept": null,
+      "dates": {
+        "premiere": null,
+        "version": null
+      },
+      "licence": null,
+      "resume": {
+        "fr": "Le texte établit que les axes d'une grille de douze cases de côté, positionnés par un écart au centre, sont les lignes nodales de modes propres d'une plaque carrée. Trois correspondances sont annoncées exactes, vérifiées au pixel près : écart 0 et mode (2,2) à bords fixes ; écarts 0 et 3 et mode (4,4) à bords fixes ; écarts 1,5 et 4,5 et mode (4,4) à bords libres. La mutation, décalage d'un quart de période (trois unités sur douze), correspond au changement de condition au bord (plaque encastrée ou libre). Les sept jeux d'écarts des quatre générations sont des courbes de niveau de cos(πx/3) aux angles 0° à 180° par pas de 30°, quatre sur sept se vérifiant exactement. La formule f = 128 k² est la loi de fréquence d'une plaque appuyée, et place le mode fondamental (2,2) à 256 Hz. Le texte déclare ses limites : la correspondance n'est pas mathématiquement profonde (le signe d'un produit de sinus est un damier), les familles diagonales suivent une autre architecture, et aucune mesure physique n'a été faite.",
+        "en": "The text establishes that the axes of a twelve-cell grid, positioned by an offset from the centre, are the nodal lines of eigenmodes of a square plate. Three correspondences are announced as exact, checked to the pixel: offset 0 and mode (2,2) with fixed edges; offsets 0 and 3 and mode (4,4) with fixed edges; offsets 1.5 and 4.5 and mode (4,4) with free edges. The mutation, a shift by a quarter period (three units out of twelve), corresponds to the change of edge condition (clamped or free plate). The seven offset sets of the four generations are level curves of cos(πx/3) at angles 0° to 180° in steps of 30°, four out of seven checking exactly. The formula f = 128 k² is the frequency law of a supported plate and places the fundamental mode (2,2) at 256 Hz. The text states its limits: the correspondence is not mathematically deep (the sign of a product of sines is a checkerboard), the diagonal families follow another architecture, and no physical measurement was made."
+      },
+      "nombres": [
+        {
+          "texte": {
+            "fr": "Trois correspondances exactes entre motifs et modes de plaque ; quatre des sept coupes se vérifient exactement",
+            "en": "Three exact correspondences between patterns and plate modes; four of the seven cuts check exactly"
+          },
+          "statut": "auteur",
+          "corpus": {
+            "fr": "motifs de douze cases de côté",
+            "en": "patterns of side twelve cells"
+          },
+          "note": "Affirmé par le texte, qui dit les reproduire par un script du dépôt ; script non fourni, non relancé ici."
+        }
+      ],
+      "termes": [
+        "mut-mutant",
+        "parite"
+      ],
+      "depend_de": [
+        "axes-chladni-v216"
+      ],
+      "scripts": [],
+      "a_completer": [
+        "date de rédaction, version et statut de publication",
+        "nom du script du dépôt qui reproduit chaque correspondance (non fourni avec le texte)",
+        "DOI éventuel"
+      ]
+    },
+    {
+      "id": "vocabulaire-des-axes",
+      "type": "article",
+      "schema": "ScholarlyArticle",
+      "titre": {
+        "fr": "Un vocabulaire d'axes engendré par un doublement inverse, et la construction de parité qu'il porte (version 1.1)",
+        "en": "A Vocabulary of Axes Generated by an Inverse Doubling, and the Parity Construction It Supports (version 1.1)"
+      },
+      "statut": {
+        "fr": "Version 1.1 d'octobre 2026 ; statut de publication et DOI à compléter",
+        "en": "Version 1.1 of October 2026; publication status and DOI to be completed",
+        "date": "2026-10-31"
+      },
+      "doi_version": null,
+      "doi_concept": null,
+      "dates": {
+        "premiere": null,
+        "version": "2026-10"
+      },
+      "licence": null,
+      "resume": {
+        "fr": "Le texte décrit une construction finie de figures en lignes droites sur un carré et établit que son vocabulaire est engendré plutôt que choisi. L'opération est le doublement de l'écart au centre ; le vocabulaire est le plus petit ensemble de droites stable par l'inverse de ce doublement. Un niveau fixé par le doublement n'a pas d'antécédent hors de lui-même : il est posé, et il y en a exactement deux, 0° et 120°, le second parce que 3 divise 12. Depuis ces deux niveaux, le vocabulaire orthogonal se ferme en deux pas sur 24 écarts, union des huit familles orthogonales ; le vocabulaire diagonal se ferme en trois pas, aussi sur 24. La première génération (quatre familles) donne, une à une, les quinze familles d'un système de motifs fixé à la main, et la vérification sur les soixante images publiées réussit soixante fois sur soixante. Le texte donne aussi un critère explicite vérifié sur les 65 535 sous-ensembles, la réversibilité de la règle de parité, et deux codes linéaires de contrôle : [1152, 13] de distance minimale 288 (lecture triangulaire) et [144, 12] de distance 36 (cellule carrée).",
+        "en": "The text describes a finite construction of straight-line figures on a square and establishes that its vocabulary is generated rather than chosen. The operation is the doubling of the offset about the centre; the vocabulary is the smallest set of lines stable under the inverse of that doubling. A level fixed by the doubling has no preimage outside itself: it is posited, and there are exactly two, 0° and 120°, the second because 3 divides 12. From these two levels, the orthogonal vocabulary closes in two steps on 24 offsets, the union of the eight orthogonal families; the diagonal vocabulary closes in three steps, also on 24. The first generation (four families) gives, one for one, the fifteen families of a pattern system fixed by hand, and the check on the sixty published images succeeds sixty times out of sixty. The text also gives an explicit criterion verified on all 65,535 subsets, the reversibility of the parity rule, and two linear check codes: [1152, 13] with minimum distance 288 (triangular reading) and [144, 12] with distance 36 (square cell)."
+      },
+      "nombres": [
+        {
+          "texte": {
+            "fr": "Vérification sur les soixante images publiées : soixante sur soixante ; critère vérifié sur les 65 535 sous-ensembles ; codes [1152, 13] (distance 288) et [144, 12] (distance 36)",
+            "en": "Check on the sixty published images: sixty out of sixty; criterion verified on all 65,535 subsets; codes [1152, 13] (distance 288) and [144, 12] (distance 36)"
+          },
+          "statut": "auteur",
+          "corpus": {
+            "fr": "soixante images ; 65 535 sous-ensembles",
+            "en": "sixty images; 65,535 subsets"
+          },
+          "note": "Affirmé par le texte (PDF v1.1) ; scripts non fournis, non relancés ici."
+        }
+      ],
+      "termes": [
+        "mut-mutant",
+        "parite",
+        "tiers-sectoriels"
+      ],
+      "depend_de": [
+        "axes-chladni-v216"
+      ],
+      "scripts": [],
+      "a_completer": [
+        "statut de publication et DOI",
+        "scripts de vérification (non fournis avec le PDF)",
+        "date exacte de la version 1.1"
       ]
     }
   ]
