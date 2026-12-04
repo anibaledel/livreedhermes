@@ -391,7 +391,7 @@ const SYN = require('./synonymes.js');
     const title = l.title(chrono, pinyin, name, kw);
     // <title>, og:title, twitter:title et JSON-LD name : le titre du <h1> suivi du nom du site (retiré d'abord, en écriture latine, quand le tout dépasse 60 caractères : scripts/hexagram-titres.js)
     const titleMeta = HT.titreMeta(lang, chrono, pinyin, name, kw);
-    const description = HEXDESC.description(judgement, l.description(chrono, pinyin, name, kw));
+    const description = HEXDESC.description(judgement, l.description(chrono, pinyin, name, kw), HT.LIBRE[lang].desc);
 
     const lines = traits.map((bit, i) => `      <div class="hexline">
         <div class="hexline-body"><b>${l.pos[i]}</b><p>${escapeHtml(tx.line(i + 1, bit))}</p></div>
@@ -436,8 +436,13 @@ const SYN = require('./synonymes.js');
   "author": {
     "@type": "Person",
     "name": "Anibal Edelberto Amiot",
-    "url": "${SITE}/a-propos.html"
-  }
+    "url": "${SITE}/a-propos.html",
+    "sameAs": ["https://orcid.org/0009-0002-6414-9448"]
+  },
+  "copyrightHolder": { "@type": "Person", "name": "Anibal Edelberto Amiot" },
+  "copyrightYear": 2026,
+  "license": "https://creativecommons.org/licenses/by-nc/4.0/",
+  "isAccessibleForFree": true
 }
 </script>
 <script type="application/ld+json">

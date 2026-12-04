@@ -27,6 +27,17 @@ const L = {
   ja: { mot: '卦', site: (c) => `サイトの番号 ${c}`, latin: false, cjk: true },
 };
 
+// « Gratuit » dans le titre et la description (prompt 371 §1, décision d'Anibal du 4 déc. 2026) : dans la langue de la page, du plus complet au plus court.
+// `titre` remplace le nom du site en fin de <title> ; `desc` termine la meta description.
+const LIBRE = {
+  fr: { titre: ['gratuit, texte complet', 'gratuit'], desc: 'Gratuit, texte complet.' },
+  en: { titre: ['free, full text', 'free'], desc: 'Free, full text.' },
+  es: { titre: ['gratis, significado completo', 'gratis, significado', 'gratis'], desc: 'Gratis, significado completo.' },
+  de: { titre: ['kostenlos, Volltext', 'kostenlos'], desc: 'Kostenlos, Volltext.' },
+  it: { titre: ['gratis, testo completo', 'gratis'], desc: 'Gratis, testo completo.' },
+  th: { titre: ['ฟรี ฉบับเต็ม'], desc: 'ฟรี ฉบับเต็ม' },
+  ja: { titre: ['無料・全文'], desc: '無料、全文。' },
+};
 const long = (s) => [...s].length;
 
 function titre(lang, c, p, n, kw) {
@@ -38,8 +49,12 @@ function nomCourt(lang, c, n, kw) {
   return l.cjk ? `${l.mot} ${kw} — ${n}（${l.site(c)}）` : `${l.mot} ${kw} — ${n} (${l.site(c)})`;
 }
 function titreMeta(lang, c, p, n, kw) {
-  const t = titre(lang, c, p, n, kw), avec = `${t} | ${SITE_NOM}`;
-  return L[lang].latin && long(avec) > MAX ? t : avec;
+  const t = titre(lang, c, p, n, kw), l = LIBRE[lang].titre;
+  // en écriture latine, la formule la plus complète qui tient dans MAX ; sinon le titre seul. Hors écriture latine, la formule la plus complète
+  // (ces titres dépassaient déjà MAX avec le nom du site : la longueur y est comptée en caractères et non en largeur)
+  if (!L[lang].latin) return `${t} | ${l[0]}`;
+  const f = l.find((x) => long(`${t} | ${x}`) <= MAX);
+  return f ? `${t} | ${f}` : t;
 }
 function enTete(lang, c, p, n, kw) {
   const l = L[lang];
@@ -55,4 +70,4 @@ const motifSite = (lang) => {
   return new RegExp(`${marque[0]}(\\d{1,2})${marque[1]}`);
 };
 
-module.exports = { SITE_NOM, MAX, L, titre, nomCourt, titreMeta, enTete, lien, motifSite };
+module.exports = { SITE_NOM, MAX, LIBRE, L, titre, nomCourt, titreMeta, enTete, lien, motifSite };

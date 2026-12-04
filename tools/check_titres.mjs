@@ -17,6 +17,8 @@
 import fs from 'node:fs';
 import path from 'node:path';
 import { fileURLToPath } from 'node:url';
+import { createRequire } from 'node:module';
+const HT = createRequire(import.meta.url)('../scripts/hexagram-titres.js');
 
 const ROOT = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '..');
 const EXCLUS = ['node_modules', '.git', 'assets', 'data', 'tools', 'docs', 'includes', 'scripts', '.github'];
@@ -68,7 +70,8 @@ function verifier(liste, exceptions) {
     if (n < plancher) { if (exceptions.has(p.rel)) utilisees.add(p.rel); else e.push(`${p.rel} : titre de ${n} caractères (plancher ${plancher}) et absent des exceptions : « ${p.titre} »`); }
     // Pages d'hexagrammes (prompt 205) : le titre finit par « | La Livrée d'Hermès » ; en écriture latine, le nom du site est retiré D'ABORD quand le tout dépasse 60 caractères
     // (jamais le numéro, jamais le nom de l'hexagramme) : c'est la seule exception acceptée, vérifiée page par page.
-    if (ESTHEX(p.rel) && !p.titre.endsWith(NOM_SITE)) {
+    // Prompt 371 : la formule « gratuit » de la langue (scripts/hexagram-titres.js, LIBRE) tient la place du nom du site.
+    if (ESTHEX(p.rel) && !p.titre.endsWith(NOM_SITE) && !Object.values(HT.LIBRE).some((x) => x.titre.some((f) => p.titre.endsWith(` | ${f}`)))) {
       const latin = !ECRITURE_ASIE.has(p.lang.split('-')[0]);
       if (!latin) e.push(`${p.rel} : le titre d'une page d'hexagramme en ${p.lang} doit finir par « ${NOM_SITE.trim()} »`);
       else if (longueur(p.titre + NOM_SITE) <= PLAFOND) e.push(`${p.rel} : le nom du site a été retiré alors que le titre complet tient en ${PLAFOND} caractères (${longueur(p.titre + NOM_SITE)})`);

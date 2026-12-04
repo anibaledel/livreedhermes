@@ -208,7 +208,7 @@ for(let chrono = 0; chrono < 64; chrono++){
   const title = HT.titre('fr', chrono, pinyin, nameFr, kwNum);
   const titleMeta = HT.titreMeta('fr', chrono, pinyin, nameFr, kwNum);
   const baseDesc = HT.enTete('fr', chrono, pinyin, nameFr, kwNum);
-  const description = HEXDESC.description(jugementText, [`${baseDesc} : jugement, image, trigrammes, carré magique.`, `${baseDesc} : jugement, image, carré magique.`, `${baseDesc} : jugement, carré magique.`]);
+  const description = HEXDESC.description(jugementText, [`${baseDesc} : jugement, image, trigrammes, carré magique.`, `${baseDesc} : jugement, image, carré magique.`, `${baseDesc} : jugement, carré magique.`], HT.LIBRE.fr.desc);
 
   const linesHtml = traits.map((bit, i) => {
     const pos = i + 1;
@@ -253,8 +253,13 @@ for(let chrono = 0; chrono < 64; chrono++){
   "author": {
     "@type": "Person",
     "name": "Anibal Edelberto Amiot",
-    "url": "https://anibal-amiot.com/a-propos.html"
-  }
+    "url": "https://anibal-amiot.com/a-propos.html",
+    "sameAs": ["https://orcid.org/0009-0002-6414-9448"]
+  },
+  "copyrightHolder": { "@type": "Person", "name": "Anibal Edelberto Amiot" },
+  "copyrightYear": 2026,
+  "license": "https://creativecommons.org/licenses/by-nc/4.0/",
+  "isAccessibleForFree": true
 }
 </script>
 <script type="application/ld+json">
