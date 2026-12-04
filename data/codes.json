@@ -1,15 +1,15 @@
 {
  "format_version": "1.0",
- "generated_at_utc": "2026-12-03T18:13:41Z",
+ "generated_at_utc": "2026-12-04T03:09:20Z",
  "generator_tool": "tools/index_codes.mjs",
  "_doc": "L'index des scripts du dépôt (tools/, scripts/, docs/sources/). Chaque champ est relu dans le dépôt par tools/index_codes.mjs, sauf les durées (toujours avec leur machine), l'arborescence requise et les dépôts hors instantané, déclarés dans ce script. zenodo : les fichiers du même nom dans l'instantané data/zenodo/depots.json, meme_octet nommément. Les résultats que ces scripts reproduisent, avec la ligne qu'ils impriment : data/resultats-etablis.json. Lis plutôt que de recalculer ; si tu recalcules, compare ta sortie à la ligne du journal déposé, toutes lignes sauf la dernière (la durée).",
  "site": "https://anibal-amiot.com/",
  "instantane_zenodo": {
   "fichier": "data/zenodo/depots.json",
-  "recupere_le_utc": "2026-12-03T00:00:00+00:00"
+  "recupere_le_utc": "2026-12-04T00:00:00+00:00"
  },
  "comptes": {
-  "scripts": 458,
+  "scripts": 459,
   "sans_licence_declaree": 82,
   "deposes_meme_octet": 16,
   "deposes_octet_different": 5,
@@ -1786,9 +1786,9 @@
   {
    "chemin": "scripts/build-header.js",
    "adresse": "https://anibal-amiot.com/scripts/build-header.js",
-   "octets": 31545,
-   "sha256": "4fce56f67044e340ef37efa8ba49dddb0f05c80f8075577ad438e6c8ebd53428",
-   "md5": "064bbe201f63a2d15c7762ced8c944e0",
+   "octets": 31895,
+   "sha256": "afb673157c64767cdcce4c530c60c96353847fb8d5750bc35821400e1bd75dff",
+   "md5": "8759f31b6585fcce551008a16cf24544",
    "licence_declaree": false,
    "licence": null,
    "role": "recopie les fragments de includes/ dans toutes les pages de contenu, entre des marqueurs.",
@@ -1837,6 +1837,21 @@
    "licence_declaree": false,
    "licence": null,
    "role": "engendre les lexiques traduits depuis data/lexiques_traduits.json.",
+   "lit": [],
+   "ecrit": null,
+   "durees": [],
+   "arborescence_requise": null,
+   "zenodo": []
+  },
+  {
+   "chemin": "scripts/build-licences.js",
+   "adresse": "https://anibal-amiot.com/scripts/build-licences.js",
+   "octets": 8564,
+   "sha256": "72c29c43b5766e4e316714a46c4a51e698521185f0e7d1ffd8401dc0aa88e759",
+   "md5": "0eaabf99fd2e2b813acdc3b06d7f9853",
+   "licence_declaree": true,
+   "licence": "(énoncés validés par l'auteur, prompt 373) et data/travaux.json (articles sous CC BY).",
+   "role": "(énoncés validés par l'auteur, prompt 373) et data/travaux.json (articles sous CC BY).",
    "lit": [],
    "ecrit": null,
    "durees": [],
@@ -3183,9 +3198,9 @@
   {
    "chemin": "tools/check_doi_licences.mjs",
    "adresse": "https://anibal-amiot.com/tools/check_doi_licences.mjs",
-   "octets": 6243,
-   "sha256": "c9b35bcf09758648580efb43453fcc538e55055e78011a8a3d1587b4816ccaad",
-   "md5": "10e66ade3d0c8a360145d27609e72a9a",
+   "octets": 6440,
+   "sha256": "d73abc3da144ec59fa2c968001142f5a382ae66498ae48677696df11f0005dc7",
+   "md5": "abf0310e53d8b9d5d8596cab43ea4473",
    "licence_declaree": true,
    "licence": "AGPL v3 / licence commerciale sur demande : anibaledel@gmail.com",
    "role": "Test de non-régression écrit pour le lot « six langues » : ajouter deux - CC BY 4.0 ne figure QUE sur les listes des dépôts Zenodo (travaux.html et ses traductions, engendrées par scripts/build-travaux.js) : c'est la NE PAS « NORMALISER …",

@@ -1,0 +1,243 @@
+{
+ "_doc": "Source unique des énoncés de licence du site (prompts 371 à 373, 4 déc. 2026). Les trois énoncés sont ceux de l'auteur (373 §1), à reprendre mot pour mot ; les traductions sont à relire. Lu par scripts/build-licences.js et scripts/build-header.js. Pas de prix, pas de date, pas d'adresse électronique.",
+ "langues": [
+  "fr",
+  "en",
+  "es",
+  "th",
+  "zh",
+  "ru",
+  "pt",
+  "hi",
+  "de",
+  "it",
+  "ja"
+ ],
+ "ligne": {
+  "fr": "Accès libre et complet — rien n'est vendu sur ce site — licence CC BY-NC 4.0",
+  "en": "Free and complete access — nothing is sold on this site — CC BY-NC 4.0 licence",
+  "es": "Acceso libre y completo — en este sitio no se vende nada — licencia CC BY-NC 4.0",
+  "th": "เข้าถึงได้อย่างอิสระและครบถ้วน — เว็บไซต์นี้ไม่มีการขายสินค้า — สัญญาอนุญาต CC BY-NC 4.0",
+  "zh": "免费完整访问 —— 本网站没有任何收费内容 —— 许可 CC BY-NC 4.0",
+  "ru": "Свободный и полный доступ — на этом сайте ничего не продаётся — лицензия CC BY-NC 4.0",
+  "pt": "Acesso livre e completo — nada é vendido neste sítio — licença CC BY-NC 4.0",
+  "hi": "मुक्त और पूर्ण पहुँच — इस साइट पर कुछ भी बेचा नहीं जाता — लाइसेंस CC BY-NC 4.0",
+  "de": "Freier und vollständiger Zugang — auf dieser Seite wird nichts verkauft — Lizenz CC BY-NC 4.0",
+  "it": "Accesso libero e completo — su questo sito non si vende nulla — licenza CC BY-NC 4.0",
+  "ja": "自由で完全なアクセス — このサイトに有料のものはありません — ライセンス CC BY-NC 4.0"
+ },
+ "enonces": [
+  {
+   "fr": "Il n'y a rien à acheter ; tout est libre en lecture et en téléchargement.",
+   "en": "There is nothing to buy; everything is free to read and download.",
+   "es": "No hay nada que comprar; todo es de lectura y descarga libres.",
+   "th": "ไม่มีอะไรให้ซื้อ ทุกอย่างอ่านและดาวน์โหลดได้อย่างอิสระ",
+   "zh": "这里没有任何收费的内容；所有内容都可以自由阅读和下载。",
+   "ru": "Покупать нечего: всё доступно для чтения и скачивания свободно.",
+   "pt": "Não há nada para comprar; tudo é livre para leitura e descarga.",
+   "hi": "खरीदने के लिए कुछ नहीं है; सब कुछ पढ़ने और डाउनलोड करने के लिए स्वतंत्र है।",
+   "de": "Es gibt nichts zu kaufen; alles ist frei les- und herunterladbar.",
+   "it": "Non c'è nulla da comprare; tutto è libero in lettura e in scaricamento.",
+   "ja": "有料のものはありません。すべて自由に閲覧・ダウンロードできます。"
+  },
+  {
+   "fr": "Les versions payantes à venir (livre papier, application) auront chacune leur page à part ; la version libre reste libre.",
+   "en": "The paid versions to come (paperback, app) will each have their own page; the free version stays free.",
+   "es": "Las versiones de pago futuras (libro en papel, aplicación) tendrán cada una su propia página; la versión libre sigue siendo libre.",
+   "th": "ฉบับที่ต้องชำระเงินในอนาคต (หนังสือฉบับพิมพ์ แอปพลิเคชัน) จะมีหน้าเว็บแยกต่างหากของแต่ละรายการ ฉบับเสรียังคงเป็นอิสระ",
+   "zh": "未来的付费版本（实体书、应用程序）将各有独立页面；自由版本仍然自由。",
+   "ru": "У будущих платных версий (бумажная книга, приложение) будет отдельная страница у каждой; свободная версия остаётся свободной.",
+   "pt": "As versões pagas futuras (livro em papel, aplicação) terão cada uma a sua página própria; a versão livre continua livre.",
+   "hi": "आने वाले सशुल्क संस्करणों (मुद्रित पुस्तक, ऐप) का अपना अलग पृष्ठ होगा; मुक्त संस्करण मुक्त ही रहेगा।",
+   "de": "Künftige kostenpflichtige Fassungen (gedrucktes Buch, App) erhalten jeweils eine eigene Seite; die freie Fassung bleibt frei.",
+   "it": "Le future versioni a pagamento (libro cartaceo, applicazione) avranno ciascuna la propria pagina; la versione libera resta libera.",
+   "ja": "今後の有料版（紙の書籍、アプリ）には、それぞれ別のページを設けます。自由版は自由のままです。"
+  },
+  {
+   "fr": "La licence commerciale des images et du code est possible sur demande.",
+   "en": "A commercial licence for the images and the code is possible on request.",
+   "es": "La licencia comercial de las imágenes y del código es posible previa solicitud.",
+   "th": "สามารถขอใบอนุญาตเชิงพาณิชย์สำหรับภาพและโค้ดได้ตามคำขอ",
+   "zh": "图像和代码的商业许可可应要求提供。",
+   "ru": "Коммерческая лицензия на изображения и код возможна по запросу.",
+   "pt": "A licença comercial de imagens e código é possível a pedido.",
+   "hi": "चित्रों और कोड का व्यावसायिक लाइसेंस अनुरोध पर संभव है।",
+   "de": "Eine kommerzielle Lizenz für Bilder und Code ist auf Anfrage möglich.",
+   "it": "La licenza commerciale di immagini e codice è possibile su richiesta.",
+   "ja": "画像とコードの商用ライセンスは、依頼に応じて可能です。"
+  }
+ ],
+ "lien": {
+  "fr": "Licences",
+  "en": "Licences",
+  "es": "Licencias",
+  "th": "สัญญาอนุญาต",
+  "zh": "许可",
+  "ru": "Лицензии",
+  "pt": "Licenças",
+  "hi": "लाइसेंस",
+  "de": "Lizenzen",
+  "it": "Licenze",
+  "ja": "ライセンス"
+ },
+ "relire": {
+  "fr": "traduction à relire par un lecteur natif",
+  "en": "translation to be reviewed by a native reader",
+  "es": "traducción pendiente de revisión por un lector nativo",
+  "th": "คำแปลรอการตรวจโดยเจ้าของภาษา",
+  "zh": "译文有待该语言读者审校",
+  "ru": "перевод ожидает проверки носителем языка",
+  "pt": "tradução a rever por um leitor nativo",
+  "hi": "अनुवाद मूल भाषी पाठक द्वारा समीक्षा हेतु",
+  "de": "Übersetzung wird von einer Muttersprachlerin oder einem Muttersprachler geprüft",
+  "it": "traduzione da rivedere da un lettore madrelingua",
+  "ja": "母語話者による校閲待ちの翻訳"
+ },
+ "tableau": {
+  "fr": {
+   "titre": "Type de contenu → licence → ce qui est permis → ce qui demande l'accord de l'auteur",
+   "cols": [
+    "Type de contenu",
+    "Licence",
+    "Permis",
+    "Demande l'accord de l'auteur"
+   ],
+   "lignes": [
+    [
+     "Textes, livre, pages du site",
+     "CC BY-NC 4.0",
+     "Lecture, téléchargement, partage avec mention de l'auteur",
+     "Usage commercial (sur demande)"
+    ],
+    [
+     "Images, motifs, cellules, pavages, fonds, exports SVG/PDF",
+     "CC BY-NC 4.0",
+     "Lecture, téléchargement, partage avec mention de l'auteur",
+     "Usage commercial (sur demande)"
+    ],
+    [
+     "Articles déposés sous CC BY",
+     "CC BY 4.0",
+     "Réutilisation, y compris commerciale, avec mention de l'auteur",
+     "—"
+    ],
+    [
+     "Scripts et code",
+     "AGPL-3.0-only",
+     "Usage, modification et redistribution libres ; la redistribution et l'usage en service en ligne exigent la même licence",
+     "Licence commerciale (sur demande)"
+    ]
+   ]
+  },
+  "en": {
+   "titre": "Content type → licence → what is allowed → what needs the author's agreement",
+   "cols": [
+    "Content type",
+    "Licence",
+    "Allowed",
+    "Needs the author's agreement"
+   ],
+   "lignes": [
+    [
+     "Texts, the book, pages of the site",
+     "CC BY-NC 4.0",
+     "Reading, downloading, sharing with credit to the author",
+     "Commercial use (on request)"
+    ],
+    [
+     "Images, patterns, cells, tilings, backgrounds, SVG/PDF exports",
+     "CC BY-NC 4.0",
+     "Reading, downloading, sharing with credit to the author",
+     "Commercial use (on request)"
+    ],
+    [
+     "Articles deposited under CC BY",
+     "CC BY 4.0",
+     "Reuse, commercial use included, with credit to the author",
+     "—"
+    ],
+    [
+     "Scripts and code",
+     "AGPL-3.0-only",
+     "Free use, modification and redistribution; redistribution and use as an online service require the same licence",
+     "Commercial licence (on request)"
+    ]
+   ]
+  },
+  "es": {
+   "titre": "Tipo de contenido → licencia → lo permitido → lo que requiere el acuerdo del autor",
+   "cols": [
+    "Tipo de contenido",
+    "Licencia",
+    "Permitido",
+    "Requiere el acuerdo del autor"
+   ],
+   "lignes": [
+    [
+     "Textos, libro, páginas del sitio",
+     "CC BY-NC 4.0",
+     "Lectura, descarga, reparto citando al autor",
+     "Uso comercial (previa solicitud)"
+    ],
+    [
+     "Imágenes, motivos, celdas, teselados, fondos, exportaciones SVG/PDF",
+     "CC BY-NC 4.0",
+     "Lectura, descarga, reparto citando al autor",
+     "Uso comercial (previa solicitud)"
+    ],
+    [
+     "Artículos depositados con CC BY",
+     "CC BY 4.0",
+     "Reutilización, también comercial, citando al autor",
+     "—"
+    ],
+    [
+     "Scripts y código",
+     "AGPL-3.0-only",
+     "Uso, modificación y redistribución libres; la redistribución y el uso como servicio en línea exigen la misma licencia",
+     "Licencia comercial (previa solicitud)"
+    ]
+   ]
+  },
+  "th": {
+   "titre": "ประเภทเนื้อหา → สัญญาอนุญาต → สิ่งที่ทำได้ → สิ่งที่ต้องได้รับความยินยอมจากผู้เขียน",
+   "cols": [
+    "ประเภทเนื้อหา",
+    "สัญญาอนุญาต",
+    "ทำได้",
+    "ต้องได้รับความยินยอมจากผู้เขียน"
+   ],
+   "lignes": [
+    [
+     "ข้อความ หนังสือ หน้าเว็บของไซต์",
+     "CC BY-NC 4.0",
+     "อ่าน ดาวน์โหลด แบ่งปันโดยระบุชื่อผู้เขียน",
+     "การใช้เชิงพาณิชย์ (ตามคำขอ)"
+    ],
+    [
+     "ภาพ ลวดลาย เซลล์ การปูลาย พื้นหลัง ไฟล์ส่งออก SVG/PDF",
+     "CC BY-NC 4.0",
+     "อ่าน ดาวน์โหลด แบ่งปันโดยระบุชื่อผู้เขียน",
+     "การใช้เชิงพาณิชย์ (ตามคำขอ)"
+    ],
+    [
+     "บทความที่ฝากไว้ภายใต้ CC BY",
+     "CC BY 4.0",
+     "นำไปใช้ซ้ำได้ รวมถึงเชิงพาณิชย์ โดยระบุชื่อผู้เขียน",
+     "—"
+    ],
+    [
+     "สคริปต์และโค้ด",
+     "AGPL-3.0-only",
+     "ใช้ แก้ไข และแจกจ่ายต่อได้อย่างอิสระ การแจกจ่ายต่อและการใช้เป็นบริการออนไลน์ต้องใช้สัญญาอนุญาตเดียวกัน",
+     "ใบอนุญาตเชิงพาณิชย์ (ตามคำขอ)"
+    ]
+   ]
+  }
+ },
+ "licences_urls": {
+  "CC BY-NC 4.0": "https://creativecommons.org/licenses/by-nc/4.0/",
+  "CC BY 4.0": "https://creativecommons.org/licenses/by/4.0/",
+  "AGPL-3.0-only": "https://www.gnu.org/licenses/agpl-3.0.html"
+ }
+}
