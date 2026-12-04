@@ -103,7 +103,11 @@ for (const [f, html] of Object.entries(pages)) {
 }
 for (const [f, html] of Object.entries(pages)) {
   const chemin = path.join(ROOT, f);
-  if (VERIFIE) { if (!fs.existsSync(chemin) || fs.readFileSync(chemin, 'utf8').replace(/<!-- @(\w+):start[\s\S]*?<!-- @\1:end -->/g, '') !== html.replace(/<!-- @(\w+):start[\s\S]*?<!-- @\1:end -->/g, '')) { console.log(`ÉCART ${f} : ne correspond plus à data/licences.json`); ecarts++; } }
+  if (VERIFIE) {
+    // Le contenu propre à la page : <title>, description, JSON-LD et <main>. Le reste (zones de includes/) est celui de build-header.js.
+    const noyau = (h) => [/<title>[\s\S]*?<\/title>/, /<meta name="description"[^>]*>/, /<script type="application\/ld\+json">[\s\S]*?<\/script>/, /<main[\s\S]*?<\/main>/].map((re) => (re.exec(h) || [''])[0].replace(/\s+/g, ' ').trim()).join('\n');
+    if (!fs.existsSync(chemin) || noyau(fs.readFileSync(chemin, 'utf8')) !== noyau(html)) { console.log(`ÉCART ${f} : ne correspond plus à data/licences.json`); ecarts++; }
+  }
   else if (!echecs.length) { fs.writeFileSync(chemin, html); console.log('ÉCRIT', f); }
 }
 for (const l of LIC.langues) if (!LIC.ligne[l] || !LIC.lien[l] || !LIC.relire[l]) echec(`data/licences.json : langue ${l} incomplète`);
