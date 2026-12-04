@@ -1777,6 +1777,115 @@
       "sha256": "d70606482fab9822e713da1ce15f047926c28cdb336ffc50efda82ca94b139d5",
       "octets": 4155,
       "raw": "code/raw/verify_doublement_polynomials.py"
+    },
+    {
+      "id": "croix_verify_v35",
+      "nom": "verify_v35.py",
+      "source": "docs/sources/2026-12-04/croix-ansee-scripts-1.0.0/verify_v35.py",
+      "role": {
+        "fr": "Vérificateur autonome du manuscrit d'ordre six v3.5 : reconstruit les 256 colorations compatibles (64 par croix et par réflexion), les compare aux données publiées et contrôle les 64 assemblages d'ordre 12, quatre grilles d'ordres 18 et 30 et l'exemple d'ordre 10 de la figure du gnomon.",
+        "en": "Standalone verifier of the order-six manuscript v3.5: rebuilds the 256 compatible colourings (64 per cross and reflection), compares them with the published data and checks the 64 order-12 assemblies, four grids of orders 18 and 30 and the order-10 example of the gnomon figure."
+      },
+      "entrees": {
+        "fr": "Données de référence du dossier verification-v3.5/ (bibliothèque standard seule).",
+        "en": "Reference data of the folder verification-v3.5/ (standard library only)."
+      },
+      "repertoire": "verification-v3.5",
+      "commande": "python3 verify_v35.py",
+      "sortie_attendue": [
+        "Higher-order grid 18a normal magic",
+        "Higher-order grid 30b normal magic",
+        "Figure 9 order-10 example: normal magic",
+        "All targeted checks passed"
+      ],
+      "reproduit": [
+        {
+          "corpus": "256 colorations ; assemblages d'ordre 12 ; grilles d'ordres 18 et 30",
+          "fr": "toutes les vérifications ciblées passent (256 colorations, 64 assemblages d'ordre 12, grilles d'ordres 18 et 30, exemple d'ordre 10)",
+          "en": "all targeted checks pass (256 colourings, 64 order-12 assemblies, grids of orders 18 and 30, order-10 example)"
+        }
+      ],
+      "duree": {
+        "valeur_s": 0.1,
+        "machine": {
+          "fr": "conteneur de session, 4 déc. 2026",
+          "en": "session container, 4 Dec 2026"
+        }
+      },
+      "dependances": [
+        "Python 3.9 ou plus (bibliothèque standard)"
+      ],
+      "statut": {
+        "fr": "script de l'auteur du dépôt 24706382 (version 1.0.0), relancé le 4 déc. 2026 depuis l'archive publique",
+        "en": "the author's script from deposit 24706382 (version 1.0.0), rerun on 4 Dec 2026 from the public archive"
+      },
+      "travaux": [
+        "croix-ansee-code",
+        "croix-ansee-mm"
+      ],
+      "licence": "AGPL-3.0-only",
+      "notes": {
+        "fr": "Le manuscrit v3.5 est en évaluation et n'est pas déposé ; seul son vérificateur l'est.",
+        "en": "Manuscript v3.5 is under review and not deposited; only its verifier is."
+      },
+      "sha256": "8e57756ecd8908f2bcd0b0df796b3cb1821fbbbe8d5a2a0d765e3ec2c981d2b8",
+      "octets": 2146,
+      "raw": "code/raw/verify_v35.py"
+    },
+    {
+      "id": "croix_audit_run_all",
+      "nom": "run_all.py",
+      "source": "docs/sources/2026-12-04/croix-ansee-scripts-1.0.0/audit_run_all.py",
+      "role": {
+        "fr": "Lance l'audit indépendant écrit à partir des énoncés de l'article : reconstruit les 256 sources d'ordre six, leurs classes sous les deux miroirs d'étiquettes et la complémentation, les transporte jusqu'à l'ordre 66, construit à l'ordre 18 un témoin par figure d'appariement périodique et écrit les atlas.",
+        "en": "Runs the independent audit written from the statements of the article: rebuilds the 256 order-six sources, their classes under the two label mirrors and complementation, transports them up to order 66, builds at order 18 one witness per periodic pairing figure and writes the atlases."
+      },
+      "entrees": {
+        "fr": "Les modules du dossier audit/ (common.py, a4_supplement.py, a5_atlas.py…) et les données de référence ; NumPy.",
+        "en": "The modules of the audit/ folder (common.py, a4_supplement.py, a5_atlas.py…) and the reference data; NumPy."
+      },
+      "repertoire": "audit",
+      "commande": "python3 audit/run_all.py",
+      "sortie_attendue": [
+        "A4 PASS",
+        "A5 PASS",
+        "AUDIT PASS"
+      ],
+      "reproduit": [
+        {
+          "corpus": "256 sources d'ordre six ; 524 288 figures d'appariement à l'ordre 18",
+          "fr": "AUDIT PASS (étapes A4 et A5 : les 256 sources sont magiques depuis leurs étiquettes)",
+          "en": "AUDIT PASS (steps A4 and A5: all 256 sources are magic from their labels)"
+        }
+      ],
+      "duree": {
+        "valeur_s": 56.7,
+        "machine": {
+          "fr": "conteneur de session, 4 déc. 2026",
+          "en": "session container, 4 Dec 2026"
+        }
+      },
+      "dependances": [
+        "Python 3.9 ou plus",
+        "NumPy",
+        "modules du dossier audit/"
+      ],
+      "statut": {
+        "fr": "script de l'auteur du dépôt 24706382 (version 1.0.0), relancé le 4 déc. 2026 depuis l'archive publique",
+        "en": "the author's script from deposit 24706382 (version 1.0.0), rerun on 4 Dec 2026 from the public archive"
+      },
+      "travaux": [
+        "croix-ansee-scripts",
+        "croix-ansee-code"
+      ],
+      "licence": "AGPL-3.0-only",
+      "notes": {
+        "fr": "Copie brute de run_all.py seul ; l'audit complet est dans l'archive Zenodo 24706382 (dossier audit/). Durée d'environ une minute.",
+        "en": "Raw copy of run_all.py alone; the full audit is in Zenodo archive 24706382 (audit/ folder). About one minute."
+      },
+      "sha256": "ad477bf55bbfab6c9e1ef4fbc172032a436ba1a29ab7b38cef4e8e245c644f9a",
+      "octets": 1598,
+      "raw": "code/raw/run_all.py"
     }
   ]
 }
