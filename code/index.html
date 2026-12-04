@@ -1,5 +1,5 @@
 <!DOCTYPE html><html lang="fr"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Scripts : commande, sortie attendue, SHA-256 — Anibal Amiot</title><meta name="description" content="36 scripts de Anibal Edelberto Amiot : rôle, commande exacte, sortie attendue, durée, SHA-256 et texte brut.">
+<title>Scripts : commande, sortie attendue, SHA-256 — Anibal Amiot</title><meta name="description" content="38 scripts de Anibal Edelberto Amiot : rôle, commande exacte, sortie attendue, durée, SHA-256 et texte brut.">
 <link rel="canonical" href="https://anibal-amiot.com/code/"><meta name="author" content="Anibal Edelberto Amiot"><link rel="stylesheet" href="/style.css"><link rel="stylesheet" href="/assets/resumes.css">
 <!-- @head-icons:start — engendré depuis includes/, ne pas éditer ici (voir scripts/build-header.js) -->
 <link rel="icon" href="../favicon.ico" sizes="32x32">
@@ -22,7 +22,7 @@
 <main id="contenu">
 <div class="profile-body"><div class="profile-section">
 <h1>Scripts : commande exacte, sortie attendue, empreinte</h1>
-<p>36 scripts, relevés le 4 décembre 2026. Chaque page donne le rôle, la commande exacte, la sortie attendue, la durée (dépend de la machine), le SHA-256 et un lien vers le texte brut (AGPL-3.0-only). Code de l'auteur Anibal Edelberto Amiot, <a href="https://orcid.org/0009-0002-6414-9448">ORCID 0009-0002-6414-9448</a>. <span lang="en">36 scripts: role, exact command, expected output, duration, SHA-256 and raw text.</span></p>
+<p>38 scripts, relevés le 4 décembre 2026. Chaque page donne le rôle, la commande exacte, la sortie attendue, la durée (dépend de la machine), le SHA-256 et un lien vers le texte brut (AGPL-3.0-only). Code de l'auteur Anibal Edelberto Amiot, <a href="https://orcid.org/0009-0002-6414-9448">ORCID 0009-0002-6414-9448</a>. <span lang="en">38 scripts: role, exact command, expected output, duration, SHA-256 and raw text.</span></p>
 <ul class="rs-liste">
 <li><a href="https://anibal-amiot.com/code/check_six_levels.html">check_six_levels.py</a> — Construit les 512 grilles de la grammaire à six niveaux (8 paires, 512 mots) et vérifie l&#39;équilibre 48/48/48 et le demi-décalage par transposition. <code>python3 check_six_levels.py</code> — <a href="https://anibal-amiot.com/code/raw/check_six_levels.py">texte brut</a></li>
 <li><a href="https://anibal-amiot.com/code/verify_quotients.html">verify_quotients.py</a> — Compte les classes des 512 grilles sous le demi-décalage σ, sous le renommage des teintes et sous le groupe Γ (8 symétries du carré × σ × S3). <code>python3 verify_quotients.py</code> — <a href="https://anibal-amiot.com/code/raw/verify_quotients.py">texte brut</a></li>
@@ -60,6 +60,8 @@
 <li><a href="https://anibal-amiot.com/code/verify_doublement_polynomials.html">verify_doublement_polynomials.py</a> — Vérifie la factorisation du polynôme générateur des sous-ensembles stables par le doublement pour 1 ≤ n ≤ 200 et écrit le fichier CSV des degrés et totaux. <code>python3 verify_doublement_polynomials.py</code> — <a href="https://anibal-amiot.com/code/raw/verify_doublement_polynomials.py">texte brut</a></li>
 <li><a href="https://anibal-amiot.com/code/croix_verify_v35.html">verify_v35.py</a> — Vérificateur autonome du manuscrit d&#39;ordre six v3.5 : reconstruit les 256 colorations compatibles (64 par croix et par réflexion), les compare aux données publiées et contrôle les 64 assemblages d&#39;ordre 12, quatre grilles d&#39;ordres 18 et 30 et l&#39;exemple d&#39;ordre 10 de la figure du gnomon. <code>python3 verify_v35.py</code> — <a href="https://anibal-amiot.com/code/raw/verify_v35.py">texte brut</a></li>
 <li><a href="https://anibal-amiot.com/code/croix_audit_run_all.html">run_all.py</a> — Lance l&#39;audit indépendant écrit à partir des énoncés de l&#39;article : reconstruit les 256 sources d&#39;ordre six, leurs classes sous les deux miroirs d&#39;étiquettes et la complémentation, les transporte jusqu&#39;à l&#39;ordre 66, construit à l&#39;ordre 18 un témoin par figure d&#39;appariement périodique et écrit les atlas. <code>python3 audit/run_all.py</code> — <a href="https://anibal-amiot.com/code/raw/run_all.py">texte brut</a></li>
+<li><a href="https://anibal-amiot.com/code/a400466.html">a400466.py</a> — Calcule le nombre de sous-ensembles S de ℤ/nℤ tels que S = −S et 2S ⊆ S (suite A400466 de l&#39;OEIS) par la formule des arbres sur le graphe fonctionnel, avec un contrôle par force brute pour n ≤ 20 et le générateur du fichier b. <code>python3 a400466.py</code> — <a href="https://anibal-amiot.com/code/raw/a400466.py">texte brut</a></li>
+<li><a href="https://anibal-amiot.com/code/corpus256_verifier.html">verifier.py</a> — Vérifie sans dépendance le fichier corpus-256.json : 256 grilles 12 × 12 (V, M, O) distinctes, lecture binaire à 288 triangles sombres sur 576, décalage torique (6,6) échangeant V et M, 128 paires {motif, négatif}, 64 classes de 4 membres. <code>python3 verifier.py corpus-256.json</code> — <a href="https://anibal-amiot.com/code/raw/corpus256_verifier.py">texte brut</a></li>
 </ul>
 <p><a href="https://anibal-amiot.com/travaux/">Travaux</a> · <a href="https://anibal-amiot.com/travaux/tableau-resultats-scripts.html">Tableau compte → script → sortie attendue → statut</a></p>
 </div></div>
@@ -297,6 +299,18 @@
       "position": 36,
       "url": "https://anibal-amiot.com/code/croix_audit_run_all.html",
       "name": "run_all.py"
+    },
+    {
+      "@type": "ListItem",
+      "position": 37,
+      "url": "https://anibal-amiot.com/code/a400466.html",
+      "name": "a400466.py"
+    },
+    {
+      "@type": "ListItem",
+      "position": 38,
+      "url": "https://anibal-amiot.com/code/corpus256_verifier.html",
+      "name": "verifier.py"
     }
   ]
 }
