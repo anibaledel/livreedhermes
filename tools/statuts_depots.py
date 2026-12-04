@@ -34,7 +34,7 @@ PRET = {
  'croix-ansee-article': ('non', "version de protocole (révision 223) soumise à la RPM puis retirée ; texte déposé sur Zenodo (CC BY 4.0), typé Preprint ; pas de soumission en cours."),
  'doublement-modulo-n': ('non', "manuscrits V3 ; littérature, harmonisation I à IV et contrôle de la frontière de nouveauté restent à faire (état du 1ᵉʳ oct. 2026)."),
  'log-concavite-hauteur-exacte': ('non', "théorème « pour h assez grand » sans h₀ explicite, non relu par un spécialiste ; deux PDF (29 et 31 pages) à départager."),
- 'sous-ensembles-negation-doublement': ('non', "jeu de données et programme ; la suite OEIS associée a été retirée."),
+ 'sous-ensembles-negation-doublement': ('non', "jeu de données et programme ; la suite en ligne associée a été retirée."),
  'axes-lignes-nodales': ('non', "texte sans date ni statut, script de reproduction non fourni, aucune mesure physique."),
  'vocabulaire-des-axes': ('à vérifier', "PDF v1.1 de neuf pages ; statut de publication et scripts de vérification non fournis."),
  'equilibre-regional-dossier-52': ('non', "dossier de travail du 30 oct. 2026 ; modifications non intégrées aux articles."),

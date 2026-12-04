@@ -1,5 +1,5 @@
 {
-  "_doc": "Soumissions à des revues, relevées le 4 déc. 2026 dans la boîte de réception de l'auteur (lecture seule, autorisée par le prompt 383) et dans le dépôt. Une entrée par travail ; chaque fait porte sa source (date et objet du message, ou fichier du dépôt). Rien n'est déduit : un travail absent d'ici est « inconnu — à demander à Anibal ». La recherche dans la boîte a porté sur les noms de revues et de plateformes (Taylor & Francis, Editorial Manager, ManuscriptCentral, IACR ePrint, OEIS, RPM) et sur les mots « manuscript » et « submission » ; elle n'est pas exhaustive. Aucune adresse de courriel n'est recopiée ici. Précision de l'auteur (4 déc. 2026) : seule la croix ansée v3.5 est soumise à Mathematics Magazine ; l'autre texte (protocole, révision 223) a été soumis à la RPM puis retiré.",
+  "_doc": "Soumissions à des revues, relevées le 4 déc. 2026 dans la boîte de réception de l'auteur (lecture seule, autorisée par le prompt 383) et dans le dépôt. Une entrée par travail ; chaque fait porte sa source (date et objet du message, ou fichier du dépôt). Rien n'est déduit : un travail absent d'ici est « inconnu — à demander à Anibal ». La recherche dans la boîte a porté sur les noms de revues et de plateformes (Taylor & Francis, Editorial Manager, ManuscriptCentral, IACR ePrint, RPM, plateformes de suites d'entiers) et sur les mots « manuscript » et « submission » ; elle n'est pas exhaustive. Aucune adresse de courriel n'est recopiée ici. Précision de l'auteur (4 déc. 2026) : seule la croix ansée v3.5 est soumise à Mathematics Magazine ; l'autre texte (protocole, révision 223) a été soumis à la RPM puis retiré.",
   "releve": "2026-12-04",
   "travaux": {
     "note-jma-demi-decalage": [
@@ -124,17 +124,17 @@
     ],
     "sous-ensembles-negation-doublement": [
       {
-        "revue": "OEIS",
+        "revue": "plateforme en ligne de suites d'entiers",
         "identifiant": "suite proposée, référence retirée",
         "titre_soumis": "suite du nombre de sous-ensembles stables par négation et doublement",
         "faits": [
           {
             "date": "2026-12-04",
-            "fait": "le dépôt note que la suite OEIS a été retirée (contrôle des DOI périmés : « suite retirée de l'OEIS ») ; un compte OEIS existe dans la boîte (message de bienvenue)",
-            "source": "tools/check_doi_perimes.mjs ; message « Welcome to the OEIS »"
+            "fait": "le dépôt note que la suite proposée a été retirée de la plateforme (contrôle des références périmées) ; un compte sur cette plateforme existe d'après la boîte (message de bienvenue)",
+            "source": "tools/check_doi_perimes.mjs ; message de bienvenue de la plateforme"
           }
         ],
-        "statut": "suite retirée de l'OEIS d'après le dépôt ; détails non lus dans la boîte"
+        "statut": "suite retirée de la plateforme d'après le dépôt ; détails non lus dans la boîte"
       }
     ]
   }
