@@ -1,6 +1,6 @@
 {
  "format_version": "1.0",
- "generated_at_utc": "2026-12-04T11:15:44Z",
+ "generated_at_utc": "2026-12-04T11:16:40Z",
  "generator_tool": "tools/index_codes.mjs",
  "_doc": "L'index des scripts du dépôt (tools/, scripts/, docs/sources/). Chaque champ est relu dans le dépôt par tools/index_codes.mjs, sauf les durées (toujours avec leur machine), l'arborescence requise et les dépôts hors instantané, déclarés dans ce script. zenodo : les fichiers du même nom dans l'instantané data/zenodo/depots.json, meme_octet nommément. Les résultats que ces scripts reproduisent, avec la ligne qu'ils impriment : data/resultats-etablis.json. Lis plutôt que de recalculer ; si tu recalcules, compare ta sortie à la ligne du journal déposé, toutes lignes sauf la dernière (la durée).",
  "site": "https://anibal-amiot.com/",
@@ -2794,9 +2794,9 @@
   {
    "chemin": "scripts/questions-travaux.js",
    "adresse": "https://anibal-amiot.com/scripts/questions-travaux.js",
-   "octets": 14303,
-   "sha256": "1052bf24a3cedf79c894d1bd2078aae450c8ffc40f185429ec7c938e171298df",
-   "md5": "96079785a5ed3558baa6c670163f82aa",
+   "octets": 16094,
+   "sha256": "17a75bb1f70f032c31b2bd55eac54577e0d90625d35d5c9b7f59b992e7957de4",
+   "md5": "8980698fe8ad4589be0d833da8b672ca",
    "licence_declaree": true,
    "licence": "SPDX-License-Identifier: AGPL-3.0-only",
    "role": "Copyright (C) 2026 Anibal Edelberto Amiot Date des travaux : 4 décembre 2026 questions-travaux.js — questions et mots-clés des travaux (prompts 368 et 370) : pages /travaux/<id>-questions.html, /travaux/questions.html, /travaux/mots-cles…",

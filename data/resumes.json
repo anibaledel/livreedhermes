@@ -781,12 +781,12 @@
       "type": "article",
       "schema": "ScholarlyArticle",
       "titre": {
-        "fr": "From Ansate Crosses to Unified Patterns : construction, critère du demi-décalage et génération à six niveaux (manuscrit v0.27)",
-        "en": "From Ansate Crosses to Unified Patterns: Construction, half-shift criterion and six-level generation (manuscript v0.27)"
+        "fr": "From Ansate Crosses to Unified Patterns : construction, critère du demi-décalage et génération à six niveaux (manuscrit v0.30)",
+        "en": "From Ansate Crosses to Unified Patterns: Construction, half-shift criterion and six-level generation (manuscript v0.30)"
       },
       "statut": {
-        "fr": "Manuscrit prêt, non soumis (version 0.27, 4 décembre 2026)",
-        "en": "Manuscript ready, not submitted (version 0.27, 4 December 2026)",
+        "fr": "Manuscrit v0.30 soumis (d'après l'auteur, 4 décembre 2026) ; date et numéro de soumission à compléter",
+        "en": "Manuscript v0.30 submitted (according to the author, 4 December 2026); submission date and number to be completed",
         "date": "2026-12-04"
       },
       "doi_version": null,
@@ -797,8 +797,8 @@
       },
       "licence": null,
       "resume": {
-        "fr": "Manuscrit prêt pour le Journal of Mathematics and the Arts ; il n'est pas soumis et n'est pas déposé. Il suit une chaîne de la source à l'assemblage : les carrés magiques d'ordre six (protocole de la croix ansée), l'assemblage de trois formes d'aire égale sur une grille 12 × 12, le critère de couverture monochrome antipodale qui caractérise la sélection, la grammaire à six niveaux (512 grilles distinctes, 256 classes sous le demi-décalage, 128 sous renommage des teintes), la place de cette grammaire parmi les champs unifiés de même support (2⁸ sur 2⁴⁸, distance minimale de 16 cases entre deux de ses champs) et les extensions aux quatre miroirs. Les comptes sont repris des scripts du dépôt de scripts (version 1.1), dont le tableau est donné sur la page des résultats ; les comptes qu'aucun script ne reproduit y sont signalés.",
-        "en": "Manuscript ready for the Journal of Mathematics and the Arts; it is not submitted and not deposited. It follows a chain from the source to the assembly: the order-six magic squares (ansate-cross protocol), the assembly of three equal-area forms on a 12 × 12 grid, the monochrome antipodal cover criterion that characterises the selection, the six-level grammar (512 distinct grids, 256 classes under the half-shift, 128 under renaming of tints), the place of this grammar among the unified fields with the same support (2⁸ out of 2⁴⁸, minimum distance of 16 cells between two of its fields) and the extensions to four mirrors. The counts are taken from the scripts of the script deposit (version 1.1), whose table is on the results page; the counts that no script reproduces are marked there."
+        "fr": "Manuscrit pour le Journal of Mathematics and the Arts, version 0.30 soumise ; le texte n'est pas déposé. Il suit une chaîne de la source à l'assemblage : les carrés magiques d'ordre six (protocole de la croix ansée), l'assemblage de trois formes d'aire égale sur une grille 12 × 12, le critère de couverture monochrome antipodale qui caractérise la sélection, la grammaire à six niveaux (512 grilles distinctes, 256 classes sous le demi-décalage, 128 sous renommage des teintes), la place de cette grammaire parmi les champs unifiés de même support (2⁸ sur 2⁴⁸, distance minimale de 16 cases entre deux de ses champs) et les extensions aux quatre miroirs. Les comptes sont repris des scripts du dépôt de scripts (version 1.1), dont le tableau est donné sur la page des résultats ; les comptes qu'aucun script ne reproduit y sont signalés. Le §8.4 et les suppléments S10 et S11 portent le raccord régional (équilibre au tiers par région : 124 champs normalisés sur 256, 62 classes sur 128) et la lecture bicolore comme code d'axes ; ces résultats viennent de scripts du paquet de soumission, qui ne sont pas dans la version 1.1 du dépôt de scripts.",
+        "en": "Manuscript for the Journal of Mathematics and the Arts, version 0.30 submitted; the text is not deposited. It follows a chain from the source to the assembly: the order-six magic squares (ansate-cross protocol), the assembly of three equal-area forms on a 12 × 12 grid, the monochrome antipodal cover criterion that characterises the selection, the six-level grammar (512 distinct grids, 256 classes under the half-shift, 128 under renaming of tints), the place of this grammar among the unified fields with the same support (2⁸ out of 2⁴⁸, minimum distance of 16 cells between two of its fields) and the extensions to four mirrors. The counts are taken from the scripts of the script deposit (version 1.1), whose table is on the results page; the counts that no script reproduces are marked there. Section 8.4 and supplements S10 and S11 carry the regional junction (third-balance by region: 124 normalised fields out of 256, 62 classes out of 128) and the two-colour reading as an axes code; these results come from scripts of the submission package, which are not in version 1.1 of the script deposit."
       },
       "nombres": [],
       "termes": [
@@ -816,8 +816,10 @@
         "check_six_levels"
       ],
       "a_completer": [
-        "date de soumission et numéro : à compléter par l'auteur (« soumis le [date], n° … »)",
-        "questions q-016, q-021, q-033, q-036, q-037, q-040, q-041, q-042, q-044, q-049, q-051, q-056 : le 369 écrit « [script] » sans le nommer ; le script indiqué est celui que j'ai rattaché d'après les sorties du paquet v1.1 : à confirmer"
+        "questions q-016, q-021, q-033, q-036, q-037, q-040, q-041, q-042, q-044, q-049, q-051, q-056 : le 369 écrit « [script] » sans le nommer ; le script indiqué est celui que j'ai rattaché d'après les sorties du paquet v1.1 : à confirmer",
+        "date de soumission et numéro (« soumis le [date], n° … »)",
+        "scripts verification55.py, verifier_raccord.py et test_lectures.py : fournis avec la soumission ; publication (dépôt Zenodo) à confirmer ; ils ne sont pas dans la version 1.1",
+        "tableau de correspondance des références du manuscrit : non fourni ici ; [12] = 10.5281/zenodo.24594128 (version 4.0, concept 22862110), code = 10.5281/zenodo.24808801 (concept 24789028) ; [15] et [S1] appartiennent au même dépôt collectif 22965031 (deux textes distincts)"
       ],
       "questions": [
         {
@@ -2432,6 +2434,144 @@
           "lexique": [],
           "source": "369-questions-unified-patterns-v0.27.md, n° 64",
           "note_correction": "Le 369 disait « v1.1 (à publier) » ; la version 1.1 est publiée (4 déc. 2026)."
+        },
+        {
+          "id": "q-065",
+          "theme": {
+            "fr": "Raccord régional (§8.4, S10, S11)",
+            "en": "Regional junction (§8.4, S10, S11)",
+            "code": "J"
+          },
+          "q": {
+            "fr": "Quels champs unifiés passent l'équilibre régional ?",
+            "en": "Which unified fields pass the regional balance?"
+          },
+          "r": {
+            "fr": "124 des 256 champs normalisés retenus, soit 62 classes sur 128, réparties 10/10/32/10 entre les groupes I, II, III, IV (480 contrôles généraux, étude 55). Par bloc : D (YANG, groupe II) 20/64 ; D* (YANG-MUT, groupe I) 20/64 ; P+D (YIN+YANG, groupe IV) 20/64 ; P+D* (YIN+YANG-MUT, groupe III) 64/64. Le filtre n'est pas linéaire (poids trois sur six bits). §8.4, S10.",
+            "en": "124 of the 256 retained normalised fields, i.e. 62 classes out of 128, spread 10/10/32/10 over groups I, II, III, IV (480 general checks, study 55). By block: D (YANG, group II) 20/64; D* (YANG-MUT, group I) 20/64; P+D (YIN+YANG, group IV) 20/64; P+D* (YIN+YANG-MUT, group III) 64/64. The filter is not linear (weight three on six bits). §8.4, S10."
+          },
+          "statut": {
+            "code": "soumission",
+            "brut": "[script du paquet de soumission]"
+          },
+          "scripts": [],
+          "scripts_soumission": [
+            "verification55.py",
+            "verifier_raccord.py"
+          ],
+          "lexique": [],
+          "source": "381-prompt-cc-raccord-regional (étude 55, verifier_raccord.py, test_lectures.py), n° 65",
+          "variantes": {
+            "fr": [
+              "Combien de champs sont régionalement équilibrés ?",
+              "Quelle proportion du corpus normalisé passe le filtre régional ?"
+            ]
+          }
+        },
+        {
+          "id": "q-066",
+          "theme": {
+            "fr": "Raccord régional (§8.4, S10, S11)",
+            "en": "Regional junction (§8.4, S10, S11)",
+            "code": "J"
+          },
+          "q": {
+            "fr": "Le bloc D* est-il régionalement équilibré ?",
+            "en": "Is the D* block regionally balanced?"
+          },
+          "r": {
+            "fr": "En partie : 20/64, c'est-à-dire 20 des 64 champs de D* (YANG-MUT, groupe I) passent le filtre. Mêmes sources que la question q-065. §8.4, S10.",
+            "en": "In part: 20/64, i.e. 20 of the 64 fields of D* (YANG-MUT, group I) pass the filter. Same sources as question q-065. §8.4, S10."
+          },
+          "statut": {
+            "code": "soumission",
+            "brut": "[script du paquet de soumission]"
+          },
+          "scripts": [],
+          "scripts_soumission": [
+            "verification55.py",
+            "verifier_raccord.py"
+          ],
+          "lexique": [],
+          "source": "381-prompt-cc-raccord-regional (étude 55, verifier_raccord.py, test_lectures.py), n° 66"
+        },
+        {
+          "id": "q-067",
+          "theme": {
+            "fr": "Raccord régional (§8.4, S10, S11)",
+            "en": "Regional junction (§8.4, S10, S11)",
+            "code": "J"
+          },
+          "q": {
+            "fr": "L'équilibre régional est-il lié aux quatre miroirs fixes ?",
+            "en": "Is the regional balance tied to the four fixed mirrors?"
+          },
+          "r": {
+            "fr": "Non : ce sont deux propriétés distinctes. L'équilibre régional n'est pas la symétrie à quatre miroirs et ne redéfinit pas « unifié ». §8.4.",
+            "en": "No: they are two distinct properties. The regional balance is not the four-mirror symmetry and does not redefine 'unified'. §8.4."
+          },
+          "statut": {
+            "code": "soumission",
+            "brut": "[script du paquet de soumission]"
+          },
+          "scripts": [],
+          "scripts_soumission": [
+            "verifier_raccord.py"
+          ],
+          "lexique": [],
+          "source": "381-prompt-cc-raccord-regional (étude 55, verifier_raccord.py, test_lectures.py), n° 67"
+        },
+        {
+          "id": "q-068",
+          "theme": {
+            "fr": "Raccord régional (§8.4, S10, S11)",
+            "en": "Regional junction (§8.4, S10, S11)",
+            "code": "J"
+          },
+          "q": {
+            "fr": "La lecture bicolore appartient-elle à un code d'axes ?",
+            "en": "Does the two-colour reading belong to an axes code?"
+          },
+          "r": {
+            "fr": "Pour 8 des 256 sorties O-fixées (16 avec complémentation, soit 2 puis 4 par famille). Le code de première découpe a pour rang 13 (14 avec la constante), celui de seconde découpe 15 (16) ; les 256 sorties raffinées sont distinctes ; coordonnées fixes, sans translation ni rotation ; C1 n'est pas déclarée équivalente. S11.",
+            "en": "For 8 of the 256 O-fixed outputs (16 with complementation, i.e. 2 then 4 per family). The first-cut code has rank 13 (14 with the constant), the second-cut code 15 (16); the 256 refined outputs are distinct; fixed coordinates, no translation or rotation; C1 is not declared equivalent. S11."
+          },
+          "statut": {
+            "code": "soumission",
+            "brut": "[script du paquet de soumission]"
+          },
+          "scripts": [],
+          "scripts_soumission": [
+            "test_lectures.py"
+          ],
+          "lexique": [],
+          "source": "381-prompt-cc-raccord-regional (étude 55, verifier_raccord.py, test_lectures.py), n° 68"
+        },
+        {
+          "id": "q-069",
+          "theme": {
+            "fr": "Raccord régional (§8.4, S10, S11)",
+            "en": "Regional junction (§8.4, S10, S11)",
+            "code": "J"
+          },
+          "q": {
+            "fr": "Les 128 classes du filtre régional coïncident-elles avec le corpus normalisé ?",
+            "en": "Do the 128 classes of the regional filter coincide with the normalised corpus?"
+          },
+          "r": {
+            "fr": "Oui : les 128 classes de l'étude 55 coïncident exactement avec le corpus normalisé de Unified Patterns v0.27 et suivantes, à renommage global des teintes près, en coordonnées fixes. §8.4.",
+            "en": "Yes: the 128 classes of study 55 coincide exactly with the normalised corpus of Unified Patterns v0.27 onwards, up to global renaming of tints, in fixed coordinates. §8.4."
+          },
+          "statut": {
+            "code": "soumission",
+            "brut": "[script du paquet de soumission]"
+          },
+          "scripts": [],
+          "scripts_soumission": [
+            "verification55.py"
+          ],
+          "lexique": [],
+          "source": "381-prompt-cc-raccord-regional (étude 55, verifier_raccord.py, test_lectures.py), n° 69"
         }
       ],
       "mots_cles": [
@@ -2812,6 +2952,78 @@
             "lecture à deux couleurs",
             "two-colour reading",
             "binary reading"
+          ]
+        },
+        {
+          "terme": {
+            "fr": "équilibre régional",
+            "en": "regional balance",
+            "es": "equilibrio regional",
+            "th": "สมดุลเชิงภูมิภาค"
+          },
+          "categorie": "vocabulaire",
+          "synonymes": [
+            "équilibre au tiers par région",
+            "filtre régional",
+            "regional filter",
+            "third-balance by region",
+            "équilibre régional exact S = 0"
+          ],
+          "lexique": "tiers-regionaux"
+        },
+        {
+          "terme": {
+            "fr": "groupes I à IV",
+            "en": "groups I to IV",
+            "es": "grupos I a IV"
+          },
+          "categorie": "corpus",
+          "synonymes": [
+            "groupe I",
+            "groupe II",
+            "groupe III",
+            "groupe IV",
+            "blocs D, D*, P+D, P+D*"
+          ]
+        },
+        {
+          "terme": {
+            "fr": "124 champs",
+            "en": "124 fields",
+            "es": "124 campos"
+          },
+          "categorie": "corpus",
+          "synonymes": [
+            "124 des 256 champs normalisés",
+            "124 champs régionalement équilibrés"
+          ]
+        },
+        {
+          "terme": {
+            "fr": "62 classes",
+            "en": "62 classes",
+            "es": "62 clases"
+          },
+          "categorie": "corpus",
+          "synonymes": [
+            "62 classes sur 128",
+            "10/10/32/10",
+            "62 classes régionalement équilibrées"
+          ]
+        },
+        {
+          "terme": {
+            "fr": "code d'axes",
+            "en": "axes code",
+            "es": "código de ejes"
+          },
+          "categorie": "standard",
+          "synonymes": [
+            "lecture bicolore comme code",
+            "code de première découpe",
+            "code de seconde découpe",
+            "rang 13",
+            "rang 15"
           ]
         }
       ]
