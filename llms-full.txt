@@ -792,14 +792,14 @@ Four numerical readings of a grid provide a common framework for constructing ev
 Nombres :
 - 2 croix ansées d'ordre 6 [corpus : croix ansées d'ordre 6] — reproduit par croix_ansee.py (journal du dépôt)
 - 256 carrés solaires d'ordre 6, 128 par croix [corpus : carrés d'ordre 6 (256 colorations)] — reproduit par enum_criteres.py (journal du dépôt)
-- 2 048 figures à l'ordre 10 = 2^(m²−3m+1), m = 5 ; fibres en rapport 81 : 90 : 100 / 2,048 figures at order 10 = 2^(m²−3m+1), m = 5; fibres in ratio 81 : 90 : 100 [corpus : ordre 10] — compte de l'auteur, non reproduit par un script du dépôt
+- 2 048 figures ; somme des fibres 583 454 127 292 416, en accord avec le total de recollement ; projection non uniforme / 2,048 figures; sum of fibres 583,454,127,292,416, in agreement with the sewing total; non-uniform projection [corpus : ordre 10] — reproduit par fibres.py le 4 décembre 2026
+- carré magique construit à chacun des sept ordres singulièrement pairs de 6 à 30 / magic square built at each of the seven singly even orders from 6 to 30 [corpus : ordres singulièrement pairs de 6 à 30] — reproduit par construction.py le 4 décembre 2026
 
 Dépendances : https://anibal-amiot.com/travaux/livree-hermes.html
-Scripts : https://anibal-amiot.com/code/croix_audit_run_all.html
+Scripts : https://anibal-amiot.com/code/croix_audit_run_all.html ; https://anibal-amiot.com/code/croix_construction.html ; https://anibal-amiot.com/code/croix_fibres.html
 
 À compléter par l'auteur :
 - article soumis à Mathematics Magazine (manuscrit v3.5, voir croix-ansee-mm) : date de soumission à compléter
-- décision sur la copie brute de construction.py et fibres.py (en-tête avec adresse électronique)
 
 #### La croix ansée — code de vérification d'une méthode auto-constructive pour les carrés magiques d'ordre 6 / The Ansate Cross — verification code for a self-constructing method of order-6 magic squares
 Anibal Edelberto Amiot (ORCID 0009-0002-6414-9448) — Code — Publié sur Zenodo, version 4.0.1 du 5 novembre 2026 (première version 1.0.0 du 20 août 2026, sous le DOI 10.5281/zenodo.22029521) / Published on Zenodo, version 4.0.1 of 5 November 2026 (first version 1.0.0 of 20 August 2026, under DOI 10.5281/zenodo.22029521) — DOI version 10.5281/zenodo.23983584, DOI concept 10.5281/zenodo.22866061 — AGPL-3.0-only
@@ -832,11 +832,10 @@ Nombres :
 - toutes les vérifications ciblées passent (256 colorations, 64 assemblages d'ordre 12, grilles d'ordres 18 et 30, exemple d'ordre 10) / all targeted checks pass (256 colourings, 64 order-12 assemblies, grids of orders 18 and 30, order-10 example) [corpus : 256 colorations ; assemblages d'ordre 12 ; grilles d'ordres 18 et 30] — reproduit par verify_v35.py le 4 décembre 2026
 
 Dépendances : https://anibal-amiot.com/travaux/croix-ansee-article.html ; https://anibal-amiot.com/travaux/croix-ansee-code.html
-Scripts : https://anibal-amiot.com/code/croix_verify_v35.html ; https://anibal-amiot.com/code/croix_audit_run_all.html
+Scripts : https://anibal-amiot.com/code/croix_verify_v35.html ; https://anibal-amiot.com/code/croix_audit_run_all.html ; https://anibal-amiot.com/code/croix_construction.html ; https://anibal-amiot.com/code/croix_fibres.html
 
 À compléter par l'auteur :
 - verifie_temoins.py : « fichier de témoins introuvable » dans l'archive 24706382 telle quelle ; à signaler ou corriger par l'auteur
-- décision sur les copies brutes de construction.py et fibres.py (en-tête avec adresse électronique)
 
 #### Nombre de sous-ensembles de ℤ/nℤ stables par négation et doublement : termes jusqu'à n = 200 et programme / Number of subsets of Z/nZ closed under negation and doubling: terms to n = 200 and program
 Anibal Edelberto Amiot (ORCID 0009-0002-6414-9448) — Jeu de données — Publié (version 1.0, 27 septembre 2026) ; suite proposée à l'OEIS sous la référence A400466 (état de l'entrée à vérifier par l'auteur) / Published (version 1.0, 27 September 2026); sequence proposed to the OEIS as A400466 (state of the entry to be checked by the author) — DOI version 10.5281/zenodo.22991227, DOI concept 10.5281/zenodo.22991226 — CC BY 4.0 (données) ; AGPL-3.0 (code)
@@ -929,6 +928,8 @@ Scripts : https://anibal-amiot.com/code/corpus256_verifier.html ; https://anibal
 - run_all.py — Lance l'audit indépendant écrit à partir des énoncés de l'article : reconstruit les 256 sources d'ordre six, leurs classes sous les deux miroirs d'étiquettes et la complémentation, les transporte jusqu'à l'ordre 66, construit à l'ordre 18 un témoin par figure d'appariement périodique et écrit les atlas. Commande : python3 audit/run_all.py (dossier audit). SHA-256 ad477bf55bbfab6c9e1ef4fbc172032a436ba1a29ab7b38cef4e8e245c644f9a. https://anibal-amiot.com/code/croix_audit_run_all.html ; texte brut https://anibal-amiot.com/code/raw/run_all.py
 - a400466.py — Calcule le nombre de sous-ensembles S de ℤ/nℤ tels que S = −S et 2S ⊆ S (suite A400466 de l'OEIS) par la formule des arbres sur le graphe fonctionnel, avec un contrôle par force brute pour n ≤ 20 et le générateur du fichier b. Commande : python3 a400466.py (dossier sous-ensembles-a400466). SHA-256 cac318208f44e7e9fcf72a0171b91a627c91bd5788a5fb5b69324f20ac008a40. https://anibal-amiot.com/code/a400466.html ; texte brut https://anibal-amiot.com/code/raw/a400466.py
 - verifier.py — Vérifie sans dépendance le fichier corpus-256.json : 256 grilles 12 × 12 (V, M, O) distinctes, lecture binaire à 288 triangles sombres sur 576, décalage torique (6,6) échangeant V et M, 128 paires {motif, négatif}, 64 classes de 4 membres. Commande : python3 verifier.py corpus-256.json (dossier corpus-256-zenodo). SHA-256 72d3bcb05b1deea9567ca53444be4a7526bb226c8174736489efecd662c9783d. https://anibal-amiot.com/code/corpus256_verifier.html ; texte brut https://anibal-amiot.com/code/raw/corpus256_verifier.py
+- construction.py — Construit, sans solveur et sans résoudre le système sur GF(2), une croix ansée magique à tout ordre singulièrement pair de 6 à 30 et vérifie bijectivité, lignes, colonnes, diagonales et figure conforme. Commande : python3 construction.py (dossier protocole-general/tools). SHA-256 eb54c821b485bc4fa4cdfeacef9e879b50b417ed729bcc0169d2af7cb33378f1. https://anibal-amiot.com/code/croix_construction.html ; texte brut https://anibal-amiot.com/code/raw/construction.py
+- fibres.py — Compte les figures et les tailles de fibres complètes à l'ordre 10 et compare au total de recollement : 2 048 figures (2^(m²−3m+1) avec m = 5) ; les trois tailles de fibres sont entre elles comme 81 : 90 : 100. Commande : python3 fibres.py (dossier protocole-general/tools). SHA-256 db988ba659415e00a3e4618c21e96e79d50607a9699732afb56e0d4108010fa9. https://anibal-amiot.com/code/croix_fibres.html ; texte brut https://anibal-amiot.com/code/raw/fibres.py
 
 #### Tableau compte du texte → script → sortie attendue → statut
 https://anibal-amiot.com/travaux/tableau-resultats-scripts.html

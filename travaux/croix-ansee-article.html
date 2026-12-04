@@ -28,7 +28,8 @@
 <ul class="rs-nb">
 <li><strong>2 croix ansées d&#39;ordre 6</strong> <span class="rs-corpus">[corpus : croix ansées d&#39;ordre 6]</span><br><span class="rs-statut">Statut : reproduit par croix_ansee.py (journal du dépôt). Ligne imprimée : <code>choix bruts (2 paires par ligne, 6 lignes) : 64</code>. Script : <a href="https://anibal-amiot.com/tools/croix_ansee.py">croix_ansee.py</a>.</span></li>
 <li><strong>256 carrés solaires d&#39;ordre 6, 128 par croix</strong> <span class="rs-corpus">[corpus : carrés d&#39;ordre 6 (256 colorations)]</span><br><span class="rs-statut">Statut : reproduit par enum_criteres.py (journal du dépôt). Ligne imprimée : <code>jeux R/B : 48384</code>. Script : <a href="https://anibal-amiot.com/tools/enum_criteres.py">enum_criteres.py</a>.</span></li>
-<li><strong>2 048 figures à l&#39;ordre 10 = 2^(m²−3m+1), m = 5 ; fibres en rapport 81 : 90 : 100</strong> <span class="rs-corpus">[corpus : ordre 10]</span><br><span class="rs-statut">Statut : compte de l&#39;auteur, non reproduit par un script du dépôt. undefined</span></li>
+<li><strong>2 048 figures ; somme des fibres 583 454 127 292 416, en accord avec le total de recollement ; projection non uniforme</strong> <span class="rs-corpus">[corpus : ordre 10]</span><br><span class="rs-statut">Statut : reproduit par fibres.py le 4 décembre 2026. Ligne imprimée : <code>figures : 2048   (formule 2^(m²−3m+1) = 2048)</code>. Script : <a href="https://anibal-amiot.com/code/croix_fibres.html">fibres.py</a>.</span></li>
+<li><strong>carré magique construit à chacun des sept ordres singulièrement pairs de 6 à 30</strong> <span class="rs-corpus">[corpus : ordres singulièrement pairs de 6 à 30]</span><br><span class="rs-statut">Statut : reproduit par construction.py le 4 décembre 2026. Ligne imprimée : <code>ordre   6 (m =  3) : construit, bijectif, lignes, colonnes et diagonales magiques, figure conforme</code>. Script : <a href="https://anibal-amiot.com/code/croix_construction.html">construction.py</a>.</span></li>
 </ul>
 <p lang="en"><em>The Ansate Cross: Even-Order Realisation and Singly Even Colour Symmetry</em></p>
 
@@ -46,11 +47,12 @@
 <h2>Scripts liés</h2>
 <ul class="rs-liste">
 <li><a href="https://anibal-amiot.com/code/croix_audit_run_all.html">run_all.py</a> : Lance l&#39;audit indépendant écrit à partir des énoncés de l&#39;article : reconstruit les 256 sources d&#39;ordre six, leurs classes sous les deux miroirs d&#39;étiquettes et la complémentation, les transporte jusqu&#39;à l&#39;ordre 66, construit à l&#39;ordre 18 un témoin par figure d&#39;appariement périodique et écrit les atlas. <span lang="en">/ Runs the independent audit written from the statements of the article: rebuilds the 256 order-six sources, their classes under the two label mirrors and complementation, transports them up to order 66, builds at order 18 one witness per periodic pairing figure and writes the atlases.</span></li>
+<li><a href="https://anibal-amiot.com/code/croix_construction.html">construction.py</a> : Construit, sans solveur et sans résoudre le système sur GF(2), une croix ansée magique à tout ordre singulièrement pair de 6 à 30 et vérifie bijectivité, lignes, colonnes, diagonales et figure conforme. <span lang="en">/ Builds, with no solver and without solving the GF(2) system, a magic ansate cross at every singly even order from 6 to 30 and checks bijectivity, rows, columns, diagonals and conforming figure.</span></li>
+<li><a href="https://anibal-amiot.com/code/croix_fibres.html">fibres.py</a> : Compte les figures et les tailles de fibres complètes à l&#39;ordre 10 et compare au total de recollement : 2 048 figures (2^(m²−3m+1) avec m = 5) ; les trois tailles de fibres sont entre elles comme 81 : 90 : 100. <span lang="en">/ Counts the figures and the sizes of complete fibres at order 10 and compares them with the sewing total: 2,048 figures (2^(m²−3m+1) with m = 5); the three fibre sizes are in the ratio 81 : 90 : 100.</span></li>
 </ul>
 <h2>À compléter par l'auteur</h2>
 <ul class="rs-liste">
 <li>article soumis à Mathematics Magazine (manuscrit v3.5, voir croix-ansee-mm) : date de soumission à compléter</li>
-<li>décision sur la copie brute de construction.py et fibres.py (en-tête avec adresse électronique)</li>
 </ul>
 <hr>
 <div lang="en">
@@ -62,7 +64,8 @@
 <ul class="rs-nb">
 <li><strong lang="fr">2 croix ansées d&#39;ordre 6</strong> <span class="rs-corpus">[corpus : order-6 ansate crosses]</span><br><span class="rs-statut">Status : reproduced by croix_ansee.py (repository log). Printed line : <code>choix bruts (2 paires par ligne, 6 lignes) : 64</code>. Script : <a href="https://anibal-amiot.com/tools/croix_ansee.py">croix_ansee.py</a>.</span></li>
 <li><strong lang="fr">256 carrés solaires d&#39;ordre 6, 128 par croix</strong> <span class="rs-corpus">[corpus : order-6 squares (256 colourings)]</span><br><span class="rs-statut">Status : reproduced by enum_criteres.py (repository log). Printed line : <code>jeux R/B : 48384</code>. Script : <a href="https://anibal-amiot.com/tools/enum_criteres.py">enum_criteres.py</a>.</span></li>
-<li><strong>2,048 figures at order 10 = 2^(m²−3m+1), m = 5; fibres in ratio 81 : 90 : 100</strong> <span class="rs-corpus">[corpus : order 10]</span><br><span class="rs-statut">Status : the author&#39;s count, not reproduced by a script of the repository. undefined</span></li>
+<li><strong>2,048 figures; sum of fibres 583,454,127,292,416, in agreement with the sewing total; non-uniform projection</strong> <span class="rs-corpus">[corpus : order 10]</span><br><span class="rs-statut">Status : reproduced by fibres.py on 4 December 2026. Printed line : <code>figures : 2048   (formule 2^(m²−3m+1) = 2048)</code>. Script : <a href="https://anibal-amiot.com/code/croix_fibres.html">fibres.py</a>.</span></li>
+<li><strong>magic square built at each of the seven singly even orders from 6 to 30</strong> <span class="rs-corpus">[corpus : singly even orders from 6 to 30]</span><br><span class="rs-statut">Status : reproduced by construction.py on 4 December 2026. Printed line : <code>ordre   6 (m =  3) : construit, bijectif, lignes, colonnes et diagonales magiques, figure conforme</code>. Script : <a href="https://anibal-amiot.com/code/croix_construction.html">construction.py</a>.</span></li>
 </ul>
 
 </div>
@@ -118,7 +121,9 @@
     "https://anibal-amiot.com/travaux/livree-hermes.html"
   ],
   "hasPart": [
-    "https://anibal-amiot.com/code/croix_audit_run_all.html"
+    "https://anibal-amiot.com/code/croix_audit_run_all.html",
+    "https://anibal-amiot.com/code/croix_construction.html",
+    "https://anibal-amiot.com/code/croix_fibres.html"
   ]
 }
 </script>

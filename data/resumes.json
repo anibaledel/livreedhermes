@@ -3643,16 +3643,22 @@
           }
         },
         {
-          "texte": {
-            "fr": "2 048 figures à l'ordre 10 = 2^(m²−3m+1), m = 5 ; fibres en rapport 81 : 90 : 100",
-            "en": "2,048 figures at order 10 = 2^(m²−3m+1), m = 5; fibres in ratio 81 : 90 : 100"
-          },
-          "statut": "auteur",
+          "script": "croix_fibres",
+          "reproduit": 0,
+          "date": "2026-12-04",
           "corpus": {
             "fr": "ordre 10",
             "en": "order 10"
-          },
-          "note": "Recomptés le 4 déc. 2026 en relançant fibres.py du dépôt de scripts 24706382 (accord avec le total de recollement) ; la copie brute de ce script n'est pas publiée sur le site (son en-tête porte l'adresse électronique de l'auteur)."
+          }
+        },
+        {
+          "script": "croix_construction",
+          "reproduit": 0,
+          "date": "2026-12-04",
+          "corpus": {
+            "fr": "ordres singulièrement pairs de 6 à 30",
+            "en": "singly even orders from 6 to 30"
+          }
         }
       ],
       "termes": [
@@ -3665,11 +3671,12 @@
         "livree-hermes"
       ],
       "scripts": [
-        "croix_audit_run_all"
+        "croix_audit_run_all",
+        "croix_construction",
+        "croix_fibres"
       ],
       "a_completer": [
-        "article soumis à Mathematics Magazine (manuscrit v3.5, voir croix-ansee-mm) : date de soumission à compléter",
-        "décision sur la copie brute de construction.py et fibres.py (en-tête avec adresse électronique)"
+        "article soumis à Mathematics Magazine (manuscrit v3.5, voir croix-ansee-mm) : date de soumission à compléter"
       ]
     },
     {
@@ -3784,11 +3791,12 @@
       ],
       "scripts": [
         "croix_verify_v35",
-        "croix_audit_run_all"
+        "croix_audit_run_all",
+        "croix_construction",
+        "croix_fibres"
       ],
       "a_completer": [
-        "verifie_temoins.py : « fichier de témoins introuvable » dans l'archive 24706382 telle quelle ; à signaler ou corriger par l'auteur",
-        "décision sur les copies brutes de construction.py et fibres.py (en-tête avec adresse électronique)"
+        "verifie_temoins.py : « fichier de témoins introuvable » dans l'archive 24706382 telle quelle ; à signaler ou corriger par l'auteur"
       ]
     },
     {
