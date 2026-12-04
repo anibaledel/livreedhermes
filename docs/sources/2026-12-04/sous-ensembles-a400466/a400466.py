@@ -1,10 +1,10 @@
 #!/usr/bin/env python3
 # © Anibal Edelberto Amiot 2026 — AGPL v3
-"""a400466.py — OEIS A400466: number of subsets S of Z/nZ such that S = -S and 2S ⊆ S.
+"""a400466.py — number of subsets S of Z/nZ such that S = -S and 2S ⊆ S.
 
 Equivalently: subsets of the levels {0, ..., floor(n/2)} closed under
-j -> min(2j mod n, n - (2j mod n)). Tree formula over the functional graph
-(see the OEIS entry); brute force for n <= 20 as a check.
+j -> min(2j mod n, n - (2j mod n)). Tree formula over the functional graph;
+brute force for n <= 20 as a check.
 
     python3 a400466.py            # prints n = 1..45 and checks n <= 20
     python3 a400466.py 200 > b400466.txt   # b-file to n = 200

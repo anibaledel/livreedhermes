@@ -1,5 +1,5 @@
 <!DOCTYPE html><html lang="fr"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Nombre de sous-ensembles de ℤ/nℤ stables par négation et doublement : termes jusqu&#39;à n = 200 et programme — résumé, DOI, nombres — Anibal Amiot</title><meta name="description" content="Nombre de sous-ensembles de ℤ/nℤ stables par négation et doublement : termes jusqu&#39;à n = 200 et programme — Anibal Edelberto Amiot (ORCID 0009-0002-6414-9448) — Publié (version 1.0, 27 septembre 2026) ; suite proposée à l&#39;OEIS sous la référence A400466 (état de l&#39;entrée à vérifier par l&#39;auteur) — DOI 10.5281/zenodo.22991227.">
+<title>Nombre de sous-ensembles de ℤ/nℤ stables par négation et doublement : termes jusqu&#39;à n = 200 et programme — résumé, DOI, nombres — Anibal Amiot</title><meta name="description" content="Nombre de sous-ensembles de ℤ/nℤ stables par négation et doublement : termes jusqu&#39;à n = 200 et programme — Anibal Edelberto Amiot (ORCID 0009-0002-6414-9448) — Publié (version 1.0, 27 septembre 2026) — DOI 10.5281/zenodo.22991227.">
 <link rel="canonical" href="https://anibal-amiot.com/travaux/sous-ensembles-negation-doublement.html"><meta name="author" content="Anibal Edelberto Amiot"><link rel="stylesheet" href="/style.css"><link rel="stylesheet" href="/assets/resumes.css">
 <!-- @head-icons:start — engendré depuis includes/, ne pas éditer ici (voir scripts/build-header.js) -->
 <link rel="icon" href="../favicon.ico" sizes="32x32">
@@ -22,7 +22,7 @@
 <main id="contenu">
 <div class="profile-body"><div class="profile-section">
 <h1>Nombre de sous-ensembles de ℤ/nℤ stables par négation et doublement : termes jusqu&#39;à n = 200 et programme</h1>
-<p><strong>Auteur</strong> : Anibal Edelberto Amiot (<a href="https://orcid.org/0009-0002-6414-9448">ORCID 0009-0002-6414-9448</a>) · <strong>Statut</strong> : Publié (version 1.0, 27 septembre 2026) ; suite proposée à l&#39;OEIS sous la référence A400466 (état de l&#39;entrée à vérifier par l&#39;auteur) (relevé le 4 décembre 2026) · <strong>Dépôt Zenodo (DOI)</strong> : version : <a href="https://doi.org/10.5281/zenodo.22991227">10.5281/zenodo.22991227</a> · toutes versions : <a href="https://doi.org/10.5281/zenodo.22991226">10.5281/zenodo.22991226</a> · <strong>Type</strong> : Jeu de données · <strong>Licence</strong> : CC BY 4.0 (données) ; AGPL-3.0 (code)</p>
+<p><strong>Auteur</strong> : Anibal Edelberto Amiot (<a href="https://orcid.org/0009-0002-6414-9448">ORCID 0009-0002-6414-9448</a>) · <strong>Statut</strong> : Publié (version 1.0, 27 septembre 2026) (relevé le 4 décembre 2026) · <strong>Dépôt Zenodo (DOI)</strong> : version : <a href="https://doi.org/10.5281/zenodo.22991227">10.5281/zenodo.22991227</a> · toutes versions : <a href="https://doi.org/10.5281/zenodo.22991226">10.5281/zenodo.22991226</a> · <strong>Type</strong> : Jeu de données · <strong>Licence</strong> : CC BY 4.0 (données) ; AGPL-3.0 (code)</p>
 <p class="rs-texte" lang="fr">a(n) est le nombre de sous-ensembles S de ℤ/nℤ tels que S = −S et 2S ⊆ S, c&#39;est-à-dire de sous-ensembles des niveaux {0, …, ⌊n/2⌋} stables par j ↦ min(2j mod n, n − 2j mod n). Premiers termes : 2, 3, 4, 4, 4, 9, 4, 7, 8, 15, 4, 24, 4, 27, 16, 28, 8, 81, 4, 104, … Pour n impair, a(n) = 2^k où k est le nombre d&#39;orbites du groupe engendré par x ↦ 2x et x ↦ −x ; pour n pair, le graphe fonctionnel porte des arbres enracinés en 0 et, quand 3 divise n, en n/3, et c&#39;est une forêt exactement quand n = 2^a ou 3·2^a. Le dépôt contient le fichier b (n et a(n) pour n = 1 à 200) et le programme a400466.py. La suite compte les sous-vocabulaires de la construction d&#39;axes d&#39;un système de motifs Jacquard 12 × 12 (n = 12).</p>
 <h2>Nombres clés, chacun avec son corpus et son statut</h2>
 <ul class="rs-nb">
@@ -39,17 +39,17 @@
 </ul>
 <h2>Scripts liés</h2>
 <ul class="rs-liste">
-<li><a href="https://anibal-amiot.com/code/a400466.html">a400466.py</a> : Calcule le nombre de sous-ensembles S de ℤ/nℤ tels que S = −S et 2S ⊆ S (suite A400466 de l&#39;OEIS) par la formule des arbres sur le graphe fonctionnel, avec un contrôle par force brute pour n ≤ 20 et le générateur du fichier b. <span lang="en">/ Computes the number of subsets S of ℤ/nℤ with S = −S and 2S ⊆ S (OEIS sequence A400466) by the tree formula over the functional graph, with a brute-force check for n ≤ 20 and the b-file generator.</span></li>
+<li><a href="https://anibal-amiot.com/code/a400466.html">a400466.py</a> : Calcule le nombre de sous-ensembles S de ℤ/nℤ tels que S = −S et 2S ⊆ S par la formule des arbres sur le graphe fonctionnel, avec un contrôle par force brute pour n ≤ 20 et le générateur du fichier b. <span lang="en">/ Computes the number of subsets S of ℤ/nℤ with S = −S and 2S ⊆ S by the tree formula over the functional graph, with a brute-force check for n ≤ 20 and the b-file generator.</span></li>
 </ul>
 <h2>À compléter par l'auteur</h2>
 <ul class="rs-liste">
-<li>état de l&#39;entrée OEIS A400466 (acceptée, en attente) : non vérifié ici</li>
 <li>en-tête du script : « AGPL v3 » sans identifiant SPDX</li>
+<li>la fiche Zenodo cite encore une référence de suite en ligne retirée : à corriger sur la fiche (voir le contrôle des DOI périmés)</li>
 </ul>
 <hr>
 <div lang="en">
 <h2>English</h2>
-<p><strong>Author</strong>: Anibal Edelberto Amiot (<a href="https://orcid.org/0009-0002-6414-9448">ORCID 0009-0002-6414-9448</a>) · <strong>Status</strong>: Published (version 1.0, 27 September 2026); sequence proposed to the OEIS as A400466 (state of the entry to be checked by the author) (as of 4 December 2026) · <strong>Zenodo deposit (DOI)</strong>: version: <a href="https://doi.org/10.5281/zenodo.22991227">10.5281/zenodo.22991227</a> · all versions: <a href="https://doi.org/10.5281/zenodo.22991226">10.5281/zenodo.22991226</a> · <strong>Licence</strong>: CC BY 4.0 (données) ; AGPL-3.0 (code)</p>
+<p><strong>Author</strong>: Anibal Edelberto Amiot (<a href="https://orcid.org/0009-0002-6414-9448">ORCID 0009-0002-6414-9448</a>) · <strong>Status</strong>: Published (version 1.0, 27 September 2026) (as of 4 December 2026) · <strong>Zenodo deposit (DOI)</strong>: version: <a href="https://doi.org/10.5281/zenodo.22991227">10.5281/zenodo.22991227</a> · all versions: <a href="https://doi.org/10.5281/zenodo.22991226">10.5281/zenodo.22991226</a> · <strong>Licence</strong>: CC BY 4.0 (données) ; AGPL-3.0 (code)</p>
 <h2>Summary</h2>
 <p class="rs-texte">a(n) is the number of subsets S of ℤ/nℤ with S = −S and 2S ⊆ S, i.e. of subsets of the levels {0, …, ⌊n/2⌋} closed under j ↦ min(2j mod n, n − 2j mod n). First terms: 2, 3, 4, 4, 4, 9, 4, 7, 8, 15, 4, 24, 4, 27, 16, 28, 8, 81, 4, 104, … For odd n, a(n) = 2^k with k the number of orbits of the group generated by x ↦ 2x and x ↦ −x; for even n, the functional graph carries trees rooted at 0 and, when 3 divides n, at n/3, and is a forest exactly when n = 2^a or 3·2^a. The deposit holds the b-file (n and a(n) for n = 1 to 200) and the program a400466.py. The sequence counts the sub-vocabularies of the axis construction of a 12 × 12 Jacquard pattern system (n = 12).</p>
 <h2>Key numbers, each with its corpus and status</h2>

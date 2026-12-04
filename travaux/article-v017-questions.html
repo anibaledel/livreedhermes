@@ -1,5 +1,5 @@
 <!DOCTYPE html><html lang="fr"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Questions : From Ansate Crosses to Unified Patterns : construction, critère du demi-décalage et génération à six niveaux (manuscrit v0.27) — Anibal Amiot</title><meta name="description" content="64 questions sur « From Ansate Crosses to Unified Patterns : construction, critère du demi-décalage et génération à six niveaux (manuscrit v0.27) » (Anibal Edelberto Amiot, ORCID 0009-0002-6414-9448) : définitions, comptes, preuves, limites, avec statut et script.">
+<title>Questions : From Ansate Crosses to Unified Patterns : construction, critère du demi-décalage et génération à six niveaux (manuscrit v0.30) — Anibal Amiot</title><meta name="description" content="69 questions sur « From Ansate Crosses to Unified Patterns : construction, critère du demi-décalage et génération à six niveaux (manuscrit v0.30) » (Anibal Edelberto Amiot, ORCID 0009-0002-6414-9448) : définitions, comptes, preuves, limites, avec statut et script.">
 <link rel="canonical" href="https://anibal-amiot.com/travaux/article-v017-questions.html"><meta name="author" content="Anibal Edelberto Amiot"><link rel="stylesheet" href="/style.css"><link rel="stylesheet" href="/assets/resumes.css">
 <!-- @head-icons:start — engendré depuis includes/, ne pas éditer ici (voir scripts/build-header.js) -->
 <link rel="icon" href="../favicon.ico" sizes="32x32">
@@ -21,8 +21,8 @@
 <!-- @main:start -->
 <main id="contenu">
 <div class="profile-body"><div class="profile-section">
-<h1>Questions sur « From Ansate Crosses to Unified Patterns : construction, critère du demi-décalage et génération à six niveaux (manuscrit v0.27) »</h1>
-<p><strong>Auteur</strong> : Anibal Edelberto Amiot (<a href="https://orcid.org/0009-0002-6414-9448">ORCID 0009-0002-6414-9448</a>) · <strong>Travail</strong> : <a href="https://anibal-amiot.com/travaux/article-v017.html">From Ansate Crosses to Unified Patterns : construction, critère du demi-décalage et génération à six niveaux (manuscrit v0.27)</a> (Manuscrit prêt, non soumis (version 0.27, 4 décembre 2026)) · <strong>Dépôt Zenodo (DOI)</strong> : aucun · 64 questions, une par énoncé. Chaque réponse porte son statut (prouvé dans l'article, reproduit par un script et la date, rappelé d'un autre travail, rapporté, ouvert). Ce qui manque est signalé « à compléter par l'auteur » sur la page du travail.</p>
+<h1>Questions sur « From Ansate Crosses to Unified Patterns : construction, critère du demi-décalage et génération à six niveaux (manuscrit v0.30) »</h1>
+<p><strong>Auteur</strong> : Anibal Edelberto Amiot (<a href="https://orcid.org/0009-0002-6414-9448">ORCID 0009-0002-6414-9448</a>) · <strong>Travail</strong> : <a href="https://anibal-amiot.com/travaux/article-v017.html">From Ansate Crosses to Unified Patterns : construction, critère du demi-décalage et génération à six niveaux (manuscrit v0.30)</a> (Manuscrit v0.30 prêt à soumettre ; l&#39;envoi n&#39;est pas confirmé) · <strong>Dépôt Zenodo (DOI)</strong> : aucun · 69 questions, une par énoncé. Chaque réponse porte son statut (prouvé dans l'article, reproduit par un script et la date, rappelé d'un autre travail, rapporté, ouvert). Ce qui manque est signalé « à compléter par l'auteur » sur la page du travail.</p>
 <h2>Objet et vocabulaire</h2>
 <h3 id="q-001">Qu&#39;est-ce qu&#39;un « unified pattern » ?</h3>
 <p>champ périodique à trois teintes, trois aires égales, tel que la translation de demi-période (σ) revient à échanger deux teintes, la troisième fixe. §1, §6.</p>
@@ -224,10 +224,26 @@
 <h3 id="q-064">Où trouver les scripts ?</h3>
 <p>paquet de scripts v1.0 (10.5281/zenodo.24789029) et v1.1 (10.5281/zenodo.24808801, publié le 4 déc. 2026) ; chaque compte du texte renvoie à un script ou est marqué non reproduit.</p>
 <p class="rs-statut">Statut : énoncé de l&#39;article (§ cité) · <a href="https://anibal-amiot.com/travaux/article-v017-questions.html#q-064">lien vers cette question</a></p>
+<h2>Raccord régional (§8.4, S10, S11)</h2>
+<h3 id="q-065">Quels champs unifiés passent l&#39;équilibre régional ?</h3>
+<p>124 des 256 champs normalisés retenus, soit 62 classes sur 128, réparties 10/10/32/10 entre les groupes I, II, III, IV (480 contrôles généraux, étude 55). Par bloc : D (YANG, groupe II) 20/64 ; D* (YANG-MUT, groupe I) 20/64 ; P+D (YIN+YANG, groupe IV) 20/64 ; P+D* (YIN+YANG-MUT, groupe III) 64/64. Le filtre n&#39;est pas linéaire (poids trois sur six bits). §8.4, S10.</p>
+<p class="rs-corpus">Autres formulations : Combien de champs sont régionalement équilibrés ? · Quelle proportion du corpus normalisé passe le filtre régional ?</p><p class="rs-statut">Statut : contrôlé indépendamment le 4 décembre 2026, avec un script du paquet de soumission ; ce script est fourni avec la soumission et n&#39;est pas dans la version 1.1 publiée ; publication à confirmer : <code>verification55.py</code>, <code>verifier_raccord.py</code> · <a href="https://anibal-amiot.com/travaux/article-v017-questions.html#q-065">lien vers cette question</a></p>
+<h3 id="q-066">Le bloc D* est-il régionalement équilibré ?</h3>
+<p>En partie : 20/64, c&#39;est-à-dire 20 des 64 champs de D* (YANG-MUT, groupe I) passent le filtre. Mêmes sources que la question q-065. §8.4, S10.</p>
+<p class="rs-statut">Statut : contrôlé indépendamment le 4 décembre 2026, avec un script du paquet de soumission ; ce script est fourni avec la soumission et n&#39;est pas dans la version 1.1 publiée ; publication à confirmer : <code>verification55.py</code>, <code>verifier_raccord.py</code> · <a href="https://anibal-amiot.com/travaux/article-v017-questions.html#q-066">lien vers cette question</a></p>
+<h3 id="q-067">L&#39;équilibre régional est-il lié aux quatre miroirs fixes ?</h3>
+<p>Non : ce sont deux propriétés distinctes. L&#39;équilibre régional n&#39;est pas la symétrie à quatre miroirs et ne redéfinit pas « unifié ». §8.4.</p>
+<p class="rs-statut">Statut : contrôlé indépendamment le 4 décembre 2026, avec un script du paquet de soumission ; ce script est fourni avec la soumission et n&#39;est pas dans la version 1.1 publiée ; publication à confirmer : <code>verifier_raccord.py</code> · <a href="https://anibal-amiot.com/travaux/article-v017-questions.html#q-067">lien vers cette question</a></p>
+<h3 id="q-068">La lecture bicolore appartient-elle à un code d&#39;axes ?</h3>
+<p>Pour 8 des 256 sorties O-fixées (16 avec complémentation, soit 2 puis 4 par famille). Le code de première découpe a pour rang 13 (14 avec la constante), celui de seconde découpe 15 (16) ; les 256 sorties raffinées sont distinctes ; coordonnées fixes, sans translation ni rotation ; C1 n&#39;est pas déclarée équivalente. S11.</p>
+<p class="rs-statut">Statut : contrôlé indépendamment le 4 décembre 2026, avec un script du paquet de soumission ; ce script est fourni avec la soumission et n&#39;est pas dans la version 1.1 publiée ; publication à confirmer : <code>test_lectures.py</code> · <a href="https://anibal-amiot.com/travaux/article-v017-questions.html#q-068">lien vers cette question</a></p>
+<h3 id="q-069">Les 128 classes du filtre régional coïncident-elles avec le corpus normalisé ?</h3>
+<p>Oui : les 128 classes de l&#39;étude 55 coïncident exactement avec le corpus normalisé de Unified Patterns v0.27 et suivantes, à renommage global des teintes près, en coordonnées fixes. §8.4.</p>
+<p class="rs-statut">Statut : contrôlé indépendamment le 4 décembre 2026, avec un script du paquet de soumission ; ce script est fourni avec la soumission et n&#39;est pas dans la version 1.1 publiée ; publication à confirmer : <code>verification55.py</code> · <a href="https://anibal-amiot.com/travaux/article-v017-questions.html#q-069">lien vers cette question</a></p>
 <hr>
 <div lang="en">
 <h2>English</h2>
-<p>64 questions, one per statement; each answer carries its status. Author: Anibal Edelberto Amiot (<a href="https://orcid.org/0009-0002-6414-9448">ORCID 0009-0002-6414-9448</a>). Work: <a href="https://anibal-amiot.com/travaux/article-v017.html">From Ansate Crosses to Unified Patterns: Construction, half-shift criterion and six-level generation (manuscript v0.27)</a>.</p>
+<p>69 questions, one per statement; each answer carries its status. Author: Anibal Edelberto Amiot (<a href="https://orcid.org/0009-0002-6414-9448">ORCID 0009-0002-6414-9448</a>). Work: <a href="https://anibal-amiot.com/travaux/article-v017.html">From Ansate Crosses to Unified Patterns: Construction, half-shift criterion and six-level generation (manuscript v0.30)</a>.</p>
 <h2>Object and vocabulary</h2>
 <h3 id="en-q-001">What is a &#39;unified pattern&#39;?</h3>
 <p>A periodic three-tint field with three equal areas such that the half-period translation (σ) amounts to exchanging two tints, the third staying fixed. §1, §6.</p>
@@ -429,6 +445,22 @@
 <h3 id="en-q-064">Where are the scripts?</h3>
 <p>Script deposit v1.0 (10.5281/zenodo.24789029) and v1.1 (10.5281/zenodo.24808801); each count of the text points to a script or is marked not reproduced.</p>
 <p class="rs-statut">Status : statement of the article (section cited) · <a href="https://anibal-amiot.com/travaux/article-v017-questions.html#en-q-064">link to this question</a></p>
+<h2>Regional junction (§8.4, S10, S11)</h2>
+<h3 id="en-q-065">Which unified fields pass the regional balance?</h3>
+<p>124 of the 256 retained normalised fields, i.e. 62 classes out of 128, spread 10/10/32/10 over groups I, II, III, IV (480 general checks, study 55). By block: D (YANG, group II) 20/64; D* (YANG-MUT, group I) 20/64; P+D (YIN+YANG, group IV) 20/64; P+D* (YIN+YANG-MUT, group III) 64/64. The filter is not linear (weight three on six bits). §8.4, S10.</p>
+<p class="rs-statut">Status : independently checked on 4 December 2026, with a script of the submission package; the script ships with the submission and is not in the published version 1.1; publication to be confirmed : <code>verification55.py</code>, <code>verifier_raccord.py</code> · <a href="https://anibal-amiot.com/travaux/article-v017-questions.html#en-q-065">link to this question</a></p>
+<h3 id="en-q-066">Is the D* block regionally balanced?</h3>
+<p>In part: 20/64, i.e. 20 of the 64 fields of D* (YANG-MUT, group I) pass the filter. Same sources as question q-065. §8.4, S10.</p>
+<p class="rs-statut">Status : independently checked on 4 December 2026, with a script of the submission package; the script ships with the submission and is not in the published version 1.1; publication to be confirmed : <code>verification55.py</code>, <code>verifier_raccord.py</code> · <a href="https://anibal-amiot.com/travaux/article-v017-questions.html#en-q-066">link to this question</a></p>
+<h3 id="en-q-067">Is the regional balance tied to the four fixed mirrors?</h3>
+<p>No: they are two distinct properties. The regional balance is not the four-mirror symmetry and does not redefine &#39;unified&#39;. §8.4.</p>
+<p class="rs-statut">Status : independently checked on 4 December 2026, with a script of the submission package; the script ships with the submission and is not in the published version 1.1; publication to be confirmed : <code>verifier_raccord.py</code> · <a href="https://anibal-amiot.com/travaux/article-v017-questions.html#en-q-067">link to this question</a></p>
+<h3 id="en-q-068">Does the two-colour reading belong to an axes code?</h3>
+<p>For 8 of the 256 O-fixed outputs (16 with complementation, i.e. 2 then 4 per family). The first-cut code has rank 13 (14 with the constant), the second-cut code 15 (16); the 256 refined outputs are distinct; fixed coordinates, no translation or rotation; C1 is not declared equivalent. S11.</p>
+<p class="rs-statut">Status : independently checked on 4 December 2026, with a script of the submission package; the script ships with the submission and is not in the published version 1.1; publication to be confirmed : <code>test_lectures.py</code> · <a href="https://anibal-amiot.com/travaux/article-v017-questions.html#en-q-068">link to this question</a></p>
+<h3 id="en-q-069">Do the 128 classes of the regional filter coincide with the normalised corpus?</h3>
+<p>Yes: the 128 classes of study 55 coincide exactly with the normalised corpus of Unified Patterns v0.27 onwards, up to global renaming of tints, in fixed coordinates. §8.4.</p>
+<p class="rs-statut">Status : independently checked on 4 December 2026, with a script of the submission package; the script ships with the submission and is not in the published version 1.1; publication to be confirmed : <code>verification55.py</code> · <a href="https://anibal-amiot.com/travaux/article-v017-questions.html#en-q-069">link to this question</a></p>
 </div>
 <p><a href="https://anibal-amiot.com/travaux/article-v017.html">Page du travail</a> · <a href="https://anibal-amiot.com/travaux/questions.html">Toutes les questions</a> · <a href="https://anibal-amiot.com/travaux/mots-cles.html">Mots-clés</a> · <a href="https://anibal-amiot.com/travaux/">Travaux</a></p>
 </div></div>
@@ -440,7 +472,7 @@
   "@type": "FAQPage",
   "@id": "https://anibal-amiot.com/travaux/article-v017-questions.html",
   "url": "https://anibal-amiot.com/travaux/article-v017-questions.html",
-  "name": "Questions sur From Ansate Crosses to Unified Patterns : construction, critère du demi-décalage et génération à six niveaux (manuscrit v0.27)",
+  "name": "Questions sur From Ansate Crosses to Unified Patterns : construction, critère du demi-décalage et génération à six niveaux (manuscrit v0.30)",
   "inLanguage": [
     "fr",
     "en"
@@ -1033,6 +1065,51 @@
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "paquet de scripts v1.0 (10.5281/zenodo.24789029) et v1.1 (10.5281/zenodo.24808801, publié le 4 déc. 2026) ; chaque compte du texte renvoie à un script ou est marqué non reproduit."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Quels champs unifiés passent l'équilibre régional ?",
+      "answerCount": 1,
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "124 des 256 champs normalisés retenus, soit 62 classes sur 128, réparties 10/10/32/10 entre les groupes I, II, III, IV (480 contrôles généraux, étude 55). Par bloc : D (YANG, groupe II) 20/64 ; D* (YANG-MUT, groupe I) 20/64 ; P+D (YIN+YANG, groupe IV) 20/64 ; P+D* (YIN+YANG-MUT, groupe III) 64/64. Le filtre n'est pas linéaire (poids trois sur six bits). §8.4, S10."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Le bloc D* est-il régionalement équilibré ?",
+      "answerCount": 1,
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "En partie : 20/64, c'est-à-dire 20 des 64 champs de D* (YANG-MUT, groupe I) passent le filtre. Mêmes sources que la question q-065. §8.4, S10."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "L'équilibre régional est-il lié aux quatre miroirs fixes ?",
+      "answerCount": 1,
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Non : ce sont deux propriétés distinctes. L'équilibre régional n'est pas la symétrie à quatre miroirs et ne redéfinit pas « unifié ». §8.4."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "La lecture bicolore appartient-elle à un code d'axes ?",
+      "answerCount": 1,
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Pour 8 des 256 sorties O-fixées (16 avec complémentation, soit 2 puis 4 par famille). Le code de première découpe a pour rang 13 (14 avec la constante), celui de seconde découpe 15 (16) ; les 256 sorties raffinées sont distinctes ; coordonnées fixes, sans translation ni rotation ; C1 n'est pas déclarée équivalente. S11."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Les 128 classes du filtre régional coïncident-elles avec le corpus normalisé ?",
+      "answerCount": 1,
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Oui : les 128 classes de l'étude 55 coïncident exactement avec le corpus normalisé de Unified Patterns v0.27 et suivantes, à renommage global des teintes près, en coordonnées fixes. §8.4."
       }
     }
   ]

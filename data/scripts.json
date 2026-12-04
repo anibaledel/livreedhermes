@@ -1892,8 +1892,8 @@
       "nom": "a400466.py",
       "source": "docs/sources/2026-12-04/sous-ensembles-a400466/a400466.py",
       "role": {
-        "fr": "Calcule le nombre de sous-ensembles S de ℤ/nℤ tels que S = −S et 2S ⊆ S (suite A400466 de l'OEIS) par la formule des arbres sur le graphe fonctionnel, avec un contrôle par force brute pour n ≤ 20 et le générateur du fichier b.",
-        "en": "Computes the number of subsets S of ℤ/nℤ with S = −S and 2S ⊆ S (OEIS sequence A400466) by the tree formula over the functional graph, with a brute-force check for n ≤ 20 and the b-file generator."
+        "fr": "Calcule le nombre de sous-ensembles S de ℤ/nℤ tels que S = −S et 2S ⊆ S par la formule des arbres sur le graphe fonctionnel, avec un contrôle par force brute pour n ≤ 20 et le générateur du fichier b.",
+        "en": "Computes the number of subsets S of ℤ/nℤ with S = −S and 2S ⊆ S by the tree formula over the functional graph, with a brute-force check for n ≤ 20 and the b-file generator."
       },
       "entrees": {
         "fr": "Aucune (calcul pur) ; avec un argument, écrit le fichier b jusqu'à n.",
@@ -1907,7 +1907,7 @@
       ],
       "reproduit": [
         {
-          "corpus": "n de 1 à 45 (b-file jusqu'à 200)",
+          "corpus": "n de 1 à 45 (fichier b jusqu'à 200)",
           "fr": "termes 2, 3, 4, 4, 4, 9, 4, 7, 8, 15, 4, 24, … ; contrôle par force brute pour n ≤ 20 : ok",
           "en": "terms 2, 3, 4, 4, 4, 9, 4, 7, 8, 15, 4, 24, …; brute-force check for n ≤ 20: ok"
         }
@@ -1923,8 +1923,8 @@
         "Python 3 (bibliothèque standard)"
       ],
       "statut": {
-        "fr": "script de l'auteur du dépôt 22991227, relancé le 4 déc. 2026 depuis le fichier public",
-        "en": "the author's script from deposit 22991227, rerun on 4 Dec 2026 from the public file"
+        "fr": "script de l'auteur du dépôt 22991227, relancé le 4 déc. 2026 depuis le fichier public ; en-tête modifié (voir la note)",
+        "en": "the author's script from deposit 22991227, rerun on 4 Dec 2026 from the public file; header modified (see the note)"
       },
       "travaux": [
         "sous-ensembles-negation-doublement",
@@ -1932,11 +1932,11 @@
       ],
       "licence": "AGPL-3.0",
       "notes": {
-        "fr": "L'en-tête dit « AGPL v3 » sans identifiant SPDX.",
-        "en": "The header says 'AGPL v3' without an SPDX identifier."
+        "fr": "L'en-tête (docstring) de cette copie diffère de la version déposée sur Zenodo : la mention d'une référence de suite en ligne, retirée depuis, en est ôtée (commentaire seulement, code inchangé ; empreinte de la version Zenodo : cac318208f44…). L'en-tête dit « AGPL v3 » sans identifiant SPDX.",
+        "en": "The header (docstring) of this copy differs from the version deposited on Zenodo: the mention of an online sequence reference, since withdrawn, is removed (comment only, code unchanged; SHA-256 of the Zenodo version: cac318208f44…). The header says 'AGPL v3' without an SPDX identifier."
       },
-      "sha256": "cac318208f44e7e9fcf72a0171b91a627c91bd5788a5fb5b69324f20ac008a40",
-      "octets": 1737,
+      "sha256": "24b67ae706cf74861465440650891c5e4b90fb0d3dc0bf934da612980df9a879",
+      "octets": 1702,
       "raw": "code/raw/a400466.py"
     },
     {
@@ -1986,6 +1986,111 @@
       "sha256": "72d3bcb05b1deea9567ca53444be4a7526bb226c8174736489efecd662c9783d",
       "octets": 1829,
       "raw": "code/raw/corpus256_verifier.py"
+    },
+    {
+      "id": "croix_construction",
+      "nom": "construction.py",
+      "source": "docs/sources/2026-12-04/croix-ansee-scripts-1.0.0/construction.py",
+      "role": {
+        "fr": "Construit, sans solveur et sans résoudre le système sur GF(2), une croix ansée magique à tout ordre singulièrement pair de 6 à 30 et vérifie bijectivité, lignes, colonnes, diagonales et figure conforme.",
+        "en": "Builds, with no solver and without solving the GF(2) system, a magic ansate cross at every singly even order from 6 to 30 and checks bijectivity, rows, columns, diagonals and conforming figure."
+      },
+      "entrees": {
+        "fr": "Aucune (calcul pur).",
+        "en": "None (pure computation)."
+      },
+      "repertoire": "protocole-general/tools",
+      "commande": "python3 construction.py",
+      "sortie_attendue": [
+        "ordre   6 (m =  3) : construit, bijectif, lignes, colonnes et diagonales magiques, figure conforme",
+        "ordre  30 (m = 15) : construit, bijectif, lignes, colonnes et diagonales magiques, figure conforme"
+      ],
+      "reproduit": [
+        {
+          "corpus": "ordres 6, 10, 14, 18, 22, 26, 30",
+          "fr": "carré magique construit à chacun des sept ordres singulièrement pairs de 6 à 30",
+          "en": "magic square built at each of the seven singly even orders from 6 to 30"
+        }
+      ],
+      "duree": {
+        "valeur_s": 0.3,
+        "machine": {
+          "fr": "conteneur de session, 4 déc. 2026",
+          "en": "session container, 4 Dec 2026"
+        }
+      },
+      "dependances": [
+        "Python 3 (bibliothèque standard)"
+      ],
+      "statut": {
+        "fr": "script de l'auteur du dépôt 24706382, relancé le 4 déc. 2026 ; adresse électronique retirée de l'en-tête (commentaire seulement, sortie identique), sur décision de l'auteur",
+        "en": "the author's script from deposit 24706382, rerun on 4 Dec 2026; e-mail address removed from the header (comment only, identical output), on the author's decision"
+      },
+      "travaux": [
+        "croix-ansee-article",
+        "croix-ansee-scripts"
+      ],
+      "licence": "AGPL-3.0-only",
+      "notes": {
+        "fr": "Copie du dépôt 24706382 dont la ligne d'en-tête « licence commerciale sur demande » ne porte plus l'adresse électronique ; le reste du fichier est inchangé. Le dépôt Zenodo la garde.",
+        "en": "Copy of deposit 24706382 whose header line 'commercial licence on request' no longer carries the e-mail address; the rest of the file is unchanged. The Zenodo deposit keeps it."
+      },
+      "sha256": "eb54c821b485bc4fa4cdfeacef9e879b50b417ed729bcc0169d2af7cb33378f1",
+      "octets": 19894,
+      "raw": "code/raw/construction.py"
+    },
+    {
+      "id": "croix_fibres",
+      "nom": "fibres.py",
+      "source": "docs/sources/2026-12-04/croix-ansee-scripts-1.0.0/fibres.py",
+      "role": {
+        "fr": "Compte les figures et les tailles de fibres complètes à l'ordre 10 et compare au total de recollement : 2 048 figures (2^(m²−3m+1) avec m = 5) ; les trois tailles de fibres sont entre elles comme 81 : 90 : 100.",
+        "en": "Counts the figures and the sizes of complete fibres at order 10 and compares them with the sewing total: 2,048 figures (2^(m²−3m+1) with m = 5); the three fibre sizes are in the ratio 81 : 90 : 100."
+      },
+      "entrees": {
+        "fr": "recollement.py (même dossier) pour le total de recollement.",
+        "en": "recollement.py (same folder) for the sewing total."
+      },
+      "repertoire": "protocole-general/tools",
+      "commande": "python3 fibres.py",
+      "sortie_attendue": [
+        "figures : 2048   (formule 2^(m²−3m+1) = 2048)",
+        "accord : True",
+        "projection uniforme : False"
+      ],
+      "reproduit": [
+        {
+          "corpus": "ordre 10",
+          "fr": "2 048 figures ; somme des fibres 583 454 127 292 416, en accord avec le total de recollement ; projection non uniforme",
+          "en": "2,048 figures; sum of fibres 583,454,127,292,416, in agreement with the sewing total; non-uniform projection"
+        }
+      ],
+      "duree": {
+        "valeur_s": 60.3,
+        "machine": {
+          "fr": "conteneur de session, 4 déc. 2026",
+          "en": "session container, 4 Dec 2026"
+        }
+      },
+      "dependances": [
+        "Python 3 (bibliothèque standard)"
+      ],
+      "statut": {
+        "fr": "script de l'auteur du dépôt 24706382, relancé le 4 déc. 2026 ; adresse électronique retirée de l'en-tête (commentaire seulement, sortie identique), sur décision de l'auteur",
+        "en": "the author's script from deposit 24706382, rerun on 4 Dec 2026; e-mail address removed from the header (comment only, identical output), on the author's decision"
+      },
+      "travaux": [
+        "croix-ansee-article",
+        "croix-ansee-scripts"
+      ],
+      "licence": "AGPL-3.0-only",
+      "notes": {
+        "fr": "Copie du dépôt 24706382 dont la ligne d'en-tête « licence commerciale sur demande » ne porte plus l'adresse électronique ; le reste du fichier est inchangé. Le dépôt Zenodo la garde.",
+        "en": "Copy of deposit 24706382 whose header line 'commercial licence on request' no longer carries the e-mail address; the rest of the file is unchanged. The Zenodo deposit keeps it."
+      },
+      "sha256": "db988ba659415e00a3e4618c21e96e79d50607a9699732afb56e0d4108010fa9",
+      "octets": 6433,
+      "raw": "code/raw/fibres.py"
     }
   ]
 }

@@ -18,6 +18,7 @@ const STATUT_TXT = {
   script: { fr: 'reproduit par le script nommé, relancé le 4 décembre 2026 depuis le paquet de scripts v1.1', en: 'reproduced by the named script, rerun on 4 December 2026 from script package v1.1' },
   rappele: { fr: "résultat rappelé d'un autre travail, non recalculé ici", en: 'result recalled from another work, not recomputed here' },
   rapporte: { fr: 'rapporté du dépôt, non recalculé', en: 'reported from the deposit, not recomputed' },
+  soumission: { fr: 'contrôlé indépendamment le 4 décembre 2026, avec un script du paquet de soumission ; ce script est fourni avec la soumission et n\'est pas dans la version 1.1 publiée ; publication à confirmer', en: 'independently checked on 4 December 2026, with a script of the submission package; the script ships with the submission and is not in the published version 1.1; publication to be confirmed' },
   ouvert: { fr: 'ouvert : non démontré', en: 'open: not proved' },
 };
 const CATEGORIES = { vocabulaire: { fr: "Vocabulaire de l'auteur", en: "The author's vocabulary" }, standard: { fr: 'Termes mathématiques usuels', en: 'Standard mathematical terms' }, corpus: { fr: 'Corpus et objets', en: 'Corpora and objects' }, requete: { fr: 'Formulations de recherche', en: 'Search phrasings' } };
@@ -38,12 +39,23 @@ function verifier() {
       if (!q.id || !/^q-\d{3}$/.test(q.id)) C.echec(`${t.id} : identifiant de question invalide (${q.id})`);
       if (!q.source) C.echec(`${t.id}/${q.id} : question sans « source »`);
       if (!q.statut || !STATUT_TXT[q.statut.code]) C.echec(`${t.id}/${q.id} : réponse sans statut reconnu`);
+      if (q.statut && q.statut.code === 'soumission' && !(q.scripts_soumission || []).length) C.echec(`${t.id}/${q.id} : statut « soumission » sans script nommé`);
       if (q.statut && q.statut.code === 'script') {
         if (!(q.scripts || []).length) C.echec(`${t.id}/${q.id} : statut « script » sans script nommé`);
         for (const s of q.scripts || []) if (!C.scrParId.get(s)) C.echec(`${t.id}/${q.id} : script « ${s} » absent de data/scripts.json`);
       }
       for (const a of q.lexique || []) if (!C.lexParAncre.get(a)) C.echec(`${t.id}/${q.id} : ancre du lexique « ${a} » introuvable`);
       for (const l of ['fr', 'en']) { if (!q.q[l] || !q.r[l]) C.echec(`${t.id}/${q.id} : texte ${l} manquant`); if (INTERDITS.test(q.r[l])) C.echec(`${t.id}/${q.id} : formule de priorité (« premier / inédit / sans précédent »)`); }
+    }
+    // raccord régional (prompt 381) : les chiffres sont ceux de l'étude 55 et de verifier_raccord.py ; aucun écart toléré
+    const RACCORD = { 'q-065': ['124', '62', '10/10/32/10', '20/64', '64/64'], 'q-066': ['20/64'], 'q-068': ['13', '15', '8', '16'], 'q-069': ['128'] };
+    for (const q of t.questions || []) {
+      for (const tok of RACCORD[q.id] || []) if (!q.r.fr.includes(tok)) C.echec(`${t.id}/${q.id} : le chiffre « ${tok} » du raccord régional manque dans la réponse`);
+      for (const l of ['fr', 'en']) {
+        const txt = `${q.q[l]} ${q.r[l]}`;
+        if (/sous-espace|subspace/i.test(txt) && /\b124\b/.test(txt)) C.echec(`${t.id}/${q.id} : « sous-espace » à propos des 124 champs (le filtre n'est pas linéaire)`);
+        if (/(verifier_raccord|test_lectures|verification55)[^.]*(dans la v1\.1|in v1\.1)/i.test(txt) && !/pas dans|not in/i.test(txt)) C.echec(`${t.id}/${q.id} : présente un script de la soumission comme étant dans la v1.1`);
+      }
     }
     const ids = (t.questions || []).map((q) => q.id);
     if (new Set(ids).size !== ids.length) C.echec(`${t.id} : identifiants de questions en double`);
@@ -59,7 +71,8 @@ function verifier() {
 function statutHtml(q, l) {
   const sc = (q.scripts || []).map((s) => { const x = C.scrParId.get(s); return x ? `<a href="${C.urlScript(s)}">${C.esc(x.nom)}</a>` : ''; }).join(', ');
   const base = STATUT_TXT[q.statut.code][l];
-  return `${C.esc(base)}${sc ? ` : ${sc}` : ''}`;
+  const ss = (q.scripts_soumission || []).map((s) => `<code>${C.esc(s)}</code>`).join(', ');
+  return `${C.esc(base)}${sc ? ` : ${sc}` : ''}${ss ? ` : ${ss}` : ''}`;
 }
 
 function blocQuestion(t, q, l) {
@@ -117,7 +130,7 @@ function motsListe(t, l) {
 ${cats[k].map((m) => {
     const lex = m.lexique ? lienLexique(m.lexique) : null;
     const terme = lex && l === 'fr' ? lex : C.esc(m.terme[l] || m.terme.en);
-    const autre = l === 'fr' ? `<span lang="en">${C.esc(m.terme.en)}</span>${m.terme.es ? ` · <span lang="es">${C.esc(m.terme.es)}</span>` : ''}` : `<span lang="fr">${C.esc(m.terme.fr)}</span>`;
+    const autre = l === 'fr' ? `<span lang="en">${C.esc(m.terme.en)}</span>${m.terme.es ? ` · <span lang="es">${C.esc(m.terme.es)}</span>` : ''}${m.terme.th ? ` · <span lang="th">${C.esc(m.terme.th)}</span> <span class="rs-corpus">(traduction à relire)</span>` : ''}` : `<span lang="fr">${C.esc(m.terme.fr)}</span>`;
     return `<li>${terme} — ${autre}${(m.synonymes || []).length ? ` <span class="rs-corpus">(${l === 'fr' ? 'aussi' : 'also'} : ${m.synonymes.map(C.esc).join(' ; ')})</span>` : ''}</li>`;
   }).join('\n')}
 </ul>`).join('\n');
