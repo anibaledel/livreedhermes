@@ -1,6 +1,9 @@
 #!/usr/bin/env node
+// SPDX-License-Identifier: AGPL-3.0-only
+// Copyright (C) 2026 Anibal Edelberto Amiot
+// Date des travaux : 3 décembre 2026
 // © Anibal Edelberto Amiot 2026 — La Livrée d'Hermès
-// AGPL v3 / licence commerciale sur demande : anibaledel@gmail.com
+// AGPL v3 / licence commerciale sur demande
 //
 // corpus_256.mjs — le corpus binaire de référence des animations : 256 grilles tricolores, 128 paires {motif, négatif}, 64 classes (prompt 209).
 //

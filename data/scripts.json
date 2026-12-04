@@ -1,7 +1,7 @@
 {
   "format_version": 1,
   "_doc": "Un enregistrement par script (prompt 353). Source unique des pages /code/<script>.html et des copies brutes /code/raw/<script> (scripts/build-resumes.js). `source` : la copie du dépôt dont `sha256` est l'empreinte ; la copie brute est la même, octet pour octet (le contrôle --verifie le compare). `reproduit` : les comptes du texte que le script imprime. Aucune sortie n'est inventée : les lignes de `sortie_attendue` sont celles relevées en relançant le script le 3 déc. 2026 (conteneur de session) ; « … » abrège des lignes répétées. Les durées dépendent de la machine.",
-  "date_releve": "2026-12-03",
+  "date_releve": "2026-12-04",
   "scripts": [
     {
       "id": "check_six_levels",
@@ -156,10 +156,14 @@
         "article-v017"
       ],
       "licence": "AGPL-3.0-only",
-      "notes": {},
+      "notes": {
+        "fr": "Ancien nom (version 1.0 du dépôt de scripts) de check_assembly.py ; le script de la version 1.1 est décrit sur la page /code/check_assembly.html. Cette page est conservée telle quelle.",
+        "en": "Former name (version 1.0 of the script deposit) of check_assembly.py; the version 1.1 script is described on /code/check_assembly.html. This page is kept as it was."
+      },
       "sha256": "9aac7ec073f8672fd2d684f9490e580006740899135dd4923ef1cc10519661c1",
       "octets": 1552,
-      "raw": "code/raw/audit_assemblage.py"
+      "raw": "code/raw/audit_assemblage.py",
+      "renomme_en": "check_assembly"
     },
     {
       "id": "correspondance16",
@@ -524,17 +528,18 @@
       ],
       "licence": "AGPL-3.0-only",
       "notes": {
-        "fr": "Ne produit pas la clé `nonregular_witness` que porte audit-results.json du dossier de relecture ; tous les nombres sont identiques.",
-        "en": "Does not produce the `nonregular_witness` key carried by audit-results.json of the review dossier; all numbers are identical."
+        "fr": "Ancien nom (version 1.0 du dépôt de scripts) de check_sources.py ; le script de la version 1.1 est décrit sur la page /code/check_sources.html. Cette page est conservée telle quelle.",
+        "en": "Former name (version 1.0 of the script deposit) of check_sources.py; the version 1.1 script is described on /code/check_sources.html. This page is kept as it was."
       },
       "sha256": "e9260eb4137a3808f6c9ab4c236a8473a81d490ba8d0d70ecf2ece82c3fab475",
       "octets": 8464,
-      "raw": "code/raw/audit_independent.py"
+      "raw": "code/raw/audit_independent.py",
+      "renomme_en": "check_sources"
     },
     {
       "id": "lecture_binaire",
       "nom": "lecture-binaire.js",
-      "source": "docs/zenodo/scripts-unified/article-v0.16/corpus_256/assets/lecture-binaire.js",
+      "source": "docs/zenodo/scripts-unified-v1.1-depot/fichiers/article-v0.16/corpus_256/assets/lecture-binaire.js",
       "role": {
         "fr": "Bibliothèque de la lecture binaire d'un motif tricolore (règle de l'auteur du 3 octobre 2026) : les cases jaunes deviennent des triangles qui complètent la couleur la plus proche.",
         "en": "Library for the binary reading of a three-colour pattern (the author's rule of 3 October 2026): yellow cells become triangles that complete the nearest colour."
@@ -566,25 +571,25 @@
         "Node.js 18 ou plus"
       ],
       "statut": {
-        "fr": "script de l'auteur, exercé par corpus_256.mjs le 3 déc. 2026",
-        "en": "author's script, exercised by corpus_256.mjs on 3 Dec 2026"
+        "fr": "script de l'auteur, exercé par corpus_256.mjs le 3 déc. 2026 ; en-tête sans adresse dans la version 1.1",
+        "en": "author's script, exercised by corpus_256.mjs on 3 Dec 2026; header without address in version 1.1"
       },
       "travaux": [
         "scripts-unified"
       ],
       "licence": "AGPL-3.0-only",
       "notes": {
-        "fr": "L'en-tête de ce fichier porte l'adresse électronique de l'auteur : la copie brute est servie telle quelle (même octet que le dépôt Zenodo).",
-        "en": "The header of this file carries the author's email address: the raw copy is served as is (same bytes as the Zenodo deposit)."
+        "fr": "La copie brute est celle de la version 1.1 du dépôt de scripts : l'adresse électronique de l'en-tête de la version 1.0 y est retirée (code inchangé) ; la version 1.0 (10.5281/zenodo.24789029) la garde.",
+        "en": "The raw copy is that of version 1.1 of the script deposit: the e-mail address in the header of version 1.0 is removed (code unchanged); version 1.0 (10.5281/zenodo.24789029) keeps it."
       },
-      "sha256": "69268e284b939819f199d5a4eb2a68ae7964cedce0cd9abf94fbefe09384c7e7",
-      "octets": 7829,
+      "sha256": "0862148cf66c418d9a32a363de3d1811ad3791ab362432422f53319ccd4f32da",
+      "octets": 7955,
       "raw": "code/raw/lecture-binaire.js"
     },
     {
       "id": "corpus_256",
       "nom": "corpus_256.mjs",
-      "source": "docs/zenodo/scripts-unified/article-v0.16/corpus_256/tools/corpus_256.mjs",
+      "source": "docs/zenodo/scripts-unified-v1.1-depot/fichiers/article-v0.16/corpus_256/tools/corpus_256.mjs",
       "role": {
         "fr": "Engendre et vérifie le corpus de référence : 256 grilles (4 paires de familles × 64 hexagrammes), 128 paires {motif, négatif}, 64 classes à translation torique près ; imprime son SHA-256.",
         "en": "Generates and checks the reference corpus: 256 grids (4 pairs of families × 64 hexagrams), 128 {pattern, negative} pairs, 64 classes up to torus translation; prints its SHA-256."
@@ -625,9 +630,12 @@
         "scripts-unified"
       ],
       "licence": "AGPL-3.0-only",
-      "notes": {},
-      "sha256": "f2d1b7e31828d4d2db7eb8fecc34c7e6757716d7fa16922bf2566a8f6008b495",
-      "octets": 17535,
+      "notes": {
+        "fr": "La copie brute est celle de la version 1.1 du dépôt de scripts : l'adresse électronique de l'en-tête de la version 1.0 y est retirée (code inchangé) ; la version 1.0 la garde.",
+        "en": "The raw copy is that of version 1.1 of the script deposit: the e-mail address in the header of version 1.0 is removed (code unchanged); version 1.0 keeps it."
+      },
+      "sha256": "1b88e30b4aa32d3345962fb4f8638c9f021809d950c6b355168cfdd4b46cf9d8",
+      "octets": 17638,
       "raw": "code/raw/corpus_256.mjs"
     },
     {
@@ -979,6 +987,695 @@
       "sha256": "96533359a4177e8056681e3793e5b8b4e4abb36544253a463d721abc69e17749",
       "octets": 4830,
       "raw": "code/raw/verify_reference_and_concurrency.py"
+    },
+    {
+      "id": "check_sources",
+      "nom": "check_sources.py",
+      "source": "docs/zenodo/scripts-unified-v1.1-depot/fichiers/article-v0.16/audit_independent/check_sources.py",
+      "role": {
+        "fr": "Audit indépendant écrit à partir des énoncés de l'article, sans les anciens constructeurs : reconstruit les 256 sources d'ordre 6, leurs classes de miroir et transporte jusqu'à l'ordre 66 ; à l'ordre 18, un témoin numérique par figure.",
+        "en": "Independent audit written from the statements of the article, without the old constructors: rebuilds the 256 order-6 sources, their mirror classes, transports them up to order 66; at order 18, one numerical witness per figure."
+      },
+      "entrees": {
+        "fr": "referent_256_v3.json (option --reference).",
+        "en": "referent_256_v3.json (option --reference)."
+      },
+      "repertoire": "article-v0.16/audit_independent",
+      "commande": "python3 check_sources.py --reference referent_256_v3.json",
+      "sortie_attendue": [
+        "\"exact_reference_match\": 256",
+        "\"mirror_classes\": 64",
+        "\"monochrome_support_sources\": 64",
+        "\"witnesses_checked\": 524288"
+      ],
+      "reproduit": [
+        {
+          "corpus": "256 sources d'ordre 6",
+          "fr": "256 sources reconstruites, 64 classes de miroir, 524 288 témoins à l'ordre 18",
+          "en": "256 sources rebuilt, 64 mirror classes, 524,288 witnesses at order 18"
+        }
+      ],
+      "duree": {
+        "valeur_s": 9.2,
+        "machine": {
+          "fr": "conteneur de session, 3 déc. 2026 (durée de l'ancien nom)",
+          "en": "session container, 3 Dec 2026 (duration of the former name)"
+        }
+      },
+      "dependances": [
+        "Python 3",
+        "NumPy"
+      ],
+      "statut": {
+        "fr": "nom de la version 1.1 (ancien nom : audit_independent.py) ; relancé le 4 déc. 2026 depuis l'archive (run_all.sh : 0 écart)",
+        "en": "version 1.1 name (former name: audit_independent.py); rerun on 4 Dec 2026 from the archive (run_all.sh: 0 discrepancy)"
+      },
+      "travaux": [
+        "scripts-unified",
+        "ansate-cross-code"
+      ],
+      "licence": "AGPL-3.0-only",
+      "notes": {
+        "fr": "Ne produit pas la clé `nonregular_witness` que porte audit-results.json du dossier de relecture ; tous les nombres sont identiques.",
+        "en": "Does not produce the `nonregular_witness` key carried by audit-results.json of the review dossier; all numbers are identical."
+      },
+      "sha256": "6ef34ca9cc9981a971d7f37a4893dc0036d60275e4b343c0222ee31ada7fa523",
+      "octets": 8583,
+      "raw": "code/raw/check_sources.py"
+    },
+    {
+      "id": "check_assembly",
+      "nom": "check_assembly.py",
+      "source": "docs/zenodo/scripts-unified-v1.1-depot/fichiers/article-v0.16/scripts/check_assembly.py",
+      "role": {
+        "fr": "Vérifie que, parmi les 256 sources d'ordre 6, les assemblages unifiés (équilibre 48 + transposition) sont exactement ceux à couverture monochrome : 64 classes à quatre phases, 64 sources, 16 classes sélectionnées.",
+        "en": "Checks that, among the 256 order-6 sources, the unified assemblies (balance 48 + transposition) are exactly those with monochrome cover: 64 four-phase classes, 64 sources, 16 selected classes."
+      },
+      "entrees": {
+        "fr": "data/referent_256_v3.json ; travaille sur les données des sources et ne relit pas l'image de la planche 47.",
+        "en": "data/referent_256_v3.json; works on the source data and does not reread the image of plate 47."
+      },
+      "repertoire": "article-v0.16/scripts",
+      "commande": "python3 check_assembly.py",
+      "sortie_attendue": [
+        "classes à quatre phases 64 tailles [4]",
+        "sources à couverture monochrome 64",
+        "assemblages unifiés (équilibre 48 + transposition) 64",
+        "classes sélectionnées 16",
+        "OK : unifié <=> couverture monochrome sur les 256 sources"
+      ],
+      "reproduit": [
+        {
+          "corpus": "256 sources d'ordre 6",
+          "fr": "64 compositions, 64 sources à couverture monochrome, 16 classes sélectionnées",
+          "en": "64 compositions, 64 sources with monochrome cover, 16 selected classes"
+        }
+      ],
+      "duree": {
+        "valeur_s": 0.2,
+        "machine": {
+          "fr": "conteneur de session, 3 déc. 2026 (durée de l'ancien nom)",
+          "en": "session container, 3 Dec 2026 (duration of the former name)"
+        }
+      },
+      "dependances": [
+        "Python 3",
+        "NumPy",
+        "common.py"
+      ],
+      "statut": {
+        "fr": "nom de la version 1.1 (ancien nom : audit_assemblage.py) ; relancé le 4 déc. 2026 depuis l'archive (run_all.sh : 0 écart)",
+        "en": "version 1.1 name (former name: audit_assemblage.py); rerun on 4 Dec 2026 from the archive (run_all.sh: 0 discrepancy)"
+      },
+      "travaux": [
+        "scripts-unified",
+        "article-v017"
+      ],
+      "licence": "AGPL-3.0-only",
+      "notes": {},
+      "sha256": "04697bb7cb192339735a4284e49d3b03294edc2b4fcf014505932a95385e5993",
+      "octets": 1675,
+      "raw": "code/raw/check_assembly.py"
+    },
+    {
+      "id": "verify_translations",
+      "nom": "verify_translations.py",
+      "source": "docs/zenodo/scripts-unified-v1.1-depot/fichiers/checks/supplementary-data/verify_translations.py",
+      "role": {
+        "fr": "Compte les classes des 512 grilles sous le demi-décalage, le renommage des teintes, les translations du tore et les translations avec renommage ; vérifie que tous les stabilisateurs sont triviaux.",
+        "en": "Counts the classes of the 512 grids under the half-shift, renaming of tints, torus translations and translations with renaming; checks that every stabiliser is trivial."
+      },
+      "entrees": {
+        "fr": "jeu-unifie-96.json, classification-code-historique.json, temoin-hors-corpus-historique.json (même dossier).",
+        "en": "jeu-unifie-96.json, classification-code-historique.json, temoin-hors-corpus-historique.json (same folder)."
+      },
+      "repertoire": "checks/supplementary-data",
+      "commande": "python3 verify_translations.py",
+      "sortie_attendue": [
+        "\"half_shift\": 256",
+        "\"renaming\": 128",
+        "\"translations\": 128",
+        "\"translations_and_renaming\": 64",
+        "\"1\": 512"
+      ],
+      "reproduit": [
+        {
+          "corpus": "512 grilles du jeu unifié",
+          "fr": "512 grilles ; 256 classes sous σ ; 128 sous renommage ; 128 sous translations ; 64 sous translations + renommage ; stabilisateurs tous triviaux",
+          "en": "512 grids; 256 classes under σ; 128 under renaming; 128 under translations; 64 under translations + renaming; all stabilisers trivial"
+        }
+      ],
+      "duree": {
+        "valeur_s": 1.1,
+        "machine": {
+          "fr": "conteneur de session, 4 déc. 2026",
+          "en": "session container, 4 Dec 2026"
+        }
+      },
+      "dependances": [
+        "Python ≥ 3.10",
+        "NumPy ≥ 2.0",
+        "verification-translations-v019.json (sortie livrée, relue octet pour octet par run_all.sh)"
+      ],
+      "statut": {
+        "fr": "relancé le 4 déc. 2026 depuis l'archive de la version 1.1 (run_all.sh : 0 écart)",
+        "en": "rerun on 4 Dec 2026 from the version 1.1 archive (run_all.sh: 0 discrepancy)"
+      },
+      "travaux": [
+        "scripts-unified",
+        "article-v017"
+      ],
+      "licence": "AGPL-3.0-only",
+      "notes": {},
+      "sha256": "f08c985e56b5f60d5f2284392adb3deaec57993a649cd319afee6dd84fcf2338",
+      "octets": 3188,
+      "raw": "code/raw/verify_translations.py"
+    },
+    {
+      "id": "check_shifted_axes",
+      "nom": "check_shifted_axes.py",
+      "source": "docs/zenodo/scripts-unified-v1.1-depot/fichiers/checks/check_shifted_axes.py",
+      "role": {
+        "fr": "Compte les grilles du corpus dont les quatre miroirs (H, V, D, A) passent par un centre géométrique commun, avec les translations d'axes.",
+        "en": "Counts the grids of the corpus whose four mirrors (H, V, D, A) share a common geometric centre, with shifted axes."
+      },
+      "entrees": {
+        "fr": "data/jeu-unifie-96.json (dossier checks/data/).",
+        "en": "data/jeu-unifie-96.json (folder checks/data/)."
+      },
+      "repertoire": "checks",
+      "commande": "python3 check_shifted_axes.py",
+      "sortie_attendue": [
+        "'four_pure_mirrors_with_common_geometric_centre': 256"
+      ],
+      "reproduit": [
+        {
+          "corpus": "512 grilles du jeu unifié",
+          "fr": "256 grilles à quatre miroirs de centre géométrique commun",
+          "en": "256 grids with four mirrors and a common geometric centre"
+        }
+      ],
+      "duree": {
+        "valeur_s": 1.4,
+        "machine": {
+          "fr": "conteneur de session, 4 déc. 2026",
+          "en": "session container, 4 Dec 2026"
+        }
+      },
+      "dependances": [
+        "Python ≥ 3.10",
+        "NumPy ≥ 2.0"
+      ],
+      "statut": {
+        "fr": "relancé le 4 déc. 2026 depuis l'archive de la version 1.1 (run_all.sh : 0 écart)",
+        "en": "rerun on 4 Dec 2026 from the version 1.1 archive (run_all.sh: 0 discrepancy)"
+      },
+      "travaux": [
+        "scripts-unified",
+        "article-v017"
+      ],
+      "licence": "AGPL-3.0-only",
+      "notes": {},
+      "sha256": "7fa1f6c80c545d7f7fa22d607ce1db7995533579febaec0c4c66f4b08ea5ff1d",
+      "octets": 1863,
+      "raw": "code/raw/check_shifted_axes.py"
+    },
+    {
+      "id": "check_union",
+      "nom": "check_union.py",
+      "source": "docs/zenodo/scripts-unified-v1.1-depot/fichiers/checks/check_union.py",
+      "role": {
+        "fr": "Réunit les formes « entre les cases » (288) et « par les centres » (3 200) des champs à quatre axes et vérifie qu'elles sont disjointes.",
+        "en": "Merges the 'between cells' (288) and 'through centres' (3,200) four-axes forms and checks that they are disjoint."
+      },
+      "entrees": {
+        "fr": "between-membership.json et centre-membership.json (dossier checks/).",
+        "en": "between-membership.json and centre-membership.json (folder checks/)."
+      },
+      "repertoire": "checks",
+      "commande": "python3 check_union.py",
+      "sortie_attendue": [
+        "'between': 288, 'centre': 3200, 'intersection': 0, 'union': 3488"
+      ],
+      "reproduit": [
+        {
+          "corpus": "288 / 3 200 formes à quatre axes",
+          "fr": "288 + 3 200 = 3 488 formes, intersection vide (à translation près)",
+          "en": "288 + 3,200 = 3,488 forms, empty intersection (up to translation)"
+        }
+      ],
+      "duree": {
+        "valeur_s": 2.9,
+        "machine": {
+          "fr": "conteneur de session, 4 déc. 2026",
+          "en": "session container, 4 Dec 2026"
+        }
+      },
+      "dependances": [
+        "Python ≥ 3.10",
+        "NumPy ≥ 2.0"
+      ],
+      "statut": {
+        "fr": "relancé le 4 déc. 2026 depuis l'archive de la version 1.1 (run_all.sh : 0 écart)",
+        "en": "rerun on 4 Dec 2026 from the version 1.1 archive (run_all.sh: 0 discrepancy)"
+      },
+      "travaux": [
+        "scripts-unified",
+        "article-v017"
+      ],
+      "licence": "AGPL-3.0-only",
+      "notes": {},
+      "sha256": "8835dd98a666a10bba9af6a76c5cb7b41c70135ac5e0f556efc0b1992a90319f",
+      "octets": 753,
+      "raw": "code/raw/check_union.py"
+    },
+    {
+      "id": "enumerate_N6",
+      "nom": "enumerate_N6.py",
+      "source": "docs/zenodo/scripts-unified-v1.1-depot/fichiers/checks/enumerate_N6.py",
+      "role": {
+        "fr": "Énumère par facteurs cartésiens les champs unifiés d'ordre 6 et retrouve M(6) = C(18,6) · 2¹² = 76 038 144.",
+        "en": "Enumerates by Cartesian factors the unified fields of order 6 and recovers M(6) = C(18,6) · 2¹² = 76,038,144."
+      },
+      "entrees": {
+        "fr": "Aucune (calcul pur).",
+        "en": "None (pure computation)."
+      },
+      "repertoire": "checks",
+      "commande": "python3 enumerate_N6.py",
+      "sortie_attendue": [
+        "'grids_traversed': 76038144",
+        "'fixed_tint': 'C'"
+      ],
+      "reproduit": [
+        {
+          "corpus": "champs unifiés d'ordre 6",
+          "fr": "M(6) = 76 038 144 champs, énumérés",
+          "en": "M(6) = 76,038,144 fields, enumerated"
+        }
+      ],
+      "duree": {
+        "valeur_s": 27.6,
+        "machine": {
+          "fr": "conteneur de session, 4 déc. 2026",
+          "en": "session container, 4 Dec 2026"
+        }
+      },
+      "dependances": [
+        "Python ≥ 3.10",
+        "NumPy ≥ 2.0"
+      ],
+      "statut": {
+        "fr": "relancé le 4 déc. 2026 depuis l'archive de la version 1.1 (run_all.sh : 0 écart)",
+        "en": "rerun on 4 Dec 2026 from the version 1.1 archive (run_all.sh: 0 discrepancy)"
+      },
+      "travaux": [
+        "scripts-unified",
+        "article-v017"
+      ],
+      "licence": "AGPL-3.0-only",
+      "notes": {
+        "fr": "Le journal livré (enumeration-N6.json) ne diffère de la sortie relancée que par son champ de durée.",
+        "en": "The shipped log (enumeration-N6.json) differs from the rerun output only by its duration field."
+      },
+      "sha256": "7144322d4c1153ca297336d84bbe918dbf898c6b7f115a9928a7b899af13f4ef",
+      "octets": 1422,
+      "raw": "code/raw/enumerate_N6.py"
+    },
+    {
+      "id": "verify_checks",
+      "nom": "verify_checks.py",
+      "source": "docs/zenodo/scripts-unified-v1.1-depot/fichiers/checks/verify_checks.py",
+      "role": {
+        "fr": "Revérifie les champs à quatre miroirs : 128 grilles historiques, candidats « entre les cases » (7 104, 576 retenus) et « par les centres » (69 888, 6 400 retenus), M(6) et M(12).",
+        "en": "Rechecks the four-mirror fields: 128 historical grids, 'between cells' candidates (7,104; 576 retained) and 'through centres' candidates (69,888; 6,400 retained), M(6) and M(12)."
+      },
+      "entrees": {
+        "fr": "checks/data/ : données de Chladni v2.16 (10.5281/zenodo.24631961) : four_axes_all.json et perfect_flags.json ; jeu-unifie-96.json.",
+        "en": "checks/data/: Chladni v2.16 data (10.5281/zenodo.24631961): four_axes_all.json and perfect_flags.json; jeu-unifie-96.json."
+      },
+      "repertoire": "checks",
+      "commande": "python3 verify_checks.py",
+      "sortie_attendue": [
+        "'historical_four_mirror_grids': 128",
+        "'candidates': 7104, 'retained': 576",
+        "'candidates': 69888, 'retained': 6400",
+        "'M6': 76038144",
+        "'M12': 2237799716180130446044365953433600",
+        "DONE"
+      ],
+      "reproduit": [
+        {
+          "corpus": "128 grilles historiques ; candidats 7 104 / 69 888",
+          "fr": "7 104 candidats, 576 retenus ; 69 888 candidats, 6 400 retenus ; M(6) = 76 038 144 ; M(12) = 2 237 799 716 180 130 446 044 365 953 433 600",
+          "en": "7,104 candidates, 576 retained; 69,888 candidates, 6,400 retained; M(6) = 76,038,144; M(12) = 2,237,799,716,180,130,446,044,365,953,433,600"
+        }
+      ],
+      "duree": {
+        "valeur_s": 17.2,
+        "machine": {
+          "fr": "conteneur de session, 4 déc. 2026",
+          "en": "session container, 4 Dec 2026"
+        }
+      },
+      "dependances": [
+        "Python ≥ 3.10",
+        "NumPy ≥ 2.0",
+        "données de Chladni v2.16 (non incluses)"
+      ],
+      "statut": {
+        "fr": "relancé le 4 déc. 2026 depuis l'archive de la version 1.1 (run_all.sh : 0 écart)",
+        "en": "rerun on 4 Dec 2026 from the version 1.1 archive (run_all.sh: 0 discrepancy)"
+      },
+      "travaux": [
+        "scripts-unified",
+        "article-v017"
+      ],
+      "licence": "AGPL-3.0-only",
+      "notes": {
+        "fr": "Exige les données de Chladni v2.16 ; sans elles, run_all.sh le marque « non relancé ». between-membership.json, centre-membership.json et results.json sont retrouvés octet pour octet.",
+        "en": "Requires the Chladni v2.16 data; without them run_all.sh marks it 'not rerun'. between-membership.json, centre-membership.json and results.json are recovered byte for byte."
+      },
+      "sha256": "4a15df4cf4d98b1fb6134a3e8cf376ae368c45fedd504b4a9154727479fb696d",
+      "octets": 6672,
+      "raw": "code/raw/verify_checks.py"
+    },
+    {
+      "id": "check_burnside_graph",
+      "nom": "check_burnside_graph.py",
+      "source": "docs/zenodo/scripts-unified-v1.1-depot/fichiers/extensions/check_burnside_graph.py",
+      "role": {
+        "fr": "Recompte par un graphe de cases signées, indépendamment de Burnside, les champs fixes de chaque translation : 180 comptes.",
+        "en": "Recounts by a signed-cell graph, independently of Burnside, the fields fixed by each translation: 180 counts."
+      },
+      "entrees": {
+        "fr": "Aucune (calcul pur).",
+        "en": "None (pure computation)."
+      },
+      "repertoire": "extensions",
+      "commande": "python3 check_burnside_graph.py",
+      "sortie_attendue": [
+        "Independent signed-cell-graph DP agrees with all 180 Burnside fixed-field counts."
+      ],
+      "reproduit": [
+        {
+          "corpus": "180 comptes de points fixes",
+          "fr": "accord avec les 180 comptes de points fixes de Burnside",
+          "en": "agreement with the 180 Burnside fixed-field counts"
+        }
+      ],
+      "duree": {
+        "valeur_s": 0.1,
+        "machine": {
+          "fr": "conteneur de session, 4 déc. 2026",
+          "en": "session container, 4 Dec 2026"
+        }
+      },
+      "dependances": [
+        "Python ≥ 3.10",
+        "NumPy ≥ 2.0"
+      ],
+      "statut": {
+        "fr": "relancé le 4 déc. 2026 depuis l'archive de la version 1.1 (run_all.sh : 0 écart)",
+        "en": "rerun on 4 Dec 2026 from the version 1.1 archive (run_all.sh: 0 discrepancy)"
+      },
+      "travaux": [
+        "scripts-unified",
+        "article-v017"
+      ],
+      "licence": "AGPL-3.0-only",
+      "notes": {},
+      "sha256": "505c2bf5e24b2a4ef4e779a408e54ed8ea18bf692f2ca82fa9134a93ad1bbf5e",
+      "octets": 1524,
+      "raw": "code/raw/check_burnside_graph.py"
+    },
+    {
+      "id": "general",
+      "nom": "general.py",
+      "source": "docs/zenodo/scripts-unified-v1.1-depot/fichiers/extensions/general.py",
+      "role": {
+        "fr": "Compte les classes de champs unifiés à translation près par Burnside (N = 6 et N = 12) et les champs à quatre miroirs à support fixé.",
+        "en": "Counts the classes of unified fields up to translation by Burnside (N = 6 and N = 12) and the four-mirror fields on a fixed support."
+      },
+      "entrees": {
+        "fr": "classification-code-historique.json (dossier extensions/data/).",
+        "en": "classification-code-historique.json (folder extensions/data/)."
+      },
+      "repertoire": "extensions",
+      "commande": "python3 general.py",
+      "sortie_attendue": [
+        "\"translation_classes_fixed_transposition\": 2112528",
+        "\"translation_classes_fixed_transposition\": 15540275806806461722528378006720",
+        "\"count\": 64",
+        "ALL 64 mirror solutions belong to the historical code"
+      ],
+      "reproduit": [
+        {
+          "corpus": "champs unifiés d'ordre 6 et 12 ; bloc D*",
+          "fr": "Burnside N = 6 : 2 112 528 ; N = 12 : 15 540 275 806 806 461 722 528 378 006 720 ; 64 champs à quatre miroirs, tous dans le code historique (bloc D*)",
+          "en": "Burnside N = 6: 2,112,528; N = 12: 15,540,275,806,806,461,722,528,378,006,720; 64 four-mirror fields, all in the historical code (block D*)"
+        }
+      ],
+      "duree": {
+        "valeur_s": 0.1,
+        "machine": {
+          "fr": "conteneur de session, 4 déc. 2026",
+          "en": "session container, 4 Dec 2026"
+        }
+      },
+      "dependances": [
+        "Python ≥ 3.10",
+        "NumPy ≥ 2.0"
+      ],
+      "statut": {
+        "fr": "relancé le 4 déc. 2026 depuis l'archive de la version 1.1 (run_all.sh : 0 écart)",
+        "en": "rerun on 4 Dec 2026 from the version 1.1 archive (run_all.sh: 0 discrepancy)"
+      },
+      "travaux": [
+        "scripts-unified",
+        "article-v017"
+      ],
+      "licence": "AGPL-3.0-only",
+      "notes": {
+        "fr": "general-results.json est retrouvé octet pour octet.",
+        "en": "general-results.json is recovered byte for byte."
+      },
+      "sha256": "606d4fe11c5c5bdba4c93fe994de7183c5a1d4a80cd08df8e990545c1aa3f62a",
+      "octets": 3842,
+      "raw": "code/raw/general.py"
+    },
+    {
+      "id": "corpus_256_reproducible",
+      "nom": "corpus_256_reproducible.py",
+      "source": "docs/zenodo/scripts-unified-v1.1-depot/fichiers/extensions/corpus_256_reproducible.py",
+      "role": {
+        "fr": "Reconstruit en Python, sans numérotation King Wen, le corpus de 256 grilles, ses 128 paires de demi-décalage et ses 64 classes de translation complète, avec les contrôles binaires indépendants.",
+        "en": "Rebuilds in Python, without King Wen numbering, the 256-grid corpus, its 128 half-shift pairs and its 64 full-translation classes, with independent binary checks."
+      },
+      "entrees": {
+        "fr": "jeu-unifie-96.json (dossier extensions/data/).",
+        "en": "jeu-unifie-96.json (folder extensions/data/)."
+      },
+      "repertoire": "extensions",
+      "commande": "python3 corpus_256_reproducible.py",
+      "sortie_attendue": [
+        "256 grids, 128 half-shift pairs, 64 full-translation classes; all independent binary checks passed."
+      ],
+      "reproduit": [
+        {
+          "corpus": "corpus de 256 grilles",
+          "fr": "256 grilles, 128 paires de demi-décalage, 64 classes de translation complète",
+          "en": "256 grids, 128 half-shift pairs, 64 full-translation classes"
+        }
+      ],
+      "duree": {
+        "valeur_s": 0.4,
+        "machine": {
+          "fr": "conteneur de session, 4 déc. 2026",
+          "en": "session container, 4 Dec 2026"
+        }
+      },
+      "dependances": [
+        "Python ≥ 3.10",
+        "NumPy ≥ 2.0"
+      ],
+      "statut": {
+        "fr": "relancé le 4 déc. 2026 depuis l'archive de la version 1.1 (run_all.sh : 0 écart)",
+        "en": "rerun on 4 Dec 2026 from the version 1.1 archive (run_all.sh: 0 discrepancy)"
+      },
+      "travaux": [
+        "scripts-unified",
+        "article-v017"
+      ],
+      "licence": "AGPL-3.0-only",
+      "notes": {},
+      "sha256": "39055feef0b9ddee82c038ad977e8d9a840846130a7f989ba70cf3166d086482",
+      "octets": 2101,
+      "raw": "code/raw/corpus_256_reproducible.py"
+    },
+    {
+      "id": "distances",
+      "nom": "distances.py",
+      "source": "docs/zenodo/scripts-unified-v1.1-depot/fichiers/extensions/distances.py",
+      "role": {
+        "fr": "Tire 100 000 champs unifiés au hasard (graine 20261204) sur le support historique fixé puis sur tous les supports, et donne l'histogramme de leur distance de Hamming aux 512 grilles nommées.",
+        "en": "Draws 100,000 random unified fields (seed 20261204) on the fixed historical support and then on all supports, and gives the histogram of their Hamming distance to the 512 named grids."
+      },
+      "entrees": {
+        "fr": "jeu-unifie-96.json (dossier extensions/data/).",
+        "en": "jeu-unifie-96.json (folder extensions/data/)."
+      },
+      "repertoire": "extensions",
+      "commande": "python3 distances.py",
+      "sortie_attendue": [
+        "'minimum': 14",
+        "'maximum': 44",
+        "'mean': 30.1018",
+        "'minimum': 52",
+        "'maximum': 91",
+        "'mean': 80.2099"
+      ],
+      "reproduit": [
+        {
+          "corpus": "échantillons de 100 000 champs (graine 20261204)",
+          "fr": "distance moyenne 30,1 à support fixé (min. 14, max. 44), 80,2 à supports variables (min. 52, max. 91)",
+          "en": "mean distance 30.1 on a fixed support (min 14, max 44), 80.2 on variable supports (min 52, max 91)"
+        }
+      ],
+      "duree": {
+        "valeur_s": 5.7,
+        "machine": {
+          "fr": "conteneur de session, 4 déc. 2026",
+          "en": "session container, 4 Dec 2026"
+        }
+      },
+      "dependances": [
+        "Python ≥ 3.10",
+        "NumPy ≥ 2.0"
+      ],
+      "statut": {
+        "fr": "relancé le 4 déc. 2026 depuis l'archive de la version 1.1 (run_all.sh : 0 écart)",
+        "en": "rerun on 4 Dec 2026 from the version 1.1 archive (run_all.sh: 0 discrepancy)"
+      },
+      "travaux": [
+        "scripts-unified",
+        "article-v017"
+      ],
+      "licence": "AGPL-3.0-only",
+      "notes": {
+        "fr": "Résultat d'échantillon, non d'énumération : distance-results.json est retrouvé octet pour octet à graine égale.",
+        "en": "A sample result, not an enumeration: distance-results.json is recovered byte for byte for the same seed."
+      },
+      "sha256": "d3cd1de7a5dc4eacfa91b7ef85ff365aeafce24ead0f66d5a4a075b0b3abbb63",
+      "octets": 2771,
+      "raw": "code/raw/distances.py"
+    },
+    {
+      "id": "four_axes_functions",
+      "nom": "four_axes_functions.py",
+      "source": "docs/zenodo/scripts-unified-v1.1-depot/fichiers/extensions/four_axes_functions.py",
+      "role": {
+        "fr": "Bibliothèque des fonctions de reconstruction des champs à quatre axes (candidats, lecture binaire, indicateurs) importée par rebuild_four_axes.py.",
+        "en": "Library of the functions rebuilding the four-axes fields (candidates, binary reading, flags) imported by rebuild_four_axes.py."
+      },
+      "entrees": {
+        "fr": "Aucune par elle-même.",
+        "en": "None by itself."
+      },
+      "repertoire": "extensions",
+      "commande": "(bibliothèque : importée par rebuild_four_axes.py, pas de commande propre)",
+      "sortie_attendue": [
+        "(aucune sortie : fonctions importées par rebuild_four_axes.py)"
+      ],
+      "reproduit": [
+        {
+          "corpus": "champs à quatre axes",
+          "fr": "fonctions exercées par rebuild_four_axes.py (7 104 / 69 888 candidats)",
+          "en": "functions exercised by rebuild_four_axes.py (7,104 / 69,888 candidates)"
+        }
+      ],
+      "duree": {
+        "valeur_s": null,
+        "machine": {
+          "fr": "conteneur de session, 4 déc. 2026",
+          "en": "session container, 4 Dec 2026"
+        }
+      },
+      "dependances": [
+        "Python ≥ 3.10",
+        "NumPy ≥ 2.0"
+      ],
+      "statut": {
+        "fr": "relancé le 4 déc. 2026 depuis l'archive de la version 1.1 (run_all.sh : 0 écart)",
+        "en": "rerun on 4 Dec 2026 from the version 1.1 archive (run_all.sh: 0 discrepancy)"
+      },
+      "travaux": [
+        "scripts-unified",
+        "article-v017"
+      ],
+      "licence": "AGPL-3.0-only",
+      "notes": {},
+      "sha256": "27d875c3de43f24c8f3c7c621070689012cc56746d4c132318f9f9797c488e90",
+      "octets": 2573,
+      "raw": "code/raw/four_axes_functions.py"
+    },
+    {
+      "id": "rebuild_four_axes",
+      "nom": "rebuild_four_axes.py",
+      "source": "docs/zenodo/scripts-unified-v1.1-depot/fichiers/extensions/rebuild_four_axes.py",
+      "role": {
+        "fr": "Reconstruit les candidats à quatre axes « entre les cases » et « par les centres » et leurs indicateurs de lecture binaire, et les compare à la référence.",
+        "en": "Rebuilds the 'between cells' and 'through centres' four-axes candidates and their binary-reading flags, and compares them with the reference."
+      },
+      "entrees": {
+        "fr": "extensions/data/ : données de Chladni v2.16 (10.5281/zenodo.24631961) : four_axes_all.json et perfect_flags.json.",
+        "en": "extensions/data/: Chladni v2.16 data (10.5281/zenodo.24631961): four_axes_all.json and perfect_flags.json."
+      },
+      "repertoire": "extensions",
+      "commande": "python3 rebuild_four_axes.py",
+      "sortie_attendue": [
+        "'generated': 7104",
+        "'retained': 576",
+        "'generated': 69888",
+        "'retained': 6400",
+        "'candidate_set_matches_reference': True",
+        "'flag_mismatches': 0"
+      ],
+      "reproduit": [
+        {
+          "corpus": "candidats 7 104 / 69 888",
+          "fr": "7 104 candidats, 576 retenus ; 69 888 candidats, 6 400 retenus ; zéro écart d'indicateurs",
+          "en": "7,104 candidates, 576 retained; 69,888 candidates, 6,400 retained; zero flag mismatches"
+        }
+      ],
+      "duree": {
+        "valeur_s": 4.9,
+        "machine": {
+          "fr": "conteneur de session, 4 déc. 2026",
+          "en": "session container, 4 Dec 2026"
+        }
+      },
+      "dependances": [
+        "Python ≥ 3.10",
+        "NumPy ≥ 2.0",
+        "données de Chladni v2.16 (non incluses)"
+      ],
+      "statut": {
+        "fr": "relancé le 4 déc. 2026 depuis l'archive de la version 1.1 (run_all.sh : 0 écart)",
+        "en": "rerun on 4 Dec 2026 from the version 1.1 archive (run_all.sh: 0 discrepancy)"
+      },
+      "travaux": [
+        "scripts-unified",
+        "article-v017"
+      ],
+      "licence": "AGPL-3.0-only",
+      "notes": {
+        "fr": "Exige les données de Chladni v2.16 ; perfect_flags-recomputed.json et les deux fichiers .npz sont retrouvés octet pour octet.",
+        "en": "Requires the Chladni v2.16 data; perfect_flags-recomputed.json and the two .npz files are recovered byte for byte."
+      },
+      "sha256": "47064f751df7ae34b08aacd70009719a470611d771ccbe1bda2852979ac8c24a",
+      "octets": 3962,
+      "raw": "code/raw/rebuild_four_axes.py"
     }
   ]
 }

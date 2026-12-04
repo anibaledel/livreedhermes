@@ -1,6 +1,6 @@
 {
  "format_version": "referents-v1",
- "generated_at_utc": "2026-12-03T17:26:08Z",
+ "generated_at_utc": "2026-12-04T05:35:16Z",
  "generator_tool": "tools/index_referents.mjs",
  "_doc": "Index des référents de données de La Livrée d'Hermès : une entrée par référent, avec son adresse, son empreinte SHA-256, ses clés de version, le script qui l'écrit, ceux qui le vérifient, et les pages qui s'en servent. Écrit par tools/index_referents.mjs ; --verifie (en CI) échoue dès qu'un référent diverge de son entrée. Les empreintes sont aussi dans data/SHA256SUMS.txt (cd data && sha256sum -c SHA256SUMS.txt).",
  "site": "https://anibal-amiot.com/",
@@ -63,6 +63,8 @@
     "articles/formes-et-figures-transcription.html",
     "code/audit_assemblage.html",
     "code/audit_independent.html",
+    "code/check_assembly.html",
+    "code/check_sources.html",
     "code/contre_exemple.html",
     "code/correspondance16.html",
     "code/index.html",
@@ -289,7 +291,8 @@
     "th/three-colour-gallery/index.html",
     "travaux/livree-hermes.html",
     "travaux/one-object.html",
-    "travaux/plaques-360.html"
+    "travaux/plaques-360.html",
+    "travaux/tableau-resultats-scripts.html"
    ],
    "cles": [
     "_doc",
