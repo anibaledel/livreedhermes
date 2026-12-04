@@ -165,6 +165,12 @@ const TRAVAUX_PAGES = (fs.existsSync(travauxDir) ? fs.readdirSync(travauxDir) : 
   .sort()
   .map((f) => ({ loc: `${SITE}/travaux/${f}/`, file: `travaux/${f}/index.html`, changefreq: 'monthly', priority: '0.6' }));
 
+// Résumés et scripts (scripts/build-resumes.js) : pages plates travaux/<id>.html, code/<id>.html.
+const plates = (dir, base) => (fs.existsSync(path.join(ROOT, dir)) ? fs.readdirSync(path.join(ROOT, dir)) : [])
+  .filter((f) => f.endsWith('.html')).sort()
+  .map((f) => ({ loc: f === 'index.html' ? `${SITE}/${dir}/` : `${SITE}/${dir}/${f}`, file: `${dir}/${f}`, changefreq: 'monthly', priority: base }));
+const RESUMES_PAGES = [...plates('travaux', '0.6'), ...plates('code', '0.5')];
+
 // Motifs : les 512 pages engendrées par scripts/generate-motif-pages.js
 // (motifs/*.html en, fr/motifs/*.html fr), découvertes automatiquement —
 // même mécanisme que ARTICLE_PAGES/HEXAGRAM_PAGES ci-dessus. hreflang
@@ -215,7 +221,7 @@ const FORME_PAGES = [];
 
 // Les 258 fiches de formes (FORME_PAGES) sont RETIRÉES du plan de site (décision d'Anibal, 2026-12-01, prompt 331 : gabarit commun à 73–75 % du texte) ; elles restent
 // indexables par lien et gardent leur hreflang. Pour les y remettre : ajouter ...FORME_PAGES ci-dessous.
-const ALL_PAGES = [...STATIC_PAGES, ...BOOK_PAGES, ...ARTICLE_PAGES, ...HEXAGRAM_PAGES, ...TRAVAUX_PAGES, ...MOTIF_PAGES];
+const ALL_PAGES = [...STATIC_PAGES, ...BOOK_PAGES, ...ARTICLE_PAGES, ...HEXAGRAM_PAGES, ...TRAVAUX_PAGES, ...RESUMES_PAGES, ...MOTIF_PAGES];
 
 // Aucune adresse deux fois : deux <url> pour le même <loc> est une erreur que
 // Google signale. Le cas concret qui l'a motivé : lexique.html figure dans

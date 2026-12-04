@@ -1,6 +1,6 @@
 {
  "format_version": "referents-v1",
- "generated_at_utc": "2026-12-03T11:18:03Z",
+ "generated_at_utc": "2026-12-03T17:26:08Z",
  "generator_tool": "tools/index_referents.mjs",
  "_doc": "Index des référents de données de La Livrée d'Hermès : une entrée par référent, avec son adresse, son empreinte SHA-256, ses clés de version, le script qui l'écrit, ceux qui le vérifient, et les pages qui s'en servent. Écrit par tools/index_referents.mjs ; --verifie (en CI) échoue dès qu'un référent diverge de son entrée. Les empreintes sont aussi dans data/SHA256SUMS.txt (cd data && sha256sum -c SHA256SUMS.txt).",
  "site": "https://anibal-amiot.com/",
@@ -61,6 +61,12 @@
    ],
    "pages": [
     "articles/formes-et-figures-transcription.html",
+    "code/audit_assemblage.html",
+    "code/audit_independent.html",
+    "code/contre_exemple.html",
+    "code/correspondance16.html",
+    "code/index.html",
+    "code/verify_quotients.html",
     "en/encoder/index.html",
     "encodeur.html",
     "es/codificador/index.html",
@@ -142,6 +148,7 @@
    "pages": [
     "360-calques.html",
     "chiffres-et-sources.html",
+    "code/corpus_256.html",
     "creation-motifs-yi-king.html",
     "en/360-layers/index.html",
     "en/create-a-pattern/index.html",
@@ -153,7 +160,8 @@
     "th/create-a-pattern/index.html",
     "th/figures-and-sources/index.html",
     "travaux/chapitre-viii-le-jeu/index.html",
-    "travaux/la-livree-d-hermes/index.html"
+    "travaux/la-livree-d-hermes/index.html",
+    "travaux/plaques-360.html"
    ],
    "cles": [
     "format_version",
@@ -269,6 +277,7 @@
    ],
    "pages": [
     "chiffres-et-sources.html",
+    "code/corpus_256.html",
     "en/figures-and-sources/index.html",
     "en/three-colour-gallery/index.html",
     "es/cifras-y-fuentes/index.html",
@@ -277,7 +286,10 @@
     "lexique.html",
     "pour-les-agents.html",
     "th/figures-and-sources/index.html",
-    "th/three-colour-gallery/index.html"
+    "th/three-colour-gallery/index.html",
+    "travaux/livree-hermes.html",
+    "travaux/one-object.html",
+    "travaux/plaques-360.html"
    ],
    "cles": [
     "_doc",
@@ -314,7 +326,10 @@
     "data/fonds/collection-v1.json"
    ],
    "pages": [
-    "pour-les-agents.html"
+    "pour-les-agents.html",
+    "travaux/livree-hermes.html",
+    "travaux/one-object.html",
+    "travaux/plaques-360.html"
    ],
    "cles": [
     "_doc",
@@ -350,7 +365,10 @@
     "data/fonds/collection-v1.json"
    ],
    "pages": [
-    "pour-les-agents.html"
+    "pour-les-agents.html",
+    "travaux/livree-hermes.html",
+    "travaux/one-object.html",
+    "travaux/plaques-360.html"
    ],
    "cles": [
     "_doc",
@@ -387,7 +405,10 @@
     "assets/fonds-variantes.js"
    ],
    "pages": [
-    "pour-les-agents.html"
+    "pour-les-agents.html",
+    "travaux/livree-hermes.html",
+    "travaux/one-object.html",
+    "travaux/plaques-360.html"
    ],
    "cles": [
     "bases-yang-h0",
@@ -882,7 +903,16 @@
     "galerie-bicolore.html",
     "galerie-patterns-unifies.html",
     "lexique.html",
-    "pour-les-agents.html"
+    "pour-les-agents.html",
+    "travaux/article-v017.html",
+    "travaux/formes-288.html",
+    "travaux/livree-hermes.html",
+    "travaux/note-jma-demi-decalage.html",
+    "travaux/one-object.html",
+    "travaux/plaques-360.html",
+    "travaux/scripts-unified.html",
+    "travaux/tableau-resultats-scripts.html",
+    "travaux/unified-patterns-v219.html"
    ],
    "cles": [
     "_doc",
