@@ -22,8 +22,8 @@
 <main id="contenu">
 <div class="profile-body"><div class="profile-section">
 <h1>Tableau : compte du texte → script → sortie attendue → statut</h1>
-<p>Identique au tableau de <code>LISEZMOI_statut.md</code> du dépôt de scripts v1.0 (DOI <a href="https://doi.org/10.5281/zenodo.24789029">10.5281/zenodo.24789029</a>). Les chemins de scripts sont ceux de l'archive ; les pages des scripts sont sous <a href="https://anibal-amiot.com/code/">/code/</a>. Auteur : Anibal Edelberto Amiot, <a href="https://orcid.org/0009-0002-6414-9448">ORCID 0009-0002-6414-9448</a>. Chaque nombre porte son corpus : 512 grilles du jeu unifié, 256 sources d'ordre 6, 16 représentants ; 576 et 6 400 grilles (quatre miroirs) et 6 976 grilles (Chladni) sont d'autres corpus.</p>
-<p>Date de la vérification : 3 décembre 2026. Commande : <code>bash run_all.sh [dossier des données Chladni v2.16]</code> (11 contrôles relancés sans ce dossier, 12 avec ; 0 écart). « Reproduit » = le script a été relancé le 3 déc. 2026 et sa sortie contient le nombre du texte.</p>
+<p>Identique au tableau de <code>LISEZMOI_statut.md</code> du dépôt de scripts v1.1 (DOI <a href="https://doi.org/10.5281/zenodo.24808801">10.5281/zenodo.24808801</a> ; v1.0 : <a href="https://doi.org/10.5281/zenodo.24789029">10.5281/zenodo.24789029</a>). Les chemins de scripts sont ceux de l'archive ; les pages des scripts sont sous <a href="https://anibal-amiot.com/code/">/code/</a>. Auteur : Anibal Edelberto Amiot, <a href="https://orcid.org/0009-0002-6414-9448">ORCID 0009-0002-6414-9448</a>. Chaque nombre porte son corpus : 512 grilles du jeu unifié, 256 sources d'ordre 6, 16 représentants ; 576 et 6 400 grilles (quatre miroirs) et 6 976 grilles (Chladni) sont d'autres corpus.</p>
+<p>Date de la vérification : 4 décembre 2026 (version 1.1). Commande : <code>bash run_all.sh [dossier des données Chladni v2.16]</code> (24 contrôles relancés sans ce dossier, 33 avec ; 0 écart). « Reproduit le [date] » = le script a été relancé à cette date et sa sortie contient le nombre du texte ; « non reproduit » = aucun script du dépôt ne produit le nombre. Renommages depuis la version 1.0 : <code>audit_independent.py</code> → <code>check_sources.py</code>, <code>audit_assemblage.py</code> → <code>check_assembly.py</code>.</p>
 <h2>Article v0.16 (« From Ansate Crosses to Unified Patterns »)</h2>
 <table class="rs-table">
 <thead><tr><th>Compte du texte</th><th>Script</th><th>Sortie attendue</th><th>Statut</th></tr></thead>
@@ -33,8 +33,8 @@
 <tr><td>128 classes sous renommage des teintes</td><td>idem ; <code>verify_quotients.py</code></td><td><code>Classes sous renommage global 128</code> ; <code>classes sous renommage 128</code></td><td>reproduit le 3 déc. 2026</td></tr>
 <tr><td>256 classes sous σ (demi-décalage)</td><td><code>article-v0.16/scripts/verify_quotients.py</code></td><td><code>classes sous sigma 256</code></td><td>reproduit le 3 déc. 2026</td></tr>
 <tr><td>128 classes de 4 sous Γ (8 symétries du carré × σ × S3)</td><td>idem</td><td><code>classes sous Gamma 128</code> ; <code>tailles des intersections [4] x 128</code></td><td>reproduit le 3 déc. 2026</td></tr>
-<tr><td>256 sources reconstruites, carrés magiques normaux de somme 111</td><td><code>article-v0.16/audit_independent/audit_independent.py</code></td><td><code>&quot;exact_reference_match&quot;: 256</code></td><td>reproduit le 3 déc. 2026</td></tr>
-<tr><td>64 compositions (planche 47), 64 sources à couverture monochrome, 16 classes sélectionnées</td><td><code>article-v0.16/scripts/audit_assemblage.py</code></td><td><code>classes à quatre phases 64</code> ; <code>sources à couverture monochrome 64</code> ; <code>classes sélectionnées 16</code></td><td>reproduit le 3 déc. 2026 (<code>audit_assemblage.py</code> travaille sur les données des sources et ne relit pas l&#39;image de la planche 47)</td></tr>
+<tr><td>256 sources reconstruites, carrés magiques normaux de somme 111</td><td><code>article-v0.16/audit_independent/check_sources.py</code></td><td><code>&quot;exact_reference_match&quot;: 256</code></td><td>reproduit le 3 déc. 2026</td></tr>
+<tr><td>64 compositions (planche 47), 64 sources à couverture monochrome, 16 classes sélectionnées</td><td><code>article-v0.16/scripts/check_assembly.py</code></td><td><code>classes à quatre phases 64</code> ; <code>sources à couverture monochrome 64</code> ; <code>classes sélectionnées 16</code></td><td>reproduit le 3 déc. 2026 (<code>check_assembly.py</code> travaille sur les données des sources et ne relit pas l&#39;image de la planche 47)</td></tr>
 <tr><td>16 représentants → famille D*, mot n, renommage, 144 cellules</td><td><code>article-v0.16/scripts/correspondance16.py</code></td><td><code>16 / 16 conformes au tableau</code></td><td>reproduit le 3 déc. 2026</td></tr>
 <tr><td>source 2 : équilibre sans unification, cellules (0,1) et (2,2)</td><td><code>article-v0.16/scripts/contre_exemple.py</code></td><td><code>permutations compatibles (sur 6) : 0</code></td><td>reproduit le 3 déc. 2026</td></tr>
 <tr><td>types de motifs N = 6, 12, 18, 24, 30 ; 2¹² = 4 096 orientations</td><td><code>article-v0.16/dossier-v0.14/verifier_type_motifs.py</code></td><td>journal <code>verification-type-motifs.txt</code> (graine 20261203)</td><td>reproduit le 3 déc. 2026, octet pour octet</td></tr>
@@ -45,6 +45,24 @@
 </tbody>
 </table>
 <p>Figures 1, 2, 3 et 6 : PNG sans script, appariement établi d&#39;après les légendes de l&#39;article (accepté par l&#39;auteur le 3 déc. 2026) : 1 <code>figure-parcours-unified.png</code> ; 2 <code>figure-pavage-demi-decalage.png</code> ; 3 <code>figure-contre-exemple.png</code> ; 4 <code>figure-huit-parametres</code> ; 5 <code>figure-comparaison-trois-motifs</code> ; 6 <code>figure-lecture-triangulaire.png</code>. <code>figure-type-et-corpus</code> est fourni en plus.</p>
+<h2>Vérification du champ unifié (version 1.1)</h2>
+<p>Commandes : voir <code>README.md</code>. Tous : reproduit le 4 déc. 2026.</p>
+<table class="rs-table">
+<thead><tr><th>Compte du texte</th><th>Script (dossier)</th><th>Sortie attendue</th><th>Statut</th></tr></thead>
+<tbody>
+<tr><td>512 grilles ; 256 classes sous σ, 128 sous renommage, 128 de 4 sous Γ, 128 sous translations, 64 sous translations + renommage ; stabilisateurs triviaux</td><td><code>verify_translations.py</code> (<code>checks/supplementary-data</code>)</td><td><code>&quot;half_shift&quot;: 256</code>, <code>&quot;renaming&quot;: 128</code>, <code>&quot;translations&quot;: 128</code>, <code>&quot;translations_and_renaming&quot;: 64</code>, <code>&quot;1&quot;: 512</code></td><td>reproduit le 4 déc. 2026</td></tr>
+<tr><td>256 grilles à quatre miroirs de centre commun</td><td><code>check_shifted_axes.py</code> (<code>checks</code>)</td><td><code>&#39;four_pure_mirrors_with_common_geometric_centre&#39;: 256</code></td><td>reproduit le 4 déc. 2026</td></tr>
+<tr><td>288 + 3 200 = 3 488 formes, intersection vide</td><td><code>check_union.py</code> (<code>checks</code>)</td><td><code>&#39;between&#39;: 288, &#39;centre&#39;: 3200, &#39;intersection&#39;: 0, &#39;union&#39;: 3488</code></td><td>reproduit le 4 déc. 2026</td></tr>
+<tr><td>M(6) = 76 038 144</td><td><code>enumerate_N6.py</code> (<code>checks</code>)</td><td><code>&#39;grids_traversed&#39;: 76038144</code></td><td>reproduit le 4 déc. 2026</td></tr>
+<tr><td>128 grilles à quatre miroirs ; candidats 7 104 / 69 888, retenus 576 / 6 400</td><td><code>verify_checks.py</code> (<code>checks</code>)</td><td><code>&#39;historical_four_mirror_grids&#39;: 128</code> ; <code>&#39;candidates&#39;: 7104, &#39;retained&#39;: 576</code> ; <code>&#39;candidates&#39;: 69888, &#39;retained&#39;: 6400</code></td><td>reproduit le 4 déc. 2026 (exige les données de Chladni v2.16)</td></tr>
+<tr><td>Burnside N = 6 : 2 112 528 ; N = 12 : 15 540 275 806 806 461 722 528 378 006 720 ; 64 champs à quatre miroirs</td><td><code>general.py</code> (<code>extensions</code>)</td><td><code>&quot;translation_classes_fixed_transposition&quot;: 2112528</code> ; <code>15540275806806461722528378006720</code> ; <code>ALL 64 mirror solutions belong to the historical code</code></td><td>reproduit le 4 déc. 2026</td></tr>
+<tr><td>180 comptes de points fixes</td><td><code>check_burnside_graph.py</code> (<code>extensions</code>)</td><td><code>agrees with all 180 Burnside fixed-field counts</code></td><td>reproduit le 4 déc. 2026</td></tr>
+<tr><td>distances de Hamming (graine 20261204)</td><td><code>distances.py</code> (<code>extensions</code>)</td><td>supports fixes 14–44, tous supports 52–91</td><td>reproduit le 4 déc. 2026</td></tr>
+<tr><td>256 grilles, 128 paires, 64 classes sans numérotation King Wen</td><td><code>corpus_256_reproducible.py</code> (<code>extensions</code>)</td><td><code>256 grids, 128 half-shift pairs, 64 full-translation classes</code></td><td>reproduit le 4 déc. 2026</td></tr>
+<tr><td>candidats et drapeaux reconstruits</td><td><code>rebuild_four_axes.py</code> (<code>extensions</code>)</td><td><code>&#39;generated&#39;: 7104</code> … <code>&#39;flag_mismatches&#39;: 0</code></td><td>reproduit le 4 déc. 2026 (exige les données de Chladni v2.16)</td></tr>
+</tbody>
+</table>
+<p>Les fichiers de résultats livrés (<code>results.json</code>, <code>between-membership.json</code>, <code>centre-membership.json</code>, <code>general-results.json</code>, <code>burnside-cross-check.json</code>, <code>distance-results.json</code>, <code>corpus-256-mathematical.json</code>, <code>perfect_flags-recomputed.json</code>, <code>.npz</code>) sont retrouvés octet pour octet par <code>run_all.sh</code>. <code>enumeration-N6.json</code> et <code>independent-flags-results.json</code> ne diffèrent des sorties relancées que par leurs champs de durée.</p>
 <h2>Unified Patterns v2.19</h2>
 <table class="rs-table">
 <thead><tr><th>Compte du texte</th><th>Script</th><th>Statut</th></tr></thead>
@@ -57,9 +75,11 @@
 </tbody>
 </table>
 <h2>Scripts réécrits</h2>
-<p><code>verify_quotients.py</code>, <code>audit_assemblage.py</code>, <code>correspondance16.py</code>, <code>contre_exemple.py</code> (avec <code>common.py</code> et <code>data/</code>) : réécrits à la demande de l&#39;auteur le 3 déc. 2026 ; <code>audit_assemblage.py</code> travaille sur les données des sources et ne relit pas l&#39;image de la planche 47.</p>
+<p><code>verify_quotients.py</code>, <code>check_assembly.py</code>, <code>correspondance16.py</code>, <code>contre_exemple.py</code> (avec <code>common.py</code> et <code>data/</code>) : réécrits à la demande de l&#39;auteur le 3 déc. 2026 ; <code>check_assembly.py</code> travaille sur les données des sources et ne relit pas l&#39;image de la planche 47.</p>
 <h2>Écart connu</h2>
-<p><code>audit_independent.py</code> ne produit pas la clé <code>nonregular_witness</code> que porte <code>audit-results.json</code> du dossier de relecture ; tous les nombres sont identiques.</p>
+<p><code>check_sources.py</code> ne produit pas la clé <code>nonregular_witness</code> que porte <code>audit-results.json</code> du dossier de relecture ; tous les nombres sont identiques.</p>
+<h2>Nombres de la version 1.0 conservés</h2>
+<p>Les lignes de l&#39;article v0.16 ci-dessus ont été relancées le 4 déc. 2026 sur le paquet 1.1 : mêmes sorties qu&#39;au 3 déc. 2026.</p>
 <h2>Termes</h2>
 <p>Loi du tiers, demi-décalage, tiers sectoriels : <a href="https://anibal-amiot.com/lexique.html#loi-du-tiers">https://anibal-amiot.com/lexique.html#loi-du-tiers</a> · <a href="https://anibal-amiot.com/lexique.html#demi-decalage-demi-periode">https://anibal-amiot.com/lexique.html#demi-decalage-demi-periode</a> · <a href="https://anibal-amiot.com/lexique.html#tiers-sectoriels">https://anibal-amiot.com/lexique.html#tiers-sectoriels</a></p>
 <p><a href="https://anibal-amiot.com/travaux/">Travaux</a> · <a href="https://anibal-amiot.com/code/">Scripts</a></p>

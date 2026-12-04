@@ -1,5 +1,5 @@
 <!DOCTYPE html><html lang="fr"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Scripts : commande, sortie attendue, SHA-256 — Anibal Amiot</title><meta name="description" content="19 scripts de Anibal Edelberto Amiot : rôle, commande exacte, sortie attendue, durée, SHA-256 et texte brut.">
+<title>Scripts : commande, sortie attendue, SHA-256 — Anibal Amiot</title><meta name="description" content="32 scripts de Anibal Edelberto Amiot : rôle, commande exacte, sortie attendue, durée, SHA-256 et texte brut.">
 <link rel="canonical" href="https://anibal-amiot.com/code/"><meta name="author" content="Anibal Edelberto Amiot"><link rel="stylesheet" href="/style.css"><link rel="stylesheet" href="/assets/resumes.css">
 <!-- @head-icons:start — engendré depuis includes/, ne pas éditer ici (voir scripts/build-header.js) -->
 <link rel="icon" href="../favicon.ico" sizes="32x32">
@@ -22,18 +22,18 @@
 <main id="contenu">
 <div class="profile-body"><div class="profile-section">
 <h1>Scripts : commande exacte, sortie attendue, empreinte</h1>
-<p>19 scripts, relevés le 3 décembre 2026. Chaque page donne le rôle, la commande exacte, la sortie attendue, la durée (dépend de la machine), le SHA-256 et un lien vers le texte brut (AGPL-3.0-only). Code de l'auteur Anibal Edelberto Amiot, <a href="https://orcid.org/0009-0002-6414-9448">ORCID 0009-0002-6414-9448</a>. <span lang="en">19 scripts: role, exact command, expected output, duration, SHA-256 and raw text.</span></p>
+<p>32 scripts, relevés le 4 décembre 2026. Chaque page donne le rôle, la commande exacte, la sortie attendue, la durée (dépend de la machine), le SHA-256 et un lien vers le texte brut (AGPL-3.0-only). Code de l'auteur Anibal Edelberto Amiot, <a href="https://orcid.org/0009-0002-6414-9448">ORCID 0009-0002-6414-9448</a>. <span lang="en">32 scripts: role, exact command, expected output, duration, SHA-256 and raw text.</span></p>
 <ul class="rs-liste">
 <li><a href="https://anibal-amiot.com/code/check_six_levels.html">check_six_levels.py</a> — Construit les 512 grilles de la grammaire à six niveaux (8 paires, 512 mots) et vérifie l&#39;équilibre 48/48/48 et le demi-décalage par transposition. <code>python3 check_six_levels.py</code> — <a href="https://anibal-amiot.com/code/raw/check_six_levels.py">texte brut</a></li>
 <li><a href="https://anibal-amiot.com/code/verify_quotients.html">verify_quotients.py</a> — Compte les classes des 512 grilles sous le demi-décalage σ, sous le renommage des teintes et sous le groupe Γ (8 symétries du carré × σ × S3). <code>python3 verify_quotients.py</code> — <a href="https://anibal-amiot.com/code/raw/verify_quotients.py">texte brut</a></li>
-<li><a href="https://anibal-amiot.com/code/audit_assemblage.html">audit_assemblage.py</a> — Vérifie que, parmi les 256 sources d&#39;ordre 6, les assemblages unifiés (équilibre 48 + transposition) sont exactement ceux à couverture monochrome : 64 classes à quatre phases, 64 sources, 16 classes sélectionnées. <code>python3 audit_assemblage.py</code> — <a href="https://anibal-amiot.com/code/raw/audit_assemblage.py">texte brut</a></li>
+<li><a href="https://anibal-amiot.com/code/audit_assemblage.html">audit_assemblage.py</a> — ancien nom (version 1.0) de <a href="https://anibal-amiot.com/code/check_assembly.html">check_assembly.py</a> ; <a href="https://anibal-amiot.com/code/raw/audit_assemblage.py">texte brut</a></li>
 <li><a href="https://anibal-amiot.com/code/correspondance16.html">correspondance16.py</a> — Retrouve, pour chacun des 16 représentants, la famille D*, le mot n, le renommage et les 144 cellules annoncés par le tableau de l&#39;article. <code>python3 correspondance16.py</code> — <a href="https://anibal-amiot.com/code/raw/correspondance16.py">texte brut</a></li>
 <li><a href="https://anibal-amiot.com/code/contre_exemple.html">contre_exemple.py</a> — Montre que la source 2, équilibrée (48/48/48), n&#39;admet aucune permutation globale de teintes qui l&#39;unifie : aucun témoin global. <code>python3 contre_exemple.py</code> — <a href="https://anibal-amiot.com/code/raw/contre_exemple.py">texte brut</a></li>
 <li><a href="https://anibal-amiot.com/code/verifier_type_motifs.html">verifier_type_motifs.py</a> — Construit des champs aléatoires (graine 20261203) pour N = 6, 12, 18, 24, 30 et vérifie les tiers, le demi-déplacement et la loi de Fourier ; reconstruit les 2^12 = 4 096 orientations pour N = 6. <code>python3 verifier_type_motifs.py</code> — <a href="https://anibal-amiot.com/code/raw/verifier_type_motifs.py">texte brut</a></li>
 <li><a href="https://anibal-amiot.com/code/figures_v014.html">figures_v014.py</a> — Calcule les huit effets des figures 4 et 5 (graine 20261203) et écrit les planches JSON et les deux SVG ; l&#39;export PNG exige `inkscape`. <code>python3 figures_v014.py</code> — <a href="https://anibal-amiot.com/code/raw/figures_v014.py">texte brut</a></li>
 <li><a href="https://anibal-amiot.com/code/classify_code.html">classify_code.py</a> — Classe le corpus historique (256 champs normalisés) par le code à six traits et écrit classification-code-historique.json. <code>python3 classify_code.py</code> — <a href="https://anibal-amiot.com/code/raw/classify_code.py">texte brut</a></li>
 <li><a href="https://anibal-amiot.com/code/appartenance_historique.html">appartenance_historique.py</a> — Teste l&#39;appartenance d&#39;un champ à l&#39;ensemble des unified patterns historiques en coordonnées fixes ; rejette le témoin extérieur. <code>python3 appartenance_historique.py</code> — <a href="https://anibal-amiot.com/code/raw/appartenance_historique.py">texte brut</a></li>
-<li><a href="https://anibal-amiot.com/code/audit_independent.html">audit_independent.py</a> — Audit indépendant écrit à partir des énoncés de l&#39;article, sans les anciens constructeurs : reconstruit les 256 sources d&#39;ordre 6, leurs classes de miroir et transporte jusqu&#39;à l&#39;ordre 66 ; à l&#39;ordre 18, un témoin numérique par figure. <code>python3 audit_independent.py --reference referent_256_v3.json</code> — <a href="https://anibal-amiot.com/code/raw/audit_independent.py">texte brut</a></li>
+<li><a href="https://anibal-amiot.com/code/audit_independent.html">audit_independent.py</a> — ancien nom (version 1.0) de <a href="https://anibal-amiot.com/code/check_sources.html">check_sources.py</a> ; <a href="https://anibal-amiot.com/code/raw/audit_independent.py">texte brut</a></li>
 <li><a href="https://anibal-amiot.com/code/lecture_binaire.html">lecture-binaire.js</a> — Bibliothèque de la lecture binaire d&#39;un motif tricolore (règle de l&#39;auteur du 3 octobre 2026) : les cases jaunes deviennent des triangles qui complètent la couleur la plus proche. <code>(bibliothèque : chargée par corpus_256.mjs, pas de commande propre)</code> — <a href="https://anibal-amiot.com/code/raw/lecture-binaire.js">texte brut</a></li>
 <li><a href="https://anibal-amiot.com/code/corpus_256.html">corpus_256.mjs</a> — Engendre et vérifie le corpus de référence : 256 grilles (4 paires de familles × 64 hexagrammes), 128 paires {motif, négatif}, 64 classes à translation torique près ; imprime son SHA-256. <code>node tools/corpus_256.mjs --verifie</code> — <a href="https://anibal-amiot.com/code/raw/corpus_256.mjs">texte brut</a></li>
 <li><a href="https://anibal-amiot.com/code/audit297.html">audit297.py</a> — Énumère les grilles parfaites des 15 cubes affines (supports, admissibles, parfaites) et les lectures distinctes ; deux placements d&#39;axes : 6 976 grilles, 3 488 formes. <code>python3 audit297.py --verifie</code> — <a href="https://anibal-amiot.com/code/raw/audit297.py">texte brut</a></li>
@@ -43,6 +43,19 @@
 <li><a href="https://anibal-amiot.com/code/geo_pad_protocol.html">geo_pad_protocol.py</a> — Protocole : sauvegarde et reprise contrôlées, rejet des rejeux, rotation de clé, épuisement des masques. <code>python3 geo_pad_protocol.py --verifie</code> — <a href="https://anibal-amiot.com/code/raw/geo_pad_protocol.py">texte brut</a></li>
 <li><a href="https://anibal-amiot.com/code/verify_phase_and_restart.html">verify_phase_and_restart.py</a> — Vérifie les deux phases du demi-décalage et la reprise après interruption. <code>python3 verify_phase_and_restart.py --verifie</code> — <a href="https://anibal-amiot.com/code/raw/verify_phase_and_restart.py">texte brut</a></li>
 <li><a href="https://anibal-amiot.com/code/verify_reference_and_concurrency.html">verify_reference_and_concurrency.py</a> — Compare le vecteur de référence public et vérifie la concurrence de deux émetteurs et deux récepteurs sur un même registre SQLite. <code>python3 verify_reference_and_concurrency.py --verifie</code> — <a href="https://anibal-amiot.com/code/raw/verify_reference_and_concurrency.py">texte brut</a></li>
+<li><a href="https://anibal-amiot.com/code/check_sources.html">check_sources.py</a> — Audit indépendant écrit à partir des énoncés de l&#39;article, sans les anciens constructeurs : reconstruit les 256 sources d&#39;ordre 6, leurs classes de miroir et transporte jusqu&#39;à l&#39;ordre 66 ; à l&#39;ordre 18, un témoin numérique par figure. <code>python3 check_sources.py --reference referent_256_v3.json</code> — <a href="https://anibal-amiot.com/code/raw/check_sources.py">texte brut</a></li>
+<li><a href="https://anibal-amiot.com/code/check_assembly.html">check_assembly.py</a> — Vérifie que, parmi les 256 sources d&#39;ordre 6, les assemblages unifiés (équilibre 48 + transposition) sont exactement ceux à couverture monochrome : 64 classes à quatre phases, 64 sources, 16 classes sélectionnées. <code>python3 check_assembly.py</code> — <a href="https://anibal-amiot.com/code/raw/check_assembly.py">texte brut</a></li>
+<li><a href="https://anibal-amiot.com/code/verify_translations.html">verify_translations.py</a> — Compte les classes des 512 grilles sous le demi-décalage, le renommage des teintes, les translations du tore et les translations avec renommage ; vérifie que tous les stabilisateurs sont triviaux. <code>python3 verify_translations.py</code> — <a href="https://anibal-amiot.com/code/raw/verify_translations.py">texte brut</a></li>
+<li><a href="https://anibal-amiot.com/code/check_shifted_axes.html">check_shifted_axes.py</a> — Compte les grilles du corpus dont les quatre miroirs (H, V, D, A) passent par un centre géométrique commun, avec les translations d&#39;axes. <code>python3 check_shifted_axes.py</code> — <a href="https://anibal-amiot.com/code/raw/check_shifted_axes.py">texte brut</a></li>
+<li><a href="https://anibal-amiot.com/code/check_union.html">check_union.py</a> — Réunit les formes « entre les cases » (288) et « par les centres » (3 200) des champs à quatre axes et vérifie qu&#39;elles sont disjointes. <code>python3 check_union.py</code> — <a href="https://anibal-amiot.com/code/raw/check_union.py">texte brut</a></li>
+<li><a href="https://anibal-amiot.com/code/enumerate_N6.html">enumerate_N6.py</a> — Énumère par facteurs cartésiens les champs unifiés d&#39;ordre 6 et retrouve M(6) = C(18,6) · 2¹² = 76 038 144. <code>python3 enumerate_N6.py</code> — <a href="https://anibal-amiot.com/code/raw/enumerate_N6.py">texte brut</a></li>
+<li><a href="https://anibal-amiot.com/code/verify_checks.html">verify_checks.py</a> — Revérifie les champs à quatre miroirs : 128 grilles historiques, candidats « entre les cases » (7 104, 576 retenus) et « par les centres » (69 888, 6 400 retenus), M(6) et M(12). <code>python3 verify_checks.py</code> — <a href="https://anibal-amiot.com/code/raw/verify_checks.py">texte brut</a></li>
+<li><a href="https://anibal-amiot.com/code/check_burnside_graph.html">check_burnside_graph.py</a> — Recompte par un graphe de cases signées, indépendamment de Burnside, les champs fixes de chaque translation : 180 comptes. <code>python3 check_burnside_graph.py</code> — <a href="https://anibal-amiot.com/code/raw/check_burnside_graph.py">texte brut</a></li>
+<li><a href="https://anibal-amiot.com/code/general.html">general.py</a> — Compte les classes de champs unifiés à translation près par Burnside (N = 6 et N = 12) et les champs à quatre miroirs à support fixé. <code>python3 general.py</code> — <a href="https://anibal-amiot.com/code/raw/general.py">texte brut</a></li>
+<li><a href="https://anibal-amiot.com/code/corpus_256_reproducible.html">corpus_256_reproducible.py</a> — Reconstruit en Python, sans numérotation King Wen, le corpus de 256 grilles, ses 128 paires de demi-décalage et ses 64 classes de translation complète, avec les contrôles binaires indépendants. <code>python3 corpus_256_reproducible.py</code> — <a href="https://anibal-amiot.com/code/raw/corpus_256_reproducible.py">texte brut</a></li>
+<li><a href="https://anibal-amiot.com/code/distances.html">distances.py</a> — Tire 100 000 champs unifiés au hasard (graine 20261204) sur le support historique fixé puis sur tous les supports, et donne l&#39;histogramme de leur distance de Hamming aux 512 grilles nommées. <code>python3 distances.py</code> — <a href="https://anibal-amiot.com/code/raw/distances.py">texte brut</a></li>
+<li><a href="https://anibal-amiot.com/code/four_axes_functions.html">four_axes_functions.py</a> — Bibliothèque des fonctions de reconstruction des champs à quatre axes (candidats, lecture binaire, indicateurs) importée par rebuild_four_axes.py. <code>(bibliothèque : importée par rebuild_four_axes.py, pas de commande propre)</code> — <a href="https://anibal-amiot.com/code/raw/four_axes_functions.py">texte brut</a></li>
+<li><a href="https://anibal-amiot.com/code/rebuild_four_axes.html">rebuild_four_axes.py</a> — Reconstruit les candidats à quatre axes « entre les cases » et « par les centres » et leurs indicateurs de lecture binaire, et les compare à la référence. <code>python3 rebuild_four_axes.py</code> — <a href="https://anibal-amiot.com/code/raw/rebuild_four_axes.py">texte brut</a></li>
 </ul>
 <p><a href="https://anibal-amiot.com/travaux/">Travaux</a> · <a href="https://anibal-amiot.com/travaux/tableau-resultats-scripts.html">Tableau compte → script → sortie attendue → statut</a></p>
 </div></div>
@@ -178,6 +191,84 @@
       "position": 19,
       "url": "https://anibal-amiot.com/code/verify_reference_and_concurrency.html",
       "name": "verify_reference_and_concurrency.py"
+    },
+    {
+      "@type": "ListItem",
+      "position": 20,
+      "url": "https://anibal-amiot.com/code/check_sources.html",
+      "name": "check_sources.py"
+    },
+    {
+      "@type": "ListItem",
+      "position": 21,
+      "url": "https://anibal-amiot.com/code/check_assembly.html",
+      "name": "check_assembly.py"
+    },
+    {
+      "@type": "ListItem",
+      "position": 22,
+      "url": "https://anibal-amiot.com/code/verify_translations.html",
+      "name": "verify_translations.py"
+    },
+    {
+      "@type": "ListItem",
+      "position": 23,
+      "url": "https://anibal-amiot.com/code/check_shifted_axes.html",
+      "name": "check_shifted_axes.py"
+    },
+    {
+      "@type": "ListItem",
+      "position": 24,
+      "url": "https://anibal-amiot.com/code/check_union.html",
+      "name": "check_union.py"
+    },
+    {
+      "@type": "ListItem",
+      "position": 25,
+      "url": "https://anibal-amiot.com/code/enumerate_N6.html",
+      "name": "enumerate_N6.py"
+    },
+    {
+      "@type": "ListItem",
+      "position": 26,
+      "url": "https://anibal-amiot.com/code/verify_checks.html",
+      "name": "verify_checks.py"
+    },
+    {
+      "@type": "ListItem",
+      "position": 27,
+      "url": "https://anibal-amiot.com/code/check_burnside_graph.html",
+      "name": "check_burnside_graph.py"
+    },
+    {
+      "@type": "ListItem",
+      "position": 28,
+      "url": "https://anibal-amiot.com/code/general.html",
+      "name": "general.py"
+    },
+    {
+      "@type": "ListItem",
+      "position": 29,
+      "url": "https://anibal-amiot.com/code/corpus_256_reproducible.html",
+      "name": "corpus_256_reproducible.py"
+    },
+    {
+      "@type": "ListItem",
+      "position": 30,
+      "url": "https://anibal-amiot.com/code/distances.html",
+      "name": "distances.py"
+    },
+    {
+      "@type": "ListItem",
+      "position": 31,
+      "url": "https://anibal-amiot.com/code/four_axes_functions.html",
+      "name": "four_axes_functions.py"
+    },
+    {
+      "@type": "ListItem",
+      "position": 32,
+      "url": "https://anibal-amiot.com/code/rebuild_four_axes.html",
+      "name": "rebuild_four_axes.py"
     }
   ]
 }

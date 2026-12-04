@@ -101,6 +101,8 @@ function verifierDoi(t) {
   const d = parConcept.get(t.doi_concept);
   if (!d) { SIGNALES.push(`${t.id} : DOI ${t.doi_concept || t.doi_version} absent de data/travaux.json (aucune comparaison possible)`); return; }
   const vd = d.versionDoi || d.version_doi;
+  // `doi_derniere_version` : la page cite une version antérieure du concept (doi_version) ; c'est la dernière version qui est comparée au registre.
+  if (t.doi_derniere_version) { if (t.doi_derniere_version !== vd) echec(`${t.id} : dernière version ${t.doi_derniere_version}, data/travaux.json dit ${vd}`); return; }
   if (vd && t.doi_version !== vd) echec(`${t.id} : DOI de version ${t.doi_version}, data/travaux.json dit ${vd}`);
 }
 
@@ -165,13 +167,13 @@ function pageTravail(t, resolus) {
   const desc = `${t.titre.fr} — ${AUTEUR.nom} (ORCID ${AUTEUR.orcid}) — ${statut.fr}${doi ? ` — DOI ${doi}` : ' — pas de DOI'}.`;
   const dependances = t.depend_de.map((id) => { const d = travParId.get(id); return d ? `<li><a href="${urlTravail(id)}">${esc(d.titre.fr)}</a> / <span lang="en">${esc(d.titre.en)}</span></li>` : ''; }).join('\n');
   const scr = t.scripts.map((id) => { const s = scrParId.get(id); return s ? `<li><a href="${urlScript(id)}">${esc(s.nom)}</a> : ${esc(s.role.fr)} <span lang="en">/ ${esc(s.role.en)}</span></li>` : ''; }).join('\n');
-  const doiLigne = [t.doi_version ? `version : ${lienDoi(t.doi_version)}` : null, t.doi_concept ? `toutes versions : ${lienDoi(t.doi_concept)}` : null].filter(Boolean).join(' · ') || 'aucun (voir « À compléter »)';
-  const doiLigneEn = [t.doi_version ? `version: ${lienDoi(t.doi_version)}` : null, t.doi_concept ? `all versions: ${lienDoi(t.doi_concept)}` : null].filter(Boolean).join(' · ') || 'none (see “To be completed”)';
+  const doiLigne = [t.doi_version ? `version : ${lienDoi(t.doi_version)}` : null, t.doi_concept ? `toutes versions : ${lienDoi(t.doi_concept)}` : null, t.doi_derniere_version ? `dernière version : ${lienDoi(t.doi_derniere_version)}` : null].filter(Boolean).join(' · ') || 'aucun (voir « À compléter »)';
+  const doiLigneEn = [t.doi_version ? `version: ${lienDoi(t.doi_version)}` : null, t.doi_concept ? `all versions: ${lienDoi(t.doi_concept)}` : null, t.doi_derniere_version ? `latest version: ${lienDoi(t.doi_derniere_version)}` : null].filter(Boolean).join(' · ') || 'none (see “To be completed”)';
   const ac = t.a_completer.length ? `<ul class="rs-liste">\n${t.a_completer.map((x) => `<li>${esc(x)}</li>`).join('\n')}\n</ul>` : '';
   const ldObj = {
     '@context': 'https://schema.org', '@type': t.schema, '@id': url, url, name: t.titre.fr, alternateName: t.titre.en, inLanguage: ['fr', 'en'],
     author: auteurLd, creator: auteurLd, description: t.resume.en, abstract: t.resume.fr,
-    ...(doi ? { identifier: doiUrl(doi), sameAs: [doiUrl(doi), ...(t.doi_concept && t.doi_concept !== doi ? [doiUrl(t.doi_concept)] : [])] } : {}),
+    ...(doi ? { identifier: doiUrl(doi), sameAs: [doiUrl(doi), ...(t.doi_concept && t.doi_concept !== doi ? [doiUrl(t.doi_concept)] : []), ...(t.doi_derniere_version ? [doiUrl(t.doi_derniere_version)] : [])] } : {}),
     ...(licenceUrls(t.licence).length ? { license: licenceUrls(t.licence)[0], ...(t.licence ? { copyrightNotice: t.licence } : {}) } : {}),
     ...(t.dates.version ? { dateModified: t.dates.version } : {}), ...(t.dates.premiere ? { datePublished: t.dates.premiere } : {}),
     ...(t.schema === 'SoftwareSourceCode' ? { programmingLanguage: 'Python' } : {}),
@@ -287,7 +289,7 @@ ${FIN}`;
 
 function pageIndexCode() {
   const url = `${SITE}/code/`;
-  const lignes = SCR.scripts.map((s) => `<li><a href="${urlScript(s.id)}">${esc(s.nom)}</a> — ${esc(s.role.fr)} <code>${esc(s.commande)}</code> — <a href="${SITE}/${s.raw}">texte brut</a></li>`).join('\n');
+  const lignes = SCR.scripts.map((s) => s.renomme_en ? `<li><a href="${urlScript(s.id)}">${esc(s.nom)}</a> — ancien nom (version 1.0) de <a href="${urlScript(s.renomme_en)}">${esc(scrParId.get(s.renomme_en).nom)}</a> ; <a href="${SITE}/${s.raw}">texte brut</a></li>` : `<li><a href="${urlScript(s.id)}">${esc(s.nom)}</a> — ${esc(s.role.fr)} <code>${esc(s.commande)}</code> — <a href="${SITE}/${s.raw}">texte brut</a></li>`).join('\n');
   const ldObj = { '@context': 'https://schema.org', '@type': 'ItemList', name: 'Scripts d\'Anibal Edelberto Amiot', url, author: auteurLd,
     itemListElement: SCR.scripts.map((s, i) => ({ '@type': 'ListItem', position: i + 1, url: urlScript(s.id), name: s.nom })) };
   return `${DOCTYPE('Scripts : commande, sortie attendue, SHA-256 — Anibal Amiot', `${SCR.scripts.length} scripts de ${AUTEUR.nom} : rôle, commande exacte, sortie attendue, durée, SHA-256 et texte brut.`, url)}
@@ -306,7 +308,7 @@ ${FIN}`;
 }
 
 // ---- le tableau : LISEZMOI_statut.md rendu tel quel ---------------------------------------------------------------
-const STATUT_MD = 'docs/zenodo/scripts-unified/LISEZMOI_statut.md';
+const STATUT_MD = 'docs/zenodo/scripts-unified-v1.1-depot/fichiers/LISEZMOI_statut.md';
 const inline = (s) => esc(s).replace(/`([^`]+)`/g, '<code>$1</code>').replace(/(https?:\/\/[^\s<·)]+)/g, '<a href="$1">$1</a>');
 function mdVersHtml(md) {
   const out = []; const lignes = md.split('\n'); let i = 0;
@@ -335,7 +337,7 @@ function pageTableau() {
 <main id="contenu">
 <div class="profile-body"><div class="profile-section">
 <h1>Tableau : compte du texte → script → sortie attendue → statut</h1>
-<p>Identique au tableau de <code>${STATUT_MD.split('/').pop()}</code> du dépôt de scripts v1.0 (DOI <a href="${doiUrl('10.5281/zenodo.24789029')}">10.5281/zenodo.24789029</a>). Les chemins de scripts sont ceux de l'archive ; les pages des scripts sont sous <a href="${SITE}/code/">/code/</a>. Auteur : ${esc(AUTEUR.nom)}, <a href="${ORCID_URL}">ORCID ${AUTEUR.orcid}</a>. Chaque nombre porte son corpus : 512 grilles du jeu unifié, 256 sources d'ordre 6, 16 représentants ; 576 et 6 400 grilles (quatre miroirs) et 6 976 grilles (Chladni) sont d'autres corpus.</p>
+<p>Identique au tableau de <code>${STATUT_MD.split('/').pop()}</code> du dépôt de scripts v1.1 (DOI <a href="${doiUrl('10.5281/zenodo.24808801')}">10.5281/zenodo.24808801</a> ; v1.0 : <a href="${doiUrl('10.5281/zenodo.24789029')}">10.5281/zenodo.24789029</a>). Les chemins de scripts sont ceux de l'archive ; les pages des scripts sont sous <a href="${SITE}/code/">/code/</a>. Auteur : ${esc(AUTEUR.nom)}, <a href="${ORCID_URL}">ORCID ${AUTEUR.orcid}</a>. Chaque nombre porte son corpus : 512 grilles du jeu unifié, 256 sources d'ordre 6, 16 représentants ; 576 et 6 400 grilles (quatre miroirs) et 6 976 grilles (Chladni) sont d'autres corpus.</p>
 ${mdVersHtml(md)}
 <p><a href="${SITE}/travaux/">Travaux</a> · <a href="${SITE}/code/">Scripts</a></p>
 </div></div>

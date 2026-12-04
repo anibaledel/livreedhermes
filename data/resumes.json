@@ -199,7 +199,7 @@
         "livree-hermes"
       ],
       "scripts": [
-        "audit_independent"
+        "check_sources"
       ],
       "a_completer": [
         "date de soumission à Mathematics Magazine",
@@ -686,12 +686,12 @@
         "en": "Unified Patterns, version 2.19 (working version)"
       },
       "statut": {
-        "fr": "Version de travail non publiée (texte du 5 novembre 2026, copie de travail harmonisée du 6 novembre) ; le dépôt Zenodo des textes n'est pas fait",
-        "en": "Unpublished working version (text of 5 November 2026, harmonised working copy of 6 November); the Zenodo deposit of the texts has not been made",
-        "date": "2026-11-06"
+        "fr": "Version 2.19 : version de travail non publiée (texte du 5 novembre 2026, copie de travail harmonisée du 6 novembre). La version 2.20 du 6 novembre 2026 est déposée sur Zenodo (10.5281/zenodo.23991050) ; la dernière version du même concept est la 4.0 du 27 novembre 2026 (10.5281/zenodo.24594128), qui porte le matériel de la note du demi-décalage",
+        "en": "Version 2.19: unpublished working version (text of 5 November 2026, harmonised working copy of 6 November). Version 2.20 of 6 November 2026 is deposited on Zenodo (10.5281/zenodo.23991050); the latest version of the same concept is 4.0 of 27 November 2026 (10.5281/zenodo.24594128), which carries the material of the half-shift note",
+        "date": "2026-12-04"
       },
-      "doi_version": null,
-      "doi_concept": null,
+      "doi_version": "10.5281/zenodo.23991050",
+      "doi_concept": "10.5281/zenodo.22862110",
       "dates": {
         "premiere": null,
         "version": "2026-11-05"
@@ -773,31 +773,32 @@
         "relation exacte entre cette version 2.19 et la version 2.20 de l'article compagnon (10.5281/zenodo.23991050)",
         "PDF et DOCX de la version du 5 novembre 2026, complément C1–C6 et archives de certificats : introuvables dans le dépôt",
         "script qui reproduit les comptes des ordres 18 et 30 : aucun à ce jour"
-      ]
+      ],
+      "doi_derniere_version": "10.5281/zenodo.24594128"
     },
     {
       "id": "article-v017",
       "type": "article",
       "schema": "ScholarlyArticle",
       "titre": {
-        "fr": "Article v0.17 en préparation pour le Journal of Mathematics and the Arts",
-        "en": "Article v0.17 in preparation for the Journal of Mathematics and the Arts"
+        "fr": "From Ansate Crosses to Unified Patterns : construction, critère du demi-décalage et génération à six niveaux (manuscrit v0.27)",
+        "en": "From Ansate Crosses to Unified Patterns: Construction, half-shift criterion and six-level generation (manuscript v0.27)"
       },
       "statut": {
-        "fr": "Manuscrit en préparation, non soumis",
-        "en": "Manuscript in preparation, not submitted",
-        "date": "2026-12-03"
+        "fr": "Manuscrit prêt, non soumis (version 0.27, 4 décembre 2026)",
+        "en": "Manuscript ready, not submitted (version 0.27, 4 December 2026)",
+        "date": "2026-12-04"
       },
       "doi_version": null,
       "doi_concept": null,
       "dates": {
         "premiere": null,
-        "version": null
+        "version": "2026-12-04"
       },
       "licence": null,
       "resume": {
-        "fr": "Manuscrit en préparation pour le Journal of Mathematics and the Arts ; il n'est pas soumis. Son contenu n'est pas détaillé ici. Les comptes de la version 0.16 du même article (« From Ansate Crosses to Unified Patterns : construction, critère du demi-décalage et génération à six niveaux ») sont reproduits par les scripts du dépôt de scripts v1.0, dont le tableau est donné sur la page des résultats.",
-        "en": "Manuscript in preparation for the Journal of Mathematics and the Arts; it is not submitted. Its content is not detailed here. The counts of version 0.16 of the same article ('From Ansate Crosses to Unified Patterns: Construction, half-shift criterion and six-level generation') are reproduced by the scripts of the script deposit v1.0, whose table is given on the results page."
+        "fr": "Manuscrit prêt pour le Journal of Mathematics and the Arts ; il n'est pas soumis et n'est pas déposé. Il suit une chaîne de la source à l'assemblage : les carrés magiques d'ordre six (protocole de la croix ansée), l'assemblage de trois formes d'aire égale sur une grille 12 × 12, le critère de couverture monochrome antipodale qui caractérise la sélection, la grammaire à six niveaux (512 grilles distinctes, 256 classes sous le demi-décalage, 128 sous renommage des teintes), la place de cette grammaire parmi les champs unifiés de même support (2⁸ sur 2⁴⁸, distance minimale de 16 cases entre deux de ses champs) et les extensions aux quatre miroirs. Les comptes sont repris des scripts du dépôt de scripts (version 1.1), dont le tableau est donné sur la page des résultats ; les comptes qu'aucun script ne reproduit y sont signalés.",
+        "en": "Manuscript ready for the Journal of Mathematics and the Arts; it is not submitted and not deposited. It follows a chain from the source to the assembly: the order-six magic squares (ansate-cross protocol), the assembly of three equal-area forms on a 12 × 12 grid, the monochrome antipodal cover criterion that characterises the selection, the six-level grammar (512 distinct grids, 256 classes under the half-shift, 128 under renaming of tints), the place of this grammar among the unified fields with the same support (2⁸ out of 2⁴⁸, minimum distance of 16 cells between two of its fields) and the extensions to four mirrors. The counts are taken from the scripts of the script deposit (version 1.1), whose table is on the results page; the counts that no script reproduces are marked there."
       },
       "nombres": [],
       "termes": [
@@ -809,13 +810,13 @@
       ],
       "scripts": [
         "verify_quotients",
-        "audit_assemblage",
+        "check_assembly",
         "correspondance16",
         "contre_exemple",
         "check_six_levels"
       ],
       "a_completer": [
-        "contenu, date de soumission et titre définitif : à compléter par l'auteur"
+        "date de soumission et numéro : à compléter par l'auteur (« soumis le [date], n° … »)"
       ]
     },
     {
@@ -839,8 +840,8 @@
       },
       "licence": "AGPL-3.0-only (code) ; données CC BY-NC 4.0 ; textes CC BY 4.0",
       "resume": {
-        "fr": "Scripts et données qui reproduisent les comptes de l'article « From Ansate Crosses to Unified Patterns » (v0.16) et de Unified Patterns v2.19 : les 512 grilles de la grammaire à six niveaux, leurs classes sous le demi-décalage, le renommage des teintes et le groupe Γ ; les 64 compositions, les 64 sources à couverture monochrome et les 16 classes sélectionnées ; la correspondance des seize représentants ; le contre-exemple de la source 2 ; les types de motifs pour N = 6 à 30 ; les 256 sources de référence ; le corpus de référence de 256 grilles. run_all.sh les relance et affiche OK ou l'écart : 12 OK, 0 écart, 1 non relancé (export PNG des figures 4 et 5, inkscape absent) avec les données Chladni v2.16 ; sans elles, 11 OK et 2 non relancés. Les comptes qu'aucun script ne reproduit sont listés dans LISEZMOI_statut.md.",
-        "en": "Scripts and data that reproduce the counts of the article 'From Ansate Crosses to Unified Patterns' (v0.16) and of Unified Patterns v2.19: the 512 grids of the six-level grammar, their classes under the half-shift, renaming of tints and the group Γ; the 64 compositions, the 64 sources with monochrome cover and the 16 selected classes; the correspondence of the sixteen representatives; the counter-example of source 2; the motif types for N = 6 to 30; the 256 reference sources; the 256-grid reference corpus. run_all.sh reruns them and prints OK or the discrepancy: 12 OK, 0 discrepancy, 1 not rerun (PNG export of figures 4 and 5, inkscape absent) with the Chladni v2.16 data; without it, 11 OK and 2 not rerun. The counts that no script reproduces are listed in LISEZMOI_statut.md."
+        "fr": "Scripts et données qui reproduisent les comptes de l'article « From Ansate Crosses to Unified Patterns » (v0.16) et de Unified Patterns v2.19 : les 512 grilles de la grammaire à six niveaux, leurs classes sous le demi-décalage, le renommage des teintes et le groupe Γ ; les 64 compositions, les 64 sources à couverture monochrome et les 16 classes sélectionnées ; la correspondance des seize représentants ; le contre-exemple de la source 2 ; les types de motifs pour N = 6 à 30 ; les 256 sources de référence ; le corpus de référence de 256 grilles. La version 1.1 (4 décembre 2026) ajoute les dossiers checks/ et extensions/ : classes sous translations des 512 grilles, axes décalés, union des 288 et 3 200 formes, énumération des 76 038 144 champs d'ordre 6, dénombrements de Burnside (N = 6 et N = 12), champs à quatre miroirs, distances, corpus de 256 grilles sans numérotation King Wen et reconstruction indépendante des candidats à quatre axes ; elle renomme audit_independent.py en check_sources.py et audit_assemblage.py en check_assembly.py et retire l'adresse électronique de lecture-binaire.js. run_all.sh les relance et affiche OK ou l'écart : 33 OK, 0 écart, 1 non relancé (export PNG des figures 4 et 5, inkscape absent) avec les données Chladni v2.16 ; sans elles, 24 OK et 4 non relancés. Les comptes qu'aucun script ne reproduit sont listés dans LISEZMOI_statut.md.",
+        "en": "Scripts and data that reproduce the counts of the article 'From Ansate Crosses to Unified Patterns' (v0.16) and of Unified Patterns v2.19: the 512 grids of the six-level grammar, their classes under the half-shift, renaming of tints and the group Γ; the 64 compositions, the 64 sources with monochrome cover and the 16 selected classes; the correspondence of the sixteen representatives; the counter-example of source 2; the motif types for N = 6 to 30; the 256 reference sources; the 256-grid reference corpus. Version 1.1 (4 December 2026) adds the checks/ and extensions/ folders: classes of the 512 grids under translations, shifted axes, union of the 288 and 3,200 forms, enumeration of the 76,038,144 order-6 fields, Burnside counts (N = 6 and N = 12), four-mirror fields, distances, the 256-grid corpus without King Wen numbering and the independent rebuild of the four-axes candidates; it renames audit_independent.py to check_sources.py and audit_assemblage.py to check_assembly.py and removes the e-mail address from lecture-binaire.js. run_all.sh reruns them and prints OK or the discrepancy: 33 OK, 0 discrepancy, 1 not rerun (PNG export of figures 4 and 5, inkscape absent) with the Chladni v2.16 data; without it, 24 OK and 4 not rerun. The counts that no script reproduces are listed in LISEZMOI_statut.md."
       },
       "nombres": [
         {
@@ -862,9 +863,9 @@
           }
         },
         {
-          "script": "audit_assemblage",
+          "script": "check_assembly",
           "reproduit": 0,
-          "date": "2026-12-03",
+          "date": "2026-12-04",
           "corpus": {
             "fr": "256 sources d'ordre 6",
             "en": "256 order-6 sources"
@@ -898,9 +899,9 @@
           }
         },
         {
-          "script": "audit_independent",
+          "script": "check_sources",
           "reproduit": 0,
-          "date": "2026-12-03",
+          "date": "2026-12-04",
           "corpus": {
             "fr": "256 sources d'ordre 6",
             "en": "256 order-6 sources"
@@ -936,6 +937,96 @@
             "fr": "Unified Patterns v2.19, ordre 30",
             "en": "Unified Patterns v2.19, order 30"
           }
+        },
+        {
+          "script": "verify_translations",
+          "reproduit": 0,
+          "date": "2026-12-04",
+          "corpus": {
+            "fr": "512 grilles du jeu unifié",
+            "en": "512 grids of the unified set"
+          }
+        },
+        {
+          "script": "check_shifted_axes",
+          "reproduit": 0,
+          "date": "2026-12-04",
+          "corpus": {
+            "fr": "512 grilles du jeu unifié",
+            "en": "512 grids of the unified set"
+          }
+        },
+        {
+          "script": "check_union",
+          "reproduit": 0,
+          "date": "2026-12-04",
+          "corpus": {
+            "fr": "288 / 3 200 formes à quatre axes",
+            "en": "288 / 3,200 four-axes forms"
+          }
+        },
+        {
+          "script": "enumerate_N6",
+          "reproduit": 0,
+          "date": "2026-12-04",
+          "corpus": {
+            "fr": "champs unifiés d'ordre 6",
+            "en": "order-6 unified fields"
+          }
+        },
+        {
+          "script": "verify_checks",
+          "reproduit": 0,
+          "date": "2026-12-04",
+          "corpus": {
+            "fr": "candidats 7 104 / 69 888 (576 / 6 400 retenus)",
+            "en": "7,104 / 69,888 candidates (576 / 6,400 retained)"
+          }
+        },
+        {
+          "script": "general",
+          "reproduit": 0,
+          "date": "2026-12-04",
+          "corpus": {
+            "fr": "champs unifiés d'ordre 6 et 12 ; bloc D*",
+            "en": "order-6 and order-12 unified fields; block D*"
+          }
+        },
+        {
+          "script": "check_burnside_graph",
+          "reproduit": 0,
+          "date": "2026-12-04",
+          "corpus": {
+            "fr": "180 comptes de points fixes",
+            "en": "180 fixed-field counts"
+          }
+        },
+        {
+          "script": "distances",
+          "reproduit": 0,
+          "date": "2026-12-04",
+          "corpus": {
+            "fr": "échantillons de 100 000 champs (graine 20261204)",
+            "en": "samples of 100,000 fields (seed 20261204)"
+          }
+        },
+        {
+          "script": "corpus_256_reproducible",
+          "reproduit": 0,
+          "date": "2026-12-04",
+          "corpus": {
+            "fr": "corpus de 256 grilles",
+            "en": "256-grid corpus"
+          }
+        },
+        {
+          "script": "rebuild_four_axes",
+          "reproduit": 0,
+          "date": "2026-12-04",
+          "corpus": {
+            "fr": "candidats 7 104 / 69 888 (576 / 6 400 retenus)",
+            "en": "7,104 / 69,888 candidates (576 / 6,400 retained)"
+          }
         }
       ],
       "termes": [
@@ -957,7 +1048,7 @@
       ],
       "scripts": [
         "verify_quotients",
-        "audit_assemblage",
+        "check_assembly",
         "correspondance16",
         "contre_exemple",
         "check_six_levels",
@@ -965,12 +1056,23 @@
         "figures_v014",
         "classify_code",
         "appartenance_historique",
-        "audit_independent",
+        "check_sources",
         "lecture_binaire",
-        "corpus_256"
+        "corpus_256",
+        "verify_translations",
+        "verify_checks",
+        "check_shifted_axes",
+        "check_union",
+        "enumerate_N6",
+        "check_burnside_graph",
+        "general",
+        "corpus_256_reproducible",
+        "distances",
+        "four_axes_functions",
+        "rebuild_four_axes"
       ],
       "a_completer": [
-        "champ « is supplement to » vers Unified Patterns v2.19 : vide, ce dépôt n'a pas de DOI",
+        "champ « is supplement to » vers Unified Patterns v2.19 : vide ; DOI du dépôt de scripts : 10.5281/zenodo.24789028 (toutes versions)",
         "figures 1, 2, 3 et 6 : PNG sans script, appariement établi d'après les légendes de l'article"
       ]
     },
