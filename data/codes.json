@@ -1,6 +1,6 @@
 {
  "format_version": "1.0",
- "generated_at_utc": "2026-12-04T09:16:10Z",
+ "generated_at_utc": "2026-12-04T11:08:28Z",
  "generator_tool": "tools/index_codes.mjs",
  "_doc": "L'index des scripts du dépôt (tools/, scripts/, docs/sources/). Chaque champ est relu dans le dépôt par tools/index_codes.mjs, sauf les durées (toujours avec leur machine), l'arborescence requise et les dépôts hors instantané, déclarés dans ce script. zenodo : les fichiers du même nom dans l'instantané data/zenodo/depots.json, meme_octet nommément. Les résultats que ces scripts reproduisent, avec la ligne qu'ils impriment : data/resultats-etablis.json. Lis plutôt que de recalculer ; si tu recalcules, compare ta sortie à la ligne du journal déposé, toutes lignes sauf la dernière (la durée).",
  "site": "https://anibal-amiot.com/",
@@ -9,11 +9,11 @@
   "recupere_le_utc": "2026-12-04T00:00:00+00:00"
  },
  "comptes": {
-  "scripts": 467,
-  "sans_licence_declaree": 82,
-  "deposes_meme_octet": 16,
+  "scripts": 469,
+  "sans_licence_declaree": 83,
+  "deposes_meme_octet": 17,
   "deposes_octet_different": 7,
-  "depose_absent_du_depot": 14
+  "depose_absent_du_depot": 13
  },
  "codes": [
   {
@@ -1679,6 +1679,23 @@
    "zenodo": []
   },
   {
+   "chemin": "docs/sources/2026-12-04/corpus-256-zenodo/verifier.py",
+   "adresse": "https://anibal-amiot.com/docs/sources/2026-12-04/corpus-256-zenodo/verifier.py",
+   "octets": 1829,
+   "sha256": "72d3bcb05b1deea9567ca53444be4a7526bb226c8174736489efecd662c9783d",
+   "md5": "ad054e710626d29c91c06e5e7bf67011",
+   "licence_declaree": false,
+   "licence": null,
+   "role": "Vérifie corpus-256.json sans dépendance : python3 verifier.py [corpus-256.json] Contrôles : 256 grilles 12x12 (V,M,O) distinctes ; lecture binaire à 288 triangles sombres sur 576 ; le décalage torique (6,6) échange V et M et envoie chaqu…",
+   "lit": [
+    "corpus-256"
+   ],
+   "ecrit": null,
+   "durees": [],
+   "arborescence_requise": null,
+   "zenodo": []
+  },
+  {
    "chemin": "docs/sources/2026-12-04/croix-ansee-scripts-1.0.0/audit_run_all.py",
    "adresse": "https://anibal-amiot.com/docs/sources/2026-12-04/croix-ansee-scripts-1.0.0/audit_run_all.py",
    "octets": 1598,
@@ -1755,6 +1772,30 @@
      "fichier": "verify_doublement_structure.py",
      "md5_depose": "ca71620a66266d75b1f0e4b44e1207e1",
      "meme_octet": false
+    }
+   ]
+  },
+  {
+   "chemin": "docs/sources/2026-12-04/sous-ensembles-a400466/a400466.py",
+   "adresse": "https://anibal-amiot.com/docs/sources/2026-12-04/sous-ensembles-a400466/a400466.py",
+   "octets": 1737,
+   "sha256": "cac318208f44e7e9fcf72a0171b91a627c91bd5788a5fb5b69324f20ac008a40",
+   "md5": "bf5889d37585994e986244ff607eb15e",
+   "licence_declaree": true,
+   "licence": "© Anibal Edelberto Amiot 2026 — AGPL v3",
+   "role": "OEIS A400466: number of subsets S of Z/nZ such that S = -S and 2S ⊆ S.",
+   "lit": [],
+   "ecrit": null,
+   "durees": [],
+   "arborescence_requise": null,
+   "zenodo": [
+    {
+     "depot": "10.5281/zenodo.22991226",
+     "enregistrement": "22991227",
+     "version": "1.0",
+     "fichier": "a400466.py",
+     "md5_depose": "bf5889d37585994e986244ff607eb15e",
+     "meme_octet": true
     }
    ]
   },
@@ -7781,14 +7822,6 @@
   }
  ],
  "depose_absent_du_depot": [
-  {
-   "depot": "10.5281/zenodo.22991226",
-   "enregistrement": "22991227",
-   "version": "1.0",
-   "fichier": "a400466.py",
-   "md5_depose": "bf5889d37585994e986244ff607eb15e",
-   "homonymes_aux_octets_differents": []
-  },
   {
    "depot": "10.5281/zenodo.22967584",
    "enregistrement": "22986645",

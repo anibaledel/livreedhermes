@@ -27,8 +27,8 @@
       },
       "licence": "CC BY-NC 4.0",
       "resume": {
-        "fr": "Traité d'arithmogéométrie sur la construction des carrés magiques et leur transcription en motifs pour métier Jacquard. La loi du gnomon (chaque nouvel ordre ajoute 8k+4 cases à la périphérie) permet de dessiner un carré magique de n'importe quel ordre. Le livre traite les carrés d'ordre 6 avec leurs critères de validité et leur double chiralité, le passage à l'ordre 12 et au-delà, puis un système de 360 calques organisés en 60 superpositions de six niveaux, chacune donnant une grille de 144 cases en trois couleurs, à répartition 48/48/48. Il associe ces motifs aux 64 hexagrammes du Yi King (un niveau par trait) et énonce les règles chromatiques reliant les quatre natures et les quinze familles d'axes de symétrie. Il paraît en huit langues sur anibal-amiot.com, 111 pages.",
-        "en": "A treatise on arithmogeometry: the construction of magic squares and their transcription into patterns for a Jacquard loom. The law of the gnomon (each new order adds 8k+4 cells to the periphery) draws a magic square of any order. The book covers order-6 squares with their validity criteria and double chirality, the passage to order 12 and above, then a system of 360 layers organised in 60 superpositions of six levels, each giving a 144-cell grid in three colours with a 48/48/48 distribution. It associates these patterns with the 64 hexagrams of the Yi Jing (one level per line) and states the chromatic rules linking the four natures and the fifteen families of symmetry axes. Published in eight languages on anibal-amiot.com, 111 pages."
+        "fr": "Traité d'arithmogéométrie sur la construction des carrés magiques et leur transcription en motifs pour métier Jacquard. La loi du gnomon (chaque nouvel ordre ajoute 8k+4 cases à la périphérie) permet de dessiner un carré magique de n'importe quel ordre. Le livre traite les carrés d'ordre 6 avec leurs critères de validité et leur double chiralité, le passage à l'ordre 12 et au-delà, puis un système de 360 calques organisés en 60 superpositions de six niveaux, chacune donnant une grille de 144 cases en trois couleurs, à répartition 48/48/48. Il associe ces motifs aux 64 hexagrammes du Yi King (un niveau par trait) et énonce les règles chromatiques reliant les quatre natures et les quinze familles d'axes de symétrie. Il paraît en huit langues sur anibal-amiot.com, 111 pages. Une première version du livre (16 septembre 2026, trois PDF : français, anglais, thaï) a été déposée sous le DOI 10.5281/zenodo.22786824 (concept 10.5281/zenodo.22786823), puis remplacée.",
+        "en": "A treatise on arithmogeometry: the construction of magic squares and their transcription into patterns for a Jacquard loom. The law of the gnomon (each new order adds 8k+4 cells to the periphery) draws a magic square of any order. The book covers order-6 squares with their validity criteria and double chirality, the passage to order 12 and above, then a system of 360 layers organised in 60 superpositions of six levels, each giving a 144-cell grid in three colours with a 48/48/48 distribution. It associates these patterns with the 64 hexagrams of the Yi Jing (one level per line) and states the chromatic rules linking the four natures and the fifteen families of symmetry axes. Published in eight languages on anibal-amiot.com, 111 pages. A first version of the book (16 September 2026, three PDFs: French, English, Thai) was deposited under DOI 10.5281/zenodo.22786824 (concept 10.5281/zenodo.22786823), then replaced."
       },
       "nombres": [
         {
@@ -574,8 +574,8 @@
       },
       "licence": "CC BY 4.0 (textes), AGPL-3.0 (code)",
       "resume": {
-        "fr": "L'article montre que trois descriptions séparées d'un système de motifs Jacquard présentent une seule structure finie : seize familles d'axes combinées par une règle de parité, soixante images à trois teintes avec 512 grilles, et les lignes de niveau d'un mode propre de plaque carrée. Les théorèmes historiques sont conservés. Les nouvelles sections 10 et 11 relient la description aux sources équilibrées de la croix ansée et à leurs strates, aux équivalences graphiques entre elles, et aux 62 classes sélectionnées et leurs 52 signatures spectrales radiales. Les comptes spectraux sont des résultats finis à la période douze.",
-        "en": "The paper shows that three separate descriptions of a Jacquard pattern system present one finite structure: sixteen families of axes combined by a parity rule, sixty three-tint images with 512 grids, and the level sets of a square-plate eigenmode. The historical theorems are kept. New Sections 10 and 11 connect the description to the balanced ansate-cross sources and their strata, the graphical equivalences between them, and the 62 selected classes with their 52 radial spectral signatures. The spectral counts are finite results at period twelve."
+        "fr": "L'article montre que trois descriptions séparées d'un système de motifs Jacquard présentent une seule structure finie : seize familles d'axes combinées par une règle de parité, soixante images à trois teintes avec 512 grilles, et les lignes de niveau d'un mode propre de plaque carrée. Les théorèmes historiques sont conservés. Les nouvelles sections 10 et 11 relient la description aux sources équilibrées de la croix ansée et à leurs strates, aux équivalences graphiques entre elles, et aux 62 classes sélectionnées et leurs 52 signatures spectrales radiales. Les comptes spectraux sont des résultats finis à la période douze. La première version (1.0.0, 25 septembre 2026) porte le DOI 10.5281/zenodo.22966839 sous un autre concept (10.5281/zenodo.22966838) ; elle est la version précédente de ce dépôt.",
+        "en": "The paper shows that three separate descriptions of a Jacquard pattern system present one finite structure: sixteen families of axes combined by a parity rule, sixty three-tint images with 512 grids, and the level sets of a square-plate eigenmode. The historical theorems are kept. New Sections 10 and 11 connect the description to the balanced ansate-cross sources and their strata, the graphical equivalences between them, and the 62 selected classes with their 52 radial spectral signatures. The spectral counts are finite results at period twelve. The first version (1.0.0, 25 September 2026) has DOI 10.5281/zenodo.22966839 under another concept (10.5281/zenodo.22966838); it is the previous version of this record."
       },
       "nombres": [
         {
@@ -3789,6 +3789,157 @@
       "a_completer": [
         "verifie_temoins.py : « fichier de témoins introuvable » dans l'archive 24706382 telle quelle ; à signaler ou corriger par l'auteur",
         "décision sur les copies brutes de construction.py et fibres.py (en-tête avec adresse électronique)"
+      ]
+    },
+    {
+      "id": "sous-ensembles-negation-doublement",
+      "type": "jeu de données",
+      "schema": "Dataset",
+      "titre": {
+        "fr": "Nombre de sous-ensembles de ℤ/nℤ stables par négation et doublement : termes jusqu'à n = 200 et programme",
+        "en": "Number of subsets of Z/nZ closed under negation and doubling: terms to n = 200 and program"
+      },
+      "statut": {
+        "fr": "Publié (version 1.0, 27 septembre 2026) ; suite proposée à l'OEIS sous la référence A400466 (état de l'entrée à vérifier par l'auteur)",
+        "en": "Published (version 1.0, 27 September 2026); sequence proposed to the OEIS as A400466 (state of the entry to be checked by the author)",
+        "date": "2026-09-27"
+      },
+      "doi_version": "10.5281/zenodo.22991227",
+      "doi_concept": "10.5281/zenodo.22991226",
+      "dates": {
+        "premiere": "2026-09-27",
+        "version": "2026-09-27"
+      },
+      "licence": "CC BY 4.0 (données) ; AGPL-3.0 (code)",
+      "resume": {
+        "fr": "a(n) est le nombre de sous-ensembles S de ℤ/nℤ tels que S = −S et 2S ⊆ S, c'est-à-dire de sous-ensembles des niveaux {0, …, ⌊n/2⌋} stables par j ↦ min(2j mod n, n − 2j mod n). Premiers termes : 2, 3, 4, 4, 4, 9, 4, 7, 8, 15, 4, 24, 4, 27, 16, 28, 8, 81, 4, 104, … Pour n impair, a(n) = 2^k où k est le nombre d'orbites du groupe engendré par x ↦ 2x et x ↦ −x ; pour n pair, le graphe fonctionnel porte des arbres enracinés en 0 et, quand 3 divise n, en n/3, et c'est une forêt exactement quand n = 2^a ou 3·2^a. Le dépôt contient le fichier b (n et a(n) pour n = 1 à 200) et le programme a400466.py. La suite compte les sous-vocabulaires de la construction d'axes d'un système de motifs Jacquard 12 × 12 (n = 12).",
+        "en": "a(n) is the number of subsets S of ℤ/nℤ with S = −S and 2S ⊆ S, i.e. of subsets of the levels {0, …, ⌊n/2⌋} closed under j ↦ min(2j mod n, n − 2j mod n). First terms: 2, 3, 4, 4, 4, 9, 4, 7, 8, 15, 4, 24, 4, 27, 16, 28, 8, 81, 4, 104, … For odd n, a(n) = 2^k with k the number of orbits of the group generated by x ↦ 2x and x ↦ −x; for even n, the functional graph carries trees rooted at 0 and, when 3 divides n, at n/3, and is a forest exactly when n = 2^a or 3·2^a. The deposit holds the b-file (n and a(n) for n = 1 to 200) and the program a400466.py. The sequence counts the sub-vocabularies of the axis construction of a 12 × 12 Jacquard pattern system (n = 12)."
+      },
+      "nombres": [
+        {
+          "script": "a400466",
+          "reproduit": 0,
+          "date": "2026-12-04",
+          "corpus": {
+            "fr": "n de 1 à 45 ; contrôle pour n ≤ 20",
+            "en": "n from 1 to 45; check for n ≤ 20"
+          }
+        }
+      ],
+      "termes": [],
+      "depend_de": [
+        "doublement-modulo-n",
+        "axes-chladni-v216"
+      ],
+      "scripts": [
+        "a400466"
+      ],
+      "a_completer": [
+        "état de l'entrée OEIS A400466 (acceptée, en attente) : non vérifié ici",
+        "en-tête du script : « AGPL v3 » sans identifiant SPDX"
+      ]
+    },
+    {
+      "id": "compte-rendu-septembre-2026",
+      "type": "note",
+      "schema": "Report",
+      "titre": {
+        "fr": "La Livrée d'Hermès — compte rendu de travaux de septembre 2026 (mise à jour du 5 novembre 2026)",
+        "en": "La Livrée d'Hermès — Progress report, September 2026 (update of 5 November 2026)"
+      },
+      "statut": {
+        "fr": "Publié (version 2026.11.05) ; l'archive de 43 Mo n'a pas été téléchargée pour ce résumé, qui suit la fiche Zenodo",
+        "en": "Published (version 2026.11.05); the 43 MB archive was not downloaded for this summary, which follows the Zenodo record",
+        "date": "2026-11-05"
+      },
+      "doi_version": "10.5281/zenodo.23986580",
+      "doi_concept": "10.5281/zenodo.22945021",
+      "dates": {
+        "premiere": "2026-09-24",
+        "version": "2026-11-05"
+      },
+      "licence": "CC BY 4.0",
+      "resume": {
+        "fr": "Compte rendu de l'étude mathématique de La Livrée d'Hermès à la date du 5 novembre 2026. Il contient le compte rendu coordonné du 31 octobre 2026 (en français, avec un résumé en anglais), un addendum du 5 novembre dans les deux langues, les versions courantes des articles et les derniers résultats, dont le complément C1–C6 et le rapport d'audit du 5 novembre. L'addendum résume les résultats nouveaux : ambiguïtés spectrales exactes aux ordres sources 18 et 30, loi de l'aire J dans les gnomons, corpus directionnel de 379 920 motifs à l'ordre 30, octet conditionnel de 256 motifs à huit choix binaires libres ; et leur audit : les seize certificats se reproduisent, et des programmes indépendants confirment l'octet, la paire isospectrale, la loi de l'aire J et le décompte de 172 à l'ordre 18.",
+        "en": "Report on the mathematical study of La Livrée d'Hermès as of 5 November 2026. It contains the coordinated report of 31 October 2026 (in French, with an English summary), an addendum of 5 November in both languages, the current versions of the articles and the latest results, including the supplement C1–C6 and the audit report of 5 November. The addendum summarises the new results: exact spectral ambiguities at source orders 18 and 30, the J-area law in gnomons, the directional corpus of 379,920 patterns at order 30, a conditional octet of 256 patterns with eight free binary choices; and their audit: the sixteen certificates reproduce, and independent programs confirm the octet, the isospectral pair, the J-area law and the count of 172 at order 18."
+      },
+      "nombres": [
+        {
+          "texte": {
+            "fr": "379 920 motifs à l'ordre 30 ; 172 motifs à l'ordre 18 ; octet de 256 motifs à huit choix binaires",
+            "en": "379,920 patterns at order 30; 172 patterns at order 18; octet of 256 patterns with eight binary choices"
+          },
+          "statut": "auteur",
+          "corpus": {
+            "fr": "ordres 18 et 30, tiers sectoriels",
+            "en": "orders 18 and 30, sector thirds"
+          },
+          "note": "Comptes de la fiche du compte rendu ; aucun script du dépôt ne les reproduit."
+        }
+      ],
+      "termes": [
+        "tiers-sectoriels",
+        "loi-du-tiers"
+      ],
+      "depend_de": [
+        "unified-patterns-v219",
+        "livree-hermes"
+      ],
+      "scripts": [],
+      "a_completer": [
+        "contenu détaillé de l'archive (43 Mo) : non relu ici",
+        "relation entre ce compte rendu, le dossier 52 et les versions courantes des articles"
+      ]
+    },
+    {
+      "id": "corpus-256-grilles",
+      "type": "jeu de données",
+      "schema": "Dataset",
+      "titre": {
+        "fr": "Corpus de 256 grilles unifiées 12 × 12 (tricolore et lecture binaire)",
+        "en": "Corpus of 256 unified 12×12 grids (three-colour and binary reading)"
+      },
+      "statut": {
+        "fr": "Publié (version 1.0, 20 novembre 2026)",
+        "en": "Published (version 1.0, 20 November 2026)",
+        "date": "2026-11-20"
+      },
+      "doi_version": "10.5281/zenodo.24396535",
+      "doi_concept": "10.5281/zenodo.24396534",
+      "dates": {
+        "premiere": "2026-11-20",
+        "version": "2026-11-20"
+      },
+      "licence": "CC BY-NC 4.0",
+      "resume": {
+        "fr": "Corpus de référence de 256 grilles tricolores 12 × 12 (teintes V, M, O) du couple « yang / yang_mut » : 4 paires de familles × 64 hexagrammes, 128 paires {motif, négatif}, 64 classes à translation torique près. Le décalage (6,6) échange V et M et laisse O en place ; chaque grille a aussi une lecture binaire en quatre triangles par case (N, E, S, O), avec 288 triangles sombres sur 576. Le dépôt contient le JSON de référence, un CSV à plat, un script de vérification sans dépendance et les empreintes SHA-256.",
+        "en": "Reference corpus of 256 three-colour 12 × 12 grids (tints V, M, O) of the 'yang / yang_mut' pair: 4 pairs of families × 64 hexagrams, 128 {pattern, negative} pairs, 64 classes up to torus translation. The (6,6) shift swaps V and M and keeps O in place; each grid also has a binary reading in four triangles per cell (N, E, S, W), with 288 dark triangles out of 576. The deposit holds the reference JSON, a flat CSV, a dependency-free verification script and SHA-256 checksums."
+      },
+      "nombres": [
+        {
+          "script": "corpus256_verifier",
+          "reproduit": 0,
+          "date": "2026-12-04",
+          "corpus": {
+            "fr": "corpus de 256 grilles",
+            "en": "256-grid corpus"
+          }
+        }
+      ],
+      "termes": [
+        "demi-decalage-demi-periode",
+        "unifie-pattern-unifie"
+      ],
+      "depend_de": [
+        "livree-hermes",
+        "jeu-unifie-96"
+      ],
+      "scripts": [
+        "corpus256_verifier",
+        "corpus_256"
+      ],
+      "a_completer": [
+        "le script verifier.py ne porte pas d'en-tête de licence (la fiche est en CC BY-NC 4.0) : à préciser"
       ]
     }
   ]

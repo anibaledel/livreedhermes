@@ -1886,6 +1886,106 @@
       "sha256": "ad477bf55bbfab6c9e1ef4fbc172032a436ba1a29ab7b38cef4e8e245c644f9a",
       "octets": 1598,
       "raw": "code/raw/run_all.py"
+    },
+    {
+      "id": "a400466",
+      "nom": "a400466.py",
+      "source": "docs/sources/2026-12-04/sous-ensembles-a400466/a400466.py",
+      "role": {
+        "fr": "Calcule le nombre de sous-ensembles S de ℤ/nℤ tels que S = −S et 2S ⊆ S (suite A400466 de l'OEIS) par la formule des arbres sur le graphe fonctionnel, avec un contrôle par force brute pour n ≤ 20 et le générateur du fichier b.",
+        "en": "Computes the number of subsets S of ℤ/nℤ with S = −S and 2S ⊆ S (OEIS sequence A400466) by the tree formula over the functional graph, with a brute-force check for n ≤ 20 and the b-file generator."
+      },
+      "entrees": {
+        "fr": "Aucune (calcul pur) ; avec un argument, écrit le fichier b jusqu'à n.",
+        "en": "None (pure computation); with an argument, writes the b-file up to n."
+      },
+      "repertoire": "sous-ensembles-a400466",
+      "commande": "python3 a400466.py",
+      "sortie_attendue": [
+        "2, 3, 4, 4, 4, 9, 4, 7, 8, 15, 4, 24, 4, 27, 16, 28, 8, 81, 4, 104",
+        "brute-force check n <= 20: ok"
+      ],
+      "reproduit": [
+        {
+          "corpus": "n de 1 à 45 (b-file jusqu'à 200)",
+          "fr": "termes 2, 3, 4, 4, 4, 9, 4, 7, 8, 15, 4, 24, … ; contrôle par force brute pour n ≤ 20 : ok",
+          "en": "terms 2, 3, 4, 4, 4, 9, 4, 7, 8, 15, 4, 24, …; brute-force check for n ≤ 20: ok"
+        }
+      ],
+      "duree": {
+        "valeur_s": 2.9,
+        "machine": {
+          "fr": "conteneur de session, 4 déc. 2026",
+          "en": "session container, 4 Dec 2026"
+        }
+      },
+      "dependances": [
+        "Python 3 (bibliothèque standard)"
+      ],
+      "statut": {
+        "fr": "script de l'auteur du dépôt 22991227, relancé le 4 déc. 2026 depuis le fichier public",
+        "en": "the author's script from deposit 22991227, rerun on 4 Dec 2026 from the public file"
+      },
+      "travaux": [
+        "sous-ensembles-negation-doublement",
+        "doublement-modulo-n"
+      ],
+      "licence": "AGPL-3.0",
+      "notes": {
+        "fr": "L'en-tête dit « AGPL v3 » sans identifiant SPDX.",
+        "en": "The header says 'AGPL v3' without an SPDX identifier."
+      },
+      "sha256": "cac318208f44e7e9fcf72a0171b91a627c91bd5788a5fb5b69324f20ac008a40",
+      "octets": 1737,
+      "raw": "code/raw/a400466.py"
+    },
+    {
+      "id": "corpus256_verifier",
+      "nom": "verifier.py",
+      "source": "docs/sources/2026-12-04/corpus-256-zenodo/verifier.py",
+      "role": {
+        "fr": "Vérifie sans dépendance le fichier corpus-256.json : 256 grilles 12 × 12 (V, M, O) distinctes, lecture binaire à 288 triangles sombres sur 576, décalage torique (6,6) échangeant V et M, 128 paires {motif, négatif}, 64 classes de 4 membres.",
+        "en": "Dependency-free check of corpus-256.json: 256 distinct 12 × 12 grids (V, M, O), binary reading with 288 dark triangles out of 576, torus shift (6,6) exchanging V and M, 128 {pattern, negative} pairs, 64 classes of 4 members."
+      },
+      "entrees": {
+        "fr": "corpus-256.json (même dossier).",
+        "en": "corpus-256.json (same folder)."
+      },
+      "repertoire": "corpus-256-zenodo",
+      "commande": "python3 verifier.py corpus-256.json",
+      "sortie_attendue": [
+        "SHA-256 61fc8864de64403710da17b33500b90c872da3872882df0da79e844388ed97aa",
+        "OK : 256 grilles, 128 paires, 64 classes de 4 membres."
+      ],
+      "reproduit": [
+        {
+          "corpus": "corpus de 256 grilles",
+          "fr": "256 grilles, 128 paires, 64 classes de 4 membres ; SHA-256 du JSON conforme à SHA256SUMS",
+          "en": "256 grids, 128 pairs, 64 classes of 4 members; JSON SHA-256 matches SHA256SUMS"
+        }
+      ],
+      "duree": {
+        "valeur_s": 0.1,
+        "machine": {
+          "fr": "conteneur de session, 4 déc. 2026",
+          "en": "session container, 4 Dec 2026"
+        }
+      },
+      "dependances": [
+        "Python 3 (bibliothèque standard)"
+      ],
+      "statut": {
+        "fr": "script de l'auteur du dépôt 24396535, relancé le 4 déc. 2026 depuis le fichier public",
+        "en": "the author's script from deposit 24396535, rerun on 4 Dec 2026 from the public file"
+      },
+      "travaux": [
+        "corpus-256-grilles"
+      ],
+      "licence": "CC BY-NC 4.0 (licence du dépôt ; le script ne porte pas d'en-tête de licence)",
+      "notes": {},
+      "sha256": "72d3bcb05b1deea9567ca53444be4a7526bb226c8174736489efecd662c9783d",
+      "octets": 1829,
+      "raw": "code/raw/corpus256_verifier.py"
     }
   ]
 }
