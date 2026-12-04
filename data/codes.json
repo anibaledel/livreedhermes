@@ -1,6 +1,6 @@
 {
  "format_version": "1.0",
- "generated_at_utc": "2026-12-04T08:22:33Z",
+ "generated_at_utc": "2026-12-04T09:16:10Z",
  "generator_tool": "tools/index_codes.mjs",
  "_doc": "L'index des scripts du dépôt (tools/, scripts/, docs/sources/). Chaque champ est relu dans le dépôt par tools/index_codes.mjs, sauf les durées (toujours avec leur machine), l'arborescence requise et les dépôts hors instantané, déclarés dans ce script. zenodo : les fichiers du même nom dans l'instantané data/zenodo/depots.json, meme_octet nommément. Les résultats que ces scripts reproduisent, avec la ligne qu'ils impriment : data/resultats-etablis.json. Lis plutôt que de recalculer ; si tu recalcules, compare ta sortie à la ligne du journal déposé, toutes lignes sauf la dernière (la durée).",
  "site": "https://anibal-amiot.com/",
@@ -9,7 +9,7 @@
   "recupere_le_utc": "2026-12-04T00:00:00+00:00"
  },
  "comptes": {
-  "scripts": 465,
+  "scripts": 467,
   "sans_licence_declaree": 82,
   "deposes_meme_octet": 16,
   "deposes_octet_different": 7,
@@ -1672,6 +1672,38 @@
    "licence_declaree": true,
    "licence": "SPDX-License-Identifier: AGPL-3.0-only",
    "role": "Public known-answer vector and shared-register tests.",
+   "lit": [],
+   "ecrit": null,
+   "durees": [],
+   "arborescence_requise": null,
+   "zenodo": []
+  },
+  {
+   "chemin": "docs/sources/2026-12-04/croix-ansee-scripts-1.0.0/audit_run_all.py",
+   "adresse": "https://anibal-amiot.com/docs/sources/2026-12-04/croix-ansee-scripts-1.0.0/audit_run_all.py",
+   "octets": 1598,
+   "sha256": "ad477bf55bbfab6c9e1ef4fbc172032a436ba1a29ab7b38cef4e8e245c644f9a",
+   "md5": "d40551ef1c72f57c2681943a68de7c18",
+   "licence_declaree": true,
+   "licence": "SPDX-License-Identifier: AGPL-3.0-only",
+   "role": "Run the whole independent audit and write the logs.",
+   "lit": [
+    "carres-ordre-6"
+   ],
+   "ecrit": null,
+   "durees": [],
+   "arborescence_requise": null,
+   "zenodo": []
+  },
+  {
+   "chemin": "docs/sources/2026-12-04/croix-ansee-scripts-1.0.0/verify_v35.py",
+   "adresse": "https://anibal-amiot.com/docs/sources/2026-12-04/croix-ansee-scripts-1.0.0/verify_v35.py",
+   "octets": 2146,
+   "sha256": "8e57756ecd8908f2bcd0b0df796b3cb1821fbbbe8d5a2a0d765e3ec2c981d2b8",
+   "md5": "628235b19a9b9ce4b70c4b77d80e96df",
+   "licence_declaree": true,
+   "licence": "SPDX-License-Identifier: AGPL-3.0-only",
+   "role": null,
    "lit": [],
    "ecrit": null,
    "durees": [],
