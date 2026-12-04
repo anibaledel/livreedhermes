@@ -1,0 +1,290 @@
+<!DOCTYPE html><html lang="fr"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Scripts et données de « From Ansate Crosses to Unified Patterns » (v0.16) et de Unified Patterns v2.19 — résumé, DOI, nombres — Anibal Amiot</title><meta name="description" content="Scripts et données de « From Ansate Crosses to Unified Patterns » (v0.16) et de Unified Patterns v2.19 — Anibal Edelberto Amiot (ORCID 0009-0002-6414-9448) — Publié sur Zenodo le 3 décembre 2026 (version 1.0), sur la décision écrite de l&#39;auteur — DOI 10.5281/zenodo.24789029.">
+<link rel="canonical" href="https://anibal-amiot.com/travaux/scripts-unified.html"><meta name="author" content="Anibal Edelberto Amiot"><link rel="stylesheet" href="/style.css"><link rel="stylesheet" href="/assets/resumes.css">
+<!-- @head-icons:start — engendré depuis includes/, ne pas éditer ici (voir scripts/build-header.js) -->
+<link rel="icon" href="../favicon.ico" sizes="32x32">
+<link rel="icon" type="image/png" href="../assets/favicon-32.png" sizes="32x32">
+<link rel="apple-touch-icon" href="../assets/apple-touch-icon.png">
+<link rel="preload" href="../assets/fonts/barlow-semi-condensed/barlow-semi-condensed-latin-300-normal.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="../assets/fonts/barlow-semi-condensed/barlow-semi-condensed-latin-400-normal.woff2" as="font" type="font/woff2" crossorigin>
+<!-- @head-icons:end -->
+</head>
+<body>
+<div class="wrap">
+<!-- @header:start — engendré depuis includes/, ne pas éditer ici (voir scripts/build-header.js) -->
+<a class="skip-link" href="#contenu" style="position:absolute;left:-9999px;">Aller au contenu</a>
+<header class="site-header">
+  <img src="../assets/title-logo-footer.png" alt="La Livrée d'Hermès" width="264" height="65" style="width:264px;max-width:80%;height:auto;display:block;margin:0 auto 10px;">
+</header>
+<!-- @header:end -->
+<!-- @main:start -->
+<main id="contenu">
+<div class="profile-body"><div class="profile-section">
+<h1>Scripts et données de « From Ansate Crosses to Unified Patterns » (v0.16) et de Unified Patterns v2.19</h1>
+<p><strong>Auteur</strong> : Anibal Edelberto Amiot (<a href="https://orcid.org/0009-0002-6414-9448">ORCID 0009-0002-6414-9448</a>) · <strong>Statut</strong> : Publié sur Zenodo le 3 décembre 2026 (version 1.0), sur la décision écrite de l&#39;auteur (relevé le 3 décembre 2026) · <strong>DOI</strong> : version : <a href="https://doi.org/10.5281/zenodo.24789029">10.5281/zenodo.24789029</a> · toutes versions : <a href="https://doi.org/10.5281/zenodo.24789028">10.5281/zenodo.24789028</a> · <strong>Type</strong> : Code · <strong>Licence</strong> : AGPL-3.0-only (code) ; données CC BY-NC 4.0 ; textes CC BY 4.0</p>
+<p class="rs-texte" lang="fr">Scripts et données qui reproduisent les comptes de l&#39;article « From Ansate Crosses to Unified Patterns » (v0.16) et de Unified Patterns v2.19 : les 512 grilles de la grammaire à six niveaux, leurs classes sous le demi-décalage, le renommage des teintes et le groupe Γ ; les 64 compositions, les 64 sources à couverture monochrome et les 16 classes sélectionnées ; la correspondance des seize représentants ; le contre-exemple de la source 2 ; les types de motifs pour N = 6 à 30 ; les 256 sources de référence ; le corpus de référence de 256 grilles. run_all.sh les relance et affiche OK ou l&#39;écart : 12 OK, 0 écart, 1 non relancé (export PNG des figures 4 et 5, inkscape absent) avec les données Chladni v2.16 ; sans elles, 11 OK et 2 non relancés. Les comptes qu&#39;aucun script ne reproduit sont listés dans LISEZMOI_statut.md.</p>
+<h2>Nombres clés, chacun avec son corpus et son statut</h2>
+<ul class="rs-nb">
+<li><strong>8 paires, 512 mots, 512 grilles distinctes ; 48/48/48 ; 128 classes sous renommage des teintes</strong> <span class="rs-corpus">[corpus : 512 grilles du jeu unifié]</span><br><span class="rs-statut">Statut : reproduit par check_six_levels.py le 3 décembre 2026. Ligne imprimée : <code>Paires 8 mots 512 grilles distinctes 512 equilibre 48/48/48 et demi-decalage par transposition : tous verifies</code>. Script : <a href="https://anibal-amiot.com/code/check_six_levels.html">check_six_levels.py</a>.</span></li>
+<li><strong>512 grilles distinctes ; 256 classes sous σ ; 128 sous renommage ; 128 classes de 4 sous Γ</strong> <span class="rs-corpus">[corpus : 512 grilles du jeu unifié]</span><br><span class="rs-statut">Statut : reproduit par verify_quotients.py le 3 décembre 2026. Ligne imprimée : <code>grilles distinctes 512</code>. Script : <a href="https://anibal-amiot.com/code/verify_quotients.html">verify_quotients.py</a>.</span></li>
+<li><strong>64 compositions, 64 sources à couverture monochrome, 16 classes sélectionnées</strong> <span class="rs-corpus">[corpus : 256 sources d&#39;ordre 6]</span><br><span class="rs-statut">Statut : reproduit par audit_assemblage.py le 3 décembre 2026. Ligne imprimée : <code>classes à quatre phases 64 tailles [4]</code>. Script : <a href="https://anibal-amiot.com/code/audit_assemblage.html">audit_assemblage.py</a>.</span></li>
+<li><strong>16 représentants sur 16 conformes au tableau</strong> <span class="rs-corpus">[corpus : 16 représentants]</span><br><span class="rs-statut">Statut : reproduit par correspondance16.py le 3 décembre 2026. Ligne imprimée : <code>source   0 mot annoncé 15 renommage VOM -&gt; mots trouvés [15]</code>. Script : <a href="https://anibal-amiot.com/code/correspondance16.html">correspondance16.py</a>.</span></li>
+<li><strong>source 2 : équilibre sans unification ; 0 permutation compatible sur 6</strong> <span class="rs-corpus">[corpus : source 2 de 256]</span><br><span class="rs-statut">Statut : reproduit par contre_exemple.py le 3 décembre 2026. Ligne imprimée : <code>comptes [48, 48, 48]</code>. Script : <a href="https://anibal-amiot.com/code/contre_exemple.html">contre_exemple.py</a>.</span></li>
+<li><strong>types de motifs N = 6, 12, 18, 24, 30 ; 4 096 orientations</strong> <span class="rs-corpus">[corpus : types de motifs N = 6 à 30]</span><br><span class="rs-statut">Statut : reproduit par verifier_type_motifs.py le 3 décembre 2026. Ligne imprimée : <code>N=6: 100 champs construits, tiers, demi-deplacement et loi de Fourier verifies.</code>. Script : <a href="https://anibal-amiot.com/code/verifier_type_motifs.html">verifier_type_motifs.py</a>.</span></li>
+<li><strong>256 sources reconstruites, 64 classes de miroir, 524 288 témoins à l&#39;ordre 18</strong> <span class="rs-corpus">[corpus : 256 sources d&#39;ordre 6]</span><br><span class="rs-statut">Statut : reproduit par audit_independent.py le 3 décembre 2026. Ligne imprimée : <code>&quot;exact_reference_match&quot;: 256</code>. Script : <a href="https://anibal-amiot.com/code/audit_independent.html">audit_independent.py</a>.</span></li>
+<li><strong>256 grilles, 128 paires, 64 classes ; SHA-256 61fc8864…</strong> <span class="rs-corpus">[corpus : corpus de référence de 256 grilles]</span><br><span class="rs-statut">Statut : reproduit par corpus_256.mjs le 3 décembre 2026. Ligne imprimée : <code>OK    corpus : 256 grilles (4 paires de familles × 64 hexagrammes), 128 paires {motif, négatif}, 64 classes à translation torique près ; 72 sombres / 72 clairs et lecture inversée par le décalage (6, 6) sur 256 sur 256.</code>. Script : <a href="https://anibal-amiot.com/code/corpus_256.html">corpus_256.mjs</a>.</span></li>
+<li><strong>172 motifs à l&#39;ordre 18 (tiers sectoriels)</strong> <span class="rs-corpus">[corpus : Unified Patterns v2.19, ordre 18]</span><br><span class="rs-statut">Statut : compte de l&#39;auteur, non reproduit par un script du dépôt.</span></li>
+<li><strong>379 920 = 16 × 23 745 à l&#39;ordre 30</strong> <span class="rs-corpus">[corpus : Unified Patterns v2.19, ordre 30]</span><br><span class="rs-statut">Statut : compte de l&#39;auteur, non reproduit par un script du dépôt.</span></li>
+</ul>
+<p lang="en"><em>Scripts and data for &quot;From Ansate Crosses to Unified Patterns&quot; (v0.16) and Unified Patterns v2.19</em></p>
+<h2>Termes de l'auteur</h2>
+<ul class="rs-liste">
+<li><a href="https://anibal-amiot.com/lexique.html#unifie-pattern-unifie">unifié / pattern unifié</a> : Un motif de 12 × 12 est dit unifié si le translater d&#39;une demi-période — six cases dans les deux directions — revient à échanger ses deux images génératrices. <span class="rs-statut">(défini par l&#39;auteur, Anibal Amiot, 3 déc. 2026, 3 décembre 2026 ; lexique, entrée en français)</span></li>
+<li><a href="https://anibal-amiot.com/lexique.html#demi-decalage-demi-periode">demi-décalage / demi-période</a> : Un motif de 12 × 12 est dit unifié si le translater d&#39;une demi-période — six cases dans les deux directions — revient à échanger ses deux images génératrices. <span class="rs-statut">(défini par l&#39;auteur, 3 décembre 2026 ; lexique, entrée en français)</span></li>
+<li><a href="https://anibal-amiot.com/lexique.html#grammaire-a-six-niveaux">grammaire à six niveaux</a> : Un cube (même teinte fixe, même socle : tools/orbites_produits_quatre_axes.py) PORTE la grammaire s&#39;il existe une carte de six niveaux <span class="rs-statut">(défini dans le code ou les données, 28 novembre 2026 ; lexique, entrée en français)</span></li>
+<li><a href="https://anibal-amiot.com/lexique.html#tiers-sectoriels">tiers sectoriels</a> : On partage l&#39;octant 0 ≤ y ≤ x, x + y ≤ n par des rayons issus du centre. Dans chaque secteur, les trois teintes occupent trois aires égales, avec une dominance périphérique non constante. Les coupes font partie de la définition du corpus (à l&#39;ordre 18, y = x/2 ; à l&#39;ordre 30, coupes en (24,6), (21,9), (18,12)). À distinguer des tiers régionaux (un tiers de l&#39;aire par teinte dans le losange |x|+|y| ≤ r, Proposition 19) et de la loi du tiers (6/6/12/12 → 12/12/12). Comptes : ordre 18, 172 motifs ; ordre 30, 379 920 = 16 × 23 745. <span class="rs-statut">(défini par l&#39;auteur, Anibal Amiot, 3 déc. 2026 — version de travail, non publiée, 3 décembre 2026 ; lexique, entrée en français)</span></li>
+<li><a href="https://anibal-amiot.com/lexique.html#loi-du-tiers">loi du tiers</a> : mon expression d&#39;un principe pour le choix du 6/6/12/12 dans un carré de six et aboutir à mes 8 ou 16 carrés magiques unified patterns, qui généralise et un critère des unified patterns <span class="rs-statut">(défini par l&#39;auteur, Anibal Amiot, 3 déc. 2026, 3 décembre 2026 ; lexique, entrée en français)</span></li>
+<li><a href="https://anibal-amiot.com/lexique.html#grille-parfaite">grille parfaite</a> : Cas particulier d&#39;unified pattern, en trois niveaux : (1) unifié : g ∘ σ = π ∘ g ; (2) admissible : unifié, invariant par les quatre miroirs (groupe H d&#39;ordre 8) et 48 cases de chaque teinte ; (3) parfaite : admissible avec une lecture binaire de 576 bits définie, ce qui force 72 cases claires et 72 foncées. <span class="rs-statut">(défini par l&#39;auteur, Anibal Amiot, 3 déc. 2026, 3 décembre 2026 ; lexique, entrée en français)</span></li>
+</ul>
+<h2>Dépendances : travaux cités ou prolongés</h2>
+<ul class="rs-liste">
+<li><a href="https://anibal-amiot.com/travaux/livree-hermes.html">La Livrée d&#39;Hermès</a> / <span lang="en">La Livrée d&#39;Hermès</span></li>
+<li><a href="https://anibal-amiot.com/travaux/note-jma-demi-decalage.html">Un critère de demi-décalage pour les grilles 12 × 12 à trois couleurs, et sa restriction au cube (A Half-Shift Criterion on Three-Colour 12×12 Grids, and Its Restriction on the Cube)</a> / <span lang="en">A Half-Shift Criterion on Three-Colour 12×12 Grids, and Its Restriction on the Cube</span></li>
+<li><a href="https://anibal-amiot.com/travaux/jeu-unifie-96.html">La Livrée d&#39;Hermès — Jeu unifié de 96 plaques</a> / <span lang="en">La Livrée d&#39;Hermès — Unified set of 96 plates</span></li>
+<li><a href="https://anibal-amiot.com/travaux/formes-288.html">Les 288 formes à quatre axes des pavages 12 × 12 à trois couleurs — La Livrée d&#39;Hermès (données, images et scripts)</a> / <span lang="en">The 288 four-axis forms of three-colour 12×12 tilings — La Livrée d&#39;Hermès (data, images and scripts)</span></li>
+<li><a href="https://anibal-amiot.com/travaux/axes-chladni-v216.html">Axes et lignes de niveau d&#39;un système de motifs Jacquard — deux notes (note Chladni étendue, version 2.16)</a> / <span lang="en">Axes and Level Sets of a Jacquard Pattern System — two companion notes (expanded Chladni note, version 2.16)</span></li>
+<li><a href="https://anibal-amiot.com/travaux/plaques-360.html">Chapitre VIII — Le Jeu : les 360 plaques ajourées de La Livrée d&#39;Hermès</a> / <span lang="en">Chapter VIII — The Game: the 360 openwork plates of La Livrée d&#39;Hermès</span></li>
+<li><a href="https://anibal-amiot.com/travaux/croix-ansee-mm.html">La croix ansée : une méthode auto-constructive pour les carrés magiques d&#39;ordre 6 (The Ansate Cross: A Self-Constructing Method for Order-6 Magic Squares)</a> / <span lang="en">The Ansate Cross: A Self-Constructing Method for Order-6 Magic Squares</span></li>
+</ul>
+<h2>Scripts liés</h2>
+<ul class="rs-liste">
+<li><a href="https://anibal-amiot.com/code/verify_quotients.html">verify_quotients.py</a> : Compte les classes des 512 grilles sous le demi-décalage σ, sous le renommage des teintes et sous le groupe Γ (8 symétries du carré × σ × S3). <span lang="en">/ Counts the classes of the 512 grids under the half-shift σ, under renaming of tints and under the group Γ (8 symmetries of the square × σ × S3).</span></li>
+<li><a href="https://anibal-amiot.com/code/audit_assemblage.html">audit_assemblage.py</a> : Vérifie que, parmi les 256 sources d&#39;ordre 6, les assemblages unifiés (équilibre 48 + transposition) sont exactement ceux à couverture monochrome : 64 classes à quatre phases, 64 sources, 16 classes sélectionnées. <span lang="en">/ Checks that, among the 256 order-6 sources, the unified assemblies (balance 48 + transposition) are exactly those with monochrome cover: 64 four-phase classes, 64 sources, 16 selected classes.</span></li>
+<li><a href="https://anibal-amiot.com/code/correspondance16.html">correspondance16.py</a> : Retrouve, pour chacun des 16 représentants, la famille D*, le mot n, le renommage et les 144 cellules annoncés par le tableau de l&#39;article. <span lang="en">/ Finds, for each of the 16 representatives, the family D*, the word n, the renaming and the 144 cells stated in the article table.</span></li>
+<li><a href="https://anibal-amiot.com/code/contre_exemple.html">contre_exemple.py</a> : Montre que la source 2, équilibrée (48/48/48), n&#39;admet aucune permutation globale de teintes qui l&#39;unifie : aucun témoin global. <span lang="en">/ Shows that source 2, balanced (48/48/48), admits no global tint permutation that unifies it: no global witness.</span></li>
+<li><a href="https://anibal-amiot.com/code/check_six_levels.html">check_six_levels.py</a> : Construit les 512 grilles de la grammaire à six niveaux (8 paires, 512 mots) et vérifie l&#39;équilibre 48/48/48 et le demi-décalage par transposition. <span lang="en">/ Builds the 512 grids of the six-level grammar (8 pairs, 512 words) and checks the 48/48/48 balance and the half-shift as a transposition.</span></li>
+<li><a href="https://anibal-amiot.com/code/verifier_type_motifs.html">verifier_type_motifs.py</a> : Construit des champs aléatoires (graine 20261203) pour N = 6, 12, 18, 24, 30 et vérifie les tiers, le demi-déplacement et la loi de Fourier ; reconstruit les 2^12 = 4 096 orientations pour N = 6. <span lang="en">/ Builds random fields (seed 20261203) for N = 6, 12, 18, 24, 30 and checks the thirds, the half-displacement and the Fourier law; rebuilds the 2^12 = 4,096 orientations for N = 6.</span></li>
+<li><a href="https://anibal-amiot.com/code/figures_v014.html">figures_v014.py</a> : Calcule les huit effets des figures 4 et 5 (graine 20261203) et écrit les planches JSON et les deux SVG ; l&#39;export PNG exige `inkscape`. <span lang="en">/ Computes the eight effects of figures 4 and 5 (seed 20261203) and writes the JSON sheets and the two SVGs; the PNG export needs `inkscape`.</span></li>
+<li><a href="https://anibal-amiot.com/code/classify_code.html">classify_code.py</a> : Classe le corpus historique (256 champs normalisés) par le code à six traits et écrit classification-code-historique.json. <span lang="en">/ Classifies the historical corpus (256 normalised fields) with the six-trait code and writes classification-code-historique.json.</span></li>
+<li><a href="https://anibal-amiot.com/code/appartenance_historique.html">appartenance_historique.py</a> : Teste l&#39;appartenance d&#39;un champ à l&#39;ensemble des unified patterns historiques en coordonnées fixes ; rejette le témoin extérieur. <span lang="en">/ Tests whether a field belongs to the historical unified patterns in fixed coordinates; rejects the outside witness.</span></li>
+<li><a href="https://anibal-amiot.com/code/audit_independent.html">audit_independent.py</a> : Audit indépendant écrit à partir des énoncés de l&#39;article, sans les anciens constructeurs : reconstruit les 256 sources d&#39;ordre 6, leurs classes de miroir et transporte jusqu&#39;à l&#39;ordre 66 ; à l&#39;ordre 18, un témoin numérique par figure. <span lang="en">/ Independent audit written from the statements of the article, without the old constructors: rebuilds the 256 order-6 sources, their mirror classes, transports them up to order 66; at order 18, one numerical witness per figure.</span></li>
+<li><a href="https://anibal-amiot.com/code/lecture_binaire.html">lecture-binaire.js</a> : Bibliothèque de la lecture binaire d&#39;un motif tricolore (règle de l&#39;auteur du 3 octobre 2026) : les cases jaunes deviennent des triangles qui complètent la couleur la plus proche. <span lang="en">/ Library for the binary reading of a three-colour pattern (the author&#39;s rule of 3 October 2026): yellow cells become triangles that complete the nearest colour.</span></li>
+<li><a href="https://anibal-amiot.com/code/corpus_256.html">corpus_256.mjs</a> : Engendre et vérifie le corpus de référence : 256 grilles (4 paires de familles × 64 hexagrammes), 128 paires {motif, négatif}, 64 classes à translation torique près ; imprime son SHA-256. <span lang="en">/ Generates and checks the reference corpus: 256 grids (4 pairs of families × 64 hexagrams), 128 {pattern, negative} pairs, 64 classes up to torus translation; prints its SHA-256.</span></li>
+</ul>
+<h2>À compléter par l'auteur</h2>
+<ul class="rs-liste">
+<li>champ « is supplement to » vers Unified Patterns v2.19 : vide, ce dépôt n&#39;a pas de DOI</li>
+<li>figures 1, 2, 3 et 6 : PNG sans script, appariement établi d&#39;après les légendes de l&#39;article</li>
+</ul>
+<hr>
+<div lang="en">
+<h2>English</h2>
+<p><strong>Author</strong>: Anibal Edelberto Amiot (<a href="https://orcid.org/0009-0002-6414-9448">ORCID 0009-0002-6414-9448</a>) · <strong>Status</strong>: Published on Zenodo on 3 December 2026 (version 1.0), on the author&#39;s written decision (as of 3 December 2026) · <strong>DOI</strong>: version: <a href="https://doi.org/10.5281/zenodo.24789029">10.5281/zenodo.24789029</a> · all versions: <a href="https://doi.org/10.5281/zenodo.24789028">10.5281/zenodo.24789028</a> · <strong>Licence</strong>: AGPL-3.0-only (code) ; données CC BY-NC 4.0 ; textes CC BY 4.0</p>
+<h2>Summary</h2>
+<p class="rs-texte">Scripts and data that reproduce the counts of the article &#39;From Ansate Crosses to Unified Patterns&#39; (v0.16) and of Unified Patterns v2.19: the 512 grids of the six-level grammar, their classes under the half-shift, renaming of tints and the group Γ; the 64 compositions, the 64 sources with monochrome cover and the 16 selected classes; the correspondence of the sixteen representatives; the counter-example of source 2; the motif types for N = 6 to 30; the 256 reference sources; the 256-grid reference corpus. run_all.sh reruns them and prints OK or the discrepancy: 12 OK, 0 discrepancy, 1 not rerun (PNG export of figures 4 and 5, inkscape absent) with the Chladni v2.16 data; without it, 11 OK and 2 not rerun. The counts that no script reproduces are listed in LISEZMOI_statut.md.</p>
+<h2>Key numbers, each with its corpus and status</h2>
+<ul class="rs-nb">
+<li><strong>8 pairs, 512 words, 512 distinct grids; 48/48/48; 128 classes under renaming of tints</strong> <span class="rs-corpus">[corpus : 512 grids of the unified set]</span><br><span class="rs-statut">Status : reproduced by check_six_levels.py on 3 December 2026. Printed line : <code>Paires 8 mots 512 grilles distinctes 512 equilibre 48/48/48 et demi-decalage par transposition : tous verifies</code>. Script : <a href="https://anibal-amiot.com/code/check_six_levels.html">check_six_levels.py</a>.</span></li>
+<li><strong>512 distinct grids; 256 classes under σ; 128 under renaming; 128 classes of 4 under Γ</strong> <span class="rs-corpus">[corpus : 512 grids of the unified set]</span><br><span class="rs-statut">Status : reproduced by verify_quotients.py on 3 December 2026. Printed line : <code>grilles distinctes 512</code>. Script : <a href="https://anibal-amiot.com/code/verify_quotients.html">verify_quotients.py</a>.</span></li>
+<li><strong>64 compositions, 64 sources with monochrome cover, 16 selected classes</strong> <span class="rs-corpus">[corpus : 256 order-6 sources]</span><br><span class="rs-statut">Status : reproduced by audit_assemblage.py on 3 December 2026. Printed line : <code>classes à quatre phases 64 tailles [4]</code>. Script : <a href="https://anibal-amiot.com/code/audit_assemblage.html">audit_assemblage.py</a>.</span></li>
+<li><strong>16 of 16 representatives conform to the table</strong> <span class="rs-corpus">[corpus : 16 representatives]</span><br><span class="rs-statut">Status : reproduced by correspondance16.py on 3 December 2026. Printed line : <code>source   0 mot annoncé 15 renommage VOM -&gt; mots trouvés [15]</code>. Script : <a href="https://anibal-amiot.com/code/correspondance16.html">correspondance16.py</a>.</span></li>
+<li><strong>source 2: balance without unification; 0 compatible permutation out of 6</strong> <span class="rs-corpus">[corpus : source 2 of 256]</span><br><span class="rs-statut">Status : reproduced by contre_exemple.py on 3 December 2026. Printed line : <code>comptes [48, 48, 48]</code>. Script : <a href="https://anibal-amiot.com/code/contre_exemple.html">contre_exemple.py</a>.</span></li>
+<li><strong>motif types N = 6, 12, 18, 24, 30; 4,096 orientations</strong> <span class="rs-corpus">[corpus : motif types N = 6 to 30]</span><br><span class="rs-statut">Status : reproduced by verifier_type_motifs.py on 3 December 2026. Printed line : <code>N=6: 100 champs construits, tiers, demi-deplacement et loi de Fourier verifies.</code>. Script : <a href="https://anibal-amiot.com/code/verifier_type_motifs.html">verifier_type_motifs.py</a>.</span></li>
+<li><strong>256 sources rebuilt, 64 mirror classes, 524,288 witnesses at order 18</strong> <span class="rs-corpus">[corpus : 256 order-6 sources]</span><br><span class="rs-statut">Status : reproduced by audit_independent.py on 3 December 2026. Printed line : <code>&quot;exact_reference_match&quot;: 256</code>. Script : <a href="https://anibal-amiot.com/code/audit_independent.html">audit_independent.py</a>.</span></li>
+<li><strong>256 grids, 128 pairs, 64 classes; SHA-256 61fc8864…</strong> <span class="rs-corpus">[corpus : 256-grid reference corpus]</span><br><span class="rs-statut">Status : reproduced by corpus_256.mjs on 3 December 2026. Printed line : <code>OK    corpus : 256 grilles (4 paires de familles × 64 hexagrammes), 128 paires {motif, négatif}, 64 classes à translation torique près ; 72 sombres / 72 clairs et lecture inversée par le décalage (6, 6) sur 256 sur 256.</code>. Script : <a href="https://anibal-amiot.com/code/corpus_256.html">corpus_256.mjs</a>.</span></li>
+<li><strong>172 patterns at order 18 (sector thirds)</strong> <span class="rs-corpus">[corpus : Unified Patterns v2.19, order 18]</span><br><span class="rs-statut">Status : the author&#39;s count, not reproduced by a script of the repository.</span></li>
+<li><strong>379,920 = 16 × 23,745 at order 30</strong> <span class="rs-corpus">[corpus : Unified Patterns v2.19, order 30]</span><br><span class="rs-statut">Status : the author&#39;s count, not reproduced by a script of the repository.</span></li>
+</ul>
+</div>
+<p>Licence du texte de cette page : CC BY 4.0. Source des données : <a href="https://anibal-amiot.com/data/resumes.json">data/resumes.json</a>. <a href="https://anibal-amiot.com/travaux/tableau-resultats-scripts.html">Tableau compte → script → sortie attendue</a> · <a href="https://anibal-amiot.com/llms-full.txt">llms-full.txt</a></p>
+</div></div>
+</main>
+<!-- @main:end -->
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "SoftwareSourceCode",
+  "@id": "https://anibal-amiot.com/travaux/scripts-unified.html",
+  "url": "https://anibal-amiot.com/travaux/scripts-unified.html",
+  "name": "Scripts et données de « From Ansate Crosses to Unified Patterns » (v0.16) et de Unified Patterns v2.19",
+  "alternateName": "Scripts and data for \"From Ansate Crosses to Unified Patterns\" (v0.16) and Unified Patterns v2.19",
+  "inLanguage": [
+    "fr",
+    "en"
+  ],
+  "author": {
+    "@type": "Person",
+    "name": "Anibal Edelberto Amiot",
+    "identifier": "https://orcid.org/0009-0002-6414-9448",
+    "url": "https://orcid.org/0009-0002-6414-9448",
+    "sameAs": [
+      "https://orcid.org/0009-0002-6414-9448",
+      "https://anibal-amiot.com/a-propos.html#anibal-amiot"
+    ]
+  },
+  "creator": {
+    "@type": "Person",
+    "name": "Anibal Edelberto Amiot",
+    "identifier": "https://orcid.org/0009-0002-6414-9448",
+    "url": "https://orcid.org/0009-0002-6414-9448",
+    "sameAs": [
+      "https://orcid.org/0009-0002-6414-9448",
+      "https://anibal-amiot.com/a-propos.html#anibal-amiot"
+    ]
+  },
+  "description": "Scripts and data that reproduce the counts of the article 'From Ansate Crosses to Unified Patterns' (v0.16) and of Unified Patterns v2.19: the 512 grids of the six-level grammar, their classes under the half-shift, renaming of tints and the group Γ; the 64 compositions, the 64 sources with monochrome cover and the 16 selected classes; the correspondence of the sixteen representatives; the counter-example of source 2; the motif types for N = 6 to 30; the 256 reference sources; the 256-grid reference corpus. run_all.sh reruns them and prints OK or the discrepancy: 12 OK, 0 discrepancy, 1 not rerun (PNG export of figures 4 and 5, inkscape absent) with the Chladni v2.16 data; without it, 11 OK and 2 not rerun. The counts that no script reproduces are listed in LISEZMOI_statut.md.",
+  "abstract": "Scripts et données qui reproduisent les comptes de l'article « From Ansate Crosses to Unified Patterns » (v0.16) et de Unified Patterns v2.19 : les 512 grilles de la grammaire à six niveaux, leurs classes sous le demi-décalage, le renommage des teintes et le groupe Γ ; les 64 compositions, les 64 sources à couverture monochrome et les 16 classes sélectionnées ; la correspondance des seize représentants ; le contre-exemple de la source 2 ; les types de motifs pour N = 6 à 30 ; les 256 sources de référence ; le corpus de référence de 256 grilles. run_all.sh les relance et affiche OK ou l'écart : 12 OK, 0 écart, 1 non relancé (export PNG des figures 4 et 5, inkscape absent) avec les données Chladni v2.16 ; sans elles, 11 OK et 2 non relancés. Les comptes qu'aucun script ne reproduit sont listés dans LISEZMOI_statut.md.",
+  "identifier": "https://doi.org/10.5281/zenodo.24789029",
+  "sameAs": [
+    "https://doi.org/10.5281/zenodo.24789029",
+    "https://doi.org/10.5281/zenodo.24789028"
+  ],
+  "license": "https://creativecommons.org/licenses/by-nc/4.0/",
+  "copyrightNotice": "AGPL-3.0-only (code) ; données CC BY-NC 4.0 ; textes CC BY 4.0",
+  "dateModified": "2026-12-03",
+  "datePublished": "2026-12-03",
+  "programmingLanguage": "Python",
+  "isBasedOn": [
+    "https://anibal-amiot.com/travaux/livree-hermes.html",
+    "https://anibal-amiot.com/travaux/note-jma-demi-decalage.html",
+    "https://anibal-amiot.com/travaux/jeu-unifie-96.html",
+    "https://anibal-amiot.com/travaux/formes-288.html",
+    "https://anibal-amiot.com/travaux/axes-chladni-v216.html",
+    "https://anibal-amiot.com/travaux/plaques-360.html",
+    "https://anibal-amiot.com/travaux/croix-ansee-mm.html"
+  ],
+  "hasPart": [
+    "https://anibal-amiot.com/code/verify_quotients.html",
+    "https://anibal-amiot.com/code/audit_assemblage.html",
+    "https://anibal-amiot.com/code/correspondance16.html",
+    "https://anibal-amiot.com/code/contre_exemple.html",
+    "https://anibal-amiot.com/code/check_six_levels.html",
+    "https://anibal-amiot.com/code/verifier_type_motifs.html",
+    "https://anibal-amiot.com/code/figures_v014.html",
+    "https://anibal-amiot.com/code/classify_code.html",
+    "https://anibal-amiot.com/code/appartenance_historique.html",
+    "https://anibal-amiot.com/code/audit_independent.html",
+    "https://anibal-amiot.com/code/lecture_binaire.html",
+    "https://anibal-amiot.com/code/corpus_256.html"
+  ]
+}
+</script>
+</div>
+<!-- @navtiles:start — engendré depuis scripts/nav-tiles.js, ne pas éditer ici (voir scripts/build-header.js) -->
+<div class="note">
+    <div class="nav-tiles nav-tiles-accueil nav-fixes">
+      <a class="nav-tile" href="../index.html"><img class="nav-tile-icon" src="../assets/nav-icons/accueil.png" alt="" width="72" height="72" loading="lazy"><span class="nav-tile-body"><span class="nav-tile-label">Accueil</span><span class="nav-tile-excerpt">Le livre, ses planches et l'ensemble des outils.</span></span></a>
+      <a class="nav-tile" href="../articles.html"><img class="nav-tile-icon" src="../assets/nav-icons/articles.png" alt="" width="72" height="72" loading="lazy"><span class="nav-tile-body"><span class="nav-tile-label">Articles</span><span class="nav-tile-excerpt">Réflexions et recherches autour de La Livrée d'Hermès.</span></span></a>
+    </div>
+
+    <div class="footer-caduceus">
+      <picture><source srcset="../assets/logo-caducee-fixe.png" media="(prefers-reduced-motion: reduce)"><img src="../assets/logo-caducee.gif" alt="La Livrée d'Hermès" width="420" height="594" loading="lazy"></picture>
+    </div>
+    <a class="site-nav-btn" href="https://anibal-amiot.com/soutenir.html" style="display:inline-block; margin:14px 0;" title="Soutenez la Livrée d'Hermès à prix libre : tout reste libre sous CC BY-NC 4.0, votre soutien finance la suite du projet.">Devenir Soutien</a>
+
+    <nav class="nav-categories" aria-label="Pages du site">
+      <details class="nav-cat">
+        <summary><span class="nav-cat-titre">Galeries</span><span class="nav-cat-nombre">4</span></summary>
+        <ul>
+          <li><a href="../galerie-animations.html"><span class="nav-cat-label">Galerie d'animations</span><span class="nav-cat-texte">Les animations des collections de fonds, en six groupes : à regarder, à prévisualiser, à télécharger en MP4.</span></a></li>
+          <li><a href="../galerie-bicolore.html"><span class="nav-cat-label">Galerie bicolore</span><span class="nav-cat-texte">142 motifs bicolores engendrés par les axes et fermés sur le cube — maille, pavage, export.</span></a></li>
+          <li><a href="../galerie-patterns-unifies.html"><span class="nav-cat-label">Galerie tricolore</span><span class="nav-cat-texte">Patterns unifiés, engendrés par mélange de teintes — sélectionnez un motif pour voir son pavage.</span></a></li>
+          <li><a href="../fonds-ecran.html"><span class="nav-cat-label">Défilé</span><span class="nav-cat-texte">Le Défilé enchaîne les motifs en plein écran, au rythme du son ou d’un minuteur réglable : choisissez une catégorie, puis lancez.</span></a></li>
+        </ul>
+      </details>
+      <details class="nav-cat">
+        <summary><span class="nav-cat-titre">Animations</span><span class="nav-cat-nombre">3</span></summary>
+        <ul>
+          <li><a href="../galerie-animations.html"><span class="nav-cat-label">Galerie d'animations</span><span class="nav-cat-texte">Les animations des collections de fonds, en six groupes : à regarder, à prévisualiser, à télécharger en MP4.</span></a></li>
+          <li><a href="../fonds-ecran.html"><span class="nav-cat-label">Fond d'écran</span><span class="nav-cat-texte">Fonds d'écran textiles plein écran, réactifs au son ou en mode méditatif à rythme réglable.</span></a></li>
+          <li><a href="../musique-chladni.html"><span class="nav-cat-label">Voir sa musique</span><span class="nav-cat-texte">Choisissez un morceau, un fichier ou le micro : la page cherche le motif de La Livrée d’Hermès dont le spectre ressemble le plus à celui du son.</span></a></li>
+        </ul>
+      </details>
+      <details class="nav-cat">
+        <summary><span class="nav-cat-titre">Tirages</span><span class="nav-cat-nombre">4</span></summary>
+        <ul>
+          <li><a href="../tirage-livree-hermes.html"><span class="nav-cat-label">Tirage du Yi King</span><span class="nav-cat-texte">Tirez un hexagramme au hasard et découvrez son carré, ou parcourez l'échiquier des 64 mutations.</span></a></li>
+          <li><a href="../360-calques.html"><span class="nav-cat-label">360 calques</span><span class="nav-cat-texte">Tirez et téléchargez les calques d'impression, prêts à imprimer.</span></a></li>
+          <li><a href="../telechargements.html"><span class="nav-cat-label">Motifs SVG</span><span class="nav-cat-texte">Téléchargez les calques d'impression en 4 catégories de combinaisons de traits, au format SVG.</span></a></li>
+          <li><a href="../hexagrammes/"><span class="nav-cat-label">Hexagrammes</span><span class="nav-cat-texte">Les 64 hexagrammes du Yi-King : jugement, trigrammes et carré magique pour chacun.</span></a></li>
+        </ul>
+      </details>
+      <details class="nav-cat">
+        <summary><span class="nav-cat-titre">Outils créatifs</span><span class="nav-cat-nombre">8</span></summary>
+        <ul>
+          <li><a href="../creation-motifs-yi-king.html"><span class="nav-cat-label">Créer un motif</span><span class="nav-cat-texte">Composez vos propres motifs textiles à partir des 60 images du Yi King.</span></a></li>
+          <li><a href="../bicolore.html"><span class="nav-cat-label">Motifs bicolores</span><span class="nav-cat-texte">Composez une cellule 12×12, six niveaux, chacun sa famille et sa teinte.</span></a></li>
+          <li><a href="../creation-bicolore-v2.html"><span class="nav-cat-label">Motifs bicolores v2</span><span class="nav-cat-texte">La seconde découpe des diagonales (YA/AY), vocabulaire et statuts du demi-décalage — à côté de l’outil v1.</span></a></li>
+          <li><a href="../encodeur.html"><span class="nav-cat-label">Encodeur</span><span class="nav-cat-texte">Encodage stéganographique géométrique par double référent, croix ansée et Jacquard.</span></a></li>
+          <li><a href="../carter-demo.html"><span class="nav-cat-label">Carter Random</span><span class="nav-cat-texte">Démo interactive : la grille et les référents dérivés de la clé.</span></a></li>
+          <li><a href="../unified-patterns.html"><span class="nav-cat-label">Magic quadricolore</span><span class="nav-cat-texte">Les 64 motifs des hexagrammes, personnalisables et téléchargeables en haute résolution.</span></a></li>
+          <li><a href="../chladni.html"><span class="nav-cat-label">Cymatique</span><span class="nav-cat-texte">Le pavage dont la fréquence spatiale se rapproche le plus du son que vous émettez.</span></a></li>
+          <li><a href="../outils.html"><span class="nav-cat-label">Outils</span><span class="nav-cat-texte">Tous les outils interactifs du site, réunis en un seul endroit.</span></a></li>
+        </ul>
+      </details>
+      <details class="nav-cat" open>
+        <summary><span class="nav-cat-titre">À propos du projet</span><span class="nav-cat-nombre">8</span></summary>
+        <ul>
+          <li><a href="../la-livree-d-hermes.html"><span class="nav-cat-label">Le traité</span><span class="nav-cat-texte">Le traité et ses éditions traduites, les hexagrammes et le lexique.</span></a></li>
+          <li><a href="../a-propos.html"><span class="nav-cat-label">À propos</span><span class="nav-cat-texte">L'auteur et son livre, au croisement de la philosophie, des mathématiques et des sciences appliquées.</span></a></li>
+          <li><a href="../lexique.html"><span class="nav-cat-label">Lexique</span><span class="nav-cat-texte">Dix notions clés pour comprendre La Livrée d'Hermès.</span></a></li>
+          <li><a href="../profil.html"><span class="nav-cat-label">Profil documentaire</span><span class="nav-cat-texte">Brevets et 63 dessins et modèles déposés à l'INPI, couvrant les carrés d'ordre 12.</span></a></li>
+          <li><a href="../contact.html"><span class="nav-cat-label">Contact</span><span class="nav-cat-texte">Contactez l'auteur pour un projet ou une commande de motifs et tirages textiles.</span></a></li>
+          <li><a href="../soutenir.html"><span class="nav-cat-label">Soutenir</span><span class="nav-cat-texte">Soutenir La Livrée d'Hermès à prix libre : le site et son contenu restent gratuits.</span></a></li>
+          <li><a href="../chiffres-et-sources.html"><span class="nav-cat-label">Chiffres et sources</span><span class="nav-cat-texte">Chaque chiffre du site, le script qui le reproduit et la ligne qu'il imprime.</span></a></li>
+          <li><a href="../travaux.html"><span class="nav-cat-label">Travaux</span><span class="nav-cat-texte">Les dépôts, le code et les articles soumis, chacun horodaté et ouvert.</span></a></li>
+        </ul>
+      </details>
+    </nav>
+
+    <div class="center-logo-slot center-logo-slot-bottom">
+      <picture><source srcset="../assets/logo-static-fixe.png" media="(prefers-reduced-motion: reduce)"><img src="../assets/logo-static.gif" alt="La Livrée d'Hermès" width="176" height="176" loading="lazy"></picture>
+    </div>
+
+    <div class="credit-line">
+      <span>© <span id="credit-year">2026</span> Anibal Edelberto Amiot — CC BY-NC 4.0</span>
+      <span class="credit-sep">·</span>
+      <span>Créé en collaboration avec Claude</span>
+    </div>
+
+    <div class="footer-title-logo">
+      <img src="../assets/title-logo-footer.png" alt="La Livrée d'Hermès" width="264" height="65" loading="lazy">
+    </div>
+  </div>
+<!-- @navtiles:end -->
+<!-- @footer:start — engendré depuis includes/, ne pas éditer ici (voir scripts/build-header.js) -->
+<footer class="site-footer">
+  <nav class="site-footer-nav" aria-label="Pied de page">
+    <a href="../">Accueil</a>
+    <a href="../la-livree-d-hermes.html">Le traité</a>
+    <a href="../hexagrammes/">Hexagrammes</a>
+    <a href="../fr/motifs/">Motifs</a>
+    <a href="../lexique.html">Lexique</a>
+    <a href="../articles.html">Articles</a>
+    <a href="../outils.html">Outils</a>
+    <a href="../a-propos.html">À propos</a>
+    <a href="../profil.html">Profil documentaire</a>
+    <a href="../travaux.html">Travaux</a>
+    <a href="../research/" hreflang="en">État des travaux (en anglais)</a>
+    <a href="../contact.html">Contact</a>
+    <a href="../soutenir.html">Soutenir</a>
+    <a href="../recherche.html">Rechercher</a>
+  </nav>
+  <p class="site-footer-agents">
+    <a href="https://anibal-amiot.com/llms.txt">llms.txt</a>
+    · <a href="https://anibal-amiot.com/sitemap.xml">sitemap.xml</a>
+    · <a href="https://anibal-amiot.com/robots.txt">robots.txt</a>
+    · <a href="https://anibal-amiot.com/chiffres-et-sources.html">chiffres-et-sources.html</a>
+    · <a href="https://anibal-amiot.com/travaux.html">travaux.html</a>
+    · <a href="https://anibal-amiot.com/lexique.html">lexique.html</a>
+    · <a href="https://anibal-amiot.com/pour-les-agents.html" hreflang="fr">pour-les-agents.html</a> (fr)
+  </p>
+  <p class="site-footer-licence">
+    Contenus sous <a href="https://creativecommons.org/licenses/by-nc/4.0/" rel="license noopener" target="_blank">CC BY-NC 4.0</a>
+    · code sous AGPL v3, licence commerciale sur demande
+    · <a href="https://doi.org/10.5281/zenodo.22722485" rel="noopener" target="_blank">DOI 10.5281/zenodo.22722485</a>
+  </p>
+</footer>
+<!-- @footer:end -->
+</body>
+</html>

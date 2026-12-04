@@ -19,6 +19,8 @@ const ROOT = path.resolve(__dirname, '..');
 const lire = (f) => fs.readFileSync(path.join(ROOT, f), 'utf8');
 const RES = JSON.parse(lire('data/resultats-etablis.json'));
 const QR = JSON.parse(lire('data/llms-full-qr.json'));
+const { texteLlms } = require('./build-resumes.js');
+const resumes = texteLlms().replace(/^### /gm, '#### ').replace(/^## /gm, '### ');
 const L = livres();
 const parues = L.filter((l) => l.pret);
 const enPrep = L.filter((l) => !l.pret);
@@ -69,6 +71,8 @@ ${resultats('fr')}
 ### Travaux déposés (DOI Zenodo)
 
 ${travaux}
+
+${resumes}
 
 ### Questions et réponses
 

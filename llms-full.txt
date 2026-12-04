@@ -94,6 +94,22 @@ Statuts tels que dans https://anibal-amiot.com/data/resultats-etablis.json ; lis
 - Règle des miroirs à l'ordre 12, ensemble par ensemble : 0 désaccord sur les 8 192 graines qui pavent — vérifié (relancé en CI)
 - Le corpus binaire des animations : 256 grilles, 128 paires {motif, négatif}, 64 classes — vérifié (relancé en CI)
 - Le corpus de 256 grilles est déposé sur Zenodo : DOI du concept et de la version 1.0 — vérifié (relancé en CI)
+- La convention des six traits : trait k = niveau k de la carte, du centre vers le bord — vérifié (relancé en CI)
+- Les formes à quatre axes de miroir : 7 104 couches centrées sur la carte, 3 552 formes, dont les 32 du corpus — vérifié (relancé en CI)
+- Les formes à quatre axes à la lecture binaire : 288 couples parfaits, 288 formes (32 du corpus, 256 nouvelles), 5 socles — vérifié (relancé en CI)
+- Les formes à quatre axes, axes entre les cases et sur le milieu des cases : 76 992 grilles, 3 488 formes à la lecture binaire (288 + 3 200), couverture spectrale — vérifié (relancé en CI)
+- Les 3 200 formes à quatre axes sur le milieu des cases se ferment sur un cube : 6 400 grilles parfaites, toutes fermées sous toutes les bascules d'unités, 15 socles, 50 400 cartes de six niveaux possibles — vérifié (relancé en CI)
+- Les formes à quatre axes à la lecture binaire : orbites des bascules de niveaux, loi affine sur les niveaux, produits (576 grilles entre les cases, 6 400 sur le milieu des cases) — vérifié (relancé en CI)
+- Codage à six traits des cubes à quatre axes : 20 cubes, 109 familles de 64 grilles (9 entre les cases, 100 sur le milieu des cases), soit 109 familles de 32 formes — vérifié (relancé en CI)
+- Quels cubes à quatre axes portent la grammaire à six niveaux : 1 cube entre les cases (720 cartes sur 720) et 5 cubes sur le milieu des cases (2 160 cartes sur 50 400 chacun) ; 672 formes, dont 640 hors des 288 — vérifié (relancé en CI)
+- 6 400 grilles parfaites sur 15 cubes — vérifié (journal du dépôt)
+- 576 grilles parfaites sur 5 cubes — vérifié (journal du dépôt)
+- 3 488 formes distinctes — vérifié (journal du dépôt)
+- 3 200 formes — vérifié (journal du dépôt) — https://doi.org/10.5281/zenodo.24708018,
+- 288 formes — vérifié (journal du dépôt) — https://doi.org/10.5281/zenodo.24689476,
+- Teinte fixe du corpus : coque K = 32, poids 0,5 — affirmé — https://doi.org/10.5281/zenodo.24631961
+- Teinte fixe du corpus : coque K = 128, poids 0,5 — affirmé — https://doi.org/10.5281/zenodo.24631961
+- Spectres du corpus : 96, 285 et 3 200 contrastes distincts — vérifié (journal du dépôt)
 
 ### Travaux déposés (DOI Zenodo)
 
@@ -106,8 +122,11 @@ https://anibal-amiot.com/en/works/
   Abstract (verbatim from the Zenodo record) and metadata: https://anibal-amiot.com/travaux/la-livree-d-hermes/
 - Chapitre VIII — Le Jeu : Les 360 plaques ajourées de La Livrée d'Hermès (V3.1) (dataset, version 3.1): https://doi.org/10.5281/zenodo.23189275
   Abstract (verbatim from the Zenodo record) and metadata: https://anibal-amiot.com/travaux/chapitre-viii-le-jeu/
-- The Ansate Cross: Even-Order Realisation and Singly Even Colour Symmetry (preprint, version 223): https://doi.org/10.5281/zenodo.23269974
+- La Livrée d'Hermès — Jeu unifié de 96 plaques (dataset, version 1.0): https://doi.org/10.5281/zenodo.24508469
+  The 96 plates of the unified set, drawn from the full catalogue of 360 stencils, compose 512 unified grids (256 phase pairs); SVG, STL and 3MF models, manifest and drawing protocol.
+- The Ansate Cross: Even-Order Realisation and Singly Even Colour Symmetry (preprint, version 223.1): https://doi.org/10.5281/zenodo.23269974
   A pointwise four-class protocol for even-order magic squares: a common realisation theorem, the strict case, colour symmetry at singly even orders 6t (t odd), and growth by a periodic antipodal support. English and French, revision 223.
+  Abstract (verbatim from the Zenodo record) and metadata: https://anibal-amiot.com/travaux/ansate-cross-even-order-realisation/
 - Strict Log-Concavity Across All Scales for Exact-Height Plane Binary Trees (preprint, version 1.0.0): https://doi.org/10.5281/zenodo.23102264
   Working preprint: for every sufficiently large height h, the coefficient column counting plane binary trees of exact height h is strictly log-concave on its whole interior. Confirmed by exact computation up to h = 16; not yet read by a specialist.
   Abstract (verbatim from the Zenodo record) and metadata: https://anibal-amiot.com/travaux/strict-log-concavity/
@@ -117,7 +136,7 @@ https://anibal-amiot.com/en/works/
 - One Object, Three Descriptions: Axes, Images and Grids of a Jacquard Pattern System (preprint, version 1.4.0): https://doi.org/10.5281/zenodo.22986529
   The three descriptions of the pattern system (axes, loom images, level sets of a square-plate eigenmode) present one finite structure, checked exhaustively on the sixty published images.
   Abstract (verbatim from the Zenodo record) and metadata: https://anibal-amiot.com/travaux/one-object-three-descriptions/
-- Axes and Level Sets of a Jacquard Pattern System — two companion notes (preprint, version 2.15): https://doi.org/10.5281/zenodo.22965031
+- Axes and Level Sets of a Jacquard Pattern System — two companion notes (preprint, version 2.16): https://doi.org/10.5281/zenodo.22965031
   The vocabulary of axes generated by an inverse doubling (note [A]), and its identification with the level sets of a square-plate eigenmode (note [P]).
   Abstract (verbatim from the Zenodo record) and metadata: https://anibal-amiot.com/travaux/axes-and-level-sets/
 - Parity Figures as Moiré: What Is Exact and What Is Not (preprint, version 1.0.1): https://doi.org/10.5281/zenodo.22967584
@@ -126,15 +145,386 @@ https://anibal-amiot.com/en/works/
 - Number of subsets of Z/nZ closed under negation and doubling: terms to n = 200 and program (dataset, version 1.0): https://doi.org/10.5281/zenodo.22991226
   The terms P_n(1) for n = 1 to 200 and the program that computes them: the number of subsets of Z/nZ closed under negation and doubling.
   Abstract (verbatim from the Zenodo record) and metadata: https://anibal-amiot.com/travaux/subsets-closed-under-negation-and-doubling/
-- Data and verification scripts for « A half-shift criterion on three-colour 12×12 grids » (code and data, version 2.20): https://doi.org/10.5281/zenodo.22862110
+- Data and verification scripts for « A half-shift criterion on three-colour 12×12 grids » (code and data, version 4.0): https://doi.org/10.5281/zenodo.22862110
   Data and scripts of the paper on 12 × 12 grids, submitted to the Journal of Mathematics and the Arts.
   Abstract (verbatim from the Zenodo record) and metadata: https://anibal-amiot.com/travaux/half-shift-criterion-scripts/
+- The 288 four-axis forms of three-colour 12×12 tilings — La Livrée d'Hermès (data, images and scripts) (dataset, version 1.3): https://doi.org/10.5281/zenodo.24594284
+  The family of 288 three-colour 12 × 12 tilings with four mirror axes, a single motif, 48 / 48 / 48 cells per colour, readable by the binary reading of the corpus: 32 forms of the corpus and 256 new ones; JSON and CSV data, one SVG per form, three sheets and the scripts that recompute them.
+  Abstract (verbatim from the Zenodo record) and metadata: https://anibal-amiot.com/travaux/four-axis-forms-288/
 - The Ansate Cross — verification code for a self-constructing method of order-6 magic squares (code and data, version 4.0.1): https://doi.org/10.5281/zenodo.22866061
   Scripts and data of the paper on the ansate cross, submitted to Mathematics Magazine: the 256 order-6 magic squares, the 64 order-12 assemblies and the exhaustive enumeration of admissible colourings.
   Abstract (verbatim from the Zenodo record) and metadata: https://anibal-amiot.com/travaux/ansate-cross-code/
 - La Livrée d'Hermès — Progress report, September 2026 (report, version 2026.11.05): https://doi.org/10.5281/zenodo.22945021
   State of the work, in English with a French version: two papers under review, the deposited notes, twelve theorems stated plainly.
   Abstract (verbatim from the Zenodo record) and metadata: https://anibal-amiot.com/travaux/progress-report-september-2026/
+- The Ansate Cross: Even-Order Realisation and Singly Even Colour Symmetry — verification scripts (code and data, version 1.0.0): https://doi.org/10.5281/zenodo.24706381
+  The verification scripts of the paper on even-order magic squares: the independent order-six audit, the grids of orders 18 and 30, the check of manuscript v3.5.
+- The 3,200 four-axis forms of three-colour 12×12 tilings with axes through cell centres — complete dataset (non-commercial use only) (dataset, version 1.0.0): https://doi.org/10.5281/zenodo.24708017
+  The 3,200 three-colour 12 × 12 forms with four mirror axes through cell centres: 6,400 perfect grids, 100 families of 32 forms (text, JSON, CSV).
+- Geometric one-time pad protocol — verification code (code and data, version 1.0.7): https://doi.org/10.5281/zenodo.24708069
+  The verification code of the geometric one-time pad: parity codes, HMAC-SHA-256 tag, protocol tests.
+- Scripts and data for "From Ansate Crosses to Unified Patterns" (v0.16) and Unified Patterns v2.19 (code and data, version 1.0): https://doi.org/10.5281/zenodo.24789028
+  The scripts and data that reproduce the counts of the article “From Ansate Crosses to Unified Patterns” (v0.16) and of Unified Patterns v2.19: the 512 grids of the six-level grammar, their classes, the 64 compositions, the 16 selected classes, the counter-example of source 2 and the 256-grid corpus; run_all.sh reruns them.
+- A Geometric One-Time Pad on Unified Grids: Passive Secrecy, Key Management and Replay Rejection (article, version 4): https://doi.org/10.5281/zenodo.24708406
+  A note on the geometric one-time pad: passive secrecy, key management, replay rejection.
+
+### Travaux et scripts (résumés, résultats chiffrés, scripts) / Works and scripts
+
+Chaque travail : résumé, statut daté, DOI, nombres avec corpus et statut, dépendances, scripts. Chaque script : rôle, commande exacte, sortie attendue, SHA-256, texte brut. Pages statiques sans JavaScript : https://anibal-amiot.com/travaux/ et https://anibal-amiot.com/code/. Statuts d'un nombre : « reproduit par un script » (ou relevé dans un journal déposé) ; « compte de l'auteur, non reproduit par un script du dépôt ». Relevé le 2026-12-03.
+
+#### La Livrée d'Hermès / La Livrée d'Hermès
+Anibal Edelberto Amiot (ORCID 0009-0002-6414-9448) — Livre — Publié, accès libre (version 3.0, 6 octobre 2026) / Published, open access (version 3.0, 6 October 2026) — DOI version 10.5281/zenodo.23184828, DOI concept 10.5281/zenodo.22722485 — CC BY-NC 4.0
+https://anibal-amiot.com/travaux/livree-hermes.html
+
+Traité d'arithmogéométrie sur la construction des carrés magiques et leur transcription en motifs pour métier Jacquard. La loi du gnomon (chaque nouvel ordre ajoute 8k+4 cases à la périphérie) permet de dessiner un carré magique de n'importe quel ordre. Le livre traite les carrés d'ordre 6 avec leurs critères de validité et leur double chiralité, le passage à l'ordre 12 et au-delà, puis un système de 360 calques organisés en 60 superpositions de six niveaux, chacune donnant une grille de 144 cases en trois couleurs, à répartition 48/48/48. Il associe ces motifs aux 64 hexagrammes du Yi King (un niveau par trait) et énonce les règles chromatiques reliant les quatre natures et les quinze familles d'axes de symétrie. Il paraît en huit langues sur anibal-amiot.com, 111 pages.
+
+A treatise on arithmogeometry: the construction of magic squares and their transcription into patterns for a Jacquard loom. The law of the gnomon (each new order adds 8k+4 cells to the periphery) draws a magic square of any order. The book covers order-6 squares with their validity criteria and double chirality, the passage to order 12 and above, then a system of 360 layers organised in 60 superpositions of six levels, each giving a 144-cell grid in three colours with a 48/48/48 distribution. It associates these patterns with the 64 hexagrams of the Yi Jing (one level per line) and states the chromatic rules linking the four natures and the fifteen families of symmetry axes. Published in eight languages on anibal-amiot.com, 111 pages.
+
+Nombres :
+- 111 pages du traité [corpus : traité] — reproduit par check_livres.py, relancé à chaque exécution de la CI
+- 360 calques : 15 familles d'axes × 4 natures × 6 niveaux [corpus : catalogue des 360 calques] — reproduit par index_referents.mjs, relancé à chaque exécution de la CI
+- 256 carrés solaires d'ordre 6, 128 par croix [corpus : carrés d'ordre 6] — reproduit par enum_criteres.py (journal du dépôt)
+- 2 croix ansées d'ordre 6 [corpus : croix ansées d'ordre 6] — reproduit par croix_ansee.py (journal du dépôt)
+- 64 carrés magiques d'ordre 12 par assemblage, constante 870 [corpus : carrés d'ordre 12 par assemblage] — reproduit par verif_protocole.py (journal du dépôt)
+
+#### Chapitre VIII — Le Jeu : les 360 plaques ajourées de La Livrée d'Hermès / Chapter VIII — The Game: the 360 openwork plates of La Livrée d'Hermès
+Anibal Edelberto Amiot (ORCID 0009-0002-6414-9448) — Jeu de données — Publié (version 3.1, 6 octobre 2026) / Published (version 3.1, 6 October 2026) — DOI version 10.5281/zenodo.23189276, DOI concept 10.5281/zenodo.23189275 — CC BY-NC 4.0
+https://anibal-amiot.com/travaux/plaques-360.html
+
+Les 360 plaques ajourées sont engendrées par une règle unique sur un carré de 12 × 12 cases : soixante identités (quinze familles d'axes de parité, quatre teintes) déclinées en six niveaux. Chaque plaque porte 24 des 144 cases ; les six niveaux d'une même identité couvrent la grille exactement une fois, sans recouvrement, et leur superposition sur les trois tiges du socle restitue le motif complet. Chaque identité totalise 48 cases violettes, 48 magenta et 48 orange. Le dépôt contient, pour les 360 plaques, les modèles STL et 3MF et les dessins SVG, le socle de 110 × 110 × 5 mm, le référent referent_360_v3.json dont tous les rendus dérivent, les scripts de génération et de contrôle, les empreintes SHA-256 et la documentation en français et en anglais.
+
+The 360 openwork plates are generated by a single rule on a 12 × 12 square: sixty identities (fifteen families of parity axes, four tints) unfolded in six levels. Each plate carries 24 of the 144 cells; the six levels of one identity cover the grid exactly once, without overlap, and their superposition on the three rods of the base restores the full pattern. Each identity totals 48 violet, 48 magenta and 48 orange cells. The deposit holds, for the 360 plates, the STL and 3MF models and the SVG drawings, the 110 × 110 × 5 mm base, the reference referent_360_v3.json from which every rendering derives, the generation and check scripts, the SHA-256 digests and the documentation in French and English.
+
+Nombres :
+- 360 calques : 15 familles d'axes × 4 natures × 6 niveaux [corpus : catalogue des 360 calques] — reproduit par index_referents.mjs, relancé à chaque exécution de la CI
+- 48 / 48 / 48 par identité sur les 360 calques [corpus : identités des 360 calques] — reproduit par verify_comptes_couleurs.mjs, relancé à chaque exécution de la CI
+- 24 cases sur 144 par plaque ; six niveaux d'une identité sans recouvrement / 24 of 144 cells per plate; six levels of one identity without overlap [corpus : une plaque du catalogue des 360] — compte de l'auteur, non reproduit par un script du dépôt
+
+Dépendances : https://anibal-amiot.com/travaux/livree-hermes.html
+
+#### La croix ansée : une méthode auto-constructive pour les carrés magiques d'ordre 6 (The Ansate Cross: A Self-Constructing Method for Order-6 Magic Squares) / The Ansate Cross: A Self-Constructing Method for Order-6 Magic Squares
+Anibal Edelberto Amiot (ORCID 0009-0002-6414-9448) — Article — En évaluation (Mathematics Magazine) ; le manuscrit (v3.5, 5 novembre 2026) n'est pas public pendant l'évaluation / Under review (Mathematics Magazine); the manuscript (v3.5, 5 November 2026) is not public during review — pas de DOI
+https://anibal-amiot.com/travaux/croix-ansee-mm.html
+
+Les deux croix ansées d'ordre six et les 256 colorations du livre qui donnent des carrés magiques. Le manuscrit se concentre sur l'ordre 6. Son code et ses données sont dans le dépôt « The Ansate Cross — verification code and data » (10.5281/zenodo.22866061), dont la version 4.0.1 ajoute un vérificateur autonome du manuscrit v3.5 : il reconstruit les 256 colorations compatibles (64 par croix et par réflexion), les compare exactement aux données publiées et contrôle les 64 assemblages d'ordre 12 spécifiés, quatre grilles d'ordres 18 et 30 et l'exemple d'ordre 10 de la figure du gnomon. Le texte lui-même n'est pas déposé.
+
+The two ansate crosses of order six and the 256 colourings of the book that give magic squares. The manuscript concentrates on order 6. Its code and data are in the deposit 'The Ansate Cross — verification code and data' (10.5281/zenodo.22866061), whose version 4.0.1 adds a standalone verifier of manuscript v3.5: it rebuilds the 256 compatible colourings (64 per cross and reflection), compares them exactly with the published data and checks the 64 specified order-12 assemblies, four grids at orders 18 and 30 and the order-10 example of the gnomon figure. The text itself is not deposited.
+
+Nombres :
+- 2 croix ansées d'ordre 6 [corpus : croix ansées d'ordre 6] — reproduit par croix_ansee.py (journal du dépôt)
+- 256 carrés solaires d'ordre 6, 128 par croix [corpus : carrés d'ordre 6 (256 colorations), 128 par croix] — reproduit par enum_criteres.py (journal du dépôt)
+- Les 256 carrés d'ordre 6 vérifient les trois conditions du protocole à quatre classes (deux d'effectifs, une de bijection) et sont magiques diagonales comprises ; un témoin sépare la troisième condition des deux autres [corpus : 256 carrés d'ordre 6] — reproduit par protocole_general.py, relancé à chaque exécution de la CI
+
+Dépendances : https://anibal-amiot.com/travaux/livree-hermes.html
+Scripts : https://anibal-amiot.com/code/audit_independent.html
+
+À compléter par l'auteur :
+- date de soumission à Mathematics Magazine
+- DOI : aucun (manuscrit non public) ; à compléter par l'auteur si un dépôt est prévu
+
+#### Un critère de demi-décalage pour les grilles 12 × 12 à trois couleurs, et sa restriction au cube (A Half-Shift Criterion on Three-Colour 12×12 Grids, and Its Restriction on the Cube) / A Half-Shift Criterion on Three-Colour 12×12 Grids, and Its Restriction on the Cube
+Anibal Edelberto Amiot (ORCID 0009-0002-6414-9448) — Note — Soumise au Journal of Mathematics and the Arts le 21 septembre 2026 (n° 267148025), en évaluation ; le texte n'est pas déposé, ses données et scripts le sont (version 4.0, 27 novembre 2026) / Submitted to the Journal of Mathematics and the Arts on 21 September 2026 (no. 267148025), under review; the text is not deposited, its data and scripts are (version 4.0, 27 November 2026) — DOI version 10.5281/zenodo.24594128, DOI concept 10.5281/zenodo.22862110 — AGPL-3.0 (code)
+https://anibal-amiot.com/travaux/note-jma-demi-decalage.html
+
+La note énonce un critère du demi-décalage sur les grilles 12 × 12 à trois couleurs (translater d'une demi-période, six cases dans les deux directions, revient à échanger deux teintes) et en étudie la restriction au cube. Le dépôt (version 4.0, complète en elle-même : une version Zenodo n'hérite pas des fichiers de la précédente) porte les données et les scripts de la note, avec leurs sorties et leurs empreintes. La version 4.0 change `cube_edges.py` : avec des repères orientés vus de l'extérieur, la restriction aux rotations donne la même réponse qu'avec le groupe diédral complet, soit quatre familles, 256 grilles, 128 classes modulo le demi-décalage. Elle ajoute `rotations_orientees.py`, `classes_translations.py` et les scripts des figures. L'article compagnon est resté dans la version 2.20 de ce dépôt.
+
+The note states a half-shift criterion on three-colour 12 × 12 grids (translating by half a period, six cells in both directions, exchanges two tints) and studies its restriction to the cube. The deposit (version 4.0, complete by itself: a Zenodo version does not inherit the files of the previous one) carries the data and scripts of the note, with their outputs and digests. Version 4.0 changes `cube_edges.py`: with oriented frames seen from outside, the restriction to rotations gives the same answer as the full dihedral group, namely four families, 256 grids, 128 classes modulo the half-shift. It adds `rotations_orientees.py`, `classes_translations.py` and the figure scripts. The companion article stayed in version 2.20 of this record.
+
+Nombres :
+- 8 familles sur 15 admises par le critère de demi-décalage [corpus : familles du critère de demi-décalage (15 familles)] — ligne relevée dans un journal déposé sur Zenodo, imprimée par cube_edges.py
+- 512 grilles unifiées, 256 pavages du plan, 128 orbites de symétrie [corpus : grilles unifiées (corpus à 512 grilles)] — ligne relevée dans un journal déposé sur Zenodo, imprimée par cube_edges.py
+- 256 grilles, 128 pavages, 64 orbites se referment sur le cube [corpus : restriction au cube] — ligne relevée dans un journal déposé sur Zenodo, imprimée par cube_edges.py
+- 128 orbites de Γ : 64 retenues, 64 exclues, aucune mixte [corpus : orbites de Γ du corpus] — ligne relevée dans un journal déposé sur Zenodo, imprimée par cube_edges.py
+- 16 / 16 formes d'ordre 6 du corpus, 0 habillage du cube (Section 7) [corpus : formes d'ordre 6 du corpus] — ligne relevée dans un journal déposé sur Zenodo, imprimée par cube_edges.py
+
+Dépendances : https://anibal-amiot.com/travaux/jeu-unifie-96.html
+
+À compléter par l'auteur :
+- DOI du texte : aucun (non déposé)
+
+#### La Livrée d'Hermès — Jeu unifié de 96 plaques / La Livrée d'Hermès — Unified set of 96 plates
+Anibal Edelberto Amiot (ORCID 0009-0002-6414-9448) — Jeu de données — Publié (version 1.0, 24 novembre 2026) / Published (version 1.0, 24 November 2026) — DOI version 10.5281/zenodo.24508470, DOI concept 10.5281/zenodo.24508469 — CC BY-NC 4.0
+https://anibal-amiot.com/travaux/jeu-unifie-96.html
+
+Les 96 plaques du jeu unifié, tirées du catalogue complet des 360 calques, permettent de composer 512 grilles unifiées (256 paires de phases). Le lot contient les modèles SVG, STL et 3MF, leur manifeste et un protocole de tirage. Ses 512 grilles sont celles que dénombrent les scripts du dépôt de scripts v1.0 (classes sous le demi-décalage, sous le renommage des teintes et sous le groupe Γ).
+
+The 96 plates of the unified set, drawn from the complete catalogue of 360 layers, make it possible to compose 512 unified grids (256 pairs of phases). The lot holds the SVG, STL and 3MF models, their manifest and a drawing protocol. Its 512 grids are those counted by the scripts of the script deposit v1.0 (classes under the half-shift, under renaming of tints and under the group Γ).
+
+Nombres :
+- 512 grilles unifiées, 256 pavages du plan, 128 orbites de symétrie [corpus : grilles unifiées (corpus à 512 grilles)] — ligne relevée dans un journal déposé sur Zenodo, imprimée par cube_edges.py
+- 512 grilles distinctes ; 256 classes sous σ ; 128 sous renommage ; 128 classes de 4 sous Γ / 512 distinct grids; 256 classes under σ; 128 under renaming; 128 classes of 4 under Γ [corpus : 512 grilles du jeu unifié] — reproduit par verify_quotients.py le 3 décembre 2026
+- 96 plaques / 96 plates [corpus : jeu unifié] — compte de l'auteur, non reproduit par un script du dépôt
+
+Dépendances : https://anibal-amiot.com/travaux/plaques-360.html
+Scripts : https://anibal-amiot.com/code/verify_quotients.html ; https://anibal-amiot.com/code/check_six_levels.html
+
+#### Les 288 formes à quatre axes des pavages 12 × 12 à trois couleurs — La Livrée d'Hermès (données, images et scripts) / The 288 four-axis forms of three-colour 12×12 tilings — La Livrée d'Hermès (data, images and scripts)
+Anibal Edelberto Amiot (ORCID 0009-0002-6414-9448) — Jeu de données — Publié (version 1.3, 30 novembre 2026 ; première version le 27 novembre 2026) / Published (version 1.3, 30 November 2026; first version 27 November 2026) — DOI version 10.5281/zenodo.24689476, DOI concept 10.5281/zenodo.24594284 — CC BY-NC 4.0 (données, images), AGPL-3.0 (code)
+https://anibal-amiot.com/travaux/formes-288.html
+
+La famille des 288 pavages 12 × 12 à trois couleurs qui ont quatre axes de miroir (vertical, horizontal et les deux diagonales), un seul motif (le demi-décalage de six cases dans chaque direction échange deux teintes), 48 / 48 / 48 cases par teinte, et sont lisibles par la lecture binaire du corpus (72 cases sombres, 72 claires). 32 formes sont celles du corpus déjà déposé qui ont quatre axes ; 256 sont nouvelles, construites à partir de nouveaux calques symétriques autour du centre de la case. Seuls cinq socles de teintes fixes passent la lecture binaire. Données JSON et CSV, un SVG par forme, trois planches PNG, scripts qui recalculent tout. Limites : les 256 formes nouvelles ne ferment pas le cube, et leurs plaques n'ont pas été étudiées.
+
+The family of 288 three-colour 12 × 12 tilings with four mirror axes (vertical, horizontal and the two diagonals), a single motif (the half-period shift of six cells in each direction exchanges two tints), 48 / 48 / 48 cells per tint, readable by the binary reading of the corpus (72 dark, 72 light cells). 32 forms are those of the already deposited corpus that have four axes; 256 are new, built from new layers symmetric about the centre of the cell. Only five fixed-tint bases pass the binary reading. JSON and CSV data, one SVG per form, three PNG sheets, scripts that recompute everything. Limits: the 256 new forms do not close the cube, and the plates of their layers have not been studied.
+
+Nombres :
+- Les formes à quatre axes à la lecture binaire : 288 couples parfaits, 288 formes (32 du corpus, 256 nouvelles), 5 socles [corpus : couples parfaits à la lecture binaire (axes entre les cases)] — reproduit par formes_quatre_axes_lecture.mjs, relancé à chaque exécution de la CI
+- 288 formes [corpus : axes entre les cases] — reproduit par couverture_quatre_axes.py (journal du dépôt)
+- Les formes à quatre axes de miroir : 7 104 couches centrées sur la carte, 3 552 formes, dont les 32 du corpus [corpus : couches centrées sur la case (7 104 couches)] — reproduit par formes_quatre_axes.py, relancé à chaque exécution de la CI
+
+Dépendances : https://anibal-amiot.com/travaux/jeu-unifie-96.html ; https://anibal-amiot.com/travaux/plaques-360.html ; https://anibal-amiot.com/travaux/note-jma-demi-decalage.html
+
+À compléter par l'auteur :
+- dépôt des 3 200 formes à axes par les centres (10.5281/zenodo.24708017) : fiche à écrire
+
+#### Axes et lignes de niveau d'un système de motifs Jacquard — deux notes (note Chladni étendue, version 2.16) / Axes and Level Sets of a Jacquard Pattern System — two companion notes (expanded Chladni note, version 2.16)
+Anibal Edelberto Amiot (ORCID 0009-0002-6414-9448) — Article — Prépublication (version 2.16, 28 novembre 2026) / Preprint (version 2.16, 28 November 2026) — DOI version 10.5281/zenodo.24631961, DOI concept 10.5281/zenodo.22965031 — CC BY 4.0 (textes), AGPL-3.0 (code)
+https://anibal-amiot.com/travaux/axes-chladni-v216.html
+
+Deux notes sur une grammaire d'axes Jacquard. La note Chladni étendue, version 2.16, s'intitule « From a Jacquard Axis Grammar to Eigenmodes: Chebyshev Cycles, Cyclotomic Condensation, and a Complete Period-N Spectral Classification ». La version 2.16 ajoute la section 4.28, étude discrète des pavages à quatre miroirs : deux placements des axes de miroir sur les grilles 12 × 12 périodiques à trois couleurs donnent, après lecture binaire et identification des translations du tore, 288 et 3 200 formes ; ensemble, les 3 488 formes atteignent 17 des 27 positions possibles de pic de Fourier dominant. Les 6 976 grilles sous-jacentes se répartissent en 20 cubes affines ; 109 familles de 64 grilles, dont 100 à miroirs par les centres des cases ; chaque famille admet un code à six traits. Les spectres décrivent des grilles périodiques ; les résultats nodaux continus concernent les fonctions propres du carré.
+
+Two companion notes on a Jacquard axis grammar. The expanded Chladni note, version 2.16, is titled 'From a Jacquard Axis Grammar to Eigenmodes: Chebyshev Cycles, Cyclotomic Condensation, and a Complete Period-N Spectral Classification'. Version 2.16 adds Section 4.28, a discrete study of four-mirror tilings: two placements of the mirror axes on periodic 12 × 12 three-colour grids give, after the binary reading and identification of torus translations, 288 and 3,200 forms; together the 3,488 forms attain 17 of the 27 possible dominant Fourier peak positions. The underlying 6,976 grids decompose into 20 affine cubes; 109 families of 64 grids, of which 100 have mirrors through cell centres; each family admits a six-trait code. The spectra describe periodic colour grids; the continuous nodal results concern square eigenfunctions.
+
+Nombres :
+- 3 488 formes distinctes [corpus : deux placements des axes (6 976 grilles)] — reproduit par audit297.py (journal du dépôt)
+- 6 400 grilles parfaites sur 15 cubes [corpus : 15 cubes affines, axes sur les centres des cases] — reproduit par audit297.py (journal du dépôt)
+- 576 grilles parfaites sur 5 cubes [corpus : 5 cubes affines, axes entre les cases] — reproduit par audit297.py (journal du dépôt)
+- 3 200 formes [corpus : axes par les centres des cases] — reproduit par couverture_quatre_axes.py (journal du dépôt)
+- 288 formes [corpus : axes entre les cases] — reproduit par couverture_quatre_axes.py (journal du dépôt)
+- Codage à six traits des cubes à quatre axes : 20 cubes, 109 familles de 64 grilles (9 entre les cases, 100 sur le milieu des cases), soit 109 familles de 32 formes [corpus : 20 cubes, 109 familles] — reproduit par codage_six_traits_quatre_axes.py, relancé à chaque exécution de la CI
+
+Dépendances : https://anibal-amiot.com/travaux/axes-parite.html ; https://anibal-amiot.com/travaux/formes-288.html
+Scripts : https://anibal-amiot.com/code/classify_code.html
+
+À compléter par l'auteur :
+- les 17 positions de pic de Fourier sur 27 : script non indexé dans scripts.json (compte de la fiche Zenodo)
+
+#### Un vocabulaire d'axes engendré par un doublement inverse (note [A] de « Axes and Level Sets of a Jacquard Pattern System ») / A Vocabulary of Axes Generated by an Inverse Doubling (note [A] of 'Axes and Level Sets of a Jacquard Pattern System')
+Anibal Edelberto Amiot (ORCID 0009-0002-6414-9448) — Note — Prépublication ; notes originales conservées dans le dossier axes-notes-originales/ du dépôt (dernière version 2.16 ; version V.3 du 2 octobre 2026) / Preprint; original notes kept in the axes-notes-originales/ folder of the deposit (latest version 2.16; version V.3 of 2 October 2026) — DOI version 10.5281/zenodo.24631961, DOI concept 10.5281/zenodo.22965031 — CC BY 4.0 (textes), AGPL-3.0 (code)
+https://anibal-amiot.com/travaux/axes-parite.html
+
+Le vocabulaire de la construction est engendré plutôt que choisi : une seule opération suffit, le doublement du décalage d'une droite autour du centre, et l'origine est forcée. Un niveau fixé par le doublement n'a pas de préimage hors de lui-même : il ne peut être engendré et doit être posé, tandis que tout autre niveau est atteignable. Il y en a exactement deux, 0° et 120°, le second existant précisément parce que 3 divise 12. À partir d'eux, le vocabulaire orthogonal se ferme en deux étapes sur 24 décalages, le diagonal en trois. La structure arrière est faite de deux tours de hauteur deux ; la règle de parité qui transforme un ensemble d'axes en figure est injective sur les systèmes de bandes ; le contrôle d'intégrité qu'offre la construction est un code linéaire, [1152, 13] de distance minimale 288 sur la lecture par triangles, et la période 12 est elle-même contrainte.
+
+The construction's vocabulary is shown to be generated rather than chosen. One operation suffices, doubling a line's offset about the centre, and the origin is forced: a level fixed by the doubling has no preimage outside itself, so it cannot be generated and must be posited, while every other level is reachable. There are exactly two such levels, 0° and 120°, the second existing precisely because 3 divides 12. From those two the orthogonal vocabulary closes in two steps on 24 offsets and the diagonal one in three. The backward structure is two towers of height two; the parity rule that turns a set of axes into a figure is injective on band systems; the integrity check the construction affords is a linear code, [1152, 13] of minimum distance 288 on the triangle reading; and the period 12 is itself constrained.
+
+Nombres :
+- C₈ : 1152 régions, code [1152, 13, 288] [corpus : code C₈ (1 152 régions)] — ligne relevée dans un journal déposé sur Zenodo, imprimée par verif_paper1.py
+- C₁ : longueur 144, distance minimale 36 ; dimension 12 ou 11 selon la convention de parité [corpus : code C₁ (144 cases)] — ligne relevée dans un journal déposé sur Zenodo, imprimée par verif_paper1.py
+
+À compléter par l'auteur :
+- résumé de la note [B] (identification avec les lignes de niveau d'un mode propre) : à compléter par l'auteur, hors de la fiche citée
+
+#### Un objet, trois descriptions : axes, images et grilles d'un système de motifs Jacquard / One Object, Three Descriptions: Axes, Images and Grids of a Jacquard Pattern System
+Anibal Edelberto Amiot (ORCID 0009-0002-6414-9448) — Article — Prépublication (version 1.4.0, 5 novembre 2026) / Preprint (version 1.4.0, 5 November 2026) — DOI version 10.5281/zenodo.23986406, DOI concept 10.5281/zenodo.22986529 — CC BY 4.0 (textes), AGPL-3.0 (code)
+https://anibal-amiot.com/travaux/one-object.html
+
+L'article montre que trois descriptions séparées d'un système de motifs Jacquard présentent une seule structure finie : seize familles d'axes combinées par une règle de parité, soixante images à trois teintes avec 512 grilles, et les lignes de niveau d'un mode propre de plaque carrée. Les théorèmes historiques sont conservés. Les nouvelles sections 10 et 11 relient la description aux sources équilibrées de la croix ansée et à leurs strates, aux équivalences graphiques entre elles, et aux 62 classes sélectionnées et leurs 52 signatures spectrales radiales. Les comptes spectraux sont des résultats finis à la période douze.
+
+The paper shows that three separate descriptions of a Jacquard pattern system present one finite structure: sixteen families of axes combined by a parity rule, sixty three-tint images with 512 grids, and the level sets of a square-plate eigenmode. The historical theorems are kept. New Sections 10 and 11 connect the description to the balanced ansate-cross sources and their strata, the graphical equivalences between them, and the 62 selected classes with their 52 radial spectral signatures. The spectral counts are finite results at period twelve.
+
+Nombres :
+- Six formes indépendantes, pas huit : les 256 motifs dessinent 224 grilles — 192 vues une fois, 64 motifs se partageant 32 grilles [corpus : 256 motifs] — reproduit par verify_six_formes.mjs, relancé à chaque exécution de la CI
+- 512 grilles unifiées, 256 pavages du plan, 128 orbites de symétrie [corpus : grilles unifiées (corpus à 512 grilles)] — ligne relevée dans un journal déposé sur Zenodo, imprimée par cube_edges.py
+- 360 calques : 15 familles d'axes × 4 natures × 6 niveaux [corpus : catalogue des 360 calques] — reproduit par index_referents.mjs, relancé à chaque exécution de la CI
+- 62 classes sélectionnées, 52 signatures spectrales radiales / 62 selected classes, 52 radial spectral signatures [corpus : sources équilibrées de la croix ansée (section 10-11)] — compte de l'auteur, non reproduit par un script du dépôt
+
+Dépendances : https://anibal-amiot.com/travaux/axes-parite.html ; https://anibal-amiot.com/travaux/plaques-360.html
+
+#### Les figures de parité comme moiré : ce qui est exact et ce qui ne l'est pas / Parity Figures as Moiré: What Is Exact and What Is Not
+Anibal Edelberto Amiot (ORCID 0009-0002-6414-9448) — Note — Prépublication (version 1.0.1, 27 septembre 2026) / Preprint (version 1.0.1, 27 September 2026) — DOI version 10.5281/zenodo.22986645, DOI concept 10.5281/zenodo.22967584 — CC BY 4.0 (texte et figures), AGPL-3.0 (code)
+https://anibal-amiot.com/travaux/moire.html
+
+Note brève qui place la construction par parité de [A] (10.5281/zenodo.22965031) dans la théorie établie du moiré (Amidror) et sépare trois énoncés qu'on confond souvent. (1) La figure de parité d'une union de systèmes de bandes est exactement le moiré multiplicatif de réseaux carrés de transmittance ±1 : le ou exclusif sur {0,1} est la multiplication sur {±1}. (2) Deux transparents imprimés superposés ne la produisent pas : ils donnent la conjonction de deux réseaux {0,1}, qui diffère de la parité sur 108 cases de 144 pour toute paire de familles de première génération. (3) Deux réseaux de bandes de polariseurs linéaires à 0°/90° la produisent, complémentée, exactement (loi de Malus). L'homothétie de doublement est le deuxième harmonique de la porteuse cosinus. Rien de nouveau n'est démontré ; aucun réseau n'a été imprimé.
+
+A short note placing the parity construction of [A] (10.5281/zenodo.22965031) inside the established theory of moiré (Amidror), and separating statements usually run together. (1) The parity figure of a union of band systems is exactly the multiplicative moiré of square gratings of transmittance ±1: exclusive-or on {0,1} is multiplication on {±1}. (2) Two printed transparencies laid on one another do not produce it: they produce the conjunction of two {0,1} gratings, which differs from the parity on 108 cells of 144 for every pair of first-generation families. (3) Two gratings of linear-polariser strips at 0°/90° do produce it, complemented, exactly (Malus's law). The doubling homothety is the second harmonic of the cosine carrier. Nothing new is proved; no grating was printed.
+
+Nombres :
+- 108 cases sur 144 : différence entre la conjonction de deux transparents et la parité / 108 cells of 144: difference between the conjunction of two transparencies and the parity [corpus : paires de familles de première génération, grille 12 × 12] — compte de l'auteur, non reproduit par un script du dépôt
+
+Dépendances : https://anibal-amiot.com/travaux/axes-parite.html ; https://anibal-amiot.com/travaux/one-object.html
+
+#### Unified Patterns, version 2.19 (version de travail) / Unified Patterns, version 2.19 (working version)
+Anibal Edelberto Amiot (ORCID 0009-0002-6414-9448) — Article — Version de travail non publiée (texte du 5 novembre 2026, copie de travail harmonisée du 6 novembre) ; le dépôt Zenodo des textes n'est pas fait / Unpublished working version (text of 5 November 2026, harmonised working copy of 6 November); the Zenodo deposit of the texts has not been made — pas de DOI
+https://anibal-amiot.com/travaux/unified-patterns-v219.html
+
+Texte de travail sur les unified patterns : un motif de 12 × 12 est dit unifié si le translaté d'une demi-période (six cases dans les deux directions) revient à échanger ses deux images génératrices ; la définition de l'auteur est « pattern équilibré avec demi-décalage ». La règle s'étend aux ordres 18 et 30 par les tiers sectoriels : l'octant est partagé par des rayons issus du centre, et dans chaque secteur les trois teintes occupent trois aires égales. Les comptes de la version aux ordres 18 et 30 sont des comptes de l'auteur : aucun script du dépôt ne les reproduit à la date du 3 décembre 2026.
+
+Working text on unified patterns: a 12 × 12 pattern is called unified if translating by half a period (six cells in both directions) amounts to exchanging its two generating images; the author's definition is 'a balanced pattern with half-shift'. The rule extends to orders 18 and 30 through sector thirds: the octant is divided by rays from the centre, and in each sector the three tints occupy three equal areas. The counts of the version at orders 18 and 30 are the author's counts: no script of the repository reproduces them as of 3 December 2026.
+
+Nombres :
+- 172 motifs à l'ordre 18 (tiers sectoriels) / 172 patterns at order 18 (sector thirds) [corpus : ordre 18, tiers sectoriels] — compte de l'auteur, non reproduit par un script du dépôt
+- 379 920 = 16 × 23 745 à l'ordre 30 / 379,920 = 16 × 23,745 at order 30 [corpus : ordre 30, tiers sectoriels] — compte de l'auteur, non reproduit par un script du dépôt
+- 3t² − 1 bits libres / 3t² − 1 free bits [corpus : ordre 6t] — compte de l'auteur, non reproduit par un script du dépôt
+- 858 familles de 256 à l'ordre 18 / 858 families of 256 at order 18 [corpus : ordre 18] — compte de l'auteur, non reproduit par un script du dépôt
+- seize archives de certificats (non jointes) / sixteen certificate archives (not attached) [corpus : certificats] — compte de l'auteur, non reproduit par un script du dépôt
+
+Dépendances : https://anibal-amiot.com/travaux/note-jma-demi-decalage.html
+
+À compléter par l'auteur :
+- relation exacte entre cette version 2.19 et la version 2.20 de l'article compagnon (10.5281/zenodo.23991050)
+- PDF et DOCX de la version du 5 novembre 2026, complément C1–C6 et archives de certificats : introuvables dans le dépôt
+- script qui reproduit les comptes des ordres 18 et 30 : aucun à ce jour
+
+#### Article v0.17 en préparation pour le Journal of Mathematics and the Arts / Article v0.17 in preparation for the Journal of Mathematics and the Arts
+Anibal Edelberto Amiot (ORCID 0009-0002-6414-9448) — Article — Manuscrit en préparation, non soumis / Manuscript in preparation, not submitted — pas de DOI
+https://anibal-amiot.com/travaux/article-v017.html
+
+Manuscrit en préparation pour le Journal of Mathematics and the Arts ; il n'est pas soumis. Son contenu n'est pas détaillé ici. Les comptes de la version 0.16 du même article (« From Ansate Crosses to Unified Patterns : construction, critère du demi-décalage et génération à six niveaux ») sont reproduits par les scripts du dépôt de scripts v1.0, dont le tableau est donné sur la page des résultats.
+
+Manuscript in preparation for the Journal of Mathematics and the Arts; it is not submitted. Its content is not detailed here. The counts of version 0.16 of the same article ('From Ansate Crosses to Unified Patterns: Construction, half-shift criterion and six-level generation') are reproduced by the scripts of the script deposit v1.0, whose table is given on the results page.
+
+Nombres :
+- (aucun)
+
+Dépendances : https://anibal-amiot.com/travaux/scripts-unified.html
+Scripts : https://anibal-amiot.com/code/verify_quotients.html ; https://anibal-amiot.com/code/audit_assemblage.html ; https://anibal-amiot.com/code/correspondance16.html ; https://anibal-amiot.com/code/contre_exemple.html ; https://anibal-amiot.com/code/check_six_levels.html
+
+À compléter par l'auteur :
+- contenu, date de soumission et titre définitif : à compléter par l'auteur
+
+#### Scripts et données de « From Ansate Crosses to Unified Patterns » (v0.16) et de Unified Patterns v2.19 / Scripts and data for "From Ansate Crosses to Unified Patterns" (v0.16) and Unified Patterns v2.19
+Anibal Edelberto Amiot (ORCID 0009-0002-6414-9448) — Code — Publié sur Zenodo le 3 décembre 2026 (version 1.0), sur la décision écrite de l'auteur / Published on Zenodo on 3 December 2026 (version 1.0), on the author's written decision — DOI version 10.5281/zenodo.24789029, DOI concept 10.5281/zenodo.24789028 — AGPL-3.0-only (code) ; données CC BY-NC 4.0 ; textes CC BY 4.0
+https://anibal-amiot.com/travaux/scripts-unified.html
+
+Scripts et données qui reproduisent les comptes de l'article « From Ansate Crosses to Unified Patterns » (v0.16) et de Unified Patterns v2.19 : les 512 grilles de la grammaire à six niveaux, leurs classes sous le demi-décalage, le renommage des teintes et le groupe Γ ; les 64 compositions, les 64 sources à couverture monochrome et les 16 classes sélectionnées ; la correspondance des seize représentants ; le contre-exemple de la source 2 ; les types de motifs pour N = 6 à 30 ; les 256 sources de référence ; le corpus de référence de 256 grilles. run_all.sh les relance et affiche OK ou l'écart : 12 OK, 0 écart, 1 non relancé (export PNG des figures 4 et 5, inkscape absent) avec les données Chladni v2.16 ; sans elles, 11 OK et 2 non relancés. Les comptes qu'aucun script ne reproduit sont listés dans LISEZMOI_statut.md.
+
+Scripts and data that reproduce the counts of the article 'From Ansate Crosses to Unified Patterns' (v0.16) and of Unified Patterns v2.19: the 512 grids of the six-level grammar, their classes under the half-shift, renaming of tints and the group Γ; the 64 compositions, the 64 sources with monochrome cover and the 16 selected classes; the correspondence of the sixteen representatives; the counter-example of source 2; the motif types for N = 6 to 30; the 256 reference sources; the 256-grid reference corpus. run_all.sh reruns them and prints OK or the discrepancy: 12 OK, 0 discrepancy, 1 not rerun (PNG export of figures 4 and 5, inkscape absent) with the Chladni v2.16 data; without it, 11 OK and 2 not rerun. The counts that no script reproduces are listed in LISEZMOI_statut.md.
+
+Nombres :
+- 8 paires, 512 mots, 512 grilles distinctes ; 48/48/48 ; 128 classes sous renommage des teintes / 8 pairs, 512 words, 512 distinct grids; 48/48/48; 128 classes under renaming of tints [corpus : 512 grilles du jeu unifié] — reproduit par check_six_levels.py le 3 décembre 2026
+- 512 grilles distinctes ; 256 classes sous σ ; 128 sous renommage ; 128 classes de 4 sous Γ / 512 distinct grids; 256 classes under σ; 128 under renaming; 128 classes of 4 under Γ [corpus : 512 grilles du jeu unifié] — reproduit par verify_quotients.py le 3 décembre 2026
+- 64 compositions, 64 sources à couverture monochrome, 16 classes sélectionnées / 64 compositions, 64 sources with monochrome cover, 16 selected classes [corpus : 256 sources d'ordre 6] — reproduit par audit_assemblage.py le 3 décembre 2026
+- 16 représentants sur 16 conformes au tableau / 16 of 16 representatives conform to the table [corpus : 16 représentants] — reproduit par correspondance16.py le 3 décembre 2026
+- source 2 : équilibre sans unification ; 0 permutation compatible sur 6 / source 2: balance without unification; 0 compatible permutation out of 6 [corpus : source 2 de 256] — reproduit par contre_exemple.py le 3 décembre 2026
+- types de motifs N = 6, 12, 18, 24, 30 ; 4 096 orientations / motif types N = 6, 12, 18, 24, 30; 4,096 orientations [corpus : types de motifs N = 6 à 30] — reproduit par verifier_type_motifs.py le 3 décembre 2026
+- 256 sources reconstruites, 64 classes de miroir, 524 288 témoins à l'ordre 18 / 256 sources rebuilt, 64 mirror classes, 524,288 witnesses at order 18 [corpus : 256 sources d'ordre 6] — reproduit par audit_independent.py le 3 décembre 2026
+- 256 grilles, 128 paires, 64 classes ; SHA-256 61fc8864… / 256 grids, 128 pairs, 64 classes; SHA-256 61fc8864… [corpus : corpus de référence de 256 grilles] — reproduit par corpus_256.mjs le 3 décembre 2026
+- 172 motifs à l'ordre 18 (tiers sectoriels) / 172 patterns at order 18 (sector thirds) [corpus : Unified Patterns v2.19, ordre 18] — compte de l'auteur, non reproduit par un script du dépôt
+- 379 920 = 16 × 23 745 à l'ordre 30 / 379,920 = 16 × 23,745 at order 30 [corpus : Unified Patterns v2.19, ordre 30] — compte de l'auteur, non reproduit par un script du dépôt
+
+Dépendances : https://anibal-amiot.com/travaux/livree-hermes.html ; https://anibal-amiot.com/travaux/note-jma-demi-decalage.html ; https://anibal-amiot.com/travaux/jeu-unifie-96.html ; https://anibal-amiot.com/travaux/formes-288.html ; https://anibal-amiot.com/travaux/axes-chladni-v216.html ; https://anibal-amiot.com/travaux/plaques-360.html ; https://anibal-amiot.com/travaux/croix-ansee-mm.html
+Scripts : https://anibal-amiot.com/code/verify_quotients.html ; https://anibal-amiot.com/code/audit_assemblage.html ; https://anibal-amiot.com/code/correspondance16.html ; https://anibal-amiot.com/code/contre_exemple.html ; https://anibal-amiot.com/code/check_six_levels.html ; https://anibal-amiot.com/code/verifier_type_motifs.html ; https://anibal-amiot.com/code/figures_v014.html ; https://anibal-amiot.com/code/classify_code.html ; https://anibal-amiot.com/code/appartenance_historique.html ; https://anibal-amiot.com/code/audit_independent.html ; https://anibal-amiot.com/code/lecture_binaire.html ; https://anibal-amiot.com/code/corpus_256.html
+
+À compléter par l'auteur :
+- champ « is supplement to » vers Unified Patterns v2.19 : vide, ce dépôt n'a pas de DOI
+- figures 1, 2, 3 et 6 : PNG sans script, appariement établi d'après les légendes de l'article
+
+#### Carter : encodage stéganographique dans une grille de symboles / Carter: steganographic encoding in a grid of symbols
+Anibal Edelberto Amiot (ORCID 0009-0002-6414-9448) — Code — Pas de dépôt Zenodo ni de DOI ; une démonstration interactive est servie sur le site (carter-demo.html) / No Zenodo deposit or DOI; an interactive demonstration is served on the site (carter-demo.html) — pas de DOI — AGPL-3.0 (code)
+https://anibal-amiot.com/travaux/carter-grids.html
+
+Carter est, selon le lexique de l'auteur, un encodage stéganographique qui écrit un message chiffré dans une grille de symboles, aux positions désignées par un référent public (les carrés solaires ou les 360 calques). La démonstration du site, « Carter Random », porte une variante à référents dérivés de la clé : elle encode un message (alphabet A–Z, 0–9, espace et ponctuation) dans une grille de 90 × 90 cases (8 100 cellules), avec un chiffrement XChaCha20-Poly1305 en JavaScript pur, vérifié contre les vecteurs du code Python. Tout se passe dans le navigateur.
+
+Carter is, according to the author's lexicon, a steganographic encoding that writes an encrypted message into a grid of symbols, at positions designated by a public reference (the solar squares or the 360 layers). The site's demonstration, 'Carter Random', carries a variant with key-derived references: it encodes a message (alphabet A–Z, 0–9, space and punctuation) in a 90 × 90 grid (8,100 cells), with XChaCha20-Poly1305 encryption in pure JavaScript, checked against the vectors of the Python code. Everything happens in the browser.
+
+Nombres :
+- 256 bits : taille de clé de Carter [corpus : taille de clé de Carter] — compte de l'auteur, non reproduit par un script du dépôt
+- grille de 90 × 90, soit 8 100 cellules / 90 × 90 grid, i.e. 8,100 cells [corpus : démonstration Carter Random] — compte de l'auteur, non reproduit par un script du dépôt
+
+Dépendances : https://anibal-amiot.com/travaux/livree-hermes.html
+
+À compléter par l'auteur :
+- article ou dépôt décrivant Carter et ses grilles : aucun dans le dépôt ; résumé limité au lexique et à la démonstration
+- capacité, taux de réussite et modèle de menace : à compléter par l'auteur
+
+#### Un masque à usage unique géométrique sur les grilles unifiées : secret passif, gestion des clés et rejet des rejeux / A Geometric One-Time Pad on Unified Grids: Passive Secrecy, Key Management and Replay Rejection
+Anibal Edelberto Amiot (ORCID 0009-0002-6414-9448) — Note — Publié (version 4, 1er décembre 2026) / Published (version 4, 1 December 2026) — DOI version 10.5281/zenodo.24710144, DOI concept 10.5281/zenodo.24708406 — CC BY 4.0
+https://anibal-amiot.com/travaux/geo-pad-note.html
+
+Note brève sur un masque à usage unique construit sur les grilles unifiées 12 × 12 à trois couleurs à quatre axes de miroir. Le code de parité de la section 6 de l'œuvre compagnon porte de six à huit bits par grille avant l'identification des paires de demi-décalage ; le protocole garde un représentant par paire et porte de cinq à sept bits par grille. Ajouter un mot de masque secret uniforme du même code donne un masque à usage unique : le mot transmis est uniforme sur le code pour tout message. La note pose le modèle, démontre le secret passif pour des masques neufs à usage unique et spécifie la gestion des clés et le rejet des rejeux. L'authentification est un HMAC-SHA-256 sur des grilles canoniques ; elle rejette la substitution, le réordonnancement et les changements de métadonnées. La note ne revendique aucune sécurité computationnelle au-delà des hypothèses qu'elle énonce.
+
+A short note on a geometric one-time pad built on the unified three-colour 12 × 12 grids with four mirror axes. The parity code of Section 6 of the companion work carries six to eight bits per grid before half-shift pairs are identified; the protocol keeps one representative per pair and carries five to seven bits per grid. Adding a uniform secret mask word from the same code gives a one-time pad: for every message, the transmitted word is uniform over the code. The note states the model, proves passive secrecy for fresh, single-use masks, and specifies key management and replay rejection. Authentication uses HMAC-SHA-256 over canonical grids; it rejects substitution, reordering and changes of metadata. The note does not claim computational security beyond the assumptions it lists.
+
+Nombres :
+- de 6 à 8 bits par grille avant identification des paires, de 5 à 7 bits après / six to eight bits per grid before pair identification, five to seven after [corpus : code de parité sur les grilles unifiées à quatre axes] — compte de l'auteur, non reproduit par un script du dépôt
+
+Dépendances : https://anibal-amiot.com/travaux/axes-chladni-v216.html ; https://anibal-amiot.com/travaux/geo-pad-code.html
+Scripts : https://anibal-amiot.com/code/audit297.html ; https://anibal-amiot.com/code/verify_geometric_pad.html
+
+#### Protocole du masque à usage unique géométrique — code de vérification / Geometric one-time pad protocol — verification code
+Anibal Edelberto Amiot (ORCID 0009-0002-6414-9448) — Code — Publié (version 1.0.7, dossier de revue, révision 9, 1er décembre 2026) / Published (version 1.0.7, review dossier, revision 9, 1 December 2026) — DOI version 10.5281/zenodo.24714921, DOI concept 10.5281/zenodo.24708069 — AGPL-3.0
+https://anibal-amiot.com/travaux/geo-pad-code.html
+
+Code de vérification en Python d'un masque à usage unique géométrique sur les grilles unifiées 12 × 12 à trois couleurs : codes de parité sur GF(2), étiquette HMAC-SHA-256 et tests du protocole. La version 1.0.7 est le dossier de revue de la révision 9, avec ses notes de construction et le journal d'exécution (`python code/run_all.py --verifie` lance quatorze contrôles). Les tores monochromes en blocs de côté b = 3 ou 5 à parité paire ont une distance minimale de 4b² cases modulo le demi-décalage ; la preuve garantit la correction de 17 ou 49 substitutions de teinte une fois les cases repérées. Cette famille est une construction séparée : son décodeur n'est pas raccordé au protocole de chiffrement. Hors du rayon de décodage unique, les contrôles se limitent à quelques cas déterministes.
+
+Python verification code for a geometric one-time pad on the unified three-colour 12 × 12 grids: GF(2) parity codes, an HMAC-SHA-256 tag, and the protocol tests. Version 1.0.7 is the review dossier of revision 9, with its construction notes and run log (`python code/run_all.py --verifie` runs fourteen checks). The monochrome block tori of side b = 3 or 5 with even parity have a minimum distance of 4b² cells modulo the half-shift; the proof guarantees the correction of 17 or 49 tint substitutions once the cells are located. This family is a separate construction: its decoder is not connected to the encryption protocol. Outside the unique-decoding radius the checks are limited to a few deterministic cases.
+
+Nombres :
+- 6 400 grilles parfaites sur 15 cubes [corpus : 15 cubes affines, axes sur les centres des cases] — reproduit par audit297.py (journal du dépôt)
+- 3 488 formes distinctes [corpus : deux placements des axes (6 976 grilles)] — reproduit par audit297.py (journal du dépôt)
+- distance minimale 4b² : 36 (rayon 17) à l'ordre 18, 100 (rayon 49) à l'ordre 30 / minimum distance 4b²: 36 (radius 17) at order 18, 100 (radius 49) at order 30 [corpus : tores monochromes en blocs de côté b = 3 ou 5, parité paire] — compte de l'auteur, non reproduit par un script du dépôt
+
+Dépendances : https://anibal-amiot.com/travaux/geo-pad-note.html
+Scripts : https://anibal-amiot.com/code/audit297.html ; https://anibal-amiot.com/code/verify_geometric_pad.html ; https://anibal-amiot.com/code/verify_geometric_grids.html ; https://anibal-amiot.com/code/verify_families_triangles.html ; https://anibal-amiot.com/code/geo_pad_protocol.html ; https://anibal-amiot.com/code/verify_phase_and_restart.html ; https://anibal-amiot.com/code/verify_reference_and_concurrency.html
+
+À compléter par l'auteur :
+- copie du dossier 1.0.7 dans le dépôt : la révision 10 est sur la branche geo-pad-rev10, non fusionnée
+
+#### Scripts
+- check_six_levels.py — Construit les 512 grilles de la grammaire à six niveaux (8 paires, 512 mots) et vérifie l'équilibre 48/48/48 et le demi-décalage par transposition. Commande : python3 check_six_levels.py (dossier article-v0.16/dossier-v0.14). SHA-256 51d668b694e5d67e6d184e2c115ca4b78623724c1005e66858765fce4d7dd5d4. https://anibal-amiot.com/code/check_six_levels.html ; texte brut https://anibal-amiot.com/code/raw/check_six_levels.py
+- verify_quotients.py — Compte les classes des 512 grilles sous le demi-décalage σ, sous le renommage des teintes et sous le groupe Γ (8 symétries du carré × σ × S3). Commande : python3 verify_quotients.py (dossier article-v0.16/scripts). SHA-256 ccf241a883624b013a8a50a1afc2021dae016c3553f339ece0579dd93ca0f1f4. https://anibal-amiot.com/code/verify_quotients.html ; texte brut https://anibal-amiot.com/code/raw/verify_quotients.py
+- audit_assemblage.py — Vérifie que, parmi les 256 sources d'ordre 6, les assemblages unifiés (équilibre 48 + transposition) sont exactement ceux à couverture monochrome : 64 classes à quatre phases, 64 sources, 16 classes sélectionnées. Commande : python3 audit_assemblage.py (dossier article-v0.16/scripts). SHA-256 9aac7ec073f8672fd2d684f9490e580006740899135dd4923ef1cc10519661c1. https://anibal-amiot.com/code/audit_assemblage.html ; texte brut https://anibal-amiot.com/code/raw/audit_assemblage.py
+- correspondance16.py — Retrouve, pour chacun des 16 représentants, la famille D*, le mot n, le renommage et les 144 cellules annoncés par le tableau de l'article. Commande : python3 correspondance16.py (dossier article-v0.16/scripts). SHA-256 298a90a884b6b4469752c455b4227297d5d641e6da004e289781ad1c04a7959c. https://anibal-amiot.com/code/correspondance16.html ; texte brut https://anibal-amiot.com/code/raw/correspondance16.py
+- contre_exemple.py — Montre que la source 2, équilibrée (48/48/48), n'admet aucune permutation globale de teintes qui l'unifie : aucun témoin global. Commande : python3 contre_exemple.py (dossier article-v0.16/scripts). SHA-256 0d0aefd20fd5552e9c69bbf7815bcdffa90ce961aa0d3a6cc52b697011d76b20. https://anibal-amiot.com/code/contre_exemple.html ; texte brut https://anibal-amiot.com/code/raw/contre_exemple.py
+- verifier_type_motifs.py — Construit des champs aléatoires (graine 20261203) pour N = 6, 12, 18, 24, 30 et vérifie les tiers, le demi-déplacement et la loi de Fourier ; reconstruit les 2^12 = 4 096 orientations pour N = 6. Commande : python3 verifier_type_motifs.py (dossier article-v0.16/dossier-v0.14). SHA-256 149e67ea9ea270694457a0eaa2f5034a588777b6fbb482a2ff83da4cdad20c33. https://anibal-amiot.com/code/verifier_type_motifs.html ; texte brut https://anibal-amiot.com/code/raw/verifier_type_motifs.py
+- figures_v014.py — Calcule les huit effets des figures 4 et 5 (graine 20261203) et écrit les planches JSON et les deux SVG ; l'export PNG exige `inkscape`. Commande : python3 figures_v014.py (dossier article-v0.16/dossier-v0.14). SHA-256 2731d4bbea26cd3229d782cdb45867bdfd36d6f68f45337da81932503e9480f1. https://anibal-amiot.com/code/figures_v014.html ; texte brut https://anibal-amiot.com/code/raw/figures_v014.py
+- classify_code.py — Classe le corpus historique (256 champs normalisés) par le code à six traits et écrit classification-code-historique.json. Commande : python3 classify_code.py (dossier article-v0.16/dossier-v0.14). SHA-256 6e9435893f810f81e2365af2f4a1675b523d3339a46dd66c1905f78ff0822388. https://anibal-amiot.com/code/classify_code.html ; texte brut https://anibal-amiot.com/code/raw/classify_code.py
+- appartenance_historique.py — Teste l'appartenance d'un champ à l'ensemble des unified patterns historiques en coordonnées fixes ; rejette le témoin extérieur. Commande : python3 appartenance_historique.py (dossier article-v0.16/dossier-v0.14). SHA-256 e737a36d633e16ebf2d6b77170d84099eb54caf60d9012b210aa1e58f2acf26c. https://anibal-amiot.com/code/appartenance_historique.html ; texte brut https://anibal-amiot.com/code/raw/appartenance_historique.py
+- audit_independent.py — Audit indépendant écrit à partir des énoncés de l'article, sans les anciens constructeurs : reconstruit les 256 sources d'ordre 6, leurs classes de miroir et transporte jusqu'à l'ordre 66 ; à l'ordre 18, un témoin numérique par figure. Commande : python3 audit_independent.py --reference referent_256_v3.json (dossier article-v0.16/audit_independent). SHA-256 e9260eb4137a3808f6c9ab4c236a8473a81d490ba8d0d70ecf2ece82c3fab475. https://anibal-amiot.com/code/audit_independent.html ; texte brut https://anibal-amiot.com/code/raw/audit_independent.py
+- lecture-binaire.js — Bibliothèque de la lecture binaire d'un motif tricolore (règle de l'auteur du 3 octobre 2026) : les cases jaunes deviennent des triangles qui complètent la couleur la plus proche. Commande : (bibliothèque : chargée par corpus_256.mjs, pas de commande propre) (dossier article-v0.16/corpus_256). SHA-256 69268e284b939819f199d5a4eb2a68ae7964cedce0cd9abf94fbefe09384c7e7. https://anibal-amiot.com/code/lecture_binaire.html ; texte brut https://anibal-amiot.com/code/raw/lecture-binaire.js
+- corpus_256.mjs — Engendre et vérifie le corpus de référence : 256 grilles (4 paires de familles × 64 hexagrammes), 128 paires {motif, négatif}, 64 classes à translation torique près ; imprime son SHA-256. Commande : node tools/corpus_256.mjs --verifie (dossier article-v0.16/corpus_256). SHA-256 f2d1b7e31828d4d2db7eb8fecc34c7e6757716d7fa16922bf2566a8f6008b495. https://anibal-amiot.com/code/corpus_256.html ; texte brut https://anibal-amiot.com/code/raw/corpus_256.mjs
+- audit297.py — Énumère les grilles parfaites des 15 cubes affines (supports, admissibles, parfaites) et les lectures distinctes ; deux placements d'axes : 6 976 grilles, 3 488 formes. Commande : python3 audit297.py --verifie (dossier geo-pad-protocole-v1.0.5). SHA-256 5047de32f0f8b6107d479138873f7a80fb1d74be5e457db49a8d459f98e969e8. https://anibal-amiot.com/code/audit297.html ; texte brut https://anibal-amiot.com/code/raw/audit297.py
+- verify_geometric_pad.py — Vérifie le code de parité du masque géométrique : mots, paires message/masque et distance minimale 16. Commande : python3 verify_geometric_pad.py --verifie (dossier geo-pad-protocole-v1.0.5). SHA-256 6f2abc919a42c299aa7a0ed78fcd86200324d2bd32bb746a6e7746415471be87. https://anibal-amiot.com/code/verify_geometric_pad.html ; texte brut https://anibal-amiot.com/code/raw/verify_geometric_pad.py
+- verify_geometric_grids.py — Teste le décodage à sept cases et l'authentification HMAC-SHA-256 sur des grilles canoniques. Commande : python3 verify_geometric_grids.py --verifie (dossier geo-pad-protocole-v1.0.5). SHA-256 a3cc7784f08e1af69cbae7dcc3d16dc35dddd10c1d1e69f1968ae66eddf89390. https://anibal-amiot.com/code/verify_geometric_grids.html ; texte brut https://anibal-amiot.com/code/raw/verify_geometric_grids.py
+- verify_families_triangles.py — Compte les familles (109) et les formes (3 488) par placement et vérifie les tables de triangles. Commande : python3 verify_families_triangles.py --verifie (dossier geo-pad-protocole-v1.0.5). SHA-256 a2b37646bcab98d43234f178eec6bc56995ed2d09bf6dd2ca9cdb70cd131dad8. https://anibal-amiot.com/code/verify_families_triangles.html ; texte brut https://anibal-amiot.com/code/raw/verify_families_triangles.py
+- geo_pad_protocol.py — Protocole : sauvegarde et reprise contrôlées, rejet des rejeux, rotation de clé, épuisement des masques. Commande : python3 geo_pad_protocol.py --verifie (dossier geo-pad-protocole-v1.0.5). SHA-256 9f0602cfd078801e332462ff84eb84edd393e08d7e48800ebbb9de68f0090bec. https://anibal-amiot.com/code/geo_pad_protocol.html ; texte brut https://anibal-amiot.com/code/raw/geo_pad_protocol.py
+- verify_phase_and_restart.py — Vérifie les deux phases du demi-décalage et la reprise après interruption. Commande : python3 verify_phase_and_restart.py --verifie (dossier geo-pad-protocole-v1.0.5). SHA-256 d2fc037ba9c97d3e2f43b70f5c8990cc4ae77b4c9188dea6bf1eadcff0edd8c6. https://anibal-amiot.com/code/verify_phase_and_restart.html ; texte brut https://anibal-amiot.com/code/raw/verify_phase_and_restart.py
+- verify_reference_and_concurrency.py — Compare le vecteur de référence public et vérifie la concurrence de deux émetteurs et deux récepteurs sur un même registre SQLite. Commande : python3 verify_reference_and_concurrency.py --verifie (dossier geo-pad-protocole-v1.0.5). SHA-256 96533359a4177e8056681e3793e5b8b4e4abb36544253a463d721abc69e17749. https://anibal-amiot.com/code/verify_reference_and_concurrency.html ; texte brut https://anibal-amiot.com/code/raw/verify_reference_and_concurrency.py
+
+#### Tableau compte du texte → script → sortie attendue → statut
+https://anibal-amiot.com/travaux/tableau-resultats-scripts.html
+
+Date de la vérification : 3 décembre 2026. Commande : `bash run_all.sh [dossier des données Chladni v2.16]` (11 contrôles relancés sans ce dossier, 12 avec ; 0 écart). « Reproduit » = le script a été relancé le 3 déc. 2026 et sa sortie contient le nombre du texte.
+
+### Article v0.16 (« From Ansate Crosses to Unified Patterns »)
+
+| Compte du texte | Script | Sortie attendue | Statut |
+|---|---|---|---|
+| 8 paires, 512 mots, 512 grilles distinctes | `article-v0.16/dossier-v0.14/check_six_levels.py` | `Paires 8 mots 512 grilles distinctes 512` | reproduit le 3 déc. 2026 |
+| équilibre 48/48/48, demi-décalage par une transposition (pour chacune des 512) | idem | `equilibre 48/48/48 et demi-decalage par transposition : tous verifies` | reproduit le 3 déc. 2026 |
+| 128 classes sous renommage des teintes | idem ; `verify_quotients.py` | `Classes sous renommage global 128` ; `classes sous renommage 128` | reproduit le 3 déc. 2026 |
+| 256 classes sous σ (demi-décalage) | `article-v0.16/scripts/verify_quotients.py` | `classes sous sigma 256` | reproduit le 3 déc. 2026 |
+| 128 classes de 4 sous Γ (8 symétries du carré × σ × S3) | idem | `classes sous Gamma 128` ; `tailles des intersections [4] x 128` | reproduit le 3 déc. 2026 |
+| 256 sources reconstruites, carrés magiques normaux de somme 111 | `article-v0.16/audit_independent/audit_independent.py` | `"exact_reference_match": 256` | reproduit le 3 déc. 2026 |
+| 64 compositions (planche 47), 64 sources à couverture monochrome, 16 classes sélectionnées | `article-v0.16/scripts/audit_assemblage.py` | `classes à quatre phases 64` ; `sources à couverture monochrome 64` ; `classes sélectionnées 16` | reproduit le 3 déc. 2026 (`audit_assemblage.py` travaille sur les données des sources et ne relit pas l'image de la planche 47) |
+| 16 représentants → famille D*, mot n, renommage, 144 cellules | `article-v0.16/scripts/correspondance16.py` | `16 / 16 conformes au tableau` | reproduit le 3 déc. 2026 |
+| source 2 : équilibre sans unification, cellules (0,1) et (2,2) | `article-v0.16/scripts/contre_exemple.py` | `permutations compatibles (sur 6) : 0` | reproduit le 3 déc. 2026 |
+| types de motifs N = 6, 12, 18, 24, 30 ; 2¹² = 4 096 orientations | `article-v0.16/dossier-v0.14/verifier_type_motifs.py` | journal `verification-type-motifs.txt` (graine 20261203) | reproduit le 3 déc. 2026, octet pour octet |
+| classification du corpus historique | `article-v0.16/dossier-v0.14/classify_code.py` | `classification-code-historique.json` | reproduit le 3 déc. 2026, octet pour octet (exige les données de Chladni v2.16, DOI 10.5281/zenodo.24631961 ; non incluses) |
+| corpus de référence : 256 grilles, 128 paires, 64 classes à translation torique près | `article-v0.16/corpus_256/tools/corpus_256.mjs` | `OK    corpus : 256 grilles …` ; SHA-256 `61fc8864…` | reproduit le 3 déc. 2026 |
+| figures 4 et 5 (graine 20261203) | `article-v0.16/dossier-v0.14/figures_v014.py` | JSON des planches et deux SVG | SVG et JSON reproduits, export PNG non reproduit (inkscape absent) |
+| figures 1, 2, 3 et 6 | — | — | PNG sans script, appariement établi d'après les légendes de l'article (`article-v0.16/figures/`) |
+
+Figures 1, 2, 3 et 6 : PNG sans script, appariement établi d'après les légendes de l'article (accepté par l'auteur le 3 déc. 2026) : 1 `figure-parcours-unified.png` ; 2 `figure-pavage-demi-decalage.png` ; 3 `figure-contre-exemple.png` ; 4 `figure-huit-parametres` ; 5 `figure-comparaison-trois-motifs` ; 6 `figure-lecture-triangulaire.png`. `figure-type-et-corpus` est fourni en plus.
+
+### Unified Patterns v2.19
+
+| Compte du texte | Script | Statut |
+|---|---|---|
+| 172 motifs à l'ordre 18 (tiers sectoriels) | aucun script du dépôt | compte de l'auteur, non reproduit par un script du dépôt à la date du dépôt |
+| 379 920 = 16 × 23 745 à l'ordre 30 | aucun script du dépôt | compte de l'auteur, non reproduit par un script du dépôt à la date du dépôt |
+| 3t² − 1 bits libres | aucun script du dépôt | compte de l'auteur, non reproduit par un script du dépôt à la date du dépôt |
+| 858 familles de 256 à l'ordre 18 | aucun script du dépôt | compte de l'auteur, non reproduit par un script du dépôt à la date du dépôt |
+| certificats | aucun script du dépôt ; archives non jointes | compte de l'auteur, non reproduit par un script du dépôt à la date du dépôt |
+
+### Scripts réécrits
+`verify_quotients.py`, `audit_assemblage.py`, `correspondance16.py`, `contre_exemple.py` (avec `common.py` et `data/`) : réécrits à la demande de l'auteur le 3 déc. 2026 ; `audit_assemblage.py` travaille sur les données des sources et ne relit pas l'image de la planche 47.
+
+### Écart connu
+`audit_independent.py` ne produit pas la clé `nonregular_witness` que porte `audit-results.json` du dossier de relecture ; tous les nombres sont identiques.
+
+### Termes
+Loi du tiers, demi-décalage, tiers sectoriels : https://anibal-amiot.com/lexique.html#loi-du-tiers · https://anibal-amiot.com/lexique.html#demi-decalage-demi-periode · https://anibal-amiot.com/lexique.html#tiers-sectoriels
+
 
 ### Questions et réponses
 
@@ -278,6 +668,22 @@ Statuses as in https://anibal-amiot.com/data/resultats-etablis.json; read that f
 - Règle des miroirs à l'ordre 12, ensemble par ensemble : 0 désaccord sur les 8 192 graines qui pavent — verified (rerun in CI)
 - Le corpus binaire des animations : 256 grilles, 128 paires {motif, négatif}, 64 classes — verified (rerun in CI)
 - Le corpus de 256 grilles est déposé sur Zenodo : DOI du concept et de la version 1.0 — verified (rerun in CI)
+- La convention des six traits : trait k = niveau k de la carte, du centre vers le bord — verified (rerun in CI)
+- Les formes à quatre axes de miroir : 7 104 couches centrées sur la carte, 3 552 formes, dont les 32 du corpus — verified (rerun in CI)
+- Les formes à quatre axes à la lecture binaire : 288 couples parfaits, 288 formes (32 du corpus, 256 nouvelles), 5 socles — verified (rerun in CI)
+- Les formes à quatre axes, axes entre les cases et sur le milieu des cases : 76 992 grilles, 3 488 formes à la lecture binaire (288 + 3 200), couverture spectrale — verified (rerun in CI)
+- Les 3 200 formes à quatre axes sur le milieu des cases se ferment sur un cube : 6 400 grilles parfaites, toutes fermées sous toutes les bascules d'unités, 15 socles, 50 400 cartes de six niveaux possibles — verified (rerun in CI)
+- Les formes à quatre axes à la lecture binaire : orbites des bascules de niveaux, loi affine sur les niveaux, produits (576 grilles entre les cases, 6 400 sur le milieu des cases) — verified (rerun in CI)
+- Codage à six traits des cubes à quatre axes : 20 cubes, 109 familles de 64 grilles (9 entre les cases, 100 sur le milieu des cases), soit 109 familles de 32 formes — verified (rerun in CI)
+- Quels cubes à quatre axes portent la grammaire à six niveaux : 1 cube entre les cases (720 cartes sur 720) et 5 cubes sur le milieu des cases (2 160 cartes sur 50 400 chacun) ; 672 formes, dont 640 hors des 288 — verified (rerun in CI)
+- 6 400 grilles parfaites sur 15 cubes — verified (repository log)
+- 576 grilles parfaites sur 5 cubes — verified (repository log)
+- 3 488 formes distinctes — verified (repository log)
+- 3 200 formes — verified (repository log) — https://doi.org/10.5281/zenodo.24708018,
+- 288 formes — verified (repository log) — https://doi.org/10.5281/zenodo.24689476,
+- Teinte fixe du corpus : coque K = 32, poids 0,5 — asserted — https://doi.org/10.5281/zenodo.24631961
+- Teinte fixe du corpus : coque K = 128, poids 0,5 — asserted — https://doi.org/10.5281/zenodo.24631961
+- Spectres du corpus : 96, 285 et 3 200 contrastes distincts — verified (repository log)
 
 ### Deposits (Zenodo DOI)
 

@@ -54,6 +54,11 @@ const LISTES_ZENODO = new Set([...GROUPES.find((g) => g.nom === 'travaux').pages
 // Pages de dépôt dont la fiche Zenodo est en CC BY 4.0, depuis le registre.
 const REGISTRE = JSON.parse(fs.readFileSync(path.join(RACINE, 'data/travaux.json'), 'utf8'));
 const PAGES_DEPOT_BY = new Set(REGISTRE.depots.filter((r) => r.page && (r.licenceZenodo === 'cc-by-4.0' || r.licenceTextes === 'cc-by-4.0')).map((r) => `travaux/${r.page}/index.html`));
+// Décision d'Anibal (2026-12-04) : les pages de résumés (travaux/<id>.html) et de scripts (code/<id>.html), engendrées par
+// scripts/build-resumes.js, affichent la licence du dépôt qu'elles résument ; leur licence est une information légitime.
+const RES = JSON.parse(fs.readFileSync(path.join(RACINE, 'data/resumes.json'), 'utf8'));
+const SCR = JSON.parse(fs.readFileSync(path.join(RACINE, 'data/scripts.json'), 'utf8'));
+for (const f of ['travaux/index.html', 'travaux/tableau-resultats-scripts.html', 'code/index.html', ...RES.travaux.map((x) => `travaux/${x.id}.html`), ...SCR.scripts.map((x) => `code/${x.id}.html`)]) PAGES_DEPOT_BY.add(f);
 const NOUVELLES = new RegExp(`^(${Object.keys(DECLAREES).filter((c) => !DECLAREES[c].hexagrammes).join('|')})/`);
 
 function pages(dir, acc = []) {
