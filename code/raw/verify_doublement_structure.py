@@ -1,3 +1,6 @@
+# SPDX-License-Identifier: AGPL-3.0-only
+# Copyright (C) 2026 Anibal Edelberto Amiot
+# Date des travaux : 1er octobre 2026 (version V3) ; en-tête ajouté le 4 décembre 2026, code inchangé
 from math import gcd
 
 
