@@ -31,7 +31,7 @@ PRET = {
  'croix-ansee-mm': ('déjà soumis', "en cours d'évaluation (avec l'éditeur depuis le 17 nov. 2026) ; révision due le 6 déc. 2026."),
  'article-v017': ('à vérifier', "manuscrit v0.30 « prêt à soumettre » d'après l'auteur ; version anonymisée, supplément et lettre à confirmer."),
  'unified-patterns-v219': ('non', "version de travail 2.19 ; la version 2.20 est déposée mais l'article soumis est le v0.30."),
- 'croix-ansee-article': ('non', "texte déposé sur Zenodo (CC BY 4.0) sous le titre du manuscrit en évaluation à Mathematics Magazine : conflit possible avec la relecture à l'aveugle."),
+ 'croix-ansee-article': ('non', "version de protocole (révision 223) soumise à la RPM puis retirée ; texte déposé sur Zenodo (CC BY 4.0), typé Preprint ; pas de soumission en cours."),
  'doublement-modulo-n': ('non', "manuscrits V3 ; littérature, harmonisation I à IV et contrôle de la frontière de nouveauté restent à faire (état du 1ᵉʳ oct. 2026)."),
  'log-concavite-hauteur-exacte': ('non', "théorème « pour h assez grand » sans h₀ explicite, non relu par un spécialiste ; deux PDF (29 et 31 pages) à départager."),
  'sous-ensembles-negation-doublement': ('non', "jeu de données et programme ; la suite OEIS associée a été retirée."),
@@ -92,7 +92,7 @@ Seules les archives que CC a reçues le 4 déc. ont pu être comparées aux fich
 
 ## Cas à documenter (prompt 383, §3)
 
-- **« The Ansate Cross: Even-Order Realisation and Singly Even Colour Symmetry »** : concept 23269974, version 24706412 (révision 223.1, 1ᵉʳ déc. 2026), CC BY 4.0, en français et en anglais (PDF et Markdown), typée Preprint. **Soumis à une revue ?** Le titre est celui du manuscrit révisé envoyé à Mathematics Magazine le 1ᵉʳ nov. 2026 (révision 222), dont la lettre cite un dépôt Zenodo : le texte public et le manuscrit en évaluation sont, d'après les messages, le même titre. Une soumission en portugais à la RPM a aussi existé (retrait demandé le 23 oct.).
+- **« The Ansate Cross: Even-Order Realisation and Singly Even Colour Symmetry »** : concept 23269974, version 24706412 (révision 223.1, 1ᵉʳ déc. 2026), CC BY 4.0, en français et en anglais (PDF et Markdown), typée Preprint. **Soumis à une revue ?** Non actuellement : d'après l'auteur (4 déc. 2026), c'est une version de protocole soumise à la RPM (en portugais) puis retirée (retrait demandé le 23 oct. 2026). Le manuscrit en évaluation à Mathematics Magazine est la v3.5, qui est un autre texte.
 - **Version 3.5 de la croix ansée (ordre 6)** : Mathematics Magazine, Ms. No. MATHMAG-D-26-00372R1 (soumission 262890732). Dernière confirmation trouvée : 17 nov. 2026 (« avec l'éditeur ») ; le bureau demande le 18 nov. de continuer sur l'autre fil. Aucun message plus récent. Révision due le 6 déc. 2026 ; l'auteur demande l'examen du 9 déc.
 - **Note de la demi-période** : refusée en l'état par le Journal of Mathematics and the Arts le 22 nov. 2026 (éditrice Joy Ko), resoumission bienvenue avant le 21 mai 2027. **Incohérence avec le prompt** : la boîte montre une version révisée reçue le **28 nov. 2026** sous le même identifiant 267148025, et la lettre de réponse point par point envoyée le même jour ; aucune décision lue depuis. Dépôt de code v4.0 = 10.5281/zenodo.24594128 (concept 22862110).
 - **Papier V (log-concavité)** : la fiche contient le PDF de **31 pages** (même empreinte que le fichier reçu). Le PDF de 29 pages n'a pas été reçu ; il n'est donc pas celui du dépôt.
@@ -107,7 +107,7 @@ Seules les archives que CC a reçues le 4 déc. ont pu être comparées aux fich
 1. **Déjà soumis** : la note du demi-décalage (JMA, resoumise le 28 nov. 2026) et la croix ansée v3.5 (Mathematics Magazine, avec l'éditeur depuis le 17 nov.).
 2. **Prêt à soumettre** : l'article « From Ansate Crosses to Unified Patterns » v0.30, « prêt à soumettre » selon l'auteur, mais version anonymisée, supplément et lettre à confirmer ; aucun autre travail n'est donné comme prêt.
 3. **Manquent pour presque tous les autres** : texte final anglais, version anonymisée, supplément et lettre ; aucune soumission connue pour 20 travaux (« inconnu — à demander à Anibal »).
-4. **Incohérence 1** : la révision 223.1 publiée (CC BY 4.0) porte le titre du manuscrit en évaluation à Mathematics Magazine : à examiner pour la relecture à l'aveugle.
+4. **Précision de l'auteur (4 déc. 2026)** : seule la croix ansée v3.5 est soumise (Mathematics Magazine) ; la révision 223 est un protocole soumis à la RPM puis retiré, donc non soumis.
 5. **Incohérence 2** : le prompt dit la note JMA refusée ; la boîte montre une version révisée reçue le 28 nov.
 6. **Incohérence 3** : papier V : la fiche est en CC BY 4.0, ses fichiers sources disent CC BY-NC 4.0.
 7. **Incohérence 4** : les manuscrits V3 du doublement reçus ne sont pas ceux de la version 1.1.1 déposée (empreintes différentes).
