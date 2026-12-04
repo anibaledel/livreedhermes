@@ -3264,6 +3264,258 @@
       "a_completer": [
         "copie du dossier 1.0.7 dans le dépôt : la révision 10 est sur la branche geo-pad-rev10, non fusionnée"
       ]
+    },
+    {
+      "id": "doublement-modulo-n",
+      "type": "article",
+      "schema": "ScholarlyArticle",
+      "titre": {
+        "fr": "Doublement modulo n au quotient du signe : structure des cycles, synchronisation 2-adique, relèvement et sous-ensembles stables (quatre papiers de travail)",
+        "en": "Sign-Quotiented Doubling Modulo n: Cycle Structure, 2-Adic Synchronization, Lifting, and Forward-Closed Subsets — Four Working Papers"
+      },
+      "statut": {
+        "fr": "Quatre prépublications déposées sur Zenodo (version 1.1.1, 2 octobre 2026) ; manuscrits V3 du 1ᵉʳ octobre 2026, publication en revue à faire",
+        "en": "Four preprints deposited on Zenodo (version 1.1.1, 2 October 2026); V3 manuscripts of 1 October 2026, journal publication still to do",
+        "date": "2026-10-01"
+      },
+      "doi_version": "10.5281/zenodo.23102045",
+      "doi_concept": "10.5281/zenodo.23088601",
+      "dates": {
+        "premiere": "2026-10-01",
+        "version": "2026-10-02"
+      },
+      "licence": "CC BY 4.0",
+      "resume": {
+        "fr": "On étudie la multiplication par 2 sur ℤ/nℤ après identification de x et −x. Pour n impair, l'application induite est une permutation dont les cycles se classent par ordre additif : pour chaque diviseur impair d > 1, la longueur du cycle est r(d) = min{r ≥ 1 : 2^r ≡ ±1 mod d} (papier I). Le papier II détermine quand r(d) vaut la moitié de l'ordre de 2 modulo d : exactement quand les valuations 2-adiques v₂(q_i) des ordres modulo les puissances premières sont toutes égales et positives. Le papier III décrit le graphe fonctionnel complet pour n = 2^s·m (m impair) : la partie impaire donne le cœur cyclique, 2^s des arbres universels, par un lemme de relèvement exact. Le papier IV énumère les sous-ensembles stables par le doublement et factorise leur polynôme générateur ; la factorisation est vérifiée pour 1 ≤ n ≤ 200. Les manuscrits sont l'état V3 conservé tel quel ; l'extension aux arbres binaires de hauteur exacte, postérieure, n'est pas injectée dans le papier III (voir le travail sur la log-concavité).",
+        "en": "The papers study multiplication by 2 on ℤ/nℤ after identifying x and −x. For odd n the induced map is a permutation whose cycles are classified by additive order: for every odd divisor d > 1 the cycle length is r(d) = min{r ≥ 1 : 2^r ≡ ±1 mod d} (paper I). Paper II determines when r(d) is half the order of 2 modulo d: exactly when the 2-adic valuations v₂(q_i) of the orders modulo the prime powers are all equal and positive. Paper III describes the full functional graph for n = 2^s·m (m odd): the odd part gives the cyclic core, 2^s gives universal trees, through an exact lifting lemma. Paper IV enumerates the subsets closed under doubling and factorises their generating polynomial; the factorisation is checked for 1 ≤ n ≤ 200. The manuscripts are the V3 state kept as it was; the later extension to binary trees of exact height is not injected in paper III (see the log-concavity work)."
+      },
+      "nombres": [
+        {
+          "texte": {
+            "fr": "Factorisation du polynôme générateur vérifiée pour 1 ≤ n ≤ 200, sans écart",
+            "en": "Factorisation of the generating polynomial checked for 1 ≤ n ≤ 200, no mismatch"
+          },
+          "statut": "auteur",
+          "corpus": {
+            "fr": "n de 1 à 200",
+            "en": "n from 1 to 200"
+          },
+          "note": "Les scripts de vérification et le fichier CSV sont dans le dépôt Zenodo ; ils n'ont pas été relancés ici."
+        }
+      ],
+      "termes": [],
+      "depend_de": [],
+      "scripts": [],
+      "a_completer": [
+        "littérature plus large et harmonisation des papiers I à IV, contrôle externe de la frontière de nouveauté (à faire d'après l'état du 1ᵉʳ octobre 2026)",
+        "DOI de chaque papier pris séparément, s'il en existe",
+        "relecture par l'auteur de ce résumé"
+      ]
+    },
+    {
+      "id": "log-concavite-hauteur-exacte",
+      "type": "article",
+      "schema": "ScholarlyArticle",
+      "titre": {
+        "fr": "Log-concavité stricte à toutes les échelles pour les arbres binaires planaires de hauteur exacte",
+        "en": "Strict Log-Concavity Across All Scales for Exact-Height Plane Binary Trees"
+      },
+      "statut": {
+        "fr": "Prépublication de travail (version 1.0.0, 2 octobre 2026) : non relue par un spécialiste de combinatoire analytique ; théorème « pour h assez grand », sans h₀ explicite",
+        "en": "Working preprint (version 1.0.0, 2 October 2026): not yet read by a specialist in analytic combinatorics; eventual theorem, no explicit h₀",
+        "date": "2026-10-02"
+      },
+      "doi_version": "10.5281/zenodo.23102265",
+      "doi_concept": "10.5281/zenodo.23102264",
+      "dates": {
+        "premiere": "2026-10-02",
+        "version": "2026-10-02"
+      },
+      "licence": "CC BY 4.0 (fiche Zenodo) ; code AGPL-3.0",
+      "resume": {
+        "fr": "Avec B₀(x) = x et B_{h+1}(x) = x(1 + B_h(x))², et N_h = B_h − B_{h−1}, le coefficient N_{k,h} compte les arbres binaires planaires enracinés à k sommets et de hauteur exacte h. Le papier démontre que, pour tout h assez grand, la colonne est strictement log-concave sur tout son intérieur : N²_{k,h} > N_{k−1,h}·N_{k+1,h} pour h+2 ≤ k ≤ 2^{h+1}−2. La preuve traverse huit régimes asymptotiques (bord gauche, sous-critique, loi critique en h², couloir de quasi-pôle, croisement en h³, régime sur-critique, bulk, bord droit) raccordés sur des fenêtres explicites. Le calcul exact confirme l'inégalité pour tout h ≤ 16. Les polynômes B_h énumèrent les sous-ensembles stables par doublement des arbres binaires complets du relèvement 2-adique (voir le travail sur le doublement modulo n). Selon la fiche, la preuve a été développée avec une aide substantielle de systèmes d'IA et n'a pas encore été relue par un spécialiste.",
+        "en": "With B₀(x) = x, B_{h+1}(x) = x(1 + B_h(x))² and N_h = B_h − B_{h−1}, the coefficient N_{k,h} counts rooted plane binary trees with k vertices and exact height h. The paper proves that for every sufficiently large h the column is strictly log-concave on its whole interior: N²_{k,h} > N_{k−1,h}·N_{k+1,h} for h+2 ≤ k ≤ 2^{h+1}−2. The proof goes through eight asymptotic regimes (left edge, subcritical, critical h² law, quasi-pole corridor, h³ crossover, supercritical, bulk, right edge) sewn together on explicit windows. Exact computation confirms the inequality for every h ≤ 16. The polynomials B_h enumerate the subsets closed under doubling of the complete binary trees of the 2-adic lifting (see the work on doubling modulo n). According to the record, the proof was developed with substantial assistance from AI systems and has not yet been read by a specialist."
+      },
+      "nombres": [
+        {
+          "texte": {
+            "fr": "Inégalité strictement log-concave confirmée par calcul exact pour tout h ≤ 16 (deux implémentations : h ≤ 12 et h ≤ 16)",
+            "en": "Strict log-concavity confirmed by exact computation for every h ≤ 16 (two implementations: h ≤ 12 and h ≤ 16)"
+          },
+          "statut": "auteur",
+          "corpus": {
+            "fr": "hauteurs h de 1 à 16",
+            "en": "heights h from 1 to 16"
+          },
+          "note": "Scripts et journaux dans le dépôt Zenodo ; non relancés ici."
+        }
+      ],
+      "termes": [],
+      "depend_de": [
+        "doublement-modulo-n"
+      ],
+      "scripts": [],
+      "a_completer": [
+        "valeur effective de h₀ (le registre des constantes à extraire est dans le dépôt Zenodo, notes/EFFECTIVE_H0_LEDGER.md)",
+        "relecture par un spécialiste (à organiser par l'auteur)"
+      ]
+    },
+    {
+      "id": "equilibre-regional-dossier-52",
+      "type": "note",
+      "schema": "ScholarlyArticle",
+      "titre": {
+        "fr": "Équilibre au tiers dans les régions délimitées par les axes (dossier 52, ordre source 6t, t impair)",
+        "en": "Third-balance in the regions cut out by the axes (file 52, source order 6t, t odd)"
+      },
+      "statut": {
+        "fr": "Dossier de travail du 30 octobre 2026, non déposé ; les modifications ne sont pas encore intégrées aux articles",
+        "en": "Working file of 30 October 2026, not deposited; the changes are not yet integrated into the articles",
+        "date": "2026-10-30"
+      },
+      "doi_version": null,
+      "doi_concept": null,
+      "dates": {
+        "premiere": null,
+        "version": "2026-10-30"
+      },
+      "licence": null,
+      "resume": {
+        "fr": "Le dossier propose un filtre supplémentaire : l'égalité des trois aires dans chaque région découpée par les axes certifiés. Pour les deux croix constantes de période 12d (d divisant t, u = t/d) et le support diagonal uniforme J, il démontre que J occupe un tiers de chaque région et que l'écart relatif des deux autres teintes vaut 2|S_d| / (9d²), où S_d est une somme de signes sur les orbites supérieures du quotient ; les trois teintes occupent donc chacune un tiers de chaque région si et seulement si S_d = 0. Le filtre régional exact est impossible dans la première croix pour d impair et réalisable dans la seconde ; cela ne remet pas en cause leur équilibre global. À l'ordre 18, 219 648 mots équilibrés sur 1 048 576 mots normalisés (seconde croix, groupe fixé), par contrôle exhaustif du dossier. Les autres figures régulières et les groupes III/IV ne sont pas couverts.",
+        "en": "The file proposes an additional filter: equality of the three areas in every region cut out by the certified axes. For the two constant crosses of period 12d (d dividing t, u = t/d) and the uniform diagonal support J, it proves that J occupies one third of each region and that the relative gap between the two other tints is 2|S_d| / (9d²), where S_d is a sum of signs over the upper orbits of the quotient; the three tints therefore each occupy one third of every region if and only if S_d = 0. The exact regional filter is impossible in the first cross for odd d and achievable in the second; this does not affect their global balance. At order 18, 219,648 balanced words out of 1,048,576 normalised words (second cross, fixed group), by exhaustive check of the file. The other regular figures and groups III/IV are not covered."
+      },
+      "nombres": [
+        {
+          "texte": {
+            "fr": "219 648 mots équilibrés parmi 1 048 576 mots normalisés à l'ordre 18 (seconde croix, groupe fixé)",
+            "en": "219,648 balanced words among 1,048,576 normalised words at order 18 (second cross, fixed group)"
+          },
+          "statut": "auteur",
+          "corpus": {
+            "fr": "ordre 18, code de blocs de trois",
+            "en": "order 18, three-block code"
+          },
+          "note": "Rapporté du dossier 52 (exhaustif18-resultat.json), non relancé ici."
+        }
+      ],
+      "termes": [
+        "tiers-regionaux",
+        "loi-du-tiers",
+        "croix-ansee"
+      ],
+      "depend_de": [
+        "croix-ansee-mm"
+      ],
+      "scripts": [],
+      "a_completer": [
+        "destination dans les articles (croix ansée, Unified Patterns, Chladni) : le journal J01–J35 du dossier liste ce qui reste à intégrer",
+        "statut de publication et DOI : aucun à ce jour"
+      ]
+    },
+    {
+      "id": "axes-lignes-nodales",
+      "type": "note",
+      "schema": "ScholarlyArticle",
+      "titre": {
+        "fr": "Les axes sont des lignes nodales : correspondance entre le système de motifs et les modes propres d'une plaque carrée",
+        "en": "Axes are nodal lines: a correspondence between the pattern system and the eigenmodes of a square plate"
+      },
+      "statut": {
+        "fr": "Texte reçu de l'auteur le 4 décembre 2026 ; date de rédaction et statut de publication à compléter",
+        "en": "Text received from the author on 4 December 2026; writing date and publication status to be completed",
+        "date": "2026-12-04"
+      },
+      "doi_version": null,
+      "doi_concept": null,
+      "dates": {
+        "premiere": null,
+        "version": null
+      },
+      "licence": null,
+      "resume": {
+        "fr": "Le texte établit que les axes d'une grille de douze cases de côté, positionnés par un écart au centre, sont les lignes nodales de modes propres d'une plaque carrée. Trois correspondances sont annoncées exactes, vérifiées au pixel près : écart 0 et mode (2,2) à bords fixes ; écarts 0 et 3 et mode (4,4) à bords fixes ; écarts 1,5 et 4,5 et mode (4,4) à bords libres. La mutation, décalage d'un quart de période (trois unités sur douze), correspond au changement de condition au bord (plaque encastrée ou libre). Les sept jeux d'écarts des quatre générations sont des courbes de niveau de cos(πx/3) aux angles 0° à 180° par pas de 30°, quatre sur sept se vérifiant exactement. La formule f = 128 k² est la loi de fréquence d'une plaque appuyée, et place le mode fondamental (2,2) à 256 Hz. Le texte déclare ses limites : la correspondance n'est pas mathématiquement profonde (le signe d'un produit de sinus est un damier), les familles diagonales suivent une autre architecture, et aucune mesure physique n'a été faite.",
+        "en": "The text establishes that the axes of a twelve-cell grid, positioned by an offset from the centre, are the nodal lines of eigenmodes of a square plate. Three correspondences are announced as exact, checked to the pixel: offset 0 and mode (2,2) with fixed edges; offsets 0 and 3 and mode (4,4) with fixed edges; offsets 1.5 and 4.5 and mode (4,4) with free edges. The mutation, a shift by a quarter period (three units out of twelve), corresponds to the change of edge condition (clamped or free plate). The seven offset sets of the four generations are level curves of cos(πx/3) at angles 0° to 180° in steps of 30°, four out of seven checking exactly. The formula f = 128 k² is the frequency law of a supported plate and places the fundamental mode (2,2) at 256 Hz. The text states its limits: the correspondence is not mathematically deep (the sign of a product of sines is a checkerboard), the diagonal families follow another architecture, and no physical measurement was made."
+      },
+      "nombres": [
+        {
+          "texte": {
+            "fr": "Trois correspondances exactes entre motifs et modes de plaque ; quatre des sept coupes se vérifient exactement",
+            "en": "Three exact correspondences between patterns and plate modes; four of the seven cuts check exactly"
+          },
+          "statut": "auteur",
+          "corpus": {
+            "fr": "motifs de douze cases de côté",
+            "en": "patterns of side twelve cells"
+          },
+          "note": "Affirmé par le texte, qui dit les reproduire par un script du dépôt ; script non fourni, non relancé ici."
+        }
+      ],
+      "termes": [
+        "mut-mutant",
+        "parite"
+      ],
+      "depend_de": [
+        "axes-chladni-v216"
+      ],
+      "scripts": [],
+      "a_completer": [
+        "date de rédaction, version et statut de publication",
+        "nom du script du dépôt qui reproduit chaque correspondance (non fourni avec le texte)",
+        "DOI éventuel"
+      ]
+    },
+    {
+      "id": "vocabulaire-des-axes",
+      "type": "article",
+      "schema": "ScholarlyArticle",
+      "titre": {
+        "fr": "Un vocabulaire d'axes engendré par un doublement inverse, et la construction de parité qu'il porte (version 1.1)",
+        "en": "A Vocabulary of Axes Generated by an Inverse Doubling, and the Parity Construction It Supports (version 1.1)"
+      },
+      "statut": {
+        "fr": "Version 1.1 d'octobre 2026 ; statut de publication et DOI à compléter",
+        "en": "Version 1.1 of October 2026; publication status and DOI to be completed",
+        "date": "2026-10-31"
+      },
+      "doi_version": null,
+      "doi_concept": null,
+      "dates": {
+        "premiere": null,
+        "version": "2026-10"
+      },
+      "licence": null,
+      "resume": {
+        "fr": "Le texte décrit une construction finie de figures en lignes droites sur un carré et établit que son vocabulaire est engendré plutôt que choisi. L'opération est le doublement de l'écart au centre ; le vocabulaire est le plus petit ensemble de droites stable par l'inverse de ce doublement. Un niveau fixé par le doublement n'a pas d'antécédent hors de lui-même : il est posé, et il y en a exactement deux, 0° et 120°, le second parce que 3 divise 12. Depuis ces deux niveaux, le vocabulaire orthogonal se ferme en deux pas sur 24 écarts, union des huit familles orthogonales ; le vocabulaire diagonal se ferme en trois pas, aussi sur 24. La première génération (quatre familles) donne, une à une, les quinze familles d'un système de motifs fixé à la main, et la vérification sur les soixante images publiées réussit soixante fois sur soixante. Le texte donne aussi un critère explicite vérifié sur les 65 535 sous-ensembles, la réversibilité de la règle de parité, et deux codes linéaires de contrôle : [1152, 13] de distance minimale 288 (lecture triangulaire) et [144, 12] de distance 36 (cellule carrée).",
+        "en": "The text describes a finite construction of straight-line figures on a square and establishes that its vocabulary is generated rather than chosen. The operation is the doubling of the offset about the centre; the vocabulary is the smallest set of lines stable under the inverse of that doubling. A level fixed by the doubling has no preimage outside itself: it is posited, and there are exactly two, 0° and 120°, the second because 3 divides 12. From these two levels, the orthogonal vocabulary closes in two steps on 24 offsets, the union of the eight orthogonal families; the diagonal vocabulary closes in three steps, also on 24. The first generation (four families) gives, one for one, the fifteen families of a pattern system fixed by hand, and the check on the sixty published images succeeds sixty times out of sixty. The text also gives an explicit criterion verified on all 65,535 subsets, the reversibility of the parity rule, and two linear check codes: [1152, 13] with minimum distance 288 (triangular reading) and [144, 12] with distance 36 (square cell)."
+      },
+      "nombres": [
+        {
+          "texte": {
+            "fr": "Vérification sur les soixante images publiées : soixante sur soixante ; critère vérifié sur les 65 535 sous-ensembles ; codes [1152, 13] (distance 288) et [144, 12] (distance 36)",
+            "en": "Check on the sixty published images: sixty out of sixty; criterion verified on all 65,535 subsets; codes [1152, 13] (distance 288) and [144, 12] (distance 36)"
+          },
+          "statut": "auteur",
+          "corpus": {
+            "fr": "soixante images ; 65 535 sous-ensembles",
+            "en": "sixty images; 65,535 subsets"
+          },
+          "note": "Affirmé par le texte (PDF v1.1) ; scripts non fournis, non relancés ici."
+        }
+      ],
+      "termes": [
+        "mut-mutant",
+        "parite",
+        "tiers-sectoriels"
+      ],
+      "depend_de": [
+        "axes-chladni-v216"
+      ],
+      "scripts": [],
+      "a_completer": [
+        "statut de publication et DOI",
+        "scripts de vérification (non fournis avec le PDF)",
+        "date exacte de la version 1.1"
+      ]
     }
   ]
 }
