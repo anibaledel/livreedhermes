@@ -148,7 +148,7 @@ def licence_url(texte):
 
 
 def esc(s):
-    return html.escape(s, quote=True)
+    return html.escape('' if s is None else s, quote=True)  # une ancienne fiche peut n'avoir aucun numéro de version
 
 
 def doi_link(doi):

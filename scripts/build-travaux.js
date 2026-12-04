@@ -245,6 +245,7 @@ function citationCff() {
   const lignes = ['references:'];
   for (const d of DONNEES.depots) {
     if (d.type === 'book' || !d.doi) continue;
+    if (d.ancienne_fiche_de) continue; // une ancienne fiche renvoie vers la fiche à citer : elle n'entre pas dans CITATION.cff
     lignes.push(`  - type: ${TYPES[d.type].cff}`, '    title: >-', `      ${d.titre}`,
       '    authors:', '      - family-names: Amiot', '        given-names: Anibal Edelberto',
       '        orcid: https://orcid.org/0009-0002-6414-9448',

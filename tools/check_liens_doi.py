@@ -65,6 +65,9 @@ def main():
         if not w.get('doi'): continue
         c = w['doi'].split('zenodo.')[1]; vus.add(c)
         versions = par_concept.get(c)
+        if w.get('superseded_by'):  # ancienne fiche : renvoie vers la fiche principale, sans page propre
+            if not versions: ecarts.append(f"{w['id']} : concept {c} absent du relevé Zenodo")
+            lignes.append((w['doi'], w.get('version_doi', ''), w['title'][:70], (versions[-1]['version'] if versions else ''), (versions[-1]['license'] if versions else ''), f"voir {w['superseded_by']}", 'ancienne fiche')); continue
         if not versions:
             ecarts.append(f"{w['id']} : concept {c} absent du relevé Zenodo"); continue
         publiees = sorted((v for v in versions if v['state'] == 'done'), key=lambda v: (v['publication_date'], v['id']))
@@ -96,7 +99,7 @@ def main():
     for c, vs in par_concept.items():
         if c not in vus: ecarts.append(f"concept Zenodo {c} ({vs[0]['title'][:50]}…) : absent de research/status.json")
     out = ['| Concept (toutes versions) | Dernière version | Titre | Version | Licence | Page(s) du site | État |', '|---|---|---|---|---|---|---|']
-    out += ['| ' + ' | '.join(l) + ' |' for l in lignes]
+    out += ['| ' + ' | '.join('' if x is None else str(x) for x in l) + ' |' for l in lignes]
     texte = '\n'.join(out)
     if sortie: open(sortie, 'w', encoding='utf-8').write(texte + '\n')
     print(texte)
