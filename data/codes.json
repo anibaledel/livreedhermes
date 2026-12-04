@@ -1,6 +1,6 @@
 {
  "format_version": "1.0",
- "generated_at_utc": "2026-12-04T05:23:52Z",
+ "generated_at_utc": "2026-12-04T05:46:14Z",
  "generator_tool": "tools/index_codes.mjs",
  "_doc": "L'index des scripts du dépôt (tools/, scripts/, docs/sources/). Chaque champ est relu dans le dépôt par tools/index_codes.mjs, sauf les durées (toujours avec leur machine), l'arborescence requise et les dépôts hors instantané, déclarés dans ce script. zenodo : les fichiers du même nom dans l'instantané data/zenodo/depots.json, meme_octet nommément. Les résultats que ces scripts reproduisent, avec la ligne qu'ils impriment : data/resultats-etablis.json. Lis plutôt que de recalculer ; si tu recalcules, compare ta sortie à la ligne du journal déposé, toutes lignes sauf la dernière (la durée).",
  "site": "https://anibal-amiot.com/",
@@ -9,7 +9,7 @@
   "recupere_le_utc": "2026-12-04T00:00:00+00:00"
  },
  "comptes": {
-  "scripts": 459,
+  "scripts": 462,
   "sans_licence_declaree": 82,
   "deposes_meme_octet": 16,
   "deposes_octet_different": 5,
@@ -1965,12 +1965,27 @@
   {
    "chemin": "scripts/build-resumes.js",
    "adresse": "https://anibal-amiot.com/scripts/build-resumes.js",
-   "octets": 34567,
-   "sha256": "769742d244cee398ee00f7729bbd825af30c2a72b8da7e37c2477d10adebb5e3",
-   "md5": "8ab8c4febd767d83b3fe03f8f50f49f0",
+   "octets": 34658,
+   "sha256": "17225746390993d1866ff6d32b3d3dc4cb56d5794db933279a7520f752289069",
+   "md5": "21e1a8388ba1cecd422b58be155c4c72",
    "licence_declaree": true,
    "licence": "AGPL v3 / licence commerciale sur demande",
    "role": "résumés des travaux et des scripts, lisibles par une IA sans accès à Zenodo (prompt 353).",
+   "lit": [],
+   "ecrit": null,
+   "durees": [],
+   "arborescence_requise": null,
+   "zenodo": []
+  },
+  {
+   "chemin": "scripts/build-sitemap-index.js",
+   "adresse": "https://anibal-amiot.com/scripts/build-sitemap-index.js",
+   "octets": 1706,
+   "sha256": "952616c2a2f5f2243bbd47a319127562da4bc8b72cb4d7366f6ae79139d76857",
+   "md5": "d21a256430381d3d9a531f7022d55095",
+   "licence_declaree": true,
+   "licence": "AGPL v3 / licence commerciale sur demande",
+   "role": "engendre sitemap-index.xml (prompt 376, 5.2) : l'index des fichiers sitemap retenus, chacun avec son `lastmod` (la date du dernier commit qui a touché le fichier).",
    "lit": [],
    "ecrit": null,
    "durees": [],
@@ -3687,6 +3702,21 @@
    "role": "Contrôle automatique : chaque lien interne des pages (href, src, srcset, poster) doit mener à un fichier du dépôt.",
    "lit": [],
    "ecrit": [],
+   "durees": [],
+   "arborescence_requise": null,
+   "zenodo": []
+  },
+  {
+   "chemin": "tools/check_liens_doi.py",
+   "adresse": "https://anibal-amiot.com/tools/check_liens_doi.py",
+   "octets": 7270,
+   "sha256": "b3de2d214aa758718e3912287d570a6ef464745fc5732021c163cab93dedefd3",
+   "md5": "3813c2a213f41790a7a048d97a0bdcdd",
+   "licence_declaree": true,
+   "licence": "SPDX-License-Identifier: AGPL-3.0-only",
+   "role": "Copyright (C) 2026 Anibal Edelberto Amiot Date des travaux : 4 décembre 2026 check_liens_doi.py — tableau DOI ↔ page du site (prompt 375, phase 1 et phase 4).",
+   "lit": [],
+   "ecrit": null,
    "durees": [],
    "arborescence_requise": null,
    "zenodo": []
@@ -6106,6 +6136,21 @@
    "lit": [
     "calques-360"
    ],
+   "ecrit": null,
+   "durees": [],
+   "arborescence_requise": null,
+   "zenodo": []
+  },
+  {
+   "chemin": "tools/pages_courtes.py",
+   "adresse": "https://anibal-amiot.com/tools/pages_courtes.py",
+   "octets": 2799,
+   "sha256": "56fc986b970ff21b36446981d5f685c9cd1625178f8b0de429ea9aa0b028a092",
+   "md5": "c717811ea3c58bdc7d04d4dec43c3036",
+   "licence_declaree": true,
+   "licence": "SPDX-License-Identifier: AGPL-3.0-only",
+   "role": "Copyright (C) 2026 Anibal Edelberto Amiot Date des travaux : 4 décembre 2026 pages_courtes.py — pages du sitemap dont le texte propre (hors en-tête, navigation, pied, scripts, légendes) fait moins de 80 mots (prompt 376, 5.3).",
+   "lit": [],
    "ecrit": null,
    "durees": [],
    "arborescence_requise": null,
