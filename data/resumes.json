@@ -215,9 +215,9 @@
         "en": "A Half-Shift Criterion on Three-Colour 12×12 Grids, and Its Restriction on the Cube"
       },
       "statut": {
-        "fr": "Soumise au Journal of Mathematics and the Arts le 21 septembre 2026 (n° 267148025), en évaluation ; le texte n'est pas déposé, ses données et scripts le sont (version 4.0, 27 novembre 2026)",
-        "en": "Submitted to the Journal of Mathematics and the Arts on 21 September 2026 (no. 267148025), under review; the text is not deposited, its data and scripts are (version 4.0, 27 November 2026)",
-        "date": "2026-11-27"
+        "fr": "Soumise au Journal of Mathematics and the Arts (n° 267148025) ; version révisée resoumise le 28 novembre 2026, en attente de décision ; le texte n'est pas déposé, ses données et scripts le sont (version 4, 27 novembre 2026)",
+        "en": "Submitted to the Journal of Mathematics and the Arts (no. 267148025); revised version resubmitted on 28 November 2026, awaiting a decision; the text is not deposited, its data and scripts are (version 4, 27 November 2026)",
+        "date": "2026-11-28"
       },
       "doi_version": "10.5281/zenodo.24594128",
       "doi_concept": "10.5281/zenodo.22862110",
@@ -278,7 +278,635 @@
       ],
       "scripts": [],
       "a_completer": [
-        "DOI du texte : aucun (non déposé)"
+        "DOI du texte : aucun (non déposé)",
+        "le texte final soumis (version anglaise révisée du 28 nov. 2026) n'a pas été reçu : les réponses ci-dessus reposent sur la fiche du dépôt, les journaux déposés et la lettre de réponse de l'auteur ; à relire sur le texte",
+        "glossaire des termes (« grille parfaite ») : à vérifier dans le lexique"
+      ],
+      "questions": [
+        {
+          "id": "q-001",
+          "theme": {
+            "fr": "Objet et vocabulaire",
+            "en": "Object and vocabulary",
+            "code": "A"
+          },
+          "q": {
+            "fr": "Que traite la note sur le demi-décalage ?",
+            "en": "What does the half-shift note deal with?"
+          },
+          "r": {
+            "fr": "Un critère de demi-décalage sur les grilles 12 × 12 à trois couleurs : translater d'une demi-période, soit six cases dans les deux directions, revient à échanger deux teintes ; et la restriction de ce critère au cube. Le texte n'est pas déposé ; ses données et ses scripts le sont (version 4, 27 novembre 2026).",
+            "en": "A half-shift criterion on three-colour 12 × 12 grids: translating by half a period, six cells in both directions, exchanges two tints; and the restriction of this criterion to the cube. The text is not deposited; its data and scripts are (version 4, 27 November 2026)."
+          },
+          "statut": {
+            "code": "rapporte",
+            "brut": "[rapporte]"
+          },
+          "scripts": [],
+          "lexique": [
+            "demi-decalage-demi-periode"
+          ],
+          "source": "data/resumes.json, note-jma-demi-decalage (fiche Zenodo 24594128 (version 4)), n° 1"
+        },
+        {
+          "id": "q-002",
+          "theme": {
+            "fr": "Objet et vocabulaire",
+            "en": "Object and vocabulary",
+            "code": "A"
+          },
+          "q": {
+            "fr": "Que veut dire « demi-décalage » ?",
+            "en": "What does 'half-shift' mean?"
+          },
+          "r": {
+            "fr": "Le décalage d'une demi-période du motif (six cases en ligne et six en colonne sur une grille 12 × 12) ; pour un champ unifié il revient à échanger deux teintes en laissant la troisième fixe. Terme défini dans le lexique du site.",
+            "en": "The shift by half a period of the pattern (six cells in row and six in column on a 12 × 12 grid); for a unified field it amounts to exchanging two tints and leaving the third fixed. A term defined in the site lexicon."
+          },
+          "statut": {
+            "code": "rapporte",
+            "brut": "[rapporte]"
+          },
+          "scripts": [],
+          "lexique": [
+            "demi-decalage-demi-periode",
+            "unifie-pattern-unifie"
+          ],
+          "source": "lexique du site (demi-decalage-demi-periode), n° 2"
+        },
+        {
+          "id": "q-003",
+          "theme": {
+            "fr": "Objet et vocabulaire",
+            "en": "Object and vocabulary",
+            "code": "A"
+          },
+          "q": {
+            "fr": "Que signifient yang, yin et « mutation » dans la note ?",
+            "en": "What do yang, yin and 'mutation' mean in the note?"
+          },
+          "r": {
+            "fr": "Ce sont des étiquettes de catalogue : yang est la base diagonale et yang-mut la même base décalée d'une demi-période ; yin la base orthogonale et yin-mut sa version décalée. L'étiquette « -mut » n'implique pas à elle seule un décalage, qui n'a lieu que dans certaines familles (le théorème 2 dit lesquelles).",
+            "en": "They are catalogue labels: yang is the diagonal base and yang-mut the same base shifted by half a period; yin the orthogonal base and yin-mut its shifted version. The label '-mut' does not by itself imply a shift, which holds only in some families (Theorem 2 says which)."
+          },
+          "statut": {
+            "code": "rapporte",
+            "brut": "[rapporte]"
+          },
+          "scripts": [],
+          "lexique": [
+            "mut-mutant",
+            "bases-yang-yang-mut-yin-yin-mut"
+          ],
+          "source": "lettre de l'auteur à l'éditrice du 28 nov. 2026, n° 3"
+        },
+        {
+          "id": "q-004",
+          "theme": {
+            "fr": "Objet et vocabulaire",
+            "en": "Object and vocabulary",
+            "code": "A"
+          },
+          "q": {
+            "fr": "Qu'est-ce qu'une famille dans cette note ?",
+            "en": "What is a family in this note?"
+          },
+          "r": {
+            "fr": "Un indice, c'est-à-dire un sous-ensemble des quatre bases, qui porte toujours quatre couches ; il y a quinze familles (les quinze sous-ensembles non vides des quatre bases) et soixante images.",
+            "en": "An index, i.e. a subset of the four bases, always carrying four layers; there are fifteen families (the fifteen non-empty subsets of the four bases) and sixty images."
+          },
+          "statut": {
+            "code": "rapporte",
+            "brut": "[rapporte]"
+          },
+          "scripts": [],
+          "lexique": [
+            "famille-du-jeu-unifie"
+          ],
+          "source": "lettre de l'auteur à l'éditrice du 28 nov. 2026 ; data/resultats-etablis.json (journal déposé de cube_edges.py, dépôt 24594128), n° 4"
+        },
+        {
+          "id": "q-005",
+          "theme": {
+            "fr": "Le critère et le corpus",
+            "en": "The criterion and the corpus",
+            "code": "B"
+          },
+          "q": {
+            "fr": "Quelles familles passent le critère de demi-décalage ?",
+            "en": "Which families pass the half-shift criterion?"
+          },
+          "r": {
+            "fr": "Huit familles sur quinze : 16 couples unifiés dans 8 familles, sur les 6 couples testés par famille. Journal déposé de cube_edges.py.",
+            "en": "Eight families out of fifteen: 16 unified pairs in 8 families, out of the 6 pairs tested per family. Deposited log of cube_edges.py."
+          },
+          "statut": {
+            "code": "rapporte",
+            "brut": "[rapporte]"
+          },
+          "scripts": [],
+          "lexique": [],
+          "source": "data/resultats-etablis.json (journal déposé de cube_edges.py, dépôt 24594128), demi-decalage-8-sur-15, n° 5"
+        },
+        {
+          "id": "q-006",
+          "theme": {
+            "fr": "Le critère et le corpus",
+            "en": "The criterion and the corpus",
+            "code": "B"
+          },
+          "q": {
+            "fr": "Combien de grilles unifiées, de pavages et d'orbites le corpus compte-t-il ?",
+            "en": "How many unified grids, tilings and orbits does the corpus have?"
+          },
+          "r": {
+            "fr": "512 grilles unifiées distinctes, 256 pavages du plan distincts et 128 orbites de symétrie. Le « 256 » signifie 256 classes des 512 grilles modulo le demi-décalage ; modulo toutes les translations du pavage, 128 classes.",
+            "en": "512 distinct unified grids, 256 distinct plane tilings and 128 symmetry orbits. The '256' means 256 classes of the 512 grids modulo the half-shift; modulo all translations of the tiling, 128 classes."
+          },
+          "statut": {
+            "code": "rapporte",
+            "brut": "[rapporte]"
+          },
+          "scripts": [],
+          "lexique": [],
+          "source": "data/resultats-etablis.json (journal déposé de cube_edges.py, dépôt 24594128), corpus-512-256-128 ; lettre de l'auteur à l'éditrice du 28 nov. 2026, n° 6"
+        },
+        {
+          "id": "q-007",
+          "theme": {
+            "fr": "Le critère et le corpus",
+            "en": "The criterion and the corpus",
+            "code": "B"
+          },
+          "q": {
+            "fr": "Pourquoi le compte « 256 pavages distincts » était-il ambigu ?",
+            "en": "Why was the count '256 distinct tilings' ambiguous?"
+          },
+          "r": {
+            "fr": "Parce qu'il ne disait pas modulo quoi : il est maintenant énoncé comme 256 classes des 512 grilles modulo le demi-décalage et 128 classes modulo toutes les translations, calculées de façon exhaustive par un script ; la raison de la différence est donnée dans la note révisée.",
+            "en": "Because it did not say modulo what: it is now stated as 256 classes of the 512 grids modulo the half-shift and 128 classes modulo all translations, computed exhaustively by a script; the reason for the difference is given in the revised note."
+          },
+          "statut": {
+            "code": "rapporte",
+            "brut": "[rapporte]"
+          },
+          "scripts": [],
+          "lexique": [],
+          "source": "lettre de l'auteur à l'éditrice du 28 nov. 2026, n° 7"
+        },
+        {
+          "id": "q-008",
+          "theme": {
+            "fr": "Le critère et le corpus",
+            "en": "The criterion and the corpus",
+            "code": "B"
+          },
+          "q": {
+            "fr": "Chaque grille du corpus a-t-elle trois teintes en parts égales ?",
+            "en": "Does each grid of the corpus have three tints in equal parts?"
+          },
+          "r": {
+            "fr": "Oui : 48 cases de chaque teinte sur 144 ; en lecture textile (point de croix compté), 48 points de chaque couleur.",
+            "en": "Yes: 48 cells of each tint out of 144; in textile reading (counted cross-stitch), 48 stitches in each colour."
+          },
+          "statut": {
+            "code": "rapporte",
+            "brut": "[rapporte]"
+          },
+          "scripts": [],
+          "lexique": [
+            "loi-du-tiers"
+          ],
+          "source": "lettre de l'auteur à l'éditrice du 28 nov. 2026, n° 8"
+        },
+        {
+          "id": "q-009",
+          "theme": {
+            "fr": "Le critère et le corpus",
+            "en": "The criterion and the corpus",
+            "code": "B"
+          },
+          "q": {
+            "fr": "Comment une grille se construit-elle à partir de deux couches ?",
+            "en": "How is a grid built from two layers?"
+          },
+          "r": {
+            "fr": "Φ(n, A, B) : un mot de six bits choisit, niveau par niveau, l'une des deux plaques données ; les deux couches ont six cartes chacune, et le sélecteur donne l'une des 64 grilles de la paire de couches.",
+            "en": "Φ(n, A, B): a six-bit word selects, level by level, one of two given plates; each of the two layers has six cards, and the selector gives one of the 64 grids of the layer pair."
+          },
+          "statut": {
+            "code": "rapporte",
+            "brut": "[rapporte]"
+          },
+          "scripts": [],
+          "lexique": [
+            "grammaire-a-six-niveaux"
+          ],
+          "source": "lettre de l'auteur à l'éditrice du 28 nov. 2026, n° 9"
+        },
+        {
+          "id": "q-010",
+          "theme": {
+            "fr": "La restriction au cube",
+            "en": "The restriction to the cube",
+            "code": "C"
+          },
+          "q": {
+            "fr": "Combien de grilles se referment sur le cube ?",
+            "en": "How many grids close up on the cube?"
+          },
+          "r": {
+            "fr": "256 grilles, 128 pavages et 64 orbites se referment sur le cube (journal déposé de cube_edges.py).",
+            "en": "256 grids, 128 tilings and 64 orbits close up on the cube (deposited log of cube_edges.py)."
+          },
+          "statut": {
+            "code": "rapporte",
+            "brut": "[rapporte]"
+          },
+          "scripts": [],
+          "lexique": [
+            "cubes-affines"
+          ],
+          "source": "data/resultats-etablis.json (journal déposé de cube_edges.py, dépôt 24594128), cube-256-128-64, n° 10"
+        },
+        {
+          "id": "q-011",
+          "theme": {
+            "fr": "La restriction au cube",
+            "en": "The restriction to the cube",
+            "code": "C"
+          },
+          "q": {
+            "fr": "Qu'est-ce que la condition d'arête du cube ?",
+            "en": "What is the edge condition of the cube?"
+          },
+          "r": {
+            "fr": "Une condition de couture : les cases adjacentes de deux panneaux aux dessins prescrits sont reliées par une permutation fixe de teintes. Les deux niveaux centraux (2 et 5) n'ont aucune case sur le bord du carré : changer leurs choix ne change donc jamais la condition d'arête (proposition 3).",
+            "en": "A seam condition: adjacent cells of two panels with prescribed designs are related by a fixed tint permutation. The two central levels (2 and 5) have no cell on the border of the square, so changing their choices never changes the edge rule (Proposition 3)."
+          },
+          "statut": {
+            "code": "rapporte",
+            "brut": "[rapporte]"
+          },
+          "scripts": [],
+          "lexique": [],
+          "source": "lettre de l'auteur à l'éditrice du 28 nov. 2026, n° 11"
+        },
+        {
+          "id": "q-012",
+          "theme": {
+            "fr": "La restriction au cube",
+            "en": "The restriction to the cube",
+            "code": "C"
+          },
+          "q": {
+            "fr": "Combien d'orbites de Γ le corpus compte-t-il, et lesquelles sont retenues ?",
+            "en": "How many Γ-orbits does the corpus have, and which are retained?"
+          },
+          "r": {
+            "fr": "128 orbites de Γ, 4 grilles chacune : 64 retenues, 64 exclues, aucune mixte, de sorte que l'habillabilité est constante sur les orbites.",
+            "en": "128 Γ-orbits, 4 grids each: 64 retained, 64 excluded, none mixed, so dressability is constant on orbits."
+          },
+          "statut": {
+            "code": "rapporte",
+            "brut": "[rapporte]"
+          },
+          "scripts": [],
+          "lexique": [],
+          "source": "data/resultats-etablis.json (journal déposé de cube_edges.py, dépôt 24594128), cube-edges-128-orbites, n° 12"
+        },
+        {
+          "id": "q-013",
+          "theme": {
+            "fr": "La restriction au cube",
+            "en": "The restriction to the cube",
+            "code": "C"
+          },
+          "q": {
+            "fr": "La restriction aux rotations change-t-elle la réponse ?",
+            "en": "Does the restriction to rotations change the answer?"
+          },
+          "r": {
+            "fr": "Non, avec des repères orientés vus de l'extérieur : la restriction aux rotations donne la même réponse que le groupe diédral complet, soit quatre familles, 256 grilles et 128 classes modulo le demi-décalage. La version 3 donnait deux familles parce que ses repères étaient arbitraires ; la version 4 corrige cela (rotations_orientees.py recalcule la question indépendamment).",
+            "en": "No, with oriented frames seen from outside: the restriction to rotations gives the same answer as the full dihedral group, namely four families, 256 grids and 128 classes modulo the half-shift. Version 3 gave two families because its frames were arbitrary; version 4 corrects this (rotations_orientees.py recomputes the question independently)."
+          },
+          "statut": {
+            "code": "rapporte",
+            "brut": "[rapporte]"
+          },
+          "scripts": [],
+          "lexique": [
+            "cubes-affines"
+          ],
+          "source": "fiche Zenodo 24594128 (version 4), n° 13"
+        },
+        {
+          "id": "q-014",
+          "theme": {
+            "fr": "La restriction au cube",
+            "en": "The restriction to the cube",
+            "code": "C"
+          },
+          "q": {
+            "fr": "Que dit la section 7 sur les formes d'ordre 6 du corpus ?",
+            "en": "What does Section 7 say about the order-6 forms of the corpus?"
+          },
+          "r": {
+            "fr": "16 formes retenues, toutes 16 présentes dans le corpus, et aucune n'admet un habillage du cube (journal déposé de cube_edges.py). Les décomptes détaillés ont été déplacés en annexe A dans la version révisée.",
+            "en": "16 retained forms, all 16 present in the corpus, and none admits a dressing of the cube (deposited log of cube_edges.py). The detailed counts have been moved to Appendix A in the revised version."
+          },
+          "statut": {
+            "code": "rapporte",
+            "brut": "[rapporte]"
+          },
+          "scripts": [],
+          "lexique": [],
+          "source": "data/resultats-etablis.json (journal déposé de cube_edges.py, dépôt 24594128), cube-edges-16-formes-0-habillage ; lettre de l'auteur à l'éditrice du 28 nov. 2026, n° 14"
+        },
+        {
+          "id": "q-015",
+          "theme": {
+            "fr": "La restriction au cube",
+            "en": "The restriction to the cube",
+            "code": "C"
+          },
+          "q": {
+            "fr": "Quels comptes l'annexe A donne-t-elle ?",
+            "en": "Which counts does Appendix A give?"
+          },
+          "r": {
+            "fr": "1 770 paires de couches, 9 824 grilles et 1 292 orbites, avec la trichotomie et l'analyse de cas déplacées de la section 7 (lettre de l'auteur à l'éditrice ; non recalculé ici).",
+            "en": "1,770 layer pairs, 9,824 grids and 1,292 orbits, with the trichotomy and the case analysis moved from Section 7 (the author's letter to the editor; not recomputed here)."
+          },
+          "statut": {
+            "code": "rapporte",
+            "brut": "[rapporte]"
+          },
+          "scripts": [],
+          "lexique": [],
+          "source": "lettre de l'auteur à l'éditrice du 28 nov. 2026, n° 15"
+        },
+        {
+          "id": "q-016",
+          "theme": {
+            "fr": "Portée, limites et dépôt",
+            "en": "Scope, limits and deposit",
+            "code": "D"
+          },
+          "q": {
+            "fr": "Existe-t-il un échantillon tissé ou un fichier AdaCAD ?",
+            "en": "Is there a woven sample or an AdaCAD file?"
+          },
+          "r": {
+            "fr": "Non. Il n'y a ni échantillon tissé ni fichier AdaCAD : l'objet étudié est un ensemble de plaques dont la logique de sélection est celle d'une carte Jacquard, non un métier ; la correspondance entre les trois teintes et chaîne, trame et armure n'est pas établie. Le texte révisé le dit.",
+            "en": "No. There is no woven sample and no AdaCAD file: the object studied is a set of plates whose selection logic is that of a Jacquard card, not a loom; the correspondence between the three tints and warp, weft and interlacing has not been worked out. The revised text says so."
+          },
+          "statut": {
+            "code": "rapporte",
+            "brut": "[rapporte]"
+          },
+          "scripts": [],
+          "lexique": [
+            "tissage-jacquard"
+          ],
+          "source": "lettre de l'auteur à l'éditrice du 28 nov. 2026, n° 16"
+        },
+        {
+          "id": "q-017",
+          "theme": {
+            "fr": "Portée, limites et dépôt",
+            "en": "Scope, limits and deposit",
+            "code": "D"
+          },
+          "q": {
+            "fr": "Quelle réalisation matérielle est proposée ?",
+            "en": "What physical realisation is proposed?"
+          },
+          "r": {
+            "fr": "Un point de croix compté sur un tissu à armure régulière, une couleur de fil par teinte ; le cube est formé de six panneaux brodés endroit, cousus le long des arêtes. La classification du cube ne change pas quand les panneaux peuvent seulement être tournés et non retournés. Un tableau de points, une démonstration du demi-décalage comme échange de couleurs et un patron du cube avec coutures lettrées sont fournis.",
+            "en": "A counted cross-stitch on an even-weave fabric, one thread colour per tint; the cube is six embroidered panels sewn along the edges. The classification of the cube does not change when the panels may only be turned and not turned over. A stitch chart, a demonstration of the half-shift as a colour exchange and a net of the cube with lettered seams are supplied."
+          },
+          "statut": {
+            "code": "rapporte",
+            "brut": "[rapporte]"
+          },
+          "scripts": [],
+          "lexique": [],
+          "source": "lettre de l'auteur à l'éditrice du 28 nov. 2026 ; fiche Zenodo 24594128 (version 4), n° 17"
+        },
+        {
+          "id": "q-018",
+          "theme": {
+            "fr": "Portée, limites et dépôt",
+            "en": "Scope, limits and deposit",
+            "code": "D"
+          },
+          "q": {
+            "fr": "Quels scripts et quelles données accompagnent la note ?",
+            "en": "Which scripts and data accompany the note?"
+          },
+          "r": {
+            "fr": "La version 4 du dépôt (10.5281/zenodo.24594128 ; concept 22862110) est complète en elle-même : scripts, trois fichiers de données, journaux de chaque script, figures et empreintes SHA256SUMS.txt. L'article compagnon reste dans la version 2.20 du même dépôt (10.5281/zenodo.23991050).",
+            "en": "Version 4 of the deposit (10.5281/zenodo.24594128; concept 22862110) is complete by itself: scripts, three data files, the log of each script, figures and SHA256SUMS.txt checksums. The companion article stays in version 2.20 of the same record (10.5281/zenodo.23991050)."
+          },
+          "statut": {
+            "code": "rapporte",
+            "brut": "[rapporte]"
+          },
+          "scripts": [],
+          "lexique": [],
+          "source": "fiche Zenodo 24594128 (version 4), n° 18"
+        },
+        {
+          "id": "q-019",
+          "theme": {
+            "fr": "Portée, limites et dépôt",
+            "en": "Scope, limits and deposit",
+            "code": "D"
+          },
+          "q": {
+            "fr": "Les scripts de cette note sont-ils relancés sur ce site ?",
+            "en": "Are the scripts of this note rerun on this site?"
+          },
+          "r": {
+            "fr": "Non : les nombres de cette page sont des lignes relevées dans les journaux déposés (cube_edges.py et les autres scripts du dépôt 24594128), non recalculées ici ; aucun script de ce dépôt n'est publié sur /code/ pour cette note.",
+            "en": "No: the numbers on this page are lines found in the deposited logs (cube_edges.py and the other scripts of deposit 24594128), not recomputed here; no script of this deposit is published on /code/ for this note."
+          },
+          "statut": {
+            "code": "rapporte",
+            "brut": "[rapporte]"
+          },
+          "scripts": [],
+          "lexique": [],
+          "source": "data/resumes.json, n° 19"
+        }
+      ],
+      "mots_cles": [
+        {
+          "terme": {
+            "fr": "demi-décalage",
+            "en": "half-shift",
+            "es": "semidesplazamiento"
+          },
+          "categorie": "vocabulaire",
+          "synonymes": [
+            "demi-période",
+            "translation de demi-période",
+            "half-translation",
+            "critère de demi-décalage",
+            "half-shift criterion"
+          ],
+          "lexique": "demi-decalage-demi-periode"
+        },
+        {
+          "terme": {
+            "fr": "unified pattern",
+            "en": "unified pattern",
+            "es": "patrón unificado"
+          },
+          "categorie": "vocabulaire",
+          "synonymes": [
+            "motif unifié",
+            "champ unifié",
+            "grille unifiée"
+          ],
+          "lexique": "unifie-pattern-unifie"
+        },
+        {
+          "terme": {
+            "fr": "mut",
+            "en": "mut (shift by half a period)",
+            "es": "mut"
+          },
+          "categorie": "vocabulaire",
+          "synonymes": [
+            "mutation",
+            "yang-mut",
+            "yin-mut",
+            "mutant"
+          ],
+          "lexique": "mut-mutant"
+        },
+        {
+          "terme": {
+            "fr": "cube",
+            "en": "cube",
+            "es": "cubo"
+          },
+          "categorie": "vocabulaire",
+          "synonymes": [
+            "habillage du cube",
+            "restriction au cube",
+            "cube de six panneaux",
+            "woven cube"
+          ],
+          "lexique": "cubes-affines"
+        },
+        {
+          "terme": {
+            "fr": "grille parfaite",
+            "en": "perfect grid",
+            "es": "cuadrícula perfecta"
+          },
+          "categorie": "vocabulaire",
+          "synonymes": [
+            "grille à trois teintes 48/48/48",
+            "three-colour 12×12 grid"
+          ],
+          "lexique": "grille-parfaite"
+        },
+        {
+          "terme": {
+            "fr": "symétrie colorée",
+            "en": "colour symmetry",
+            "es": "simetría cromática"
+          },
+          "categorie": "standard",
+          "synonymes": [
+            "color symmetry",
+            "symétrie de couleur",
+            "isonemal fabrics",
+            "tissus isonémaux"
+          ]
+        },
+        {
+          "terme": {
+            "fr": "permutation de teintes",
+            "en": "tint permutation",
+            "es": "permutación de tintas"
+          },
+          "categorie": "standard",
+          "synonymes": [
+            "échange de deux teintes",
+            "renommage des teintes",
+            "colour exchange"
+          ]
+        },
+        {
+          "terme": {
+            "fr": "point de croix compté",
+            "en": "counted cross-stitch",
+            "es": "punto de cruz contado"
+          },
+          "categorie": "standard",
+          "synonymes": [
+            "broderie",
+            "stitch chart",
+            "tableau de points"
+          ]
+        },
+        {
+          "terme": {
+            "fr": "orbite",
+            "en": "orbit",
+            "es": "órbita"
+          },
+          "categorie": "standard",
+          "synonymes": [
+            "orbites de Γ",
+            "128 orbites",
+            "classes modulo les translations"
+          ]
+        },
+        {
+          "terme": {
+            "fr": "512 grilles",
+            "en": "512 grids",
+            "es": "512 cuadrículas"
+          },
+          "categorie": "corpus",
+          "synonymes": [
+            "corpus de 512 grilles",
+            "256 pavages",
+            "128 orbites"
+          ]
+        },
+        {
+          "terme": {
+            "fr": "quinze familles",
+            "en": "fifteen families",
+            "es": "quince familias"
+          },
+          "categorie": "corpus",
+          "synonymes": [
+            "15 familles",
+            "soixante images",
+            "60 images",
+            "huit familles sur quinze"
+          ]
+        },
+        {
+          "terme": {
+            "fr": "motif périodique à trois couleurs",
+            "en": "periodic three-tint pattern",
+            "es": "patrón periódico de tres colores"
+          },
+          "categorie": "requete",
+          "synonymes": [
+            "grille 12 × 12 à trois couleurs",
+            "motif périodique à trois teintes"
+          ]
+        }
       ]
     },
     {
