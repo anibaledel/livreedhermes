@@ -3889,6 +3889,889 @@
       ],
       "a_completer": [
         "article soumis à Mathematics Magazine (manuscrit v3.5, voir croix-ansee-mm) : date de soumission à compléter"
+      ],
+      "questions": [
+        {
+          "id": "q-001",
+          "theme": {
+            "fr": "Objet et résultat principal",
+            "en": "Object and main result",
+            "code": "A"
+          },
+          "q": {
+            "fr": "Que démontre l'article sur la croix ansée ?",
+            "en": "What does the article on the ansate cross prove?"
+          },
+          "r": {
+            "fr": "Quatre lectures numériques d'une grille donnent un cadre commun pour construire des carrés magiques d'ordre pair à partir d'appariements complémentaires prescrits : théorème de réalisation suffisante, puis sélection par compatibilité locale, réflexion de couleur et équilibre géométrique. Aux ordres singulièrement pairs, l'équilibre force n = 6t, t impair. Résumé, §1.",
+            "en": "Four numerical readings of a grid give a common framework for constructing even-order magic squares from prescribed complementary pairings: a sufficient realisation theorem, then the selection imposed by local compatibility, colour reflection and geometric balance. At singly even orders the balance forces n = 6t with t odd. Abstract, §1."
+          },
+          "statut": {
+            "code": "article",
+            "brut": "[article]"
+          },
+          "scripts": [],
+          "lexique": [
+            "croix-ansee"
+          ],
+          "source": "rev223-en.md (dépôt 24706412), n° 1"
+        },
+        {
+          "id": "q-002",
+          "theme": {
+            "fr": "Objet et résultat principal",
+            "en": "Object and main result",
+            "code": "A"
+          },
+          "q": {
+            "fr": "Combien de croix ansées d'ordre six l'article considère-t-il ?",
+            "en": "How many order-six ansate crosses does the article consider?"
+          },
+          "r": {
+            "fr": "Deux : ce sont les deux candidats historiques de « strict I » à l'ordre six (deux cycles orientés d'ordre trois) ; chaque croix compte dix-huit paires complémentaires, six horizontales, six verticales et six antipodales. §1, §4.",
+            "en": "Two: they are the two historical candidates of 'strict I' at order six (two directed three-cycles); each cross has eighteen complementary pairs, six horizontal, six vertical and six antipodal. §1, §4."
+          },
+          "statut": {
+            "code": "article",
+            "brut": "[article]"
+          },
+          "scripts": [],
+          "lexique": [
+            "croix-ansee"
+          ],
+          "source": "rev223-en.md (dépôt 24706412), n° 2"
+        },
+        {
+          "id": "q-003",
+          "theme": {
+            "fr": "Quatre lectures et théorème de réalisation",
+            "en": "Four readings and realisation theorem",
+            "code": "B"
+          },
+          "q": {
+            "fr": "Quelles sont les quatre lectures numériques d'une grille ?",
+            "en": "What are the four numerical readings of a grid?"
+          },
+          "r": {
+            "fr": "Avec n = 2m et C = n² + 1 : B = nr + c + 1, R = C − B, V = nr + n − c, J = C − V (bleu, rouge, vert ou gris, jaune). Une fois l'étiquette choisie, la valeur d'une case ne dépend d'aucune autre. §2.",
+            "en": "With n = 2m and C = n² + 1: B = nr + c + 1, R = C − B, V = nr + n − c, J = C − V (blue, red, green or grey, yellow). Once the label is chosen, a cell's value depends on no other cell. §2."
+          },
+          "statut": {
+            "code": "article",
+            "brut": "[article]"
+          },
+          "scripts": [],
+          "lexique": [],
+          "source": "rev223-en.md (dépôt 24706412), n° 3"
+        },
+        {
+          "id": "q-004",
+          "theme": {
+            "fr": "Quatre lectures et théorème de réalisation",
+            "en": "Four readings and realisation theorem",
+            "code": "B"
+          },
+          "q": {
+            "fr": "Qu'énonce le théorème de réalisation commune ?",
+            "en": "What does the common realisation theorem state?"
+          },
+          "r": {
+            "fr": "Une figure est réalisée par un carré magique normal dans le modèle à quatre lectures si elle a d sur la diagonale du quotient, un nombre pair de v ou d dans chaque ligne du quotient et un nombre pair de h ou d dans chaque colonne. §2, théorème 1.",
+            "en": "A figure is realised by a normal magic square in the four-reading model if it has d on the quotient diagonal, an even number of v or d in each quotient row and an even number of h or d in each quotient column. §2, Theorem 1."
+          },
+          "statut": {
+            "code": "article",
+            "brut": "[article]"
+          },
+          "scripts": [],
+          "lexique": [],
+          "source": "rev223-en.md (dépôt 24706412), n° 4"
+        },
+        {
+          "id": "q-005",
+          "theme": {
+            "fr": "Quatre lectures et théorème de réalisation",
+            "en": "Four readings and realisation theorem",
+            "code": "B"
+          },
+          "q": {
+            "fr": "Le théorème de réalisation est-il aussi nécessaire ?",
+            "en": "Is the realisation theorem also necessary?"
+          },
+          "r": {
+            "fr": "Non : c'est un théorème suffisant. Les permutations données choisissent des états locaux utiles ; aucune nécessité n'est affirmée pour toutes les réalisations sous I⁺. §2.",
+            "en": "No: it is a sufficient theorem. The permutations given select useful local states; no necessity is claimed for all realisations under I⁺. §2."
+          },
+          "statut": {
+            "code": "article",
+            "brut": "[article]"
+          },
+          "scripts": [],
+          "lexique": [],
+          "source": "rev223-en.md (dépôt 24706412), n° 5"
+        },
+        {
+          "id": "q-006",
+          "theme": {
+            "fr": "Réflexion de couleur et équilibre",
+            "en": "Colour reflection and balance",
+            "code": "C"
+          },
+          "q": {
+            "fr": "Qu'est-ce que la réflexion de couleur ?",
+            "en": "What is the colour reflection?"
+          },
+          "r": {
+            "fr": "L(c, r) = κ(L(r, c)), où κ échange B et R et fixe V et J. Elle échange les types géométriques h et v et conserve d ; c'est un énoncé sur les étiquettes et la géométrie des paires, non l'égalité des valeurs numériques. §3.",
+            "en": "L(c, r) = κ(L(r, c)), where κ exchanges B and R and fixes V and J. It exchanges the geometric types h and v and preserves d; it is a statement about labels and pairing geometry, not equality of numerical entries. §3."
+          },
+          "statut": {
+            "code": "article",
+            "brut": "[article]"
+          },
+          "scripts": [],
+          "lexique": [],
+          "source": "rev223-en.md (dépôt 24706412), n° 6"
+        },
+        {
+          "id": "q-007",
+          "theme": {
+            "fr": "Réflexion de couleur et équilibre",
+            "en": "Colour reflection and balance",
+            "code": "C"
+          },
+          "q": {
+            "fr": "À quelle condition la lecture est-elle un carré magique normal sous réflexion de couleur ?",
+            "en": "When is the reading a normal magic square under colour reflection?"
+          },
+          "r": {
+            "fr": "Pour des mots compatibles, la réflexion de couleur et I⁺ : si et seulement si chaque ligne compte autant d'étiquettes dans {B, V} que dans {R, J}. Les totaux globaux de couleur ne peuvent pas remplacer cette condition de ligne. §3, lemme 2.",
+            "en": "For compatible words, colour reflection and I⁺: if and only if each row has as many labels in {B, V} as in {R, J}. Global colour totals cannot replace this row condition. §3, Lemma 2."
+          },
+          "statut": {
+            "code": "article",
+            "brut": "[article]"
+          },
+          "scripts": [],
+          "lexique": [],
+          "source": "rev223-en.md (dépôt 24706412), n° 7"
+        },
+        {
+          "id": "q-008",
+          "theme": {
+            "fr": "Réflexion de couleur et équilibre",
+            "en": "Colour reflection and balance",
+            "code": "C"
+          },
+          "q": {
+            "fr": "Quand les trois aires fusionnées sont-elles égales ?",
+            "en": "When are the three merged areas equal?"
+          },
+          "r": {
+            "fr": "Avec d orbites antipodales du quotient : #B = #R = m² − d, #V = #J = m² + d, H = V = m² − d, D = 2d. Les aires de BR, V, J sont égales si et seulement si H = V = D, si et seulement si d = m²/3. §3, théorème 3.",
+            "en": "With d antipodal quotient orbits: #B = #R = m² − d, #V = #J = m² + d, H = V = m² − d, D = 2d. The areas of BR, V, J are equal if and only if H = V = D, if and only if d = m²/3. §3, Theorem 3."
+          },
+          "statut": {
+            "code": "article",
+            "brut": "[article]"
+          },
+          "scripts": [],
+          "lexique": [
+            "loi-du-tiers"
+          ],
+          "source": "rev223-en.md (dépôt 24706412), n° 8",
+          "variantes": {
+            "fr": [
+              "Quelle condition donne trois aires égales ?"
+            ]
+          }
+        },
+        {
+          "id": "q-009",
+          "theme": {
+            "fr": "Réflexion de couleur et équilibre",
+            "en": "Colour reflection and balance",
+            "code": "C"
+          },
+          "q": {
+            "fr": "Pourquoi l'ordre singulièrement pair est-il de la forme 6t avec t impair ?",
+            "en": "Why is a singly even order of the form 6t with t odd?"
+          },
+          "r": {
+            "fr": "À l'ordre singulièrement pair, m est impair et l'équilibre force 3 | m, donc n = 6t avec t impair. C'est une nécessité arithmétique dans la classe définie, non une caractérisation du support géométrique. §3.",
+            "en": "At singly even order m is odd and the balance forces 3 | m, hence n = 6t with t odd. This is an arithmetic necessity within the defined class, not a characterisation of the geometric support. §3."
+          },
+          "statut": {
+            "code": "article",
+            "brut": "[article]"
+          },
+          "scripts": [],
+          "lexique": [],
+          "source": "rev223-en.md (dépôt 24706412), n° 9"
+        },
+        {
+          "id": "q-010",
+          "theme": {
+            "fr": "Strict I et sa limite",
+            "en": "Strict I and its limit",
+            "code": "D"
+          },
+          "q": {
+            "fr": "Qu'est-ce que « strict I » ?",
+            "en": "What is 'strict I'?"
+          },
+          "r": {
+            "fr": "La condition I⁺ augmentée de l'absence de d hors de la diagonale du quotient. Un candidat historique est une figure stricte avec un nombre impair de h dans chaque ligne du quotient et un nombre impair de v dans chaque colonne. §4.",
+            "en": "Condition I⁺ plus the absence of d off the quotient diagonal. A historical candidate is a strict figure with an odd number of h in every quotient row and an odd number of v in every quotient column. §4."
+          },
+          "statut": {
+            "code": "article",
+            "brut": "[article]"
+          },
+          "scripts": [],
+          "lexique": [],
+          "source": "rev223-en.md (dépôt 24706412), n° 10"
+        },
+        {
+          "id": "q-011",
+          "theme": {
+            "fr": "Strict I et sa limite",
+            "en": "Strict I and its limit",
+            "code": "D"
+          },
+          "q": {
+            "fr": "Combien de candidats historiques existe-t-il, et lesquels sont réalisables ?",
+            "en": "How many historical candidates are there, and which are realisable?"
+          },
+          "r": {
+            "fr": "Pour m ≥ 3 il y en a 2^(m²−3m+1) ; tous sont réalisables si m est impair, aucun si m est pair. À m = 3, les deux candidats sont les deux cycles orientés d'ordre trois, c'est-à-dire les deux croix initiales. §4, théorème 4.",
+            "en": "For m ≥ 3 there are 2^(m²−3m+1); all are realisable when m is odd, none when m is even. At m = 3 the two candidates are the two directed three-cycles, i.e. the two initial crosses. §4, Theorem 4."
+          },
+          "statut": {
+            "code": "article",
+            "brut": "[article]"
+          },
+          "scripts": [],
+          "lexique": [],
+          "source": "rev223-en.md (dépôt 24706412), n° 11"
+        },
+        {
+          "id": "q-012",
+          "theme": {
+            "fr": "Strict I et sa limite",
+            "en": "Strict I and its limit",
+            "code": "D"
+          },
+          "q": {
+            "fr": "Pourquoi strict I se limite-t-il à l'ordre six sous réflexion de couleur et équilibre ?",
+            "en": "Why is strict I limited to order six under colour reflection and balance?"
+          },
+          "r": {
+            "fr": "Sous strict I, d = m ; avec la compatibilité, la réflexion de couleur et l'équilibre du théorème 3, m² = 3m, donc m = 3, soit l'ordre six. Pour croître en gardant cette symétrie et cet équilibre, il faut élargir strict I. §4.",
+            "en": "Under strict I, d = m; with compatibility, colour reflection and the balance of Theorem 3, m² = 3m, hence m = 3, i.e. order six. To grow while keeping this symmetry and balance, strict I must be enlarged. §4."
+          },
+          "statut": {
+            "code": "article",
+            "brut": "[article]"
+          },
+          "scripts": [],
+          "lexique": [],
+          "source": "rev223-en.md (dépôt 24706412), n° 12"
+        },
+        {
+          "id": "q-013",
+          "theme": {
+            "fr": "Extension périodique et gnomons",
+            "en": "Periodic extension and gnomons",
+            "code": "E"
+          },
+          "q": {
+            "fr": "Quels ordres singulièrement pairs retiennent des tiers égaux dans les gnomons ?",
+            "en": "Which singly even orders keep equal thirds in the gnomons?"
+          },
+          "r": {
+            "fr": "Les ordres 6, 18, 30, 42… (n_q = 12q − 6) ; les gnomons décrivent des aires, non une règle d'insertion qui conserverait les anciens nombres. Pour n_q, l'incrément est 288(q − 1). §5.",
+            "en": "Orders 6, 18, 30, 42… (n_q = 12q − 6); the gnomons describe areas, not an insertion rule that would keep the old numbers. For n_q the increment is 288(q − 1). §5."
+          },
+          "statut": {
+            "code": "article",
+            "brut": "[article]"
+          },
+          "scripts": [],
+          "lexique": [],
+          "source": "rev223-en.md (dépôt 24706412), n° 13"
+        },
+        {
+          "id": "q-014",
+          "theme": {
+            "fr": "Extension périodique et gnomons",
+            "en": "Periodic extension and gnomons",
+            "code": "E"
+          },
+          "q": {
+            "fr": "Quel est le support antipodal périodique ?",
+            "en": "What is the periodic antipodal support?"
+          },
+          "r": {
+            "fr": "Pour n = 6t, m = 3t, avec f(r) = min(r mod 6, 5 − (r mod 6)) : d en (r, c) si et seulement si f(r) = f(c). Il occupe trois blocs t × t, avec t entrées par ligne et d = 3t² = m²/3. §5, support I₆.",
+            "en": "For n = 6t, m = 3t, with f(r) = min(r mod 6, 5 − (r mod 6)): d at (r, c) if and only if f(r) = f(c). It occupies three t × t blocks, with t entries per row and d = 3t² = m²/3. §5, support I₆."
+          },
+          "statut": {
+            "code": "article",
+            "brut": "[article]"
+          },
+          "scripts": [],
+          "lexique": [],
+          "source": "rev223-en.md (dépôt 24706412), n° 14"
+        },
+        {
+          "id": "q-015",
+          "theme": {
+            "fr": "Extension périodique et gnomons",
+            "en": "Periodic extension and gnomons",
+            "code": "E"
+          },
+          "q": {
+            "fr": "Combien de figures périodiques réalisables existe-t-il à chaque ordre ?",
+            "en": "How many realisable periodic figures are there at each order?"
+          },
+          "r": {
+            "fr": "Exactement F(t) = 2^(3t²−3t+1) en coordonnées fixes : 2 à l'ordre 6, 2^19 = 524 288 à l'ordre 18, 2^61 à l'ordre 30, 2^127 à l'ordre 42. Toute réalisation de cette classe a H = V = D = 6t², #B = #R = 6t², #V = #J = 12t². §5, théorème 5.",
+            "en": "Exactly F(t) = 2^(3t²−3t+1) in fixed coordinates: 2 at order 6, 2^19 = 524,288 at order 18, 2^61 at order 30, 2^127 at order 42. Every realisation in this class has H = V = D = 6t², #B = #R = 6t², #V = #J = 12t². §5, Theorem 5."
+          },
+          "statut": {
+            "code": "script",
+            "brut": "[script]"
+          },
+          "scripts": [
+            "croix_audit_run_all"
+          ],
+          "lexique": [],
+          "source": "rev223-en.md (dépôt 24706412), n° 15",
+          "variantes": {
+            "fr": [
+              "Combien de figures d'appariement périodiques à l'ordre 18 ?"
+            ]
+          }
+        },
+        {
+          "id": "q-016",
+          "theme": {
+            "fr": "Deux croix, 256 colorations et transports",
+            "en": "Two crosses, 256 colourings and transports",
+            "code": "F"
+          },
+          "q": {
+            "fr": "Combien de colorations compatibles à l'ordre six ?",
+            "en": "How many compatible colourings are there at order six?"
+          },
+          "r": {
+            "fr": "256 : deux figures × deux réflexions diagonales × 64 colorations magiques par figure et réflexion. La reconstruction coïncide cellule par cellule avec les données historiques, et ce sont 256 tableaux numériques distincts. §6.",
+            "en": "256: two figures × two diagonal reflections × 64 magic colourings per figure and reflection. The reconstruction agrees cell by cell with the historical data, and they are 256 distinct numerical arrays. §6."
+          },
+          "statut": {
+            "code": "script",
+            "brut": "[script]"
+          },
+          "scripts": [
+            "croix_verify_v35",
+            "croix_audit_run_all"
+          ],
+          "lexique": [
+            "croix-ansee"
+          ],
+          "source": "rev223-en.md (dépôt 24706412), n° 16",
+          "variantes": {
+            "fr": [
+              "Combien de carrés magiques d'ordre 6 colorés issus de la croix ansée ?"
+            ]
+          }
+        },
+        {
+          "id": "q-017",
+          "theme": {
+            "fr": "Deux croix, 256 colorations et transports",
+            "en": "Two crosses, 256 colourings and transports",
+            "code": "F"
+          },
+          "q": {
+            "fr": "Comment une source d'ordre six est-elle codée ?",
+            "en": "How is an order-six source coded?"
+          },
+          "r": {
+            "fr": "Par huit bits indépendants : la figure, la diagonale de réflexion, trois étiquettes antipodales et trois choix locaux. C'est un code pour cette famille, non un décompte de tous les carrés magiques d'ordre six. §6.",
+            "en": "By eight independent bits: the figure, the reflection diagonal, three antipodal labels and three local choices. It is a code for this family, not a count of all order-six magic squares. §6."
+          },
+          "statut": {
+            "code": "article",
+            "brut": "[article]"
+          },
+          "scripts": [],
+          "lexique": [],
+          "source": "rev223-en.md (dépôt 24706412), n° 17"
+        },
+        {
+          "id": "q-018",
+          "theme": {
+            "fr": "Deux croix, 256 colorations et transports",
+            "en": "Two crosses, 256 colourings and transports",
+            "code": "F"
+          },
+          "q": {
+            "fr": "Combien de classes de miroir les 256 colorations forment-elles ?",
+            "en": "How many mirror classes do the 256 colourings form?"
+          },
+          "r": {
+            "fr": "64 classes de miroir, ou 32 après identification de la complémentation, seize par croix : l'action du groupe d'ordre huit est libre. §6.",
+            "en": "64 mirror classes, or 32 after also identifying complementation, sixteen per cross: the action of the order-eight group is free. §6."
+          },
+          "statut": {
+            "code": "script",
+            "brut": "[script]"
+          },
+          "scripts": [
+            "croix_audit_run_all"
+          ],
+          "lexique": [],
+          "source": "rev223-en.md (dépôt 24706412), n° 18"
+        },
+        {
+          "id": "q-019",
+          "theme": {
+            "fr": "Deux croix, 256 colorations et transports",
+            "en": "Two crosses, 256 colourings and transports",
+            "code": "F"
+          },
+          "q": {
+            "fr": "Qu'est-ce que le transport canonique ?",
+            "en": "What is the canonical transport?"
+          },
+          "r": {
+            "fr": "Pour 0 ≤ r < 6t, g_t(r) = f(r) si r < 3t et 5 − f(r) sinon, et T_t(S)(r, c) = S(g_t(r), g_t(c)) : 256 sources magiques normales distinctes à l'ordre 6t, même réflexion de couleur et même équilibre, classes de miroir et de complémentation conservées. §6, proposition 6.",
+            "en": "For 0 ≤ r < 6t, g_t(r) = f(r) if r < 3t and 5 − f(r) otherwise, and T_t(S)(r, c) = S(g_t(r), g_t(c)): 256 distinct normal magic sources at order 6t, same colour reflection and balance, mirror and complementation classes preserved. §6, Proposition 6."
+          },
+          "statut": {
+            "code": "script",
+            "brut": "[script]"
+          },
+          "scripts": [
+            "croix_audit_run_all"
+          ],
+          "lexique": [],
+          "source": "rev223-en.md (dépôt 24706412), n° 19"
+        },
+        {
+          "id": "q-020",
+          "theme": {
+            "fr": "Deux croix, 256 colorations et transports",
+            "en": "Two crosses, 256 colourings and transports",
+            "code": "F"
+          },
+          "q": {
+            "fr": "256 est-il la taille des fibres complètes ?",
+            "en": "Is 256 the size of the complete fibres?"
+          },
+          "r": {
+            "fr": "Non : 256 est constant dans la famille canonique, ce n'est pas la taille des fibres complètes. Une autre famille à miroirs synchronisés compte 2^(q²+7) colorations quand t = 2q − 1, soit 2 048 à dix-huit. §6.",
+            "en": "No: 256 is constant in the canonical family, not the size of the complete fibres. A different synchronised-mirror family has 2^(q²+7) colourings when t = 2q − 1, i.e. 2,048 at eighteen. §6."
+          },
+          "statut": {
+            "code": "script",
+            "brut": "[script]"
+          },
+          "scripts": [
+            "croix_audit_run_all"
+          ],
+          "lexique": [],
+          "source": "rev223-en.md (dépôt 24706412), n° 20"
+        },
+        {
+          "id": "q-021",
+          "theme": {
+            "fr": "Recouvrement monochrome et fibres",
+            "en": "Monochrome covering and fibres",
+            "code": "G"
+          },
+          "q": {
+            "fr": "Combien de sources ont un recouvrement antipodal monochrome ?",
+            "en": "How many sources have a monochrome antipodal covering?"
+          },
+          "r": {
+            "fr": "64 des 256 : deux teintes de recouvrement, deux figures, deux diagonales de réflexion et 2³ choix locaux. Elles forment seize classes de miroir, ou huit après identification de la complémentation. §6.",
+            "en": "64 of the 256: two covering tints, two figures, two reflection diagonals and 2³ local choices. They form sixteen mirror classes, or eight after identifying complementation. §6."
+          },
+          "statut": {
+            "code": "script",
+            "brut": "[script]"
+          },
+          "scripts": [
+            "croix_audit_run_all",
+            "croix_verify_v35"
+          ],
+          "lexique": [],
+          "source": "rev223-en.md (dépôt 24706412), n° 21"
+        },
+        {
+          "id": "q-022",
+          "theme": {
+            "fr": "Recouvrement monochrome et fibres",
+            "en": "Monochrome covering and fibres",
+            "code": "G"
+          },
+          "q": {
+            "fr": "À quelle condition une figure admet-elle un recouvrement monochrome ?",
+            "en": "When does a figure admit a monochrome covering?"
+          },
+          "r": {
+            "fr": "Une figure admissible du théorème 5 admet une coloration compatible magique dont tout le support antipodal est monochrome si et seulement si elle est régulière par lignes (t orbites de chaque type par ligne du quotient) ; avec J fixé il y a alors 2^(3t²) colorations. §7, théorème 7.",
+            "en": "An admissible figure of Theorem 5 has a compatible magic colouring with its whole antipodal support monochrome if and only if it is row-regular (t orbits of each type in each quotient row); with J fixed there are then 2^(3t²) colourings. §7, Theorem 7."
+          },
+          "statut": {
+            "code": "article",
+            "brut": "[article]"
+          },
+          "scripts": [],
+          "lexique": [],
+          "source": "rev223-en.md (dépôt 24706412), n° 22"
+        },
+        {
+          "id": "q-023",
+          "theme": {
+            "fr": "Recouvrement monochrome et fibres",
+            "en": "Monochrome covering and fibres",
+            "code": "G"
+          },
+          "q": {
+            "fr": "Combien de figures régulières par lignes à l'ordre dix-huit ?",
+            "en": "How many row-regular figures are there at order eighteen?"
+          },
+          "r": {
+            "fr": "17 984 parmi les 524 288 figures admissibles ; exactement deux figures admissibles sont constantes sur les blocs hors support et prolongent les deux croix initiales. §7.",
+            "en": "17,984 among the 524,288 admissible figures; exactly two admissible figures are constant on the off-support blocks and extend the two initial crosses. §7."
+          },
+          "statut": {
+            "code": "script",
+            "brut": "[script]"
+          },
+          "scripts": [
+            "croix_audit_run_all"
+          ],
+          "lexique": [],
+          "source": "rev223-en.md (dépôt 24706412), n° 23"
+        },
+        {
+          "id": "q-024",
+          "theme": {
+            "fr": "Recouvrement monochrome et fibres",
+            "en": "Monochrome covering and fibres",
+            "code": "G"
+          },
+          "q": {
+            "fr": "Quelle est la taille d'une fibre complète à l'ordre dix-huit ?",
+            "en": "What is the size of a complete fibre at order eighteen?"
+          },
+          "r": {
+            "fr": "Pour une figure régulière par lignes, 2^27 · 992³ par réflexion ; les 256 transports canoniques et les 2 048 colorations à miroirs sont des sous-familles de ces fibres bien plus grandes. §7, supplément S4.",
+            "en": "For a row-regular figure, 2^27 · 992³ per reflection; the 256 canonical transports and the 2,048 mirror colourings are subfamilies of these much larger fibres. §7, Supplement S4."
+          },
+          "statut": {
+            "code": "article",
+            "brut": "[article]"
+          },
+          "scripts": [],
+          "lexique": [],
+          "source": "rev223-en.md (dépôt 24706412), n° 24"
+        },
+        {
+          "id": "q-025",
+          "theme": {
+            "fr": "Portée, vérification, usage",
+            "en": "Scope, verification, use",
+            "code": "H"
+          },
+          "q": {
+            "fr": "Comment les preuves sont-elles accompagnées de vérifications finies ?",
+            "en": "How are the proofs accompanied by finite checks?"
+          },
+          "r": {
+            "fr": "Une reconstruction indépendante retrouve exactement les 256 sources historiques et leurs quotients ; à dix-huit, un témoin numérique par figure (524 288) vérifie valeurs, lignes, colonnes, diagonales, réflexion de couleur, comptes et appariements. C'est exhaustif en figures à cet ordre, non en colorations. §8.",
+            "en": "An independent reconstruction recovers exactly the 256 historical sources and their quotients; at eighteen, one numerical witness per figure (524,288) checks values, rows, columns, diagonals, colour reflection, counts and pairings. It is exhaustive in figures at that order, not in colourings. §8."
+          },
+          "statut": {
+            "code": "script",
+            "brut": "[script]"
+          },
+          "scripts": [
+            "croix_audit_run_all"
+          ],
+          "lexique": [],
+          "source": "rev223-en.md (dépôt 24706412), n° 25"
+        },
+        {
+          "id": "q-026",
+          "theme": {
+            "fr": "Portée, vérification, usage",
+            "en": "Scope, verification, use",
+            "code": "H"
+          },
+          "q": {
+            "fr": "La classe stricte est-elle spatialement auto-complémentaire ?",
+            "en": "Is the strict class spatially self-complementary?"
+          },
+          "r": {
+            "fr": "Non (supplément S1) ; cela la distingue de telles familles sans exclure tout carré produit par une construction plus large. §8.",
+            "en": "No (Supplement S1); this distinguishes it from such families without excluding every square produced by a broader construction. §8."
+          },
+          "statut": {
+            "code": "article",
+            "brut": "[article]"
+          },
+          "scripts": [],
+          "lexique": [],
+          "source": "rev223-en.md (dépôt 24706412), n° 26"
+        },
+        {
+          "id": "q-027",
+          "theme": {
+            "fr": "Portée, vérification, usage",
+            "en": "Scope, verification, use",
+            "code": "H"
+          },
+          "q": {
+            "fr": "L'article revendique-t-il une priorité ?",
+            "en": "Does the article claim priority?"
+          },
+          "r": {
+            "fr": "Non : aucune priorité n'est revendiquée pour chaque exemple individuel ; les paires complémentaires sont classiques, la classification porte sur des appariements prescrits et des ensembles de valeurs locales fixés dans le modèle à quatre lectures, en coordonnées fixes, non sur tous les carrés magiques. §1, §8.",
+            "en": "No: no priority is claimed for every individual example; complementary pairs are classical, the classification concerns prescribed pairings and fixed local value sets in the four-reading model, in fixed coordinates, not all magic squares. §1, §8."
+          },
+          "statut": {
+            "code": "article",
+            "brut": "[article]"
+          },
+          "scripts": [],
+          "lexique": [],
+          "source": "rev223-en.md (dépôt 24706412), n° 27"
+        },
+        {
+          "id": "q-028",
+          "theme": {
+            "fr": "Portée, vérification, usage",
+            "en": "Scope, verification, use",
+            "code": "H"
+          },
+          "q": {
+            "fr": "Peut-on construire une croix ansée magique à tout ordre singulièrement pair ?",
+            "en": "Can a magic ansate cross be built at every singly even order?"
+          },
+          "r": {
+            "fr": "Le programme construction.py du dépôt de scripts 24706382 en construit une aux ordres 6, 10, 14, 18, 22, 26 et 30, sans solveur ni système sur GF(2) : carré bijectif, lignes, colonnes et diagonales magiques, figure conforme, et son complément. Relancé le 4 déc. 2026 ; cela ne démontre rien au-delà de ces sept ordres. Dépôt 24706381.",
+            "en": "The program construction.py of script deposit 24706382 builds one at orders 6, 10, 14, 18, 22, 26 and 30, with no solver and no GF(2) system: bijective square, magic rows, columns and diagonals, conforming figure, and its complement. Rerun on 4 Dec 2026; this proves nothing beyond these seven orders. Deposit 24706381."
+          },
+          "statut": {
+            "code": "script",
+            "brut": "[script]"
+          },
+          "scripts": [
+            "croix_construction"
+          ],
+          "lexique": [],
+          "source": "rev223-en.md (dépôt 24706412), n° 28"
+        },
+        {
+          "id": "q-029",
+          "theme": {
+            "fr": "Portée, vérification, usage",
+            "en": "Scope, verification, use",
+            "code": "H"
+          },
+          "q": {
+            "fr": "Que donne le comptage des fibres à l'ordre dix ?",
+            "en": "What does the fibre count at order ten give?"
+          },
+          "r": {
+            "fr": "2 048 figures = 2^(m²−3m+1) avec m = 5 ; trois tailles de fibres dont le total recolle exactement (583 454 127 292 416) ; la projection n'est pas uniforme, et les tailles sont entre elles comme 81 : 90 : 100. Programme fibres.py, relancé le 4 déc. 2026.",
+            "en": "2,048 figures = 2^(m²−3m+1) with m = 5; three fibre sizes whose total sews exactly (583,454,127,292,416); the projection is not uniform, and the sizes are in the ratio 81 : 90 : 100. Program fibres.py, rerun on 4 Dec 2026."
+          },
+          "statut": {
+            "code": "script",
+            "brut": "[script]"
+          },
+          "scripts": [
+            "croix_fibres"
+          ],
+          "lexique": [],
+          "source": "rev223-en.md (dépôt 24706412), n° 29"
+        }
+      ],
+      "mots_cles": [
+        {
+          "terme": {
+            "fr": "croix ansée",
+            "en": "ansate cross",
+            "es": "cruz ansada"
+          },
+          "categorie": "vocabulaire",
+          "synonymes": [
+            "deux croix d'ordre six",
+            "les deux croix initiales",
+            "ankh"
+          ],
+          "lexique": "croix-ansee"
+        },
+        {
+          "terme": {
+            "fr": "loi du tiers",
+            "en": "law of thirds",
+            "es": "ley del tercio"
+          },
+          "categorie": "vocabulaire",
+          "synonymes": [
+            "trois aires égales",
+            "équilibre au tiers"
+          ],
+          "lexique": "loi-du-tiers"
+        },
+        {
+          "terme": {
+            "fr": "réflexion de couleur",
+            "en": "colour reflection",
+            "es": "reflexión de color"
+          },
+          "categorie": "standard",
+          "synonymes": [
+            "color reflection",
+            "κ",
+            "symétrie colorée"
+          ]
+        },
+        {
+          "terme": {
+            "fr": "carré magique normal",
+            "en": "normal magic square",
+            "es": "cuadrado mágico normal"
+          },
+          "categorie": "standard",
+          "synonymes": [
+            "carré magique d'ordre pair",
+            "even-order magic square",
+            "carré magique d'ordre 6"
+          ]
+        },
+        {
+          "terme": {
+            "fr": "ordre singulièrement pair",
+            "en": "singly even order",
+            "es": "orden simplemente par"
+          },
+          "categorie": "standard",
+          "synonymes": [
+            "n ≡ 2 mod 4",
+            "ordres 6, 18, 30, 42"
+          ]
+        },
+        {
+          "terme": {
+            "fr": "gnomon",
+            "en": "gnomon",
+            "es": "gnomon"
+          },
+          "categorie": "standard",
+          "synonymes": [
+            "gnomons",
+            "loi du gnomon"
+          ]
+        },
+        {
+          "terme": {
+            "fr": "appariements complémentaires",
+            "en": "complementary pairings",
+            "es": "emparejamientos complementarios"
+          },
+          "categorie": "standard",
+          "synonymes": [
+            "paires complémentaires",
+            "complementary pairs",
+            "figure h, v, d"
+          ]
+        },
+        {
+          "terme": {
+            "fr": "strict I",
+            "en": "strict I",
+            "es": "estricto I"
+          },
+          "categorie": "vocabulaire",
+          "synonymes": [
+            "cas historique strict I",
+            "candidats historiques",
+            "I⁺"
+          ]
+        },
+        {
+          "terme": {
+            "fr": "recouvrement antipodal monochrome",
+            "en": "monochrome antipodal covering",
+            "es": "cobertura antipodal monocromática"
+          },
+          "categorie": "vocabulaire",
+          "synonymes": [
+            "couverture antipodale monochrome",
+            "figure régulière par lignes",
+            "row-regular figure"
+          ]
+        },
+        {
+          "terme": {
+            "fr": "fibre complète",
+            "en": "complete fibre",
+            "es": "fibra completa"
+          },
+          "categorie": "standard",
+          "synonymes": [
+            "complete fibre",
+            "transport canonique",
+            "canonical transport"
+          ]
+        },
+        {
+          "terme": {
+            "fr": "256 colorations",
+            "en": "256 colourings",
+            "es": "256 coloraciones"
+          },
+          "categorie": "corpus",
+          "synonymes": [
+            "256 sources",
+            "256 carrés d'ordre 6",
+            "256 colourings"
+          ]
+        },
+        {
+          "terme": {
+            "fr": "524 288 figures",
+            "en": "524,288 figures",
+            "es": "524 288 figuras"
+          },
+          "categorie": "corpus",
+          "synonymes": [
+            "2^19 figures",
+            "figures périodiques à l'ordre 18",
+            "17 984 figures régulières"
+          ]
+        },
+        {
+          "terme": {
+            "fr": "carré magique d'ordre 6 coloré",
+            "en": "coloured magic square of order 6",
+            "es": "cuadrado mágico de orden 6 coloreado"
+          },
+          "categorie": "requete",
+          "synonymes": [
+            "colorier un carré magique",
+            "magic square four-colour reading"
+          ]
+        }
       ]
     },
     {
