@@ -1,0 +1,416 @@
+<!DOCTYPE html><html lang="fr"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Questions : Les 288 formes à quatre axes des pavages 12 × 12 à trois couleurs — La Livrée d&#39;Hermès (données, images et scripts) — Anibal Amiot</title><meta name="description" content="15 questions sur « Les 288 formes à quatre axes des pavages 12 × 12 à trois couleurs — La Livrée d&#39;Hermès (données, images et scripts) » (Anibal Edelberto Amiot, ORCID 0009-0002-6414-9448) : définitions, comptes, preuves, limites, avec statut et script.">
+<link rel="canonical" href="https://anibal-amiot.com/travaux/formes-288-questions.html"><meta name="author" content="Anibal Edelberto Amiot"><link rel="stylesheet" href="/style.css"><link rel="stylesheet" href="/assets/resumes.css">
+<!-- @head-icons:start — engendré depuis includes/, ne pas éditer ici (voir scripts/build-header.js) -->
+<link rel="icon" href="../favicon.ico" sizes="32x32">
+<link rel="icon" type="image/png" href="../assets/favicon-32.png" sizes="32x32">
+<link rel="apple-touch-icon" href="../assets/apple-touch-icon.png">
+<link rel="preload" href="../assets/fonts/barlow-semi-condensed/barlow-semi-condensed-latin-300-normal.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="../assets/fonts/barlow-semi-condensed/barlow-semi-condensed-latin-400-normal.woff2" as="font" type="font/woff2" crossorigin>
+<!-- @head-icons:end -->
+</head>
+<body>
+<div class="wrap">
+<!-- @header:start — engendré depuis includes/, ne pas éditer ici (voir scripts/build-header.js) -->
+<a class="skip-link" href="#contenu" style="position:absolute;left:-9999px;">Aller au contenu</a>
+<header class="site-header">
+  <img src="../assets/title-logo-footer.png" alt="La Livrée d'Hermès" width="264" height="65" style="width:264px;max-width:80%;height:auto;display:block;margin:0 auto 10px;">
+</header>
+<p class="site-libre"><a href="../licences.html">Accès libre et complet — rien n'est vendu sur ce site — licence CC BY-NC 4.0</a></p>
+<!-- @header:end -->
+<!-- @main:start -->
+<main id="contenu">
+<div class="profile-body"><div class="profile-section">
+<h1>Questions sur « Les 288 formes à quatre axes des pavages 12 × 12 à trois couleurs — La Livrée d&#39;Hermès (données, images et scripts) »</h1>
+<p><strong>Auteur</strong> : Anibal Edelberto Amiot (<a href="https://orcid.org/0009-0002-6414-9448">ORCID 0009-0002-6414-9448</a>) · <strong>Travail</strong> : <a href="https://anibal-amiot.com/travaux/formes-288.html">Les 288 formes à quatre axes des pavages 12 × 12 à trois couleurs — La Livrée d&#39;Hermès (données, images et scripts)</a> (Publié (version 1.3, 30 novembre 2026 ; première version le 27 novembre 2026)) · <strong>Dépôt Zenodo (DOI)</strong> : <a href="https://doi.org/10.5281/zenodo.24689476">10.5281/zenodo.24689476</a> · 15 questions, une par énoncé. Chaque réponse porte son statut (prouvé dans l'article, reproduit par un script et la date, rappelé d'un autre travail, rapporté, ouvert). Ce qui manque est signalé « à compléter par l'auteur » sur la page du travail.</p>
+<h2>Les 288 formes</h2>
+<h3 id="q-001">Que sont les 288 formes à quatre axes ?</h3>
+<p>Une famille de 288 pavages 12 × 12 à trois teintes (V, M, O) qui ont quatre axes de miroir (vertical, horizontal et les deux diagonales), un seul motif au pavage (le décalage de six cases dans chaque direction échange deux teintes), 48 / 48 / 48 cases par teinte, et qui sont lisibles par la lecture binaire du corpus. Chaque forme est une classe à translation torique près, donnée par une grille représentante.</p>
+<p class="rs-statut">Statut : rapporté du dépôt, non recalculé · Lexique : <a href="https://anibal-amiot.com/lexique.html#quatre-miroirs">quatre miroirs</a> · <a href="https://anibal-amiot.com/lexique.html#demi-decalage-demi-periode">demi-décalage / demi-période</a> · <a href="https://anibal-amiot.com/travaux/formes-288-questions.html#q-001">lien vers cette question</a></p>
+<h3 id="q-002">Pourquoi 288 = 32 + 256 ?</h3>
+<p>32 formes sont celles du corpus déjà déposé qui ont quatre axes ; 256 sont nouvelles, construites avec des couches nouvelles symétriques autour du centre de la cellule, qui ne font pas partie des 360 plaques du jeu complet. Le fichier de données porte 32 formes marquées « corpus » et 4 × 64 formes pour les socles A à D.</p>
+<p class="rs-statut">Statut : recompté le 4 décembre 2026 sur le fichier public du dépôt, par une vérification locale non versée au dépôt · <a href="https://anibal-amiot.com/travaux/formes-288-questions.html#q-002">lien vers cette question</a></p>
+<h3 id="q-003">Les 288 formes ont-elles bien quatre miroirs, trois teintes à 48 cases et le demi-décalage ?</h3>
+<p>Oui, pour les 288 : 48 / 48 / 48 cases par teinte, quatre miroirs (c → 11 − c, r → 11 − r, transposition, anti-transposition) qui fixent chaque grille, et un décalage (6, 6) qui échange deux teintes. Recompté sur le fichier public.</p>
+<p class="rs-statut">Statut : recompté le 4 décembre 2026 sur le fichier public du dépôt, par une vérification locale non versée au dépôt · <a href="https://anibal-amiot.com/travaux/formes-288-questions.html#q-003">lien vers cette question</a></p>
+<h3 id="q-004">Que veut dire « lisible par la lecture binaire du corpus » ?</h3>
+<p>La grille se lit en 72 cases sombres et 72 claires, la lecture étant inversée par le décalage (6, 6).</p>
+<p class="rs-statut">Statut : rapporté du dépôt, non recalculé · <a href="https://anibal-amiot.com/travaux/formes-288-questions.html#q-004">lien vers cette question</a></p>
+<h2>Les cinq socles</h2>
+<h3 id="q-005">Combien de socles passent la lecture binaire ?</h3>
+<p>Cinq : le type du corpus (8 cases fixes à chacun des six niveaux, 32 formes) et quatre types A à D (64 formes chacun) à poids inégaux. Le socle d&#39;une grille est l&#39;ensemble de ses 48 cases de la teinte fixe.</p>
+<p class="rs-statut">Statut : rapporté du dépôt, non recalculé · <a href="https://anibal-amiot.com/travaux/formes-288-questions.html#q-005">lien vers cette question</a></p>
+<h3 id="q-006">Quelles sont les cases fixes par niveau de chaque socle ?</h3>
+<p>Corpus : 8, 8, 8, 8, 8, 8 ; A : 8, 16, 0, 8, 8, 8 ; B : 0, 8, 0, 8, 24, 8 ; C : 8, 0, 0, 8, 24, 8 ; D : 24, 0, 0, 8, 8, 8 (niveaux 1 à 6). Les types A à D comptent 64 formes chacun, le corpus 32 ; recompté sur le fichier public.</p>
+<p class="rs-statut">Statut : recompté le 4 décembre 2026 sur le fichier public du dépôt, par une vérification locale non versée au dépôt · <a href="https://anibal-amiot.com/travaux/formes-288-questions.html#q-006">lien vers cette question</a></p>
+<h3 id="q-007">Combien de grilles distinctes les 64 hexagrammes donnent-ils par type de socle ?</h3>
+<p>64 pour le corpus (les six traits pèsent le même poids : distance = 16 × distance de Hamming) et pour le type A (poids inégaux) ; 32 pour B, C et D, où un niveau ne change rien (le trait 5 pour B et C, le trait 1 pour D). Le champ avait été corrigé en version 1.1 (32 au lieu de 64).</p>
+<p class="rs-statut">Statut : rapporté du dépôt, non recalculé · <a href="https://anibal-amiot.com/travaux/formes-288-questions.html#q-007">lien vers cette question</a></p>
+<h2>Limites et lien avec les 3 200 formes</h2>
+<h3 id="q-008">Les 256 formes nouvelles ferment-elles le cube ?</h3>
+<p>Non : elles ne ferment pas le cube, elles tombent hors de la classification de la note sur le demi-décalage (théorème 3). Les plaques de leurs couches n&#39;ont pas été étudiées.</p>
+<p class="rs-statut">Statut : rapporté du dépôt, non recalculé · Lexique : <a href="https://anibal-amiot.com/lexique.html#cubes-affines">cubes affines</a> · <a href="https://anibal-amiot.com/travaux/formes-288-questions.html#q-008">lien vers cette question</a></p>
+<h3 id="q-009">Pourquoi seulement les formes dont les axes passent entre les cases ?</h3>
+<p>Seules ces formes sont atteintes avec la carte des six niveaux du système. 3 200 autres formes parfaites à quatre axes, dont les axes passent par le milieu des cases, existent et demandent une autre carte ; elles ont leur propre dépôt (10.5281/zenodo.24708017).</p>
+<p class="rs-statut">Statut : rapporté du dépôt, non recalculé · <a href="https://anibal-amiot.com/travaux/formes-288-questions.html#q-009">lien vers cette question</a></p>
+<h3 id="q-010">Combien de couples de couches à quatre axes existe-t-il ?</h3>
+<p>3 552 couples de couches à quatre axes, dont 288 sont parfaits à la lecture binaire (fichier couches-quatre-axes.json du dépôt).</p>
+<p class="rs-statut">Statut : rapporté du dépôt, non recalculé · <a href="https://anibal-amiot.com/travaux/formes-288-questions.html#q-010">lien vers cette question</a></p>
+<h3 id="q-011">Le paquet de scripts v1.1 retrouve-t-il les 288 formes ?</h3>
+<p>Oui : verify_checks.py reconstruit 7 104 candidats « entre les cases » (2 368 par teinte fixe), en retient 576, soit 288 classes à translation près (chaque classe compte deux grilles), et retrouve 32 classes de translation historiques. Relancé le 4 déc. 2026 avec les données de Chladni v2.16.</p>
+<p class="rs-statut">Statut : reproduit par le script nommé, relancé le 4 décembre 2026 depuis le paquet de scripts v1.1 : <a href="https://anibal-amiot.com/code/verify_checks.html">verify_checks.py</a> · Lexique : <a href="https://anibal-amiot.com/lexique.html#quatre-miroirs">quatre miroirs</a> · <a href="https://anibal-amiot.com/travaux/formes-288-questions.html#q-011">lien vers cette question</a></p>
+<h3 id="q-012">Les 288 et les 3 200 formes se recoupent-elles ?</h3>
+<p>Non : à translation près, 288 + 3 200 = 3 488 formes, intersection vide (check_union.py, relancé le 4 déc. 2026).</p>
+<p class="rs-statut">Statut : reproduit par le script nommé, relancé le 4 décembre 2026 depuis le paquet de scripts v1.1 : <a href="https://anibal-amiot.com/code/check_union.html">check_union.py</a> · <a href="https://anibal-amiot.com/travaux/formes-288-questions.html#q-012">lien vers cette question</a></p>
+<h2>Contenu, versions, licence</h2>
+<h3 id="q-013">Que contient le dépôt ?</h3>
+<p>data/ (les 288 formes en JSON et CSV, les 3 552 couples de couches), svg/ (une image par forme), planches/ (trois planches PNG), repro/ (les scripts qui recalculent tout, à lancer depuis une copie du dépôt aux mêmes chemins relatifs), scripts-article/ et verif_article/ (version 1.3), SHA256SUMS.txt et LISEZMOI.md. Les 335 empreintes concordent (vérifié le 4 déc. 2026).</p>
+<p class="rs-statut">Statut : recompté le 4 décembre 2026 sur le fichier public du dépôt, par une vérification locale non versée au dépôt · <a href="https://anibal-amiot.com/travaux/formes-288-questions.html#q-013">lien vers cette question</a></p>
+<h3 id="q-014">Qu&#39;ont changé les versions 1.1, 1.2 et 1.3 ?</h3>
+<p>1.1 : correction du champ grilles_distinctes_sur_64 pour les socles B, C et D (32 au lieu de 64) ; 1.2 : correction d&#39;une ligne du script de reproduction, qui écrivait 64 pour ces socles ; 1.3 : ajout des scripts de l&#39;article sur les grilles unifiées à quatre miroirs (scripts-article/, lancés avec --verifie) et des vérifications indépendantes (verif_article/). Rien d&#39;autre ne change : mêmes grilles, mêmes couples, mêmes images.</p>
+<p class="rs-statut">Statut : rapporté du dépôt, non recalculé · <a href="https://anibal-amiot.com/travaux/formes-288-questions.html#q-014">lien vers cette question</a></p>
+<h3 id="q-015">Sous quelle licence ?</h3>
+<p>Données et images : CC BY-NC 4.0 (usage non commercial) ; scripts : AGPL v3, licence commerciale sur demande. Aucun sens n&#39;est attribué aux motifs.</p>
+<p class="rs-statut">Statut : rapporté du dépôt, non recalculé · <a href="https://anibal-amiot.com/travaux/formes-288-questions.html#q-015">lien vers cette question</a></p>
+<hr>
+<div lang="en">
+<h2>English</h2>
+<p>15 questions, one per statement; each answer carries its status. Author: Anibal Edelberto Amiot (<a href="https://orcid.org/0009-0002-6414-9448">ORCID 0009-0002-6414-9448</a>). Work: <a href="https://anibal-amiot.com/travaux/formes-288.html">The 288 four-axis forms of three-colour 12×12 tilings — La Livrée d&#39;Hermès (data, images and scripts)</a>.</p>
+<h2>The 288 forms</h2>
+<h3 id="en-q-001">What are the 288 four-axis forms?</h3>
+<p>A family of 288 three-tint 12 × 12 tilings (V, M, O) with four mirror axes (vertical, horizontal and the two diagonals), a single motif in the tiling (the shift by six cells in each direction exchanges two tints), 48 / 48 / 48 cells per tint, readable by the binary reading of the corpus. Each form is a class up to torus translation, given by one representative grid.</p>
+<p class="rs-statut">Status : reported from the deposit, not recomputed · Lexicon : <a href="https://anibal-amiot.com/lexique.html#quatre-miroirs">quatre miroirs</a> · <a href="https://anibal-amiot.com/lexique.html#demi-decalage-demi-periode">demi-décalage / demi-période</a> · <a href="https://anibal-amiot.com/travaux/formes-288-questions.html#en-q-001">link to this question</a></p>
+<h3 id="en-q-002">Why is 288 = 32 + 256?</h3>
+<p>32 forms are those of the already deposited corpus that have four axes; 256 are new, built from new layers symmetric about the centre of the cell, which are not among the 360 plates of the complete set. The data file carries 32 forms marked &#39;corpus&#39; and 4 × 64 forms for the bases A to D.</p>
+<p class="rs-statut">Status : recounted on 4 December 2026 on the public file of the deposit, by a local check not stored in the repository · <a href="https://anibal-amiot.com/travaux/formes-288-questions.html#en-q-002">link to this question</a></p>
+<h3 id="en-q-003">Do the 288 forms really have four mirrors, three tints of 48 cells and the half-shift?</h3>
+<p>Yes, for all 288: 48 / 48 / 48 cells per tint, four mirrors (c → 11 − c, r → 11 − r, transposition, anti-transposition) fixing each grid, and a (6, 6) shift exchanging two tints. Recounted on the public file.</p>
+<p class="rs-statut">Status : recounted on 4 December 2026 on the public file of the deposit, by a local check not stored in the repository · <a href="https://anibal-amiot.com/travaux/formes-288-questions.html#en-q-003">link to this question</a></p>
+<h3 id="en-q-004">What does &#39;readable by the binary reading of the corpus&#39; mean?</h3>
+<p>The grid reads as 72 dark and 72 light cells, the reading being inverted by the (6, 6) shift.</p>
+<p class="rs-statut">Status : reported from the deposit, not recomputed · <a href="https://anibal-amiot.com/travaux/formes-288-questions.html#en-q-004">link to this question</a></p>
+<h2>The five bases (socles)</h2>
+<h3 id="en-q-005">How many bases pass the binary reading?</h3>
+<p>Five: the corpus type (8 fixed cells at each of the six levels, 32 forms) and four types A to D (64 forms each) with unequal weights. The base of a grid is the set of its 48 cells of the fixed tint.</p>
+<p class="rs-statut">Status : reported from the deposit, not recomputed · <a href="https://anibal-amiot.com/travaux/formes-288-questions.html#en-q-005">link to this question</a></p>
+<h3 id="en-q-006">What are the fixed cells per level of each base?</h3>
+<p>Corpus: 8, 8, 8, 8, 8, 8; A: 8, 16, 0, 8, 8, 8; B: 0, 8, 0, 8, 24, 8; C: 8, 0, 0, 8, 24, 8; D: 24, 0, 0, 8, 8, 8 (levels 1 to 6). Types A to D have 64 forms each, the corpus 32; recounted on the public file.</p>
+<p class="rs-statut">Status : recounted on 4 December 2026 on the public file of the deposit, by a local check not stored in the repository · <a href="https://anibal-amiot.com/travaux/formes-288-questions.html#en-q-006">link to this question</a></p>
+<h3 id="en-q-007">How many distinct grids do the 64 hexagrams give per type of base?</h3>
+<p>64 for the corpus (the six lines carry the same weight: distance = 16 × Hamming distance) and for type A (unequal weights); 32 for B, C and D, where one level changes nothing (line 5 for B and C, line 1 for D). The field had been corrected in version 1.1 (32 instead of 64).</p>
+<p class="rs-statut">Status : reported from the deposit, not recomputed · <a href="https://anibal-amiot.com/travaux/formes-288-questions.html#en-q-007">link to this question</a></p>
+<h2>Limits and link with the 3,200 forms</h2>
+<h3 id="en-q-008">Do the 256 new forms close up on the cube?</h3>
+<p>No: they do not close up on the cube, they fall outside the classification of the half-shift note (Theorem 3). The plates of their layers have not been studied.</p>
+<p class="rs-statut">Status : reported from the deposit, not recomputed · Lexicon : <a href="https://anibal-amiot.com/lexique.html#cubes-affines">cubes affines</a> · <a href="https://anibal-amiot.com/travaux/formes-288-questions.html#en-q-008">link to this question</a></p>
+<h3 id="en-q-009">Why only the forms whose axes pass between cells?</h3>
+<p>Only these forms are reached with the six-level map of the system. 3,200 further perfect four-axis forms, with axes through cell centres, exist and need another map; they have their own deposit (10.5281/zenodo.24708017).</p>
+<p class="rs-statut">Status : reported from the deposit, not recomputed · <a href="https://anibal-amiot.com/travaux/formes-288-questions.html#en-q-009">link to this question</a></p>
+<h3 id="en-q-010">How many four-axis layer couples are there?</h3>
+<p>3,552 four-axis layer couples, of which 288 are perfect for the binary reading (file couches-quatre-axes.json of the deposit).</p>
+<p class="rs-statut">Status : reported from the deposit, not recomputed · <a href="https://anibal-amiot.com/travaux/formes-288-questions.html#en-q-010">link to this question</a></p>
+<h3 id="en-q-011">Does script package v1.1 recover the 288 forms?</h3>
+<p>verify_checks.py rebuilds 7,104 &#39;between cells&#39; candidates (2,368 per fixed tint), retains 576, i.e. 288 classes up to translation (each class holds two grids), and recovers 32 historical translation classes. Rerun on 4 Dec 2026 with the Chladni v2.16 data.</p>
+<p class="rs-statut">Status : reproduced by the named script, rerun on 4 December 2026 from script package v1.1 : <a href="https://anibal-amiot.com/code/verify_checks.html">verify_checks.py</a> · Lexicon : <a href="https://anibal-amiot.com/lexique.html#quatre-miroirs">quatre miroirs</a> · <a href="https://anibal-amiot.com/travaux/formes-288-questions.html#en-q-011">link to this question</a></p>
+<h3 id="en-q-012">Do the 288 and the 3,200 forms overlap?</h3>
+<p>No: up to translation, 288 + 3,200 = 3,488 forms, empty intersection (check_union.py, rerun on 4 Dec 2026).</p>
+<p class="rs-statut">Status : reproduced by the named script, rerun on 4 December 2026 from script package v1.1 : <a href="https://anibal-amiot.com/code/check_union.html">check_union.py</a> · <a href="https://anibal-amiot.com/travaux/formes-288-questions.html#en-q-012">link to this question</a></p>
+<h2>Contents, versions, licence</h2>
+<h3 id="en-q-013">What does the deposit contain?</h3>
+<p>data/ (the 288 forms in JSON and CSV, the 3,552 layer couples), svg/ (one image per form), planches/ (three PNG sheets), repro/ (the scripts that recompute everything, to be run from a copy of the repository at the same relative paths), scripts-article/ and verif_article/ (version 1.3), SHA256SUMS.txt and LISEZMOI.md. All 335 checksums match (checked on 4 Dec 2026).</p>
+<p class="rs-statut">Status : recounted on 4 December 2026 on the public file of the deposit, by a local check not stored in the repository · <a href="https://anibal-amiot.com/travaux/formes-288-questions.html#en-q-013">link to this question</a></p>
+<h3 id="en-q-014">What did versions 1.1, 1.2 and 1.3 change?</h3>
+<p>1.1: correction of the field grilles_distinctes_sur_64 for bases B, C and D (32 instead of 64); 1.2: correction of one line of the reproduction script, which wrote 64 for these bases; 1.3: addition of the scripts of the article on four-mirror unified grids (scripts-article/, run with --verifie) and of independent verifications (verif_article/). Nothing else changes: same grids, same couples, same images.</p>
+<p class="rs-statut">Status : reported from the deposit, not recomputed · <a href="https://anibal-amiot.com/travaux/formes-288-questions.html#en-q-014">link to this question</a></p>
+<h3 id="en-q-015">Under which licence?</h3>
+<p>Data and images: CC BY-NC 4.0 (non-commercial use); scripts: AGPL v3, commercial licence on request. No meaning is attributed to the patterns.</p>
+<p class="rs-statut">Status : reported from the deposit, not recomputed · <a href="https://anibal-amiot.com/travaux/formes-288-questions.html#en-q-015">link to this question</a></p>
+</div>
+<p><a href="https://anibal-amiot.com/travaux/formes-288.html">Page du travail</a> · <a href="https://anibal-amiot.com/travaux/questions.html">Toutes les questions</a> · <a href="https://anibal-amiot.com/travaux/mots-cles.html">Mots-clés</a> · <a href="https://anibal-amiot.com/travaux/">Travaux</a></p>
+</div></div>
+</main>
+<!-- @main:end -->
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  "@id": "https://anibal-amiot.com/travaux/formes-288-questions.html",
+  "url": "https://anibal-amiot.com/travaux/formes-288-questions.html",
+  "name": "Questions sur Les 288 formes à quatre axes des pavages 12 × 12 à trois couleurs — La Livrée d'Hermès (données, images et scripts)",
+  "inLanguage": [
+    "fr",
+    "en"
+  ],
+  "author": {
+    "@type": "Person",
+    "name": "Anibal Edelberto Amiot",
+    "identifier": "https://orcid.org/0009-0002-6414-9448",
+    "url": "https://orcid.org/0009-0002-6414-9448",
+    "sameAs": [
+      "https://orcid.org/0009-0002-6414-9448",
+      "https://anibal-amiot.com/a-propos.html#anibal-amiot"
+    ]
+  },
+  "about": "https://anibal-amiot.com/travaux/formes-288.html",
+  "identifier": "https://doi.org/10.5281/zenodo.24689476",
+  "license": "https://creativecommons.org/licenses/by/4.0/",
+  "isAccessibleForFree": true,
+  "mainEntity": [
+    {
+      "@type": "Question",
+      "name": "Que sont les 288 formes à quatre axes ?",
+      "answerCount": 1,
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Une famille de 288 pavages 12 × 12 à trois teintes (V, M, O) qui ont quatre axes de miroir (vertical, horizontal et les deux diagonales), un seul motif au pavage (le décalage de six cases dans chaque direction échange deux teintes), 48 / 48 / 48 cases par teinte, et qui sont lisibles par la lecture binaire du corpus. Chaque forme est une classe à translation torique près, donnée par une grille représentante."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Pourquoi 288 = 32 + 256 ?",
+      "answerCount": 1,
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "32 formes sont celles du corpus déjà déposé qui ont quatre axes ; 256 sont nouvelles, construites avec des couches nouvelles symétriques autour du centre de la cellule, qui ne font pas partie des 360 plaques du jeu complet. Le fichier de données porte 32 formes marquées « corpus » et 4 × 64 formes pour les socles A à D."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Les 288 formes ont-elles bien quatre miroirs, trois teintes à 48 cases et le demi-décalage ?",
+      "answerCount": 1,
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Oui, pour les 288 : 48 / 48 / 48 cases par teinte, quatre miroirs (c → 11 − c, r → 11 − r, transposition, anti-transposition) qui fixent chaque grille, et un décalage (6, 6) qui échange deux teintes. Recompté sur le fichier public."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Que veut dire « lisible par la lecture binaire du corpus » ?",
+      "answerCount": 1,
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "La grille se lit en 72 cases sombres et 72 claires, la lecture étant inversée par le décalage (6, 6)."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Combien de socles passent la lecture binaire ?",
+      "answerCount": 1,
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Cinq : le type du corpus (8 cases fixes à chacun des six niveaux, 32 formes) et quatre types A à D (64 formes chacun) à poids inégaux. Le socle d'une grille est l'ensemble de ses 48 cases de la teinte fixe."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Quelles sont les cases fixes par niveau de chaque socle ?",
+      "answerCount": 1,
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Corpus : 8, 8, 8, 8, 8, 8 ; A : 8, 16, 0, 8, 8, 8 ; B : 0, 8, 0, 8, 24, 8 ; C : 8, 0, 0, 8, 24, 8 ; D : 24, 0, 0, 8, 8, 8 (niveaux 1 à 6). Les types A à D comptent 64 formes chacun, le corpus 32 ; recompté sur le fichier public."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Combien de grilles distinctes les 64 hexagrammes donnent-ils par type de socle ?",
+      "answerCount": 1,
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "64 pour le corpus (les six traits pèsent le même poids : distance = 16 × distance de Hamming) et pour le type A (poids inégaux) ; 32 pour B, C et D, où un niveau ne change rien (le trait 5 pour B et C, le trait 1 pour D). Le champ avait été corrigé en version 1.1 (32 au lieu de 64)."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Les 256 formes nouvelles ferment-elles le cube ?",
+      "answerCount": 1,
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Non : elles ne ferment pas le cube, elles tombent hors de la classification de la note sur le demi-décalage (théorème 3). Les plaques de leurs couches n'ont pas été étudiées."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Pourquoi seulement les formes dont les axes passent entre les cases ?",
+      "answerCount": 1,
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Seules ces formes sont atteintes avec la carte des six niveaux du système. 3 200 autres formes parfaites à quatre axes, dont les axes passent par le milieu des cases, existent et demandent une autre carte ; elles ont leur propre dépôt (10.5281/zenodo.24708017)."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Combien de couples de couches à quatre axes existe-t-il ?",
+      "answerCount": 1,
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "3 552 couples de couches à quatre axes, dont 288 sont parfaits à la lecture binaire (fichier couches-quatre-axes.json du dépôt)."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Le paquet de scripts v1.1 retrouve-t-il les 288 formes ?",
+      "answerCount": 1,
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Oui : verify_checks.py reconstruit 7 104 candidats « entre les cases » (2 368 par teinte fixe), en retient 576, soit 288 classes à translation près (chaque classe compte deux grilles), et retrouve 32 classes de translation historiques. Relancé le 4 déc. 2026 avec les données de Chladni v2.16."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Les 288 et les 3 200 formes se recoupent-elles ?",
+      "answerCount": 1,
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Non : à translation près, 288 + 3 200 = 3 488 formes, intersection vide (check_union.py, relancé le 4 déc. 2026)."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Que contient le dépôt ?",
+      "answerCount": 1,
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "data/ (les 288 formes en JSON et CSV, les 3 552 couples de couches), svg/ (une image par forme), planches/ (trois planches PNG), repro/ (les scripts qui recalculent tout, à lancer depuis une copie du dépôt aux mêmes chemins relatifs), scripts-article/ et verif_article/ (version 1.3), SHA256SUMS.txt et LISEZMOI.md. Les 335 empreintes concordent (vérifié le 4 déc. 2026)."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Qu'ont changé les versions 1.1, 1.2 et 1.3 ?",
+      "answerCount": 1,
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "1.1 : correction du champ grilles_distinctes_sur_64 pour les socles B, C et D (32 au lieu de 64) ; 1.2 : correction d'une ligne du script de reproduction, qui écrivait 64 pour ces socles ; 1.3 : ajout des scripts de l'article sur les grilles unifiées à quatre miroirs (scripts-article/, lancés avec --verifie) et des vérifications indépendantes (verif_article/). Rien d'autre ne change : mêmes grilles, mêmes couples, mêmes images."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Sous quelle licence ?",
+      "answerCount": 1,
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Données et images : CC BY-NC 4.0 (usage non commercial) ; scripts : AGPL v3, licence commerciale sur demande. Aucun sens n'est attribué aux motifs."
+      }
+    }
+  ]
+}
+</script>
+</div>
+<!-- @navtiles:start — engendré depuis scripts/nav-tiles.js, ne pas éditer ici (voir scripts/build-header.js) -->
+<div class="note">
+    <div class="nav-tiles nav-tiles-accueil nav-fixes">
+      <a class="nav-tile" href="../index.html"><img class="nav-tile-icon" src="../assets/nav-icons/accueil.png" alt="" width="72" height="72" loading="lazy"><span class="nav-tile-body"><span class="nav-tile-label">Accueil</span><span class="nav-tile-excerpt">Le livre, ses planches et l'ensemble des outils.</span></span></a>
+      <a class="nav-tile" href="../articles.html"><img class="nav-tile-icon" src="../assets/nav-icons/articles.png" alt="" width="72" height="72" loading="lazy"><span class="nav-tile-body"><span class="nav-tile-label">Articles</span><span class="nav-tile-excerpt">Réflexions et recherches autour de La Livrée d'Hermès.</span></span></a>
+    </div>
+
+    <div class="footer-caduceus">
+      <picture><source srcset="../assets/logo-caducee-fixe.png" media="(prefers-reduced-motion: reduce)"><img src="../assets/logo-caducee.gif" alt="La Livrée d'Hermès" width="420" height="594" loading="lazy"></picture>
+    </div>
+    <a class="site-nav-btn" href="https://anibal-amiot.com/soutenir.html" style="display:inline-block; margin:14px 0;" title="Soutenez la Livrée d'Hermès à prix libre : tout reste libre sous CC BY-NC 4.0, votre soutien finance la suite du projet.">Devenir Soutien</a>
+
+    <nav class="nav-categories" aria-label="Pages du site">
+      <details class="nav-cat">
+        <summary><span class="nav-cat-titre">Galeries</span><span class="nav-cat-nombre">4</span></summary>
+        <ul>
+          <li><a href="../galerie-animations.html"><span class="nav-cat-label">Galerie d'animations</span><span class="nav-cat-texte">Les animations des collections de fonds, en six groupes : à regarder, à prévisualiser, à télécharger en MP4.</span></a></li>
+          <li><a href="../galerie-bicolore.html"><span class="nav-cat-label">Galerie bicolore</span><span class="nav-cat-texte">142 motifs bicolores engendrés par les axes et fermés sur le cube — maille, pavage, export.</span></a></li>
+          <li><a href="../galerie-patterns-unifies.html"><span class="nav-cat-label">Galerie tricolore</span><span class="nav-cat-texte">Patterns unifiés, engendrés par mélange de teintes — sélectionnez un motif pour voir son pavage.</span></a></li>
+          <li><a href="../fonds-ecran.html"><span class="nav-cat-label">Défilé</span><span class="nav-cat-texte">Le Défilé enchaîne les motifs en plein écran, au rythme du son ou d’un minuteur réglable : choisissez une catégorie, puis lancez.</span></a></li>
+        </ul>
+      </details>
+      <details class="nav-cat">
+        <summary><span class="nav-cat-titre">Animations</span><span class="nav-cat-nombre">3</span></summary>
+        <ul>
+          <li><a href="../galerie-animations.html"><span class="nav-cat-label">Galerie d'animations</span><span class="nav-cat-texte">Les animations des collections de fonds, en six groupes : à regarder, à prévisualiser, à télécharger en MP4.</span></a></li>
+          <li><a href="../fonds-ecran.html"><span class="nav-cat-label">Fond d'écran</span><span class="nav-cat-texte">Fonds d'écran textiles plein écran, réactifs au son ou en mode méditatif à rythme réglable.</span></a></li>
+          <li><a href="../musique-chladni.html"><span class="nav-cat-label">Voir sa musique</span><span class="nav-cat-texte">Choisissez un morceau, un fichier ou le micro : la page cherche le motif de La Livrée d’Hermès dont le spectre ressemble le plus à celui du son.</span></a></li>
+        </ul>
+      </details>
+      <details class="nav-cat">
+        <summary><span class="nav-cat-titre">Tirages</span><span class="nav-cat-nombre">4</span></summary>
+        <ul>
+          <li><a href="../tirage-livree-hermes.html"><span class="nav-cat-label">Tirage du Yi King</span><span class="nav-cat-texte">Tirez un hexagramme au hasard et découvrez son carré, ou parcourez l'échiquier des 64 mutations.</span></a></li>
+          <li><a href="../360-calques.html"><span class="nav-cat-label">360 calques</span><span class="nav-cat-texte">Tirez et téléchargez les calques d'impression, prêts à imprimer.</span></a></li>
+          <li><a href="../telechargements.html"><span class="nav-cat-label">Motifs SVG</span><span class="nav-cat-texte">Téléchargez les calques d'impression en 4 catégories de combinaisons de traits, au format SVG.</span></a></li>
+          <li><a href="../hexagrammes/"><span class="nav-cat-label">Hexagrammes</span><span class="nav-cat-texte">Les 64 hexagrammes du Yi-King : jugement, trigrammes et carré magique pour chacun.</span></a></li>
+        </ul>
+      </details>
+      <details class="nav-cat">
+        <summary><span class="nav-cat-titre">Outils créatifs</span><span class="nav-cat-nombre">8</span></summary>
+        <ul>
+          <li><a href="../creation-motifs-yi-king.html"><span class="nav-cat-label">Créer un motif</span><span class="nav-cat-texte">Composez vos propres motifs textiles à partir des 60 images du Yi King.</span></a></li>
+          <li><a href="../bicolore.html"><span class="nav-cat-label">Motifs bicolores</span><span class="nav-cat-texte">Composez une cellule 12×12, six niveaux, chacun sa famille et sa teinte.</span></a></li>
+          <li><a href="../creation-bicolore-v2.html"><span class="nav-cat-label">Motifs bicolores v2</span><span class="nav-cat-texte">La seconde découpe des diagonales (YA/AY), vocabulaire et statuts du demi-décalage — à côté de l’outil v1.</span></a></li>
+          <li><a href="../encodeur.html"><span class="nav-cat-label">Encodeur</span><span class="nav-cat-texte">Encodage stéganographique géométrique par double référent, croix ansée et Jacquard.</span></a></li>
+          <li><a href="../carter-demo.html"><span class="nav-cat-label">Carter Random</span><span class="nav-cat-texte">Démo interactive : la grille et les référents dérivés de la clé.</span></a></li>
+          <li><a href="../unified-patterns.html"><span class="nav-cat-label">Magic quadricolore</span><span class="nav-cat-texte">Les 64 motifs des hexagrammes, personnalisables et téléchargeables en haute résolution.</span></a></li>
+          <li><a href="../chladni.html"><span class="nav-cat-label">Cymatique</span><span class="nav-cat-texte">Le pavage dont la fréquence spatiale se rapproche le plus du son que vous émettez.</span></a></li>
+          <li><a href="../outils.html"><span class="nav-cat-label">Outils</span><span class="nav-cat-texte">Tous les outils interactifs du site, réunis en un seul endroit.</span></a></li>
+        </ul>
+      </details>
+      <details class="nav-cat" open>
+        <summary><span class="nav-cat-titre">À propos du projet</span><span class="nav-cat-nombre">8</span></summary>
+        <ul>
+          <li><a href="../la-livree-d-hermes.html"><span class="nav-cat-label">Le traité</span><span class="nav-cat-texte">Le traité et ses éditions traduites, les hexagrammes et le lexique.</span></a></li>
+          <li><a href="../a-propos.html"><span class="nav-cat-label">À propos</span><span class="nav-cat-texte">L'auteur et son livre, au croisement de la philosophie, des mathématiques et des sciences appliquées.</span></a></li>
+          <li><a href="../lexique.html"><span class="nav-cat-label">Lexique</span><span class="nav-cat-texte">Dix notions clés pour comprendre La Livrée d'Hermès.</span></a></li>
+          <li><a href="../profil.html"><span class="nav-cat-label">Profil documentaire</span><span class="nav-cat-texte">Brevets et 63 dessins et modèles déposés à l'INPI, couvrant les carrés d'ordre 12.</span></a></li>
+          <li><a href="../contact.html"><span class="nav-cat-label">Contact</span><span class="nav-cat-texte">Contactez l'auteur pour un projet ou une commande de motifs et tirages textiles.</span></a></li>
+          <li><a href="../soutenir.html"><span class="nav-cat-label">Soutenir</span><span class="nav-cat-texte">Soutenir La Livrée d'Hermès à prix libre : le site et son contenu restent gratuits.</span></a></li>
+          <li><a href="../chiffres-et-sources.html"><span class="nav-cat-label">Chiffres et sources</span><span class="nav-cat-texte">Chaque chiffre du site, le script qui le reproduit et la ligne qu'il imprime.</span></a></li>
+          <li><a href="../travaux.html"><span class="nav-cat-label">Travaux</span><span class="nav-cat-texte">Les dépôts, le code et les articles soumis, chacun horodaté et ouvert.</span></a></li>
+        </ul>
+      </details>
+    </nav>
+
+    <div class="center-logo-slot center-logo-slot-bottom">
+      <picture><source srcset="../assets/logo-static-fixe.png" media="(prefers-reduced-motion: reduce)"><img src="../assets/logo-static.gif" alt="La Livrée d'Hermès" width="176" height="176" loading="lazy"></picture>
+    </div>
+
+    <div class="credit-line">
+      <span>© <span id="credit-year">2026</span> Anibal Edelberto Amiot — CC BY-NC 4.0</span>
+      <span class="credit-sep">·</span>
+      <span>Créé en collaboration avec Claude</span>
+    </div>
+
+    <div class="footer-title-logo">
+      <img src="../assets/title-logo-footer.png" alt="La Livrée d'Hermès" width="264" height="65" loading="lazy">
+    </div>
+  </div>
+<!-- @navtiles:end -->
+<!-- @footer:start — engendré depuis includes/, ne pas éditer ici (voir scripts/build-header.js) -->
+<footer class="site-footer">
+  <nav class="site-footer-nav" aria-label="Pied de page">
+    <a href="../">Accueil</a>
+    <a href="../la-livree-d-hermes.html">Le traité</a>
+    <a href="../hexagrammes/">Hexagrammes</a>
+    <a href="../fr/motifs/">Motifs</a>
+    <a href="../lexique.html">Lexique</a>
+    <a href="../articles.html">Articles</a>
+    <a href="../outils.html">Outils</a>
+    <a href="../a-propos.html">À propos</a>
+    <a href="../profil.html">Profil documentaire</a>
+    <a href="../travaux.html">Travaux</a>
+    <a href="../research/" hreflang="en">État des travaux (en anglais)</a>
+    <a href="../contact.html">Contact</a>
+    <a href="../soutenir.html">Soutenir</a>
+    <a href="../recherche.html">Rechercher</a>
+  </nav>
+  <p class="site-footer-agents">
+    <a href="https://anibal-amiot.com/llms.txt">llms.txt</a>
+    · <a href="https://anibal-amiot.com/sitemap.xml">sitemap.xml</a>
+    · <a href="https://anibal-amiot.com/robots.txt">robots.txt</a>
+    · <a href="https://anibal-amiot.com/chiffres-et-sources.html">chiffres-et-sources.html</a>
+    · <a href="https://anibal-amiot.com/travaux.html">travaux.html</a>
+    · <a href="https://anibal-amiot.com/lexique.html">lexique.html</a>
+    · <a href="https://anibal-amiot.com/pour-les-agents.html" hreflang="fr">pour-les-agents.html</a> (fr)
+  </p>
+  <p class="site-footer-licence">
+    Contenus sous <a href="https://creativecommons.org/licenses/by-nc/4.0/" rel="license noopener" target="_blank">CC BY-NC 4.0</a>
+    · code sous AGPL v3, licence commerciale sur demande
+    · <a href="https://doi.org/10.5281/zenodo.22722485" rel="noopener" target="_blank">DOI 10.5281/zenodo.22722485</a>
+    · <a href="../licences.html">Licences</a>
+  </p>
+</footer>
+<!-- @footer:end -->
+</body>
+</html>

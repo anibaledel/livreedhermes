@@ -19,6 +19,7 @@ const STATUT_TXT = {
   rappele: { fr: "résultat rappelé d'un autre travail, non recalculé ici", en: 'result recalled from another work, not recomputed here' },
   rapporte: { fr: 'rapporté du dépôt, non recalculé', en: 'reported from the deposit, not recomputed' },
   soumission: { fr: 'contrôlé indépendamment le 4 décembre 2026, avec un script du paquet de soumission ; ce script est fourni avec la soumission et n\'est pas dans la version 1.1 publiée ; publication à confirmer', en: 'independently checked on 4 December 2026, with a script of the submission package; the script ships with the submission and is not in the published version 1.1; publication to be confirmed' },
+  recompte: { fr: 'recompté le 4 décembre 2026 sur le fichier public du dépôt, par une vérification locale non versée au dépôt', en: 'recounted on 4 December 2026 on the public file of the deposit, by a local check not stored in the repository' },
   ouvert: { fr: 'ouvert : non démontré', en: 'open: not proved' },
 };
 const CATEGORIES = { vocabulaire: { fr: "Vocabulaire de l'auteur", en: "The author's vocabulary" }, standard: { fr: 'Termes mathématiques usuels', en: 'Standard mathematical terms' }, corpus: { fr: 'Corpus et objets', en: 'Corpora and objects' }, requete: { fr: 'Formulations de recherche', en: 'Search phrasings' } };
