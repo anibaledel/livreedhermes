@@ -3525,6 +3525,83 @@
         "scripts de vérification (non fournis avec le PDF)",
         "date exacte de la version 1.1"
       ]
+    },
+    {
+      "id": "formes-3200",
+      "type": "jeu de données",
+      "schema": "Dataset",
+      "titre": {
+        "fr": "Les 3 200 formes à quatre axes des pavages 12 × 12 à trois couleurs, axes par le milieu des cases (jeu de données complet)",
+        "en": "The 3,200 four-axis forms of three-colour 12×12 tilings with axes through cell centres — complete dataset"
+      },
+      "statut": {
+        "fr": "Publié (version 1.0.0, 1ᵉʳ décembre 2026)",
+        "en": "Published (version 1.0.0, 1 December 2026)",
+        "date": "2026-12-01"
+      },
+      "doi_version": "10.5281/zenodo.24708018",
+      "doi_concept": "10.5281/zenodo.24708017",
+      "dates": {
+        "premiere": "2026-12-01",
+        "version": "2026-12-01"
+      },
+      "licence": "CC BY-NC 4.0",
+      "resume": {
+        "fr": "Le jeu de données donne les 3 200 pavages 12 × 12 à trois teintes (V, M, O ; 48 cases de chaque) à quatre axes de miroir passant par le milieu des cases (c → −c, r → −r, transposition, anti-diagonale, modulo 12) et à un seul motif au pavage : la translation de demi-période (6, 6) échange V et M et fixe O. Les 6 400 grilles parfaites de cette position, réparties en 15 cubes, sont calculées par audit297.py du dépôt de code du protocole de bloc-notes géométrique ; une grille et son complément V↔M (sa translatée par (6, 6)) font une forme, d'où 3 200 formes, rangées par le code à six traits en 100 familles de 32. L'archive contient données (texte, JSON, CSV), licence et empreintes, sans script. Aucun sens n'est attribué aux motifs.",
+        "en": "The dataset gives the 3,200 three-tint 12 × 12 tilings (V, M, O; 48 cells of each) with four mirror axes through the centres of the cells (c → −c, r → −r, transposition, anti-diagonal, modulo 12) and a single motif in the tiling: the half-period translation (6, 6) exchanges V and M and fixes O. The 6,400 perfect grids of this position, spread over 15 cubes, are computed by audit297.py of the geometric one-time pad code deposit; a grid and its V↔M complement (its translate by (6, 6)) make one form, hence 3,200 forms, sorted by the six-trait code into 100 families of 32. The archive holds data (text, JSON, CSV), licence and checksums, no script. No meaning is attributed to the patterns."
+      },
+      "nombres": [
+        {
+          "texte": {
+            "fr": "3 200 formes, 6 400 grilles parfaites en 15 cubes",
+            "en": "3,200 forms, 6,400 perfect grids in 15 cubes"
+          },
+          "statut": "auteur",
+          "corpus": {
+            "fr": "formes à quatre axes par le milieu des cases",
+            "en": "four-axis forms, axes through cell centres"
+          },
+          "note": "Rapporté du dépôt Zenodo ; recompté le 4 déc. 2026 sur le fichier téléchargé par une vérification locale non versée au dépôt (même nombre) : aucun script du dépôt de l'auteur ne le reproduit."
+        },
+        {
+          "texte": {
+            "fr": "100 familles de 32 formes (code à six traits)",
+            "en": "100 families of 32 forms (six-trait code)"
+          },
+          "statut": "auteur",
+          "corpus": {
+            "fr": "3 200 formes",
+            "en": "3,200 forms"
+          },
+          "note": "Rapporté du dépôt Zenodo ; recompté le 4 déc. 2026 sur le fichier téléchargé par une vérification locale non versée au dépôt (même nombre) : aucun script du dépôt de l'auteur ne le reproduit."
+        },
+        {
+          "texte": {
+            "fr": "48 / 48 / 48 cases par teinte ; demi-décalage (6, 6) échangeant V et M ; quatre miroirs fixant chaque grille",
+            "en": "48 / 48 / 48 cells per tint; half-shift (6, 6) exchanging V and M; four mirrors fixing each grid"
+          },
+          "statut": "auteur",
+          "corpus": {
+            "fr": "3 200 formes",
+            "en": "3,200 forms"
+          },
+          "note": "Rapporté du dépôt Zenodo ; recompté le 4 déc. 2026 sur le fichier téléchargé par une vérification locale non versée au dépôt (même nombre) : aucun script du dépôt de l'auteur ne le reproduit."
+        }
+      ],
+      "termes": [
+        "quatre-miroirs",
+        "demi-decalage-demi-periode",
+        "tricolore"
+      ],
+      "depend_de": [
+        "formes-288",
+        "geo-pad-code"
+      ],
+      "scripts": [],
+      "a_completer": [
+        "script de l'auteur qui reproduit les 6 400 grilles et les 3 200 formes depuis ce dépôt (audit297.py est dans le dépôt de code du protocole de bloc-notes géométrique, 10.5281/zenodo.24708069 ; il n'est pas relancé ici)",
+        "relation avec les 288 formes « entre les cases » : les deux jeux sont réunis dans le paquet de scripts v1.1 (check_union.py : 288 + 3 200 = 3 488 formes, intersection vide)"
+      ]
     }
   ]
 }

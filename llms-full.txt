@@ -762,6 +762,25 @@ Dépendances : https://anibal-amiot.com/travaux/axes-chladni-v216.html
 - scripts de vérification (non fournis avec le PDF)
 - date exacte de la version 1.1
 
+#### Les 3 200 formes à quatre axes des pavages 12 × 12 à trois couleurs, axes par le milieu des cases (jeu de données complet) / The 3,200 four-axis forms of three-colour 12×12 tilings with axes through cell centres — complete dataset
+Anibal Edelberto Amiot (ORCID 0009-0002-6414-9448) — Jeu de données — Publié (version 1.0.0, 1ᵉʳ décembre 2026) / Published (version 1.0.0, 1 December 2026) — DOI version 10.5281/zenodo.24708018, DOI concept 10.5281/zenodo.24708017 — CC BY-NC 4.0
+https://anibal-amiot.com/travaux/formes-3200.html
+
+Le jeu de données donne les 3 200 pavages 12 × 12 à trois teintes (V, M, O ; 48 cases de chaque) à quatre axes de miroir passant par le milieu des cases (c → −c, r → −r, transposition, anti-diagonale, modulo 12) et à un seul motif au pavage : la translation de demi-période (6, 6) échange V et M et fixe O. Les 6 400 grilles parfaites de cette position, réparties en 15 cubes, sont calculées par audit297.py du dépôt de code du protocole de bloc-notes géométrique ; une grille et son complément V↔M (sa translatée par (6, 6)) font une forme, d'où 3 200 formes, rangées par le code à six traits en 100 familles de 32. L'archive contient données (texte, JSON, CSV), licence et empreintes, sans script. Aucun sens n'est attribué aux motifs.
+
+The dataset gives the 3,200 three-tint 12 × 12 tilings (V, M, O; 48 cells of each) with four mirror axes through the centres of the cells (c → −c, r → −r, transposition, anti-diagonal, modulo 12) and a single motif in the tiling: the half-period translation (6, 6) exchanges V and M and fixes O. The 6,400 perfect grids of this position, spread over 15 cubes, are computed by audit297.py of the geometric one-time pad code deposit; a grid and its V↔M complement (its translate by (6, 6)) make one form, hence 3,200 forms, sorted by the six-trait code into 100 families of 32. The archive holds data (text, JSON, CSV), licence and checksums, no script. No meaning is attributed to the patterns.
+
+Nombres :
+- 3 200 formes, 6 400 grilles parfaites en 15 cubes / 3,200 forms, 6,400 perfect grids in 15 cubes [corpus : formes à quatre axes par le milieu des cases] — compte de l'auteur, non reproduit par un script du dépôt
+- 100 familles de 32 formes (code à six traits) / 100 families of 32 forms (six-trait code) [corpus : 3 200 formes] — compte de l'auteur, non reproduit par un script du dépôt
+- 48 / 48 / 48 cases par teinte ; demi-décalage (6, 6) échangeant V et M ; quatre miroirs fixant chaque grille / 48 / 48 / 48 cells per tint; half-shift (6, 6) exchanging V and M; four mirrors fixing each grid [corpus : 3 200 formes] — compte de l'auteur, non reproduit par un script du dépôt
+
+Dépendances : https://anibal-amiot.com/travaux/formes-288.html ; https://anibal-amiot.com/travaux/geo-pad-code.html
+
+À compléter par l'auteur :
+- script de l'auteur qui reproduit les 6 400 grilles et les 3 200 formes depuis ce dépôt (audit297.py est dans le dépôt de code du protocole de bloc-notes géométrique, 10.5281/zenodo.24708069 ; il n'est pas relancé ici)
+- relation avec les 288 formes « entre les cases » : les deux jeux sont réunis dans le paquet de scripts v1.1 (check_union.py : 288 + 3 200 = 3 488 formes, intersection vide)
+
 #### Scripts
 - check_six_levels.py — Construit les 512 grilles de la grammaire à six niveaux (8 paires, 512 mots) et vérifie l'équilibre 48/48/48 et le demi-décalage par transposition. Commande : python3 check_six_levels.py (dossier article-v0.16/dossier-v0.14). SHA-256 51d668b694e5d67e6d184e2c115ca4b78623724c1005e66858765fce4d7dd5d4. https://anibal-amiot.com/code/check_six_levels.html ; texte brut https://anibal-amiot.com/code/raw/check_six_levels.py
 - verify_quotients.py — Compte les classes des 512 grilles sous le demi-décalage σ, sous le renommage des teintes et sous le groupe Γ (8 symétries du carré × σ × S3). Commande : python3 verify_quotients.py (dossier article-v0.16/scripts). SHA-256 ccf241a883624b013a8a50a1afc2021dae016c3553f339ece0579dd93ca0f1f4. https://anibal-amiot.com/code/verify_quotients.html ; texte brut https://anibal-amiot.com/code/raw/verify_quotients.py
