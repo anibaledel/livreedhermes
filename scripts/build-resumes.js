@@ -173,7 +173,7 @@ function pageTravail(t, resolus) {
   const ldObj = {
     '@context': 'https://schema.org', '@type': t.schema, '@id': url, url, name: t.titre.fr, alternateName: t.titre.en, inLanguage: ['fr', 'en'],
     author: auteurLd, creator: auteurLd, description: t.resume.en, abstract: t.resume.fr,
-    ...(doi ? { identifier: doiUrl(doi), sameAs: [doiUrl(doi), ...(t.doi_concept && t.doi_concept !== doi ? [doiUrl(t.doi_concept)] : []), ...(t.doi_derniere_version ? [doiUrl(t.doi_derniere_version)] : [])] } : {}),
+    ...(doi ? { identifier: doiUrl(doi), sameAs: [doiUrl(doi), `https://zenodo.org/records/${doi.split('zenodo.')[1]}`, ...(t.doi_concept && t.doi_concept !== doi ? [doiUrl(t.doi_concept)] : []), ...(t.doi_derniere_version ? [doiUrl(t.doi_derniere_version)] : [])] } : {}),
     ...(licenceUrls(t.licence).length ? { license: licenceUrls(t.licence)[0], ...(t.licence ? { copyrightNotice: t.licence } : {}) } : {}),
     ...(t.dates.version ? { dateModified: t.dates.version } : {}), ...(t.dates.premiere ? { datePublished: t.dates.premiere } : {}),
     ...(t.schema === 'SoftwareSourceCode' ? { programmingLanguage: 'Python' } : {}),
@@ -185,7 +185,7 @@ function pageTravail(t, resolus) {
 <main id="contenu">
 <div class="profile-body"><div class="profile-section">
 <h1>${esc(t.titre.fr)}</h1>
-<p><strong>Auteur</strong> : ${esc(AUTEUR.nom)} (<a href="${ORCID_URL}">ORCID ${AUTEUR.orcid}</a>) · <strong>Statut</strong> : ${esc(statut.fr)} (relevé le ${dateTxt(DATE, 'fr')}) · <strong>DOI</strong> : ${doiLigne} · <strong>Type</strong> : ${TYPE_FR[t.type]} · <strong>Licence</strong> : ${t.licence ? esc(t.licence) : 'à compléter par l\'auteur'}</p>
+<p><strong>Auteur</strong> : ${esc(AUTEUR.nom)} (<a href="${ORCID_URL}">ORCID ${AUTEUR.orcid}</a>) · <strong>Statut</strong> : ${esc(statut.fr)} (relevé le ${dateTxt(DATE, 'fr')}) · <strong>Dépôt Zenodo (DOI)</strong> : ${doiLigne} · <strong>Type</strong> : ${TYPE_FR[t.type]} · <strong>Licence</strong> : ${t.licence ? esc(t.licence) : 'à compléter par l\'auteur'}</p>
 <p class="rs-texte" lang="fr">${esc(t.resume.fr)}</p>
 <h2>Nombres clés, chacun avec son corpus et son statut</h2>
 ${nombresHtml(t, 'fr', resolus)}
@@ -198,7 +198,7 @@ ${ac ? `<h2>À compléter par l'auteur</h2>\n${ac}` : ''}
 <hr>
 <div lang="en">
 <h2>English</h2>
-<p><strong>Author</strong>: ${esc(AUTEUR.nom)} (<a href="${ORCID_URL}">ORCID ${AUTEUR.orcid}</a>) · <strong>Status</strong>: ${esc(statut.en)} (as of ${dateTxt(DATE, 'en')}) · <strong>DOI</strong>: ${doiLigneEn} · <strong>Licence</strong>: ${t.licence ? esc(t.licence) : 'to be completed by the author'}</p>
+<p><strong>Author</strong>: ${esc(AUTEUR.nom)} (<a href="${ORCID_URL}">ORCID ${AUTEUR.orcid}</a>) · <strong>Status</strong>: ${esc(statut.en)} (as of ${dateTxt(DATE, 'en')}) · <strong>Zenodo deposit (DOI)</strong>: ${doiLigneEn} · <strong>Licence</strong>: ${t.licence ? esc(t.licence) : 'to be completed by the author'}</p>
 <h2>Summary</h2>
 <p class="rs-texte">${esc(t.resume.en)}</p>
 <h2>Key numbers, each with its corpus and status</h2>
