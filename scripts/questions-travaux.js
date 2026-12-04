@@ -18,7 +18,7 @@ const STATUT_TXT = {
   script: { fr: 'reproduit par le script nommé, relancé le 4 décembre 2026 depuis le paquet de scripts v1.1', en: 'reproduced by the named script, rerun on 4 December 2026 from script package v1.1' },
   rappele: { fr: "résultat rappelé d'un autre travail, non recalculé ici", en: 'result recalled from another work, not recomputed here' },
   rapporte: { fr: 'rapporté du dépôt, non recalculé', en: 'reported from the deposit, not recomputed' },
-  soumission: { fr: 'reproduit par un script du paquet de soumission, rejoué par l\'auteur ; ce script est fourni avec la soumission et n\'est pas dans la version 1.1 publiée ; publication à confirmer', en: 'reproduced by a script of the submission package, rerun by the author; the script ships with the submission and is not in the published version 1.1; publication to be confirmed' },
+  soumission: { fr: 'contrôlé indépendamment le 4 décembre 2026, avec un script du paquet de soumission ; ce script est fourni avec la soumission et n\'est pas dans la version 1.1 publiée ; publication à confirmer', en: 'independently checked on 4 December 2026, with a script of the submission package; the script ships with the submission and is not in the published version 1.1; publication to be confirmed' },
   ouvert: { fr: 'ouvert : non démontré', en: 'open: not proved' },
 };
 const CATEGORIES = { vocabulaire: { fr: "Vocabulaire de l'auteur", en: "The author's vocabulary" }, standard: { fr: 'Termes mathématiques usuels', en: 'Standard mathematical terms' }, corpus: { fr: 'Corpus et objets', en: 'Corpora and objects' }, requete: { fr: 'Formulations de recherche', en: 'Search phrasings' } };

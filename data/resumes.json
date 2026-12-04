@@ -785,8 +785,8 @@
         "en": "From Ansate Crosses to Unified Patterns: Construction, half-shift criterion and six-level generation (manuscript v0.30)"
       },
       "statut": {
-        "fr": "Manuscrit v0.30 soumis (d'après l'auteur, 4 décembre 2026) ; date et numéro de soumission à compléter",
-        "en": "Manuscript v0.30 submitted (according to the author, 4 December 2026); submission date and number to be completed",
+        "fr": "Manuscrit v0.30 prêt à soumettre ; l'envoi n'est pas confirmé",
+        "en": "Manuscript v0.30 ready to submit; the submission is not confirmed",
         "date": "2026-12-04"
       },
       "doi_version": null,
@@ -797,8 +797,8 @@
       },
       "licence": null,
       "resume": {
-        "fr": "Manuscrit pour le Journal of Mathematics and the Arts, version 0.30 soumise ; le texte n'est pas déposé. Il suit une chaîne de la source à l'assemblage : les carrés magiques d'ordre six (protocole de la croix ansée), l'assemblage de trois formes d'aire égale sur une grille 12 × 12, le critère de couverture monochrome antipodale qui caractérise la sélection, la grammaire à six niveaux (512 grilles distinctes, 256 classes sous le demi-décalage, 128 sous renommage des teintes), la place de cette grammaire parmi les champs unifiés de même support (2⁸ sur 2⁴⁸, distance minimale de 16 cases entre deux de ses champs) et les extensions aux quatre miroirs. Les comptes sont repris des scripts du dépôt de scripts (version 1.1), dont le tableau est donné sur la page des résultats ; les comptes qu'aucun script ne reproduit y sont signalés. Le §8.4 et les suppléments S10 et S11 portent le raccord régional (équilibre au tiers par région : 124 champs normalisés sur 256, 62 classes sur 128) et la lecture bicolore comme code d'axes ; ces résultats viennent de scripts du paquet de soumission, qui ne sont pas dans la version 1.1 du dépôt de scripts.",
-        "en": "Manuscript for the Journal of Mathematics and the Arts, version 0.30 submitted; the text is not deposited. It follows a chain from the source to the assembly: the order-six magic squares (ansate-cross protocol), the assembly of three equal-area forms on a 12 × 12 grid, the monochrome antipodal cover criterion that characterises the selection, the six-level grammar (512 distinct grids, 256 classes under the half-shift, 128 under renaming of tints), the place of this grammar among the unified fields with the same support (2⁸ out of 2⁴⁸, minimum distance of 16 cells between two of its fields) and the extensions to four mirrors. The counts are taken from the scripts of the script deposit (version 1.1), whose table is on the results page; the counts that no script reproduces are marked there. Section 8.4 and supplements S10 and S11 carry the regional junction (third-balance by region: 124 normalised fields out of 256, 62 classes out of 128) and the two-colour reading as an axes code; these results come from scripts of the submission package, which are not in version 1.1 of the script deposit."
+        "fr": "Manuscrit pour le Journal of Mathematics and the Arts, version 0.30 prête à soumettre ; le texte n'est pas déposé. Il suit une chaîne de la source à l'assemblage : les carrés magiques d'ordre six (protocole de la croix ansée), l'assemblage de trois formes d'aire égale sur une grille 12 × 12, le critère de couverture monochrome antipodale qui caractérise la sélection, la grammaire à six niveaux (512 grilles distinctes, 256 classes sous le demi-décalage, 128 sous renommage des teintes), la place de cette grammaire parmi les champs unifiés de même support (2⁸ sur 2⁴⁸, distance minimale de 16 cases entre deux de ses champs) et les extensions aux quatre miroirs. Les comptes sont repris des scripts du dépôt de scripts (version 1.1), dont le tableau est donné sur la page des résultats ; les comptes qu'aucun script ne reproduit y sont signalés. Le §8.4 et les suppléments S10 et S11 portent le raccord régional (équilibre au tiers par région : 124 champs normalisés sur 256, 62 classes sur 128) et la lecture bicolore comme code d'axes ; ces résultats viennent de scripts du paquet de soumission, qui ne sont pas dans la version 1.1 du dépôt de scripts.",
+        "en": "Manuscript for the Journal of Mathematics and the Arts, version 0.30 ready to submit; the text is not deposited. It follows a chain from the source to the assembly: the order-six magic squares (ansate-cross protocol), the assembly of three equal-area forms on a 12 × 12 grid, the monochrome antipodal cover criterion that characterises the selection, the six-level grammar (512 distinct grids, 256 classes under the half-shift, 128 under renaming of tints), the place of this grammar among the unified fields with the same support (2⁸ out of 2⁴⁸, minimum distance of 16 cells between two of its fields) and the extensions to four mirrors. The counts are taken from the scripts of the script deposit (version 1.1), whose table is on the results page; the counts that no script reproduces are marked there. Section 8.4 and supplements S10 and S11 carry the regional junction (third-balance by region: 124 normalised fields out of 256, 62 classes out of 128) and the two-colour reading as an axes code; these results come from scripts of the submission package, which are not in version 1.1 of the script deposit."
       },
       "nombres": [],
       "termes": [
@@ -817,7 +817,7 @@
       ],
       "a_completer": [
         "questions q-016, q-021, q-033, q-036, q-037, q-040, q-041, q-042, q-044, q-049, q-051, q-056 : le 369 écrit « [script] » sans le nommer ; le script indiqué est celui que j'ai rattaché d'après les sorties du paquet v1.1 : à confirmer",
-        "date de soumission et numéro (« soumis le [date], n° … »)",
+        "confirmation de l'envoi (« soumis le [date], n° … »)",
         "scripts verification55.py, verifier_raccord.py et test_lectures.py : fournis avec la soumission ; publication (dépôt Zenodo) à confirmer ; ils ne sont pas dans la version 1.1",
         "tableau de correspondance des références du manuscrit : non fourni ici ; [12] = 10.5281/zenodo.24594128 (version 4.0, concept 22862110), code = 10.5281/zenodo.24808801 (concept 24789028) ; [15] et [S1] appartiennent au même dépôt collectif 22965031 (deux textes distincts)"
       ],
@@ -2452,7 +2452,7 @@
           },
           "statut": {
             "code": "soumission",
-            "brut": "[script du paquet de soumission]"
+            "brut": "[script du paquet de soumission, contrôlé indépendamment le 4 déc. 2026]"
           },
           "scripts": [],
           "scripts_soumission": [
@@ -2485,7 +2485,7 @@
           },
           "statut": {
             "code": "soumission",
-            "brut": "[script du paquet de soumission]"
+            "brut": "[script du paquet de soumission, contrôlé indépendamment le 4 déc. 2026]"
           },
           "scripts": [],
           "scripts_soumission": [
@@ -2512,7 +2512,7 @@
           },
           "statut": {
             "code": "soumission",
-            "brut": "[script du paquet de soumission]"
+            "brut": "[script du paquet de soumission, contrôlé indépendamment le 4 déc. 2026]"
           },
           "scripts": [],
           "scripts_soumission": [
@@ -2538,7 +2538,7 @@
           },
           "statut": {
             "code": "soumission",
-            "brut": "[script du paquet de soumission]"
+            "brut": "[script du paquet de soumission, contrôlé indépendamment le 4 déc. 2026]"
           },
           "scripts": [],
           "scripts_soumission": [
@@ -2564,7 +2564,7 @@
           },
           "statut": {
             "code": "soumission",
-            "brut": "[script du paquet de soumission]"
+            "brut": "[script du paquet de soumission, contrôlé indépendamment le 4 déc. 2026]"
           },
           "scripts": [],
           "scripts_soumission": [

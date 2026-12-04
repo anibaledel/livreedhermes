@@ -1,6 +1,6 @@
 {
  "format_version": "1.0",
- "generated_at_utc": "2026-12-04T11:16:40Z",
+ "generated_at_utc": "2026-12-04T11:46:02Z",
  "generator_tool": "tools/index_codes.mjs",
  "_doc": "L'index des scripts du dépôt (tools/, scripts/, docs/sources/). Chaque champ est relu dans le dépôt par tools/index_codes.mjs, sauf les durées (toujours avec leur machine), l'arborescence requise et les dépôts hors instantané, déclarés dans ce script. zenodo : les fichiers du même nom dans l'instantané data/zenodo/depots.json, meme_octet nommément. Les résultats que ces scripts reproduisent, avec la ligne qu'ils impriment : data/resultats-etablis.json. Lis plutôt que de recalculer ; si tu recalcules, compare ta sortie à la ligne du journal déposé, toutes lignes sauf la dernière (la durée).",
  "site": "https://anibal-amiot.com/",
@@ -11,9 +11,9 @@
  "comptes": {
   "scripts": 471,
   "sans_licence_declaree": 83,
-  "deposes_meme_octet": 17,
-  "deposes_octet_different": 7,
-  "depose_absent_du_depot": 13
+  "deposes_meme_octet": 16,
+  "deposes_octet_different": 8,
+  "depose_absent_du_depot": 14
  },
  "codes": [
   {
@@ -1808,12 +1808,12 @@
   {
    "chemin": "docs/sources/2026-12-04/sous-ensembles-a400466/a400466.py",
    "adresse": "https://anibal-amiot.com/docs/sources/2026-12-04/sous-ensembles-a400466/a400466.py",
-   "octets": 1737,
-   "sha256": "cac318208f44e7e9fcf72a0171b91a627c91bd5788a5fb5b69324f20ac008a40",
-   "md5": "bf5889d37585994e986244ff607eb15e",
+   "octets": 1702,
+   "sha256": "24b67ae706cf74861465440650891c5e4b90fb0d3dc0bf934da612980df9a879",
+   "md5": "0fc3ebb1db274d0b2abd027b02b3a8a5",
    "licence_declaree": true,
    "licence": "© Anibal Edelberto Amiot 2026 — AGPL v3",
-   "role": "OEIS A400466: number of subsets S of Z/nZ such that S = -S and 2S ⊆ S.",
+   "role": "number of subsets S of Z/nZ such that S = -S and 2S ⊆ S.",
    "lit": [],
    "ecrit": null,
    "durees": [],
@@ -1825,7 +1825,7 @@
      "version": "1.0",
      "fichier": "a400466.py",
      "md5_depose": "bf5889d37585994e986244ff607eb15e",
-     "meme_octet": true
+     "meme_octet": false
     }
    ]
   },
@@ -2794,9 +2794,9 @@
   {
    "chemin": "scripts/questions-travaux.js",
    "adresse": "https://anibal-amiot.com/scripts/questions-travaux.js",
-   "octets": 16094,
-   "sha256": "17a75bb1f70f032c31b2bd55eac54577e0d90625d35d5c9b7f59b992e7957de4",
-   "md5": "8980698fe8ad4589be0d833da8b672ca",
+   "octets": 16122,
+   "sha256": "b10184cef8a6789caf102b2e410fb39c2d7c3a48a3c5c137f6b6236b11e66fbd",
+   "md5": "0b2247558cf679e7c2a392fa11b1a22e",
    "licence_declaree": true,
    "licence": "SPDX-License-Identifier: AGPL-3.0-only",
    "role": "Copyright (C) 2026 Anibal Edelberto Amiot Date des travaux : 4 décembre 2026 questions-travaux.js — questions et mots-clés des travaux (prompts 368 et 370) : pages /travaux/<id>-questions.html, /travaux/questions.html, /travaux/mots-cles…",
@@ -7852,6 +7852,16 @@
   }
  ],
  "depose_absent_du_depot": [
+  {
+   "depot": "10.5281/zenodo.22991226",
+   "enregistrement": "22991227",
+   "version": "1.0",
+   "fichier": "a400466.py",
+   "md5_depose": "bf5889d37585994e986244ff607eb15e",
+   "homonymes_aux_octets_differents": [
+    "docs/sources/2026-12-04/sous-ensembles-a400466/a400466.py"
+   ]
+  },
   {
    "depot": "10.5281/zenodo.22967584",
    "enregistrement": "22986645",
