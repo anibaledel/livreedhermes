@@ -431,3 +431,8 @@ picture{ display:contents; }
 #provenance a, .profile-intro a, .profile-text a { color: var(--gold); text-decoration: underline; text-decoration-color: rgba(201,161,90,.45); text-underline-offset: 3px; }
 .lex-defs a:hover, .lex-source a:hover, .lex-note a:hover, .lex-decision a:hover, .lex-anteriorite a:hover,
 #provenance a:hover, .profile-intro a:hover, .profile-text a:hover { text-decoration-color: currentColor; }
+
+/* Ligne d'accès libre (prompts 371 à 373) : engendrée par includes/header.html depuis data/licences.json */
+.site-libre { margin: 0 0 12px; text-align: center; font-size: 0.85rem; }
+.site-libre a { color: var(--dim); text-decoration: none; }
+.site-libre a:hover { color: var(--gold); text-decoration: underline; }

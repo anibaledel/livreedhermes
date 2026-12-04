@@ -58,7 +58,8 @@ const PAGES_DEPOT_BY = new Set(REGISTRE.depots.filter((r) => r.page && (r.licenc
 // scripts/build-resumes.js, affichent la licence du dépôt qu'elles résument ; leur licence est une information légitime.
 const RES = JSON.parse(fs.readFileSync(path.join(RACINE, 'data/resumes.json'), 'utf8'));
 const SCR = JSON.parse(fs.readFileSync(path.join(RACINE, 'data/scripts.json'), 'utf8'));
-for (const f of ['travaux/index.html', 'travaux/tableau-resultats-scripts.html', 'code/index.html', ...RES.travaux.map((x) => `travaux/${x.id}.html`), ...SCR.scripts.map((x) => `code/${x.id}.html`)]) PAGES_DEPOT_BY.add(f);
+// Décision d'Anibal (2026-12-04, prompt 373) : licences.html est la page des licences du site ; elle cite CC BY 4.0 pour les articles qui le portent.
+for (const f of ['licences.html', 'licence-commerciale.html', 'travaux/index.html', 'travaux/tableau-resultats-scripts.html', 'code/index.html', ...RES.travaux.map((x) => `travaux/${x.id}.html`), ...SCR.scripts.map((x) => `code/${x.id}.html`)]) PAGES_DEPOT_BY.add(f);
 const NOUVELLES = new RegExp(`^(${Object.keys(DECLAREES).filter((c) => !DECLAREES[c].hexagrammes).join('|')})/`);
 
 function pages(dir, acc = []) {

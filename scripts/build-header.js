@@ -34,6 +34,8 @@ const { BLOC_PAR_FICHIER, RANGEE_PAR_FICHIER, LANGUES, adresseDans, annonceVers,
 const { htmlNavTiles } = require('./nav-tiles.js');
 
 const REPO_ROOT = path.resolve(__dirname, '..');
+// Ligne d'accès libre et lien « Licences » : data/licences.json (prompts 371 à 373), une seule source.
+const LICENCES = JSON.parse(fs.readFileSync(path.join(REPO_ROOT, 'data/licences.json'), 'utf8'));
 const INCLUDES = path.join(REPO_ROOT, 'includes');
 
 // Hors périmètre : redirections (meta refresh, aucun contenu propre), pages
@@ -164,7 +166,9 @@ function rendre(nom, prefixe, lang = 'fr') {
   // reçoit « ./ », le dossier, servi par son index.html.
   const corps = localiser(FRAGMENTS[fragment], lang).split('"{{BASE}}"').join(`"${prefixe || './'}"`)
     .split('{{BASE}}').join(prefixe)
-    .split('{{SKIP}}').join(TEXTE_EVITEMENT[lang]);
+    .split('{{SKIP}}').join(TEXTE_EVITEMENT[lang])
+    .split('{{LIBRE}}').join(LICENCES.ligne[lang] || LICENCES.ligne.en)
+    .split('{{LICLIEN}}').join(LICENCES.lien[lang] || LICENCES.lien.en);
   return zone(nom, corps);
 }
 

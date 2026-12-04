@@ -18,8 +18,10 @@ function phrase(texte) {
 // `restes` : la fin de la description, de la plus complète à la plus courte (numéro, puis ce que
 // contient la page). On garde la première qui tient avec la phrase de sens dans MAX ; si aucune ne tient,
 // la description se passe du sens plutôt que de le couper (sa forme complète, 150 caractères environ).
-function description(texteJugement, restes) {
+// `libre` (facultatif) : la formule « gratuit » de la langue, tentée d'abord après chaque reste ; sans elle, le comportement d'avant.
+function description(texteJugement, restes, libre) {
   const s = phrase(texteJugement);
+  if (libre) for (const r of restes) { const avec = `${r} ${libre}`; if (s.length + 1 + avec.length <= MAX) return `${s} ${avec}`; }
   for (const r of restes) if (s.length + 1 + r.length <= MAX) return `${s} ${r}`;
   return restes[0];
 }

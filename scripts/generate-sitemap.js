@@ -107,6 +107,9 @@ const STATIC_PAGES = [
   // 'profil.html' : dans le groupe « outil-profil » de scripts/langues.js (étape 3).
   // 'soutenir.html' : dans le groupe « soutien » de scripts/langues.js (lot « six langues »), avec ses alternates.
   // 'encodeur.html' : dans le groupe « outil-encodeur » de scripts/langues.js (étape 2).
+  // Licences (prompts 371 à 373) : engendrées par scripts/build-licences.js.
+  { loc: `${SITE}/licences.html`, file: 'licences.html', changefreq: 'monthly', priority: '0.6' },
+  { loc: `${SITE}/licence-commerciale.html`, file: 'licence-commerciale.html', changefreq: 'monthly', priority: '0.4' },
   { loc: `${SITE}/carter-demo.html`, file: 'carter-demo.html', changefreq: 'monthly', priority: '0.4' },
   // Page statique pour les lecteurs automatiques (prompt 330) : engendrée par scripts/build-pour-les-agents.js.
   { loc: `${SITE}/pour-les-agents.html`, file: 'pour-les-agents.html', changefreq: 'monthly', priority: '0.6' },

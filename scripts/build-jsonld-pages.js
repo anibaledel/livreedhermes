@@ -66,6 +66,11 @@ for (const rel of pages) {
     ...(cree ? { datePublished: cree } : {}),
     ...(modif ? { dateModified: modif } : {}),
     license: 'https://creativecommons.org/licenses/by-nc/4.0/',
+    // Prompt 372 §3 : accès libre, titulaire des droits, mention de crédit ; rien qui ne soit visible (la ligne d'accès libre est en tête de page).
+    isAccessibleForFree: true,
+    copyrightHolder: { '@type': 'Person', name: 'Anibal Edelberto Amiot' },
+    copyrightYear: 2026,
+    creditText: `Anibal Edelberto Amiot, ${name}, 2026`,
   };
   // « Voir sa musique » est un OUTIL, pas seulement une page : un WebApplication à côté du WebPage (prompt 202). Les valeurs reprennent ce que la page
   // dit déjà (nom, description identique à la meta, langue, licence, auteur) ; ni note, ni avis, ni prix, ni capture : rien qui ne soit visible sur la page.

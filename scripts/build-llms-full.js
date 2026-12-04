@@ -21,6 +21,8 @@ const RES = JSON.parse(lire('data/resultats-etablis.json'));
 const QR = JSON.parse(lire('data/llms-full-qr.json'));
 const { texteLlms } = require('./build-resumes.js');
 const resumes = texteLlms().replace(/^### /gm, '#### ').replace(/^## /gm, '### ');
+const LIC = JSON.parse(lire('data/licences.json'));
+const LICENCES_TEXTE = `## Licences — licences / licences / licencias / สัญญาอนุญาต\n\n${['fr', 'en', 'es', 'th'].map((l) => `${l}: ${LIC.enonces.map((e) => e[l]).join(' ')}`).join('\n')}\n\nTableau et textes officiels : ${SITE}/licences.html — licence commerciale sur demande : ${SITE}/licence-commerciale.html`;
 const L = livres();
 const parues = L.filter((l) => l.pret);
 const enPrep = L.filter((l) => !l.pret);
@@ -55,6 +57,8 @@ const travaux = (() => {
 const texte = `# La Livrée d'Hermès — llms-full.txt
 
 Version longue de ${SITE}/llms.txt, pour les IA. Tout ce qui suit est repris de ce que le site dit déjà.
+
+${LICENCES_TEXTE}
 
 ## Français
 
