@@ -22,6 +22,7 @@
 //                                                  si une page nomme un outil d'IA, porte une adresse électronique ou exige JavaScript.
 // Puis : node scripts/build-header.js (en-tête, pied, tuiles), comme partout.
 'use strict';
+const { etatLabel, legendeHtml } = require('./etats.js');
 const fs = require('fs');
 const path = require('path');
 const crypto = require('crypto');
@@ -271,7 +272,7 @@ function pageIndexTravaux(resolusParTravail) {
   const url = `${SITE}/travaux/`;
   const liste = RES.travaux.map((t) => {
     const doi = t.doi_version || t.doi_concept;
-    return `<li><a href="${urlTravail(t.id)}">${esc(t.titre.fr)}</a> — ${TYPE_FR[t.type]} — ${esc(t.statut.fr)} — ${doi ? lienDoi(doi) : 'pas de DOI'} — ${resolusParTravail.get(t.id).length} nombre(s)${(t.questions || []).length ? ` — <a href="${SITE}/travaux/${t.id}-questions.html">${t.questions.length} questions</a>` : ''}${(t.mots_cles || []).length ? ` — mots-clés : ${t.mots_cles.slice(0, 6).map((m) => esc(m.terme.fr)).join(', ')}…` : ''}${t.a_completer.length ? ` — ${t.a_completer.length} à compléter` : ''}</li>`;
+    return `<li><a href="${urlTravail(t.id)}">${esc(t.titre.fr)}</a> — ${TYPE_FR[t.type]} — ${esc(t.statut.fr)}${t.etat ? ` — état : ${esc(etatLabel(t.etat, 'fr'))}` : ''} — ${doi ? lienDoi(doi) : 'pas de DOI'} — ${resolusParTravail.get(t.id).length} nombre(s)${(t.questions || []).length ? ` — <a href="${SITE}/travaux/${t.id}-questions.html">${t.questions.length} questions</a>` : ''}${(t.mots_cles || []).length ? ` — mots-clés : ${t.mots_cles.slice(0, 6).map((m) => esc(m.terme.fr)).join(', ')}…` : ''}${t.a_completer.length ? ` — ${t.a_completer.length} à compléter` : ''}</li>`;
   }).join('\n');
   const ldObj = { '@context': 'https://schema.org', '@type': 'ItemList', name: 'Travaux d\'Anibal Edelberto Amiot', url, author: auteurLd,
     itemListElement: RES.travaux.map((t, i) => ({ '@type': 'ListItem', position: i + 1, url: urlTravail(t.id), name: t.titre.fr })) };
@@ -281,7 +282,7 @@ function pageIndexTravaux(resolusParTravail) {
 <div class="profile-body"><div class="profile-section">
 <h1>Travaux : résumés et résultats chiffrés</h1>
 <p>${esc(AUTEUR.nom)} (<a href="${ORCID_URL}">ORCID ${AUTEUR.orcid}</a>) : ${RES.travaux.length} travaux, chacun avec son résumé, son statut daté, son DOI, ses nombres (corpus et statut) et ses scripts. Page statique, sans JavaScript. <span lang="en">${RES.travaux.length} works, each with a summary, a dated status, DOI, numbers (corpus and status) and scripts.</span></p>
-<ul class="rs-liste">\n${liste}\n</ul>
+${legendeHtml('fr', '')}<ul class="rs-liste">\n${liste}\n</ul>
 <p><a href="${SITE}/travaux/tableau-resultats-scripts.html">Tableau compte → script → sortie attendue → statut</a> · <a href="${SITE}/code/">Scripts</a> · <a href="${SITE}/travaux.html">Registre des dépôts Zenodo</a> · <a href="${SITE}/llms-full.txt">llms-full.txt</a></p>
 </div></div>
 </main>

@@ -1442,6 +1442,22 @@
    "sait_echouer": false
   },
   {
+   "fichier": "tools/check_research_synchro.mjs",
+   "role": "/research/, /travaux.html et /travaux/ disent-ils ce que dit l'instantané Zenodo ?",
+   "lit": [
+    "data/etats.json",
+    "data/zenodo/depots.json",
+    "en/works/index.html"
+   ],
+   "ecrit": [],
+   "appele_par": [
+    "check-travaux.yml"
+   ],
+   "utilise_par": [],
+   "etat": "actif",
+   "sait_echouer": true
+  },
+  {
    "fichier": "tools/check_resultats_etablis.mjs",
    "role": "data/resultats-etablis.json dit-il vrai sur ses preuves ?",
    "lit": [

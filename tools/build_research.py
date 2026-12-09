@@ -59,7 +59,12 @@ TEXTES = {
                  'Machine-readable copy: <a href="/research/status.json">/research/status.json</a>.',
         "updated": "Last updated",
         "author": "Author",
-        "cols": ["Title", "Type", "Current version", "Status", "DOI (all versions)", "Version DOI", "Date"],
+        "cols": ["Title", "Type", "Current version", "State", "Status", "DOI (all versions)", "Version DOI", "Date"],
+        "legend_h": "States",
+        "legend_p": "One legend, identical on /research/, /travaux.html and /travaux/. A work with no state has no established publication state: nothing is presumed.",
+        "man_h": "Manuscripts not deposited",
+        "man_p": "Three separate states for each manuscript: public version, working revision, submitted version. A working file is never presented as a published version.",
+        "man_cols": ["Manuscript", "State", "Public version", "Working revision", "Submitted version", "Note"],
         "in_progress": "deposit in progress",
         "conventions": "Conventions",
         "method": "A word on method",
@@ -74,7 +79,12 @@ TEXTES = {
                  'Copie lisible par machine : <a href="/research/status.json">/research/status.json</a>.',
         "updated": "Dernière mise à jour",
         "author": "Auteur",
-        "cols": ["Titre", "Type", "Version courante", "Statut", "DOI (toutes versions)", "DOI de la version", "Date"],
+        "cols": ["Titre", "Type", "Version courante", "État", "Statut", "DOI (toutes versions)", "DOI de la version", "Date"],
+        "legend_h": "États",
+        "legend_p": "Une seule légende, identique sur /research/, /travaux.html et /travaux/. Un travail sans état n'a pas d'état de publication établi : rien n'est présumé.",
+        "man_h": "Manuscrits non déposés",
+        "man_p": "Trois états séparés pour chaque manuscrit : version publique, révision de travail, version soumise. Un fichier de travail n'est jamais présenté comme une version publiée.",
+        "man_cols": ["Manuscrit", "État", "Version publique", "Révision de travail", "Version soumise", "Note"],
         "in_progress": "en cours de dépôt",
         "conventions": "Conventions",
         "method": "Un mot sur la méthode",
@@ -157,8 +167,20 @@ def doi_link(doi):
     return f'<a href="https://doi.org/{esc(doi)}" rel="noopener">{esc(doi)}</a>'
 
 
+ETATS = json.loads((ROOT / "data" / "etats.json").read_text(encoding="utf-8"))
+
+
+def etat_label(code, lang):
+    if not code:
+        return "—"
+    return ETATS["etats"][code][lang]
+
+
 def load():
     data = json.loads(STATUS.read_text(encoding="utf-8"))
+    for w in data["works"] + data.get("manuscripts", []):
+        if w.get("etat") and w["etat"] not in ETATS["etats"]:
+            sys.exit(f"build_research.py : état inconnu « {w['etat']} » ({w['id']})")
     for w in data["works"]:
         if w["type"] not in TYPES:
             sys.exit(f"build_research.py : type inconnu « {w['type']} » ({w['id']})")
@@ -194,6 +216,13 @@ def section(data, code):
     p.append(f'  <p class="rs-meta">{esc(t["author"])} : {esc(a["name"])} · '
              f'<a href="https://orcid.org/{esc(a["orcid"])}" rel="noopener">ORCID {esc(a["orcid"])}</a> · '
              f'<a href="https://www.wikidata.org/wiki/{esc(a["wikidata"])}" rel="noopener">Wikidata {esc(a["wikidata"])}</a></p>')
+    p.append(f'  <h3>{esc(t["legend_h"])}</h3>')
+    p.append(f'  <p class="rs-meta">{esc(t["legend_p"])}</p>')
+    p.append('  <ul class="rs-legende">')
+    for k in ETATS["ordre"]:
+        e = ETATS["etats"][k]
+        p.append(f'    <li><strong>{esc(e[code])}</strong> — {esc(e["def_" + code])}</li>')
+    p.append('  </ul>')
     for g, works in groups(data).items():
         nom = data.get("groups", {}).get(g, {}).get(code, g)
         p.append(f"  <h3>{esc(nom)}</h3>")
@@ -207,15 +236,31 @@ def section(data, code):
                  f'<span class="rs-summary" lang="{code}">{esc(w["summary_" + code])}</span>'),
                 ("", t["cols"][1], esc(TYPES[w["type"]][i])),
                 ("", t["cols"][2], esc(w["version"])),
-                ("", t["cols"][3], esc(w[status_key])),
-                ("", t["cols"][4], doi_link(w.get("doi"))),
-                ("", t["cols"][5], version_doi_cell(w, t)),
-                ("", t["cols"][6], f'<time datetime="{esc(w["date"])}">{esc(w["date"])}</time>'),
+                ("", t["cols"][3], esc(etat_label(w.get("etat"), code))),
+                ("", t["cols"][4], esc(w[status_key])),
+                ("", t["cols"][5], doi_link(w.get("doi"))),
+                ("", t["cols"][6], version_doi_cell(w, t)),
+                ("", t["cols"][7], f'<time datetime="{esc(w["date"])}">{esc(w["date"])}</time>'),
             ]
             tds = "".join(
                 f'<td{f" class={chr(34)}{c}{chr(34)}" if c else ""} data-label="{esc(lab)}">{val}</td>'
                 for c, lab, val in cells)
             p.append(f'      <tr id="{code}-{esc(w["id"])}">{tds}</tr>')
+        p.append("    </tbody>")
+        p.append("  </table>")
+    mans = data.get("manuscripts", [])
+    if mans:
+        p.append(f'  <h3>{esc(t["man_h"])}</h3>')
+        p.append(f'  <p class="rs-meta">{esc(t["man_p"])}</p>')
+        p.append("  <table>")
+        p.append("    <thead><tr>" + "".join(f'<th scope="col">{esc(c)}</th>' for c in t["man_cols"]) + "</tr></thead>")
+        p.append("    <tbody>")
+        for m in mans:
+            tr = m["travail"][code]
+            cells = [(t["man_cols"][0], f'<span class="rs-title">{esc(m["title"])}</span>'), (t["man_cols"][1], esc(etat_label(m["etat"], code))),
+                     (t["man_cols"][2], esc(m["public"][code])), (t["man_cols"][3], esc(tr)), (t["man_cols"][4], esc(m["soumise"][code])), (t["man_cols"][5], esc(m["note"][code]))]
+            tds = "".join(f'<td data-label="{esc(lab)}">{val}</td>' for lab, val in cells)
+            p.append(f'      <tr id="{code}-{esc(m["id"])}">{tds}</tr>')
         p.append("    </tbody>")
         p.append("  </table>")
     p.append(f'  <h3>{esc(t["conventions"])}</h3>')
@@ -375,7 +420,18 @@ def llms_block(data):
     L.append("")
     for w in data["works"]:
         name = f"[{w['title']}](https://doi.org/{w['doi']})" if w.get("doi") else w["title"]
-        L.append(f"- {name}: {w['version']}, {w['status_en']}")
+        L.append(f"- {name}: {w['version']}, {w['status_en']}" + (f" [state: {etat_label(w.get('etat'), 'en')}]" if w.get("etat") else ""))
+    L.append("")
+    if data.get("manuscripts"):
+        L.append("## Manuscripts not deposited (public version / working revision / submitted version)")
+        L.append("")
+        for m in data["manuscripts"]:
+            L.append(f"- {m['title']} [state: {etat_label(m['etat'], 'en')}]: public version {m['public']['en']}; working revision {m['travail']['en']}; submitted version {m['soumise']['en']}")
+        L.append("")
+    L.append("## States")
+    L.append("")
+    for k in ETATS["ordre"]:
+        L.append(f"- {ETATS['etats'][k]['en']}: {ETATS['etats'][k]['def_en']}")
     L.append("")
     L.append("## Conventions")
     L.append("")
@@ -418,6 +474,9 @@ def main():
                       ((w["version_doi"],) if w.get("version_doi") else ()):
             if html.escape(needle, quote=True) not in out:
                 sys.exit(f"build_research.py : « {needle} » absent de {PAGE}")
+    for m_ in data.get("manuscripts", []):
+        if html.escape(m_["title"], quote=True) not in out:
+            sys.exit(f"build_research.py : manuscrit « {m_['title']} » absent de {PAGE}")
     m = re.search(r'<script type="application/ld\+json">\n([\s\S]*?)\n</script>', out)
     ld = json.loads(m.group(1).replace("<\\/", "</"))
     for el in ld["@graph"][1]["itemListElement"]:
