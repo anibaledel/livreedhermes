@@ -482,6 +482,33 @@ Nombres :
 À compléter par l'auteur :
 - résumé de la note [B] (identification avec les lignes de niveau d'un mode propre) : à compléter par l'auteur, hors de la fiche citée
 
+Mots-clés / Keywords : règle de parité (parity rule; parité; injective sur les systèmes de bandes; band systems) | niveau (level; niveaux posés; 0° et 120°; posited levels) | doublement du décalage (doubling of the offset; une seule opération; single operation; origine forcée) | famille d'axes (15 combinaisons des 4 bases) (axis family (15 combinations of the 4 bases); quinze familles; 15 combinaisons) | figures de Chladni (Chladni figures; figures acoustiques) | structure arrière (back structure; deux tours de hauteur deux; two towers of height two) | code C₈ [1152, 13, 288] (C₈ code [1152, 13, 288]; code linéaire; lecture par triangles; triangle reading) | code C₁ [144, 12, 36] (C₁ code [144, 12, 36]; cellule carrée; square cell) | période 12 contrainte (constrained period 12; 3 divise 12; 3 divides 12)
+Questions (8) — https://anibal-amiot.com/travaux/axes-parite-questions.html
+- q-001 Q : Le vocabulaire de la construction est-il choisi ou engendré ? / Is the vocabulary of the construction chosen or generated?
+  R : Engendré : une seule opération suffit, le doublement du décalage d'une droite autour du centre, et l'origine est forcée. / Generated: a single operation suffices, the doubling of a line's offset around the centre, and the origin is forced.
+  Statut : énoncé de l'article (§ cité)
+- q-002 Q : Pourquoi y a-t-il exactement deux niveaux posés ? / Why are there exactly two posited levels?
+  R : Un niveau fixé par le doublement n'a pas de préimage hors de lui-même : il ne peut être engendré et doit être posé, tandis que tout autre niveau est atteignable. Il y en a deux, 0° et 120°, le second existant précisément parce que 3 divise 12. / A level fixed by the doubling has no preimage outside itself: it cannot be generated and must be posited, while every other level is reachable. There are two, 0° and 120°, the second existing precisely because 3 divides 12.
+  Statut : énoncé de l'article (§ cité)
+- q-003 Q : En combien d'étapes les vocabulaires se ferment-ils ? / In how many steps do the vocabularies close?
+  R : L'orthogonal en deux étapes sur 24 décalages, le diagonal en trois. / The orthogonal one in two steps on 24 shifts, the diagonal one in three.
+  Statut : énoncé de l'article (§ cité)
+- q-004 Q : De quoi est faite la structure arrière ? / What is the back structure made of?
+  R : De deux tours de hauteur deux. / Two towers of height two.
+  Statut : énoncé de l'article (§ cité)
+- q-005 Q : La règle de parité est-elle injective ? / Is the parity rule injective?
+  R : La règle de parité qui transforme un ensemble d'axes en figure est injective sur les systèmes de bandes. / The parity rule that turns a set of axes into a figure is injective on the band systems.
+  Statut : énoncé de l'article (§ cité)
+- q-006 Q : Quel contrôle d'intégrité la construction offre-t-elle ? / What integrity check does the construction offer?
+  R : Un code linéaire [1152, 13] de distance minimale 288 sur la lecture par triangles ; la période 12 est elle-même contrainte. / A linear [1152, 13] code of minimum distance 288 on the triangle reading; the period 12 is itself constrained.
+  Statut : énoncé de l'article (§ cité)
+- q-007 Q : Quel est le code sur la cellule carrée ? / What is the code on the square cell?
+  R : Longueur 144, distance minimale 36 ; dimension 12 ou 11 selon la convention de parité. / Length 144, minimum distance 36; dimension 12 or 11 depending on the parity convention.
+  Statut : énoncé de l'article (§ cité)
+- q-008 Q : La note B (lignes de niveau d'un mode propre) est-elle résumée ici ? / Is note B (level lines of an eigenmode) summarised here?
+  R : Pas encore : le résumé de la note B reste à compléter par l'auteur, hors de la fiche citée. Voir la page sur les lignes nodales pour le texte reçu le 4 décembre 2026. / Not yet: the summary of note B remains to be completed by the author, outside the cited record. See the page on nodal lines for the text received on 4 December 2026.
+  Statut : ouvert : non démontré
+
 #### Un objet, trois descriptions : axes, images et grilles d'un système de motifs Jacquard / One Object, Three Descriptions: Axes, Images and Grids of a Jacquard Pattern System
 Anibal Edelberto Amiot (ORCID 0009-0002-6414-9448) — Article — Prépublication (version 1.4.0, 5 novembre 2026) / Preprint (version 1.4.0, 5 November 2026) — DOI version 10.5281/zenodo.23986406, DOI concept 10.5281/zenodo.22986529 — CC BY 4.0 (textes), AGPL-3.0 (code)
 https://anibal-amiot.com/travaux/one-object.html
@@ -921,6 +948,33 @@ Dépendances : https://anibal-amiot.com/travaux/axes-chladni-v216.html
 - nom du script du dépôt qui reproduit chaque correspondance (non fourni avec le texte)
 - DOI éventuel
 
+Mots-clés / Keywords : lignes nodales (nodal lines; lignes de nœuds; nodal curves; courbes nodales) | modes propres d'une plaque carrée (eigenmodes of a square plate; plaque carrée; square plate; vibrations de plaque) | bords fixes (fixed edges; plaque encastrée; clamped plate; conditions aux limites) | bords libres (free edges; plaque libre; free plate) | figures de Chladni (Chladni figures; figures acoustiques; Chladni patterns) | mutation (mutation; quart de période; changement de condition au bord) | écart au centre (offset from the centre; position des axes; axis offset) | f = 128 k² (f = 128 k²; fréquence 256 Hz; mode fondamental (2,2); plaque appuyée; simply supported plate) | lignes nodales et axes Jacquard (nodal lines and Jacquard axes; axes de grille 12 × 12; grid axes as nodal lines)
+Questions (8) — https://anibal-amiot.com/travaux/axes-lignes-nodales-questions.html
+- q-001 Q : Que démontre le texte sur les lignes nodales ? / What does the text on nodal lines establish?
+  R : Que les axes d'une grille de douze cases de côté, positionnés par un écart au centre, sont les lignes nodales de modes propres d'une plaque carrée. / That the axes of a grid twelve cells on a side, positioned by an offset from the centre, are the nodal lines of eigenmodes of a square plate.
+  Statut : énoncé de l'article (§ cité)
+- q-002 Q : Quelles correspondances sont annoncées exactes ? / Which correspondences are stated to be exact?
+  R : Trois, vérifiées au pixel près : écart 0 et mode (2,2) à bords fixes ; écarts 0 et 3 et mode (4,4) à bords fixes ; écarts 1,5 et 4,5 et mode (4,4) à bords libres. / Three, checked to the pixel: offset 0 and mode (2,2) with fixed edges; offsets 0 and 3 and mode (4,4) with fixed edges; offsets 1.5 and 4.5 and mode (4,4) with free edges.
+  Statut : énoncé de l'article (§ cité)
+- q-003 Q : À quoi correspond la mutation dans ce cadre ? / What does the mutation correspond to in this framework?
+  R : Le décalage d'un quart de période (trois unités sur douze) correspond au changement de condition au bord : plaque encastrée ou libre. / The quarter-period shift (three units out of twelve) corresponds to a change of boundary condition: clamped or free plate.
+  Statut : énoncé de l'article (§ cité)
+- q-004 Q : Que sont les sept jeux d'écarts des quatre générations ? / What are the seven offset sets of the four generations?
+  R : Des courbes de niveau de cos(πx/3) aux angles 0° à 180° par pas de 30° ; quatre sur sept se vérifient exactement. / Level curves of cos(πx/3) at angles 0° to 180° in steps of 30°; four out of seven check exactly.
+  Statut : énoncé de l'article (§ cité)
+- q-005 Q : Que dit la formule f = 128 k² ? / What does the formula f = 128 k² say?
+  R : C'est la loi de fréquence d'une plaque appuyée ; elle place le mode fondamental (2,2) à 256 Hz. / It is the frequency law of a simply supported plate; it places the fundamental mode (2,2) at 256 Hz.
+  Statut : énoncé de l'article (§ cité)
+- q-006 Q : La correspondance est-elle mathématiquement profonde ? / Is the correspondence mathematically deep?
+  R : Non, le texte le déclare : le signe d'un produit de sinus est un damier. / No, the text says so: the sign of a product of sines is a checkerboard.
+  Statut : énoncé de l'article (§ cité)
+- q-007 Q : Les familles diagonales suivent-elles la même correspondance ? / Do the diagonal families follow the same correspondence?
+  R : Non : elles suivent une autre architecture, selon le texte. / No: they follow another architecture, according to the text.
+  Statut : énoncé de l'article (§ cité)
+- q-008 Q : Y a-t-il eu une mesure physique ? / Was any physical measurement made?
+  R : Aucune mesure physique n'a été faite ; les correspondances sont calculées. Le statut de publication, la date et le script reproduisant chaque correspondance ne sont pas encore fournis. / No physical measurement was made; the correspondences are computed. The publication status, the date and the script reproducing each correspondence are not yet provided.
+  Statut : ouvert : non démontré
+
 #### Un vocabulaire d'axes engendré par un doublement inverse, et la construction de parité qu'il porte (version 1.1) / A Vocabulary of Axes Generated by an Inverse Doubling, and the Parity Construction It Supports (version 1.1)
 Anibal Edelberto Amiot (ORCID 0009-0002-6414-9448) — Article — Version 1.1 d'octobre 2026 ; statut de publication et DOI à compléter / Version 1.1 of October 2026; publication status and DOI to be completed — pas de DOI
 https://anibal-amiot.com/travaux/vocabulaire-des-axes.html
@@ -938,6 +992,33 @@ Dépendances : https://anibal-amiot.com/travaux/axes-chladni-v216.html
 - statut de publication et DOI
 - scripts de vérification (non fournis avec le PDF)
 - date exacte de la version 1.1
+
+Mots-clés / Keywords : vocabulaire des axes (vocabulary of axes; A vocabulary of axes; vocabulaire engendré; generated vocabulary) | doublement de l'écart (doubling of the offset; doublement du décalage; offset doubling; inverse du doublement) | niveaux posés 0° et 120° (posited levels 0° and 120°; deux niveaux; 3 divise 12; 3 divides 12) | tiers sectoriels (sector thirds; 120°; tiers de secteur) | règle de parité (parity rule; réversibilité de la parité; 65 535 sous-ensembles; 65,535 subsets) | mutation (mutation; mutant; mutation de l'axe) | code [1152, 13, 288] ([1152, 13, 288] code; code linéaire de contrôle; lecture triangulaire; triangular reading) | code [144, 12, 36] ([144, 12, 36] code; cellule carrée; square cell) | quinze familles (fifteen families; quatre bases; 60 images publiées; sixty published images) | quel est le vocabulaire des axes Jacquard (what is the vocabulary of Jacquard axes; axes Jacquard; vocabulary of Jacquard axes)
+Questions (8) — https://anibal-amiot.com/travaux/vocabulaire-des-axes-questions.html
+- q-001 Q : Qu'établit le texte sur le vocabulaire des axes ? / What does the text establish about the vocabulary of axes?
+  R : Que le vocabulaire d'une construction finie de figures en lignes droites sur un carré est engendré plutôt que choisi. / That the vocabulary of a finite construction of straight-line figures on a square is generated rather than chosen.
+  Statut : énoncé de l'article (§ cité)
+- q-002 Q : Quelle est l'opération et quel est le vocabulaire ? / What is the operation and what is the vocabulary?
+  R : L'opération est le doublement de l'écart au centre ; le vocabulaire est le plus petit ensemble de droites stable par l'inverse de ce doublement. / The operation is the doubling of the offset from the centre; the vocabulary is the smallest set of lines stable under the inverse of this doubling.
+  Statut : énoncé de l'article (§ cité)
+- q-003 Q : Pourquoi deux niveaux seulement sont-ils posés ? / Why are only two levels posited?
+  R : Un niveau fixé par le doublement n'a pas d'antécédent hors de lui-même : il ne peut être engendré et doit être posé. Il y en a exactement deux, 0° et 120°, le second parce que 3 divise 12. / A level fixed by the doubling has no preimage outside itself: it cannot be generated and must be posited. There are exactly two, 0° and 120°, the second because 3 divides 12.
+  Statut : énoncé de l'article (§ cité)
+- q-004 Q : En combien de pas le vocabulaire se ferme-t-il ? / In how many steps does the vocabulary close?
+  R : L'orthogonal se ferme en deux pas sur 24 écarts, union des huit familles orthogonales ; le diagonal se ferme en trois pas, aussi sur 24. / The orthogonal vocabulary closes in two steps on 24 offsets, the union of the eight orthogonal families; the diagonal one closes in three steps, also on 24.
+  Statut : énoncé de l'article (§ cité)
+- q-005 Q : Quel lien avec les quinze familles d'un système fixé à la main ? / How does it relate to the fifteen families of a hand-fixed system?
+  R : La première génération (quatre familles) donne, une à une, les quinze familles d'un système de motifs fixé à la main ; la vérification sur les soixante images publiées réussit soixante fois sur soixante. / The first generation (four families) gives, one by one, the fifteen families of a hand-fixed pattern system; the check on the sixty published images succeeds sixty times out of sixty.
+  Statut : énoncé de l'article (§ cité)
+- q-006 Q : Que vaut le critère de réversibilité de la règle de parité ? / What does the reversibility criterion of the parity rule give?
+  R : Le texte donne un critère explicite, vérifié sur les 65 535 sous-ensembles, pour la réversibilité de la règle de parité. / The text gives an explicit criterion, checked on the 65,535 subsets, for the reversibility of the parity rule.
+  Statut : énoncé de l'article (§ cité)
+- q-007 Q : Quels codes linéaires de contrôle le texte donne-t-il ? / Which linear check codes does the text give?
+  R : Deux : [1152, 13] de distance minimale 288 (lecture triangulaire) et [144, 12] de distance 36 (cellule carrée). / Two: [1152, 13] with minimum distance 288 (triangular reading) and [144, 12] with distance 36 (square cell).
+  Statut : énoncé de l'article (§ cité)
+- q-008 Q : Les scripts de vérification sont-ils publiés ? / Are the check scripts published?
+  R : Pas avec le PDF : les scripts de vérification, le statut de publication, le DOI et la date exacte de la version 1.1 restent à compléter par l'auteur. / Not with the PDF: the check scripts, the publication status, the DOI and the exact date of version 1.1 remain to be completed by the author.
+  Statut : ouvert : non démontré
 
 #### Les 3 200 formes à quatre axes des pavages 12 × 12 à trois couleurs, axes par le milieu des cases (jeu de données complet) / The 3,200 four-axis forms of three-colour 12×12 tilings with axes through cell centres — complete dataset
 Anibal Edelberto Amiot (ORCID 0009-0002-6414-9448) — Jeu de données — Publié (version 1.0.0, 1ᵉʳ décembre 2026) / Published (version 1.0.0, 1 December 2026) — DOI version 10.5281/zenodo.24708018, DOI concept 10.5281/zenodo.24708017 — CC BY-NC 4.0
