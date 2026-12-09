@@ -1,6 +1,6 @@
 {
  "format_version": "1.0",
- "generated_at_utc": "2026-12-09T09:07:51Z",
+ "generated_at_utc": "2026-12-09T09:19:44Z",
  "generator_tool": "tools/index_codes.mjs",
  "_doc": "L'index des scripts du dépôt (tools/, scripts/, docs/sources/). Chaque champ est relu dans le dépôt par tools/index_codes.mjs, sauf les durées (toujours avec leur machine), l'arborescence requise et les dépôts hors instantané, déclarés dans ce script. zenodo : les fichiers du même nom dans l'instantané data/zenodo/depots.json, meme_octet nommément. Les résultats que ces scripts reproduisent, avec la ligne qu'ils impriment : data/resultats-etablis.json. Lis plutôt que de recalculer ; si tu recalcules, compare ta sortie à la ligne du journal déposé, toutes lignes sauf la dernière (la durée).",
  "site": "https://anibal-amiot.com/",
@@ -4788,9 +4788,9 @@
   {
    "chemin": "tools/check_research_synchro.mjs",
    "adresse": "https://anibal-amiot.com/tools/check_research_synchro.mjs",
-   "octets": 6845,
-   "sha256": "44ec5cf28381a3318dd26756f0ae82b5932403a5bb3a996dfa2937e48c2b6f00",
-   "md5": "c143fbb822ae18ff298c4270fe4a9744",
+   "octets": 6863,
+   "sha256": "f57db5b3a2b34766893dbbe44cfa0e752c18a0aaacaf6c662e7347c24ee00b66",
+   "md5": "eb22bb75f7e86989776cedb76bd81135",
    "licence_declaree": true,
    "licence": "SPDX-License-Identifier: AGPL-3.0-only",
    "role": "/research/, /travaux.html et /travaux/ disent-ils ce que dit l'instantané Zenodo ?",

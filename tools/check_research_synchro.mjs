@@ -62,7 +62,7 @@ function controler(status, instantane, etats, dateCommit, pages) {
   for (const w of status.works) if (w.etat != null && !codes.has(w.etat)) ecarts.push(`${w.id} : état « ${w.etat} » absent de data/etats.json`);
   for (const w of status.works) if (w.etat === undefined) ecarts.push(`${w.id} : champ etat absent (null si l'état n'est pas établi)`);
   for (const m of status.manuscripts || []) {
-    if (!codes.has(m.etat)) ecarts.push(`manuscrit ${m.id} : état « ${m.etat} » absent de la légende`);
+    if (m.etat != null && !codes.has(m.etat)) ecarts.push(`manuscrit ${m.id} : état « ${m.etat} » absent de la légende`);
     for (const k of ['public', 'travail', 'soumise']) for (const l of ['fr', 'en']) if (!m[k] || !m[k][l]) ecarts.push(`manuscrit ${m.id} : « ${k} » sans texte ${l} (trois états séparés exigés)`);
   }
   for (const l of ['fr', 'en']) {
