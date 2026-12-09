@@ -298,6 +298,7 @@
         <li><strong>360 calques</strong> : 15 familles d'axes × 4 natures × 6 niveaux — vérifié (relancé en CI).</li>
         <li>Les 256 motifs qui ont une page ne dessinent que <strong>224 grilles distinctes</strong> — vérifié (relancé en CI).</li>
       </ul>
+      <p>Ces trois nombres ne comptent pas la même chose. Les 256 motifs qui ont une page (8 formes × 32 hexagrammes) dessinent 224 grilles distinctes parce que deux formes sur huit dessinent les mêmes 32 grilles (script <a href="https://anibal-amiot.com/tools/verify_six_formes.mjs" style="color:var(--gold);">verify_six_formes.mjs</a>) ; ces 224 grilles sont toutes dans le corpus de référence de 256 grilles, dont 32 n'ont pas de page (script <a href="https://anibal-amiot.com/tools/comparer_corpus_pages.mjs" style="color:var(--gold);">comparer_corpus_pages.mjs</a>). Les 512 grilles unifiées du corpus scientifique sont ces 256 grilles du corpus de référence plus 256 grilles du couple YIN (script <a href="https://anibal-amiot.com/tools/cube_edges.py" style="color:var(--gold);">cube_edges.py</a>, ligne « 512 / 256 / 128 » de <a href="chiffres-et-sources.html" style="color:var(--gold);">chiffres et sources</a>).</p>
       <p>Chaque ligne se relit dans <a href="chiffres-et-sources.html" style="color:var(--gold);">chiffres et sources</a>
       et dans <a href="data/resultats-etablis.json" style="color:var(--gold);">resultats-etablis.json</a>, avec le
       script qui la reproduit et la ligne qu'il imprime.</p>

@@ -1,0 +1,42 @@
+{
+  "_doc": "Une seule légende d'états, lue par tools/build_research.py (/research/), scripts/build-travaux.js (/travaux.html et ses versions) et scripts/build-resumes.js (/travaux/). Un travail dont l'état de publication n'est pas établi n'a pas d'état (etat null) : rien n'est présumé. Les fichiers de travail ne sont jamais présentés comme des versions publiées.",
+  "ordre": [
+    "publie",
+    "prepublication",
+    "evaluation",
+    "manuscrit",
+    "ancienne-fiche"
+  ],
+  "etats": {
+    "publie": {
+      "fr": "publié",
+      "en": "published",
+      "def_fr": "déposé sur Zenodo avec un DOI de version, fichiers publics",
+      "def_en": "deposited on Zenodo with a version DOI, public files"
+    },
+    "prepublication": {
+      "fr": "prépublication",
+      "en": "preprint",
+      "def_fr": "texte déposé sur Zenodo, non relu par un comité de lecture",
+      "def_en": "text deposited on Zenodo, not peer reviewed"
+    },
+    "evaluation": {
+      "fr": "en évaluation",
+      "en": "under review",
+      "def_fr": "soumis à une revue, décision attendue ; le manuscrit n'est pas public pendant l'évaluation",
+      "def_en": "submitted to a journal, decision pending; the manuscript is not public during review"
+    },
+    "manuscrit": {
+      "fr": "manuscrit prêt, non soumis",
+      "en": "manuscript ready, not submitted",
+      "def_fr": "texte de travail, sans DOI ; aucun envoi confirmé",
+      "def_en": "working text, no DOI; no submission confirmed"
+    },
+    "ancienne-fiche": {
+      "fr": "ancienne fiche",
+      "en": "former record",
+      "def_fr": "fiche Zenodo remplacée par une fiche principale, conservée avec renvoi",
+      "def_en": "Zenodo record replaced by a main record, kept with a pointer"
+    }
+  }
+}

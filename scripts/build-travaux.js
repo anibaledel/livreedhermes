@@ -136,6 +136,7 @@ const libelleVersion = (v) => v.replace(/^version\s+/i, '');
 const RESULTATS = Object.fromEntries(JSON.parse(fs.readFileSync(path.join(__dirname, '..', 'data', 'resultats-etablis.json'), 'utf8')).resultats.map((r) => [r.id, r]));
 const VERIFIER = { fr: 'Vérifier', en: 'Verify', zh: '验证', ru: 'Проверить', pt: 'Verificar', hi: 'सत्यापित करें', de: 'Prüfen', it: 'Verificare', ja: '検証' };
 const { adresseDans } = require('./langues.js');
+const { etatLabel, legendeHtml } = require('./etats.js');
 function lienChiffres(lang) {
   const eq = adresseDans('chiffres-et-sources.html', lang);
   const u = `https://anibal-amiot.com/${String(eq).replace(/^\//, '')}`;
@@ -164,6 +165,7 @@ function itemHtml(d, lang) {
   if (d.doi) lignes.push(`          <a href="${doiUrl(d.doi)}">doi:${d.doi}</a>${d.versionDoi ? ` <span class="travaux-toutes">(${t.toutes})</span>` : ''}`);
   else if (d.url) lignes.push(`          <a href="${escapeHtml(d.url)}">${escapeHtml(d.url.replace(/^https:\/\//, ''))}</a>`);
   const meta = [TYPES[d.type][lang]];
+  if (d.etat) meta.push(`${lang === 'fr' ? 'état' : 'state'}${lang === 'fr' ? ' : ' : ': '}${lang !== 'fr' && lang !== 'en' ? `<span lang="en">${escapeHtml(etatLabel(d.etat, lang))}</span>` : escapeHtml(etatLabel(d.etat, lang))}`);
   if (d.statut) meta.push(`${t.statut}${lang === 'fr' ? ' : ' : lang === 'zh' || lang === 'ja' ? '：' : ': '}${escapeHtml(d.statut[lang] || d.statut.en)}`);
   if (d.version) meta.push(`${t.version} ${escapeHtml(libelleVersion(d.version))}${d.date ? `${lang === 'zh' || lang === 'ja' ? '，' : ', '}${dateLisible(d.date, lang)}` : ''}`);
   else if (d.date) meta.push(dateLisible(d.date, lang));
@@ -219,6 +221,7 @@ function listeHtml(lang) {
   }).filter(Boolean);
   return `<!-- @travaux:start — engendré depuis data/travaux.json (scripts/build-travaux.js) -->\n`
     + `    <p class="profile-intro travaux-licences">${escapeHtml(phraseLicences(lang))}</p>\n\n`
+    + legendeHtml(lang, '    ') + '\n'
     + versionsHtml(lang)
     + blocs.join('\n\n') + `\n    <!-- @travaux:end -->`;
 }

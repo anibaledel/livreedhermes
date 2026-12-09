@@ -124,6 +124,12 @@
   .footer-caduceus{ display:flex; justify-content:center; margin:24px 0; }
   .footer-caduceus img{ height:clamp(240px, 21vw + 78px, 355.56px); width:auto; opacity:.9; }
   @media (max-width:768px){ .wrap{ padding:20px 16px 48px; } .footer-caduceus img{ height:170px; } }
+  .parcours-court{ list-style:none; margin:14px 0 26px; padding:0; display:grid; gap:16px; grid-template-columns:repeat(auto-fit,minmax(190px,1fr)); }
+  .parcours-court li{ border:1px solid var(--line-strong); padding:14px 16px; color:var(--dim); font-size:calc(13px + var(--fs-bump)); line-height:1.6; }
+  .parcours-court img{ display:block; width:100%; height:150px; object-fit:contain; background:var(--bg); margin:0 0 10px; }
+  .parcours-court b{ display:block; color:var(--white); font-weight:400; margin:0 0 6px; }
+  .parcours-court .etat{ display:block; margin-top:8px; font-size:calc(11px + var(--fs-bump)); letter-spacing:.06em; text-transform:uppercase; color:var(--gold); }
+  .parcours-court a{ color:var(--gold); }
 </style>
 <link rel="stylesheet" href="assets/fonts/barlow-semi-condensed/barlow-semi-condensed.css">
 <link rel="stylesheet" href="style.css">
@@ -206,8 +212,41 @@
   <section class="en-section en-text">
     <h2>À propos</h2>
     <p><a href="https://anibal-amiot.com/arithmogeometrie.html">Qu'est-ce que l'arithmogéométrie ?</a> La définition, un exemple d'ordre 12 et les résultats clés, avec leur statut, en une page.</p>
+    <p><a href="https://anibal-amiot.com/travaux/article-v017.html#en-tete">Unified Patterns en quatre lignes</a> : la construction, le critère du demi-décalage, la grammaire à six niveaux et la distance minimale 16, chaque ligne avec sa question et son statut. Le manuscrit v0.30 n'est pas public ; sa page le dit.</p>
     <p>Le livre <i>La Livrée d'Hermès</i> (2026), d'Anibal Edelberto Amiot, se cite par son DOI <a href="https://doi.org/10.5281/zenodo.22722485">10.5281/zenodo.22722485</a>. L'auteur est décrit sur <a href="https://www.wikidata.org/wiki/Q141191562">Wikidata</a> et <a href="https://orcid.org/0009-0002-6414-9448">ORCID</a>, et sur la page <a href="https://anibal-amiot.com/a-propos.html">À propos</a>. Tout reste libre sous CC BY-NC 4.0 ; on peut <a href="https://anibal-amiot.com/soutenir.html">soutenir le projet</a> à prix libre, ou <a href="https://anibal-amiot.com/contact.html">écrire à l'auteur</a>.</p>
     <p class="couverture-langues"><!-- @couverture:start — engendré par scripts/build-couverture.js, ne pas éditer ici -->Le traité est publié en français, anglais, espagnol et thaï ; il se lit aussi sur ce site en chinois simplifié, russe, portugais et hindi ; ses éditions en allemand, italien et japonais sont en préparation. Sur ce site, l'accueil, la présentation du traité, le lexique, la page des outils et la page de soutien existent en français, anglais, espagnol, thaï, chinois simplifié, russe, portugais, hindi, allemand, italien et japonais ; la liste des travaux en français, anglais, chinois simplifié, russe, portugais, hindi, allemand, italien et japonais ; les 64 hexagrammes en français, anglais, espagnol, thaï, allemand, italien et japonais ; les articles et les 256 pages de motifs en français et anglais.<!-- @couverture:end --></p>
+    <h3 id="parcours-court">Quatre pas pour entrer dans les travaux</h3>
+    <p>Une image et une phrase par étape, avec la page du travail, son DOI et son état (légende des états sur la page <a href="https://anibal-amiot.com/research/">Travaux — état actuel</a>).</p>
+    <ol class="parcours-court">
+      <li>
+        <img src="https://anibal-amiot.com/assets/articles/ego-alter-crosses-squares.jpg" width="1600" height="1733" loading="lazy" alt="Les deux croix ansées admissibles pour l'ordre 6, et les carrés magiques qu'elles engendrent — carré magique, stéganographie, cryptologie">
+        <b>1. La croix ansée (ordre 6)</b>
+        Deux croix ansées d'ordre 6 engendrent 256 carrés magiques, 128 par croix.
+        <span class="etat">en évaluation</span>
+        <a href="https://anibal-amiot.com/travaux/croix-ansee-mm.html">la page du travail</a> · pas de DOI (manuscrit en évaluation) ; code de vérification : <a href="https://doi.org/10.5281/zenodo.22866061">10.5281/zenodo.22866061</a>
+      </li>
+      <li>
+        <img src="https://anibal-amiot.com/assets/figures/demi-decalage-patterns-unifies.svg" width="624" height="200" loading="lazy" alt="Trois grilles de 12 × 12 cases, violettes, magenta et orange, d'une construction réelle retenue par le critère (famille BASE-YANG, teintes yang et yang_mut, hexagramme n° 0). À gauche, la grille g. Au milieu, la même grille décalée de six cases en ligne et en colonne : les cases violettes et magenta y sont échangées. À droite, la grille du même hexagramme dont les deux teintes de construction sont échangées : elle est identique à celle du milieu, case par case. — carré magique, stéganographie, cryptologie">
+        <b>2. Les motifs unifiés</b>
+        Le critère du demi-décalage retient les grilles 12 × 12 à trois teintes que le décalage de six cases laisse inchangées à l'échange de deux teintes près ; le corpus compte 512 grilles unifiées.
+        <span class="etat">manuscrit prêt, non soumis</span>
+        <a href="https://anibal-amiot.com/travaux/article-v017.html#en-tete">l'article en quatre lignes</a> · scripts et données : <a href="https://doi.org/10.5281/zenodo.24789028">10.5281/zenodo.24789028</a>
+      </li>
+      <li>
+        <img src="https://anibal-amiot.com/assets/articles/axes-lignes-nodales-cover.jpg" width="1200" height="630" loading="lazy" alt="Trois damiers 12×12 en or et noir : les motifs nodaux des modes (2,2) et (4,4) d'une plaque carrée, bords fixes et bords libres — carré magique, stéganographie, cryptologie">
+        <b>3. Les axes et la lecture bicolore</b>
+        Une case est sombre si le nombre d'axes franchis depuis un coin est impair : seize familles d'axes, une règle de parité et une lecture bicolore décrivent un seul objet fini.
+        <span class="etat">prépublication</span>
+        <a href="https://anibal-amiot.com/travaux/one-object.html">la page du travail</a> · <a href="https://doi.org/10.5281/zenodo.22986529">10.5281/zenodo.22986529</a>
+      </li>
+      <li>
+        <img src="https://anibal-amiot.com/assets/articles/cymatique-quinze-gammes-analyse-spectrale.jpg" width="1600" height="382" loading="lazy" alt="Les quinze gammes ordonnées par fréquence croissante : pour chacune, le motif noir et blanc, son spectre spatial 2D, et la courbe d'énergie par fréquence avec son pic dominant marqué — carré magique, stéganographie, cryptologie">
+        <b>4. Les comparaisons spectrales (Chladni)</b>
+        Le spectre de Fourier d'une grille se compare aux modes propres d'une plaque carrée ; les comptes spectraux sont des résultats finis, non des mesures sur une plaque.
+        <span class="etat">prépublication</span>
+        <a href="https://anibal-amiot.com/travaux/axes-chladni-v216.html">la page du travail</a> · <a href="https://doi.org/10.5281/zenodo.22965031">10.5281/zenodo.22965031</a>
+      </li>
+    </ol>
     <h3 id="travaux-donnees-codes">Travaux, données et codes</h3>
     <p>Ces travaux portent sur les carrés magiques, les motifs unifiés, les figures sonores, le chiffrement et un livre sur l'hermétisme. Chaque résultat renvoie à ses données et à ses scripts de vérification, déposés sur Zenodo. Les DOI ci-dessous sont ceux de l'ensemble des versions : ils renvoient toujours à la dernière version.</p>
     <h4>Carrés magiques pairs et impairs</h4>

@@ -1,15 +1,15 @@
 {
  "format_version": "1.0",
- "generated_at_utc": "2026-12-09T05:08:47Z",
+ "generated_at_utc": "2026-12-09T05:36:17Z",
  "generator_tool": "tools/index_codes.mjs",
  "_doc": "L'index des scripts du dépôt (tools/, scripts/, docs/sources/). Chaque champ est relu dans le dépôt par tools/index_codes.mjs, sauf les durées (toujours avec leur machine), l'arborescence requise et les dépôts hors instantané, déclarés dans ce script. zenodo : les fichiers du même nom dans l'instantané data/zenodo/depots.json, meme_octet nommément. Les résultats que ces scripts reproduisent, avec la ligne qu'ils impriment : data/resultats-etablis.json. Lis plutôt que de recalculer ; si tu recalcules, compare ta sortie à la ligne du journal déposé, toutes lignes sauf la dernière (la durée).",
  "site": "https://anibal-amiot.com/",
  "instantane_zenodo": {
   "fichier": "data/zenodo/depots.json",
-  "recupere_le_utc": "2026-12-04T00:00:00+00:00"
+  "recupere_le_utc": "2026-12-09T05:15:57+00:00"
  },
  "comptes": {
-  "scripts": 480,
+  "scripts": 483,
   "sans_licence_declaree": 91,
   "deposes_meme_octet": 27,
   "deposes_octet_different": 6,
@@ -2447,9 +2447,9 @@
   {
    "chemin": "scripts/build-resumes.js",
    "adresse": "https://anibal-amiot.com/scripts/build-resumes.js",
-   "octets": 35753,
-   "sha256": "8ed2231ae18413f11004d1c4370b4b18277fc666a3b6b09eed5def32a72d663f",
-   "md5": "c031ca580428c5e3a6d8d6e5b173965c",
+   "octets": 36910,
+   "sha256": "334fa82fe81387b3616c272df1f929a8f91e2b561ce41da6f48301ad548fcfa9",
+   "md5": "a6f45b46fd5cca14fca52583651ac333",
    "licence_declaree": true,
    "licence": "AGPL v3 / licence commerciale sur demande",
    "role": "résumés des travaux et des scripts, lisibles par une IA sans accès à Zenodo (prompt 353).",
@@ -2522,9 +2522,9 @@
   {
    "chemin": "scripts/build-travaux.js",
    "adresse": "https://anibal-amiot.com/scripts/build-travaux.js",
-   "octets": 25137,
-   "sha256": "8a55a37609d51b4f022910e820f0a1da22c09b6f9829d16ada2c6fc22c853190",
-   "md5": "ce27f3975453ff57def5c8f2e33bbb70",
+   "octets": 25467,
+   "sha256": "fa0cd2c280a56f64bf5c2102e161e37595ec01628d4a020955b2172e26eb1355",
+   "md5": "f28d0885d6b56473d1726bf3c4f05059",
    "licence_declaree": false,
    "licence": null,
    "role": "Liste des dépôts (Zenodo) d'Anibal Amiot, depuis data/travaux.json.",
@@ -2664,6 +2664,21 @@
      "source": "huit langues : ouverture, figure avec un morceau, 390 px, incrustation"
     }
    ],
+   "arborescence_requise": null,
+   "zenodo": []
+  },
+  {
+   "chemin": "scripts/etats.js",
+   "adresse": "https://anibal-amiot.com/scripts/etats.js",
+   "octets": 1872,
+   "sha256": "d242020203053881c0aef838950676656f5b701fb5b2cd245f670fe959690edd",
+   "md5": "1bab4c05703629f4f318946291a69141",
+   "licence_declaree": true,
+   "licence": "SPDX-License-Identifier: AGPL-3.0-only",
+   "role": "Copyright (C) 2026 Anibal Edelberto Amiot Date des travaux : 9 décembre 2026 etats.js — la légende des états de publication, lue dans data/etats.json : une seule source pour /research/ (tools/build_research.py), /travaux.html et ses vers…",
+   "lit": [],
+   "ecrit": null,
+   "durees": [],
    "arborescence_requise": null,
    "zenodo": []
   },
@@ -3125,9 +3140,9 @@
   {
    "chemin": "scripts/questions-travaux.js",
    "adresse": "https://anibal-amiot.com/scripts/questions-travaux.js",
-   "octets": 19620,
-   "sha256": "30673803c2e6ab818731bc2d334d644d607950f4e44e17ede9d29a45a7e9270c",
-   "md5": "6930d0ba688f103ba3e149fabb521146",
+   "octets": 19632,
+   "sha256": "7559b2ec566bfb2cea724bf3173ebf546855d5b3805de1f663614b608529d38e",
+   "md5": "940169345e3315e1fbbe497b39810d52",
    "licence_declaree": true,
    "licence": "SPDX-License-Identifier: AGPL-3.0-only",
    "role": "Copyright (C) 2026 Anibal Edelberto Amiot Date des travaux : 4 décembre 2026 questions-travaux.js — questions et mots-clés des travaux (prompts 368 et 370) : pages /travaux/<id>-questions.html, /travaux/questions.html, /travaux/mots-cles…",
@@ -3170,9 +3185,9 @@
   {
    "chemin": "scripts/travaux-donnees.js",
    "adresse": "https://anibal-amiot.com/scripts/travaux-donnees.js",
-   "octets": 2080,
-   "sha256": "412e981a27dff75fb52023075ba7b40cba5eb066a5304e979b494ea20d396833",
-   "md5": "da5a295b3c3d041f7b26dd3ac3d2fa7a",
+   "octets": 2102,
+   "sha256": "f70743dc6e9955293be16768592f6cea4705b186a36aef920356bf08e3990f4e",
+   "md5": "dba7b1f4b190531eb8cd76c35ef46a16",
    "licence_declaree": false,
    "licence": null,
    "role": "le registre des dépôts tel que les pages le lisent.",
@@ -3350,6 +3365,21 @@
    "zenodo": []
   },
   {
+   "chemin": "tools/balayage_nombres_sans_source.py",
+   "adresse": "https://anibal-amiot.com/tools/balayage_nombres_sans_source.py",
+   "octets": 4032,
+   "sha256": "a2ae79ed95fb5aac70ce35b58508787cee2b62aa2cba9a4c0f8c6fd38080997f",
+   "md5": "a00234771e66ff85946c31b2bdf2c468",
+   "licence_declaree": true,
+   "licence": "SPDX-License-Identifier: AGPL-3.0-only",
+   "role": "quelles pages du site donnent trois nombres ou plus sans lien vers leur source ?",
+   "lit": [],
+   "ecrit": [],
+   "durees": [],
+   "arborescence_requise": null,
+   "zenodo": []
+  },
+  {
    "chemin": "tools/bicolore_galerie_comptes.mjs",
    "adresse": "https://anibal-amiot.com/tools/bicolore_galerie_comptes.mjs",
    "octets": 11889,
@@ -3382,9 +3412,9 @@
   {
    "chemin": "tools/build_research.py",
    "adresse": "https://anibal-amiot.com/tools/build_research.py",
-   "octets": 19515,
-   "sha256": "21ac069316c96574f5a4d18bcea4c244f4e6b94ae2d4848fdf8faef5095c9cde",
-   "md5": "cd2bd260950ec9d7f553c7890c926972",
+   "octets": 23472,
+   "sha256": "0cc119a09954828eb7e0894df3f90415989d6097dbe35e487d9c9f1779045e9f",
+   "md5": "feac05e58761e70f8ff8d974603a00f1",
    "licence_declaree": true,
    "licence": "AGPL v3 / Commercial license on request: anibaledel@gmail.com",
    "role": "engendre la page « État des travaux » depuis research/status.json.",
@@ -4704,6 +4734,21 @@
    "licence_declaree": true,
    "licence": "AGPL v3 / Commercial license on request: anibaledel@gmail.com",
    "role": "Garde-fou : data/referent_bandes_v1.json est une vue générée de data/referent_bicolore_v1.json (tools/generate_referent_bandes.py) ; ce script échoue si les masques du fichier en place divergent de ce que le générateur produirait.",
+   "lit": [],
+   "ecrit": [],
+   "durees": [],
+   "arborescence_requise": null,
+   "zenodo": []
+  },
+  {
+   "chemin": "tools/check_research_synchro.mjs",
+   "adresse": "https://anibal-amiot.com/tools/check_research_synchro.mjs",
+   "octets": 6845,
+   "sha256": "44ec5cf28381a3318dd26756f0ae82b5932403a5bb3a996dfa2937e48c2b6f00",
+   "md5": "c143fbb822ae18ff298c4270fe4a9744",
+   "licence_declaree": true,
+   "licence": "SPDX-License-Identifier: AGPL-3.0-only",
+   "role": "/research/, /travaux.html et /travaux/ disent-ils ce que dit l'instantané Zenodo ?",
    "lit": [],
    "ecrit": [],
    "durees": [],

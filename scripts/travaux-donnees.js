@@ -35,7 +35,7 @@ function charger() {
     if (!w) throw new Error(`data/travaux.json : research_id « ${d.research_id} » absent de research/status.json (${d.titre})`);
     if (vus.has(d.research_id)) throw new Error(`data/travaux.json : research_id « ${d.research_id} » porté par deux entrées`);
     vus.add(d.research_id);
-    const m = { ...d, version: w.version, date: w.date, statut: { en: w.status_en, fr: w.status_fr }, pending: !!w.pending };
+    const m = { ...d, version: w.version, date: w.date, statut: { en: w.status_en, fr: w.status_fr }, pending: !!w.pending, etat: w.etat || null };
     delete m.doi; delete m.versionDoi;
     if (w.doi) m.doi = w.doi;
     if (w.version_doi) m.versionDoi = w.version_doi;

@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-03",
+  "updated": "2026-12-09",
   "author": {
     "name": "Anibal Edelberto Amiot",
     "orcid": "0009-0002-6414-9448",
@@ -25,7 +25,8 @@
   ],
   "works": [
     {
-      "id": "livree-hermes", "group": "Book", "type": "book",
+      "id": "livree-hermes",
+      "etat": "publie", "group": "Book", "type": "book",
       "title": "La Livrée d'Hermès",
       "summary_en": "Arithmogeometry of magic squares and their transcription into a Jacquard pattern system; eight language editions.",
       "summary_fr": "Arithmogéométrie des carrés magiques et leur transcription en un système de motifs pour métier Jacquard ; huit éditions linguistiques.",
@@ -34,8 +35,9 @@
       "doi": "10.5281/zenodo.22722485", "version_doi": "10.5281/zenodo.23184828", "license": "CC BY-NC 4.0", "pending": false
     },
     {
-      "id": "plaques-360", "group": "Book", "type": "dataset",
-      "title": "Chapitre VIII — Le Jeu : Les 360 plaques ajourées de La Livrée d'Hermès",
+      "id": "plaques-360",
+      "etat": "publie", "group": "Book", "type": "dataset",
+      "title": "Chapitre VIII — Le Jeu : Les 360 plaques ajourées de La Livrée d'Hermès (V3.1)",
       "summary_en": "STL, 3MF and SVG models of the 360 perforated plates, with generation scripts and bilingual documentation.",
       "summary_fr": "Modèles STL, 3MF et SVG des 360 plaques ajourées, avec les scripts de génération et une documentation bilingue.",
       "version": "3.1", "date": "2026-10-06",
@@ -43,7 +45,8 @@
       "doi": "10.5281/zenodo.23189275", "version_doi": "10.5281/zenodo.23189276", "license": "CC BY-NC 4.0", "pending": false
     },
     {
-      "id": "jeu-unifie-96", "group": "Book", "type": "dataset",
+      "id": "jeu-unifie-96",
+      "etat": "publie", "group": "Book", "type": "dataset",
       "title": "La Livrée d'Hermès — Jeu unifié de 96 plaques",
       "summary_en": "The 96 plates of the unified set, drawn from the full catalogue of 360 stencils, compose 512 unified grids (256 phase pairs); SVG, STL and 3MF models, manifest and drawing protocol.",
       "summary_fr": "Les 96 plaques du jeu unifié, issues du catalogue complet des 360 calques, composent 512 grilles unifiées (256 paires de phases) ; modèles SVG, STL et 3MF, manifeste et protocole de tirage.",
@@ -52,7 +55,8 @@
       "doi": "10.5281/zenodo.24508469", "version_doi": "10.5281/zenodo.24508470", "license": "CC BY-NC 4.0", "pending": false
     },
     {
-      "id": "ansate-cross-order6", "group": "Ansate cross and even-order magic squares", "type": "article",
+      "id": "ansate-cross-order6",
+      "etat": "evaluation", "group": "Ansate cross and even-order magic squares", "type": "article",
       "title": "The Ansate Cross: A Self-Constructing Method for Order-6 Magic Squares",
       "summary_en": "The two order-six ansate crosses and the 256 colourings of the book that give magic squares. Under review; the manuscript is not public during review. Its code and data are in the verification-code record.",
       "summary_fr": "Les deux croix ansées d'ordre six et les 256 colorations du livre qui donnent des carrés magiques. En évaluation ; le manuscrit n'est pas public pendant l'évaluation. Son code et ses données sont dans la fiche du code de vérification.",
@@ -61,7 +65,8 @@
       "doi": null, "version_doi": null, "pending": false
     },
     {
-      "id": "ansate-cross-general", "group": "Ansate cross and even-order magic squares", "type": "preprint",
+      "id": "ansate-cross-general",
+      "etat": "prepublication", "group": "Ansate cross and even-order magic squares", "type": "preprint",
       "title": "The Ansate Cross: Even-Order Realisation and Singly Even Colour Symmetry",
       "summary_en": "A pointwise four-class protocol for even-order magic squares: a common realisation theorem, the strict case, colour symmetry at singly even orders 6t (t odd), and growth by a periodic antipodal support. English and French, revision 223.",
       "summary_fr": "Un protocole ponctuel à quatre classes pour les carrés magiques d'ordre pair : théorème commun de réalisation, cas strict, symétrie de couleur aux ordres simplement pairs 6t (t impair), croissance par un support antipodal périodique. Anglais et français, révision 223.",
@@ -70,8 +75,9 @@
       "doi": "10.5281/zenodo.23269974", "version_doi": "10.5281/zenodo.24706412", "license": "CC BY 4.0 (texts), AGPL-3.0 (code)", "pending": false
     },
     {
-      "id": "ansate-cross-code", "group": "Ansate cross and even-order magic squares", "type": "software",
-      "title": "The Ansate Cross — verification code and data",
+      "id": "ansate-cross-code",
+      "etat": "publie", "group": "Ansate cross and even-order magic squares", "type": "software",
+      "title": "The Ansate Cross — verification code for a self-constructing method of order-6 magic squares",
       "summary_en": "Independent audit, verification programs and data for the ansate-cross papers, including the figure scripts of the order-six article.",
       "summary_fr": "Audit indépendant, programmes de vérification et données des articles sur la croix ansée, dont les scripts des figures de l'article d'ordre six.",
       "version": "4.0.1", "date": "2026-11-05",
@@ -79,8 +85,9 @@
       "doi": "10.5281/zenodo.22866061", "version_doi": "10.5281/zenodo.23983584", "license": "AGPL-3.0 (code), CC BY 4.0 (texts), CC BY-NC 4.0 (data)", "pending": false
     },
     {
-      "id": "unified-patterns", "group": "Patterns, axes and level sets", "type": "software",
-      "title": "Data and verification scripts for the half-shift criterion on three-colour 12 × 12 grids (version 4; the Unified Patterns companion article is in version 2.20)",
+      "id": "unified-patterns",
+      "etat": "evaluation", "group": "Patterns, axes and level sets", "type": "software",
+      "title": "Data and verification scripts for \"A Half-Shift Criterion on Three-Colour 12×12 Grids\"",
       "summary_en": "Version 4.0: the data and the scripts of the half-shift note submitted to the Journal of Mathematics and the Arts, with their output and checksums. The companion article 'From Ansate Cross Colourings to Unified Patterns and Sound Forms' (v2.20, with supplement C1–C6 and certificates) remains in version 2.20 of this record (10.5281/zenodo.23991050).",
       "summary_fr": "Version 4.0 : les données et les scripts de la note sur le demi-décalage soumise au Journal of Mathematics and the Arts, avec leurs sorties et leurs empreintes. L'article compagnon « Des colorations des croix ansées aux motifs Unified Patterns et aux formes sonores » (v2.20, avec le complément C1–C6 et les certificats) reste dans la version 2.20 de ce dépôt (10.5281/zenodo.23991050).",
       "version": "4.0", "date": "2026-11-27",
@@ -88,8 +95,9 @@
       "doi": "10.5281/zenodo.22862110", "version_doi": "10.5281/zenodo.24594128", "license": "AGPL-3.0 (code)", "pending": false
     },
     {
-      "id": "four-axis-288", "group": "Patterns, axes and level sets", "type": "dataset",
-      "title": "The 288 four-axis forms of three-colour 12×12 tilings — data, images and scripts",
+      "id": "four-axis-288",
+      "etat": "publie", "group": "Patterns, axes and level sets", "type": "dataset",
+      "title": "The 288 four-axis forms of three-colour 12×12 tilings — La Livrée d'Hermès (data, images and scripts)",
       "summary_en": "The family of 288 three-colour 12 × 12 tilings with four mirror axes, a single motif, 48 / 48 / 48 cells per colour, readable by the binary reading of the corpus: 32 forms of the corpus and 256 new ones; JSON and CSV data, one SVG per form, three sheets and the scripts that recompute them.",
       "summary_fr": "La famille des 288 pavages 12 × 12 à trois couleurs qui ont quatre axes de miroir, un seul motif, 48 / 48 / 48 cases par couleur, lisibles par la lecture binaire du corpus : 32 formes du corpus et 256 nouvelles ; données JSON et CSV, une image SVG par forme, trois planches et les scripts qui les recalculent.",
       "version": "1.3", "date": "2026-11-30",
@@ -97,7 +105,8 @@
       "doi": "10.5281/zenodo.24594284", "version_doi": "10.5281/zenodo.24689476", "license": "CC BY-NC 4.0 (data, images), AGPL-3.0 (code)", "pending": false
     },
     {
-      "id": "axes-chladni", "group": "Patterns, axes and level sets", "type": "preprint",
+      "id": "axes-chladni",
+      "etat": "prepublication", "group": "Patterns, axes and level sets", "type": "preprint",
       "title": "Axes and Level Sets of a Jacquard Pattern System — two companion notes",
       "summary_en": "A vocabulary of axes generated by an inverse doubling on the 12 × 12 square, and its identification with the level sets of a square-plate eigenmode.",
       "summary_fr": "Un vocabulaire d'axes engendré par un doublement inverse sur le carré 12 × 12, et son identification avec les lignes de niveau d'un mode propre de plaque carrée.",
@@ -106,7 +115,8 @@
       "doi": "10.5281/zenodo.22965031", "version_doi": "10.5281/zenodo.24631961", "license": "CC BY 4.0 (texts), AGPL-3.0 (code)", "pending": false
     },
     {
-      "id": "one-object", "group": "Patterns, axes and level sets", "type": "preprint",
+      "id": "one-object",
+      "etat": "prepublication", "group": "Patterns, axes and level sets", "type": "preprint",
       "title": "One Object, Three Descriptions: Axes, Images and Grids of a Jacquard Pattern System",
       "summary_en": "The axes, the sixty images and the 512 grids of the pattern system are shown, by exhaustive check, to present one finite structure.",
       "summary_fr": "Les axes, les soixante images et les 512 grilles du système de motifs forment une seule structure finie, vérifiée de façon exhaustive.",
@@ -115,7 +125,8 @@
       "doi": "10.5281/zenodo.22986529", "version_doi": "10.5281/zenodo.23986406", "license": "CC BY 4.0 (texts), AGPL-3.0 (code)", "pending": false
     },
     {
-      "id": "moire", "group": "Patterns, axes and level sets", "type": "preprint",
+      "id": "moire",
+      "etat": "prepublication", "group": "Patterns, axes and level sets", "type": "preprint",
       "title": "Parity Figures as Moiré: What Is Exact and What Is Not",
       "summary_en": "Places the parity construction within the theory of moiré and separates what is exact from what is not.",
       "summary_fr": "Situe la construction par parité dans la théorie du moiré et sépare ce qui est exact de ce qui ne l'est pas.",
@@ -124,7 +135,8 @@
       "doi": "10.5281/zenodo.22967584", "version_doi": "10.5281/zenodo.22986645", "license": "CC BY 4.0 (texts), AGPL-3.0 (code)", "pending": false
     },
     {
-      "id": "doubling-I-IV", "group": "Doubling modulo n", "type": "preprint",
+      "id": "doubling-I-IV",
+      "etat": "prepublication", "group": "Doubling modulo n", "type": "preprint",
       "title": "Sign-Quotiented Doubling Modulo n: Cycle Structure, 2-Adic Synchronization, Lifting, and Forward-Closed Subsets — Four Working Papers",
       "summary_en": "Multiplication by 2 on Z/nZ after identifying x with −x, for every n: cycles, 2-adic lifting and the enumeration of forward-closed subsets.",
       "summary_fr": "La multiplication par 2 sur Z/nZ, en identifiant x et −x, pour tout n : cycles, relèvement 2-adique et dénombrement des sous-ensembles fermés vers l'avant.",
@@ -133,7 +145,8 @@
       "doi": "10.5281/zenodo.23088601", "version_doi": "10.5281/zenodo.23102045", "license": "CC BY 4.0 (texts), AGPL-3.0 (code)", "pending": false
     },
     {
-      "id": "log-concavity", "group": "Doubling modulo n", "type": "preprint",
+      "id": "log-concavity",
+      "etat": "prepublication", "group": "Doubling modulo n", "type": "preprint",
       "title": "Strict Log-Concavity Across All Scales for Exact-Height Plane Binary Trees",
       "summary_en": "Eventual strict log-concavity of the coefficient columns of exact-height plane binary trees; working preprint, not yet read by a specialist.",
       "summary_fr": "Log-concavité stricte, à terme, des colonnes de coefficients des arbres binaires plans de hauteur exacte ; prépublication de travail, pas encore relue par un spécialiste.",
@@ -142,7 +155,8 @@
       "doi": "10.5281/zenodo.23102264", "version_doi": "10.5281/zenodo.23102265", "license": "CC BY 4.0 (text), AGPL-3.0 (code)", "pending": false
     },
     {
-      "id": "subsets-dataset", "group": "Doubling modulo n", "type": "dataset",
+      "id": "subsets-dataset",
+      "etat": "publie", "group": "Doubling modulo n", "type": "dataset",
       "title": "Number of subsets of Z/nZ closed under negation and doubling: terms to n = 200 and program",
       "summary_en": "Terms a(1)…a(200) and the program that computes them.",
       "summary_fr": "Les termes a(1)…a(200) et le programme qui les calcule.",
@@ -151,8 +165,9 @@
       "doi": "10.5281/zenodo.22991226", "version_doi": "10.5281/zenodo.22991227", "license": "CC BY 4.0 (data), AGPL-3.0 (code)", "pending": false
     },
     {
-      "id": "compte-rendu", "group": "Reports", "type": "report",
-      "title": "La Livrée d'Hermès — compte rendu de travaux / progress report",
+      "id": "compte-rendu",
+      "etat": "publie", "group": "Reports", "type": "report",
+      "title": "La Livrée d'Hermès — Progress report, September 2026",
       "summary_en": "Progress report on the work around the book: papers under review, deposits, results and open questions.",
       "summary_fr": "Compte rendu des travaux autour du livre : articles en évaluation, dépôts, résultats et questions ouvertes.",
       "version": "2026.11.05", "date": "2026-11-05",
@@ -160,7 +175,8 @@
       "doi": "10.5281/zenodo.22945021", "version_doi": "10.5281/zenodo.23986580", "pending": false
     },
     {
-      "id": "ansate-cross-scripts", "group": "Ansate cross and even-order magic squares", "type": "software",
+      "id": "ansate-cross-scripts",
+      "etat": "publie", "group": "Ansate cross and even-order magic squares", "type": "software",
       "title": "The Ansate Cross: Even-Order Realisation and Singly Even Colour Symmetry — verification scripts",
       "summary_en": "The verification scripts that supplement the paper: the independent order-six audit, the standalone check of the order-six manuscript v3.5, the grids of orders 18 and 30, and the verification programs of the code record 22866061. Code under AGPL-3.0-only; the reference data drawn from the book under CC BY-NC 4.0.",
       "summary_fr": "Les scripts de vérification qui accompagnent l'article : l'audit indépendant d'ordre six, la vérification autonome du manuscrit d'ordre six v3.5, les grilles d'ordres 18 et 30 et les programmes de vérification du dépôt de code 22866061. Code sous AGPL-3.0-only ; les données de référence tirées du livre sous CC BY-NC 4.0.",
@@ -169,7 +185,8 @@
       "doi": "10.5281/zenodo.24706381", "version_doi": "10.5281/zenodo.24706382", "license": "AGPL-3.0 (code), CC BY-NC 4.0 (data)", "pending": false
     },
     {
-      "id": "four-axis-3200", "group": "Patterns, axes and level sets", "type": "dataset",
+      "id": "four-axis-3200",
+      "etat": "publie", "group": "Patterns, axes and level sets", "type": "dataset",
       "title": "The 3,200 four-axis forms of three-colour 12×12 tilings with axes through cell centres — complete dataset (non-commercial use only)",
       "summary_en": "The 3,200 three-colour 12 × 12 forms whose four mirror axes pass through the centres of the cells, from the 6,400 perfect grids of audit297.py (15 cubes), sorted by the six-trait code into 100 families of 32 forms. Data only (text, JSON, CSV), CC BY-NC 4.0.",
       "summary_fr": "Les 3 200 formes 12 × 12 à trois couleurs dont les quatre axes de miroir passent par le centre des cases, tirées des 6 400 grilles parfaites de audit297.py (15 cubes), rangées par le code à six traits en 100 familles de 32 formes. Données seulement (texte, JSON, CSV), CC BY-NC 4.0.",
@@ -178,7 +195,8 @@
       "doi": "10.5281/zenodo.24708017", "version_doi": "10.5281/zenodo.24708018", "license": "CC BY-NC 4.0", "pending": false
     },
     {
-      "id": "geo-pad-code", "group": "Patterns, axes and level sets", "type": "software",
+      "id": "geo-pad-code",
+      "etat": "publie", "group": "Patterns, axes and level sets", "type": "software",
       "title": "Geometric one-time pad protocol — verification code",
       "summary_en": "Python verification code for a geometric one-time pad on the unified three-colour 12 × 12 grids: GF(2) parity codes, an HMAC-SHA-256 tag, and the protocol tests; version 1.0.7 is the review dossier of revision 9 with its construction notes and run log. AGPL-3.0-only.",
       "summary_fr": "Code de vérification en Python d'un masque à usage unique géométrique sur les grilles unifiées 12 × 12 à trois couleurs : codes de parité sur GF(2), étiquette HMAC-SHA-256 et tests du protocole ; la version 1.0.7 est le dossier de revue de la révision 9, avec ses notes de construction et son journal d'exécution. AGPL-3.0-only.",
@@ -187,16 +205,18 @@
       "doi": "10.5281/zenodo.24708069", "version_doi": "10.5281/zenodo.24714921", "license": "AGPL-3.0", "pending": false
     },
     {
-      "id": "scripts-unified", "group": "Patterns, axes and level sets", "type": "software",
-      "title": "Scripts and data for \"From Ansate Crosses to Unified Patterns\" (v0.16) and Unified Patterns v2.19",
-      "summary_en": "The scripts and data that reproduce the counts of the article “From Ansate Crosses to Unified Patterns” (v0.16) and of Unified Patterns v2.19: the 512 grids of the six-level grammar, their classes, the 64 compositions, the 16 selected classes, the counter-example of source 2 and the 256-grid corpus; run_all.sh reruns them.",
-      "summary_fr": "Les scripts et les données qui reproduisent les comptes de l'article « From Ansate Crosses to Unified Patterns » (v0.16) et de Unified Patterns v2.19 : les 512 grilles de la grammaire à six niveaux, leurs classes, les 64 compositions, les 16 classes sélectionnées, le contre-exemple de la source 2 et le corpus de 256 grilles ; run_all.sh les relance.",
+      "id": "scripts-unified",
+      "etat": "publie", "group": "Patterns, axes and level sets", "type": "software",
+      "title": "Scripts and data for \"From Ansate Crosses to Unified Patterns\" (v0.30) and Unified Patterns v2.20",
+      "summary_en": "The scripts and data that reproduce the counts of the article “From Ansate Crosses to Unified Patterns” (v0.30) and of Unified Patterns v2.20: the 512 grids of the six-level grammar, their classes, the 64 compositions, the 16 selected classes, the counter-example of source 2 and the 256-grid corpus; run_all.sh reruns them.",
+      "summary_fr": "Les scripts et les données qui reproduisent les comptes de l'article « From Ansate Crosses to Unified Patterns » (v0.30) et de Unified Patterns v2.20 : les 512 grilles de la grammaire à six niveaux, leurs classes, les 64 compositions, les 16 classes sélectionnées, le contre-exemple de la source 2 et le corpus de 256 grilles ; run_all.sh les relance.",
       "version": "1.1", "date": "2026-12-04",
       "status_en": "Published", "status_fr": "Publié",
       "doi": "10.5281/zenodo.24789028", "version_doi": "10.5281/zenodo.24808801", "license": "AGPL-3.0", "pending": false
     },
     {
-      "id": "geo-pad-note", "group": "Patterns, axes and level sets", "type": "article",
+      "id": "geo-pad-note",
+      "etat": "publie", "group": "Patterns, axes and level sets", "type": "article",
       "title": "A Geometric One-Time Pad on Unified Grids: Passive Secrecy, Key Management and Replay Rejection",
       "summary_en": "A note on a one-time pad built on the unified three-colour 12 × 12 grids: passive secrecy for fresh single-use masks, key management and replay rejection, with HMAC-SHA-256 authentication over canonical grids. It claims no computational security beyond the assumptions it lists. Version 4, CC BY 4.0.",
       "summary_fr": "Une note sur un masque à usage unique construit sur les grilles unifiées 12 × 12 à trois couleurs : secret passif pour des masques neufs à usage unique, gestion des clés et rejet des rejeux, avec authentification HMAC-SHA-256 sur les grilles canoniques. Elle ne revendique aucune sécurité computationnelle au-delà des hypothèses qu'elle énonce. Version 4, CC BY 4.0.",
@@ -205,7 +225,8 @@
       "doi": "10.5281/zenodo.24708406", "version_doi": "10.5281/zenodo.24710144", "license": "CC BY 4.0", "pending": false
     },
     {
-      "id": "ansate-cross-code-v1", "group": "Ansate cross and even-order magic squares", "type": "software",
+      "id": "ansate-cross-code-v1",
+      "etat": "ancienne-fiche", "group": "Ansate cross and even-order magic squares", "type": "software",
       "title": "Verification code for The Ansate Cross: A Self-Constructing Method for Order-6 Magic Squares",
       "summary_en": "Former record of the ansate-cross verification code (version 1.0.0, 20 August 2026), kept as published; replaced by the record 'The Ansate Cross — verification code and data' (10.5281/zenodo.22866061).",
       "summary_fr": "Ancienne fiche du code de vérification de la croix ansée (version 1.0.0, 20 août 2026), conservée telle que publiée ; remplacée par la fiche « The Ansate Cross — verification code and data » (10.5281/zenodo.22866061).",
@@ -214,7 +235,8 @@
       "doi": "10.5281/zenodo.22029520", "version_doi": "10.5281/zenodo.22029521", "license": "AGPL-3.0", "pending": false, "superseded_by": "ansate-cross-code"
     },
     {
-      "id": "livree-hermes-v0", "group": "Book", "type": "book",
+      "id": "livree-hermes-v0",
+      "etat": "ancienne-fiche", "group": "Book", "type": "book",
       "title": "La Livrée d'Hermès",
       "summary_en": "First deposit of the book (16 September 2026; French, English and Thai PDFs), kept as published; replaced by the record 10.5281/zenodo.22722485.",
       "summary_fr": "Premier dépôt du livre (16 septembre 2026 ; PDF français, anglais et thaï), conservé tel que publié ; remplacé par la fiche 10.5281/zenodo.22722485.",
@@ -223,7 +245,8 @@
       "doi": "10.5281/zenodo.22786823", "version_doi": "10.5281/zenodo.22786824", "license": "CC BY-NC 4.0", "pending": false, "superseded_by": "livree-hermes"
     },
     {
-      "id": "one-object-v1", "group": "Patterns, axes and level sets", "type": "preprint",
+      "id": "one-object-v1",
+      "etat": "ancienne-fiche", "group": "Patterns, axes and level sets", "type": "preprint",
       "title": "One Object, Three Descriptions: Axes, Images and Grids of a Jacquard Pattern System",
       "summary_en": "First version (1.0.0, 25 September 2026) of the paper, kept as published; continued by the record 10.5281/zenodo.22986529.",
       "summary_fr": "Première version (1.0.0, 25 septembre 2026) du papier, conservée telle que publiée ; poursuivie par la fiche 10.5281/zenodo.22986529.",
@@ -232,13 +255,113 @@
       "doi": "10.5281/zenodo.22966838", "version_doi": "10.5281/zenodo.22966839", "license": "CC BY 4.0 (texts), AGPL-3.0 (code)", "pending": false, "superseded_by": "one-object"
     },
     {
-      "id": "corpus-256-grilles", "group": "Patterns, axes and level sets", "type": "dataset",
+      "id": "corpus-256-grilles",
+      "etat": "publie", "group": "Patterns, axes and level sets", "type": "dataset",
       "title": "Corpus de 256 grilles unifiées 12×12 (tricolore et lecture binaire) — La Livrée d'Hermès",
       "summary_en": "Reference corpus of 256 three-colour 12 × 12 grids (4 pairs of families × 64 hexagrams, 128 pattern/negative pairs, 64 classes up to torus translation), with the binary reading of each grid and a dependency-free verification script.",
       "summary_fr": "Corpus de référence de 256 grilles tricolores 12 × 12 (4 paires de familles × 64 hexagrammes, 128 paires motif/négatif, 64 classes à translation torique près), avec la lecture binaire de chaque grille et un script de vérification sans dépendance.",
       "version": "1.0", "date": "2026-11-20",
       "status_en": "Published", "status_fr": "Publié",
       "doi": "10.5281/zenodo.24396534", "version_doi": "10.5281/zenodo.24396535", "license": "CC BY-NC 4.0", "pending": false
+    }
+  ],
+  "etats_ref": "data/etats.json",
+  "manuscripts": [
+    {
+      "id": "article-up-v030",
+      "title": "From Ansate Crosses to Unified Patterns",
+      "type": "article",
+      "etat": "manuscrit",
+      "public": {
+        "en": "none (no DOI)",
+        "fr": "aucune (pas de DOI)"
+      },
+      "travail": {
+        "en": "v0.30, 4 December 2026",
+        "fr": "v0.30, 4 décembre 2026",
+        "date": "2026-12-04"
+      },
+      "soumise": {
+        "en": "none; sending not confirmed",
+        "fr": "aucune ; l'envoi n'est pas confirmé"
+      },
+      "note": {
+        "en": "The companion text Unified Patterns v2.20 is a working text, deposited on Zenodo; manuscript v0.30 is not public.",
+        "fr": "Le texte compagnon Unified Patterns v2.20 est un texte de travail déposé sur Zenodo ; le manuscrit v0.30 n'est pas public."
+      },
+      "page": "travaux/article-v017.html"
+    },
+    {
+      "id": "croix-ansee-mm-v35",
+      "title": "The Ansate Cross: A Self-Constructing Method for Order-6 Magic Squares",
+      "type": "article",
+      "etat": "evaluation",
+      "public": {
+        "en": "none (no DOI)",
+        "fr": "aucune (pas de DOI)"
+      },
+      "travail": {
+        "en": "v3.5, 5 November 2026",
+        "fr": "v3.5, 5 novembre 2026",
+        "date": "2026-11-05"
+      },
+      "soumise": {
+        "en": "v3.5, Mathematics Magazine, under review",
+        "fr": "v3.5, Mathematics Magazine, en évaluation"
+      },
+      "note": {
+        "en": "Only v3.5 is submitted; the protocol text (revision 223) was submitted to another journal and withdrawn.",
+        "fr": "Seule la v3.5 est soumise ; le texte du protocole (révision 223) a été soumis à une autre revue puis retiré."
+      },
+      "page": "travaux/croix-ansee-mm.html"
+    },
+    {
+      "id": "note-jma-demi-decalage",
+      "title": "A half-shift criterion on three-colour 12 × 12 grids, and its restriction on the cube",
+      "type": "article",
+      "etat": "evaluation",
+      "public": {
+        "en": "none (data deposit only)",
+        "fr": "aucune (dépôt de données seulement)"
+      },
+      "travail": {
+        "en": "revised version, 28 November 2026",
+        "fr": "version révisée, 28 novembre 2026",
+        "date": "2026-11-28"
+      },
+      "soumise": {
+        "en": "revised version resubmitted on 28 November 2026; no decision read since",
+        "fr": "version révisée resoumise le 28 novembre 2026 ; aucune décision lue depuis"
+      },
+      "note": {
+        "en": "Journal of Mathematics and the Arts, submission 267148025.",
+        "fr": "Journal of Mathematics and the Arts, soumission 267148025."
+      },
+      "page": "travaux/note-jma-demi-decalage.html"
+    },
+    {
+      "id": "steganographie-deux-referents",
+      "title": "Modular Geometric Steganography via Dual Referents",
+      "type": "article",
+      "etat": "manuscrit",
+      "public": {
+        "en": "none (no DOI)",
+        "fr": "aucune (pas de DOI)"
+      },
+      "travail": {
+        "en": "technical note of September 2026",
+        "fr": "note technique de septembre 2026",
+        "date": "2026-09-07"
+      },
+      "soumise": {
+        "en": "none confirmed; deposit status to be completed",
+        "fr": "aucune confirmée ; statut de dépôt à compléter"
+      },
+      "note": {
+        "en": "Written for the Cryptology ePrint Archive; English version only.",
+        "fr": "Rédigée pour la Cryptology ePrint Archive ; version anglaise seule."
+      },
+      "page": "travaux/steganographie-deux-referents.html"
     }
   ]
 }
