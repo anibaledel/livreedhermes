@@ -1647,6 +1647,528 @@
       ],
       "a_completer": [
         "les 17 positions de pic de Fourier sur 27 : script non indexé dans scripts.json (compte de la fiche Zenodo)"
+      ],
+      "questions": [
+        {
+          "id": "q-001",
+          "theme": {
+            "fr": "La note Chladni 2.16",
+            "en": "The Chladni note 2.16",
+            "code": "A"
+          },
+          "q": {
+            "fr": "De quoi traite le dépôt « Axes and Level Sets of a Jacquard Pattern System » ?",
+            "en": "What is the deposit « Axes and Level Sets of a Jacquard Pattern System » about?"
+          },
+          "r": {
+            "fr": "De deux notes jumelles sur une grammaire d'axes Jacquard. Les notes d'origine sont conservées dans le dossier axes-notes-originales/ ; la note Chladni étendue, version 2.16, a pour titre « From a Jacquard Axis Grammar to Eigenmodes: Chebyshev Cycles, Cyclotomic Condensation, and a Complete Period-N Spectral Classification ».",
+            "en": "Two companion notes on a Jacquard axis grammar. The original notes are kept in the folder axes-notes-originales/; the expanded Chladni note, version 2.16, is titled « From a Jacquard Axis Grammar to Eigenmodes: Chebyshev Cycles, Cyclotomic Condensation, and a Complete Period-N Spectral Classification »."
+          },
+          "statut": {
+            "code": "rapporte",
+            "brut": "[rapporte]"
+          },
+          "scripts": [],
+          "lexique": [],
+          "source": "fiche Zenodo 24631961 (version 2.16) et son README, paragraphe d'ouverture"
+        },
+        {
+          "id": "q-002",
+          "theme": {
+            "fr": "La note Chladni 2.16",
+            "en": "The Chladni note 2.16",
+            "code": "A"
+          },
+          "q": {
+            "fr": "Qu'ajoute la version 2.16 par rapport à la 2.15 ?",
+            "en": "What does version 2.16 add compared with 2.15?"
+          },
+          "r": {
+            "fr": "La section 4.28, étude discrète des pavages à quatre miroirs, un paragraphe de résumé et un paragraphe de reproductibilité (§ 8), et le dossier supplement-quatre-axes/ qui recalcule chaque nombre de la section 4.28. Les énoncés mathématiques des §§ 1 à 4.27 ne changent pas.",
+            "en": "Section 4.28, a discrete study of four-mirror tilings, one summary sentence and one reproducibility paragraph (section 8), and the folder supplement-quatre-axes/ that recomputes every number of section 4.28. The mathematical statements of sections 1 to 4.27 are unchanged."
+          },
+          "statut": {
+            "code": "rapporte",
+            "brut": "[rapporte]"
+          },
+          "scripts": [],
+          "lexique": [],
+          "source": "fiche Zenodo 24631961 (version 2.16) et son README, « What is new in 2.16 »"
+        },
+        {
+          "id": "q-003",
+          "theme": {
+            "fr": "La note Chladni 2.16",
+            "en": "The Chladni note 2.16",
+            "code": "A"
+          },
+          "q": {
+            "fr": "Que contient la version 2.15 que la 2.16 conserve ?",
+            "en": "What does version 2.15, kept in 2.16, contain?"
+          },
+          "r": {
+            "fr": "Le § 4.26 étendu, le § 4.27 (profils d'aire), la section sur la hauteur et le timbre dans une famille d'ordre 18 de 256 grilles, et le dossier supplement-ordre18-ecoute/. Les sonifications sont des calculs, non des mesures physiques.",
+            "en": "Section 4.26 extended, section 4.27 (area profiles), the section on pitch and timbre in an order-18 family of 256 grids, and the folder supplement-ordre18-ecoute/. The sonifications are computations, not physical measurements."
+          },
+          "statut": {
+            "code": "rapporte",
+            "brut": "[rapporte]"
+          },
+          "scripts": [],
+          "lexique": [],
+          "source": "fiche Zenodo 24631961 (version 2.16) et son README, « Kept from 2.15 »"
+        },
+        {
+          "id": "q-004",
+          "theme": {
+            "fr": "Les quatre miroirs (§ 4.28)",
+            "en": "The four mirrors (section 4.28)",
+            "code": "B"
+          },
+          "q": {
+            "fr": "Quelle étude la section 4.28 mène-t-elle ?",
+            "en": "What study does section 4.28 carry out?"
+          },
+          "r": {
+            "fr": "Une étude discrète des grilles 12 × 12 périodiques à trois couleurs ayant quatre axes de miroir, pour deux placements des axes sur le tore. Les spectres décrivent des grilles périodiques ; les résultats nodaux continus concernent les fonctions propres du carré.",
+            "en": "A discrete study of periodic 12 × 12 three-colour grids with four mirror axes, for two placements of the axes on the torus. The spectra describe periodic grids; the continuous nodal results concern the eigenfunctions of the square."
+          },
+          "statut": {
+            "code": "rapporte",
+            "brut": "[rapporte]"
+          },
+          "scripts": [],
+          "lexique": [
+            "quatre-miroirs"
+          ],
+          "source": "fiche Zenodo 24631961 (version 2.16) et son README"
+        },
+        {
+          "id": "q-005",
+          "theme": {
+            "fr": "Les quatre miroirs (§ 4.28)",
+            "en": "The four mirrors (section 4.28)",
+            "code": "B"
+          },
+          "q": {
+            "fr": "Combien de formes donnent les deux placements des axes ?",
+            "en": "How many forms do the two axis placements give?"
+          },
+          "r": {
+            "fr": "Après la lecture binaire et l'identification des translations du tore, 288 formes pour les axes entre les cases et 3 200 formes pour les axes par le milieu des cases, soit 3 488 formes au total.",
+            "en": "After the binary reading and the identification of torus translations, 288 forms for axes between cells and 3,200 forms for axes through cell centres, 3,488 forms in all."
+          },
+          "statut": {
+            "code": "rapporte",
+            "brut": "[rapporte]"
+          },
+          "scripts": [],
+          "lexique": [
+            "quatre-miroirs"
+          ],
+          "source": "fiche Zenodo 24631961 (version 2.16) et son README"
+        },
+        {
+          "id": "q-006",
+          "theme": {
+            "fr": "Les quatre miroirs (§ 4.28)",
+            "en": "The four mirrors (section 4.28)",
+            "code": "B"
+          },
+          "q": {
+            "fr": "Combien de positions de pic de Fourier dominant les 3 488 formes atteignent-elles ?",
+            "en": "How many dominant Fourier peak positions do the 3,488 forms attain?"
+          },
+          "r": {
+            "fr": "17 des 27 positions possibles. Ce compte est celui de la fiche Zenodo ; aucun script indexé du site ne le recalcule.",
+            "en": "17 of the 27 possible positions. This count is the one given in the Zenodo record; no indexed script of the site recomputes it."
+          },
+          "statut": {
+            "code": "rapporte",
+            "brut": "[rapporte]"
+          },
+          "scripts": [],
+          "lexique": [],
+          "source": "fiche Zenodo 24631961 (version 2.16) et son README"
+        },
+        {
+          "id": "q-007",
+          "theme": {
+            "fr": "Les quatre miroirs (§ 4.28)",
+            "en": "The four mirrors (section 4.28)",
+            "code": "B"
+          },
+          "q": {
+            "fr": "Combien de grilles sous-jacentes et combien de cubes affines ?",
+            "en": "How many underlying grids and how many affine cubes?"
+          },
+          "r": {
+            "fr": "6 976 grilles, qui se répartissent en 20 cubes de retournements unitaires ; un retournement est une paire d'orbites échangées par le demi-décalage. L'ensemble n'est pas fermé pour le produit XOR, par un argument de parité.",
+            "en": "6,976 grids, forming 20 affine cubes of unit inversions; an inversion is a pair of orbits exchanged by the half-shift. The set is not closed under the XOR product, by a parity argument."
+          },
+          "statut": {
+            "code": "rapporte",
+            "brut": "[rapporte]"
+          },
+          "scripts": [],
+          "lexique": [
+            "demi-decalage-demi-periode"
+          ],
+          "source": "fiche Zenodo 24631961 (version 2.16) et son README"
+        },
+        {
+          "id": "q-008",
+          "theme": {
+            "fr": "Les quatre miroirs (§ 4.28)",
+            "en": "The four mirrors (section 4.28)",
+            "code": "B"
+          },
+          "q": {
+            "fr": "Que sont les 109 familles de 64 grilles ?",
+            "en": "What are the 109 families of 64 grids?"
+          },
+          "r": {
+            "fr": "Le regroupement des unités mobiles donne 109 familles de 64 grilles, dont 100 ont leurs miroirs par le milieu des cases. Chaque famille admet un code à six traits.",
+            "en": "Grouping the mobile units gives 109 families of 64 grids, of which 100 have mirrors through cell centres. Each family admits a six-trait code."
+          },
+          "statut": {
+            "code": "rapporte",
+            "brut": "[rapporte]"
+          },
+          "scripts": [],
+          "lexique": [],
+          "source": "fiche Zenodo 24631961 (version 2.16) et son README"
+        },
+        {
+          "id": "q-009",
+          "theme": {
+            "fr": "Les quatre miroirs (§ 4.28)",
+            "en": "The four mirrors (section 4.28)",
+            "code": "B"
+          },
+          "q": {
+            "fr": "Comment fonctionne le code à six traits ?",
+            "en": "How does the six-trait code work?"
+          },
+          "r": {
+            "fr": "Changer un trait échange deux teintes sur exactement 16 cases ; complémenter les six traits réalise le demi-décalage.",
+            "en": "Changing one trait exchanges two tints on exactly 16 cells; complementing all six traits implements the half-shift."
+          },
+          "statut": {
+            "code": "rapporte",
+            "brut": "[rapporte]"
+          },
+          "scripts": [],
+          "lexique": [
+            "demi-decalage-demi-periode"
+          ],
+          "source": "fiche Zenodo 24631961 (version 2.16) et son README"
+        },
+        {
+          "id": "q-010",
+          "theme": {
+            "fr": "Les quatre miroirs (§ 4.28)",
+            "en": "The four mirrors (section 4.28)",
+            "code": "B"
+          },
+          "q": {
+            "fr": "Que donne l'exigence de six niveaux équilibrés de 24 cases ?",
+            "en": "What does requiring six balanced levels of 24 cells give?"
+          },
+          "r": {
+            "fr": "672 formes, dont 32 formes historiques et 640 formes par le milieu des cases. Les 640 ont la classe (6, 6) pour seul pic de Fourier dominant.",
+            "en": "672 forms, of which 32 historical forms and 640 cell-centred forms. All 640 have (6, 6) as their sole dominant Fourier peak class."
+          },
+          "statut": {
+            "code": "rapporte",
+            "brut": "[rapporte]"
+          },
+          "scripts": [],
+          "lexique": [],
+          "source": "fiche Zenodo 24631961 (version 2.16) et son README"
+        },
+        {
+          "id": "q-011",
+          "theme": {
+            "fr": "Limites et questions ouvertes",
+            "en": "Limits and open questions",
+            "code": "C"
+          },
+          "q": {
+            "fr": "Ces spectres sont-ils ceux d'une plaque vibrante ?",
+            "en": "Are these spectra those of a vibrating plate?"
+          },
+          "r": {
+            "fr": "Non. Ils décrivent des grilles de couleurs périodiques ; les résultats nodaux continus concernent les fonctions propres du carré dans les conditions aux limites énoncées. Aucune mesure sur une plaque n'est rapportée.",
+            "en": "No. They describe periodic colour grids; the continuous nodal results concern the eigenfunctions of the square under the stated boundary conditions. No measurement on a plate is reported."
+          },
+          "statut": {
+            "code": "rapporte",
+            "brut": "[rapporte]"
+          },
+          "scripts": [],
+          "lexique": [],
+          "source": "fiche Zenodo 24631961 (version 2.16) et son README"
+        },
+        {
+          "id": "q-012",
+          "theme": {
+            "fr": "Limites et questions ouvertes",
+            "en": "Limits and open questions",
+            "code": "C"
+          },
+          "q": {
+            "fr": "L'injectivité spectrale au-delà du côté douze est-elle démontrée ?",
+            "en": "Is spectral injectivity beyond side twelve proved?"
+          },
+          "r": {
+            "fr": "Non : elle reste ouverte, comme toute mesure sur une plaque. Les comptes spectraux portent sur des corpus finis.",
+            "en": "No: it remains open, as does any measurement on a plate. The spectral counts concern finite corpora."
+          },
+          "statut": {
+            "code": "ouvert",
+            "brut": "[ouvert]"
+          },
+          "scripts": [],
+          "lexique": [],
+          "source": "fiche Zenodo 24631961 (version 2.16) et son README"
+        },
+        {
+          "id": "q-013",
+          "theme": {
+            "fr": "Limites et questions ouvertes",
+            "en": "Limits and open questions",
+            "code": "C"
+          },
+          "q": {
+            "fr": "Quelles licences s'appliquent au dépôt ?",
+            "en": "Which licences apply to the deposit?"
+          },
+          "r": {
+            "fr": "Textes et figures sous CC BY 4.0 ; code sous AGPL v3 ; les fichiers de données de supplement-quatre-axes/ sous CC BY-NC 4.0, comme le dépôt des 288 formes.",
+            "en": "Texts and figures under CC BY 4.0; code under AGPL v3; the data files of supplement-quatre-axes/ under CC BY-NC 4.0, as the 288-form deposit."
+          },
+          "statut": {
+            "code": "rapporte",
+            "brut": "[rapporte]"
+          },
+          "scripts": [],
+          "lexique": [],
+          "source": "fiche Zenodo 24631961 (version 2.16) et son README"
+        }
+      ],
+      "mots_cles": [
+        {
+          "terme": {
+            "fr": "figures de Chladni",
+            "en": "Chladni figures",
+            "es": "figuras de Chladni"
+          },
+          "categorie": "standard",
+          "synonymes": [
+            "figures acoustiques",
+            "lignes nodales",
+            "Chladni patterns",
+            "nodal lines"
+          ]
+        },
+        {
+          "terme": {
+            "fr": "modes propres",
+            "en": "eigenmodes",
+            "es": "modos propios"
+          },
+          "categorie": "standard",
+          "synonymes": [
+            "fonctions propres",
+            "vibrations du carré",
+            "square eigenfunctions"
+          ]
+        },
+        {
+          "terme": {
+            "fr": "grammaire d'axes Jacquard",
+            "en": "Jacquard axis grammar",
+            "es": "gramática de ejes Jacquard"
+          },
+          "categorie": "vocabulaire",
+          "synonymes": [
+            "axes Jacquard",
+            "grammaire des axes",
+            "axis grammar"
+          ]
+        },
+        {
+          "terme": {
+            "fr": "cycles de Tchebychev",
+            "en": "Chebyshev cycles",
+            "es": "ciclos de Chebyshev"
+          },
+          "categorie": "standard",
+          "synonymes": [
+            "polynômes de Tchebychev",
+            "Chebyshev polynomials",
+            "Chebychev"
+          ]
+        },
+        {
+          "terme": {
+            "fr": "condensation cyclotomique",
+            "en": "cyclotomic condensation"
+          },
+          "categorie": "standard",
+          "synonymes": [
+            "racines de l'unité",
+            "cyclotomic",
+            "roots of unity"
+          ]
+        },
+        {
+          "terme": {
+            "fr": "classification spectrale de période N",
+            "en": "period-N spectral classification"
+          },
+          "categorie": "standard",
+          "synonymes": [
+            "spectre de période N",
+            "classification des spectres",
+            "spectral classification"
+          ]
+        },
+        {
+          "terme": {
+            "fr": "quatre miroirs",
+            "en": "four mirrors",
+            "es": "cuatro espejos"
+          },
+          "categorie": "vocabulaire",
+          "synonymes": [
+            "quatre axes",
+            "four-axis tilings",
+            "pavages à quatre miroirs"
+          ],
+          "lexique": "quatre-miroirs"
+        },
+        {
+          "terme": {
+            "fr": "pavages à quatre miroirs",
+            "en": "four-mirror tilings"
+          },
+          "categorie": "corpus",
+          "synonymes": [
+            "section 4.28",
+            "grilles 12 × 12 à trois couleurs",
+            "12×12 three-colour grids"
+          ]
+        },
+        {
+          "terme": {
+            "fr": "3 488 formes",
+            "en": "3,488 forms"
+          },
+          "categorie": "corpus",
+          "synonymes": [
+            "3488 formes",
+            "288 et 3 200 formes",
+            "288 plus 3,200"
+          ]
+        },
+        {
+          "terme": {
+            "fr": "cubes affines",
+            "en": "affine cubes"
+          },
+          "categorie": "corpus",
+          "synonymes": [
+            "20 cubes",
+            "cubes de retournements",
+            "inversion cubes"
+          ]
+        },
+        {
+          "terme": {
+            "fr": "familles de 64 grilles",
+            "en": "families of 64 grids"
+          },
+          "categorie": "corpus",
+          "synonymes": [
+            "109 familles",
+            "famille d'un cube"
+          ]
+        },
+        {
+          "terme": {
+            "fr": "code à six traits",
+            "en": "six-trait code",
+            "es": "código de seis rasgos"
+          },
+          "categorie": "vocabulaire",
+          "synonymes": [
+            "six traits",
+            "six-bit code",
+            "code à 6 traits"
+          ]
+        },
+        {
+          "terme": {
+            "fr": "pic de Fourier dominant",
+            "en": "dominant Fourier peak"
+          },
+          "categorie": "standard",
+          "synonymes": [
+            "17 positions sur 27",
+            "pic spectral",
+            "Fourier peak class"
+          ]
+        },
+        {
+          "terme": {
+            "fr": "demi-décalage",
+            "en": "half-shift",
+            "es": "medio desplazamiento"
+          },
+          "categorie": "vocabulaire",
+          "synonymes": [
+            "décalage de moitié de période",
+            "half-period shift"
+          ],
+          "lexique": "demi-decalage-demi-periode"
+        },
+        {
+          "terme": {
+            "fr": "sonification",
+            "en": "sonification"
+          },
+          "categorie": "corpus",
+          "synonymes": [
+            "hauteur et timbre",
+            "pitch and timbre",
+            "famille d'ordre 18"
+          ]
+        },
+        {
+          "terme": {
+            "fr": "plaque de Chladni",
+            "en": "Chladni plate"
+          },
+          "categorie": "requete",
+          "synonymes": [
+            "sable sur plaque vibrante",
+            "vibrating plate",
+            "sand on a plate"
+          ]
+        },
+        {
+          "terme": {
+            "fr": "de quoi parle la note Chladni 2.16",
+            "en": "what is the Chladni note 2.16 about"
+          },
+          "categorie": "requete",
+          "synonymes": [
+            "Chladni note",
+            "axes and level sets"
+          ]
+        }
       ]
     },
     {
