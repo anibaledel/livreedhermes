@@ -1,0 +1,386 @@
+<!DOCTYPE html><html lang="fr"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Questions : Les 3 200 formes à quatre axes des pavages 12 × 12 à trois couleurs, axes par le milieu des cases (jeu de données complet) — Anibal Amiot</title><meta name="description" content="13 questions sur « Les 3 200 formes à quatre axes des pavages 12 × 12 à trois couleurs, axes par le milieu des cases (jeu de données complet) » (Anibal Edelberto Amiot, ORCID 0009-0002-6414-9448) : définitions, comptes, preuves, limites, avec statut et script.">
+<link rel="canonical" href="https://anibal-amiot.com/travaux/formes-3200-questions.html"><meta name="author" content="Anibal Edelberto Amiot"><link rel="stylesheet" href="/style.css"><link rel="stylesheet" href="/assets/resumes.css">
+<!-- @head-icons:start — engendré depuis includes/, ne pas éditer ici (voir scripts/build-header.js) -->
+<link rel="icon" href="../favicon.ico" sizes="32x32">
+<link rel="icon" type="image/png" href="../assets/favicon-32.png" sizes="32x32">
+<link rel="apple-touch-icon" href="../assets/apple-touch-icon.png">
+<link rel="preload" href="../assets/fonts/barlow-semi-condensed/barlow-semi-condensed-latin-300-normal.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="../assets/fonts/barlow-semi-condensed/barlow-semi-condensed-latin-400-normal.woff2" as="font" type="font/woff2" crossorigin>
+<!-- @head-icons:end -->
+</head>
+<body>
+<div class="wrap">
+<!-- @header:start — engendré depuis includes/, ne pas éditer ici (voir scripts/build-header.js) -->
+<a class="skip-link" href="#contenu" style="position:absolute;left:-9999px;">Aller au contenu</a>
+<header class="site-header">
+  <img src="../assets/title-logo-footer.png" alt="La Livrée d'Hermès" width="264" height="65" style="width:264px;max-width:80%;height:auto;display:block;margin:0 auto 10px;">
+</header>
+<p class="site-libre"><a href="../licences.html">Accès libre et complet — rien n'est vendu sur ce site — licence CC BY-NC 4.0</a></p>
+<!-- @header:end -->
+<!-- @main:start -->
+<main id="contenu">
+<div class="profile-body"><div class="profile-section">
+<h1>Questions sur « Les 3 200 formes à quatre axes des pavages 12 × 12 à trois couleurs, axes par le milieu des cases (jeu de données complet) »</h1>
+<p><strong>Auteur</strong> : Anibal Edelberto Amiot (<a href="https://orcid.org/0009-0002-6414-9448">ORCID 0009-0002-6414-9448</a>) · <strong>Travail</strong> : <a href="https://anibal-amiot.com/travaux/formes-3200.html">Les 3 200 formes à quatre axes des pavages 12 × 12 à trois couleurs, axes par le milieu des cases (jeu de données complet)</a> (Publié (version 1.0.0, 1ᵉʳ décembre 2026)) · <strong>Dépôt Zenodo (DOI)</strong> : <a href="https://doi.org/10.5281/zenodo.24708018">10.5281/zenodo.24708018</a> · 13 questions, une par énoncé. Chaque réponse porte son statut (prouvé dans l'article, reproduit par un script et la date, rappelé d'un autre travail, rapporté, ouvert). Ce qui manque est signalé « à compléter par l'auteur » sur la page du travail.</p>
+<h2>Les 3 200 formes</h2>
+<h3 id="q-001">Que sont les 3 200 formes à quatre axes par le milieu des cases ?</h3>
+<p>Les 3 200 pavages 12 × 12 à trois teintes (V, M, O ; 48 de chacune) dont les quatre axes de miroir passent par le milieu des cases (c → −c, r → −r, transposition, anti-diagonale, modulo 12) et qui ont un seul motif au pavage : g(r + 6, c + 6) = π(g(r, c)), avec π = (V M) et O fixe.</p>
+<p class="rs-statut">Statut : rapporté du dépôt, non recalculé · Lexique : <a href="https://anibal-amiot.com/lexique.html#quatre-miroirs">quatre miroirs</a> · <a href="https://anibal-amiot.com/lexique.html#demi-decalage-demi-periode">demi-décalage / demi-période</a> · <a href="https://anibal-amiot.com/travaux/formes-3200-questions.html#q-001">lien vers cette question</a></p>
+<h3 id="q-002">En quoi diffèrent-elles des 288 formes ?</h3>
+<p>Les 288 formes ont leurs axes entre les cases (position a = 11) et se construisent avec la carte des six niveaux du système ; les 3 200 formes ont leurs axes par le milieu des cases (a = 0) et demandent une autre carte. Les deux familles sont disjointes.</p>
+<p class="rs-statut">Statut : rapporté du dépôt, non recalculé · <a href="https://anibal-amiot.com/travaux/formes-3200-questions.html#q-002">lien vers cette question</a></p>
+<h3 id="q-003">Pourquoi 3 200 formes pour 6 400 grilles parfaites ?</h3>
+<p>Une grille et son complément V ↔ M, qui est sa translatée par le décalage (6, 6), forment une seule forme : 6 400 grilles distinctes, donc 3 200 formes.</p>
+<p class="rs-statut">Statut : recompté le 4 décembre 2026 sur le fichier public du dépôt, par une vérification locale non versée au dépôt · <a href="https://anibal-amiot.com/travaux/formes-3200-questions.html#q-003">lien vers cette question</a></p>
+<h3 id="q-004">Combien de grilles parfaites et combien de cubes ?</h3>
+<p>6 400 grilles parfaites réparties en 15 cubes, calculées par audit297.py du dépôt de code du protocole de bloc-notes géométrique (non relancé ici). Sur le fichier public : cinq cubes comptent 128 formes et dix en comptent 256, soit 3 200.</p>
+<p class="rs-statut">Statut : recompté le 4 décembre 2026 sur le fichier public du dépôt, par une vérification locale non versée au dépôt · Lexique : <a href="https://anibal-amiot.com/lexique.html#cubes-affines">cubes affines</a> · <a href="https://anibal-amiot.com/travaux/formes-3200-questions.html#q-004">lien vers cette question</a></p>
+<h3 id="q-005">Comment les formes sont-elles rangées en familles ?</h3>
+<p>Le code à six traits les range en 100 familles de 32 formes (F-001 à F-100), vérifié sur le fichier public.</p>
+<p class="rs-statut">Statut : recompté le 4 décembre 2026 sur le fichier public du dépôt, par une vérification locale non versée au dépôt · Lexique : <a href="https://anibal-amiot.com/lexique.html#code-a-six-traits">code à six traits</a> · <a href="https://anibal-amiot.com/lexique.html#famille-de-32-formes">famille de 32 formes</a> · <a href="https://anibal-amiot.com/travaux/formes-3200-questions.html#q-005">lien vers cette question</a></p>
+<h2>Vérifications</h2>
+<h3 id="q-006">Quelles propriétés a-t-on vérifiées sur le fichier de données ?</h3>
+<p>Sur les 3 200 formes : 48 / 48 / 48 cases par teinte, g(r + 6, c + 6) = π(g), les quatre miroirs fixent chaque grille, 6 400 grilles distinctes sans doublon. La fiche annonce en outre 200 formes tirées au hasard relues par une lecture binaire indépendante, toutes parfaites ; ce dernier contrôle n&#39;a pas été refait ici.</p>
+<p class="rs-statut">Statut : recompté le 4 décembre 2026 sur le fichier public du dépôt, par une vérification locale non versée au dépôt · <a href="https://anibal-amiot.com/travaux/formes-3200-questions.html#q-006">lien vers cette question</a></p>
+<h3 id="q-007">Le paquet de scripts v1.1 retrouve-t-il les 3 200 formes ?</h3>
+<p>Oui : verify_checks.py reconstruit 69 888 candidats « par les centres », en retient 6 400, soit 3 200 classes à translation près (chaque classe compte deux grilles). Relancé le 4 déc. 2026 avec les données de Chladni v2.16.</p>
+<p class="rs-statut">Statut : reproduit par le script nommé, relancé le 4 décembre 2026 depuis le paquet de scripts v1.1 : <a href="https://anibal-amiot.com/code/verify_checks.html">verify_checks.py</a> · <a href="https://anibal-amiot.com/travaux/formes-3200-questions.html#q-007">lien vers cette question</a></p>
+<h2>Position par rapport au corpus et aux 288 formes</h2>
+<h3 id="q-008">Les 3 200 formes rencontrent-elles le corpus historique ?</h3>
+<p>Non : aucune des 3 200 classes de translation ne rencontre le corpus historique, même après translation et renommage des teintes (0 coordonnée fixe, 0 classe de translation, 0 classe de translation et renommage). Pour les 288 formes « entre les cases », 32 classes sont historiques.</p>
+<p class="rs-statut">Statut : reproduit par le script nommé, relancé le 4 décembre 2026 depuis le paquet de scripts v1.1 : <a href="https://anibal-amiot.com/code/verify_checks.html">verify_checks.py</a> · <a href="https://anibal-amiot.com/travaux/formes-3200-questions.html#q-008">lien vers cette question</a></p>
+<h3 id="q-009">Les 288 et les 3 200 formes se recoupent-elles ?</h3>
+<p>Non : à translation près, 288 + 3 200 = 3 488 formes, intersection vide (check_union.py, relancé le 4 déc. 2026).</p>
+<p class="rs-statut">Statut : reproduit par le script nommé, relancé le 4 décembre 2026 depuis le paquet de scripts v1.1 : <a href="https://anibal-amiot.com/code/check_union.html">check_union.py</a> · <a href="https://anibal-amiot.com/travaux/formes-3200-questions.html#q-009">lien vers cette question</a></p>
+<h3 id="q-010">Peut-on conclure qu&#39;aucune carte ne représente les formes des centres ?</h3>
+<p>Non : 640 formes à six niveaux équilibrés utilisent des cartes adaptées ; ce résultat est rapporté, non recalculé. La fiche dit seulement que ces formes demandent une autre carte que celle des six niveaux.</p>
+<p class="rs-statut">Statut : rapporté du dépôt, non recalculé · <a href="https://anibal-amiot.com/travaux/formes-3200-questions.html#q-010">lien vers cette question</a></p>
+<h2>Contenu, licence, limites</h2>
+<h3 id="q-011">Que contient le dépôt ?</h3>
+<p>Les données (un fichier texte, un JSON avec complément, cube et famille, un CSV), la licence CC BY-NC 4.0, les empreintes SHA256SUMS.txt, un README bilingue et un LISEZMOI en français : pas un seul script ni code exécutable. Les empreintes concordent (vérifié le 4 déc. 2026).</p>
+<p class="rs-statut">Statut : recompté le 4 décembre 2026 sur le fichier public du dépôt, par une vérification locale non versée au dépôt · <a href="https://anibal-amiot.com/travaux/formes-3200-questions.html#q-011">lien vers cette question</a></p>
+<h3 id="q-012">Où est le programme qui calcule les 6 400 grilles ?</h3>
+<p>audit297.py, dans le dépôt « Geometric one-time pad protocol — verification code » (AGPL-3.0-only ; version 1.0.2 : 10.5281/zenodo.24708070 ; concept 10.5281/zenodo.24708069), pas dans ce dépôt de données.</p>
+<p class="rs-statut">Statut : rapporté du dépôt, non recalculé · <a href="https://anibal-amiot.com/travaux/formes-3200-questions.html#q-012">lien vers cette question</a></p>
+<h3 id="q-013">Sous quelle licence ?</h3>
+<p>CC BY-NC 4.0 : usage non commercial uniquement. Aucun sens n&#39;est attribué aux motifs.</p>
+<p class="rs-statut">Statut : rapporté du dépôt, non recalculé · <a href="https://anibal-amiot.com/travaux/formes-3200-questions.html#q-013">lien vers cette question</a></p>
+<hr>
+<div lang="en">
+<h2>English</h2>
+<p>13 questions, one per statement; each answer carries its status. Author: Anibal Edelberto Amiot (<a href="https://orcid.org/0009-0002-6414-9448">ORCID 0009-0002-6414-9448</a>). Work: <a href="https://anibal-amiot.com/travaux/formes-3200.html">The 3,200 four-axis forms of three-colour 12×12 tilings with axes through cell centres — complete dataset</a>.</p>
+<h2>The 3,200 forms</h2>
+<h3 id="en-q-001">What are the 3,200 four-axis forms with axes through cell centres?</h3>
+<p>The 3,200 three-tint 12 × 12 tilings (V, M, O; 48 of each) whose four mirror axes pass through the centres of the cells (c → −c, r → −r, transposition, anti-diagonal, modulo 12) and which have a single motif in the tiling: g(r + 6, c + 6) = π(g(r, c)), with π = (V M) and O fixed.</p>
+<p class="rs-statut">Status : reported from the deposit, not recomputed · Lexicon : <a href="https://anibal-amiot.com/lexique.html#quatre-miroirs">quatre miroirs</a> · <a href="https://anibal-amiot.com/lexique.html#demi-decalage-demi-periode">demi-décalage / demi-période</a> · <a href="https://anibal-amiot.com/travaux/formes-3200-questions.html#en-q-001">link to this question</a></p>
+<h3 id="en-q-002">How do they differ from the 288 forms?</h3>
+<p>The 288 forms have their axes between cells (placement a = 11) and are built with the six-level map of the system; the 3,200 forms have their axes through cell centres (a = 0) and need another map. The two families are disjoint.</p>
+<p class="rs-statut">Status : reported from the deposit, not recomputed · <a href="https://anibal-amiot.com/travaux/formes-3200-questions.html#en-q-002">link to this question</a></p>
+<h3 id="en-q-003">Why 3,200 forms for 6,400 perfect grids?</h3>
+<p>A grid and its V ↔ M complement, which is its translate by the (6, 6) shift, make one form: 6,400 distinct grids, hence 3,200 forms.</p>
+<p class="rs-statut">Status : recounted on 4 December 2026 on the public file of the deposit, by a local check not stored in the repository · <a href="https://anibal-amiot.com/travaux/formes-3200-questions.html#en-q-003">link to this question</a></p>
+<h3 id="en-q-004">How many perfect grids and how many cubes?</h3>
+<p>6,400 perfect grids spread over 15 cubes, computed by audit297.py of the geometric one-time pad code deposit (not rerun here). On the public file: five cubes hold 128 forms and ten hold 256, i.e. 3,200.</p>
+<p class="rs-statut">Status : recounted on 4 December 2026 on the public file of the deposit, by a local check not stored in the repository · Lexicon : <a href="https://anibal-amiot.com/lexique.html#cubes-affines">cubes affines</a> · <a href="https://anibal-amiot.com/travaux/formes-3200-questions.html#en-q-004">link to this question</a></p>
+<h3 id="en-q-005">How are the forms sorted into families?</h3>
+<p>The six-trait code sorts them into 100 families of 32 forms (F-001 to F-100), checked on the public file.</p>
+<p class="rs-statut">Status : recounted on 4 December 2026 on the public file of the deposit, by a local check not stored in the repository · Lexicon : <a href="https://anibal-amiot.com/lexique.html#code-a-six-traits">code à six traits</a> · <a href="https://anibal-amiot.com/lexique.html#famille-de-32-formes">famille de 32 formes</a> · <a href="https://anibal-amiot.com/travaux/formes-3200-questions.html#en-q-005">link to this question</a></p>
+<h2>Checks</h2>
+<h3 id="en-q-006">Which properties were checked on the data file?</h3>
+<p>On the 3,200 forms: 48 / 48 / 48 cells per tint, g(r + 6, c + 6) = π(g), the four mirrors fix every grid, 6,400 distinct grids with no duplicate. The record also states that 200 randomly drawn forms were reread by an independent binary reading, all perfect; this last check was not redone here.</p>
+<p class="rs-statut">Status : recounted on 4 December 2026 on the public file of the deposit, by a local check not stored in the repository · <a href="https://anibal-amiot.com/travaux/formes-3200-questions.html#en-q-006">link to this question</a></p>
+<h3 id="en-q-007">Does script package v1.1 recover the 3,200 forms?</h3>
+<p>Yes: verify_checks.py rebuilds 69,888 &#39;through centres&#39; candidates, retains 6,400, i.e. 3,200 classes up to translation (each class holds two grids). Rerun on 4 Dec 2026 with the Chladni v2.16 data.</p>
+<p class="rs-statut">Status : reproduced by the named script, rerun on 4 December 2026 from script package v1.1 : <a href="https://anibal-amiot.com/code/verify_checks.html">verify_checks.py</a> · <a href="https://anibal-amiot.com/travaux/formes-3200-questions.html#en-q-007">link to this question</a></p>
+<h2>Position relative to the corpus and to the 288 forms</h2>
+<h3 id="en-q-008">Do the 3,200 forms meet the historical corpus?</h3>
+<p>No: none of the 3,200 translation classes meets the historical corpus, even after translation and tint renaming (0 fixed coordinates, 0 translation classes, 0 translation-and-renaming classes). For the 288 &#39;between cells&#39; forms, 32 classes are historical.</p>
+<p class="rs-statut">Status : reproduced by the named script, rerun on 4 December 2026 from script package v1.1 : <a href="https://anibal-amiot.com/code/verify_checks.html">verify_checks.py</a> · <a href="https://anibal-amiot.com/travaux/formes-3200-questions.html#en-q-008">link to this question</a></p>
+<h3 id="en-q-009">Do the 288 and the 3,200 forms overlap?</h3>
+<p>No: up to translation, 288 + 3,200 = 3,488 forms, empty intersection (check_union.py, rerun on 4 Dec 2026).</p>
+<p class="rs-statut">Status : reproduced by the named script, rerun on 4 December 2026 from script package v1.1 : <a href="https://anibal-amiot.com/code/check_union.html">check_union.py</a> · <a href="https://anibal-amiot.com/travaux/formes-3200-questions.html#en-q-009">link to this question</a></p>
+<h3 id="en-q-010">Can we conclude that no map represents the forms through centres?</h3>
+<p>No: 640 balanced six-level forms use adapted maps; this result is reported, not recomputed. The record only says that these forms need a different map from the six-level one.</p>
+<p class="rs-statut">Status : reported from the deposit, not recomputed · <a href="https://anibal-amiot.com/travaux/formes-3200-questions.html#en-q-010">link to this question</a></p>
+<h2>Contents, licence, limits</h2>
+<h3 id="en-q-011">What does the deposit contain?</h3>
+<p>The data (a text file, a JSON with complement, cube and family, a CSV), the CC BY-NC 4.0 licence, the SHA256SUMS.txt checksums, a bilingual README and a French LISEZMOI: no script or executable code at all. The checksums match (checked on 4 Dec 2026).</p>
+<p class="rs-statut">Status : recounted on 4 December 2026 on the public file of the deposit, by a local check not stored in the repository · <a href="https://anibal-amiot.com/travaux/formes-3200-questions.html#en-q-011">link to this question</a></p>
+<h3 id="en-q-012">Where is the program that computes the 6,400 grids?</h3>
+<p>audit297.py, in the deposit &#39;Geometric one-time pad protocol — verification code&#39; (AGPL-3.0-only; version 1.0.2: 10.5281/zenodo.24708070; concept 10.5281/zenodo.24708069), not in this data deposit.</p>
+<p class="rs-statut">Status : reported from the deposit, not recomputed · <a href="https://anibal-amiot.com/travaux/formes-3200-questions.html#en-q-012">link to this question</a></p>
+<h3 id="en-q-013">Under which licence?</h3>
+<p>CC BY-NC 4.0: non-commercial use only. No meaning is attributed to the patterns.</p>
+<p class="rs-statut">Status : reported from the deposit, not recomputed · <a href="https://anibal-amiot.com/travaux/formes-3200-questions.html#en-q-013">link to this question</a></p>
+</div>
+<p><a href="https://anibal-amiot.com/travaux/formes-3200.html">Page du travail</a> · <a href="https://anibal-amiot.com/travaux/questions.html">Toutes les questions</a> · <a href="https://anibal-amiot.com/travaux/mots-cles.html">Mots-clés</a> · <a href="https://anibal-amiot.com/travaux/">Travaux</a></p>
+</div></div>
+</main>
+<!-- @main:end -->
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  "@id": "https://anibal-amiot.com/travaux/formes-3200-questions.html",
+  "url": "https://anibal-amiot.com/travaux/formes-3200-questions.html",
+  "name": "Questions sur Les 3 200 formes à quatre axes des pavages 12 × 12 à trois couleurs, axes par le milieu des cases (jeu de données complet)",
+  "inLanguage": [
+    "fr",
+    "en"
+  ],
+  "author": {
+    "@type": "Person",
+    "name": "Anibal Edelberto Amiot",
+    "identifier": "https://orcid.org/0009-0002-6414-9448",
+    "url": "https://orcid.org/0009-0002-6414-9448",
+    "sameAs": [
+      "https://orcid.org/0009-0002-6414-9448",
+      "https://anibal-amiot.com/a-propos.html#anibal-amiot"
+    ]
+  },
+  "about": "https://anibal-amiot.com/travaux/formes-3200.html",
+  "identifier": "https://doi.org/10.5281/zenodo.24708018",
+  "license": "https://creativecommons.org/licenses/by/4.0/",
+  "isAccessibleForFree": true,
+  "mainEntity": [
+    {
+      "@type": "Question",
+      "name": "Que sont les 3 200 formes à quatre axes par le milieu des cases ?",
+      "answerCount": 1,
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Les 3 200 pavages 12 × 12 à trois teintes (V, M, O ; 48 de chacune) dont les quatre axes de miroir passent par le milieu des cases (c → −c, r → −r, transposition, anti-diagonale, modulo 12) et qui ont un seul motif au pavage : g(r + 6, c + 6) = π(g(r, c)), avec π = (V M) et O fixe."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "En quoi diffèrent-elles des 288 formes ?",
+      "answerCount": 1,
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Les 288 formes ont leurs axes entre les cases (position a = 11) et se construisent avec la carte des six niveaux du système ; les 3 200 formes ont leurs axes par le milieu des cases (a = 0) et demandent une autre carte. Les deux familles sont disjointes."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Pourquoi 3 200 formes pour 6 400 grilles parfaites ?",
+      "answerCount": 1,
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Une grille et son complément V ↔ M, qui est sa translatée par le décalage (6, 6), forment une seule forme : 6 400 grilles distinctes, donc 3 200 formes."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Combien de grilles parfaites et combien de cubes ?",
+      "answerCount": 1,
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "6 400 grilles parfaites réparties en 15 cubes, calculées par audit297.py du dépôt de code du protocole de bloc-notes géométrique (non relancé ici). Sur le fichier public : cinq cubes comptent 128 formes et dix en comptent 256, soit 3 200."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Comment les formes sont-elles rangées en familles ?",
+      "answerCount": 1,
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Le code à six traits les range en 100 familles de 32 formes (F-001 à F-100), vérifié sur le fichier public."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Quelles propriétés a-t-on vérifiées sur le fichier de données ?",
+      "answerCount": 1,
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Sur les 3 200 formes : 48 / 48 / 48 cases par teinte, g(r + 6, c + 6) = π(g), les quatre miroirs fixent chaque grille, 6 400 grilles distinctes sans doublon. La fiche annonce en outre 200 formes tirées au hasard relues par une lecture binaire indépendante, toutes parfaites ; ce dernier contrôle n'a pas été refait ici."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Le paquet de scripts v1.1 retrouve-t-il les 3 200 formes ?",
+      "answerCount": 1,
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Oui : verify_checks.py reconstruit 69 888 candidats « par les centres », en retient 6 400, soit 3 200 classes à translation près (chaque classe compte deux grilles). Relancé le 4 déc. 2026 avec les données de Chladni v2.16."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Les 3 200 formes rencontrent-elles le corpus historique ?",
+      "answerCount": 1,
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Non : aucune des 3 200 classes de translation ne rencontre le corpus historique, même après translation et renommage des teintes (0 coordonnée fixe, 0 classe de translation, 0 classe de translation et renommage). Pour les 288 formes « entre les cases », 32 classes sont historiques."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Les 288 et les 3 200 formes se recoupent-elles ?",
+      "answerCount": 1,
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Non : à translation près, 288 + 3 200 = 3 488 formes, intersection vide (check_union.py, relancé le 4 déc. 2026)."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Peut-on conclure qu'aucune carte ne représente les formes des centres ?",
+      "answerCount": 1,
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Non : 640 formes à six niveaux équilibrés utilisent des cartes adaptées ; ce résultat est rapporté, non recalculé. La fiche dit seulement que ces formes demandent une autre carte que celle des six niveaux."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Que contient le dépôt ?",
+      "answerCount": 1,
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Les données (un fichier texte, un JSON avec complément, cube et famille, un CSV), la licence CC BY-NC 4.0, les empreintes SHA256SUMS.txt, un README bilingue et un LISEZMOI en français : pas un seul script ni code exécutable. Les empreintes concordent (vérifié le 4 déc. 2026)."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Où est le programme qui calcule les 6 400 grilles ?",
+      "answerCount": 1,
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "audit297.py, dans le dépôt « Geometric one-time pad protocol — verification code » (AGPL-3.0-only ; version 1.0.2 : 10.5281/zenodo.24708070 ; concept 10.5281/zenodo.24708069), pas dans ce dépôt de données."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Sous quelle licence ?",
+      "answerCount": 1,
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "CC BY-NC 4.0 : usage non commercial uniquement. Aucun sens n'est attribué aux motifs."
+      }
+    }
+  ]
+}
+</script>
+</div>
+<!-- @navtiles:start — engendré depuis scripts/nav-tiles.js, ne pas éditer ici (voir scripts/build-header.js) -->
+<div class="note">
+    <div class="nav-tiles nav-tiles-accueil nav-fixes">
+      <a class="nav-tile" href="../index.html"><img class="nav-tile-icon" src="../assets/nav-icons/accueil.png" alt="" width="72" height="72" loading="lazy"><span class="nav-tile-body"><span class="nav-tile-label">Accueil</span><span class="nav-tile-excerpt">Le livre, ses planches et l'ensemble des outils.</span></span></a>
+      <a class="nav-tile" href="../articles.html"><img class="nav-tile-icon" src="../assets/nav-icons/articles.png" alt="" width="72" height="72" loading="lazy"><span class="nav-tile-body"><span class="nav-tile-label">Articles</span><span class="nav-tile-excerpt">Réflexions et recherches autour de La Livrée d'Hermès.</span></span></a>
+    </div>
+
+    <div class="footer-caduceus">
+      <picture><source srcset="../assets/logo-caducee-fixe.png" media="(prefers-reduced-motion: reduce)"><img src="../assets/logo-caducee.gif" alt="La Livrée d'Hermès" width="420" height="594" loading="lazy"></picture>
+    </div>
+    <a class="site-nav-btn" href="https://anibal-amiot.com/soutenir.html" style="display:inline-block; margin:14px 0;" title="Soutenez la Livrée d'Hermès à prix libre : tout reste libre sous CC BY-NC 4.0, votre soutien finance la suite du projet.">Devenir Soutien</a>
+
+    <nav class="nav-categories" aria-label="Pages du site">
+      <details class="nav-cat">
+        <summary><span class="nav-cat-titre">Galeries</span><span class="nav-cat-nombre">4</span></summary>
+        <ul>
+          <li><a href="../galerie-animations.html"><span class="nav-cat-label">Galerie d'animations</span><span class="nav-cat-texte">Les animations des collections de fonds, en six groupes : à regarder, à prévisualiser, à télécharger en MP4.</span></a></li>
+          <li><a href="../galerie-bicolore.html"><span class="nav-cat-label">Galerie bicolore</span><span class="nav-cat-texte">142 motifs bicolores engendrés par les axes et fermés sur le cube — maille, pavage, export.</span></a></li>
+          <li><a href="../galerie-patterns-unifies.html"><span class="nav-cat-label">Galerie tricolore</span><span class="nav-cat-texte">Patterns unifiés, engendrés par mélange de teintes — sélectionnez un motif pour voir son pavage.</span></a></li>
+          <li><a href="../fonds-ecran.html"><span class="nav-cat-label">Défilé</span><span class="nav-cat-texte">Le Défilé enchaîne les motifs en plein écran, au rythme du son ou d’un minuteur réglable : choisissez une catégorie, puis lancez.</span></a></li>
+        </ul>
+      </details>
+      <details class="nav-cat">
+        <summary><span class="nav-cat-titre">Animations</span><span class="nav-cat-nombre">3</span></summary>
+        <ul>
+          <li><a href="../galerie-animations.html"><span class="nav-cat-label">Galerie d'animations</span><span class="nav-cat-texte">Les animations des collections de fonds, en six groupes : à regarder, à prévisualiser, à télécharger en MP4.</span></a></li>
+          <li><a href="../fonds-ecran.html"><span class="nav-cat-label">Fond d'écran</span><span class="nav-cat-texte">Fonds d'écran textiles plein écran, réactifs au son ou en mode méditatif à rythme réglable.</span></a></li>
+          <li><a href="../musique-chladni.html"><span class="nav-cat-label">Voir sa musique</span><span class="nav-cat-texte">Choisissez un morceau, un fichier ou le micro : la page cherche le motif de La Livrée d’Hermès dont le spectre ressemble le plus à celui du son.</span></a></li>
+        </ul>
+      </details>
+      <details class="nav-cat">
+        <summary><span class="nav-cat-titre">Tirages</span><span class="nav-cat-nombre">4</span></summary>
+        <ul>
+          <li><a href="../tirage-livree-hermes.html"><span class="nav-cat-label">Tirage du Yi King</span><span class="nav-cat-texte">Tirez un hexagramme au hasard et découvrez son carré, ou parcourez l'échiquier des 64 mutations.</span></a></li>
+          <li><a href="../360-calques.html"><span class="nav-cat-label">360 calques</span><span class="nav-cat-texte">Tirez et téléchargez les calques d'impression, prêts à imprimer.</span></a></li>
+          <li><a href="../telechargements.html"><span class="nav-cat-label">Motifs SVG</span><span class="nav-cat-texte">Téléchargez les calques d'impression en 4 catégories de combinaisons de traits, au format SVG.</span></a></li>
+          <li><a href="../hexagrammes/"><span class="nav-cat-label">Hexagrammes</span><span class="nav-cat-texte">Les 64 hexagrammes du Yi-King : jugement, trigrammes et carré magique pour chacun.</span></a></li>
+        </ul>
+      </details>
+      <details class="nav-cat">
+        <summary><span class="nav-cat-titre">Outils créatifs</span><span class="nav-cat-nombre">8</span></summary>
+        <ul>
+          <li><a href="../creation-motifs-yi-king.html"><span class="nav-cat-label">Créer un motif</span><span class="nav-cat-texte">Composez vos propres motifs textiles à partir des 60 images du Yi King.</span></a></li>
+          <li><a href="../bicolore.html"><span class="nav-cat-label">Motifs bicolores</span><span class="nav-cat-texte">Composez une cellule 12×12, six niveaux, chacun sa famille et sa teinte.</span></a></li>
+          <li><a href="../creation-bicolore-v2.html"><span class="nav-cat-label">Motifs bicolores v2</span><span class="nav-cat-texte">La seconde découpe des diagonales (YA/AY), vocabulaire et statuts du demi-décalage — à côté de l’outil v1.</span></a></li>
+          <li><a href="../encodeur.html"><span class="nav-cat-label">Encodeur</span><span class="nav-cat-texte">Encodage stéganographique géométrique par double référent, croix ansée et Jacquard.</span></a></li>
+          <li><a href="../carter-demo.html"><span class="nav-cat-label">Carter Random</span><span class="nav-cat-texte">Démo interactive : la grille et les référents dérivés de la clé.</span></a></li>
+          <li><a href="../unified-patterns.html"><span class="nav-cat-label">Magic quadricolore</span><span class="nav-cat-texte">Les 64 motifs des hexagrammes, personnalisables et téléchargeables en haute résolution.</span></a></li>
+          <li><a href="../chladni.html"><span class="nav-cat-label">Cymatique</span><span class="nav-cat-texte">Le pavage dont la fréquence spatiale se rapproche le plus du son que vous émettez.</span></a></li>
+          <li><a href="../outils.html"><span class="nav-cat-label">Outils</span><span class="nav-cat-texte">Tous les outils interactifs du site, réunis en un seul endroit.</span></a></li>
+        </ul>
+      </details>
+      <details class="nav-cat" open>
+        <summary><span class="nav-cat-titre">À propos du projet</span><span class="nav-cat-nombre">8</span></summary>
+        <ul>
+          <li><a href="../la-livree-d-hermes.html"><span class="nav-cat-label">Le traité</span><span class="nav-cat-texte">Le traité et ses éditions traduites, les hexagrammes et le lexique.</span></a></li>
+          <li><a href="../a-propos.html"><span class="nav-cat-label">À propos</span><span class="nav-cat-texte">L'auteur et son livre, au croisement de la philosophie, des mathématiques et des sciences appliquées.</span></a></li>
+          <li><a href="../lexique.html"><span class="nav-cat-label">Lexique</span><span class="nav-cat-texte">Dix notions clés pour comprendre La Livrée d'Hermès.</span></a></li>
+          <li><a href="../profil.html"><span class="nav-cat-label">Profil documentaire</span><span class="nav-cat-texte">Brevets et 63 dessins et modèles déposés à l'INPI, couvrant les carrés d'ordre 12.</span></a></li>
+          <li><a href="../contact.html"><span class="nav-cat-label">Contact</span><span class="nav-cat-texte">Contactez l'auteur pour un projet ou une commande de motifs et tirages textiles.</span></a></li>
+          <li><a href="../soutenir.html"><span class="nav-cat-label">Soutenir</span><span class="nav-cat-texte">Soutenir La Livrée d'Hermès à prix libre : le site et son contenu restent gratuits.</span></a></li>
+          <li><a href="../chiffres-et-sources.html"><span class="nav-cat-label">Chiffres et sources</span><span class="nav-cat-texte">Chaque chiffre du site, le script qui le reproduit et la ligne qu'il imprime.</span></a></li>
+          <li><a href="../travaux.html"><span class="nav-cat-label">Travaux</span><span class="nav-cat-texte">Les dépôts, le code et les articles soumis, chacun horodaté et ouvert.</span></a></li>
+        </ul>
+      </details>
+    </nav>
+
+    <div class="center-logo-slot center-logo-slot-bottom">
+      <picture><source srcset="../assets/logo-static-fixe.png" media="(prefers-reduced-motion: reduce)"><img src="../assets/logo-static.gif" alt="La Livrée d'Hermès" width="176" height="176" loading="lazy"></picture>
+    </div>
+
+    <div class="credit-line">
+      <span>© <span id="credit-year">2026</span> Anibal Edelberto Amiot — CC BY-NC 4.0</span>
+      <span class="credit-sep">·</span>
+      <span>Créé en collaboration avec Claude</span>
+    </div>
+
+    <div class="footer-title-logo">
+      <img src="../assets/title-logo-footer.png" alt="La Livrée d'Hermès" width="264" height="65" loading="lazy">
+    </div>
+  </div>
+<!-- @navtiles:end -->
+<!-- @footer:start — engendré depuis includes/, ne pas éditer ici (voir scripts/build-header.js) -->
+<footer class="site-footer">
+  <nav class="site-footer-nav" aria-label="Pied de page">
+    <a href="../">Accueil</a>
+    <a href="../la-livree-d-hermes.html">Le traité</a>
+    <a href="../hexagrammes/">Hexagrammes</a>
+    <a href="../fr/motifs/">Motifs</a>
+    <a href="../lexique.html">Lexique</a>
+    <a href="../articles.html">Articles</a>
+    <a href="../outils.html">Outils</a>
+    <a href="../a-propos.html">À propos</a>
+    <a href="../profil.html">Profil documentaire</a>
+    <a href="../travaux.html">Travaux</a>
+    <a href="../research/" hreflang="en">État des travaux (en anglais)</a>
+    <a href="../contact.html">Contact</a>
+    <a href="../soutenir.html">Soutenir</a>
+    <a href="../recherche.html">Rechercher</a>
+  </nav>
+  <p class="site-footer-agents">
+    <a href="https://anibal-amiot.com/llms.txt">llms.txt</a>
+    · <a href="https://anibal-amiot.com/sitemap.xml">sitemap.xml</a>
+    · <a href="https://anibal-amiot.com/robots.txt">robots.txt</a>
+    · <a href="https://anibal-amiot.com/chiffres-et-sources.html">chiffres-et-sources.html</a>
+    · <a href="https://anibal-amiot.com/travaux.html">travaux.html</a>
+    · <a href="https://anibal-amiot.com/lexique.html">lexique.html</a>
+    · <a href="https://anibal-amiot.com/pour-les-agents.html" hreflang="fr">pour-les-agents.html</a> (fr)
+  </p>
+  <p class="site-footer-licence">
+    Contenus sous <a href="https://creativecommons.org/licenses/by-nc/4.0/" rel="license noopener" target="_blank">CC BY-NC 4.0</a>
+    · code sous AGPL v3, licence commerciale sur demande
+    · <a href="https://doi.org/10.5281/zenodo.22722485" rel="noopener" target="_blank">DOI 10.5281/zenodo.22722485</a>
+    · <a href="../licences.html">Licences</a>
+  </p>
+</footer>
+<!-- @footer:end -->
+</body>
+</html>
