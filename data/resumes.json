@@ -10704,12 +10704,12 @@
       "type": "note",
       "schema": "ScholarlyArticle",
       "titre": {
-        "fr": "Compte rendu de relecture — dossier Geo Pad 1.0.7, révision 9 (3 décembre 2026)",
-        "en": "Review report — Geo Pad dossier 1.0.7, revision 9 (3 December 2026)"
+        "fr": "Relecture indépendante par Gérald Kerma — dossier Geo Pad 1.0.7, révision 9 (3 décembre 2026)",
+        "en": "Independent review by Gérald Kerma — Geo Pad dossier 1.0.7, revision 9 (3 December 2026)"
       },
       "statut": {
-        "fr": "Compte rendu de 3 pages daté du 3 décembre 2026, signé « Gandalf » ; page de synthèse du site, avec la suite donnée par la révision 10 ; reçu le 9 décembre 2026",
-        "en": "Three-page report dated 3 December 2026, signed « Gandalf »; synthesis page of the site, with the follow-up given by revision 10; received on 9 December 2026",
+        "fr": "Relecture indépendante datée du 3 décembre 2026, version relue : dossier Geo Pad 1.0.7 révision 9 ; page de synthèse du site, avec la suite donnée par la révision 10 et son rejeu du 9 décembre 2026",
+        "en": "Independent review dated 3 December 2026, version reviewed: Geo Pad dossier 1.0.7 revision 9; synthesis page of the site, with the follow-up given by revision 10 and its replay of 9 December 2026",
         "date": "2026-12-03"
       },
       "doi_version": null,
@@ -10720,8 +10720,8 @@
       },
       "licence": null,
       "resume": {
-        "fr": "Le compte rendu relit le dossier Geo Pad 1.0.7 en révision 9, sans modifier ses fichiers : les 35 empreintes sont conformes, les quatorze contrôles passent, la sortie rejouée est identique au journal livré et la preuve de la distance d = 4b² est jugée correcte (d = 36 et rayon 17 à l'ordre 18, d = 100 et rayon 49 à l'ordre 30). Il liste sept points de présentation et d'emballage — versions, journal ancien, résultats non enregistrés, fichier manquant, doublon, licence, attribution — et rappelle les limites assumées du dossier. La révision 10 applique ces points sans modifier aucun résultat ; son contrôle a été rejoué le 9 décembre 2026.",
-        "en": "The report reviews the Geo Pad 1.0.7 dossier at revision 9 without modifying its files: the 35 checksums match, the fourteen checks pass, the replayed output is identical to the supplied log and the proof of the distance d = 4b² is judged correct (d = 36 and radius 17 at order 18, d = 100 and radius 49 at order 30). It lists seven points of presentation and packaging — versions, old log, unrecorded results, missing file, duplicate, licence, attribution — and recalls the declared limits of the dossier. Revision 10 applies these points without changing any result; its check was replayed on 9 December 2026."
+        "fr": "Gérald Kerma, relecteur humain indépendant (il n'a participé ni à l'écriture du code ni aux dossiers qu'il a relus), a relu le 3 décembre 2026 le dossier Geo Pad 1.0.7 en révision 9, sans modifier ses fichiers. Son jugement : le dossier est intègre et reproductible, la preuve de la distance d = 4b² tient (d = 36 et rayon 17 à l'ordre 18, d = 100 et rayon 49 à l'ordre 30), et sept points de présentation et d'emballage restent à corriger — versions, journal ancien, résultats non enregistrés, fichier manquant, doublon, licence, attribution. Cette page sépare ce qu'il a jugé de ce que le script run_all.py --verifie a reproduit : la révision 10, qui applique ses sept points sans modifier aucun résultat, a été rejouée le 9 décembre 2026 (quatorze contrôles, journal identique au journal du dossier). Le document de Gérald Kerma porte la signature « Gandalf ».",
+        "en": "Gérald Kerma, an independent human reviewer (he took no part in writing the code or the dossiers he reviewed), reviewed the Geo Pad dossier 1.0.7 at revision 9 on 3 December 2026, without modifying its files. His judgement: the dossier is sound and reproducible, the proof of the distance d = 4b² holds (d = 36 and radius 17 at order 18, d = 100 and radius 49 at order 30), and seven points of presentation and packaging remain to be fixed — versions, old log, unrecorded results, missing file, duplicate, licence, attribution. This page separates what he judged from what the script run_all.py --verifie reproduced: revision 10, which applies his seven points without changing any result, was replayed on 9 December 2026 (fourteen checks, log identical to the dossier's log). Gérald Kerma's document is signed « Gandalf »."
       },
       "nombres": [],
       "termes": [
@@ -10733,25 +10733,24 @@
       ],
       "scripts": [],
       "a_completer": [
-        "l'auteur confirme la publication de ce compte rendu sur le site (page de synthèse, PDF conservé dans docs/sources/2026-12-03/)",
-        "l'identité de l'auteur du compte rendu (« Gandalf » est la signature du document)",
+        "publication de cette page autorisée par l'auteur du site le 9 décembre 2026 ; Gérald Kerma n'a pas relu cette page de synthèse",
         "la deuxième copie du compte rendu annoncée : non reçue, aucune comparaison faite"
       ],
       "questions": [
         {
           "id": "q-001",
           "theme": {
-            "fr": "Le compte rendu",
-            "en": "The review report",
+            "fr": "Ce que Gérald Kerma a jugé (relecture du 3 décembre 2026, révision 9)",
+            "en": "What Gérald Kerma judged (review of 3 December 2026, revision 9)",
             "code": "A"
           },
           "q": {
-            "fr": "Qu'est-ce que ce compte rendu de relecture ?",
-            "en": "What is this review report?"
+            "fr": "Qu'est-ce que cette relecture indépendante ?",
+            "en": "What is this independent review?"
           },
           "r": {
-            "fr": "Un document de 3 pages daté du 3 décembre 2026 et signé « Gandalf », qui relit le dossier Geo Pad 1.0.7 en révision 9 (archive dossier-geo-pad-rev9.zip, 44 entrées, datée du 1er décembre 2026), sans modifier les fichiers. Une copie est conservée dans docs/sources/2026-12-03/compte-rendu-relecture-geo-pad-rev9.pdf.",
-            "en": "A 3-page document dated 3 December 2026 and signed « Gandalf », which reviews the Geo Pad 1.0.7 dossier at revision 9 (archive dossier-geo-pad-rev9.zip, 44 entries, dated 1 December 2026), without modifying the files. A copy is kept in docs/sources/2026-12-03/compte-rendu-relecture-geo-pad-rev9.pdf."
+            "fr": "Une relecture par Gérald Kerma, relecteur humain indépendant : il n'a participé ni à l'écriture du code ni aux dossiers qu'il a relus. Datée du 3 décembre 2026 (3 pages, signée « Gandalf »), elle porte sur le dossier Geo Pad 1.0.7 en révision 9 (archive dossier-geo-pad-rev9.zip, 44 entrées, datée du 1er décembre 2026), sans modifier les fichiers. Une copie est conservée dans docs/sources/2026-12-03/compte-rendu-relecture-geo-pad-rev9.pdf.",
+            "en": "A review by Gérald Kerma, an independent human reviewer: he took no part in writing the code or the dossiers he reviewed. Dated 3 December 2026 (3 pages, signed « Gandalf »), it covers the Geo Pad dossier 1.0.7 at revision 9 (archive dossier-geo-pad-rev9.zip, 44 entries, dated 1 December 2026), without modifying the files. A copy is kept in docs/sources/2026-12-03/compte-rendu-relecture-geo-pad-rev9.pdf."
           },
           "statut": {
             "code": "rapporte",
@@ -10764,17 +10763,17 @@
         {
           "id": "q-002",
           "theme": {
-            "fr": "Le compte rendu",
-            "en": "The review report",
+            "fr": "Ce que Gérald Kerma a jugé (relecture du 3 décembre 2026, révision 9)",
+            "en": "What Gérald Kerma judged (review of 3 December 2026, revision 9)",
             "code": "A"
           },
           "q": {
-            "fr": "Quel est le verdict ?",
-            "en": "What is the verdict?"
+            "fr": "Quel est le jugement de Gérald Kerma ?",
+            "en": "What is Gérald Kerma's judgement?"
           },
           "r": {
-            "fr": "La révision 9 est intègre et reproductible : les 35 empreintes sont bonnes, les 14 contrôles passent, la sortie rejouée est identique ligne à ligne au journal livré, et la preuve de la distance d = 4b² tient. Sept points de présentation et d'emballage restent à corriger avant diffusion ; aucun ne touche aux résultats.",
-            "en": "Revision 9 is sound and reproducible: the 35 checksums are correct, the 14 checks pass, the replayed output is identical line by line to the supplied log, and the proof of the distance d = 4b² holds. Seven points of presentation and packaging remain to be fixed before distribution; none touches the results."
+            "fr": "Selon Gérald Kerma, la révision 9 est intègre et reproductible : les 35 empreintes sont bonnes, les 14 contrôles passent, la sortie rejouée est identique ligne à ligne au journal livré, et la preuve de la distance d = 4b² tient. Sept points de présentation et d'emballage restent à corriger avant diffusion ; aucun ne touche aux résultats.",
+            "en": "According to Gérald Kerma, revision 9 is sound and reproducible: the 35 checksums are correct, the 14 checks pass, the replayed output is identical line by line to the supplied log, and the proof of the distance d = 4b² holds. Seven points of presentation and packaging remain to be fixed before distribution; none touches the results."
           },
           "statut": {
             "code": "rapporte",
@@ -10782,22 +10781,22 @@
           },
           "scripts": [],
           "lexique": [],
-          "source": "compte rendu de relecture du dossier Geo Pad 1.0.7 révision 9 (3 pages, daté du 3 décembre 2026) et CHANGES-rev10.md"
+          "source": "relecture indépendante de Gérald Kerma du dossier Geo Pad 1.0.7 révision 9 (3 pages, 3 décembre 2026) et CHANGES-rev10.md"
         },
         {
           "id": "q-003",
           "theme": {
-            "fr": "La preuve et les contrôles",
-            "en": "The proof and the checks",
-            "code": "B"
+            "fr": "Ce que Gérald Kerma a jugé (relecture du 3 décembre 2026, révision 9)",
+            "en": "What Gérald Kerma judged (review of 3 December 2026, revision 9)",
+            "code": "A"
           },
           "q": {
-            "fr": "Qu'est-ce qui a été vérifié ?",
-            "en": "What was checked?"
+            "fr": "Qu'est-ce que Gérald Kerma a vérifié ?",
+            "en": "What did Gérald Kerma check?"
           },
           "r": {
-            "fr": "Intégrité (sha256sum −c : 35 fichiers sur 35 conformes) ; reproduction (python code/run_all.py --verifie sur une copie, Python 3.13, NumPy 2.5 : 14 scripts sans échec, une minute) ; fidélité du journal (identique ligne à ligne, chemins neutralisés) ; données établies (resultats-etablis.json inchangé après exécution) ; lecture du code (bibliothèque standard, NumPy, SQLite, fichiers temporaires, aucun accès réseau).",
-            "en": "Integrity (sha256sum −c: 35 files out of 35 match); reproduction (python code/run_all.py --verifie on a copy, Python 3.13, NumPy 2.5: 14 scripts without failure, one minute); log fidelity (identical line by line, paths neutralised); established data (resultats-etablis.json unchanged after the run); code reading (standard library, NumPy, SQLite, temporary files, no network access)."
+            "fr": "Gérald Kerma a fait ces vérifications sur la révision 9 ; elles ne sont pas celles du rejeu de la révision 10 plus bas. Intégrité (sha256sum −c : 35 fichiers sur 35 conformes) ; reproduction (python code/run_all.py --verifie sur une copie, Python 3.13, NumPy 2.5 : 14 scripts sans échec, une minute) ; fidélité du journal (identique ligne à ligne, chemins neutralisés) ; données établies (resultats-etablis.json inchangé après exécution) ; lecture du code (bibliothèque standard, NumPy, SQLite, fichiers temporaires, aucun accès réseau).",
+            "en": "Gérald Kerma made these checks on revision 9; they are not those of the revision 10 replay below. Integrity (sha256sum −c: 35 files out of 35 match); reproduction (python code/run_all.py --verifie on a copy, Python 3.13, NumPy 2.5: 14 scripts without failure, one minute); log fidelity (identical line by line, paths neutralised); established data (resultats-etablis.json unchanged after the run); code reading (standard library, NumPy, SQLite, temporary files, no network access)."
           },
           "statut": {
             "code": "rapporte",
@@ -10805,13 +10804,59 @@
           },
           "scripts": [],
           "lexique": [],
-          "source": "compte rendu de relecture du dossier Geo Pad 1.0.7 révision 9 (3 pages, daté du 3 décembre 2026) et CHANGES-rev10.md"
+          "source": "relecture indépendante de Gérald Kerma du dossier Geo Pad 1.0.7 révision 9 (3 pages, 3 décembre 2026) et CHANGES-rev10.md"
+        },
+        {
+          "id": "q-005",
+          "theme": {
+            "fr": "Ce que Gérald Kerma a jugé (relecture du 3 décembre 2026, révision 9)",
+            "en": "What Gérald Kerma judged (review of 3 December 2026, revision 9)",
+            "code": "A"
+          },
+          "q": {
+            "fr": "Que dit la preuve du rayon de décodage ?",
+            "en": "What does the decoding-radius proof say?"
+          },
+          "r": {
+            "fr": "Selon Gérald Kerma, une seule paire modifiée change soit le nombre de paires CC, soit la parité des BA : H(x, y) ≥ 2 entre deux mots admissibles distincts. Le demi-décalage π retourne les douze orientations mobiles et préserve leur parité, donc H(x, π(y)) ≥ 2 aussi. Deux options différentes sur une paire changent ses deux blocs, soit 2b² cases, d'où une distance en cases d'au moins 4b². Le compte rendu juge la preuve correcte.",
+            "en": "According to Gérald Kerma, a single modified pair changes either the number of CC pairs or the parity of BA: H(x, y) ≥ 2 between two distinct admissible words. The half-shift π flips the twelve mobile orientations and preserves their parity, so H(x, π(y)) ≥ 2 as well. Two different options on a pair change its two blocks, 2b² cells, hence a distance in cells of at least 4b². The report judges the proof correct."
+          },
+          "statut": {
+            "code": "rapporte",
+            "brut": "[rapporte]"
+          },
+          "scripts": [],
+          "lexique": [],
+          "source": "relecture indépendante de Gérald Kerma du dossier Geo Pad 1.0.7 révision 9 (3 pages, 3 décembre 2026) et CHANGES-rev10.md"
+        },
+        {
+          "id": "q-009",
+          "theme": {
+            "fr": "Ce que Gérald Kerma a jugé (relecture du 3 décembre 2026, révision 9)",
+            "en": "What Gérald Kerma judged (review of 3 December 2026, revision 9)",
+            "code": "A"
+          },
+          "q": {
+            "fr": "Quels sont les sept points que Gérald Kerma demande de corriger ?",
+            "en": "Which seven points does Gérald Kerma ask to be fixed?"
+          },
+          "r": {
+            "fr": "(1) Versions incohérentes entre LISEZMOI.md et code/README.md ; (2) journal de contrôle ancien (chemins d'un répertoire de la révision 6) ; (3) résultats non enregistrés : neuf scripts sur quatorze écrivent le JSON, la parité paire n'y laisse aucune trace ; (4) table-solutions.csv absent, que parites3.py lit ; (5) doublon par l'empreinte SHA-256 entre code/NOTE-18-30.md et notes/assemblages-dossier47.md ; (6) licence : LICENSE de 41 lignes, pas le texte AGPL complet, et cinq fichiers Python sans en-tête SPDX ; (7) attribution : le README garde le nom et l'adresse électronique de l'auteur.",
+            "en": "(1) Inconsistent versions between LISEZMOI.md and code/README.md; (2) old check log (paths from a revision-6 directory); (3) unrecorded results: nine scripts out of fourteen write the JSON, the even parity leaves no trace; (4) table-solutions.csv missing, read by parites3.py; (5) duplicate by SHA-256 hash between code/NOTE-18-30.md and notes/assemblages-dossier47.md; (6) licence: a 41-line LICENSE, not the full AGPL text, and five Python files without an SPDX header; (7) attribution: the README keeps the author's name and e-mail address."
+          },
+          "statut": {
+            "code": "rapporte",
+            "brut": "[rapporte]"
+          },
+          "scripts": [],
+          "lexique": [],
+          "source": "relecture indépendante de Gérald Kerma du dossier Geo Pad 1.0.7 révision 9 (3 pages, 3 décembre 2026) et CHANGES-rev10.md"
         },
         {
           "id": "q-004",
           "theme": {
-            "fr": "La preuve et les contrôles",
-            "en": "The proof and the checks",
+            "fr": "Ce que run_all.py --verifie a reproduit (9 décembre 2026, révision 10)",
+            "en": "What run_all.py --verifie reproduced (9 December 2026, revision 10)",
             "code": "B"
           },
           "q": {
@@ -10819,8 +10864,8 @@
             "en": "Can the check be replayed on revision 10?"
           },
           "r": {
-            "fr": "Oui : sur une copie propre de la révision 10, sha256sum −c donne 37 fichiers sur 37 conformes et python code/run_all.py --verifie exécute les quatorze contrôles avec le code de sortie 0 en 51 s ; la sortie, chemins neutralisés, est identique ligne à ligne au journal du dossier (controles/run-review.log), hors la dernière ligne.",
-            "en": "Yes: on a clean copy of revision 10, sha256sum −c gives 37 files out of 37 matching and python code/run_all.py --verifie runs the fourteen checks with exit code 0 in 51 s; the output, paths neutralised, is identical line by line to the dossier's log (controles/run-review.log), apart from the last line."
+            "fr": "Ce rejeu est le nôtre, distinct de la relecture de Gérald Kerma. Oui : sur une copie propre de la révision 10, sha256sum −c donne 37 fichiers sur 37 conformes et python code/run_all.py --verifie exécute les quatorze contrôles avec le code de sortie 0 en 51 s ; la sortie, chemins neutralisés, est identique ligne à ligne au journal du dossier (controles/run-review.log), hors la dernière ligne.",
+            "en": "This replay is ours, distinct from Gérald Kerma's review. Yes: on a clean copy of revision 10, sha256sum −c gives 37 files out of 37 matching and python code/run_all.py --verifie runs the fourteen checks with exit code 0 in 51 s; the output, paths neutralised, is identical line by line to the dossier's log (controles/run-review.log), apart from the last line."
           },
           "statut": {
             "code": "reproduit",
@@ -10829,7 +10874,7 @@
           },
           "scripts": [],
           "lexique": [],
-          "source": "compte rendu de relecture du dossier Geo Pad 1.0.7 révision 9 (3 pages, daté du 3 décembre 2026) et CHANGES-rev10.md",
+          "source": "relecture indépendante de Gérald Kerma du dossier Geo Pad 1.0.7 révision 9 (3 pages, 3 décembre 2026) et CHANGES-rev10.md",
           "section": {
             "fr": "contrôle de la révision 10",
             "en": "check of revision 10"
@@ -10842,33 +10887,10 @@
           ]
         },
         {
-          "id": "q-005",
-          "theme": {
-            "fr": "La preuve et les contrôles",
-            "en": "The proof and the checks",
-            "code": "B"
-          },
-          "q": {
-            "fr": "Que dit la preuve du rayon de décodage ?",
-            "en": "What does the decoding-radius proof say?"
-          },
-          "r": {
-            "fr": "Une seule paire modifiée change soit le nombre de paires CC, soit la parité des BA : H(x, y) ≥ 2 entre deux mots admissibles distincts. Le demi-décalage π retourne les douze orientations mobiles et préserve leur parité, donc H(x, π(y)) ≥ 2 aussi. Deux options différentes sur une paire changent ses deux blocs, soit 2b² cases, d'où une distance en cases d'au moins 4b². Le compte rendu juge la preuve correcte.",
-            "en": "A single modified pair changes either the number of CC pairs or the parity of BA: H(x, y) ≥ 2 between two distinct admissible words. The half-shift π flips the twelve mobile orientations and preserves their parity, so H(x, π(y)) ≥ 2 as well. Two different options on a pair change its two blocks, 2b² cells, hence a distance in cells of at least 4b². The report judges the proof correct."
-          },
-          "statut": {
-            "code": "rapporte",
-            "brut": "[rapporte]"
-          },
-          "scripts": [],
-          "lexique": [],
-          "source": "compte rendu de relecture du dossier Geo Pad 1.0.7 révision 9 (3 pages, daté du 3 décembre 2026) et CHANGES-rev10.md"
-        },
-        {
           "id": "q-006",
           "theme": {
-            "fr": "La preuve et les contrôles",
-            "en": "The proof and the checks",
+            "fr": "Ce que run_all.py --verifie a reproduit (9 décembre 2026, révision 10)",
+            "en": "What run_all.py --verifie reproduced (9 December 2026, revision 10)",
             "code": "B"
           },
           "q": {
@@ -10886,7 +10908,7 @@
           },
           "scripts": [],
           "lexique": [],
-          "source": "compte rendu de relecture du dossier Geo Pad 1.0.7 révision 9 (3 pages, daté du 3 décembre 2026) et CHANGES-rev10.md",
+          "source": "relecture indépendante de Gérald Kerma du dossier Geo Pad 1.0.7 révision 9 (3 pages, 3 décembre 2026) et CHANGES-rev10.md",
           "section": {
             "fr": "preuve du rayon",
             "en": "radius proof"
@@ -10901,8 +10923,8 @@
         {
           "id": "q-007",
           "theme": {
-            "fr": "La preuve et les contrôles",
-            "en": "The proof and the checks",
+            "fr": "Ce que run_all.py --verifie a reproduit (9 décembre 2026, révision 10)",
+            "en": "What run_all.py --verifie reproduced (9 December 2026, revision 10)",
             "code": "B"
           },
           "q": {
@@ -10920,7 +10942,7 @@
           },
           "scripts": [],
           "lexique": [],
-          "source": "compte rendu de relecture du dossier Geo Pad 1.0.7 révision 9 (3 pages, daté du 3 décembre 2026) et CHANGES-rev10.md",
+          "source": "relecture indépendante de Gérald Kerma du dossier Geo Pad 1.0.7 révision 9 (3 pages, 3 décembre 2026) et CHANGES-rev10.md",
           "section": {
             "fr": "décodeur à parité paire",
             "en": "even-parity decoder"
@@ -10935,8 +10957,8 @@
         {
           "id": "q-008",
           "theme": {
-            "fr": "La preuve et les contrôles",
-            "en": "The proof and the checks",
+            "fr": "Ce que run_all.py --verifie a reproduit (9 décembre 2026, révision 10)",
+            "en": "What run_all.py --verifie reproduced (9 December 2026, revision 10)",
             "code": "B"
           },
           "q": {
@@ -10954,7 +10976,7 @@
           },
           "scripts": [],
           "lexique": [],
-          "source": "compte rendu de relecture du dossier Geo Pad 1.0.7 révision 9 (3 pages, daté du 3 décembre 2026) et CHANGES-rev10.md",
+          "source": "relecture indépendante de Gérald Kerma du dossier Geo Pad 1.0.7 révision 9 (3 pages, 3 décembre 2026) et CHANGES-rev10.md",
           "section": {
             "fr": "limites assumées (capacité)",
             "en": "declared limits (capacity)"
@@ -10967,33 +10989,10 @@
           ]
         },
         {
-          "id": "q-009",
-          "theme": {
-            "fr": "Les sept points et la révision 10",
-            "en": "The seven points and revision 10",
-            "code": "C"
-          },
-          "q": {
-            "fr": "Quels sont les sept points à corriger ?",
-            "en": "What are the seven points to fix?"
-          },
-          "r": {
-            "fr": "(1) Versions incohérentes entre LISEZMOI.md et code/README.md ; (2) journal de contrôle ancien (chemins d'un répertoire de la révision 6) ; (3) résultats non enregistrés : neuf scripts sur quatorze écrivent le JSON, la parité paire n'y laisse aucune trace ; (4) table-solutions.csv absent, que parites3.py lit ; (5) doublon par l'empreinte SHA-256 entre code/NOTE-18-30.md et notes/assemblages-dossier47.md ; (6) licence : LICENSE de 41 lignes, pas le texte AGPL complet, et cinq fichiers Python sans en-tête SPDX ; (7) attribution : le README garde le nom et l'adresse électronique de l'auteur.",
-            "en": "(1) Inconsistent versions between LISEZMOI.md and code/README.md; (2) old check log (paths from a revision-6 directory); (3) unrecorded results: nine scripts out of fourteen write the JSON, the even parity leaves no trace; (4) table-solutions.csv missing, read by parites3.py; (5) duplicate by SHA-256 hash between code/NOTE-18-30.md and notes/assemblages-dossier47.md; (6) licence: a 41-line LICENSE, not the full AGPL text, and five Python files without an SPDX header; (7) attribution: the README keeps the author's name and e-mail address."
-          },
-          "statut": {
-            "code": "rapporte",
-            "brut": "[rapporte]"
-          },
-          "scripts": [],
-          "lexique": [],
-          "source": "compte rendu de relecture du dossier Geo Pad 1.0.7 révision 9 (3 pages, daté du 3 décembre 2026) et CHANGES-rev10.md"
-        },
-        {
           "id": "q-010",
           "theme": {
-            "fr": "Les sept points et la révision 10",
-            "en": "The seven points and revision 10",
+            "fr": "La suite donnée : la révision 10",
+            "en": "The follow-up: revision 10",
             "code": "C"
           },
           "q": {
@@ -11015,8 +11014,8 @@
         {
           "id": "q-011",
           "theme": {
-            "fr": "Limites assumées",
-            "en": "Declared limits",
+            "fr": "Limites assumées par le dossier",
+            "en": "Limits declared by the dossier",
             "code": "D"
           },
           "q": {
@@ -11033,7 +11032,7 @@
           },
           "scripts": [],
           "lexique": [],
-          "source": "compte rendu de relecture du dossier Geo Pad 1.0.7 révision 9 (3 pages, daté du 3 décembre 2026) et CHANGES-rev10.md",
+          "source": "relecture indépendante de Gérald Kerma du dossier Geo Pad 1.0.7 révision 9 (3 pages, 3 décembre 2026) et CHANGES-rev10.md",
           "section": {
             "fr": "limites assumées par le dossier",
             "en": "limits declared by the dossier"
@@ -11041,6 +11040,30 @@
         }
       ],
       "mots_cles": [
+        {
+          "terme": {
+            "fr": "Gérald Kerma",
+            "en": "Gérald Kerma"
+          },
+          "categorie": "vocabulaire",
+          "synonymes": [
+            "Gandalf",
+            "relecteur indépendant",
+            "independent reviewer"
+          ]
+        },
+        {
+          "terme": {
+            "fr": "relecture indépendante",
+            "en": "independent review"
+          },
+          "categorie": "vocabulaire",
+          "synonymes": [
+            "relecture par un tiers",
+            "third-party review",
+            "revue du dossier"
+          ]
+        },
         {
           "terme": {
             "fr": "compte rendu de relecture",
