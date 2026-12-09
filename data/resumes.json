@@ -4959,8 +4959,468 @@
       ],
       "scripts": [],
       "a_completer": [
-        "script de l'auteur qui reproduit les 6 400 grilles et les 3 200 formes depuis ce dépôt (audit297.py est dans le dépôt de code du protocole de bloc-notes géométrique, 10.5281/zenodo.24708069 ; il n'est pas relancé ici)",
-        "relation avec les 288 formes « entre les cases » : les deux jeux sont réunis dans le paquet de scripts v1.1 (check_union.py : 288 + 3 200 = 3 488 formes, intersection vide)"
+        "script de l'auteur qui reproduit les 6 400 grilles et les 3 200 formes depuis ce dépôt (audit297.py est dans le dépôt de code du protocole de bloc-notes géométrique, 10.5281/zenodo.24708069 ; il n'est pas relancé ici)"
+      ],
+      "questions": [
+        {
+          "id": "q-001",
+          "theme": {
+            "fr": "Les 3 200 formes",
+            "en": "The 3,200 forms",
+            "code": "A"
+          },
+          "q": {
+            "fr": "Que sont les 3 200 formes à quatre axes par le milieu des cases ?",
+            "en": "What are the 3,200 four-axis forms with axes through cell centres?"
+          },
+          "r": {
+            "fr": "Les 3 200 pavages 12 × 12 à trois teintes (V, M, O ; 48 de chacune) dont les quatre axes de miroir passent par le milieu des cases (c → −c, r → −r, transposition, anti-diagonale, modulo 12) et qui ont un seul motif au pavage : g(r + 6, c + 6) = π(g(r, c)), avec π = (V M) et O fixe.",
+            "en": "The 3,200 three-tint 12 × 12 tilings (V, M, O; 48 of each) whose four mirror axes pass through the centres of the cells (c → −c, r → −r, transposition, anti-diagonal, modulo 12) and which have a single motif in the tiling: g(r + 6, c + 6) = π(g(r, c)), with π = (V M) and O fixed."
+          },
+          "statut": {
+            "code": "rapporte",
+            "brut": "[rapporte]"
+          },
+          "scripts": [],
+          "lexique": [
+            "quatre-miroirs",
+            "demi-decalage-demi-periode"
+          ],
+          "source": "fiche Zenodo 24708018 (version 1.0.0) et README du dépôt, n° 1"
+        },
+        {
+          "id": "q-002",
+          "theme": {
+            "fr": "Les 3 200 formes",
+            "en": "The 3,200 forms",
+            "code": "A"
+          },
+          "q": {
+            "fr": "En quoi diffèrent-elles des 288 formes ?",
+            "en": "How do they differ from the 288 forms?"
+          },
+          "r": {
+            "fr": "Les 288 formes ont leurs axes entre les cases (position a = 11) et se construisent avec la carte des six niveaux du système ; les 3 200 formes ont leurs axes par le milieu des cases (a = 0) et demandent une autre carte. Les deux familles sont disjointes.",
+            "en": "The 288 forms have their axes between cells (placement a = 11) and are built with the six-level map of the system; the 3,200 forms have their axes through cell centres (a = 0) and need another map. The two families are disjoint."
+          },
+          "statut": {
+            "code": "rapporte",
+            "brut": "[rapporte]"
+          },
+          "scripts": [],
+          "lexique": [],
+          "source": "fiche Zenodo 24708018 (version 1.0.0) et README du dépôt, n° 2"
+        },
+        {
+          "id": "q-003",
+          "theme": {
+            "fr": "Les 3 200 formes",
+            "en": "The 3,200 forms",
+            "code": "A"
+          },
+          "q": {
+            "fr": "Pourquoi 3 200 formes pour 6 400 grilles parfaites ?",
+            "en": "Why 3,200 forms for 6,400 perfect grids?"
+          },
+          "r": {
+            "fr": "Une grille et son complément V ↔ M, qui est sa translatée par le décalage (6, 6), forment une seule forme : 6 400 grilles distinctes, donc 3 200 formes.",
+            "en": "A grid and its V ↔ M complement, which is its translate by the (6, 6) shift, make one form: 6,400 distinct grids, hence 3,200 forms."
+          },
+          "statut": {
+            "code": "recompte",
+            "brut": "[recompte]"
+          },
+          "scripts": [],
+          "lexique": [],
+          "source": "fiche Zenodo 24708018 (version 1.0.0) et README du dépôt, n° 3"
+        },
+        {
+          "id": "q-004",
+          "theme": {
+            "fr": "Les 3 200 formes",
+            "en": "The 3,200 forms",
+            "code": "A"
+          },
+          "q": {
+            "fr": "Combien de grilles parfaites et combien de cubes ?",
+            "en": "How many perfect grids and how many cubes?"
+          },
+          "r": {
+            "fr": "6 400 grilles parfaites réparties en 15 cubes, calculées par audit297.py du dépôt de code du protocole de bloc-notes géométrique (non relancé ici). Sur le fichier public : cinq cubes comptent 128 formes et dix en comptent 256, soit 3 200.",
+            "en": "6,400 perfect grids spread over 15 cubes, computed by audit297.py of the geometric one-time pad code deposit (not rerun here). On the public file: five cubes hold 128 forms and ten hold 256, i.e. 3,200."
+          },
+          "statut": {
+            "code": "recompte",
+            "brut": "[recompte]"
+          },
+          "scripts": [],
+          "lexique": [
+            "cubes-affines"
+          ],
+          "source": "fiche Zenodo 24708018 (version 1.0.0) et README du dépôt, n° 4"
+        },
+        {
+          "id": "q-005",
+          "theme": {
+            "fr": "Les 3 200 formes",
+            "en": "The 3,200 forms",
+            "code": "A"
+          },
+          "q": {
+            "fr": "Comment les formes sont-elles rangées en familles ?",
+            "en": "How are the forms sorted into families?"
+          },
+          "r": {
+            "fr": "Le code à six traits les range en 100 familles de 32 formes (F-001 à F-100), vérifié sur le fichier public.",
+            "en": "The six-trait code sorts them into 100 families of 32 forms (F-001 to F-100), checked on the public file."
+          },
+          "statut": {
+            "code": "recompte",
+            "brut": "[recompte]"
+          },
+          "scripts": [],
+          "lexique": [
+            "code-a-six-traits",
+            "famille-de-32-formes"
+          ],
+          "source": "fiche Zenodo 24708018 (version 1.0.0) et README du dépôt, n° 5"
+        },
+        {
+          "id": "q-006",
+          "theme": {
+            "fr": "Vérifications",
+            "en": "Checks",
+            "code": "B"
+          },
+          "q": {
+            "fr": "Quelles propriétés a-t-on vérifiées sur le fichier de données ?",
+            "en": "Which properties were checked on the data file?"
+          },
+          "r": {
+            "fr": "Sur les 3 200 formes : 48 / 48 / 48 cases par teinte, g(r + 6, c + 6) = π(g), les quatre miroirs fixent chaque grille, 6 400 grilles distinctes sans doublon. La fiche annonce en outre 200 formes tirées au hasard relues par une lecture binaire indépendante, toutes parfaites ; ce dernier contrôle n'a pas été refait ici.",
+            "en": "On the 3,200 forms: 48 / 48 / 48 cells per tint, g(r + 6, c + 6) = π(g), the four mirrors fix every grid, 6,400 distinct grids with no duplicate. The record also states that 200 randomly drawn forms were reread by an independent binary reading, all perfect; this last check was not redone here."
+          },
+          "statut": {
+            "code": "recompte",
+            "brut": "[recompte]"
+          },
+          "scripts": [],
+          "lexique": [],
+          "source": "fiche Zenodo 24708018 (version 1.0.0) et README du dépôt, n° 6"
+        },
+        {
+          "id": "q-007",
+          "theme": {
+            "fr": "Vérifications",
+            "en": "Checks",
+            "code": "B"
+          },
+          "q": {
+            "fr": "Le paquet de scripts v1.1 retrouve-t-il les 3 200 formes ?",
+            "en": "Does script package v1.1 recover the 3,200 forms?"
+          },
+          "r": {
+            "fr": "Oui : verify_checks.py reconstruit 69 888 candidats « par les centres », en retient 6 400, soit 3 200 classes à translation près (chaque classe compte deux grilles). Relancé le 4 déc. 2026 avec les données de Chladni v2.16.",
+            "en": "Yes: verify_checks.py rebuilds 69,888 'through centres' candidates, retains 6,400, i.e. 3,200 classes up to translation (each class holds two grids). Rerun on 4 Dec 2026 with the Chladni v2.16 data."
+          },
+          "statut": {
+            "code": "script",
+            "brut": "[script]"
+          },
+          "scripts": [
+            "verify_checks"
+          ],
+          "lexique": [],
+          "source": "fiche Zenodo 24708018 (version 1.0.0) et README du dépôt, n° 7"
+        },
+        {
+          "id": "q-008",
+          "theme": {
+            "fr": "Position par rapport au corpus et aux 288 formes",
+            "en": "Position relative to the corpus and to the 288 forms",
+            "code": "C"
+          },
+          "q": {
+            "fr": "Les 3 200 formes rencontrent-elles le corpus historique ?",
+            "en": "Do the 3,200 forms meet the historical corpus?"
+          },
+          "r": {
+            "fr": "Non : aucune des 3 200 classes de translation ne rencontre le corpus historique, même après translation et renommage des teintes (0 coordonnée fixe, 0 classe de translation, 0 classe de translation et renommage). Pour les 288 formes « entre les cases », 32 classes sont historiques.",
+            "en": "No: none of the 3,200 translation classes meets the historical corpus, even after translation and tint renaming (0 fixed coordinates, 0 translation classes, 0 translation-and-renaming classes). For the 288 'between cells' forms, 32 classes are historical."
+          },
+          "statut": {
+            "code": "script",
+            "brut": "[script]"
+          },
+          "scripts": [
+            "verify_checks"
+          ],
+          "lexique": [],
+          "source": "fiche Zenodo 24708018 (version 1.0.0) et README du dépôt, n° 8"
+        },
+        {
+          "id": "q-009",
+          "theme": {
+            "fr": "Position par rapport au corpus et aux 288 formes",
+            "en": "Position relative to the corpus and to the 288 forms",
+            "code": "C"
+          },
+          "q": {
+            "fr": "Les 288 et les 3 200 formes se recoupent-elles ?",
+            "en": "Do the 288 and the 3,200 forms overlap?"
+          },
+          "r": {
+            "fr": "Non : à translation près, 288 + 3 200 = 3 488 formes, intersection vide (check_union.py, relancé le 4 déc. 2026).",
+            "en": "No: up to translation, 288 + 3,200 = 3,488 forms, empty intersection (check_union.py, rerun on 4 Dec 2026)."
+          },
+          "statut": {
+            "code": "script",
+            "brut": "[script]"
+          },
+          "scripts": [
+            "check_union"
+          ],
+          "lexique": [],
+          "source": "fiche Zenodo 24708018 (version 1.0.0) et README du dépôt, n° 9"
+        },
+        {
+          "id": "q-010",
+          "theme": {
+            "fr": "Position par rapport au corpus et aux 288 formes",
+            "en": "Position relative to the corpus and to the 288 forms",
+            "code": "C"
+          },
+          "q": {
+            "fr": "Peut-on conclure qu'aucune carte ne représente les formes des centres ?",
+            "en": "Can we conclude that no map represents the forms through centres?"
+          },
+          "r": {
+            "fr": "Non : 640 formes à six niveaux équilibrés utilisent des cartes adaptées ; ce résultat est rapporté, non recalculé. La fiche dit seulement que ces formes demandent une autre carte que celle des six niveaux.",
+            "en": "No: 640 balanced six-level forms use adapted maps; this result is reported, not recomputed. The record only says that these forms need a different map from the six-level one."
+          },
+          "statut": {
+            "code": "rapporte",
+            "brut": "[rapporte]"
+          },
+          "scripts": [],
+          "lexique": [],
+          "source": "fiche Zenodo 24708018 (version 1.0.0) et README du dépôt, n° 10"
+        },
+        {
+          "id": "q-011",
+          "theme": {
+            "fr": "Contenu, licence, limites",
+            "en": "Contents, licence, limits",
+            "code": "D"
+          },
+          "q": {
+            "fr": "Que contient le dépôt ?",
+            "en": "What does the deposit contain?"
+          },
+          "r": {
+            "fr": "Les données (un fichier texte, un JSON avec complément, cube et famille, un CSV), la licence CC BY-NC 4.0, les empreintes SHA256SUMS.txt, un README bilingue et un LISEZMOI en français : pas un seul script ni code exécutable. Les empreintes concordent (vérifié le 4 déc. 2026).",
+            "en": "The data (a text file, a JSON with complement, cube and family, a CSV), the CC BY-NC 4.0 licence, the SHA256SUMS.txt checksums, a bilingual README and a French LISEZMOI: no script or executable code at all. The checksums match (checked on 4 Dec 2026)."
+          },
+          "statut": {
+            "code": "recompte",
+            "brut": "[recompte]"
+          },
+          "scripts": [],
+          "lexique": [],
+          "source": "fiche Zenodo 24708018 (version 1.0.0) et README du dépôt, n° 11"
+        },
+        {
+          "id": "q-012",
+          "theme": {
+            "fr": "Contenu, licence, limites",
+            "en": "Contents, licence, limits",
+            "code": "D"
+          },
+          "q": {
+            "fr": "Où est le programme qui calcule les 6 400 grilles ?",
+            "en": "Where is the program that computes the 6,400 grids?"
+          },
+          "r": {
+            "fr": "audit297.py, dans le dépôt « Geometric one-time pad protocol — verification code » (AGPL-3.0-only ; version 1.0.2 : 10.5281/zenodo.24708070 ; concept 10.5281/zenodo.24708069), pas dans ce dépôt de données.",
+            "en": "audit297.py, in the deposit 'Geometric one-time pad protocol — verification code' (AGPL-3.0-only; version 1.0.2: 10.5281/zenodo.24708070; concept 10.5281/zenodo.24708069), not in this data deposit."
+          },
+          "statut": {
+            "code": "rapporte",
+            "brut": "[rapporte]"
+          },
+          "scripts": [],
+          "lexique": [],
+          "source": "fiche Zenodo 24708018 (version 1.0.0) et README du dépôt, n° 12"
+        },
+        {
+          "id": "q-013",
+          "theme": {
+            "fr": "Contenu, licence, limites",
+            "en": "Contents, licence, limits",
+            "code": "D"
+          },
+          "q": {
+            "fr": "Sous quelle licence ?",
+            "en": "Under which licence?"
+          },
+          "r": {
+            "fr": "CC BY-NC 4.0 : usage non commercial uniquement. Aucun sens n'est attribué aux motifs.",
+            "en": "CC BY-NC 4.0: non-commercial use only. No meaning is attributed to the patterns."
+          },
+          "statut": {
+            "code": "rapporte",
+            "brut": "[rapporte]"
+          },
+          "scripts": [],
+          "lexique": [],
+          "source": "fiche Zenodo 24708018 (version 1.0.0) et README du dépôt, n° 13"
+        }
+      ],
+      "mots_cles": [
+        {
+          "terme": {
+            "fr": "quatre miroirs",
+            "en": "four mirrors",
+            "es": "cuatro espejos"
+          },
+          "categorie": "vocabulaire",
+          "synonymes": [
+            "quatre axes",
+            "four-axis forms",
+            "axes de miroir"
+          ],
+          "lexique": "quatre-miroirs"
+        },
+        {
+          "terme": {
+            "fr": "axes par le milieu des cases",
+            "en": "axes through cell centres",
+            "es": "ejes por el centro de las celdas"
+          },
+          "categorie": "vocabulaire",
+          "synonymes": [
+            "axes par les centres",
+            "position a = 0",
+            "centre-based axes",
+            "formes par les centres"
+          ]
+        },
+        {
+          "terme": {
+            "fr": "demi-décalage",
+            "en": "half-shift",
+            "es": "semidesplazamiento"
+          },
+          "categorie": "vocabulaire",
+          "synonymes": [
+            "décalage (6, 6)",
+            "translation de demi-période"
+          ],
+          "lexique": "demi-decalage-demi-periode"
+        },
+        {
+          "terme": {
+            "fr": "code à six traits",
+            "en": "six-trait code",
+            "es": "código de seis rasgos"
+          },
+          "categorie": "vocabulaire",
+          "synonymes": [
+            "100 familles de 32 formes",
+            "six niveaux",
+            "six-level code"
+          ],
+          "lexique": "code-a-six-traits"
+        },
+        {
+          "terme": {
+            "fr": "cube",
+            "en": "cube",
+            "es": "cubo"
+          },
+          "categorie": "vocabulaire",
+          "synonymes": [
+            "15 cubes",
+            "cubes affines"
+          ],
+          "lexique": "cubes-affines"
+        },
+        {
+          "terme": {
+            "fr": "tricolore",
+            "en": "three-colour",
+            "es": "tricolor"
+          },
+          "categorie": "vocabulaire",
+          "synonymes": [
+            "trois teintes",
+            "V, M, O"
+          ],
+          "lexique": "tricolore"
+        },
+        {
+          "terme": {
+            "fr": "grille parfaite",
+            "en": "perfect grid",
+            "es": "cuadrícula perfecta"
+          },
+          "categorie": "vocabulaire",
+          "synonymes": [
+            "6 400 grilles parfaites",
+            "grille à 48 cases par teinte"
+          ],
+          "lexique": "grille-parfaite"
+        },
+        {
+          "terme": {
+            "fr": "complément V ↔ M",
+            "en": "V ↔ M complement",
+            "es": "complemento V ↔ M"
+          },
+          "categorie": "standard",
+          "synonymes": [
+            "échange de deux teintes",
+            "tint exchange",
+            "translatée par (6, 6)"
+          ]
+        },
+        {
+          "terme": {
+            "fr": "classe modulo les translations",
+            "en": "class up to translation",
+            "es": "clase módulo traslaciones"
+          },
+          "categorie": "standard",
+          "synonymes": [
+            "translation torique",
+            "3 200 classes de translation"
+          ]
+        },
+        {
+          "terme": {
+            "fr": "3 200 formes",
+            "en": "3,200 forms",
+            "es": "3200 formas"
+          },
+          "categorie": "corpus",
+          "synonymes": [
+            "3 200 formes à quatre axes",
+            "6 400 grilles parfaites",
+            "formes aux centres"
+          ]
+        },
+        {
+          "terme": {
+            "fr": "motif périodique à trois couleurs",
+            "en": "periodic three-tint pattern",
+            "es": "patrón periódico de tres colores"
+          },
+          "categorie": "requete",
+          "synonymes": [
+            "pavage 12 × 12 à trois teintes",
+            "three-colour 12×12 tiling"
+          ]
+        }
       ]
     },
     {
