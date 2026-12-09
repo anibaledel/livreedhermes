@@ -30,7 +30,7 @@ PRET = {
  'note-jma-demi-decalage': ('déjà resoumis', "version révisée reçue par la revue le 28 nov. 2026 ; en attente de décision."),
  'croix-ansee-mm': ('déjà soumis', "en cours d'évaluation (avec l'éditeur depuis le 17 nov. 2026) ; révision due le 6 déc. 2026."),
  'article-v017': ('à vérifier', "manuscrit v0.30 « prêt à soumettre » d'après l'auteur ; version anonymisée, supplément et lettre à confirmer."),
- 'unified-patterns-v219': ('non', "version de travail 2.19 ; la version 2.20 est déposée mais l'article soumis est le v0.30."),
+ 'unified-patterns-v219': ('non', "version 2.20 déposée sur Zenodo le 5 nov. 2026 (la 2.19 y est conservée) ; l'article soumis est le v0.30, distinct."),
  'croix-ansee-article': ('non', "version de protocole (révision 223) soumise à la RPM puis retirée ; texte déposé sur Zenodo (CC BY 4.0), typé Preprint ; pas de soumission en cours."),
  'doublement-modulo-n': ('non', "manuscrits V3 ; littérature, harmonisation I à IV et contrôle de la frontière de nouveauté restent à faire (état du 1ᵉʳ oct. 2026)."),
  'log-concavite-hauteur-exacte': ('non', "théorème « pour h assez grand » sans h₀ explicite, non relu par un spécialiste ; deux PDF (29 et 31 pages) à départager."),

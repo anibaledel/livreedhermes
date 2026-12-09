@@ -1,0 +1,1148 @@
+{
+ "_doc": "Traductions des questions et réponses de data/resumes.json (prompt du 9 décembre 2026). Traduction du français et de l'anglais, à relire par l'auteur ; le statut, la date et les scripts viennent de data/resumes.json. Une page n'est écrite que si toutes les questions du travail sont traduites (scripts/questions-langues.js). q = question, r = réponse, s = renvoi à la section.",
+ "themes": {
+  "axes-parite": {
+   "A": "La construcción",
+   "B": "El código de control"
+  },
+  "moire": {
+   "A": "Lo que es exacto",
+   "B": "Lo que no lo es",
+   "C": "Alcance y límites"
+  },
+  "one-object": {
+   "A": "Las tres descripciones",
+   "B": "Secciones 10 y 11",
+   "C": "Alcance y límites"
+  },
+  "axes-lignes-nodales": {
+   "A": "Las correspondencias",
+   "B": "Los límites",
+   "C": "Verificación"
+  },
+  "vocabulaire-des-axes": {
+   "A": "Un vocabulario generado",
+   "B": "Verificaciones y códigos"
+  },
+  "axes-chladni-v216": {
+   "A": "La nota Chladni 2.16",
+   "B": "Los cuatro espejos (sección 4.28)",
+   "C": "Límites y cuestiones abiertas"
+  },
+  "formes-288": {
+   "A": "Las 288 formas",
+   "B": "Las cinco bases (zócalos)",
+   "C": "Límites y relación con las 3 200 formas",
+   "D": "Contenido, versiones, licencia"
+  },
+  "formes-3200": {
+   "A": "Las 3 200 formas",
+   "B": "Verificaciones",
+   "C": "Posición respecto al corpus y a las 288 formas",
+   "D": "Contenido, licencia, límites"
+  },
+  "doublement-modulo-n": {
+   "A": "Artículo I: estructura de los ciclos",
+   "B": "Artículo II: sincronización 2-ádica",
+   "C": "Artículo III: levantamiento 2-ádico",
+   "D": "Artículo IV: subconjuntos estables",
+   "E": "Verificaciones, alcance y estado"
+  },
+  "log-concavite-hauteur-exacte": {
+   "A": "El teorema",
+   "B": "La demostración",
+   "C": "Verificaciones, alcance y estado"
+  },
+  "compte-rendu-relecture-geo-pad": {
+   "A": "Lo que juzgó Gérald Kerma (revisión del 3 de diciembre de 2026, revisión 9)",
+   "B": "Lo que reprodujo run_all.py --verifie (9 de diciembre de 2026, revisión 10)",
+   "C": "El seguimiento: la revisión 10",
+   "D": "Límites declarados por el dossier"
+  },
+  "note-jma-demi-decalage": {
+   "A": "Objeto y vocabulario",
+   "B": "El criterio y el corpus",
+   "C": "La restricción al cubo",
+   "D": "Alcance, límites y depósito"
+  },
+  "croix-ansee-article": {
+   "A": "Objeto y resultado principal",
+   "B": "Cuatro lecturas y teorema de realización",
+   "C": "Reflexión de color y equilibrio",
+   "D": "Estricto I y su límite",
+   "E": "Extensión periódica y gnomones",
+   "F": "Dos cruces, 256 coloraciones y transportes",
+   "G": "Cobertura monocroma y fibras",
+   "H": "Alcance, verificación, uso"
+  },
+  "article-v017": {
+   "A": "Objeto y vocabulario",
+   "B": "Las fuentes de orden 6",
+   "C": "Reunión y ensamblaje",
+   "D": "El criterio del semidesplazamiento",
+   "E": "Familias y seis niveles",
+   "F": "Caracterización con ocho parámetros",
+   "G": "Cuatro espejos y posición en la clase general",
+   "H": "Lectura a dos colores y extensiones",
+   "I": "Alcance, uso, límites",
+   "J": "Empalme regional (§8.4, S10, S11)"
+  }
+ },
+ "questions": {
+  "axes-parite": {
+   "q-001": {
+    "q": "¿El vocabulario de la construcción se elige o se genera?",
+    "r": "Se genera: basta una sola operación, la duplicación del desplazamiento de una recta alrededor del centro, y el origen queda forzado."
+   },
+   "q-002": {
+    "q": "¿Por qué hay exactamente dos niveles postulados?",
+    "r": "Un nivel fijado por la duplicación no tiene preimagen fuera de sí mismo: no puede generarse y debe postularse, mientras que cualquier otro nivel es alcanzable. Hay dos, 0° y 120°, y el segundo existe precisamente porque 3 divide a 12."
+   },
+   "q-003": {
+    "q": "¿En cuántos pasos se cierran los vocabularios?",
+    "r": "El ortogonal en dos pasos sobre 24 desplazamientos, el diagonal en tres."
+   },
+   "q-004": {
+    "q": "¿De qué está hecha la estructura trasera?",
+    "r": "De dos torres de altura dos. El script imprime las preimágenes: T0 y T2 son la raíz de una torre cada una; T1 y T3 no tienen preimagen."
+   },
+   "q-005": {
+    "q": "¿Es inyectiva la regla de paridad?",
+    "r": "La regla de paridad que convierte un conjunto de ejes en una figura es inyectiva sobre los sistemas de bandas."
+   },
+   "q-006": {
+    "q": "¿Qué control de integridad ofrece la construcción?",
+    "r": "Un código lineal [1152, 13] de distancia mínima 288 en la lectura por triángulos; el propio período 12 está acotado."
+   },
+   "q-007": {
+    "q": "¿Cuál es el código sobre la celda cuadrada?",
+    "r": "Longitud 144, distancia mínima 36; dimensión 12 u 11 según la convención de paridad."
+   }
+  },
+  "moire": {
+   "q-001": {
+    "q": "¿De qué trata la nota « Parity Figures as Moiré »?",
+    "r": "Sitúa la construcción de paridad de los ejes dentro de la teoría establecida del moiré (Amidror) y separa afirmaciones que a menudo se confunden: lo que es exacto y lo que no. Cada afirmación se comprueba con un script sobre el catálogo de ejes publicado.",
+    "s": "resumen"
+   },
+   "q-002": {
+    "q": "¿Es la figura de paridad un moiré multiplicativo?",
+    "r": "Sí, exactamente: el o exclusivo sobre {0, 1} es la multiplicación sobre {±1} (mediante f ↦ 1 − 2f), de modo que la figura de paridad de una unión de sistemas de bandas es el moiré multiplicativo de redes cuadradas de transmitancia ±1, en el sentido del modelo de Amidror. Es una identidad; el script la comprueba sobre los dieciséis pares de familias T0 como control de la implementación.",
+    "s": "sección 1"
+   },
+   "q-003": {
+    "q": "¿Producen dos transparencias superpuestas la figura de paridad?",
+    "r": "No. Una transparencia tiene transmitancia en {0, 1}: dos transparencias superpuestas dan la conjunción (Y) de dos redes, que difiere de la paridad en 108 casillas de 144 —tres de cada cuatro— para cada uno de los seis pares de familias T0: 36 casillas oscuras para la conjunción, 72 para la paridad.",
+    "s": "sección 2"
+   },
+   "q-004": {
+    "q": "¿Producen dos redes de polarizadores la figura de paridad?",
+    "r": "Sí, complementada: con bandas de polarizador lineal que alternan 0° y 90°, la ley de Malus da T = ½(1 + s₁s₂) = 1 − (f₁ ⊕ f₂), es decir XNOR = 1 − XOR. El script comprueba esta identidad sobre los datos. Tres o cuatro redes solo se componen así por parejas, o mediante una red cuya orientación codifica la paridad acumulada.",
+    "s": "sección 3"
+   },
+   "q-005": {
+    "q": "¿Es la duplicación un armónico de las figuras de paridad?",
+    "r": "No. La duplicación e ↦ 2e es el segundo armónico de la portadora coseno cuyas líneas de nivel son los ejes: φ(x) ↦ φ(2x), y el producto φ(x)φ(2x) solo tiene las frecuencias 1 y 3. Sobre las figuras es falso: una onda cuadrada solo tiene armónicos impares, en las proporciones 1, 0, 1/3, 0, 1/5, 0, que el script imprime.",
+    "s": "sección 4"
+   },
+   "q-006": {
+    "q": "¿Qué sitúa la nota en la teoría del moiré?",
+    "r": "El moiré multiplicativo de Amidror modela la superposición de capas de transmitancia tₖ mediante el producto ∏ tₖ y lee el moiré en el espectro del producto. Con tₖ = sₖ, ese producto es la figura de paridad; las figuras de la construcción son, pues, el moiré multiplicativo de dos, tres o cuatro redes cuadradas de transmitancia con signo.",
+    "s": "sección 1"
+   },
+   "q-007": {
+    "q": "¿Qué demuestra la nota que sea nuevo?",
+    "r": "Nada: sitúa una construcción dentro de una teoría establecida, dice cuáles de sus afirmaciones son identidades (secciones 1 y 3) y cuáles son falsas tal como suelen formularse (sección 2, segunda mitad de la sección 4), y se detiene. No se imprimió ninguna red ni se cortó ningún polarizador.",
+    "s": "sección 5"
+   },
+   "q-008": {
+    "q": "¿Qué medición propone la nota?",
+    "r": "Dos redes de polarizadores recortadas de las familias T0, vistas contra una mesa de luz: mostrarían las quince imágenes del telar, sin sus matices, un par cada vez. Cuesta una hoja de película polarizante y una tarde; no se ha hecho.",
+    "s": "sección 5"
+   },
+   "q-009": {
+    "q": "¿Con qué licencias se deposita la nota?",
+    "r": "Texto y figuras bajo CC BY 4.0; código bajo AGPL v3, licencia comercial a petición."
+   }
+  },
+  "one-object": {
+   "q-001": {
+    "q": "¿De qué trata el artículo « One Object, Three Descriptions »?",
+    "r": "Muestra que tres descripciones separadas de un sistema de motivos Jacquard presentan una sola estructura finita."
+   },
+   "q-002": {
+    "q": "¿Cuáles son las tres descripciones?",
+    "r": "Dieciséis familias de ejes combinadas por una regla de paridad; sesenta imágenes de tres matices con 512 cuadrículas; las líneas de nivel de un modo propio de placa cuadrada."
+   },
+   "q-003": {
+    "q": "¿Cuántas cuadrículas unificadas, teselados y órbitas hay?",
+    "r": "512 cuadrículas unificadas, 256 teselados del plano y 128 órbitas de simetría. Estos recuentos se recuerdan del trabajo sobre las cuadrículas unificadas; no se recalculan aquí."
+   },
+   "q-004": {
+    "q": "¿Qué dice el artículo sobre las seis formas?",
+    "r": "Hay seis formas independientes, no ocho: los 256 motivos dibujan 224 cuadrículas, de las cuales 192 se ven una sola vez, y 64 motivos comparten 32 cuadrículas."
+   },
+   "q-005": {
+    "q": "¿Cuántas capas hay y cómo se descomponen?",
+    "r": "360 capas: 15 familias de ejes × 4 naturalezas × 6 niveles. Este recuento se recuerda del catálogo de capas; no se recalcula aquí."
+   },
+   "q-006": {
+    "q": "¿Se conservan los teoremas históricos?",
+    "r": "Sí: los teoremas históricos se conservan; la versión 1.2.1 se guarda en historique-v1.2.1/."
+   },
+   "q-007": {
+    "q": "¿Qué conectan las nuevas secciones 10 y 11?",
+    "r": "La descripción con las fuentes equilibradas de la cruz ansada y sus estratos, con las equivalencias gráficas entre ellas, y con las 62 clases seleccionadas y sus 52 firmas espectrales radiales."
+   },
+   "q-008": {
+    "q": "¿Cuántas clases seleccionadas y firmas espectrales hay?",
+    "r": "62 clases seleccionadas y 52 firmas espectrales radiales. Son resultados finitos en el período doce; ningún script indexado del sitio los recalcula."
+   },
+   "q-009": {
+    "q": "¿Valen los recuentos espectrales más allá del período doce?",
+    "r": "El artículo no lo afirma: son resultados finitos en el período doce."
+   },
+   "q-010": {
+    "q": "¿Con qué licencias se deposita el artículo?",
+    "r": "Textos y figuras bajo CC BY 4.0; código bajo AGPL v3."
+   }
+  },
+  "axes-lignes-nodales": {
+   "q-001": {
+    "q": "¿Qué establece el texto sobre las líneas nodales?",
+    "r": "Que los ejes de una cuadrícula de doce casillas de lado, situados por un desplazamiento respecto al centro, son las líneas nodales de modos propios de una placa cuadrada.",
+    "s": "sección « Ce que cet article établit » (lo que este artículo establece)"
+   },
+   "q-002": {
+    "q": "¿Qué correspondencias se declaran exactas?",
+    "r": "Tres, comprobadas al píxel: desplazamiento 0 y modo (2,2) con bordes fijos; desplazamientos 0 y 3 y modo (4,4) con bordes fijos; desplazamientos 1,5 y 4,5 y modo (4,4) con bordes libres. El script compara, triángulo a triángulo, el motivo generado con el signo de la función propia: 0 diferencias de 1 152 en cada una de las tres; el control --essai (un triángulo invertido) falla, como debe.",
+    "s": "sección « Ce que cet article établit »"
+   },
+   "q-003": {
+    "q": "¿A qué corresponde la mutación en este marco?",
+    "r": "El desplazamiento de un cuarto de período (tres unidades de doce) corresponde a un cambio de condición de contorno: placa empotrada o libre.",
+    "s": "sección « La mutation est une condition au bord » (la mutación es una condición de contorno)"
+   },
+   "q-004": {
+    "q": "¿Qué son los siete juegos de desplazamientos de las cuatro generaciones?",
+    "r": "Curvas de nivel de cos(πx/3) en los ángulos de 0° a 180° de 30° en 30°; cuatro de siete se comprueban exactamente.",
+    "s": "sección « Une seule onde, sept coupes » (una sola onda, siete cortes)"
+   },
+   "q-005": {
+    "q": "¿Qué dice la fórmula f = 128 k²?",
+    "r": "Es la ley de frecuencias de una placa simplemente apoyada; sitúa el modo fundamental (2,2) en 256 Hz. El script mide k² = 2 para el modo (2,2), es decir 256 Hz, y k² = 8 para el modo (4,4), es decir 1 024 Hz.",
+    "s": "sección « La fréquence n'est pas une convention » (la frecuencia no es una convención)"
+   },
+   "q-006": {
+    "q": "¿Es la correspondencia matemáticamente profunda?",
+    "r": "No, lo dice el texto: el signo de un producto de senos es un tablero de ajedrez.",
+    "s": "sección « Ce que cet article n'établit pas » (lo que este artículo no establece)"
+   },
+   "q-007": {
+    "q": "¿Siguen las familias diagonales la misma correspondencia?",
+    "r": "No: siguen otra arquitectura, según el texto.",
+    "s": "sección « Ce que cet article n'établit pas »"
+   },
+   "q-008": {
+    "q": "¿Se hizo alguna medición física?",
+    "r": "No se hizo ninguna medición física: nada se hizo vibrar, medir ni oír. La correspondencia es exacta; su interpretación física queda por validar mediante experimento.",
+    "s": "sección « Ce que cet article n'établit pas »"
+   },
+   "q-009": {
+    "q": "¿Qué script reproduce cada correspondencia?",
+    "r": "El texto dice que cada correspondencia se reproduce con un script del repositorio que devuelve la diferencia como un número de triángulos distintos sobre 1 152, sin nombrarlo. El script del repositorio cuya cabecera describe esta comparación es tools/verify_cymatique_plate_modes.mjs; aquí se relanza y devuelve 0 diferencias para las tres correspondencias. El autor debe confirmar que es el script al que se refiere. Los siete cortes de cos(πx/3) y la coincidencia entre mutación y condición de contorno no los relanza este script.",
+    "s": "sección « Vérification » (verificación)"
+   }
+  },
+  "vocabulaire-des-axes": {
+   "q-001": {
+    "q": "¿Qué establece el texto sobre el vocabulario de los ejes?",
+    "r": "Que el vocabulario de una construcción finita de figuras de líneas rectas sobre un cuadrado se genera en lugar de elegirse.",
+    "s": "resumen y secciones 1–2"
+   },
+   "q-002": {
+    "q": "¿Cuál es la operación y cuál es el vocabulario?",
+    "r": "La operación es la duplicación del desplazamiento respecto al centro; el vocabulario es el menor conjunto de rectas estable por la inversa de esa duplicación.",
+    "s": "sección 2 (definición)"
+   },
+   "q-003": {
+    "q": "¿Por qué solo se postulan dos niveles?",
+    "r": "Un nivel fijado por la duplicación no tiene preimagen fuera de sí mismo: no puede generarse y debe postularse. Hay exactamente dos, 0° y 120°, el segundo porque 3 divide a 12. El script relanzado encuentra, para el período 12, el nivel 0° y el único nivel fijo no nulo en el desplazamiento 4 (120°).",
+    "s": "secciones 2 y 6 (teorema 8)"
+   },
+   "q-004": {
+    "q": "¿En cuántos pasos se cierra el vocabulario?",
+    "r": "El vocabulario ortogonal se cierra en dos pasos sobre 24 desplazamientos, la unión de las ocho familias ortogonales; el diagonal se cierra en tres pasos, también sobre 24. Tamaños que imprime el script: 6, 12, 24 (ortogonal) y 7, 14, 20, 24 (diagonal).",
+    "s": "sección 2 (teoremas 1 y 2)"
+   },
+   "q-005": {
+    "q": "¿Qué relación tiene con las quince familias de un sistema fijado a mano?",
+    "r": "La primera generación (cuatro familias) da, una a una, las quince familias de un sistema de motivos fijado a mano; la comprobación sobre las sesenta imágenes publicadas sale bien sesenta veces de sesenta. Esta comprobación sobre las imágenes publicadas no se relanzó el 9 de diciembre de 2026: la carpeta de los PDF de ejes no está en el repositorio.",
+    "s": "sección 2.1"
+   },
+   "q-006": {
+    "q": "¿Qué decide el criterio comprobado sobre los 65 535 acordes?",
+    "r": "Decide cuándo iterar la duplicación saca del vocabulario: la imagen de un acorde por la duplicación sale del vocabulario si y solo si el acorde contiene T0 YANG MUT o T1 YANG. El script lo comprueba sobre los 65 535 acordes, sin contraejemplo; 719 acordes son armónicamente cerrados.",
+    "s": "sección 4 (teorema 4)"
+   },
+   "q-007": {
+    "q": "¿Qué códigos lineales de control da el texto?",
+    "r": "Dos: [1152, 13] de distancia mínima 288 (lectura triangular) y [144, 12] de distancia 36 (celda cuadrada). Para la lectura por celda, el script imprime el rango 12 sin anclaje y 11 con la región de referencia clara anclada.",
+    "s": "sección 5.4 (teorema 6)"
+   },
+   "q-008": {
+    "q": "¿Se pueden reproducir con scripts los números del artículo?",
+    "r": "La sección 9 dice que cada número lo imprime un script que lee las fuentes vectoriales publicadas. El repositorio contiene, en el archivo axes-niveaux-archive-v1.1, verif_paper1.py, niveaux_v2.py y codes_cles.py, y verif_axes.py en tools/; aquí se relanzan. El estado de publicación, el DOI y la fecha exacta de la versión 1.1 quedan por completar por el autor.",
+    "s": "sección 9"
+   },
+   "q-009": {
+    "q": "¿Es reversible la aplicación de los ejes a las figuras?",
+    "r": "La regla de paridad es inyectiva sobre los sistemas de bandas; en las placas probadas, una figura determina el acorde que la produjo, salvo las tres relaciones que satisfacen las familias. El artículo precisa que esto solo vale sin reservas para los sistemas de bandas.",
+    "s": "sección 5.2 (teoremas 5 y 7)"
+   },
+   "q-010": {
+    "q": "¿Qué cambia el segundo corte de la versión 1.1?",
+    "r": "Doce elementos, YA1–YA6 y AY1–AY6, reparten las 288 diagonales de celda y dan un generador por nodo del árbol de duplicación. El código pasa de [1152, 13, 288] a [1152, 15, 288] sobre C8 y de [144, 12, 36] a [144, 14, 36] sobre C1; la mutación es el desplazamiento e ↦ e + 3 también en las diagonales. El script imprime además el recuento 127 = 2⁷ − 1 de acordes que son uniones de niveles completos.",
+    "s": "sección 5.5 (proposición 3, teorema 9)"
+   },
+   "q-011": {
+    "q": "¿Es el período 12 una elección?",
+    "r": "No, está acotado: el descenso por duplicación termina sin ciclo exactamente para N = 2ᵃ o 3·2ᵃ, y existe un nivel fijo no trivial exactamente cuando 3 divide a N. Exigir además una profundidad de al menos dos deja 12, 24, 48. El script enumera todos los N ≤ 48.",
+    "s": "sección 6 (teorema 8)"
+   },
+   "q-012": {
+    "q": "¿Qué no afirma el artículo?",
+    "r": "Es una base de trabajo: el autor no reclama ninguna profundidad para la construcción, no hace ninguna afirmación física y no zanja por qué la duplicación sería la operación. Los recuentos de la sección 2 dependen del origen elegido y no tienen sentido fuera del sistema que los define.",
+    "s": "sección 7"
+   }
+  },
+  "axes-chladni-v216": {
+   "q-001": {
+    "q": "¿De qué trata el depósito « Axes and Level Sets of a Jacquard Pattern System »?",
+    "r": "De dos notas gemelas sobre una gramática de ejes Jacquard. Las notas originales se conservan en la carpeta axes-notes-originales/; la nota Chladni ampliada, versión 2.16, se titula « From a Jacquard Axis Grammar to Eigenmodes: Chebyshev Cycles, Cyclotomic Condensation, and a Complete Period-N Spectral Classification »."
+   },
+   "q-002": {
+    "q": "¿Qué añade la versión 2.16 respecto a la 2.15?",
+    "r": "La sección 4.28, un estudio discreto de teselados de cuatro espejos, una frase de resumen y un párrafo de reproducibilidad (sección 8), y la carpeta supplement-quatre-axes/ que recalcula cada número de la sección 4.28. Los enunciados matemáticos de las secciones 1 a 4.27 no cambian."
+   },
+   "q-003": {
+    "q": "¿Qué contiene la versión 2.15, que la 2.16 conserva?",
+    "r": "La sección 4.26 ampliada, la sección 4.27 (perfiles de área), la sección sobre altura y timbre en una familia de orden 18 de 256 cuadrículas, y la carpeta supplement-ordre18-ecoute/. Las sonificaciones son cálculos, no mediciones físicas."
+   },
+   "q-004": {
+    "q": "¿Qué estudio lleva a cabo la sección 4.28?",
+    "r": "Un estudio discreto de cuadrículas periódicas de 12 × 12 de tres matices con cuatro ejes de espejo, para dos colocaciones de los ejes sobre el toro. Los espectros describen cuadrículas periódicas; los resultados nodales continuos conciernen a las funciones propias del cuadrado."
+   },
+   "q-005": {
+    "q": "¿Cuántas formas dan las dos colocaciones de los ejes?",
+    "r": "Tras la lectura binaria y la identificación de las traslaciones del toro, 288 formas para los ejes entre las casillas y 3 200 formas para los ejes por el centro de las casillas, 3 488 formas en total."
+   },
+   "q-006": {
+    "q": "¿Cuántas posiciones de pico de Fourier dominante alcanzan las 3 488 formas?",
+    "r": "17 de las 27 posiciones posibles. Este recuento es el de la ficha de Zenodo; ningún script indexado del sitio lo recalcula."
+   },
+   "q-007": {
+    "q": "¿Cuántas cuadrículas subyacentes y cuántos cubos afines hay?",
+    "r": "6 976 cuadrículas, que forman 20 cubos afines de inversiones unitarias; una inversión es un par de órbitas intercambiadas por el semidesplazamiento. El conjunto no es cerrado para el producto XOR, por un argumento de paridad."
+   },
+   "q-008": {
+    "q": "¿Qué son las 109 familias de 64 cuadrículas?",
+    "r": "Al agrupar las unidades móviles se obtienen 109 familias de 64 cuadrículas, de las cuales 100 tienen los espejos por el centro de las casillas. Cada familia admite un código de seis rasgos."
+   },
+   "q-009": {
+    "q": "¿Cómo funciona el código de seis rasgos?",
+    "r": "Cambiar un rasgo intercambia dos matices en exactamente 16 casillas; complementar los seis rasgos realiza el semidesplazamiento."
+   },
+   "q-010": {
+    "q": "¿Qué da exigir seis niveles equilibrados de 24 casillas?",
+    "r": "672 formas, de las cuales 32 históricas y 640 con espejos por el centro de las casillas. Las 640 tienen (6, 6) como única clase de pico de Fourier dominante."
+   },
+   "q-011": {
+    "q": "¿Son estos espectros los de una placa vibrante?",
+    "r": "No. Describen cuadrículas de color periódicas; los resultados nodales continuos conciernen a las funciones propias del cuadrado bajo las condiciones de contorno enunciadas. No se informa de ninguna medición sobre una placa."
+   },
+   "q-012": {
+    "q": "¿Está demostrada la inyectividad espectral más allá del lado doce?",
+    "r": "No: sigue abierta, igual que cualquier medición sobre una placa. Los recuentos espectrales conciernen a corpus finitos."
+   },
+   "q-013": {
+    "q": "¿Qué licencias se aplican al depósito?",
+    "r": "Textos y figuras bajo CC BY 4.0; código bajo AGPL v3; los archivos de datos de supplement-quatre-axes/ bajo CC BY-NC 4.0, como el depósito de las 288 formas."
+   }
+  },
+  "formes-288": {
+   "q-001": {
+    "q": "¿Qué son las 288 formas de cuatro ejes?",
+    "r": "Una familia de 288 teselados de 12 × 12 de tres matices (V, M, O) con cuatro ejes de espejo (vertical, horizontal y las dos diagonales), un solo motivo en el teselado (el desplazamiento de seis casillas en cada dirección intercambia dos matices), 48 / 48 / 48 casillas por matiz, legibles por la lectura binaria del corpus. Cada forma es una clase salvo traslación del toro, dada por una cuadrícula representante."
+   },
+   "q-002": {
+    "q": "¿Por qué 288 = 32 + 256?",
+    "r": "32 formas son las del corpus ya depositado que tienen cuatro ejes; 256 son nuevas, construidas con capas nuevas simétricas respecto al centro de la casilla, que no están entre las 360 láminas del juego completo. El archivo de datos lleva 32 formas marcadas « corpus » y 4 × 64 formas para las bases A a D."
+   },
+   "q-003": {
+    "q": "¿Tienen realmente las 288 formas cuatro espejos, tres matices de 48 casillas y el semidesplazamiento?",
+    "r": "Sí, las 288: 48 / 48 / 48 casillas por matiz, cuatro espejos (c → 11 − c, r → 11 − r, transposición, antitransposición) que fijan cada cuadrícula, y un desplazamiento (6, 6) que intercambia dos matices. Recontado sobre el archivo público."
+   },
+   "q-004": {
+    "q": "¿Qué significa « legible por la lectura binaria del corpus »?",
+    "r": "La cuadrícula se lee como 72 casillas oscuras y 72 claras, y el desplazamiento (6, 6) invierte la lectura."
+   },
+   "q-005": {
+    "q": "¿Cuántas bases superan la lectura binaria?",
+    "r": "Cinco: el tipo del corpus (8 casillas fijas en cada uno de los seis niveles, 32 formas) y cuatro tipos A a D (64 formas cada uno) con pesos desiguales. La base de una cuadrícula es el conjunto de sus 48 casillas del matiz fijo."
+   },
+   "q-006": {
+    "q": "¿Cuáles son las casillas fijas por nivel de cada base?",
+    "r": "Corpus: 8, 8, 8, 8, 8, 8; A: 8, 16, 0, 8, 8, 8; B: 0, 8, 0, 8, 24, 8; C: 8, 0, 0, 8, 24, 8; D: 24, 0, 0, 8, 8, 8 (niveles 1 a 6). Los tipos A a D tienen 64 formas cada uno, el corpus 32; recontado sobre el archivo público."
+   },
+   "q-007": {
+    "q": "¿Cuántas cuadrículas distintas dan los 64 hexagramas por tipo de base?",
+    "r": "64 para el corpus (los seis trazos pesan lo mismo: distancia = 16 × distancia de Hamming) y para el tipo A (pesos desiguales); 32 para B, C y D, donde un nivel no cambia nada (trazo 5 para B y C, trazo 1 para D). El campo se había corregido en la versión 1.1 (32 en lugar de 64)."
+   },
+   "q-008": {
+    "q": "¿Se cierran las 256 formas nuevas sobre el cubo?",
+    "r": "No: no se cierran sobre el cubo, quedan fuera de la clasificación de la nota del semidesplazamiento (teorema 3). Las láminas de sus capas no se han estudiado."
+   },
+   "q-009": {
+    "q": "¿Por qué solo las formas cuyos ejes pasan entre las casillas?",
+    "r": "Solo estas formas se alcanzan con el mapa de seis niveles del sistema. Existen otras 3 200 formas perfectas de cuatro ejes, con ejes por el centro de las casillas, que necesitan otro mapa; tienen su propio depósito (10.5281/zenodo.24708017)."
+   },
+   "q-010": {
+    "q": "¿Cuántas parejas de capas de cuatro ejes hay?",
+    "r": "3 552 parejas de capas de cuatro ejes, de las cuales 288 son perfectas para la lectura binaria (archivo couches-quatre-axes.json del depósito)."
+   },
+   "q-011": {
+    "q": "¿Recupera el paquete de scripts v1.1 las 288 formas?",
+    "r": "verify_checks.py reconstruye 7 104 candidatas « entre las casillas » (2 368 por matiz fijo), retiene 576, es decir 288 clases salvo traslación (cada clase contiene dos cuadrículas), y recupera 32 clases de traslación históricas. Relanzado el 4 de diciembre de 2026 con los datos de Chladni v2.16."
+   },
+   "q-012": {
+    "q": "¿Se solapan las 288 y las 3 200 formas?",
+    "r": "No: salvo traslación, 288 + 3 200 = 3 488 formas, con intersección vacía (check_union.py, relanzado el 4 de diciembre de 2026)."
+   },
+   "q-013": {
+    "q": "¿Qué contiene el depósito?",
+    "r": "data/ (las 288 formas en JSON y CSV, las 3 552 parejas de capas), svg/ (una imagen por forma), planches/ (tres láminas PNG), repro/ (los scripts que lo recalculan todo, que deben ejecutarse desde una copia del repositorio con las mismas rutas relativas), scripts-article/ y verif_article/ (versión 1.3), SHA256SUMS.txt y LISEZMOI.md. Las 335 sumas de control coinciden (comprobado el 4 de diciembre de 2026)."
+   },
+   "q-014": {
+    "q": "¿Qué cambiaron las versiones 1.1, 1.2 y 1.3?",
+    "r": "1.1: corrección del campo grilles_distinctes_sur_64 para las bases B, C y D (32 en lugar de 64); 1.2: corrección de una línea del script de reproducción, que escribía 64 para esas bases; 1.3: adición de los scripts del artículo sobre cuadrículas unificadas de cuatro espejos (scripts-article/, ejecutados con --verifie) y de verificaciones independientes (verif_article/). Nada más cambia: mismas cuadrículas, mismas parejas, mismas imágenes."
+   },
+   "q-015": {
+    "q": "¿Con qué licencia?",
+    "r": "Datos e imágenes: CC BY-NC 4.0 (uso no comercial); scripts: AGPL v3, licencia comercial a petición. No se atribuye ningún significado a los motivos."
+   }
+  },
+  "formes-3200": {
+   "q-001": {
+    "q": "¿Qué son las 3 200 formas de cuatro ejes con ejes por el centro de las casillas?",
+    "r": "Los 3 200 teselados de 12 × 12 de tres matices (V, M, O; 48 de cada uno) cuyos cuatro ejes de espejo pasan por el centro de las casillas (c → −c, r → −r, transposición, antidiagonal, módulo 12) y que tienen un solo motivo en el teselado: g(r + 6, c + 6) = π(g(r, c)), con π = (V M) y O fijo."
+   },
+   "q-002": {
+    "q": "¿En qué se diferencian de las 288 formas?",
+    "r": "Las 288 formas tienen sus ejes entre las casillas (colocación a = 11) y se construyen con el mapa de seis niveles del sistema; las 3 200 formas tienen sus ejes por el centro de las casillas (a = 0) y necesitan otro mapa. Las dos familias son disjuntas."
+   },
+   "q-003": {
+    "q": "¿Por qué 3 200 formas para 6 400 cuadrículas perfectas?",
+    "r": "Una cuadrícula y su complemento V ↔ M, que es su traslada por el desplazamiento (6, 6), forman una sola forma: 6 400 cuadrículas distintas, por tanto 3 200 formas."
+   },
+   "q-004": {
+    "q": "¿Cuántas cuadrículas perfectas y cuántos cubos hay?",
+    "r": "6 400 cuadrículas perfectas repartidas en 15 cubos, calculadas por audit297.py del depósito del código del cuaderno de un solo uso geométrico (no relanzado aquí). Sobre el archivo público: cinco cubos contienen 128 formas y diez contienen 256, es decir 3 200."
+   },
+   "q-005": {
+    "q": "¿Cómo se ordenan las formas en familias?",
+    "r": "El código de seis rasgos las ordena en 100 familias de 32 formas (F-001 a F-100), comprobado sobre el archivo público."
+   },
+   "q-006": {
+    "q": "¿Qué propiedades se comprobaron sobre el archivo de datos?",
+    "r": "Sobre las 3 200 formas: 48 / 48 / 48 casillas por matiz, g(r + 6, c + 6) = π(g), los cuatro espejos fijan cada cuadrícula, 6 400 cuadrículas distintas sin duplicados. La ficha indica además que se releyeron 200 formas sorteadas con una lectura binaria independiente, todas perfectas; esta última comprobación no se rehízo aquí."
+   },
+   "q-007": {
+    "q": "¿Recupera el paquete de scripts v1.1 las 3 200 formas?",
+    "r": "Sí: verify_checks.py reconstruye 69 888 candidatas « por los centros », retiene 6 400, es decir 3 200 clases salvo traslación (cada clase contiene dos cuadrículas). Relanzado el 4 de diciembre de 2026 con los datos de Chladni v2.16."
+   },
+   "q-008": {
+    "q": "¿Encuentran las 3 200 formas el corpus histórico?",
+    "r": "No: ninguna de las 3 200 clases de traslación encuentra el corpus histórico, ni siquiera tras traslación y cambio de nombre de los matices (0 coordenadas fijas, 0 clases de traslación, 0 clases de traslación y cambio de nombre). Para las 288 formas « entre las casillas », 32 clases son históricas."
+   },
+   "q-009": {
+    "q": "¿Se solapan las 288 y las 3 200 formas?",
+    "r": "No: salvo traslación, 288 + 3 200 = 3 488 formas, con intersección vacía (check_union.py, relanzado el 4 de diciembre de 2026)."
+   },
+   "q-010": {
+    "q": "¿Puede concluirse que ningún mapa representa las formas por los centros?",
+    "r": "No: 640 formas de seis niveles equilibrados usan mapas adaptados; este resultado se comunica, no se recalcula. La ficha solo dice que estas formas necesitan un mapa distinto del de seis niveles."
+   },
+   "q-011": {
+    "q": "¿Qué contiene el depósito?",
+    "r": "Los datos (un archivo de texto, un JSON con complemento, cubo y familia, un CSV), la licencia CC BY-NC 4.0, las sumas de control SHA256SUMS.txt, un README bilingüe y un LISEZMOI en francés: ningún script ni código ejecutable. Las sumas de control coinciden (comprobado el 4 de diciembre de 2026)."
+   },
+   "q-012": {
+    "q": "¿Dónde está el programa que calcula las 6 400 cuadrículas?",
+    "r": "audit297.py, en el depósito « Geometric one-time pad protocol — verification code » (AGPL-3.0-only; versión 1.0.2: 10.5281/zenodo.24708070; concepto 10.5281/zenodo.24708069), no en este depósito de datos."
+   },
+   "q-013": {
+    "q": "¿Con qué licencia?",
+    "r": "CC BY-NC 4.0: solo uso no comercial. No se atribuye ningún significado a los motivos."
+   }
+  },
+  "doublement-modulo-n": {
+   "q-001": {
+    "q": "¿De qué trata la serie « Duplicación módulo n al cociente del signo »?",
+    "r": "De la multiplicación por 2 en ℤ/nℤ tras identificar x y −x: clasificación de los ciclos y órdenes multiplicativos (artículo I), sincronización 2-ádica (II), levantamiento y árboles universales (III), subconjuntos estables por la duplicación y polinomios generadores (IV).",
+    "s": "resúmenes de los artículos I a IV"
+   },
+   "q-002": {
+    "q": "Para n impar, ¿qué hace la duplicación en el cociente del signo?",
+    "r": "Induce una permutación de Qₙ = (ℤ/nℤ)/{±1}, representado por {0, …, ⌊n/2⌋} con Dₙ(k) = min(2k mod n, n − (2k mod n)). Sus ciclos se clasifican por orden aditivo.",
+    "s": "artículo I, sección 2 (proposición 2.2)"
+   },
+   "q-003": {
+    "q": "¿Cuál es la longitud de los ciclos?",
+    "r": "Para cada divisor impar d > 1, un elemento de orden aditivo d tiene una órbita de longitud r(d) = min{r ≥ 1 : 2ʳ ≡ ±1 (mod d)}. Para m impar, la firma de los ciclos es {1} ∪ ⋃ {r(d)^{φ(d)/(2r(d))}} sobre los divisores d > 1 de m.",
+    "s": "artículo I, sección 3 (proposición 3.1, teorema 3.2)"
+   },
+   "q-004": {
+    "q": "¿Cuándo es r(d) la mitad del orden de 2 módulo d?",
+    "r": "Con d = ∏ pᵢ^{eᵢ}, qᵢ = ord_{pᵢ^{eᵢ}}(2) y L = mcm(qᵢ), r(d) = L/2 si y solo si las valuaciones 2-ádicas v₂(qᵢ) son todas iguales y estrictamente positivas; en caso contrario r(d) = L. El criterio solo depende de los divisores primos de d.",
+    "s": "artículo II, sección 2 (teorema 2.1) y sección 3 (corolario 3.1)"
+   },
+   "q-005": {
+    "q": "¿Qué dice el lema de levantamiento del orden aditivo?",
+    "r": "Por encima de un objetivo de valuación 2-ádica t del orden aditivo, hay un predecesor de valuación t + 1 cuando t = 0, dos cuando 1 ≤ t < s, y ninguno cuando t = s.",
+    "s": "artículo III, sección 4 (lema 4.1)"
+   },
+   "q-006": {
+    "q": "¿Cuál es la estructura del grafo funcional para n = 2ˢ·m?",
+    "r": "G_{2ˢm} = Lifts(G_m): el núcleo cíclico solo depende de la parte impar m, cada vértice cíclico no nulo lleva una copia del árbol universal Tₛ, y el punto fijo cero lleva Zₛ. Los ciclos no cambian: C(2ˢm) = C(m).",
+    "s": "artículo III, sección 6 (teoremas 6.1 y 6.3, corolario 6.2)"
+   },
+   "q-007": {
+    "q": "¿Está comprobada la estructura prevista para todo n hasta 200?",
+    "r": "Sí: para cada 1 ≤ n ≤ 200, el script construye el grafo funcional, extrae sus componentes, el ciclo de cada una y una firma canónica de los árboles, y luego los compara con Tᵥ₂(n) y Zᵥ₂(n). Imprime 200 grafos comprobados y 0 discrepancias de estructura.",
+    "s": "artículo III, sección 9"
+   },
+   "q-008": {
+    "q": "¿Cuál es la factorización del polinomio de los subconjuntos estables?",
+    "r": "Para n = 2ˢm con m impar, Pₙ(x) = Σ_{Dₙ(S)⊆S} x^{|S|} = (1 + Zₛ(x)) ∏_{d|m, d>1} (1 + Tₛ(x)^{r(d)})^{φ(d)/(2r(d))}: la parte impar fija los factores aritméticos, la valuación s solo los árboles universales. Para m impar, Pₘ(x) = (1 + x) ∏ (1 + x^{r(d)})^{φ(d)/(2r(d))}.",
+    "s": "artículo IV, sección 4 (teorema 4.1, corolario 4.2); artículo I, proposición 4.2"
+   },
+   "q-009": {
+    "q": "¿Está comprobada la factorización coeficiente a coeficiente?",
+    "r": "Sí para 1 ≤ n ≤ 200: 200 polinomios comprobados, 0 discrepancias, grado máximo 101. La tabla del artículo se encuentra de nuevo en el CSV: Pₙ(1) = 24 para n = 12, 16 para n = 15, 390 624 para n = 60, 58 471 578 081 para n = 120, 5 890 521 326 256 para n = 144 y 96 280 148 158 231 464 para n = 192. El script de la versión 1.1.1 escribe su CSV en ../data/; el CSV producido es idéntico al depositado.",
+    "s": "artículo IV, sección 6"
+   },
+   "q-010": {
+    "q": "¿Equivalen estas comprobaciones a una demostración?",
+    "r": "No: el autor escribe que la verificación es una evidencia computacional finita (n ≤ 200) y no sustituye a la demostración.",
+    "s": "artículo III, sección 9"
+   },
+   "q-011": {
+    "q": "¿En qué punto están los cuatro artículos?",
+    "r": "Son manuscritos de trabajo: las demostraciones están escritas, se ha hecho una primera comprobación de la bibliografía, pero no una revisión completa. Los artículos I y II están en la versión 3.1, los artículos III y IV en la versión 4.1. El estudio de los coeficientes de N_h (log-concavidad estricta « para h suficientemente grande ») es un manuscrito aparte, no incluido y aún no leído por un especialista.",
+    "s": "README del depósito 1.1.1"
+   },
+   "q-012": {
+    "q": "¿Es nueva la estructura de los ciclos y de los árboles?",
+    "r": "No: con x = y + 1/y, la aplicación x ↦ x² − 2 se convierte en y ↦ y² y el cociente del signo es y ~ 1/y; la duplicación al cociente del signo es la aplicación de Chebyshev T₂ disfrazada. La descripción del grafo se conoce para los módulos p ± 1 (Vasiga y Shallit, 2004) y q ± 1 (Qureshi y Panario, 2019). Los artículos I y III la dan para todo módulo, con demostraciones autocontenidas, sin reclamar prioridad. La enumeración de los subconjuntos estables y la factorización de Pₙ(x) (artículo IV) no se encontraron en la bibliografía.",
+    "s": "artículo I, sección 6; artículo III, sección 10; README del depósito 1.1.1"
+   },
+   "q-013": {
+    "q": "¿Qué relación tiene con los árboles binarios planos?",
+    "r": "Los subconjuntos no vacíos cerrados hacia la raíz del árbol binario completo B_h están en biyección canónica con los árboles binarios planos enraizados de altura como máximo h, con las dos posiciones de hijo distinguidas; su serie es B₀(x) = x, B_{h+1}(x) = x(1 + B_h(x))². N_h = B_h − B_{h−1} cuenta los de altura exacta h. La finura de sus coeficientes es el tema del artículo V, aparte.",
+    "s": "artículo III, sección 7 (proposición 7.1, corolario 7.2); artículo IV, observación 2.1"
+   }
+  },
+  "log-concavite-hauteur-exacte": {
+   "q-001": {
+    "q": "¿Qué demuestra el artículo?",
+    "r": "Con B₀(x) = x, B_{h+1}(x) = x(1 + B_h(x))² y N_h = B_h − B_{h−1} = Σ N_{k,h} xᵏ, la sucesión de coeficientes de cada polinomio de altura exacta suficientemente grande es estrictamente log-cóncava en todo su interior: N²_{k,h} > N_{k−1,h}·N_{k+1,h} para h + 2 ≤ k ≤ 2^{h+1} − 2.",
+    "s": "resumen y sección 1 (teorema principal)"
+   },
+   "q-002": {
+    "q": "¿Qué cuenta N_{k,h}?",
+    "r": "Los árboles binarios planos enraizados con k vértices y altura exacta h, con dos posiciones de hijo distinguidas. Para h = 2, la columna es 4, 6, 6, 4, 1.",
+    "s": "resumen; sección 2"
+   },
+   "q-003": {
+    "q": "¿Cuál es el soporte de la columna y es exacta la recurrencia?",
+    "r": "La columna N_h tiene por soporte h + 1 ≤ k ≤ 2^{h+1} − 1, con coeficientes estrictamente positivos. El script calcula B_h y N_h exactamente sobre los enteros y comprueba el soporte, la recurrencia y la log-concavidad estricta interior para h de 1 a 12.",
+    "s": "sección 2 (proposición del soporte)"
+   },
+   "q-004": {
+    "q": "¿Cómo se organiza la demostración?",
+    "r": "Atraviesa ocho regímenes asintóticos, cosidos sobre ventanas explícitas: borde izquierdo (números de ballot), silla subcrítica, ley crítica a escala h², corredor de cuasi-polo, cruce a escala h³, salida supercrítica de Fatou–Böttcher, bulk compacto y borde derecho.",
+    "s": "secciones 3 a 11"
+   },
+   "q-005": {
+    "q": "¿Usa la demostración la log-concavidad o la positividad total como hipótesis?",
+    "r": "No: el argumento de cosido evita todo uso circular de la log-concavidad de los coeficientes o de la positividad total, lo que comprueba la auditoría de dependencias del artículo.",
+    "s": "secciones 11 y 12 (auditoría de dependencias)"
+   },
+   "q-006": {
+    "q": "¿Está comprobada exactamente la desigualdad para alturas pequeñas?",
+    "r": "Sí: sin fallos para todo h de 1 a 16, mediante una segunda implementación en aritmética exacta (FLINT); para h = 16 la columna tiene 131 071 coeficientes de unos 72 000 bits. El registro es idéntico al registro depositado, salvo las duraciones por altura.",
+    "s": "sección 13"
+   },
+   "q-007": {
+    "q": "¿Qué comprueba el script sobre los menores y sobre TN₄?",
+    "r": "Los 16 365 menores 2 × 2 de columnas adyacentes hasta h = 11 y el fallo conocido de TN₄ (determinante −44 032). La tabla de los defectos relativos mínimos de log-concavidad por altura (h de 2 a 12) es idéntica a la depositada.",
+    "s": "sección 13"
+   },
+   "q-008": {
+    "q": "¿Qué identidades frágiles se comprueban simbólicamente?",
+    "r": "El parámetro móvil exacto, el coeficiente cinemático en h⁻² de P₃ (π²w²), los coeficientes del borde derecho (s₁ = 1, s₂ = 0), la recurrencia de Riccati inversa corregida, el observable terminal exacto y la convención de Riccati continua. El script imprime siete líneas PASS, idénticas al registro depositado.",
+    "s": "sección 13; secciones 7 y 10"
+   },
+   "q-009": {
+    "q": "¿Se da un umbral explícito h₀?",
+    "r": "No: el teorema es asintótico (« para h suficientemente grande ») y no se reclama ningún valor de h₀; un enunciado para todas las alturas exigiría un h₀ efectivo o una comprobación finita hasta ese umbral. El registro de las constantes por extraer está en las notas del depósito.",
+    "s": "secciones 1 y 14"
+   },
+   "q-010": {
+    "q": "¿Se usan los cálculos en la demostración?",
+    "r": "No: son certificados de reproducibilidad y de regresión de las identidades algebraicas; la comprobación finita no es un puente hacia un teorema para todas las alturas.",
+    "s": "sección 13"
+   },
+   "q-011": {
+    "q": "¿Ha leído el artículo algún especialista?",
+    "r": "No: es un preprint de trabajo, comprobado internamente por cálculo exacto y verificación simbólica, pero aún no leído por un especialista en combinatoria analítica.",
+    "s": "sección 1 (estado de esta versión)"
+   },
+   "q-012": {
+    "q": "¿De dónde vienen estos polinomios?",
+    "r": "Del levantamiento 2-ádico de la duplicación módulo n: B_h es la serie generadora de los subconjuntos estables de los árboles binarios completos que aparecen en los artículos III y IV, y N_h = B_h − B_{h−1} es su refinamiento por altura exacta.",
+    "s": "sección 1 (origen en la serie de la duplicación)"
+   },
+   "q-013": {
+    "q": "¿Cuál es la bibliografía más cercana?",
+    "r": "La fuente clásica más cercana es Flajolet y Odlyzko (1984), que estudia los coeficientes de las iteraciones de polinomios de árboles binarios y su comportamiento gaussiano cerca del pico; el artículo apunta al enunciado más fuerte de log-concavidad estricta sobre todo el soporte, para h grande."
+   }
+  },
+  "compte-rendu-relecture-geo-pad": {
+   "q-001": {
+    "q": "¿Qué es esta revisión independiente?",
+    "r": "Una revisión de Gérald Kerma, revisor humano independiente: no participó en la escritura del código ni de los dossiers que revisó. Fechada el 3 de diciembre de 2026 (3 páginas, firmada « Gandalf »), trata del dossier Geo Pad 1.0.7 en la revisión 9 (archivo dossier-geo-pad-rev9.zip, 44 entradas, fechado el 1 de diciembre de 2026), sin modificar los archivos. Se conserva una copia en docs/sources/2026-12-03/compte-rendu-relecture-geo-pad-rev9.pdf."
+   },
+   "q-002": {
+    "q": "¿Cuál es el juicio de Gérald Kerma?",
+    "r": "Según Gérald Kerma, la revisión 9 es íntegra y reproducible: las 35 huellas son correctas, los 14 controles pasan, la salida repetida es idéntica línea a línea al registro entregado, y la demostración de la distancia d = 4b² se sostiene. Quedan siete puntos de presentación y de empaquetado por corregir antes de la difusión; ninguno afecta a los resultados."
+   },
+   "q-003": {
+    "q": "¿Qué comprobó Gérald Kerma?",
+    "r": "Gérald Kerma hizo estas comprobaciones sobre la revisión 9; no son las de la repetición de la revisión 10 que figura más abajo. Integridad (sha256sum −c: 35 archivos de 35 conformes); reproducción (python code/run_all.py --verifie sobre una copia, Python 3.13, NumPy 2.5: 14 scripts sin fallo, un minuto); fidelidad del registro (idéntico línea a línea, rutas neutralizadas); datos establecidos (resultats-etablis.json sin cambios tras la ejecución); lectura del código (biblioteca estándar, NumPy, SQLite, archivos temporales, ningún acceso a la red)."
+   },
+   "q-005": {
+    "q": "¿Qué dice la demostración del radio de decodificación?",
+    "r": "Según Gérald Kerma, un solo par modificado cambia el número de pares CC o la paridad de BA: H(x, y) ≥ 2 entre dos palabras admisibles distintas. El semidesplazamiento π voltea las doce orientaciones móviles y conserva su paridad, de modo que también H(x, π(y)) ≥ 2. Dos opciones distintas en un par cambian sus dos bloques, 2b² casillas, de donde una distancia en casillas de al menos 4b². La revisión juzga correcta la demostración."
+   },
+   "q-009": {
+    "q": "¿Qué siete puntos pide corregir Gérald Kerma?",
+    "r": "(1) Versiones incoherentes entre LISEZMOI.md y code/README.md; (2) registro de control antiguo (rutas de un directorio de la revisión 6); (3) resultados no registrados: nueve scripts de catorce escriben el JSON, la paridad par no deja rastro; (4) falta table-solutions.csv, que lee parites3.py; (5) duplicado por huella SHA-256 entre code/NOTE-18-30.md y notes/assemblages-dossier47.md; (6) licencia: un LICENSE de 41 líneas, no el texto completo de la AGPL, y cinco archivos Python sin cabecera SPDX; (7) atribución: el README conserva el nombre y la dirección de correo electrónico del autor."
+   },
+   "q-004": {
+    "q": "¿Puede repetirse el control sobre la revisión 10?",
+    "r": "Esta repetición es nuestra, distinta de la revisión de Gérald Kerma. Sí: sobre una copia limpia de la revisión 10, sha256sum −c da 37 archivos de 37 conformes y python code/run_all.py --verifie ejecuta los catorce controles con código de salida 0 en 51 s; la salida, con rutas neutralizadas, es idéntica línea a línea al registro del dossier (controles/run-review.log), salvo la última línea.",
+    "s": "control de la revisión 10"
+   },
+   "q-006": {
+    "q": "¿Qué distancias y radios se deducen?",
+    "r": "Voltear dos orientaciones dentro de un mismo soporte alcanza la cota: d = 36 y radio 17 para el orden 18, d = 100 y radio 49 para el orden 30. El script imprime « distancia mínima (casillas) = 36, esperado 4b² = 36 » y luego « = 100, esperado 4b² = 100 », y capacidades de corrección de 17 y 49 errores de matiz.",
+    "s": "demostración del radio"
+   },
+   "q-007": {
+    "q": "¿Cómo se comporta el decodificador de paridad par fuera del radio?",
+    "r": "La programación dinámica sobre el estado (número de pares CC, paridad de BA) respeta la restricción final (6, 0) y resuelve los empates de forma determinista. Los testigos se comportan como se anunció: empate a 18 errores y luego otra forma decodificada a 19 (orden 18), empate a 50 y otra forma a 51 (orden 30). No se mide ninguna tasa de éxito fuera del radio.",
+    "s": "decodificador de paridad par"
+   },
+   "q-008": {
+    "q": "¿Bastan las formas de orden 18 para 24 bits?",
+    "r": "El script cuenta 38 019 072 cuadrículas de paridad par y 19 009 536 formas tras el semidesplazamiento π, frente a 2²⁴ = 16 777 216: suficiente. Pero ningún codificador hace todavía corresponder 24 bits a una forma.",
+    "s": "límites declarados (capacidad)"
+   },
+   "q-010": {
+    "q": "¿Qué hizo la revisión 10 con estos puntos?",
+    "r": "Ningún resultado, protocolo ni dato establecido cambió: las nueve entradas de resultats-etablis.json ya presentes son idénticas byte a byte, se añaden cinco entradas. Puntos 1, 2, 5, 6: versiones alineadas, registro regenerado, duplicado retirado, texto íntegro de la AGPL-3.0 y cabeceras SPDX. Punto 3: los cinco scripts de orden 18 registran sus resultados. Punto 4: el archivo no existe en ninguna carpeta disponible; la dependencia se documenta en parites3.py y en el LISEZMOI. Punto 7: nombre, ORCID y sitio conservados, dirección de correo electrónico retirada."
+   },
+   "q-011": {
+    "q": "¿Qué límites declara el dossier?",
+    "r": "Capacidad sin codificador (las 19 009 536 formas superan 2²⁴ pero ningún codificador hace corresponder 24 bits a una forma, y el decodificador no está conectado al protocolo cifrado); distancias muestreadas (la distancia 18 se apoya en una muestra cerca de un par, el caso « soportes distintos » en 300 sorteos construidos); fuera del radio (optimalidad respaldada solo por testigos deterministas); modelo de error (sustituciones de matiz, casillas ya localizadas, cuadrícula orientada); recuperación (pruebas de interrupción en dos puntos, ni corte eléctrico ni restauración de una base antigua).",
+    "s": "límites declarados por el dossier"
+   }
+  },
+  "note-jma-demi-decalage": {
+   "q-001": {
+    "q": "¿De qué trata la nota del semidesplazamiento?",
+    "r": "De un criterio de semidesplazamiento en cuadrículas de 12 × 12 de tres matices: trasladar medio período, seis casillas en las dos direcciones, intercambia dos matices; y de la restricción de ese criterio al cubo. El texto no está depositado; sus datos y scripts sí (versión 4, 27 de noviembre de 2026)."
+   },
+   "q-002": {
+    "q": "¿Qué significa « semidesplazamiento »?",
+    "r": "El desplazamiento de medio período del motivo (seis casillas en fila y seis en columna en una cuadrícula de 12 × 12); para un campo unificado equivale a intercambiar dos matices y dejar fijo el tercero. Término definido en el léxico del sitio."
+   },
+   "q-003": {
+    "q": "¿Qué significan yang, yin y « mutación » en la nota?",
+    "r": "Son etiquetas del catálogo: yang es la base diagonal y yang-mut la misma base desplazada medio período; yin la base ortogonal y yin-mut su versión desplazada. La etiqueta « -mut » no implica por sí sola un desplazamiento, que solo se da en algunas familias (el teorema 2 dice cuáles)."
+   },
+   "q-004": {
+    "q": "¿Qué es una familia en esta nota?",
+    "r": "Un índice, es decir un subconjunto de las cuatro bases, que lleva siempre cuatro capas; hay quince familias (los quince subconjuntos no vacíos de las cuatro bases) y sesenta imágenes."
+   },
+   "q-005": {
+    "q": "¿Qué familias superan el criterio del semidesplazamiento?",
+    "r": "Ocho familias de quince: 16 pares unificados en 8 familias, de los 6 pares probados por familia. Registro depositado de cube_edges.py."
+   },
+   "q-006": {
+    "q": "¿Cuántas cuadrículas unificadas, teselados y órbitas tiene el corpus?",
+    "r": "512 cuadrículas unificadas distintas, 256 teselados distintos del plano y 128 órbitas de simetría. El « 256 » significa 256 clases de las 512 cuadrículas módulo el semidesplazamiento; módulo todas las traslaciones del teselado, 128 clases."
+   },
+   "q-007": {
+    "q": "¿Por qué era ambiguo el recuento « 256 teselados distintos »?",
+    "r": "Porque no decía módulo qué: ahora se enuncia como 256 clases de las 512 cuadrículas módulo el semidesplazamiento y 128 clases módulo todas las traslaciones, calculadas de forma exhaustiva por un script; la razón de la diferencia se da en la nota revisada."
+   },
+   "q-008": {
+    "q": "¿Tiene cada cuadrícula del corpus tres matices a partes iguales?",
+    "r": "Sí: 48 casillas de cada matiz sobre 144; en lectura textil (punto de cruz contado), 48 puntos de cada color."
+   },
+   "q-009": {
+    "q": "¿Cómo se construye una cuadrícula a partir de dos capas?",
+    "r": "Φ(n, A, B): una palabra de seis bits selecciona, nivel por nivel, una de dos láminas dadas; cada una de las dos capas tiene seis tarjetas, y el selector da una de las 64 cuadrículas del par de capas."
+   },
+   "q-010": {
+    "q": "¿Cuántas cuadrículas se cierran sobre el cubo?",
+    "r": "256 cuadrículas, 128 teselados y 64 órbitas se cierran sobre el cubo (registro depositado de cube_edges.py)."
+   },
+   "q-011": {
+    "q": "¿Cuál es la condición de borde del cubo?",
+    "r": "Una condición de costura: las casillas adyacentes de dos paneles con diseños prescritos se relacionan por una permutación fija de matices. Los dos niveles centrales (2 y 5) no tienen ninguna casilla en el borde del cuadrado, de modo que cambiar sus elecciones nunca cambia la regla de borde (proposición 3)."
+   },
+   "q-012": {
+    "q": "¿Cuántas Γ-órbitas tiene el corpus y cuáles se retienen?",
+    "r": "128 Γ-órbitas, de 4 cuadrículas cada una: 64 retenidas, 64 excluidas, ninguna mixta, de modo que la posibilidad de vestir es constante sobre las órbitas."
+   },
+   "q-013": {
+    "q": "¿Cambia la respuesta la restricción a las rotaciones?",
+    "r": "No, con referenciales orientados vistos desde fuera: la restricción a las rotaciones da la misma respuesta que el grupo diedral completo, a saber cuatro familias, 256 cuadrículas y 128 clases módulo el semidesplazamiento. La versión 3 daba dos familias porque sus referenciales eran arbitrarios; la versión 4 lo corrige (rotations_orientees.py recalcula la cuestión de forma independiente)."
+   },
+   "q-014": {
+    "q": "¿Qué dice la sección 7 sobre las formas de orden 6 del corpus?",
+    "r": "16 formas retenidas, las 16 presentes en el corpus, y ninguna admite un revestimiento del cubo (registro depositado de cube_edges.py). Los recuentos detallados se han trasladado al apéndice A en la versión revisada."
+   },
+   "q-015": {
+    "q": "¿Qué recuentos da el apéndice A?",
+    "r": "1 770 pares de capas, 9 824 cuadrículas y 1 292 órbitas, con la tricotomía y el análisis de casos trasladados desde la sección 7 (carta del autor al editor; no recalculado aquí)."
+   },
+   "q-016": {
+    "q": "¿Hay una muestra tejida o un archivo AdaCAD?",
+    "r": "No. No hay muestra tejida ni archivo AdaCAD: el objeto estudiado es un conjunto de láminas cuya lógica de selección es la de una tarjeta Jacquard, no la de un telar; no se ha trabajado la correspondencia entre los tres matices y la urdimbre, la trama y el ligamento. El texto revisado lo dice."
+   },
+   "q-017": {
+    "q": "¿Qué realización física se propone?",
+    "r": "Un punto de cruz contado sobre tela de trama regular, un color de hilo por matiz; el cubo son seis paneles bordados cosidos por los bordes. La clasificación del cubo no cambia cuando los paneles solo pueden girarse y no darse la vuelta. Se aportan un gráfico de puntos, una demostración del semidesplazamiento como intercambio de colores y un desarrollo del cubo con costuras rotuladas."
+   },
+   "q-018": {
+    "q": "¿Qué scripts y datos acompañan la nota?",
+    "r": "La versión 4 del depósito (10.5281/zenodo.24594128; concepto 22862110) es completa por sí sola: scripts, tres archivos de datos, el registro de cada script, figuras y sumas de control SHA256SUMS.txt. El artículo compañero sigue en la versión 2.20 de la misma ficha (10.5281/zenodo.23991050)."
+   },
+   "q-019": {
+    "q": "¿Se relanzan los scripts de esta nota en este sitio?",
+    "r": "No: los números de esta página son líneas encontradas en los registros depositados (cube_edges.py y los demás scripts del depósito 24594128), no recalculadas aquí; ningún script de este depósito se publica en /code/ para esta nota."
+   }
+  },
+  "croix-ansee-article": {
+   "q-001": {
+    "q": "¿Qué demuestra el artículo sobre la cruz ansada?",
+    "r": "Cuatro lecturas numéricas de una cuadrícula dan un marco común para construir cuadrados mágicos de orden par a partir de emparejamientos complementarios prescritos: un teorema de realización suficiente, y luego la selección que imponen la compatibilidad local, la reflexión de color y el equilibrio geométrico. En órdenes simplemente pares, el equilibrio fuerza n = 6t con t impar. Resumen, § 1."
+   },
+   "q-002": {
+    "q": "¿Cuántas cruces ansadas de orden seis considera el artículo?",
+    "r": "Dos: son los dos candidatos históricos del « estricto I » en orden seis (dos ciclos dirigidos de longitud tres); cada cruz tiene dieciocho pares complementarios, seis horizontales, seis verticales y seis antipodales. § 1, § 4."
+   },
+   "q-003": {
+    "q": "¿Cuáles son las cuatro lecturas numéricas de una cuadrícula?",
+    "r": "Con n = 2m y C = n² + 1: B = nr + c + 1, R = C − B, V = nr + n − c, J = C − V (azul, rojo, verde o gris, amarillo). Una vez elegida la etiqueta, el valor de una casilla no depende de ninguna otra casilla. § 2."
+   },
+   "q-004": {
+    "q": "¿Qué enuncia el teorema de realización común?",
+    "r": "Una figura se realiza mediante un cuadrado mágico normal en el modelo de las cuatro lecturas si tiene d en la diagonal del cociente, un número par de v o d en cada fila del cociente y un número par de h o d en cada columna del cociente. § 2, teorema 1."
+   },
+   "q-005": {
+    "q": "¿Es también necesario el teorema de realización?",
+    "r": "No: es un teorema suficiente. Las permutaciones dadas seleccionan estados locales útiles; no se reclama necesidad para todas las realizaciones bajo I⁺. § 2."
+   },
+   "q-006": {
+    "q": "¿Qué es la reflexión de color?",
+    "r": "L(c, r) = κ(L(r, c)), donde κ intercambia B y R y fija V y J. Intercambia los tipos geométricos h y v y conserva d; es un enunciado sobre etiquetas y geometría de emparejamientos, no una igualdad de entradas numéricas. § 3."
+   },
+   "q-007": {
+    "q": "¿Cuándo es la lectura un cuadrado mágico normal bajo reflexión de color?",
+    "r": "Para palabras compatibles, reflexión de color e I⁺: si y solo si cada fila tiene tantas etiquetas en {B, V} como en {R, J}. Los totales globales de color no pueden sustituir esta condición de fila. § 3, lema 2."
+   },
+   "q-008": {
+    "q": "¿Cuándo son iguales las tres áreas fusionadas?",
+    "r": "Con d órbitas antipodales del cociente: #B = #R = m² − d, #V = #J = m² + d, H = V = m² − d, D = 2d. Las áreas de BR, V, J son iguales si y solo si H = V = D, si y solo si d = m²/3. § 3, teorema 3."
+   },
+   "q-009": {
+    "q": "¿Por qué un orden simplemente par es de la forma 6t con t impar?",
+    "r": "En orden simplemente par m es impar y el equilibrio fuerza 3 | m, de donde n = 6t con t impar. Es una necesidad aritmética dentro de la clase definida, no una caracterización del soporte geométrico. § 3."
+   },
+   "q-010": {
+    "q": "¿Qué es el « estricto I »?",
+    "r": "La condición I⁺ más la ausencia de d fuera de la diagonal del cociente. Un candidato histórico es una figura estricta con un número impar de h en cada fila del cociente y un número impar de v en cada columna del cociente. § 4."
+   },
+   "q-011": {
+    "q": "¿Cuántos candidatos históricos hay y cuáles son realizables?",
+    "r": "Para m ≥ 3 hay 2^(m²−3m+1); todos son realizables cuando m es impar, ninguno cuando m es par. Para m = 3 los dos candidatos son los dos ciclos dirigidos de longitud tres, es decir las dos cruces iniciales. § 4, teorema 4."
+   },
+   "q-012": {
+    "q": "¿Por qué el estricto I se limita al orden seis bajo reflexión de color y equilibrio?",
+    "r": "Bajo el estricto I, d = m; con la compatibilidad, la reflexión de color y el equilibrio del teorema 3, m² = 3m, de donde m = 3, es decir orden seis. Para crecer conservando esta simetría y este equilibrio, hay que ampliar el estricto I. § 4."
+   },
+   "q-013": {
+    "q": "¿Qué órdenes simplemente pares conservan tercios iguales en los gnomones?",
+    "r": "Los órdenes 6, 18, 30, 42… (n_q = 12q − 6); los gnomones describen áreas, no una regla de inserción que conservara los números antiguos. Para n_q el incremento es 288(q − 1). § 5."
+   },
+   "q-014": {
+    "q": "¿Qué es el soporte antipodal periódico?",
+    "r": "Para n = 6t, m = 3t, con f(r) = min(r mod 6, 5 − (r mod 6)): d en (r, c) si y solo si f(r) = f(c). Ocupa tres bloques t × t, con t entradas por fila y d = 3t² = m²/3. § 5, soporte I₆."
+   },
+   "q-015": {
+    "q": "¿Cuántas figuras periódicas realizables hay en cada orden?",
+    "r": "Exactamente F(t) = 2^(3t²−3t+1) en coordenadas fijas: 2 en orden 6, 2^19 = 524 288 en orden 18, 2^61 en orden 30, 2^127 en orden 42. Toda realización de esta clase tiene H = V = D = 6t², #B = #R = 6t², #V = #J = 12t². § 5, teorema 5."
+   },
+   "q-016": {
+    "q": "¿Cuántas coloraciones compatibles hay en orden seis?",
+    "r": "256: dos figuras × dos reflexiones diagonales × 64 coloraciones mágicas por figura y reflexión. La reconstrucción coincide casilla a casilla con los datos históricos, y son 256 matrices numéricas distintas. § 6."
+   },
+   "q-017": {
+    "q": "¿Cómo se codifica una fuente de orden seis?",
+    "r": "Con ocho bits independientes: la figura, la diagonal de reflexión, tres etiquetas antipodales y tres elecciones locales. Es un código de esta familia, no un recuento de todos los cuadrados mágicos de orden seis. § 6."
+   },
+   "q-018": {
+    "q": "¿Cuántas clases de espejo forman las 256 coloraciones?",
+    "r": "64 clases de espejo, o 32 si se identifica además la complementación, dieciséis por cruz: la acción del grupo de orden ocho es libre. § 6."
+   },
+   "q-019": {
+    "q": "¿Qué es el transporte canónico?",
+    "r": "Para 0 ≤ r < 6t, g_t(r) = f(r) si r < 3t y 5 − f(r) en caso contrario, y T_t(S)(r, c) = S(g_t(r), g_t(c)): 256 fuentes normales mágicas distintas en orden 6t, misma reflexión de color y mismo equilibrio, clases de espejo y de complementación conservadas. § 6, proposición 6."
+   },
+   "q-020": {
+    "q": "¿Es 256 el tamaño de las fibras completas?",
+    "r": "No: 256 es constante en la familia canónica, no el tamaño de las fibras completas. Una familia distinta de espejos sincronizados tiene 2^(q²+7) coloraciones cuando t = 2q − 1, es decir 2 048 en dieciocho. § 6."
+   },
+   "q-021": {
+    "q": "¿Cuántas fuentes tienen una cobertura antipodal monocroma?",
+    "r": "64 de las 256: dos matices de cobertura, dos figuras, dos diagonales de reflexión y 2³ elecciones locales. Forman dieciséis clases de espejo, u ocho si se identifica la complementación. § 6."
+   },
+   "q-022": {
+    "q": "¿Cuándo admite una figura una cobertura monocroma?",
+    "r": "Una figura admisible del teorema 5 tiene una coloración mágica compatible con todo su soporte antipodal monocromo si y solo si es regular por filas (t órbitas de cada tipo en cada fila del cociente); con J fijo hay entonces 2^(3t²) coloraciones. § 7, teorema 7."
+   },
+   "q-023": {
+    "q": "¿Cuántas figuras regulares por filas hay en orden dieciocho?",
+    "r": "17 984 entre las 524 288 figuras admisibles; exactamente dos figuras admisibles son constantes sobre los bloques fuera del soporte y prolongan las dos cruces iniciales. § 7."
+   },
+   "q-024": {
+    "q": "¿Cuál es el tamaño de una fibra completa en orden dieciocho?",
+    "r": "Para una figura regular por filas, 2^27 · 992³ por reflexión; los 256 transportes canónicos y las 2 048 coloraciones de espejo son subfamilias de estas fibras mucho mayores. § 7, suplemento S4."
+   },
+   "q-025": {
+    "q": "¿Cómo se acompañan las demostraciones de comprobaciones finitas?",
+    "r": "Una reconstrucción independiente recupera exactamente las 256 fuentes históricas y sus cocientes; en dieciocho, un testigo numérico por figura (524 288) comprueba valores, filas, columnas, diagonales, reflexión de color, recuentos y emparejamientos. Es exhaustiva en figuras en ese orden, no en coloraciones. § 8."
+   },
+   "q-026": {
+    "q": "¿Es la clase estricta espacialmente autocomplementaria?",
+    "r": "No (suplemento S1); esto la distingue de tales familias sin excluir todo cuadrado producido por una construcción más amplia. § 8."
+   },
+   "q-027": {
+    "q": "¿Reclama el artículo prioridad?",
+    "r": "No: no se reclama prioridad para cada ejemplo individual; los pares complementarios son clásicos, la clasificación concierne a emparejamientos prescritos y a conjuntos de valores locales fijos en el modelo de las cuatro lecturas, en coordenadas fijas, no a todos los cuadrados mágicos. § 1, § 8."
+   },
+   "q-028": {
+    "q": "¿Puede construirse una cruz ansada mágica en cada orden simplemente par?",
+    "r": "El programa construction.py del depósito de scripts 24706382 construye una en los órdenes 6, 10, 14, 18, 22, 26 y 30, sin solver y sin sistema GF(2): cuadrado biyectivo, filas, columnas y diagonales mágicas, figura conforme y su complemento. Relanzado el 4 de diciembre de 2026; no demuestra nada más allá de estos siete órdenes. Depósito 24706381."
+   },
+   "q-029": {
+    "q": "¿Qué da el recuento de fibras en orden diez?",
+    "r": "2 048 figuras = 2^(m²−3m+1) con m = 5; tres tamaños de fibra cuya suma cuadra exactamente (583 454 127 292 416); la proyección no es uniforme, y los tamaños están en la proporción 81 : 90 : 100. Programa fibres.py, relanzado el 4 de diciembre de 2026."
+   }
+  },
+  "article-v017": {
+   "q-001": {
+    "q": "¿Qué es un « motivo unificado » (unified pattern)?",
+    "r": "Un campo periódico de tres matices con tres áreas iguales tal que la traslación de medio período (σ) equivale a intercambiar dos matices, quedando fijo el tercero. §1, §6."
+   },
+   "q-002": {
+    "q": "¿Qué diferencia hay entre « unificado » y « equilibrado por tercios »?",
+    "r": "El equilibrio no implica simetría; el testigo de la fuente 2 lo muestra. §6."
+   },
+   "q-003": {
+    "q": "¿Qué es la « ley del tercio »?",
+    "r": "El reparto 6/6/12/12 de un cuadrado mágico de orden 6 pasa a 12/12/12 una vez fusionadas las dos clases pequeñas; definición fechada el 3 de diciembre de 2026 (léxico). §4."
+   },
+   "q-004": {
+    "q": "¿Cuáles son los tres sentidos de « tercio »?",
+    "r": "Ley del tercio (áreas), tercios regionales (el rombo |x|+|y| ≤ r), tercios sectoriales (artículo posterior). §4."
+   },
+   "q-005": {
+    "q": "¿Designa « Jacquard » un tejido?",
+    "r": "No: un linaje del sistema de tarjetas, no una estructura tejida. §1."
+   },
+   "q-006": {
+    "q": "¿Qué significa « mut »?",
+    "r": "Un desplazamiento de medio período (D*, P*). §7."
+   },
+   "q-007": {
+    "q": "¿Cuáles son los antecedentes (Carus, simetría de color, tejidos isonémicos, Griswold)?",
+    "r": "Una comparación resultado por resultado, sin reclamar prioridad general. §2. (Carus: página 118, fig. 216, no comprobadas por el autor.)"
+   },
+   "q-008": {
+    "q": "¿Cuáles son las cuatro lecturas numéricas B, R, G, J?",
+    "r": "B = nr+c+1, R = C−B, G = nr+n−c, J = C−G, con C = n²+1. §3.1."
+   },
+   "q-009": {
+    "q": "¿Cuántas figuras en cruz hay en orden 6?",
+    "r": "Exactamente dos (d h v / v d h / h v d y d v h / h d v / v h d). §3.2."
+   },
+   "q-010": {
+    "q": "¿Cuántas coloraciones compatibles hay?",
+    "r": "256 (2 figuras × 2 reflexiones diagonales × 64). §3.3."
+   },
+   "q-011": {
+    "q": "¿Es cada fuente un cuadrado mágico?",
+    "r": "Sí, de suma 111. §3.3."
+   },
+   "q-012": {
+    "q": "¿Cuáles son las áreas tras reunir B y R?",
+    "r": "X = B∪R, G y J tienen cada una 12 casillas en 6×6, 48 en 12×12. §4."
+   },
+   "q-013": {
+    "q": "¿Cómo se ensambla la cuadrícula de 12 por plegado?",
+    "r": "T_S(r,c) = S(f(r),f(c)), con f(r) = r si r < 6, y 11−r en caso contrario. §5.1."
+   },
+   "q-014": {
+    "q": "¿Qué vale T_U∘σ?",
+    "r": "T_(U∘τ), siendo τ el medio giro de la fuente; por tanto T_U∘σ = π∘T_U ⇔ U∘τ = π∘U. §5.1."
+   },
+   "q-015": {
+    "q": "¿Cuándo es unificado el ensamblaje?",
+    "r": "Exactamente cuando las dos diagonales de la fuente llevan la misma etiqueta G o J (cobertura antipodal monocroma). §5.2."
+   },
+   "q-016": {
+    "q": "¿Cuántas fuentes tienen una cobertura monocroma?",
+    "r": "64 (2×2×2×2³). §5.3."
+   },
+   "q-017": {
+    "q": "¿Cuántas clases de ensamblajes hay bajo las cuatro fases?",
+    "r": "64 clases (lámina 47); 16 retenidas; 8 clases gráficas tras la complementación. §5.3."
+   },
+   "q-018": {
+    "q": "¿Por qué es libre la acción de las cuatro fases?",
+    "r": "Cada espejo se distingue por una órbita horizontal, vertical o no antipodal. §5.3."
+   },
+   "q-019": {
+    "q": "¿Qué hace el script con la imagen de la lámina 47?",
+    "r": "La compara con la imagen archivada; no es una reconstrucción independiente de la maquetación de la página del libro. §5.3."
+   },
+   "q-020": {
+    "q": "¿Cómo se lee el primer ejemplo (fuente 0) en la gramática?",
+    "r": "Familia D*, A = D, B = D*, seis elecciones (1,1,1,1,0,0), igualdad exacta sobre 144 casillas; el identificador histórico 15 es solo una etiqueta. §5.3."
+   },
+   "q-021": {
+    "q": "¿Están los dieciséis representantes todos en la gramática?",
+    "r": "Sí: familia D*, 8 tablas distintas, 8 clases por cambio de nombre; 8 de 16 están directamente en la exportación de 512 cuadrículas con la asignación (G,J,X)→(V,O,M). §5.3."
+   },
+   "q-022": {
+    "q": "¿Qué dice el criterio de dos imágenes?",
+    "r": "Φ(n,A,B)∘σ = Φ(n,B,A) para las 64 palabras ⇔ B = A∘σ (mapa de niveles invariante por σ). §6."
+   },
+   "q-023": {
+    "q": "¿Cuándo se obtiene simetría de color?",
+    "r": "Si B = π∘A para una transposición π. §6."
+   },
+   "q-024": {
+    "q": "¿Es intercambiar los dos matices móviles una operación espacial?",
+    "r": "Sí: es la traslación por σ (g∘σ = π∘g). §6."
+   },
+   "q-025": {
+    "q": "¿Cómo se describen todos los campos equilibrados y unificados?",
+    "r": "Se eligen N²/6 pares de σ para el matiz fijo C y luego se orienta A/B en los N²/3 pares restantes. §6."
+   },
+   "q-026": {
+    "q": "¿Cuántos campos hay para un soporte fijo con N = 12?",
+    "r": "2⁴⁸ (24 pares de C, 48 pares móviles); 2⁴⁷ clases tras el intercambio global A/B. §6."
+   },
+   "q-027": {
+    "q": "¿Cuántos campos hay en total en la cuadrícula de lado N?",
+    "r": "M(N) = C(N²/2, N²/6)·2^(N²/3); M(6) = 76 038 144; M(12) = 2 237 799 716 180 130 446 044 365 953 433 600. S8.4."
+   },
+   "q-028": {
+    "q": "¿Cuántas clases hay bajo traslaciones?",
+    "r": "N = 6: 2 112 528; N = 12: 15 540 275 806 806 461 722 528 378 006 720 (con el nombre del matiz fijo mantenido fijo). S9.3."
+   },
+   "q-029": {
+    "q": "¿Basta el criterio de unificación para pertenecer al corpus histórico?",
+    "r": "No. §8.3."
+   },
+   "q-030": {
+    "q": "¿Cuáles son las cuatro bases y las quince familias?",
+    "r": "D, D*, P, P* (YANG, YANG-MUT, YIN, YIN-MUT); 4 + 6 + 4 + 1 = 15 familias; 360 capas. §7."
+   },
+   "q-031": {
+    "q": "¿Cuántas familias tienen ε(a) = 1?",
+    "r": "Ocho de las quince. §7."
+   },
+   "q-032": {
+    "q": "¿Cómo se generan las 512 cuadrículas?",
+    "r": "g_w(r,c) = A(r,c) si w_ℓ = 1, A′(r,c) en caso contrario; 8 pares × 64 palabras. §8."
+   },
+   "q-033": {
+    "q": "¿Por qué 1 024 construcciones dan 512 cuadrículas?",
+    "r": "Las familias gemelas producen las mismas cuadrículas con tres bits complementados. §8."
+   },
+   "q-034": {
+    "q": "¿Cuántas clases hay bajo σ, bajo cambio de nombre, bajo todas las traslaciones?",
+    "r": "256; 128; 128; con traslaciones + cambio de nombre 64. §8."
+   },
+   "q-035": {
+    "q": "¿Son las mismas las 128 clases de traslación y las 128 clases de cambio de nombre?",
+    "r": "No: son dos particiones distintas. Cada clase de traslación contiene 4 cuadrículas y las clases combinadas 8; las 256 intersecciones no vacías de tamaño 2 se deducen de estos recuentos (el script no las imprime). S8.3."
+   },
+   "q-036": {
+    "q": "¿Cuál es la clausura del corpus bajo traslaciones?",
+    "r": "128×144 = 18 432 cuadrículas nombradas; estabilizadores triviales. S8.3, §8."
+   },
+   "q-037": {
+    "q": "¿Es 12ℤ² el retículo de períodos exacto de cada cuadrícula?",
+    "r": "Sí para las 512; (6,6) es un semiperíodo coloreado. §8."
+   },
+   "q-038": {
+    "q": "¿Hay una biyección entre 256 fuentes y 256 clases?",
+    "r": "No, una mera igualdad numérica. §5, §8."
+   },
+   "q-039": {
+    "q": "¿Bastan las cuatro familias efectivas para las 360 capas?",
+    "r": "No se demuestra ni la minimalidad ni la reducción exhaustiva. §8."
+   },
+   "q-040": {
+    "q": "¿Cómo se normalizan los matices?",
+    "r": "Matiz fijo → O, los otros dos en orden creciente → V, M; 256 cuadrículas normalizadas distintas. §8.1."
+   },
+   "q-041": {
+    "q": "¿Cuál es la forma del corpus normalizado?",
+    "r": "q₀ + {w₁e₁+…+w₆e₆+αu+βv}, ocho parámetros independientes. §8.1."
+   },
+   "q-042": {
+    "q": "¿Cómo se decide la pertenencia de una cuadrícula?",
+    "r": "Defecto constante por grupo de 4, paridad par en los cuatro grupos, mismas dos diferencias de un nivel al siguiente; 88 relaciones de control. §8.1, S6."
+   },
+   "q-043": {
+    "q": "¿Cuál es la distancia mínima del código de diferencias?",
+    "r": "16; longitud 96, dimensión 8; enumerador de pesos (1+z¹⁶)⁶+192z⁴⁸. §8.1."
+   },
+   "q-044": {
+    "q": "¿Qué representan los cuatro bloques afines?",
+    "r": "D (0,0), D* (1,0), P+D (0,1), P+D* (1,1), 64 campos cada uno, disjuntos. §8.1."
+   },
+   "q-045": {
+    "q": "¿Cuántas casillas cambia cada control?",
+    "r": "Un nivel: 16; una máscara global: 48. §8.2."
+   },
+   "q-046": {
+    "q": "¿Qué son u y v?",
+    "r": "Máscaras globales, 8 casillas por nivel. §8.2."
+   },
+   "q-047": {
+    "q": "¿Cuántos campos con cuatro espejos fijos hay en el soporte histórico?",
+    "r": "64 de 2⁴⁸ (sistema de 48 bits, seis componentes libres, 2⁶): exactamente los 64 campos del bloque D*. §8.1, S9.4."
+   },
+   "q-048": {
+    "q": "¿Cuántas cuadrículas del corpus de 512 tienen los cuatro espejos?",
+    "r": "128 (64 con O fijo, 64 con M fijo), es decir 64 clases de traslación. S8.1."
+   },
+   "q-049": {
+    "q": "¿Y si se permite desplazar los ejes?",
+    "r": "256 cuadrículas tienen las cuatro direcciones, 256 solo las diagonales. S8.1."
+   },
+   "q-050": {
+    "q": "¿Cuál es la distancia de Hamming media de un campo unificado al azar al corpus?",
+    "r": "30,1 casillas en un soporte fijo (mín. 14, máx. 44), 80,2 en soportes variables; muestras de 100 000, semilla 20261204, sin traslaciones ni cambios de nombre. §8.3, S9.5."
+   },
+   "q-051": {
+    "q": "¿Puede un campo unificado quedar fuera de la gramática?",
+    "r": "Sí: intercambiar V y M en (0,1) y (6,7) conserva la unificación, difiere en 2 casillas y queda fuera de la gramática; segundo testigo (semilla 358) a distancia 85. §8.3, S8.4."
+   },
+   "q-052": {
+    "q": "¿Qué proporción de los campos del soporte pertenece a la gramática?",
+    "r": "2⁸/2⁴⁸ = 2⁻⁴⁰. §8.3."
+   },
+   "q-053": {
+    "q": "¿Qué es la lectura triangular?",
+    "r": "V y M rellenos, O cortado en cuatro triángulos según el vecino de enfrente; regla del autor del 3 de octubre de 2026 (assets/lecture-binaire.js). §9, S9.1."
+   },
+   "q-054": {
+    "q": "¿Cuándo es compatible con el semidesplazamiento?",
+    "r": "Cuando O es el matiz fijo: 256 de las 512 cuadrículas, 64 de ellas con cuatro espejos; área 72/72. §9."
+   },
+   "q-055": {
+    "q": "¿Cuántas extensiones de cuatro espejos hay?",
+    "r": "2 368 / 23 296 candidatas por matiz fijo (7 104 / 69 888 con los tres matices); 576 / 6 400 retenidas, 288 / 3 200 clases bajo 144 traslaciones. S8.2, S9.2."
+   },
+   "q-056": {
+    "q": "¿Encuentran las extensiones el corpus histórico?",
+    "r": "Entre las casillas: 64 cuadrículas, 32 clases, históricas; por los centros: ninguna de las 3 200 clases, ni siquiera tras traslación y cambio de nombre. S8.2."
+   },
+   "q-057": {
+    "q": "¿Puede concluirse que ningún mapa representa las formas por los centros?",
+    "r": "No; 640 formas de seis niveles equilibrados usan mapas adaptados. §10."
+   },
+   "q-058": {
+    "q": "¿Se recalculan los espectros, picos y familias de 64 de las extensiones?",
+    "r": "No (285 / 3 144 / 3 429; 12 / 16 / 17 picos; 109 familias). S5."
+   },
+   "q-059": {
+    "q": "¿Están establecidos los órdenes 18 y 30?",
+    "r": "No, trabajo en borrador sin publicar. §10."
+   },
+   "q-060": {
+    "q": "¿Se extiende la ley del tercio a los cuadrados autoconstruidos?",
+    "r": "Anunciado por el método del 1 de diciembre de 2026, no demostrado aquí. §4."
+   },
+   "q-061": {
+    "q": "¿Para qué sirven los ocho controles en el diseño?",
+    "r": "Reunión = equilibrio de áreas; selección de fuentes = continuidad del centro y de las costuras; seis bits = reparto de los dos matices móviles; lectura triangular = fronteras de la tercera forma. §10."
+   },
+   "q-062": {
+    "q": "¿Reclama el artículo prioridad general?",
+    "r": "No: las operaciones de superposición, los códigos lineales y las simetrías de color son clásicos; la prioridad debe evaluarse teorema por teorema. §2, §8.1, §10."
+   },
+   "q-063": {
+    "q": "¿Qué resultados se recuerdan de otros trabajos?",
+    "r": "Clasificación de las fuentes y de las 256 coloraciones [7]; criterio de dos imágenes, familias gemelas, recuentos 512/256/128, 128 bajo traslaciones [12]. §1."
+   },
+   "q-064": {
+    "q": "¿Dónde están los scripts?",
+    "r": "Depósito de scripts v1.0 (10.5281/zenodo.24789029) y v1.1 (10.5281/zenodo.24808801); cada recuento del texto remite a un script o se marca como no reproducido."
+   },
+   "q-065": {
+    "q": "¿Qué campos unificados superan el equilibrio regional?",
+    "r": "124 de los 256 campos normalizados retenidos, es decir 62 clases de 128, repartidas 10/10/32/10 en los grupos I, II, III, IV (480 controles generales, estudio 55). Por bloque: D (YANG, grupo II) 20/64; D* (YANG-MUT, grupo I) 20/64; P+D (YIN+YANG, grupo IV) 20/64; P+D* (YIN+YANG-MUT, grupo III) 64/64. El filtro no es lineal (peso tres sobre seis bits). §8.4, S10."
+   },
+   "q-066": {
+    "q": "¿Está el bloque D* equilibrado regionalmente?",
+    "r": "En parte: 20/64, es decir 20 de los 64 campos de D* (YANG-MUT, grupo I) superan el filtro. Mismas fuentes que la pregunta q-065. §8.4, S10."
+   },
+   "q-067": {
+    "q": "¿Está el equilibrio regional ligado a los cuatro espejos fijos?",
+    "r": "No: son dos propiedades distintas. El equilibrio regional no es la simetría de cuatro espejos y no redefine « unificado ». §8.4."
+   },
+   "q-068": {
+    "q": "¿Pertenece la lectura a dos colores a un código de ejes?",
+    "r": "Para 8 de las 256 salidas con O fijo (16 con complementación, es decir 2 y luego 4 por familia). El código de primer corte tiene rango 13 (14 con la constante), el de segundo corte 15 (16); las 256 salidas refinadas son distintas; coordenadas fijas, sin traslación ni rotación; no se declara equivalente a C1. S11."
+   },
+   "q-069": {
+    "q": "¿Coinciden las 128 clases del filtro regional con el corpus normalizado?",
+    "r": "Sí: las 128 clases del estudio 55 coinciden exactamente con el corpus normalizado de Unified Patterns desde la v0.27, salvo cambio global de nombre de matices, en coordenadas fijas. §8.4."
+   }
+  }
+ }
+}

@@ -12,9 +12,9 @@ const ZEN = JSON.parse(fs.readFileSync(path.join(__dirname, '..', 'data', 'zenod
 const PAR_ID = new Map(ZEN.depots.map((d) => [String(d.id_version), d]));
 const RELEVE = String(ZEN.recupere_le_utc || '').slice(0, 10);
 const LICENCES = { 'cc-by-4.0': 'CC BY 4.0', 'cc-by-nc-4.0': 'CC BY-NC 4.0', 'agpl-v3': 'AGPL-3.0', 'agpl-3.0': 'AGPL-3.0', 'apgl-v3': "AGPL-3.0 (la fiche Zenodo écrit « apgl-v3 »)" };
-const MOIS = { fr: ['janvier', 'février', 'mars', 'avril', 'mai', 'juin', 'juillet', 'août', 'septembre', 'octobre', 'novembre', 'décembre'], en: ['January', 'February', 'March', 'April', 'May', 'June', 'July', 'August', 'September', 'October', 'November', 'December'] };
+const MOIS = { es: ['enero', 'febrero', 'marzo', 'abril', 'mayo', 'junio', 'julio', 'agosto', 'septiembre', 'octubre', 'noviembre', 'diciembre'], th: ['มกราคม', 'กุมภาพันธ์', 'มีนาคม', 'เมษายน', 'พฤษภาคม', 'มิถุนายน', 'กรกฎาคม', 'สิงหาคม', 'กันยายน', 'ตุลาคม', 'พฤศจิกายน', 'ธันวาคม'], fr: ['janvier', 'février', 'mars', 'avril', 'mai', 'juin', 'juillet', 'août', 'septembre', 'octobre', 'novembre', 'décembre'], en: ['January', 'February', 'March', 'April', 'May', 'June', 'July', 'August', 'September', 'October', 'November', 'December'] };
 const esc = (s) => String(s).replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;').replace(/"/g, '&quot;');
-const dateLongue = (iso, l) => { const [y, m, d] = iso.split('-').map(Number); return l === 'fr' ? `${d === 1 ? '1er' : d} ${MOIS.fr[m - 1]} ${y}` : `${MOIS.en[m - 1]} ${d}, ${y}`; };
+const dateLongue = (iso, l) => { const [y, m, d] = iso.split('-').map(Number); if (l === 'fr') return `${d === 1 ? '1er' : d} ${MOIS.fr[m - 1]} ${y}`; if (l === 'es') return `${d} de ${MOIS.es[m - 1]} de ${y}`; if (l === 'th') return `${d} ${MOIS.th[m - 1]} ${y}`; return `${MOIS.en[m - 1]} ${d}, ${y}`; };
 
 function fiche(doiVersion) {
   if (!doiVersion) return null;
@@ -33,14 +33,18 @@ function ligneVersionDate(doiVersion, l) {
 // le bloc « Citer ce travail » : auteur, titre, DOI de version, licence, date
 function blocCiter(doiVersion, l, opts = {}) {
   const f = fiche(doiVersion);
-  const T = l === 'fr'
-    ? { h: opts.titre || 'Citer ce travail', auteur: 'Auteur', titre: 'Titre', version: 'Version', doi: 'DOI de la version', licence: 'Licence', date: 'Date de dépôt', non: "Pas de DOI : ce travail n'est pas déposé sur Zenodo ; ne pas le citer comme publié.", abs: "La fiche Zenodo de ce DOI n'est pas dans l'instantané : rien n'est affiché de la version ni de la date.", rel: `Données de la fiche Zenodo relevée le ${dateLongue(RELEVE, 'fr')}.` }
-    : { h: opts.titreEn || 'Cite this work', auteur: 'Author', titre: 'Title', version: 'Version', doi: 'Version DOI', licence: 'Licence', date: 'Deposit date', non: 'No DOI: this work is not deposited on Zenodo; do not cite it as published.', abs: "The Zenodo record for this DOI is not in the snapshot: nothing is shown for version or date.", rel: `Data from the Zenodo record retrieved on ${dateLongue(RELEVE, 'en')}.` };
+  const TT = {
+    fr: { h: 'Citer ce travail', auteur: 'Auteur', titre: 'Titre', version: 'Version', doi: 'DOI de la version', licence: 'Licence', date: 'Date de dépôt', non: "Pas de DOI : ce travail n'est pas déposé sur Zenodo ; ne pas le citer comme publié.", abs: "La fiche Zenodo de ce DOI n'est pas dans l'instantané : rien n'est affiché de la version ni de la date.", rel: `Données de la fiche Zenodo relevée le ${dateLongue(RELEVE, 'fr')}.` },
+    en: { h: 'Cite this work', auteur: 'Author', titre: 'Title', version: 'Version', doi: 'Version DOI', licence: 'Licence', date: 'Deposit date', non: 'No DOI: this work is not deposited on Zenodo; do not cite it as published.', abs: 'The Zenodo record for this DOI is not in the snapshot: nothing is shown for version or date.', rel: `Data from the Zenodo record retrieved on ${dateLongue(RELEVE, 'en')}.` },
+    es: { h: 'Citar este trabajo', auteur: 'Autor', titre: 'Título', version: 'Versión', doi: 'DOI de la versión', licence: 'Licencia', date: 'Fecha de depósito', non: 'Sin DOI: este trabajo no está depositado en Zenodo; no se cita como publicado.', abs: 'La ficha de Zenodo de este DOI no está en la instantánea: no se muestra ni la versión ni la fecha.', rel: `Datos de la ficha de Zenodo consultada el ${dateLongue(RELEVE, 'es')}. (traducción para revisar)` },
+    th: { h: 'อ้างอิงผลงานนี้', auteur: 'ผู้เขียน', titre: 'ชื่อเรื่อง', version: 'เวอร์ชัน', doi: 'DOI ของเวอร์ชัน', licence: 'สัญญาอนุญาต', date: 'วันที่ฝากเก็บ', non: 'ไม่มี DOI: ผลงานนี้ไม่ได้ฝากไว้ที่ Zenodo อย่าอ้างอิงว่าเผยแพร่แล้ว', abs: 'ไม่พบข้อมูล Zenodo ของ DOI นี้ในสำเนาที่บันทึกไว้ จึงไม่แสดงเวอร์ชันและวันที่', rel: `ข้อมูลจากหน้า Zenodo ที่ดึงมาเมื่อ ${dateLongue(RELEVE, 'th')} (แปลรอการตรวจทาน)` },
+  };
+  const T = { ...TT[l], h: opts.titre || TT[l].h };
   const note = opts.note ? `<p class="rs-meta">${esc(opts.note[l])}</p>\n` : '';
-  if (!doiVersion) return `<h2 id="citer${l === 'fr' ? '' : '-en'}">${T.h}</h2>\n${note}<p>${T.non}</p>\n`;
-  if (!f) return `<h2 id="citer${l === 'fr' ? '' : '-en'}">${T.h}</h2>\n${note}<p>${T.abs} <a href="https://doi.org/${esc(doiVersion)}">doi:${esc(doiVersion)}</a></p>\n`;
+  if (!doiVersion) return `<h2 id="citer${l === 'fr' ? '' : '-' + l}">${T.h}</h2>\n${note}<p>${T.non}</p>\n`;
+  if (!f) return `<h2 id="citer${l === 'fr' ? '' : '-' + l}">${T.h}</h2>\n${note}<p>${T.abs} <a href="https://doi.org/${esc(doiVersion)}">doi:${esc(doiVersion)}</a></p>\n`;
   const an = f.date.slice(0, 4);
-  const ligne = `Amiot, Anibal Edelberto (${an}). ${esc(f.titre)} (${l === 'fr' ? 'version' : 'version'} ${esc(f.version)}). Zenodo. https://doi.org/${f.doi}`;
-  return `<h2 id="citer${l === 'fr' ? '' : '-en'}">${T.h}</h2>\n${note}<p class="rs-citation">${ligne}</p>\n<dl class="rs-citer">\n<dt>${T.auteur}</dt><dd>Anibal Edelberto Amiot</dd>\n<dt>${T.titre}</dt><dd>${esc(f.titre)}</dd>\n<dt>${T.version}</dt><dd>${esc(f.version)}</dd>\n<dt>${T.doi}</dt><dd><a href="https://doi.org/${f.doi}">doi:${f.doi}</a></dd>\n<dt>${T.licence}</dt><dd>${f.licence ? esc(f.licence) : '—'}</dd>\n<dt>${T.date}</dt><dd><time datetime="${f.date}">${dateLongue(f.date, l)}</time></dd>\n</dl>\n<p class="rs-meta">${T.rel}</p>\n`;
+  const ligne = `Amiot, Anibal Edelberto (${an}). ${esc(f.titre)} (${({ fr: 'version', en: 'version', es: 'versión', th: 'เวอร์ชัน' })[l]} ${esc(f.version)}). Zenodo. https://doi.org/${f.doi}`;
+  return `<h2 id="citer${l === 'fr' ? '' : '-' + l}">${T.h}</h2>\n${note}<p class="rs-citation">${ligne}</p>\n<dl class="rs-citer">\n<dt>${T.auteur}</dt><dd>Anibal Edelberto Amiot</dd>\n<dt>${T.titre}</dt><dd>${esc(f.titre)}</dd>\n<dt>${T.version}</dt><dd>${esc(f.version)}</dd>\n<dt>${T.doi}</dt><dd><a href="https://doi.org/${f.doi}">doi:${f.doi}</a></dd>\n<dt>${T.licence}</dt><dd>${f.licence ? esc(f.licence) : '—'}</dd>\n<dt>${T.date}</dt><dd><time datetime="${f.date}">${dateLongue(f.date, l)}</time></dd>\n</dl>\n<p class="rs-meta">${T.rel}</p>\n`;
 }
-module.exports = { fiche, ligneVersionDate, blocCiter, RELEVE };
+module.exports = { fiche, ligneVersionDate, blocCiter, RELEVE, dateLongue };
