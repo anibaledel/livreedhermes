@@ -487,7 +487,7 @@
         <div id="tab-about" class="enc-tab">
           <div class="enc-card enc-about">
             <h2>การซ่อนข้อมูลเชิงเรขาคณิต — เข้ารหัสก่อนแล้วจึงซ่อน</h2>
-            <p>ระบบนี้เป็นการประยุกต์ด้านวิทยาการเข้ารหัสของโครงสร้างเลขาคณิตศาสตร์ที่พัฒนาไว้ใน <i>La Livrée d'Hermès</i> (Anibal Edelberto Amiot, 2026) ส่งไปยัง <a href="https://eprint.iacr.org" target="_blank" rel="noopener">IACR Cryptology ePrint Archive</a> ในเดือนกันยายน 2026 สถาปัตยกรรมได้รับการทบทวนหลังการตรวจสอบด้านวิทยาการเข้ารหัสจากภายนอก (2026-09-10)</p>
+            <p>ระบบนี้เป็นการประยุกต์ด้านวิทยาการเข้ารหัสของโครงสร้างเลขาคณิตศาสตร์ที่พัฒนาไว้ใน <i>La Livrée d'Hermès</i> (Anibal Edelberto Amiot, 2026) สถาปัตยกรรมได้รับการทบทวนหลังการตรวจสอบด้านวิทยาการเข้ารหัสจากภายนอก (2026-09-10)</p>
             <div class="enc-info-box">
               <b>หลักการ:</b> ข้อความถูกเข้ารหัสก่อน (XChaCha20-Poly1305) จากนั้นข้อความที่เข้ารหัสแล้วจะถูกกระจายลงบนบล็อกของตารางตัวเลข — ส่วนที่เหลือเป็นสัญญาณรบกวนแบบสม่ำเสมอ ความลับมาจากการเข้ารหัส ส่วนเรขาคณิตทำหน้าที่เพียงซ่อนตำแหน่งของข้อความที่เข้ารหัสแล้ว หากไม่มีคีย์ ตารางจะแยกไม่ออกจากสัญญาณรบกวนแบบสุ่มในเชิงสถิติ: ค่า χ² ที่แสดงในแท็บ เดโม คือการตรวจสอบเรื่องนี้ ไม่ใช่เพียงคำกล่าวอ้าง<br><br>
               <b>คีย์หลัก:</b> 256 บิต สร้างแบบสุ่ม (หรือได้จาก passphrase หรือจากเซสชัน Exchange) คีย์เดียวถูกแยกด้วย HKDF-SHA256 เป็นคีย์เข้ารหัสและคีย์ไวยากรณ์ — การใช้งานทั้งสองนี้ไม่เคยใช้วัสดุคีย์เดียวกัน<br><br>
@@ -580,7 +580,7 @@
     </div>
 
     <div class="iacr-mention">
-      ระบบส่งไปยัง <a href="https://eprint.iacr.org" target="_blank" rel="noopener">IACR Cryptology ePrint Archive</a> — กันยายน 2026 · <a href="https://anibal-amiot.com" target="_blank" rel="noopener">anibal-amiot.com</a> · Wikidata <a href="https://www.wikidata.org/wiki/Q141191562" target="_blank" rel="noopener">Q141191562</a> · สิทธิบัตร FR2865054
+      <a href="https://anibal-amiot.com" target="_blank" rel="noopener">anibal-amiot.com</a> · Wikidata <a href="https://www.wikidata.org/wiki/Q141191562" target="_blank" rel="noopener">Q141191562</a> · สิทธิบัตร FR2865054
     </div>
   </div>
 

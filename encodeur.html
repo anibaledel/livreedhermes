@@ -489,7 +489,7 @@ if('serviceWorker' in navigator){
         <div id="tab-about" class="enc-tab">
           <div class="enc-card enc-about">
             <h2>Stéganographie géométrique — chiffrer puis dissimuler</h2>
-            <p>Ce système est une application cryptographique des constructions arithmogéométriques développées dans <i>La Livrée d'Hermès</i> (Anibal Edelberto Amiot, 2026). Soumis à l'<a href="https://eprint.iacr.org" target="_blank" rel="noopener">IACR Cryptology ePrint Archive</a> en septembre 2026. Architecture revue suite à un audit cryptologique externe (2026-09-10).</p>
+            <p>Ce système est une application cryptographique des constructions arithmogéométriques développées dans <i>La Livrée d'Hermès</i> (Anibal Edelberto Amiot, 2026). Architecture revue suite à un audit cryptologique externe (2026-09-10).</p>
             <div class="enc-info-box">
               <b>Principe :</b> le message est d'abord chiffré (XChaCha20-Poly1305), puis le texte chiffré est réparti sur les blocs d'une grille de nombres — le reste est du bruit uniforme. La confidentialité vient du chiffrement, la géométrie ne fait que cacher où se trouve le texte chiffré. Sans la clé, la grille est statistiquement indiscernable du bruit aléatoire : c'est le χ² affiché dans l'onglet Démo qui en fait le contrôle, pas une affirmation.<br><br>
               <b>Clé maître :</b> 256 bits, générée aléatoirement (ou dérivée d'une passphrase, ou d'une session Exchange). Une seule clé, dérivée par HKDF-SHA256 en une clé de chiffrement et une clé de grammaire — ces deux usages ne partagent jamais le même matériel de clé.<br><br>
@@ -582,7 +582,7 @@ if('serviceWorker' in navigator){
     </div>
 
     <div class="iacr-mention">
-      Système soumis à l'<a href="https://eprint.iacr.org" target="_blank" rel="noopener">IACR Cryptology ePrint Archive</a> — Septembre 2026 · <a href="https://anibal-amiot.com" target="_blank" rel="noopener">anibal-amiot.com</a> · Wikidata <a href="https://www.wikidata.org/wiki/Q141191562" target="_blank" rel="noopener">Q141191562</a> · Brevet FR2865054
+      <a href="https://anibal-amiot.com" target="_blank" rel="noopener">anibal-amiot.com</a> · Wikidata <a href="https://www.wikidata.org/wiki/Q141191562" target="_blank" rel="noopener">Q141191562</a> · Brevet FR2865054
     </div>
   </div>
 

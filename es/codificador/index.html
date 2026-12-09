@@ -487,7 +487,7 @@
         <div id="tab-about" class="enc-tab">
           <div class="enc-card enc-about">
             <h2>Esteganografía geométrica — cifrar y después ocultar</h2>
-            <p>Este sistema es una aplicación criptográfica de las construcciones aritmogeométricas desarrolladas en <i>La Livrée d'Hermès</i> (Anibal Edelberto Amiot, 2026). Enviado al <a href="https://eprint.iacr.org" target="_blank" rel="noopener">IACR Cryptology ePrint Archive</a> en septiembre de 2026. Arquitectura revisada tras una auditoría criptológica externa (2026-09-10).</p>
+            <p>Este sistema es una aplicación criptográfica de las construcciones aritmogeométricas desarrolladas en <i>La Livrée d'Hermès</i> (Anibal Edelberto Amiot, 2026). Arquitectura revisada tras una auditoría criptológica externa (2026-09-10).</p>
             <div class="enc-info-box">
               <b>Principio:</b> el mensaje se cifra primero (XChaCha20-Poly1305); después, el texto cifrado se reparte entre los bloques de una cuadrícula de números — el resto es ruido uniforme. La confidencialidad procede del cifrado; la geometría solo oculta dónde se encuentra el texto cifrado. Sin la clave, la cuadrícula es estadísticamente indistinguible del ruido aleatorio: es el χ² mostrado en la pestaña Demo el que lo comprueba, no una afirmación.<br><br>
               <b>Clave maestra:</b> 256 bits, generada aleatoriamente (o derivada de una passphrase, o de una sesión Exchange). Una sola clave, derivada mediante HKDF-SHA256 en una clave de cifrado y una clave de gramática — estos dos usos nunca comparten el mismo material de clave.<br><br>
@@ -580,7 +580,7 @@
     </div>
 
     <div class="iacr-mention">
-      Sistema enviado al <a href="https://eprint.iacr.org" target="_blank" rel="noopener">IACR Cryptology ePrint Archive</a> — Septiembre de 2026 · <a href="https://anibal-amiot.com" target="_blank" rel="noopener">anibal-amiot.com</a> · Wikidata <a href="https://www.wikidata.org/wiki/Q141191562" target="_blank" rel="noopener">Q141191562</a> · Patente FR2865054
+      <a href="https://anibal-amiot.com" target="_blank" rel="noopener">anibal-amiot.com</a> · Wikidata <a href="https://www.wikidata.org/wiki/Q141191562" target="_blank" rel="noopener">Q141191562</a> · Patente FR2865054
     </div>
   </div>
 
