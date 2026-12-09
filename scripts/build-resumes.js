@@ -23,6 +23,7 @@
 // Puis : node scripts/build-header.js (en-tête, pied, tuiles), comme partout.
 'use strict';
 const { etatLabel, legendeHtml } = require('./etats.js');
+const CZ = require('./citation-zenodo.js');
 const fs = require('fs');
 const path = require('path');
 const crypto = require('crypto');
@@ -203,11 +204,11 @@ function pageTravail(t, resolus) {
 <main id="contenu">
 <div class="profile-body"><div class="profile-section">
 <h1>${esc(t.titre.fr)}</h1>
-<p><strong>Auteur</strong> : ${esc(AUTEUR.nom)} (<a href="${ORCID_URL}">ORCID ${AUTEUR.orcid}</a>) · <strong>Statut</strong> : ${esc(statut.fr)} (relevé le ${dateTxt(DATE, 'fr')}) · <strong>Dépôt Zenodo (DOI)</strong> : ${doiLigne} · <strong>Type</strong> : ${TYPE_FR[t.type]} · <strong>Licence</strong> : ${t.licence ? esc(t.licence) : 'à compléter par l\'auteur'}</p>
+<p><strong>Auteur</strong> : ${esc(AUTEUR.nom)} (<a href="${ORCID_URL}">ORCID ${AUTEUR.orcid}</a>) · <strong>Statut</strong> : ${esc(statut.fr)} (relevé le ${dateTxt(DATE, 'fr')}) · <strong>Dépôt Zenodo (DOI)</strong> : ${doiLigne} · <strong>Type</strong> : ${TYPE_FR[t.type]} · <strong>Licence</strong> : ${t.licence ? esc(t.licence) : 'à compléter par l\'auteur'} · <strong>Version et date de dépôt (Zenodo)</strong> : ${CZ.ligneVersionDate(t.doi_version, 'fr')} · <a href="#citer">citer ce travail</a></p>
 ${enTeteHtml(t, 'fr')}<p class="rs-texte" lang="fr">${esc(t.resume.fr)}</p>
 <h2>Nombres clés, chacun avec son corpus et son statut</h2>
 ${nombresHtml(t, 'fr', resolus)}
-<p lang="en"><em>${esc(t.titre.en)}</em></p>
+${CZ.blocCiter(t.doi_version, 'fr')}<p lang="en"><em>${esc(t.titre.en)}</em></p>
 ${Q.blocTravail(t).fr}
 <h2>Termes de l'auteur</h2>
 ${termesHtml(t, 'fr')}
@@ -217,12 +218,12 @@ ${ac ? `<h2>À compléter par l'auteur</h2>\n${ac}` : ''}
 <hr>
 <div lang="en">
 <h2>English</h2>
-<p><strong>Author</strong>: ${esc(AUTEUR.nom)} (<a href="${ORCID_URL}">ORCID ${AUTEUR.orcid}</a>) · <strong>Status</strong>: ${esc(statut.en)} (as of ${dateTxt(DATE, 'en')}) · <strong>Zenodo deposit (DOI)</strong>: ${doiLigneEn} · <strong>Licence</strong>: ${t.licence ? esc(t.licence) : 'to be completed by the author'}</p>
+<p><strong>Author</strong>: ${esc(AUTEUR.nom)} (<a href="${ORCID_URL}">ORCID ${AUTEUR.orcid}</a>) · <strong>Status</strong>: ${esc(statut.en)} (as of ${dateTxt(DATE, 'en')}) · <strong>Zenodo deposit (DOI)</strong>: ${doiLigneEn} · <strong>Licence</strong>: ${t.licence ? esc(t.licence) : 'to be completed by the author'} · <strong>Version and deposit date (Zenodo)</strong>: ${CZ.ligneVersionDate(t.doi_version, 'en')} · <a href="#citer-en">cite this work</a></p>
 ${enTeteHtml(t, 'en')}<h2>Summary</h2>
 <p class="rs-texte">${esc(t.resume.en)}</p>
 <h2>Key numbers, each with its corpus and status</h2>
 ${nombresHtml(t, 'en', resolus)}
-${Q.blocTravail(t).en}
+${CZ.blocCiter(t.doi_version, 'en')}${Q.blocTravail(t).en}
 </div>
 <p>Licence du texte de cette page : CC BY 4.0. Source des données : <a href="${SITE}/data/resumes.json">data/resumes.json</a>. <a href="${SITE}/travaux/tableau-resultats-scripts.html">Tableau compte → script → sortie attendue</a> · <a href="${SITE}/llms-full.txt">llms-full.txt</a></p>
 </div></div>
