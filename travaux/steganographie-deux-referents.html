@@ -1,5 +1,5 @@
 <!DOCTYPE html><html lang="fr"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Stéganographie géométrique modulaire par deux référents : une table de 256 formes et une table de 360 formes comme masques de lecture indépendants — résumé, DOI, nombres — Anibal Amiot</title><meta name="description" content="Stéganographie géométrique modulaire par deux référents : une table de 256 formes et une table de 360 formes comme masques de lecture indépendants — Anibal Edelberto Amiot (ORCID 0009-0002-6414-9448) — Note technique de 3 pages rédigée pour la Cryptology ePrint Archive (septembre 2026) ; statut de dépôt à compléter ; version anglaise reçue le 9 décembre 2026 — pas de DOI.">
+<title>Stéganographie géométrique modulaire par double référent : la croix ansée (référent 256) et les calques Yi King (référent 360) — résumé, DOI, nombres — Anibal Amiot</title><meta name="description" content="Stéganographie géométrique modulaire par double référent : la croix ansée (référent 256) et les calques Yi King (référent 360) — Anibal Edelberto Amiot (ORCID 0009-0002-6414-9448) — Note technique de 3 pages (septembre 2026), en anglais et en français (le PDF français est sans accents), reçues le 9 décembre 2026 ; soumise à l&#39;IACR Cryptology ePrint Archive (soumission xxxx/111584) et refusée le 10 septembre 2026, sans demande de modification ; pas de dépôt Zenodo, pas de DOI — pas de DOI.">
 <link rel="canonical" href="https://anibal-amiot.com/travaux/steganographie-deux-referents.html"><meta name="author" content="Anibal Edelberto Amiot"><link rel="stylesheet" href="/style.css"><link rel="stylesheet" href="/assets/resumes.css">
 <!-- @head-icons:start — engendré depuis includes/, ne pas éditer ici (voir scripts/build-header.js) -->
 <link rel="icon" href="../favicon.ico" sizes="32x32">
@@ -21,9 +21,9 @@
 <!-- @main:start -->
 <main id="contenu">
 <div class="profile-body"><div class="profile-section">
-<h1>Stéganographie géométrique modulaire par deux référents : une table de 256 formes et une table de 360 formes comme masques de lecture indépendants</h1>
-<p><strong>Auteur</strong> : Anibal Edelberto Amiot (<a href="https://orcid.org/0009-0002-6414-9448">ORCID 0009-0002-6414-9448</a>) · <strong>Statut</strong> : Note technique de 3 pages rédigée pour la Cryptology ePrint Archive (septembre 2026) ; statut de dépôt à compléter ; version anglaise reçue le 9 décembre 2026 (relevé le 4 décembre 2026) · <strong>Dépôt Zenodo (DOI)</strong> : aucun (voir « À compléter ») · <strong>Type</strong> : Note · <strong>Licence</strong> : à compléter par l'auteur · <strong>Version et date de dépôt (Zenodo)</strong> : pas de dépôt Zenodo · <a href="#citer">citer ce travail</a></p>
-<p class="rs-texte" lang="fr">Note technique qui propose un système de stéganographie où deux corpus de formes géométriques, classables indépendamment, servent de masques de lecture à des messages cachés dans une grille de bruit 60 × 60. Un référent de 256 formes est issu de la méthode de la croix ansée ; l&#39;autre, de 360 formes, du métier Jacquard à 360 calques. Deux clés — une grammaire de 25 bits et un choix de forme — règlent la lecture ; quatre niveaux de personnalisation sont annoncés, de 2²⁵⁰ à 2³⁰⁸⁷⁸ clés. La note affirme trois propriétés : grammaire de lecture secrète, deux messages indépendants dans une même grille, niveau de sécurité invisible. Elle déclare n&#39;être qu&#39;une démonstration de faisabilité, non une preuve de sécurité formelle.</p>
+<h1>Stéganographie géométrique modulaire par double référent : la croix ansée (référent 256) et les calques Yi King (référent 360)</h1>
+<p><strong>Auteur</strong> : Anibal Edelberto Amiot (<a href="https://orcid.org/0009-0002-6414-9448">ORCID 0009-0002-6414-9448</a>) · <strong>Statut</strong> : Note technique de 3 pages (septembre 2026), en anglais et en français (le PDF français est sans accents), reçues le 9 décembre 2026 ; soumise à l&#39;IACR Cryptology ePrint Archive (soumission xxxx/111584) et refusée le 10 septembre 2026, sans demande de modification ; pas de dépôt Zenodo, pas de DOI (relevé le 4 décembre 2026) · <strong>Dépôt Zenodo (DOI)</strong> : aucun (voir « À compléter ») · <strong>Type</strong> : Note · <strong>Licence</strong> : à compléter par l'auteur · <strong>Version et date de dépôt (Zenodo)</strong> : pas de dépôt Zenodo · <a href="#citer">citer ce travail</a></p>
+<p class="rs-texte" lang="fr">Note technique qui propose un système de stéganographie où deux tables de formes géométriques servent de masques de lecture à des messages cachés dans une grille de bruit 60 × 60. Le référent 256 vient de la méthode de la croix ansée (carrés magiques d&#39;ordre 6) ; le référent 360, des calques du métier Jacquard. Deux clés — une grammaire de 25 bits et un choix de forme — règlent la lecture ; quatre niveaux de personnalisation sont annoncés, de 2²⁵⁰ à 2³⁰⁸⁷⁸ clés. La note affirme trois propriétés : grammaire de lecture secrète, deux messages indépendants dans une même grille, niveau de sécurité invisible. Elle existe en deux versions, anglaise et française, qui ne disent pas tout à fait la même chose : la version anglaise déclare n&#39;être qu&#39;une démonstration de faisabilité et le vocabulaire Yi King étranger au mécanisme, la version française affirme une équivalence algébrique entre les états Yi King et les couleurs de la croix ansée et ne porte pas d&#39;avertissement de limites. Soumise à l&#39;IACR ePrint (soumission xxxx/111584), elle a été refusée le 10 septembre 2026, sans demande de modification.</p>
 <h2>Nombres clés, chacun avec son corpus et son statut</h2>
 <ul class="rs-nb">
 <li><strong>256 formes × 2 variantes de couleur = 512 formes utilisables ; 360 formes (15 familles × 4 natures × 6 niveaux)</strong> <span class="rs-corpus">[corpus : référents 256 et 360]</span><br><span class="rs-statut">Statut : compte de l&#39;auteur, non reproduit par un script du dépôt. La note écrit 6 × 24 × 4 × 15 = 360 ; ce produit vaut 8 640 : voir la question 3 de la page des questions.</span></li>
@@ -54,8 +54,9 @@
 <h3>Formulations de recherche</h3>
 <ul class="rs-liste">
 <li>stéganographie à deux référents — <span lang="en">two-referent steganography</span> <span class="rs-corpus">(aussi : stéganographie croix ansée ; ansate cross steganography)</span></li>
+<li>stéganographie en français (PDF sans accents) — <span lang="en">French steganography note (unaccented PDF)</span> <span class="rs-corpus">(aussi : Steganographie Geometrique Modulaire par Double Referent ; double référent ; ePrint refusée ; xxxx/111584)</span></li>
 </ul>
-<p><a href="https://anibal-amiot.com/travaux/steganographie-deux-referents-questions.html">11 questions et réponses sur ce travail</a>, chacune avec son statut.</p>
+<p><a href="https://anibal-amiot.com/travaux/steganographie-deux-referents-questions.html">16 questions et réponses sur ce travail</a>, chacune avec son statut.</p>
 <h2>Termes de l'auteur</h2>
 <ul class="rs-liste">
 <li><a href="https://anibal-amiot.com/lexique.html#referent-256-360">référent 256 / 360</a> : Le Référent 256 vient de la croix ansée d&#39;ordre 6 : les deux cent cinquante-six carrés magiques que la construction du livre engendre, cent vingt-huit de chaque chiralité. <span class="rs-statut">(défini par l&#39;auteur, 4 décembre 2026 ; lexique, entrée en français)</span></li>
@@ -70,17 +71,18 @@
 
 <h2>À compléter par l'auteur</h2>
 <ul class="rs-liste">
-<li>statut de dépôt de la note (Cryptology ePrint Archive) et DOI éventuel</li>
-<li>version française (« ansate-cross-steganography-FR-final.pdf ») : non retrouvée parmi les fichiers reçus le 9 décembre 2026, seule la version anglaise l&#39;a été</li>
-<li>formule des 360 formes de la section 1.2 à corriger (le produit écrit vaut 8 640)</li>
-<li>la dernière ligne du PDF (coordonnées et mention des vérifications) n&#39;est pas reprise sur cette page : à relire par l&#39;auteur avant tout dépôt</li>
+<li>ne pas reprendre la dernière ligne des deux PDF (coordonnées et mention des vérifications) : à relire par l&#39;auteur avant tout dépôt</li>
+<li>formule des 360 formes du § 1.2 de la version anglaise à corriger (le produit écrit vaut 8 640) ; la version française ne l&#39;écrit pas</li>
+<li>les deux versions diffèrent sur le rôle du vocabulaire Yi King et sur les limites : à harmoniser par l&#39;auteur</li>
+<li>le PDF français est composé sans accents : une version accentuée, si l&#39;auteur la veut, est à fournir</li>
+<li>dépôt Zenodo éventuel (la note n&#39;en a pas, donc ni version ni date de dépôt)</li>
 </ul>
 <hr>
 <div lang="en">
 <h2>English</h2>
-<p><strong>Author</strong>: Anibal Edelberto Amiot (<a href="https://orcid.org/0009-0002-6414-9448">ORCID 0009-0002-6414-9448</a>) · <strong>Status</strong>: Three-page technical note written for the Cryptology ePrint Archive (September 2026); deposit status to be completed; English version received on 9 December 2026 (as of 4 December 2026) · <strong>Zenodo deposit (DOI)</strong>: none (see “To be completed”) · <strong>Licence</strong>: to be completed by the author · <strong>Version and deposit date (Zenodo)</strong>: no Zenodo deposit · <a href="#citer-en">cite this work</a></p>
+<p><strong>Author</strong>: Anibal Edelberto Amiot (<a href="https://orcid.org/0009-0002-6414-9448">ORCID 0009-0002-6414-9448</a>) · <strong>Status</strong>: Three-page technical note (September 2026), in English and French (the French PDF is unaccented), received on 9 December 2026; submitted to the IACR Cryptology ePrint Archive (submission xxxx/111584) and rejected on 10 September 2026, with no modification requested; no Zenodo deposit, no DOI (as of 4 December 2026) · <strong>Zenodo deposit (DOI)</strong>: none (see “To be completed”) · <strong>Licence</strong>: to be completed by the author · <strong>Version and deposit date (Zenodo)</strong>: no Zenodo deposit · <a href="#citer-en">cite this work</a></p>
 <h2>Summary</h2>
-<p class="rs-texte">A technical note proposing a steganography system in which two independently classifiable corpora of geometric forms serve as reading masks for messages hidden in a 60 × 60 noise grid. The first referent has 256 forms derived from the ansate-cross method; the second, 360 forms derived from the 360-layer Jacquard loom. Two keys — a 25-bit grammar and a form choice — govern the reading; four personalisation levels are stated, from 2²⁵⁰ to 2³⁰⁸⁷⁸ keys. The note claims three properties: a secret reading grammar, two independent messages in one grid, an invisible security level. It states that it is only a feasibility demonstration, not a formal security proof.</p>
+<p class="rs-texte">A technical note proposing a steganography system in which two tables of geometric forms serve as reading masks for messages hidden in a 60 × 60 noise grid. The 256-form referent comes from the ansate-cross method (order-6 magic squares); the 360-form referent from the layers of the Jacquard loom. Two keys — a 25-bit grammar and a form choice — govern the reading; four personalisation levels are stated, from 2²⁵⁰ to 2³⁰⁸⁷⁸ keys. The note claims three properties: a secret reading grammar, two independent messages in one grid, an invisible security level. It exists in two versions, English and French, which do not say quite the same thing: the English version states that it is only a feasibility demonstration and that the Yi King vocabulary is foreign to the mechanism, while the French version asserts an algebraic equivalence between the Yi King states and the colours of the ansate cross and carries no limits warning. Submitted to the IACR ePrint (submission xxxx/111584), it was rejected on 10 September 2026, with no modification requested.</p>
 <h2>Key numbers, each with its corpus and status</h2>
 <ul class="rs-nb">
 <li><strong>256 forms × 2 colour variants = 512 usable forms; 360 forms (15 families × 4 natures × 6 levels)</strong> <span class="rs-corpus">[corpus : referents 256 and 360]</span><br><span class="rs-statut">Status : the author&#39;s count, not reproduced by a script of the repository. The note writes 6 × 24 × 4 × 15 = 360; that product is 8,640: see question 3 on the questions page.</span></li>
@@ -110,8 +112,9 @@
 <h3>Search phrasings</h3>
 <ul class="rs-liste">
 <li>two-referent steganography — <span lang="fr">stéganographie à deux référents</span> <span class="rs-corpus">(also : stéganographie croix ansée ; ansate cross steganography)</span></li>
+<li>French steganography note (unaccented PDF) — <span lang="fr">stéganographie en français (PDF sans accents)</span> <span class="rs-corpus">(also : Steganographie Geometrique Modulaire par Double Referent ; double référent ; ePrint refusée ; xxxx/111584)</span></li>
 </ul>
-<p><a href="https://anibal-amiot.com/travaux/steganographie-deux-referents-questions.html#en-q-001">11 questions and answers on this work</a>, each with its status.</p>
+<p><a href="https://anibal-amiot.com/travaux/steganographie-deux-referents-questions.html#en-q-001">16 questions and answers on this work</a>, each with its status.</p>
 </div>
 <p>Licence du texte de cette page : CC BY 4.0. Source des données : <a href="https://anibal-amiot.com/data/resumes.json">data/resumes.json</a>. <a href="https://anibal-amiot.com/travaux/tableau-resultats-scripts.html">Tableau compte → script → sortie attendue</a> · <a href="https://anibal-amiot.com/llms-full.txt">llms-full.txt</a></p>
 </div></div>
@@ -123,7 +126,7 @@
   "@type": "ScholarlyArticle",
   "@id": "https://anibal-amiot.com/travaux/steganographie-deux-referents.html",
   "url": "https://anibal-amiot.com/travaux/steganographie-deux-referents.html",
-  "name": "Stéganographie géométrique modulaire par deux référents : une table de 256 formes et une table de 360 formes comme masques de lecture indépendants",
+  "name": "Stéganographie géométrique modulaire par double référent : la croix ansée (référent 256) et les calques Yi King (référent 360)",
   "alternateName": "Modular Geometric Steganography via Dual Referents: A 256-Form Table and a 360-Form Table as Independent Reading Masks",
   "inLanguage": [
     "fr",
@@ -149,8 +152,8 @@
       "https://anibal-amiot.com/a-propos.html#anibal-amiot"
     ]
   },
-  "description": "A technical note proposing a steganography system in which two independently classifiable corpora of geometric forms serve as reading masks for messages hidden in a 60 × 60 noise grid. The first referent has 256 forms derived from the ansate-cross method; the second, 360 forms derived from the 360-layer Jacquard loom. Two keys — a 25-bit grammar and a form choice — govern the reading; four personalisation levels are stated, from 2²⁵⁰ to 2³⁰⁸⁷⁸ keys. The note claims three properties: a secret reading grammar, two independent messages in one grid, an invisible security level. It states that it is only a feasibility demonstration, not a formal security proof.",
-  "abstract": "Note technique qui propose un système de stéganographie où deux corpus de formes géométriques, classables indépendamment, servent de masques de lecture à des messages cachés dans une grille de bruit 60 × 60. Un référent de 256 formes est issu de la méthode de la croix ansée ; l'autre, de 360 formes, du métier Jacquard à 360 calques. Deux clés — une grammaire de 25 bits et un choix de forme — règlent la lecture ; quatre niveaux de personnalisation sont annoncés, de 2²⁵⁰ à 2³⁰⁸⁷⁸ clés. La note affirme trois propriétés : grammaire de lecture secrète, deux messages indépendants dans une même grille, niveau de sécurité invisible. Elle déclare n'être qu'une démonstration de faisabilité, non une preuve de sécurité formelle.",
+  "description": "A technical note proposing a steganography system in which two tables of geometric forms serve as reading masks for messages hidden in a 60 × 60 noise grid. The 256-form referent comes from the ansate-cross method (order-6 magic squares); the 360-form referent from the layers of the Jacquard loom. Two keys — a 25-bit grammar and a form choice — govern the reading; four personalisation levels are stated, from 2²⁵⁰ to 2³⁰⁸⁷⁸ keys. The note claims three properties: a secret reading grammar, two independent messages in one grid, an invisible security level. It exists in two versions, English and French, which do not say quite the same thing: the English version states that it is only a feasibility demonstration and that the Yi King vocabulary is foreign to the mechanism, while the French version asserts an algebraic equivalence between the Yi King states and the colours of the ansate cross and carries no limits warning. Submitted to the IACR ePrint (submission xxxx/111584), it was rejected on 10 September 2026, with no modification requested.",
+  "abstract": "Note technique qui propose un système de stéganographie où deux tables de formes géométriques servent de masques de lecture à des messages cachés dans une grille de bruit 60 × 60. Le référent 256 vient de la méthode de la croix ansée (carrés magiques d'ordre 6) ; le référent 360, des calques du métier Jacquard. Deux clés — une grammaire de 25 bits et un choix de forme — règlent la lecture ; quatre niveaux de personnalisation sont annoncés, de 2²⁵⁰ à 2³⁰⁸⁷⁸ clés. La note affirme trois propriétés : grammaire de lecture secrète, deux messages indépendants dans une même grille, niveau de sécurité invisible. Elle existe en deux versions, anglaise et française, qui ne disent pas tout à fait la même chose : la version anglaise déclare n'être qu'une démonstration de faisabilité et le vocabulaire Yi King étranger au mécanisme, la version française affirme une équivalence algébrique entre les états Yi King et les couleurs de la croix ansée et ne porte pas d'avertissement de limites. Soumise à l'IACR ePrint (soumission xxxx/111584), elle a été refusée le 10 septembre 2026, sans demande de modification.",
   "datePublished": "2026-09-07",
   "keywords": [
     "stéganographie géométrique",
@@ -208,7 +211,13 @@
     "stéganographie à deux référents",
     "two-referent steganography",
     "stéganographie croix ansée",
-    "ansate cross steganography"
+    "ansate cross steganography",
+    "stéganographie en français (PDF sans accents)",
+    "French steganography note (unaccented PDF)",
+    "Steganographie Geometrique Modulaire par Double Referent",
+    "double référent",
+    "ePrint refusée",
+    "xxxx/111584"
   ],
   "isBasedOn": [
     "https://anibal-amiot.com/travaux/plaques-360.html",
