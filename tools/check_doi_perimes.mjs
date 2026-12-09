@@ -66,7 +66,7 @@ const recopie = (l) => {
 // Décision d'Anibal (2026-12-04) : les anciennes fiches (data/travaux.json, champ ancienne_fiche_de) sont au registre, avec renvoi vers la fiche à citer.
 // Leur DOI peut donc figurer dans les pages et fichiers engendrés depuis le registre, et là seulement.
 const anciens = new Set(registre.depots.filter((d) => d.ancienne_fiche_de).flatMap((d) => [d.doi, d.versionDoi].filter(Boolean).map((x) => x.replace(/^10\.5281\/zenodo\./, ''))));
-const DU_REGISTRE = /^(docs\/zenodo\/statuts-depots-soumissions\.(md|csv)|pour-les-agents\.html|travaux\.html|[a-z]{2}\/works\/index\.html|research\/index\.html|llms(-full)?\.txt|CITATION\.cff|data\/travaux\.json|research\/status\.json):/;
+const DU_REGISTRE = /^(pour-les-agents\.html|travaux\.html|[a-z]{2}\/works\/index\.html|research\/index\.html|llms(-full)?\.txt|CITATION\.cff|data\/travaux\.json|research\/status\.json):/;
 const ancienne = (l) => DU_REGISTRE.test(l) && [...l.matchAll(new RegExp(motif, 'g'))].every((m) => anciens.has((m[0].match(/zenodo\.(\d+)/) || [])[1]));
 const toutes = sortie.split('\n').filter(Boolean).filter((l) => !ancienne(l));
 for (const l of toutes.filter(recopie)) console.log(`RECOPIÉ (n'échoue pas) ${l.slice(0, 120)}\n       → recopié de la fiche Zenodo : à corriger sur la fiche`);
