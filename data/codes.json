@@ -1,6 +1,6 @@
 {
  "format_version": "1.0",
- "generated_at_utc": "2026-12-09T14:44:00Z",
+ "generated_at_utc": "2026-12-09T14:50:03Z",
  "generator_tool": "tools/index_codes.mjs",
  "_doc": "L'index des scripts du dépôt (tools/, scripts/, docs/sources/). Chaque champ est relu dans le dépôt par tools/index_codes.mjs, sauf les durées (toujours avec leur machine), l'arborescence requise et les dépôts hors instantané, déclarés dans ce script. zenodo : les fichiers du même nom dans l'instantané data/zenodo/depots.json, meme_octet nommément. Les résultats que ces scripts reproduisent, avec la ligne qu'ils impriment : data/resultats-etablis.json. Lis plutôt que de recalculer ; si tu recalcules, compare ta sortie à la ligne du journal déposé, toutes lignes sauf la dernière (la durée).",
  "site": "https://anibal-amiot.com/",
@@ -9,7 +9,7 @@
   "recupere_le_utc": "2026-12-09T05:15:57+00:00"
  },
  "comptes": {
-  "scripts": 489,
+  "scripts": 492,
   "sans_licence_declaree": 91,
   "deposes_meme_octet": 27,
   "deposes_octet_different": 6,
@@ -2251,6 +2251,21 @@
    "zenodo": []
   },
   {
+   "chemin": "scripts/build-galerie-bicolore-up.js",
+   "adresse": "https://anibal-amiot.com/scripts/build-galerie-bicolore-up.js",
+   "octets": 11969,
+   "sha256": "1150426c70fe9e56f685f682b7152cc5d1467100267c4791135df0d226fd101d",
+   "md5": "38aa3c0d842a987a7f84d6e675c8d109",
+   "licence_declaree": true,
+   "licence": "© Anibal Edelberto Amiot 2026 — La Livrée d'Hermès — AGPL v3 / licence commerciale sur demande : voir LICENSE",
+   "role": "La page « Galerie bicolore UP » (galerie-bicolore-up.html) : les motifs unifiés 12 × 12 lus en deux couleurs par la règle des triangles (dossiers 397, 400, 408 et 409, Anibal Edelberto Amiot, 9 décembre 2026).",
+   "lit": [],
+   "ecrit": null,
+   "durees": [],
+   "arborescence_requise": null,
+   "zenodo": []
+  },
+  {
    "chemin": "scripts/build-gammes.js",
    "adresse": "https://anibal-amiot.com/scripts/build-gammes.js",
    "octets": 8816,
@@ -3052,9 +3067,9 @@
   {
    "chemin": "scripts/langues.js",
    "adresse": "https://anibal-amiot.com/scripts/langues.js",
-   "octets": 46381,
-   "sha256": "cedbc261e925a0ba684792821e5367a6d5a35741d817bf527a7f7663ce288752",
-   "md5": "e4fd636479cde9438070442455ba64b4",
+   "octets": 46894,
+   "sha256": "7b4b4451d86c75391dfc93de926efbfa586dfef487213803787c010d7fd912f2",
+   "md5": "dec1d4ea568c3fe9345bc1d3b73a541f",
    "licence_declaree": false,
    "licence": null,
    "role": "source unique des groupes de traduction du site.",
@@ -4087,6 +4102,21 @@
    "licence_declaree": true,
    "licence": "AGPL v3 / licence commerciale sur demande : anibaledel@gmail.com",
    "role": "la « Galerie bicolore » étendue aux ordres 18 et 30, dans Chromium.",
+   "lit": [],
+   "ecrit": [],
+   "durees": [],
+   "arborescence_requise": null,
+   "zenodo": []
+  },
+  {
+   "chemin": "tools/check_galerie_bicolore_up.mjs",
+   "adresse": "https://anibal-amiot.com/tools/check_galerie_bicolore_up.mjs",
+   "octets": 5018,
+   "sha256": "c2194a0184392ca2b368d9a3732692e603e9cd4693560f90e85632cd426dbfc0",
+   "md5": "2f263b72f6ccc73c8ece1646a1db7f06",
+   "licence_declaree": true,
+   "licence": "AGPL v3 / licence commerciale sur demande : voir LICENSE",
+   "role": "Auteur des travaux : Anibal Edelberto Amiot, 9 décembre 2026.",
    "lit": [],
    "ecrit": [],
    "durees": [],
@@ -6051,6 +6081,21 @@
     "calques-360",
     "constructions-1024"
    ],
+   "ecrit": [],
+   "durees": [],
+   "arborescence_requise": null,
+   "zenodo": []
+  },
+  {
+   "chemin": "tools/generate_galerie_bicolore_up.py",
+   "adresse": "https://anibal-amiot.com/tools/generate_galerie_bicolore_up.py",
+   "octets": 4916,
+   "sha256": "924ff6ba6763e698fb8417f9a71393e49af45f8244cf64a4002cdd624ef6322b",
+   "md5": "9828735d7410192e61c39f806e0adc4f",
+   "licence_declaree": true,
+   "licence": "AGPL v3 / licence commerciale sur demande : voir LICENSE",
+   "role": "écrit data/galerie-bicolore-up-images.json, la liste des images de la galerie bicolore UP (ordre 6 : 12 classes d'isométrie et 24 classes de translation avec leurs 8 références historiques ; ordre 12 : 314 classes, 22 historiques puis 29…",
+   "lit": [],
    "ecrit": [],
    "durees": [],
    "arborescence_requise": null,

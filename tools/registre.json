@@ -775,6 +775,23 @@
    "sait_echouer": true
   },
   {
+   "fichier": "tools/check_galerie_bicolore_up.mjs",
+   "role": "Auteur des travaux : Anibal Edelberto Amiot, 9 décembre 2026.",
+   "lit": [
+    "data/galerie-bicolore-up-images.json",
+    "data/galerie-bicolore-up.json",
+    "scripts/build-galerie-bicolore-up.js",
+    "tools/generate_galerie_bicolore_up.py"
+   ],
+   "ecrit": [],
+   "appele_par": [
+    "check-galerie-bicolore-up.yml"
+   ],
+   "utilise_par": [],
+   "etat": "actif",
+   "sait_echouer": false
+  },
+  {
    "fichier": "tools/check_galerie_corpus.mjs",
    "role": "le sélecteur 64 · 128 · 256 de la page des animations, en navigateur (prompt 209).",
    "lit": [
@@ -2409,6 +2426,22 @@
    "appele_par": [],
    "utilise_par": [
     "tools/check_fonds_ecran_completude.py"
+   ],
+   "etat": "actif",
+   "sait_echouer": false
+  },
+  {
+   "fichier": "tools/generate_galerie_bicolore_up.py",
+   "role": "écrit data/galerie-bicolore-up-images.json, la liste des images de la galerie bicolore UP (ordre 6 : 12 classes d'isométrie et 24 classes de translation avec leurs 8 références historiques ; ordre 12 : 314 classes, 22 historiques puis 29…",
+   "lit": [
+    "assets/galerie-bicolore-up",
+    "data/classes-motifs-v0.12.json",
+    "data/galerie-bicolore-up-images.json"
+   ],
+   "ecrit": [],
+   "appele_par": [],
+   "utilise_par": [
+    "tools/check_galerie_bicolore_up.mjs"
    ],
    "etat": "actif",
    "sait_echouer": false
