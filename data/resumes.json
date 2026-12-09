@@ -2593,7 +2593,387 @@
         "plaques-360"
       ],
       "scripts": [],
-      "a_completer": []
+      "a_completer": [],
+      "questions": [
+        {
+          "id": "q-001",
+          "theme": {
+            "fr": "Les trois descriptions",
+            "en": "The three descriptions",
+            "code": "A"
+          },
+          "q": {
+            "fr": "De quoi traite l'article « One Object, Three Descriptions » ?",
+            "en": "What is the paper « One Object, Three Descriptions » about?"
+          },
+          "r": {
+            "fr": "Il montre que trois descriptions séparées d'un système de motifs Jacquard présentent une seule structure finie.",
+            "en": "It shows that three separate descriptions of a Jacquard pattern system present one finite structure."
+          },
+          "statut": {
+            "code": "article",
+            "brut": "[article]"
+          },
+          "scripts": [],
+          "lexique": [],
+          "source": "fiche Zenodo 23986406 (version 1.4.0)"
+        },
+        {
+          "id": "q-002",
+          "theme": {
+            "fr": "Les trois descriptions",
+            "en": "The three descriptions",
+            "code": "A"
+          },
+          "q": {
+            "fr": "Quelles sont les trois descriptions ?",
+            "en": "What are the three descriptions?"
+          },
+          "r": {
+            "fr": "Seize familles d'axes combinées par une règle de parité ; soixante images à trois teintes avec 512 grilles ; les lignes de niveau d'un mode propre de plaque carrée.",
+            "en": "Sixteen families of axes combined by a parity rule; sixty three-tint images with 512 grids; the level sets of a square-plate eigenmode."
+          },
+          "statut": {
+            "code": "article",
+            "brut": "[article]"
+          },
+          "scripts": [],
+          "lexique": [
+            "parite",
+            "image-60-images-du-yi-king"
+          ],
+          "source": "fiche Zenodo 23986406 (version 1.4.0)"
+        },
+        {
+          "id": "q-003",
+          "theme": {
+            "fr": "Les trois descriptions",
+            "en": "The three descriptions",
+            "code": "A"
+          },
+          "q": {
+            "fr": "Combien de grilles unifiées, de pavages et d'orbites ?",
+            "en": "How many unified grids, tilings and orbits?"
+          },
+          "r": {
+            "fr": "512 grilles unifiées, 256 pavages du plan et 128 orbites de symétrie. Ces comptes sont rappelés du travail sur les grilles unifiées, non recalculés ici.",
+            "en": "512 unified grids, 256 tilings of the plane and 128 symmetry orbits. These counts are recalled from the work on unified grids, not recomputed here."
+          },
+          "statut": {
+            "code": "rappele",
+            "brut": "[rappele]"
+          },
+          "scripts": [],
+          "lexique": [
+            "unifie-pattern-unifie"
+          ],
+          "source": "fiche Zenodo 23986406 (version 1.4.0) ; résultat « corpus-512-256-128 »"
+        },
+        {
+          "id": "q-004",
+          "theme": {
+            "fr": "Les trois descriptions",
+            "en": "The three descriptions",
+            "code": "A"
+          },
+          "q": {
+            "fr": "Que dit l'article des six formes ?",
+            "en": "What does the paper say about the six forms?"
+          },
+          "r": {
+            "fr": "Il y a six formes indépendantes, pas huit : les 256 motifs dessinent 224 grilles, dont 192 vues une fois, et 64 motifs se partagent 32 grilles.",
+            "en": "There are six independent forms, not eight: the 256 patterns draw 224 grids, of which 192 are seen once, and 64 patterns share 32 grids."
+          },
+          "statut": {
+            "code": "rappele",
+            "brut": "[rappele]"
+          },
+          "scripts": [],
+          "lexique": [],
+          "source": "fiche Zenodo 23986406 (version 1.4.0) ; résultat « six-formes-224-grilles »"
+        },
+        {
+          "id": "q-005",
+          "theme": {
+            "fr": "Les trois descriptions",
+            "en": "The three descriptions",
+            "code": "A"
+          },
+          "q": {
+            "fr": "Combien de calques et comment se décomposent-ils ?",
+            "en": "How many layers and how do they decompose?"
+          },
+          "r": {
+            "fr": "360 calques : 15 familles d'axes × 4 natures × 6 niveaux. Ce compte est rappelé du catalogue des calques, non recalculé ici.",
+            "en": "360 layers: 15 families of axes × 4 natures × 6 levels. This count is recalled from the layer catalogue, not recomputed here."
+          },
+          "statut": {
+            "code": "rappele",
+            "brut": "[rappele]"
+          },
+          "scripts": [],
+          "lexique": [
+            "calque"
+          ],
+          "source": "fiche Zenodo 23986406 (version 1.4.0) ; résultat « calques-360 »"
+        },
+        {
+          "id": "q-006",
+          "theme": {
+            "fr": "Les trois descriptions",
+            "en": "The three descriptions",
+            "code": "A"
+          },
+          "q": {
+            "fr": "Les théorèmes historiques sont-ils conservés ?",
+            "en": "Are the historical theorems kept?"
+          },
+          "r": {
+            "fr": "Oui : les théorèmes historiques sont conservés ; la version 1.2.1 est gardée dans historique-v1.2.1/.",
+            "en": "Yes: the historical theorems are kept; version 1.2.1 is kept in historique-v1.2.1/."
+          },
+          "statut": {
+            "code": "article",
+            "brut": "[article]"
+          },
+          "scripts": [],
+          "lexique": [],
+          "source": "fiche Zenodo 23986406 (version 1.4.0)"
+        },
+        {
+          "id": "q-007",
+          "theme": {
+            "fr": "Sections 10 et 11",
+            "en": "Sections 10 and 11",
+            "code": "B"
+          },
+          "q": {
+            "fr": "Que relient les nouvelles sections 10 et 11 ?",
+            "en": "What do the new Sections 10 and 11 connect?"
+          },
+          "r": {
+            "fr": "La description aux sources équilibrées de la croix ansée et à leurs strates, aux équivalences graphiques entre elles, et aux 62 classes sélectionnées avec leurs 52 signatures spectrales radiales.",
+            "en": "The description to the balanced ansate-cross sources and their strata, to the graphical equivalences between them, and to the 62 selected classes with their 52 radial spectral signatures."
+          },
+          "statut": {
+            "code": "article",
+            "brut": "[article]"
+          },
+          "scripts": [],
+          "lexique": [
+            "croix-ansee"
+          ],
+          "source": "fiche Zenodo 23986406 (version 1.4.0), sections 10 et 11"
+        },
+        {
+          "id": "q-008",
+          "theme": {
+            "fr": "Sections 10 et 11",
+            "en": "Sections 10 and 11",
+            "code": "B"
+          },
+          "q": {
+            "fr": "Combien de classes sélectionnées et de signatures spectrales ?",
+            "en": "How many selected classes and spectral signatures?"
+          },
+          "r": {
+            "fr": "62 classes sélectionnées et 52 signatures spectrales radiales. Ce sont des résultats finis à la période douze ; aucun script indexé du site ne les recalcule.",
+            "en": "62 selected classes and 52 radial spectral signatures. They are finite results at period twelve; no indexed script of the site recomputes them."
+          },
+          "statut": {
+            "code": "rapporte",
+            "brut": "[rapporte]"
+          },
+          "scripts": [],
+          "lexique": [],
+          "source": "fiche Zenodo 23986406 (version 1.4.0), sections 10 et 11"
+        },
+        {
+          "id": "q-009",
+          "theme": {
+            "fr": "Portée et limites",
+            "en": "Scope and limits",
+            "code": "C"
+          },
+          "q": {
+            "fr": "Les comptes spectraux valent-ils au-delà de la période douze ?",
+            "en": "Do the spectral counts hold beyond period twelve?"
+          },
+          "r": {
+            "fr": "L'article ne l'affirme pas : ce sont des résultats finis à la période douze.",
+            "en": "The paper does not claim so: they are finite results at period twelve."
+          },
+          "statut": {
+            "code": "ouvert",
+            "brut": "[ouvert]"
+          },
+          "scripts": [],
+          "lexique": [],
+          "source": "fiche Zenodo 23986406 (version 1.4.0)"
+        },
+        {
+          "id": "q-010",
+          "theme": {
+            "fr": "Portée et limites",
+            "en": "Scope and limits",
+            "code": "C"
+          },
+          "q": {
+            "fr": "Sous quelles licences l'article est-il déposé ?",
+            "en": "Under which licences is the paper deposited?"
+          },
+          "r": {
+            "fr": "Textes et figures sous CC BY 4.0 ; code sous AGPL v3.",
+            "en": "Texts and figures under CC BY 4.0; code under AGPL v3."
+          },
+          "statut": {
+            "code": "rapporte",
+            "brut": "[rapporte]"
+          },
+          "scripts": [],
+          "lexique": [],
+          "source": "fiche Zenodo 23986406 (version 1.4.0)"
+        }
+      ],
+      "mots_cles": [
+        {
+          "terme": {
+            "fr": "un objet, trois descriptions",
+            "en": "one object, three descriptions"
+          },
+          "categorie": "requete",
+          "synonymes": [
+            "One Object Three Descriptions",
+            "trois descriptions d'un même objet",
+            "three descriptions of one object"
+          ]
+        },
+        {
+          "terme": {
+            "fr": "système de motifs Jacquard",
+            "en": "Jacquard pattern system",
+            "es": "sistema de motivos Jacquard"
+          },
+          "categorie": "vocabulaire",
+          "synonymes": [
+            "motifs Jacquard",
+            "Jacquard patterns"
+          ]
+        },
+        {
+          "terme": {
+            "fr": "seize familles d'axes",
+            "en": "sixteen families of axes"
+          },
+          "categorie": "vocabulaire",
+          "synonymes": [
+            "15 familles d'axes",
+            "familles d'axes",
+            "axis families"
+          ],
+          "lexique": "famille-d-axes-15-combinaisons-des-4-bases"
+        },
+        {
+          "terme": {
+            "fr": "règle de parité",
+            "en": "parity rule"
+          },
+          "categorie": "vocabulaire",
+          "synonymes": [
+            "parité",
+            "parity"
+          ],
+          "lexique": "parite"
+        },
+        {
+          "terme": {
+            "fr": "soixante images à trois teintes",
+            "en": "sixty three-tint images"
+          },
+          "categorie": "vocabulaire",
+          "synonymes": [
+            "60 images du Yi King",
+            "images du Yi King",
+            "60 images"
+          ],
+          "lexique": "image-60-images-du-yi-king"
+        },
+        {
+          "terme": {
+            "fr": "512 grilles unifiées",
+            "en": "512 unified grids"
+          },
+          "categorie": "corpus",
+          "synonymes": [
+            "grilles unifiées",
+            "corpus à 512 grilles",
+            "unified grids"
+          ],
+          "lexique": "unifie-pattern-unifie"
+        },
+        {
+          "terme": {
+            "fr": "lignes de niveau d'un mode propre",
+            "en": "level sets of an eigenmode"
+          },
+          "categorie": "standard",
+          "synonymes": [
+            "mode propre de plaque carrée",
+            "square-plate eigenmode",
+            "lignes nodales"
+          ]
+        },
+        {
+          "terme": {
+            "fr": "croix ansée",
+            "en": "ansate cross"
+          },
+          "categorie": "vocabulaire",
+          "synonymes": [
+            "sources équilibrées",
+            "balanced sources",
+            "strates"
+          ],
+          "lexique": "croix-ansee"
+        },
+        {
+          "terme": {
+            "fr": "62 classes, 52 signatures spectrales radiales",
+            "en": "62 classes, 52 radial spectral signatures"
+          },
+          "categorie": "corpus",
+          "synonymes": [
+            "signatures spectrales",
+            "radial spectral signatures",
+            "période douze",
+            "period twelve"
+          ]
+        },
+        {
+          "terme": {
+            "fr": "360 calques",
+            "en": "360 layers"
+          },
+          "categorie": "corpus",
+          "synonymes": [
+            "catalogue des calques",
+            "layer catalogue"
+          ],
+          "lexique": "calque"
+        },
+        {
+          "terme": {
+            "fr": "six formes indépendantes",
+            "en": "six independent forms"
+          },
+          "categorie": "corpus",
+          "synonymes": [
+            "224 grilles",
+            "pas huit formes",
+            "six forms not eight"
+          ]
+        }
+      ]
     },
     {
       "id": "moire",
