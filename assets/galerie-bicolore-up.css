@@ -1,0 +1,44 @@
+/* La page « Galerie bicolore UP » — scripts/build-galerie-bicolore-up.js. © Anibal Edelberto Amiot 2026. */
+*{box-sizing:border-box;}
+html{ overflow-x:hidden; }
+body{ margin:0; background:var(--bg); color:var(--white); min-height:100vh; overflow-x:hidden; }
+img{ max-width:100%; }
+.wrap{ max-width:1200px; margin:0 auto; padding:32px 24px 64px; }
+header h1{ font-weight:400; font-size:calc(28px + var(--fs-bump)); letter-spacing:.05em; margin:8px 0 4px; text-align:center; }
+.gb-intro{ max-width:62ch; margin:12px auto 0; color:var(--dim); line-height:1.6; overflow-wrap:anywhere; }
+.gb-page{ max-width:1120px; margin:0 auto; padding:8px 16px 48px; }
+.gb-regle,.gb-encadre{ max-width:78ch; margin:24px auto 0; border:1px solid var(--line-strong); padding:4px 16px 12px; }
+.gb-regle h2,.gb-encadre h2{ color:var(--gold); font-size:15px; letter-spacing:.08em; text-transform:uppercase; font-weight:400; }
+.gb-regle p,.gb-encadre p,.gb-note,.gb-licence{ color:var(--dim); line-height:1.6; overflow-wrap:anywhere; }
+.gb-encadre a,.gb-licence a,.gb-legende a,.gb-fig figcaption a{ color:var(--gold); text-decoration:underline; text-underline-offset:2px; }
+.gb-auteur{ font-size:13px; }
+.gb-barre{ display:flex; flex-wrap:wrap; justify-content:center; align-items:center; gap:8px; margin:20px 0 8px; }
+.gb-lbl{ color:var(--dim); font-size:13px; letter-spacing:.06em; text-transform:uppercase; }
+.gb-barre button{ background:transparent; color:var(--dim); border:1px solid var(--line-strong); padding:8px 16px; font:inherit; font-size:14px; cursor:pointer; min-height:44px; }
+.gb-barre button[aria-pressed="true"],.gb-barre button[aria-selected="true"]{ border-color:var(--red); color:var(--red); }
+.gb-barre button:hover{ border-color:var(--gold); color:var(--gold); }
+.gb-barre button:focus-visible,.gb-zoom:focus-visible,.gb-fermer:focus-visible{ outline:3px solid var(--gold); outline-offset:2px; }
+.gb-note{ text-align:center; max-width:70ch; margin:8px auto; }
+.gb-petit{ font-size:13px; }
+.gb-panneau{ margin-top:12px; }
+.gb-sous h3{ text-align:center; font-weight:400; color:var(--white); letter-spacing:.05em; }
+.gb-sous h4{ color:var(--gold); font-weight:400; letter-spacing:.08em; text-transform:uppercase; font-size:14px; margin:20px 0 8px; }
+.gb-grille{ display:grid; gap:18px 14px; grid-template-columns:repeat(auto-fill, minmax(min(100%, 150px), 1fr)); }
+.gb-fig{ margin:0; min-width:0; }
+.gb-zoom{ display:block; border:1px solid var(--line-strong); }
+.gb-fig img{ display:block; width:100%; height:auto; aspect-ratio:1 / 1; }
+.gb-fig .gb-tri{ display:none; }
+.gb-lecture-tri .gb-fig .gb-tri{ display:block; }
+.gb-lecture-tri .gb-fig .gb-bi{ display:none; }
+.gb-fig figcaption{ display:flex; flex-direction:column; gap:2px; padding-top:6px; color:var(--dim); font-size:13px; line-height:1.4; overflow-wrap:anywhere; }
+.gb-fig figcaption b{ color:var(--white); font-weight:400; }
+/* Sans JavaScript, tout est visible ; avec JavaScript (classe .gb-js), un seul onglet et une seule bascule à la fois. */
+.gb-js .gb-panneau[hidden],.gb-js .gb-sous[hidden],.gb-fig[hidden]{ display:none; }
+#gb-dialog{ max-width:min(96vw, 760px); width:100%; background:var(--bg); color:var(--white); border:1px solid var(--line-strong); padding:16px; }
+#gb-dialog::backdrop{ background:rgba(0,0,0,.75); }
+#gb-grand{ display:block; width:100%; max-height:52vh; object-fit:contain; }
+#gb-dialog{ max-height:94vh; overflow:auto; }
+.gb-legende{ color:var(--dim); font-size:14px; line-height:1.55; }
+.gb-fermer{ float:right; background:transparent; color:var(--white); border:1px solid var(--line-strong); padding:8px 16px; font:inherit; cursor:pointer; min-height:44px; }
+.gb-liens a{ margin-right:16px; }
+@media (max-width:520px){ .wrap{ padding:24px 12px 48px; } .gb-grille{ grid-template-columns:repeat(auto-fill, minmax(min(100%, 120px), 1fr)); } }

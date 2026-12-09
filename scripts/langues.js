@@ -196,6 +196,9 @@ const GALERIE = require('../data/galerie-animations.json');
 // (la source que scripts/build-gammes.js lit pour écrire les pages). Les autres langues n'ont pas de page : pas de hreflang vers elles.
 const GAMMES = require('../data/gammes.json');
 for (const [code, a] of Object.entries(GAMMES.adresses)) if (LANGUES[code]) LANGUES[code].pages.gammes = a.page;
+// La page « Galerie bicolore UP » (9 décembre 2026) : français seulement pour l'instant ; adresses de data/galerie-bicolore-up.json (scripts/build-galerie-bicolore-up.js).
+const GALERIE_UP = require('../data/galerie-bicolore-up.json');
+for (const [code, a] of Object.entries(GALERIE_UP.adresses)) if (LANGUES[code]) LANGUES[code].pages['galerie-bicolore-up'] = a.page;
 // La politique de confidentialité de « Voir sa musique » (prompt 224) : français et anglais ; adresses de data/confidentialite.json (scripts/build-confidentialite.js).
 const CONFIDENTIALITE = require('../data/confidentialite.json');
 for (const [code, a] of Object.entries(CONFIDENTIALITE.adresses)) if (LANGUES[code]) LANGUES[code].pages.confidentialite = a.page;
@@ -303,6 +306,7 @@ GROUPES.push({
   pages: pagesDe('recherche'),
 });
 GROUPES.push({ nom: 'gammes', changefreq: 'monthly', priority: '0.7', rangee: true, pages: pagesDe('gammes') });
+GROUPES.push({ nom: 'galerie-bicolore-up', changefreq: 'monthly', priority: '0.7', rangee: true, pages: pagesDe('galerie-bicolore-up') });
 GROUPES.push({ nom: 'confidentialite', changefreq: 'yearly', priority: '0.3', rangee: true, pages: pagesDe('confidentialite') });
 GROUPES.push({ nom: 'galerie-animations', changefreq: 'monthly', priority: '0.7', rangee: true, pages: pagesDe('galerie-animations') });
 for (const g of GALERIE.groupes) {

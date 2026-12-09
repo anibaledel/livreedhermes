@@ -1,0 +1,27 @@
+name: Galerie bicolore UP
+
+# La page « Galerie bicolore UP » (fr, en, es, th), écrite depuis data/galerie-bicolore-up.json et data/galerie-bicolore-up-images.json :
+# 20 + 32 classes d'ordre 6, 314 classes d'ordre 12 (22 historiques, 292 extérieures, 171 à pic dominant (4,4)), DOI de concept du dépôt.
+# Auteur des travaux : Anibal Edelberto Amiot, 9 décembre 2026.
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+
+permissions:
+  contents: read
+
+jobs:
+  check:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '20'
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.x'
+      - run: pip install numpy
+      - run: node tools/check_galerie_bicolore_up.mjs

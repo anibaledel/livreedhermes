@@ -167,6 +167,19 @@
    "sait_echouer": false
   },
   {
+   "fichier": "tools/bicolore_up.py",
+   "role": "lecture bicolore d'un champ unifié (UP) tricolore : la case jaune est coupée en quatre triangles, chacun prenant la couleur de la première case non jaune rencontrée dans sa direction.",
+   "lit": [],
+   "ecrit": [],
+   "appele_par": [],
+   "utilise_par": [
+    "tools/check_bicolore_up.py",
+    "tools/generate_gamme_bicolore_up.py"
+   ],
+   "etat": "actif",
+   "sait_echouer": false
+  },
+  {
    "fichier": "tools/build_research.py",
    "role": "engendre la page « État des travaux » depuis research/status.json.",
    "lit": [],
@@ -346,6 +359,18 @@
    "utilise_par": [],
    "etat": "actif",
    "sait_echouer": false
+  },
+  {
+   "fichier": "tools/check_bicolore_up.py",
+   "role": "rejoue verifier.py du dossier bicolore-UP (livraison 397) sur les 64 champs unifiés normalisés : la règle bicolore UP donne, pour chaque champ, un négatif exact par le décalage (6,6) et 288 triangles de chaque couleur.",
+   "lit": [],
+   "ecrit": [],
+   "appele_par": [
+    "check-bicolore-up.yml"
+   ],
+   "utilise_par": [],
+   "etat": "actif",
+   "sait_echouer": true
   },
   {
    "fichier": "tools/check_confidentialite.mjs",
@@ -748,6 +773,23 @@
    "utilise_par": [],
    "etat": "actif",
    "sait_echouer": true
+  },
+  {
+   "fichier": "tools/check_galerie_bicolore_up.mjs",
+   "role": "Auteur des travaux : Anibal Edelberto Amiot, 9 décembre 2026.",
+   "lit": [
+    "data/galerie-bicolore-up-images.json",
+    "data/galerie-bicolore-up.json",
+    "scripts/build-galerie-bicolore-up.js",
+    "tools/generate_galerie_bicolore_up.py"
+   ],
+   "ecrit": [],
+   "appele_par": [
+    "check-galerie-bicolore-up.yml"
+   ],
+   "utilise_par": [],
+   "etat": "actif",
+   "sait_echouer": false
   },
   {
    "fichier": "tools/check_galerie_corpus.mjs",
@@ -2384,6 +2426,38 @@
    "appele_par": [],
    "utilise_par": [
     "tools/check_fonds_ecran_completude.py"
+   ],
+   "etat": "actif",
+   "sait_echouer": false
+  },
+  {
+   "fichier": "tools/generate_galerie_bicolore_up.py",
+   "role": "écrit data/galerie-bicolore-up-images.json, la liste des images de la galerie bicolore UP (ordre 6 : 12 classes d'isométrie et 24 classes de translation avec leurs 8 références historiques ; ordre 12 : 314 classes, 22 historiques puis 29…",
+   "lit": [
+    "assets/galerie-bicolore-up",
+    "data/classes-motifs-v0.12.json",
+    "data/galerie-bicolore-up-images.json"
+   ],
+   "ecrit": [],
+   "appele_par": [],
+   "utilise_par": [
+    "tools/check_galerie_bicolore_up.mjs"
+   ],
+   "etat": "actif",
+   "sait_echouer": false
+  },
+  {
+   "fichier": "tools/generate_gamme_bicolore_up.py",
+   "role": "écrit data/gamme_bicolore_up.json, la gamme bicolore des 64 champs unifiés normalisés (16 historiques, 48 nouveaux), par la règle bicolore UP de tools/bicolore_up.py.",
+   "lit": [
+    "data/champs-UP-normalises.json",
+    "data/gamme_bicolore_up.json",
+    "tools/bicolore_up.py"
+   ],
+   "ecrit": [],
+   "appele_par": [],
+   "utilise_par": [
+    "tools/check_bicolore_up.py"
    ],
    "etat": "actif",
    "sait_echouer": false
