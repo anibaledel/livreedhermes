@@ -91,6 +91,7 @@ function statutBase(q, l) {
   const c = q.statut.code;
   let base = STATUT_TXT[c][l];
   if (c === 'article') base = l === 'fr' ? "énoncé de l'article" : 'statement of the article';
+  if (c === 'recompte' && q.statut.date) base = base.replace(l === 'fr' ? '4 décembre 2026' : '4 December 2026', dateLongue(q.statut.date, l));
   if (q.section && (c === 'article' || c === 'limite')) base += `, ${q.section[l]}`;
   return base;
 }

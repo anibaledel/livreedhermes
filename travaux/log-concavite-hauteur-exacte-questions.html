@@ -1,0 +1,384 @@
+<!DOCTYPE html><html lang="fr"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Questions : Log-concavité stricte à toutes les échelles pour les arbres binaires planaires de hauteur exacte — Anibal Amiot</title><meta name="description" content="13 questions sur « Log-concavité stricte à toutes les échelles pour les arbres binaires planaires de hauteur exacte » (Anibal Edelberto Amiot, ORCID 0009-0002-6414-9448) : définitions, comptes, preuves, limites, avec statut et script.">
+<link rel="canonical" href="https://anibal-amiot.com/travaux/log-concavite-hauteur-exacte-questions.html"><meta name="author" content="Anibal Edelberto Amiot"><link rel="stylesheet" href="/style.css"><link rel="stylesheet" href="/assets/resumes.css">
+<!-- @head-icons:start — engendré depuis includes/, ne pas éditer ici (voir scripts/build-header.js) -->
+<link rel="icon" href="../favicon.ico" sizes="32x32">
+<link rel="icon" type="image/png" href="../assets/favicon-32.png" sizes="32x32">
+<link rel="apple-touch-icon" href="../assets/apple-touch-icon.png">
+<link rel="preload" href="../assets/fonts/barlow-semi-condensed/barlow-semi-condensed-latin-300-normal.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="../assets/fonts/barlow-semi-condensed/barlow-semi-condensed-latin-400-normal.woff2" as="font" type="font/woff2" crossorigin>
+<!-- @head-icons:end -->
+</head>
+<body>
+<div class="wrap">
+<!-- @header:start — engendré depuis includes/, ne pas éditer ici (voir scripts/build-header.js) -->
+<a class="skip-link" href="#contenu" style="position:absolute;left:-9999px;">Aller au contenu</a>
+<header class="site-header">
+  <img src="../assets/title-logo-footer.png" alt="La Livrée d'Hermès" width="264" height="65" style="width:264px;max-width:80%;height:auto;display:block;margin:0 auto 10px;">
+</header>
+<p class="site-libre"><a href="../licences.html">Accès libre et complet — rien n'est vendu sur ce site — licence CC BY-NC 4.0</a></p>
+<!-- @header:end -->
+<!-- @main:start -->
+<main id="contenu">
+<div class="profile-body"><div class="profile-section">
+<h1>Questions sur « Log-concavité stricte à toutes les échelles pour les arbres binaires planaires de hauteur exacte »</h1>
+<p><strong>Auteur</strong> : Anibal Edelberto Amiot (<a href="https://orcid.org/0009-0002-6414-9448">ORCID 0009-0002-6414-9448</a>) · <strong>Travail</strong> : <a href="https://anibal-amiot.com/travaux/log-concavite-hauteur-exacte.html">Log-concavité stricte à toutes les échelles pour les arbres binaires planaires de hauteur exacte</a> (Prépublication de travail (version 1.0.0, 2 octobre 2026) : non relue par un spécialiste de combinatoire analytique ; théorème « pour h assez grand », sans h₀ explicite) · <strong>Dépôt Zenodo (DOI)</strong> : <a href="https://doi.org/10.5281/zenodo.23102265">10.5281/zenodo.23102265</a> · 13 questions, une par énoncé. Chaque réponse porte son statut (prouvé dans l'article, reproduit par un script et la date, rappelé d'un autre travail, rapporté, ouvert). Ce qui manque est signalé « à compléter par l'auteur » sur la page du travail.</p>
+<h2>Le théorème</h2>
+<h3 id="q-001">Que démontre l&#39;article ?</h3>
+<p>Avec B₀(x) = x, B_{h+1}(x) = x(1 + B_h(x))² et N_h = B_h − B_{h−1} = Σ N_{k,h} xᵏ, la suite des coefficients de chaque polynôme de hauteur exacte assez élevée est strictement log-concave sur tout son intérieur : N²_{k,h} &gt; N_{k−1,h}·N_{k+1,h} pour h + 2 ≤ k ≤ 2^{h+1} − 2.</p>
+<p class="rs-statut">Statut : énoncé de l&#39;article, résumé et § 1 (théorème principal) · <a href="https://anibal-amiot.com/travaux/log-concavite-hauteur-exacte-questions.html#q-001">lien vers cette question</a></p>
+<h3 id="q-002">Que compte N_{k,h} ?</h3>
+<p>Les arbres binaires plans enracinés à k sommets et de hauteur exacte h, avec deux emplacements d&#39;enfants distingués. Pour h = 2, la colonne vaut 4, 6, 6, 4, 1.</p>
+<p class="rs-statut">Statut : énoncé de l&#39;article, résumé ; § 2 · <a href="https://anibal-amiot.com/travaux/log-concavite-hauteur-exacte-questions.html#q-002">lien vers cette question</a></p>
+<h3 id="q-003">Quel est le support de la colonne et la récurrence est-elle exacte ?</h3>
+<p>La colonne N_h a pour support h + 1 ≤ k ≤ 2^{h+1} − 1, avec des coefficients strictement positifs. Le script calcule B_h et N_h exactement sur les entiers et vérifie le support, la récurrence et la log-concavité stricte intérieure pour h de 1 à 12.</p>
+<p class="rs-statut">Statut : reproduit par <a href="https://anibal-amiot.com/docs/sources/2026-12-09/log-concavite-zenodo-23102265/verify_exact_height.py"><code>docs/sources/2026-12-09/log-concavite-zenodo-23102265/verify_exact_height.py</code></a>, relancé le 9 décembre 2026 (journal : <a href="https://anibal-amiot.com/docs/journaux/2026-12-09/verify_exact_height.log">verify_exact_height.log</a>) · § 2 (proposition sur le support) · <a href="https://anibal-amiot.com/travaux/log-concavite-hauteur-exacte-questions.html#q-003">lien vers cette question</a></p>
+<h3 id="q-012">D&#39;où viennent ces polynômes ?</h3>
+<p>Du relèvement 2-adique du doublement modulo n : B_h est la série génératrice des sous-ensembles stables des arbres binaires complets qui apparaissent aux papiers III et IV, et N_h = B_h − B_{h−1} en est le raffinement par hauteur exacte.</p>
+<p class="rs-statut">Statut : énoncé de l&#39;article, § 1 (origine dans la série du doublement) · <a href="https://anibal-amiot.com/travaux/log-concavite-hauteur-exacte-questions.html#q-012">lien vers cette question</a></p>
+<h3 id="q-013">Quelle est la littérature la plus proche ?</h3>
+<p>La source classique la plus proche est Flajolet et Odlyzko (1984), qui étudie les coefficients des itérés de polynômes d&#39;arbres binaires et leur comportement gaussien près du pic ; l&#39;article vise l&#39;énoncé plus fort de log-concavité stricte sur tout le support, pour h grand.</p>
+<p class="rs-statut">Statut : rapporté du dépôt, non recalculé · <a href="https://anibal-amiot.com/travaux/log-concavite-hauteur-exacte-questions.html#q-013">lien vers cette question</a></p>
+<h2>La preuve</h2>
+<h3 id="q-004">Comment la preuve est-elle organisée ?</h3>
+<p>Elle traverse huit régimes asymptotiques, recousus sur des fenêtres explicites : bord gauche (nombres de ballot), selle sous-critique, loi critique à l&#39;échelle h², couloir de quasi-pôle, croisement à l&#39;échelle h³, sortie sur-critique de Fatou–Böttcher, bulk compact et bord droit.</p>
+<p class="rs-statut">Statut : énoncé de l&#39;article, § 3 à § 11 · <a href="https://anibal-amiot.com/travaux/log-concavite-hauteur-exacte-questions.html#q-004">lien vers cette question</a></p>
+<h3 id="q-005">La preuve utilise-t-elle la log-concavité ou la positivité totale comme hypothèse ?</h3>
+<p>Non : l&#39;argument de recollement évite tout usage circulaire de la log-concavité des coefficients ou de la positivité totale, ce que l&#39;audit de dépendances de l&#39;article contrôle.</p>
+<p class="rs-statut">Statut : énoncé de l&#39;article, § 11 et § 12 (audit de dépendances) · <a href="https://anibal-amiot.com/travaux/log-concavite-hauteur-exacte-questions.html#q-005">lien vers cette question</a></p>
+<h2>Vérifications, portée et état</h2>
+<h3 id="q-006">L&#39;inégalité est-elle vérifiée exactement pour de petites hauteurs ?</h3>
+<p>Oui : sans défaut pour tout h de 1 à 16, par une seconde implémentation en arithmétique exacte (FLINT) ; pour h = 16 la colonne compte 131 071 coefficients d&#39;environ 72 000 bits. Le journal est identique au journal déposé, aux durées par hauteur près.</p>
+<p class="rs-statut">Statut : reproduit par <a href="https://anibal-amiot.com/docs/sources/2026-12-09/log-concavite-zenodo-23102265/verify_h13_16_flint.py"><code>docs/sources/2026-12-09/log-concavite-zenodo-23102265/verify_h13_16_flint.py</code></a>, relancé le 9 décembre 2026 (journal : <a href="https://anibal-amiot.com/docs/journaux/2026-12-09/verify_h13_16_flint.log">verify_h13_16_flint.log</a>) · § 13 · <a href="https://anibal-amiot.com/travaux/log-concavite-hauteur-exacte-questions.html#q-006">lien vers cette question</a></p>
+<h3 id="q-007">Que contrôle le script sur les mineurs et sur TN₄ ?</h3>
+<p>Les 16 365 mineurs 2 × 2 de colonnes adjacentes jusqu&#39;à h = 11 et l&#39;échec connu de TN₄ (déterminant −44 032). Le tableau des défauts relatifs minimaux de log-concavité par hauteur (h de 2 à 12) est identique à celui du dépôt.</p>
+<p class="rs-statut">Statut : reproduit par <a href="https://anibal-amiot.com/docs/sources/2026-12-09/log-concavite-zenodo-23102265/verify_exact_height.py"><code>docs/sources/2026-12-09/log-concavite-zenodo-23102265/verify_exact_height.py</code></a>, relancé le 9 décembre 2026 (journal : <a href="https://anibal-amiot.com/docs/journaux/2026-12-09/verify_exact_height.log">verify_exact_height.log</a>) · § 13 · <a href="https://anibal-amiot.com/travaux/log-concavite-hauteur-exacte-questions.html#q-007">lien vers cette question</a></p>
+<h3 id="q-008">Quelles identités fragiles sont contrôlées symboliquement ?</h3>
+<p>Le paramètre mobile exact, le coefficient cinématique en h⁻² de P₃ (π²w²), les coefficients du bord droit (s₁ = 1, s₂ = 0), la récurrence de Riccati inverse corrigée, l&#39;observable terminale exacte et la convention de Riccati continue. Le script imprime sept PASS, identiques au journal déposé.</p>
+<p class="rs-statut">Statut : reproduit par <a href="https://anibal-amiot.com/docs/sources/2026-12-09/log-concavite-zenodo-23102265/symbolic_audit.py"><code>docs/sources/2026-12-09/log-concavite-zenodo-23102265/symbolic_audit.py</code></a>, relancé le 9 décembre 2026 (journal : <a href="https://anibal-amiot.com/docs/journaux/2026-12-09/symbolic_audit.log">symbolic_audit.log</a>, <a href="https://anibal-amiot.com/docs/journaux/2026-12-09/symbolic_audit-sans-sympy.log">symbolic_audit-sans-sympy.log</a>) · § 13 ; § 7 et § 10 · <a href="https://anibal-amiot.com/travaux/log-concavite-hauteur-exacte-questions.html#q-008">lien vers cette question</a></p>
+<h3 id="q-009">Un seuil explicite h₀ est-il donné ?</h3>
+<p>Non : le théorème est asymptotique (« pour h assez grand ») et aucune valeur de h₀ n&#39;est revendiquée ; un énoncé pour toutes les hauteurs demanderait un h₀ effectif ou une vérification finie jusqu&#39;à ce seuil. Le registre des constantes à extraire est dans les notes du dépôt.</p>
+<p class="rs-statut">Statut : limite déclarée par l&#39;auteur dans son texte, § 1 et § 14 · <a href="https://anibal-amiot.com/travaux/log-concavite-hauteur-exacte-questions.html#q-009">lien vers cette question</a></p>
+<h3 id="q-010">Les calculs sont-ils utilisés dans la preuve ?</h3>
+<p>Non : ce sont des certificats de reproductibilité et de régression pour les identités algébriques ; le contrôle fini n&#39;est pas un pont vers un théorème pour toutes les hauteurs.</p>
+<p class="rs-statut">Statut : limite déclarée par l&#39;auteur dans son texte, § 13 · <a href="https://anibal-amiot.com/travaux/log-concavite-hauteur-exacte-questions.html#q-010">lien vers cette question</a></p>
+<h3 id="q-011">L&#39;article a-t-il été relu par un spécialiste ?</h3>
+<p>Non : c&#39;est une prépublication de travail, contrôlée en interne par calcul exact et vérification symbolique, mais pas encore lue par un spécialiste de combinatoire analytique.</p>
+<p class="rs-statut">Statut : limite déclarée par l&#39;auteur dans son texte, § 1 (statut de cette version) · <a href="https://anibal-amiot.com/travaux/log-concavite-hauteur-exacte-questions.html#q-011">lien vers cette question</a></p>
+<hr>
+<div lang="en">
+<h2>English</h2>
+<p>13 questions, one per statement; each answer carries its status. Author: Anibal Edelberto Amiot (<a href="https://orcid.org/0009-0002-6414-9448">ORCID 0009-0002-6414-9448</a>). Work: <a href="https://anibal-amiot.com/travaux/log-concavite-hauteur-exacte.html">Strict Log-Concavity Across All Scales for Exact-Height Plane Binary Trees</a>.</p>
+<h2>The theorem</h2>
+<h3 id="en-q-001">What does the paper prove?</h3>
+<p>With B₀(x) = x, B_{h+1}(x) = x(1 + B_h(x))² and N_h = B_h − B_{h−1} = Σ N_{k,h} xᵏ, the coefficient sequence of every exact-height polynomial of sufficiently large height is strictly log-concave throughout its interior: N²_{k,h} &gt; N_{k−1,h}·N_{k+1,h} for h + 2 ≤ k ≤ 2^{h+1} − 2.</p>
+<p class="rs-statut">Status : statement of the article, abstract and section 1 (main theorem) · <a href="https://anibal-amiot.com/travaux/log-concavite-hauteur-exacte-questions.html#en-q-001">link to this question</a></p>
+<h3 id="en-q-002">What does N_{k,h} count?</h3>
+<p>Rooted plane binary trees with k vertices and exact height h, with two distinguished child slots. For h = 2, the column is 4, 6, 6, 4, 1.</p>
+<p class="rs-statut">Status : statement of the article, abstract; section 2 · <a href="https://anibal-amiot.com/travaux/log-concavite-hauteur-exacte-questions.html#en-q-002">link to this question</a></p>
+<h3 id="en-q-003">What is the support of the column and is the recurrence exact?</h3>
+<p>The column N_h has support h + 1 ≤ k ≤ 2^{h+1} − 1, with strictly positive coefficients. The script computes B_h and N_h exactly over the integers and checks the support, the recurrence and the strict interior log-concavity for h from 1 to 12.</p>
+<p class="rs-statut">Status : reproduced by <a href="https://anibal-amiot.com/docs/sources/2026-12-09/log-concavite-zenodo-23102265/verify_exact_height.py"><code>docs/sources/2026-12-09/log-concavite-zenodo-23102265/verify_exact_height.py</code></a>, rerun on December 9, 2026 (log : <a href="https://anibal-amiot.com/docs/journaux/2026-12-09/verify_exact_height.log">verify_exact_height.log</a>) · section 2 (support proposition) · <a href="https://anibal-amiot.com/travaux/log-concavite-hauteur-exacte-questions.html#en-q-003">link to this question</a></p>
+<h3 id="en-q-012">Where do these polynomials come from?</h3>
+<p>From the 2-adic lifting of doubling modulo n: B_h is the generating series of the forward-closed subsets of the complete binary trees that appear in papers III and IV, and N_h = B_h − B_{h−1} is its exact-height refinement.</p>
+<p class="rs-statut">Status : statement of the article, section 1 (origin inside the doubling series) · <a href="https://anibal-amiot.com/travaux/log-concavite-hauteur-exacte-questions.html#en-q-012">link to this question</a></p>
+<h3 id="en-q-013">What is the closest literature?</h3>
+<p>The closest classical source is Flajolet and Odlyzko (1984), which studies the coefficients of binary-tree polynomial iterates and Gaussian behaviour near the peak; the paper targets the stronger statement of strict log-concavity on the whole support, for large h.</p>
+<p class="rs-statut">Status : reported from the deposit, not recomputed · <a href="https://anibal-amiot.com/travaux/log-concavite-hauteur-exacte-questions.html#en-q-013">link to this question</a></p>
+<h2>The proof</h2>
+<h3 id="en-q-004">How is the proof organised?</h3>
+<p>It crosses eight asymptotic regimes, sewn together on explicit windows: left edge (ballot numbers), subcritical saddle, critical law at scale h², quasi-pole corridor, crossover at scale h³, supercritical Fatou–Böttcher exit, compact bulk and right edge.</p>
+<p class="rs-statut">Status : statement of the article, sections 3 to 11 · <a href="https://anibal-amiot.com/travaux/log-concavite-hauteur-exacte-questions.html#en-q-004">link to this question</a></p>
+<h3 id="en-q-005">Does the proof use log-concavity or total positivity as an input?</h3>
+<p>No: the sewing argument avoids any circular use of coefficient log-concavity or total positivity, which the paper&#39;s dependency audit checks.</p>
+<p class="rs-statut">Status : statement of the article, sections 11 and 12 (dependency audit) · <a href="https://anibal-amiot.com/travaux/log-concavite-hauteur-exacte-questions.html#en-q-005">link to this question</a></p>
+<h2>Checks, scope and status</h2>
+<h3 id="en-q-006">Is the inequality checked exactly for small heights?</h3>
+<p>Yes: no failure for every h from 1 to 16, by a second implementation in exact arithmetic (FLINT); for h = 16 the column has 131,071 coefficients of about 72,000 bits. The log is identical to the deposited log, apart from the per-height durations.</p>
+<p class="rs-statut">Status : reproduced by <a href="https://anibal-amiot.com/docs/sources/2026-12-09/log-concavite-zenodo-23102265/verify_h13_16_flint.py"><code>docs/sources/2026-12-09/log-concavite-zenodo-23102265/verify_h13_16_flint.py</code></a>, rerun on December 9, 2026 (log : <a href="https://anibal-amiot.com/docs/journaux/2026-12-09/verify_h13_16_flint.log">verify_h13_16_flint.log</a>) · section 13 · <a href="https://anibal-amiot.com/travaux/log-concavite-hauteur-exacte-questions.html#en-q-006">link to this question</a></p>
+<h3 id="en-q-007">What does the script check on minors and on TN₄?</h3>
+<p>The 16,365 adjacent-column 2 × 2 minors up to h = 11 and the known failure of TN₄ (determinant −44,032). The table of minimal relative log-concavity defects per height (h from 2 to 12) is identical to the deposited one.</p>
+<p class="rs-statut">Status : reproduced by <a href="https://anibal-amiot.com/docs/sources/2026-12-09/log-concavite-zenodo-23102265/verify_exact_height.py"><code>docs/sources/2026-12-09/log-concavite-zenodo-23102265/verify_exact_height.py</code></a>, rerun on December 9, 2026 (log : <a href="https://anibal-amiot.com/docs/journaux/2026-12-09/verify_exact_height.log">verify_exact_height.log</a>) · section 13 · <a href="https://anibal-amiot.com/travaux/log-concavite-hauteur-exacte-questions.html#en-q-007">link to this question</a></p>
+<h3 id="en-q-008">Which fragile identities are checked symbolically?</h3>
+<p>The exact mobile parameter, the kinematic coefficient of P₃ at h⁻² (π²w²), the right-edge coefficients (s₁ = 1, s₂ = 0), the corrected inverse Riccati recurrence, the exact terminal observable and the continuous Riccati convention. The script prints seven PASS lines, identical to the deposited log.</p>
+<p class="rs-statut">Status : reproduced by <a href="https://anibal-amiot.com/docs/sources/2026-12-09/log-concavite-zenodo-23102265/symbolic_audit.py"><code>docs/sources/2026-12-09/log-concavite-zenodo-23102265/symbolic_audit.py</code></a>, rerun on December 9, 2026 (log : <a href="https://anibal-amiot.com/docs/journaux/2026-12-09/symbolic_audit.log">symbolic_audit.log</a>, <a href="https://anibal-amiot.com/docs/journaux/2026-12-09/symbolic_audit-sans-sympy.log">symbolic_audit-sans-sympy.log</a>) · section 13; sections 7 and 10 · <a href="https://anibal-amiot.com/travaux/log-concavite-hauteur-exacte-questions.html#en-q-008">link to this question</a></p>
+<h3 id="en-q-009">Is an explicit threshold h₀ given?</h3>
+<p>No: the theorem is eventual (« for h large enough ») and no value of h₀ is claimed; an all-heights statement would require an effective h₀ or a finite check up to that threshold. The register of constants to extract is in the deposit&#39;s notes.</p>
+<p class="rs-statut">Status : limit declared by the author in the text, sections 1 and 14 · <a href="https://anibal-amiot.com/travaux/log-concavite-hauteur-exacte-questions.html#en-q-009">link to this question</a></p>
+<h3 id="en-q-010">Are the computations used in the proof?</h3>
+<p>No: they are reproducibility and regression certificates for the algebraic identities; the finite check is not a bridge to an all-heights theorem.</p>
+<p class="rs-statut">Status : limit declared by the author in the text, section 13 · <a href="https://anibal-amiot.com/travaux/log-concavite-hauteur-exacte-questions.html#en-q-010">link to this question</a></p>
+<h3 id="en-q-011">Has the paper been read by a specialist?</h3>
+<p>No: it is a working preprint, checked internally by exact computation and symbolic verification, but not yet read by a specialist in analytic combinatorics.</p>
+<p class="rs-statut">Status : limit declared by the author in the text, section 1 (status of this version) · <a href="https://anibal-amiot.com/travaux/log-concavite-hauteur-exacte-questions.html#en-q-011">link to this question</a></p>
+</div>
+<p><a href="https://anibal-amiot.com/travaux/log-concavite-hauteur-exacte.html">Page du travail</a> · <a href="https://anibal-amiot.com/travaux/questions.html">Toutes les questions</a> · <a href="https://anibal-amiot.com/travaux/mots-cles.html">Mots-clés</a> · <a href="https://anibal-amiot.com/travaux/">Travaux</a></p>
+</div></div>
+</main>
+<!-- @main:end -->
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  "@id": "https://anibal-amiot.com/travaux/log-concavite-hauteur-exacte-questions.html",
+  "url": "https://anibal-amiot.com/travaux/log-concavite-hauteur-exacte-questions.html",
+  "name": "Questions sur Log-concavité stricte à toutes les échelles pour les arbres binaires planaires de hauteur exacte",
+  "inLanguage": [
+    "fr",
+    "en"
+  ],
+  "author": {
+    "@type": "Person",
+    "name": "Anibal Edelberto Amiot",
+    "identifier": "https://orcid.org/0009-0002-6414-9448",
+    "url": "https://orcid.org/0009-0002-6414-9448",
+    "sameAs": [
+      "https://orcid.org/0009-0002-6414-9448",
+      "https://anibal-amiot.com/a-propos.html#anibal-amiot"
+    ]
+  },
+  "about": "https://anibal-amiot.com/travaux/log-concavite-hauteur-exacte.html",
+  "identifier": "https://doi.org/10.5281/zenodo.23102265",
+  "license": "https://creativecommons.org/licenses/by/4.0/",
+  "isAccessibleForFree": true,
+  "mainEntity": [
+    {
+      "@type": "Question",
+      "name": "Que démontre l'article ?",
+      "answerCount": 1,
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Avec B₀(x) = x, B_{h+1}(x) = x(1 + B_h(x))² et N_h = B_h − B_{h−1} = Σ N_{k,h} xᵏ, la suite des coefficients de chaque polynôme de hauteur exacte assez élevée est strictement log-concave sur tout son intérieur : N²_{k,h} > N_{k−1,h}·N_{k+1,h} pour h + 2 ≤ k ≤ 2^{h+1} − 2."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Que compte N_{k,h} ?",
+      "answerCount": 1,
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Les arbres binaires plans enracinés à k sommets et de hauteur exacte h, avec deux emplacements d'enfants distingués. Pour h = 2, la colonne vaut 4, 6, 6, 4, 1."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Quel est le support de la colonne et la récurrence est-elle exacte ?",
+      "answerCount": 1,
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "La colonne N_h a pour support h + 1 ≤ k ≤ 2^{h+1} − 1, avec des coefficients strictement positifs. Le script calcule B_h et N_h exactement sur les entiers et vérifie le support, la récurrence et la log-concavité stricte intérieure pour h de 1 à 12."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Comment la preuve est-elle organisée ?",
+      "answerCount": 1,
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Elle traverse huit régimes asymptotiques, recousus sur des fenêtres explicites : bord gauche (nombres de ballot), selle sous-critique, loi critique à l'échelle h², couloir de quasi-pôle, croisement à l'échelle h³, sortie sur-critique de Fatou–Böttcher, bulk compact et bord droit."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "La preuve utilise-t-elle la log-concavité ou la positivité totale comme hypothèse ?",
+      "answerCount": 1,
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Non : l'argument de recollement évite tout usage circulaire de la log-concavité des coefficients ou de la positivité totale, ce que l'audit de dépendances de l'article contrôle."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "L'inégalité est-elle vérifiée exactement pour de petites hauteurs ?",
+      "answerCount": 1,
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Oui : sans défaut pour tout h de 1 à 16, par une seconde implémentation en arithmétique exacte (FLINT) ; pour h = 16 la colonne compte 131 071 coefficients d'environ 72 000 bits. Le journal est identique au journal déposé, aux durées par hauteur près."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Que contrôle le script sur les mineurs et sur TN₄ ?",
+      "answerCount": 1,
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Les 16 365 mineurs 2 × 2 de colonnes adjacentes jusqu'à h = 11 et l'échec connu de TN₄ (déterminant −44 032). Le tableau des défauts relatifs minimaux de log-concavité par hauteur (h de 2 à 12) est identique à celui du dépôt."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Quelles identités fragiles sont contrôlées symboliquement ?",
+      "answerCount": 1,
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Le paramètre mobile exact, le coefficient cinématique en h⁻² de P₃ (π²w²), les coefficients du bord droit (s₁ = 1, s₂ = 0), la récurrence de Riccati inverse corrigée, l'observable terminale exacte et la convention de Riccati continue. Le script imprime sept PASS, identiques au journal déposé."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Un seuil explicite h₀ est-il donné ?",
+      "answerCount": 1,
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Non : le théorème est asymptotique (« pour h assez grand ») et aucune valeur de h₀ n'est revendiquée ; un énoncé pour toutes les hauteurs demanderait un h₀ effectif ou une vérification finie jusqu'à ce seuil. Le registre des constantes à extraire est dans les notes du dépôt."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Les calculs sont-ils utilisés dans la preuve ?",
+      "answerCount": 1,
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Non : ce sont des certificats de reproductibilité et de régression pour les identités algébriques ; le contrôle fini n'est pas un pont vers un théorème pour toutes les hauteurs."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "L'article a-t-il été relu par un spécialiste ?",
+      "answerCount": 1,
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Non : c'est une prépublication de travail, contrôlée en interne par calcul exact et vérification symbolique, mais pas encore lue par un spécialiste de combinatoire analytique."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "D'où viennent ces polynômes ?",
+      "answerCount": 1,
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Du relèvement 2-adique du doublement modulo n : B_h est la série génératrice des sous-ensembles stables des arbres binaires complets qui apparaissent aux papiers III et IV, et N_h = B_h − B_{h−1} en est le raffinement par hauteur exacte."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Quelle est la littérature la plus proche ?",
+      "answerCount": 1,
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "La source classique la plus proche est Flajolet et Odlyzko (1984), qui étudie les coefficients des itérés de polynômes d'arbres binaires et leur comportement gaussien près du pic ; l'article vise l'énoncé plus fort de log-concavité stricte sur tout le support, pour h grand."
+      }
+    }
+  ]
+}
+</script>
+</div>
+<!-- @navtiles:start — engendré depuis scripts/nav-tiles.js, ne pas éditer ici (voir scripts/build-header.js) -->
+<div class="note">
+    <div class="nav-tiles nav-tiles-accueil nav-fixes">
+      <a class="nav-tile" href="../index.html"><img class="nav-tile-icon" src="../assets/nav-icons/accueil.png" alt="" width="72" height="72" loading="lazy"><span class="nav-tile-body"><span class="nav-tile-label">Accueil</span><span class="nav-tile-excerpt">Le livre, ses planches et l'ensemble des outils.</span></span></a>
+      <a class="nav-tile" href="../articles.html"><img class="nav-tile-icon" src="../assets/nav-icons/articles.png" alt="" width="72" height="72" loading="lazy"><span class="nav-tile-body"><span class="nav-tile-label">Articles</span><span class="nav-tile-excerpt">Réflexions et recherches autour de La Livrée d'Hermès.</span></span></a>
+    </div>
+
+    <div class="footer-caduceus">
+      <picture><source srcset="../assets/logo-caducee-fixe.png" media="(prefers-reduced-motion: reduce)"><img src="../assets/logo-caducee.gif" alt="La Livrée d'Hermès" width="420" height="594" loading="lazy"></picture>
+    </div>
+    <a class="site-nav-btn" href="https://anibal-amiot.com/soutenir.html" style="display:inline-block; margin:14px 0;" title="Soutenez la Livrée d'Hermès à prix libre : tout reste libre sous CC BY-NC 4.0, votre soutien finance la suite du projet.">Devenir Soutien</a>
+
+    <nav class="nav-categories" aria-label="Pages du site">
+      <details class="nav-cat">
+        <summary><span class="nav-cat-titre">Galeries</span><span class="nav-cat-nombre">4</span></summary>
+        <ul>
+          <li><a href="../galerie-animations.html"><span class="nav-cat-label">Galerie d'animations</span><span class="nav-cat-texte">Les animations des collections de fonds, en six groupes : à regarder, à prévisualiser, à télécharger en MP4.</span></a></li>
+          <li><a href="../galerie-bicolore.html"><span class="nav-cat-label">Galerie bicolore</span><span class="nav-cat-texte">142 motifs bicolores engendrés par les axes et fermés sur le cube — maille, pavage, export.</span></a></li>
+          <li><a href="../galerie-patterns-unifies.html"><span class="nav-cat-label">Galerie tricolore</span><span class="nav-cat-texte">Patterns unifiés, engendrés par mélange de teintes — sélectionnez un motif pour voir son pavage.</span></a></li>
+          <li><a href="../fonds-ecran.html"><span class="nav-cat-label">Défilé</span><span class="nav-cat-texte">Le Défilé enchaîne les motifs en plein écran, au rythme du son ou d’un minuteur réglable : choisissez une catégorie, puis lancez.</span></a></li>
+        </ul>
+      </details>
+      <details class="nav-cat">
+        <summary><span class="nav-cat-titre">Animations</span><span class="nav-cat-nombre">3</span></summary>
+        <ul>
+          <li><a href="../galerie-animations.html"><span class="nav-cat-label">Galerie d'animations</span><span class="nav-cat-texte">Les animations des collections de fonds, en six groupes : à regarder, à prévisualiser, à télécharger en MP4.</span></a></li>
+          <li><a href="../fonds-ecran.html"><span class="nav-cat-label">Fond d'écran</span><span class="nav-cat-texte">Fonds d'écran textiles plein écran, réactifs au son ou en mode méditatif à rythme réglable.</span></a></li>
+          <li><a href="../musique-chladni.html"><span class="nav-cat-label">Voir sa musique</span><span class="nav-cat-texte">Choisissez un morceau, un fichier ou le micro : la page cherche le motif de La Livrée d’Hermès dont le spectre ressemble le plus à celui du son.</span></a></li>
+        </ul>
+      </details>
+      <details class="nav-cat">
+        <summary><span class="nav-cat-titre">Tirages</span><span class="nav-cat-nombre">4</span></summary>
+        <ul>
+          <li><a href="../tirage-livree-hermes.html"><span class="nav-cat-label">Tirage du Yi King</span><span class="nav-cat-texte">Tirez un hexagramme au hasard et découvrez son carré, ou parcourez l'échiquier des 64 mutations.</span></a></li>
+          <li><a href="../360-calques.html"><span class="nav-cat-label">360 calques</span><span class="nav-cat-texte">Tirez et téléchargez les calques d'impression, prêts à imprimer.</span></a></li>
+          <li><a href="../telechargements.html"><span class="nav-cat-label">Motifs SVG</span><span class="nav-cat-texte">Téléchargez les calques d'impression en 4 catégories de combinaisons de traits, au format SVG.</span></a></li>
+          <li><a href="../hexagrammes/"><span class="nav-cat-label">Hexagrammes</span><span class="nav-cat-texte">Les 64 hexagrammes du Yi-King : jugement, trigrammes et carré magique pour chacun.</span></a></li>
+        </ul>
+      </details>
+      <details class="nav-cat">
+        <summary><span class="nav-cat-titre">Outils créatifs</span><span class="nav-cat-nombre">8</span></summary>
+        <ul>
+          <li><a href="../creation-motifs-yi-king.html"><span class="nav-cat-label">Créer un motif</span><span class="nav-cat-texte">Composez vos propres motifs textiles à partir des 60 images du Yi King.</span></a></li>
+          <li><a href="../bicolore.html"><span class="nav-cat-label">Motifs bicolores</span><span class="nav-cat-texte">Composez une cellule 12×12, six niveaux, chacun sa famille et sa teinte.</span></a></li>
+          <li><a href="../creation-bicolore-v2.html"><span class="nav-cat-label">Motifs bicolores v2</span><span class="nav-cat-texte">La seconde découpe des diagonales (YA/AY), vocabulaire et statuts du demi-décalage — à côté de l’outil v1.</span></a></li>
+          <li><a href="../encodeur.html"><span class="nav-cat-label">Encodeur</span><span class="nav-cat-texte">Encodage stéganographique géométrique par double référent, croix ansée et Jacquard.</span></a></li>
+          <li><a href="../carter-demo.html"><span class="nav-cat-label">Carter Random</span><span class="nav-cat-texte">Démo interactive : la grille et les référents dérivés de la clé.</span></a></li>
+          <li><a href="../unified-patterns.html"><span class="nav-cat-label">Magic quadricolore</span><span class="nav-cat-texte">Les 64 motifs des hexagrammes, personnalisables et téléchargeables en haute résolution.</span></a></li>
+          <li><a href="../chladni.html"><span class="nav-cat-label">Cymatique</span><span class="nav-cat-texte">Le pavage dont la fréquence spatiale se rapproche le plus du son que vous émettez.</span></a></li>
+          <li><a href="../outils.html"><span class="nav-cat-label">Outils</span><span class="nav-cat-texte">Tous les outils interactifs du site, réunis en un seul endroit.</span></a></li>
+        </ul>
+      </details>
+      <details class="nav-cat" open>
+        <summary><span class="nav-cat-titre">À propos du projet</span><span class="nav-cat-nombre">8</span></summary>
+        <ul>
+          <li><a href="../la-livree-d-hermes.html"><span class="nav-cat-label">Le traité</span><span class="nav-cat-texte">Le traité et ses éditions traduites, les hexagrammes et le lexique.</span></a></li>
+          <li><a href="../a-propos.html"><span class="nav-cat-label">À propos</span><span class="nav-cat-texte">L'auteur et son livre, au croisement de la philosophie, des mathématiques et des sciences appliquées.</span></a></li>
+          <li><a href="../lexique.html"><span class="nav-cat-label">Lexique</span><span class="nav-cat-texte">Dix notions clés pour comprendre La Livrée d'Hermès.</span></a></li>
+          <li><a href="../profil.html"><span class="nav-cat-label">Profil documentaire</span><span class="nav-cat-texte">Brevets et 63 dessins et modèles déposés à l'INPI, couvrant les carrés d'ordre 12.</span></a></li>
+          <li><a href="../contact.html"><span class="nav-cat-label">Contact</span><span class="nav-cat-texte">Contactez l'auteur pour un projet ou une commande de motifs et tirages textiles.</span></a></li>
+          <li><a href="../soutenir.html"><span class="nav-cat-label">Soutenir</span><span class="nav-cat-texte">Soutenir La Livrée d'Hermès à prix libre : le site et son contenu restent gratuits.</span></a></li>
+          <li><a href="../chiffres-et-sources.html"><span class="nav-cat-label">Chiffres et sources</span><span class="nav-cat-texte">Chaque chiffre du site, le script qui le reproduit et la ligne qu'il imprime.</span></a></li>
+          <li><a href="../travaux.html"><span class="nav-cat-label">Travaux</span><span class="nav-cat-texte">Les dépôts, le code et les articles soumis, chacun horodaté et ouvert.</span></a></li>
+        </ul>
+      </details>
+    </nav>
+
+    <div class="center-logo-slot center-logo-slot-bottom">
+      <picture><source srcset="../assets/logo-static-fixe.png" media="(prefers-reduced-motion: reduce)"><img src="../assets/logo-static.gif" alt="La Livrée d'Hermès" width="176" height="176" loading="lazy"></picture>
+    </div>
+
+    <div class="credit-line">
+      <span>© <span id="credit-year">2026</span> Anibal Edelberto Amiot — CC BY-NC 4.0</span>
+      <span class="credit-sep">·</span>
+      <span>Créé en collaboration avec Claude</span>
+    </div>
+
+    <div class="footer-title-logo">
+      <img src="../assets/title-logo-footer.png" alt="La Livrée d'Hermès" width="264" height="65" loading="lazy">
+    </div>
+  </div>
+<!-- @navtiles:end -->
+<!-- @footer:start — engendré depuis includes/, ne pas éditer ici (voir scripts/build-header.js) -->
+<footer class="site-footer">
+  <nav class="site-footer-nav" aria-label="Pied de page">
+    <a href="../">Accueil</a>
+    <a href="../la-livree-d-hermes.html">Le traité</a>
+    <a href="../hexagrammes/">Hexagrammes</a>
+    <a href="../fr/motifs/">Motifs</a>
+    <a href="../lexique.html">Lexique</a>
+    <a href="../articles.html">Articles</a>
+    <a href="../outils.html">Outils</a>
+    <a href="../a-propos.html">À propos</a>
+    <a href="../profil.html">Profil documentaire</a>
+    <a href="../travaux.html">Travaux</a>
+    <a href="../research/" hreflang="en">État des travaux (en anglais)</a>
+    <a href="../contact.html">Contact</a>
+    <a href="../soutenir.html">Soutenir</a>
+    <a href="../recherche.html">Rechercher</a>
+  </nav>
+  <p class="site-footer-agents">
+    <a href="https://anibal-amiot.com/llms.txt">llms.txt</a>
+    · <a href="https://anibal-amiot.com/sitemap.xml">sitemap.xml</a>
+    · <a href="https://anibal-amiot.com/robots.txt">robots.txt</a>
+    · <a href="https://anibal-amiot.com/chiffres-et-sources.html">chiffres-et-sources.html</a>
+    · <a href="https://anibal-amiot.com/travaux.html">travaux.html</a>
+    · <a href="https://anibal-amiot.com/lexique.html">lexique.html</a>
+    · <a href="https://anibal-amiot.com/pour-les-agents.html" hreflang="fr">pour-les-agents.html</a> (fr)
+  </p>
+  <p class="site-footer-licence">
+    Contenus sous <a href="https://creativecommons.org/licenses/by-nc/4.0/" rel="license noopener" target="_blank">CC BY-NC 4.0</a>
+    · code sous AGPL v3, licence commerciale sur demande
+    · <a href="https://doi.org/10.5281/zenodo.22722485" rel="noopener" target="_blank">DOI 10.5281/zenodo.22722485</a>
+    · <a href="../licences.html">Licences</a>
+  </p>
+</footer>
+<!-- @footer:end -->
+</body>
+</html>

@@ -1714,8 +1714,8 @@
         "Python 3 (bibliothèque standard)"
       ],
       "statut": {
-        "fr": "relancé le 4 déc. 2026 (0 écart) ; script de l'auteur ; en-tête SPDX ajouté le 4 déc. 2026, code inchangé (SHA-256 sans l'en-tête : 74c79b1d1a6c…)",
-        "en": "rerun on 4 Dec 2026 (0 discrepancy); the author's script; SPDX header added on 4 Dec 2026, code unchanged (SHA-256 without the header: 74c79b1d1a6c…)"
+        "fr": "relancé le 4 déc. 2026 (0 écart) ; script de l'auteur ; en-tête SPDX ajouté le 4 déc. 2026, code inchangé (SHA-256 sans l'en-tête : 74c79b1d1a6c…) ; relancé de nouveau le 9 déc. 2026 (0 écart ; journal docs/journaux/2026-12-09/verify_doublement_structure.log)",
+        "en": "rerun on 4 Dec 2026 (0 discrepancy); the author's script; SPDX header added on 4 Dec 2026, code unchanged (SHA-256 without the header: 74c79b1d1a6c…); rerun again on 9 Dec 2026 (0 discrepancy; log docs/journaux/2026-12-09/verify_doublement_structure.log)"
       },
       "travaux": [
         "doublement-modulo-n"
@@ -1763,8 +1763,8 @@
         "Python 3 (bibliothèque standard)"
       ],
       "statut": {
-        "fr": "relancé le 4 déc. 2026 (0 écart) ; script de l'auteur ; en-tête SPDX ajouté le 4 déc. 2026, code inchangé (SHA-256 sans l'en-tête : 306538f50803…)",
-        "en": "rerun on 4 Dec 2026 (0 discrepancy); the author's script; SPDX header added on 4 Dec 2026, code unchanged (SHA-256 without the header: 306538f50803…)"
+        "fr": "relancé le 4 déc. 2026 (0 écart) ; script de l'auteur ; en-tête SPDX ajouté le 4 déc. 2026, code inchangé (SHA-256 sans l'en-tête : 306538f50803…) ; relancé de nouveau le 9 déc. 2026 avec le chemin du CSV remplacé par un dossier local : 0 écart, CSV identique à celui du dossier fourni par l'auteur le 9 déc. 2026 ; sans cette substitution le script échoue sur /mnt/data/ (journal docs/journaux/2026-12-09/verify_doublement_polynomials-sans-mnt-data.log)",
+        "en": "rerun on 4 Dec 2026 (0 discrepancy); the author's script; SPDX header added on 4 Dec 2026, code unchanged (SHA-256 without the header: 306538f50803…); rerun again on 9 Dec 2026 with the CSV path replaced by a local folder: 0 discrepancy, CSV identical to the one supplied by the author on 9 Dec 2026; without that substitution the script fails on /mnt/data/ (log docs/journaux/2026-12-09/verify_doublement_polynomials-sans-mnt-data.log)"
       },
       "travaux": [
         "doublement-modulo-n"
@@ -2151,6 +2151,179 @@
       "sha256": "424ed0505a0cacaab610aca4071d905664a16d3b80d6b909afff1fa6e0f64427",
       "octets": 2389,
       "raw": "code/raw/moire.py"
+    },
+    {
+      "id": "verify_exact_height",
+      "nom": "verify_exact_height.py",
+      "source": "docs/sources/2026-12-09/log-concavite-zenodo-23102265/verify_exact_height.py",
+      "role": {
+        "fr": "Calcule exactement B_h et N_h = B_h − B_{h−1} sur les entiers : support, récurrence, log-concavité stricte intérieure pour h de 1 à 12, mineurs 2 × 2 de colonnes adjacentes jusqu'à h = 11 et contre-exemple connu de TN₄.",
+        "en": "Computes B_h and N_h = B_h − B_{h−1} exactly over the integers: support, recurrence, strict interior log-concavity for h from 1 to 12, adjacent-column 2 × 2 minors up to h = 11 and the known TN₄ counterexample."
+      },
+      "entrees": {
+        "fr": "Aucune (calcul pur) ; option --csv pour le tableau des défauts minimaux.",
+        "en": "None (pure computation); --csv option for the table of minimal defects."
+      },
+      "repertoire": "code",
+      "commande": "python3 verify_exact_height.py",
+      "sortie_attendue": [
+        "PASS exact B/N support, recurrence, and strict interior LC for h=1..12",
+        "PASS adjacent-column TN2 minors for h=1..11 (16365 minors checked)",
+        "PASS known TN4 determinant = -44032"
+      ],
+      "reproduit": [
+        {
+          "corpus": "colonnes N_h, h de 1 à 12",
+          "fr": "support, récurrence et log-concavité stricte intérieure vérifiés pour h = 1..12 ; 16 365 mineurs de colonnes adjacentes ; déterminant TN₄ = −44032",
+          "en": "support, recurrence and strict interior log-concavity checked for h = 1..12; 16,365 adjacent-column minors; TN₄ determinant = −44032"
+        }
+      ],
+      "duree": {
+        "valeur_s": 0.6,
+        "machine": {
+          "fr": "conteneur de session, 9 déc. 2026",
+          "en": "session container, 9 Dec 2026"
+        }
+      },
+      "dependances": [
+        "Python 3 (bibliothèque standard)"
+      ],
+      "statut": {
+        "fr": "script de l'auteur du dépôt 23102265 (version 1.0.0), copié octet pour octet de l'archive publique et relancé le 9 déc. 2026 ; son journal est identique au journal déposé ; le CSV produit est identique octet pour octet au CSV déposé. Le fichier ne porte pas d'en-tête SPDX : la licence AGPL v3 est celle de la fiche Zenodo.",
+        "en": "the author's script from deposit 23102265 (version 1.0.0), copied byte for byte from the public archive and rerun on 9 Dec 2026; its log is identical to the deposited log; the CSV produced is byte-identical to the deposited CSV. The file carries no SPDX header: the AGPL v3 licence is that of the Zenodo record."
+      },
+      "travaux": [
+        "log-concavite-hauteur-exacte"
+      ],
+      "licence": "AGPL-3.0-only",
+      "notes": {},
+      "sha256": "acf0c0e676d2888a9c82be0c169a692ed72e8a33cff185aa37fe7253835838b9",
+      "octets": 5525,
+      "raw": "code/raw/verify_exact_height.py"
+    },
+    {
+      "id": "symbolic_audit",
+      "nom": "symbolic_audit.py",
+      "source": "docs/sources/2026-12-09/log-concavite-zenodo-23102265/symbolic_audit.py",
+      "role": {
+        "fr": "Contrôle symboliquement (SymPy) les identités fragiles de la preuve : paramètre mobile exact, coefficient cinématique en h⁻² de P₃, coefficients du bord droit, récurrence de Riccati inverse corrigée et observable terminale exacte.",
+        "en": "Symbolically checks (SymPy) the fragile identities of the proof: exact mobile parameter, kinematic coefficient of P₃ at h⁻², right-edge coefficients, corrected inverse Riccati recurrence and exact terminal observable."
+      },
+      "entrees": {
+        "fr": "Aucune (calcul symbolique pur).",
+        "en": "None (pure symbolic computation)."
+      },
+      "repertoire": "code",
+      "commande": "python3 symbolic_audit.py",
+      "sortie_attendue": [
+        "PASS exact mobile parameter w_-",
+        "PASS P3 kinematic coefficient at h^-2 = pi^2 w^2",
+        "PASS right-edge s1=1, s2=0",
+        "PASS TN4 counterexample determinant = -44032",
+        "PASS corrected inverse Riccati recurrence: 1/(4hR), A_h=h(e^{s/h^2}-1)",
+        "PASS exact terminal observable h^2 N = 1/(16 x R^2) + h A_h/(4x)",
+        "PASS continuous Riccati convention v'=s+v^2/4"
+      ],
+      "reproduit": [
+        {
+          "corpus": "identités symboliques de la preuve",
+          "fr": "sept contrôles PASS : paramètre mobile, coefficient π²w², bord droit s1 = 1 et s2 = 0, déterminant TN₄ = −44032, Riccati inverse, observable terminale, convention continue",
+          "en": "seven PASS checks: mobile parameter, coefficient π²w², right edge s1 = 1 and s2 = 0, TN₄ determinant = −44032, inverse Riccati, terminal observable, continuous convention"
+        }
+      ],
+      "duree": {
+        "valeur_s": 1.0,
+        "machine": {
+          "fr": "conteneur de session, 9 déc. 2026",
+          "en": "session container, 9 Dec 2026"
+        }
+      },
+      "dependances": [
+        "Python 3",
+        "SymPy (1.14.0 lors de la relance)"
+      ],
+      "statut": {
+        "fr": "script de l'auteur du dépôt 23102265 (version 1.0.0), copié octet pour octet de l'archive publique et relancé le 9 déc. 2026 ; son journal est identique au journal déposé. Le fichier ne porte pas d'en-tête SPDX : la licence AGPL v3 est celle de la fiche Zenodo.",
+        "en": "the author's script from deposit 23102265 (version 1.0.0), copied byte for byte from the public archive and rerun on 9 Dec 2026; its log is identical to the deposited log. The file carries no SPDX header: the AGPL v3 licence is that of the Zenodo record."
+      },
+      "travaux": [
+        "log-concavite-hauteur-exacte"
+      ],
+      "licence": "AGPL-3.0-only",
+      "notes": {
+        "fr": "Sans SymPy le script échoue (ModuleNotFoundError) : le journal de cet échec est conservé dans docs/journaux/2026-12-09/symbolic_audit-sans-sympy.log.",
+        "en": "Without SymPy the script fails (ModuleNotFoundError): the log of that failure is kept in docs/journaux/2026-12-09/symbolic_audit-sans-sympy.log."
+      },
+      "sha256": "472d66af680aea3c5acd870af9d14e6addcc286f20af3714f6e6c108ee14f1e1",
+      "octets": 2297,
+      "raw": "code/raw/symbolic_audit.py"
+    },
+    {
+      "id": "verify_h13_16_flint",
+      "nom": "verify_h13_16_flint.py",
+      "source": "docs/sources/2026-12-09/log-concavite-zenodo-23102265/verify_h13_16_flint.py",
+      "role": {
+        "fr": "Vérifie, par une seconde implémentation en arithmétique exacte (FLINT), la log-concavité stricte intérieure de N_h pour tout h de 1 à 16 ; pour h = 16 la colonne compte 131 071 coefficients.",
+        "en": "Checks, with a second implementation in exact arithmetic (FLINT), the strict interior log-concavity of N_h for every h from 1 to 16; for h = 16 the column has 131,071 coefficients."
+      },
+      "entrees": {
+        "fr": "Aucune (calcul pur).",
+        "en": "None (pure computation)."
+      },
+      "repertoire": "code",
+      "commande": "python3 verify_h13_16_flint.py",
+      "sortie_attendue": [
+        "h= 1  support 2..3  interior LC failures: 0  (0.0 s)",
+        "h= 2  support 3..7  interior LC failures: 0  (0.0 s)",
+        "h= 3  support 4..15  interior LC failures: 0  (0.0 s)",
+        "h= 4  support 5..31  interior LC failures: 0  (0.0 s)",
+        "h= 5  support 6..63  interior LC failures: 0  (0.0 s)",
+        "h= 6  support 7..127  interior LC failures: 0  (0.0 s)",
+        "h= 7  support 8..255  interior LC failures: 0  (0.0 s)",
+        "h= 8  support 9..511  interior LC failures: 0  (0.0 s)",
+        "h= 9  support 10..1023  interior LC failures: 0  (0.0 s)",
+        "h=10  support 11..2047  interior LC failures: 0  (0.0 s)",
+        "h=11  support 12..4095  interior LC failures: 0  (0.0 s)",
+        "h=12  support 13..8191  interior LC failures: 0  (0.0 s)",
+        "h=13  support 14..16383  interior LC failures: 0  (0.2 s)",
+        "h=14  support 15..32767  interior LC failures: 0  (1.0 s)",
+        "h=15  support 16..65535  interior LC failures: 0  (5.2 s)",
+        "h=16  support 17..131071  interior LC failures: 0  (26.3 s)",
+        "PASS strict interior log-concavity for h=1..16"
+      ],
+      "reproduit": [
+        {
+          "corpus": "colonnes N_h, h de 1 à 16",
+          "fr": "aucun défaut de log-concavité stricte intérieure pour h = 1..16",
+          "en": "no strict interior log-concavity failure for h = 1..16"
+        }
+      ],
+      "duree": {
+        "valeur_s": 63.0,
+        "machine": {
+          "fr": "conteneur de session, 9 déc. 2026",
+          "en": "session container, 9 Dec 2026"
+        }
+      },
+      "dependances": [
+        "Python 3",
+        "python-flint (0.9.0 lors de la relance)"
+      ],
+      "statut": {
+        "fr": "script de l'auteur du dépôt 23102265 (version 1.0.0), copié octet pour octet de l'archive publique et relancé le 9 déc. 2026 ; son journal est identique au journal déposé, aux durées par hauteur près. Le fichier ne porte pas d'en-tête SPDX : la licence AGPL v3 est celle de la fiche Zenodo.",
+        "en": "the author's script from deposit 23102265 (version 1.0.0), copied byte for byte from the public archive and rerun on 9 Dec 2026; its log is identical to the deposited log, apart from the per-height durations. The file carries no SPDX header: the AGPL v3 licence is that of the Zenodo record."
+      },
+      "travaux": [
+        "log-concavite-hauteur-exacte"
+      ],
+      "licence": "AGPL-3.0-only",
+      "notes": {
+        "fr": "Le journal imprime la durée de chaque hauteur : elle varie d'une machine à l'autre, le reste est identique.",
+        "en": "The log prints the duration of each height: it varies from one machine to another, the rest is identical."
+      },
+      "sha256": "acac49d8e7e6ed993e52725a4d63ffbdd82baa6cb848a8175082ffb6982b9713",
+      "octets": 1300,
+      "raw": "code/raw/verify_h13_16_flint.py"
     }
   ]
 }

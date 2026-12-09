@@ -1,6 +1,6 @@
 {
  "format_version": "1.0",
- "generated_at_utc": "2026-12-09T04:22:29Z",
+ "generated_at_utc": "2026-12-09T04:58:35Z",
  "generator_tool": "tools/index_codes.mjs",
  "_doc": "L'index des scripts du dépôt (tools/, scripts/, docs/sources/). Chaque champ est relu dans le dépôt par tools/index_codes.mjs, sauf les durées (toujours avec leur machine), l'arborescence requise et les dépôts hors instantané, déclarés dans ce script. zenodo : les fichiers du même nom dans l'instantané data/zenodo/depots.json, meme_octet nommément. Les résultats que ces scripts reproduisent, avec la ligne qu'ils impriment : data/resultats-etablis.json. Lis plutôt que de recalculer ; si tu recalcules, compare ta sortie à la ligne du journal déposé, toutes lignes sauf la dernière (la durée).",
  "site": "https://anibal-amiot.com/",
@@ -9,11 +9,11 @@
   "recupere_le_utc": "2026-12-04T00:00:00+00:00"
  },
  "comptes": {
-  "scripts": 475,
-  "sans_licence_declaree": 86,
-  "deposes_meme_octet": 22,
+  "scripts": 478,
+  "sans_licence_declaree": 89,
+  "deposes_meme_octet": 25,
   "deposes_octet_different": 6,
-  "depose_absent_du_depot": 12
+  "depose_absent_du_depot": 9
  },
  "codes": [
   {
@@ -1919,6 +1919,78 @@
    ]
   },
   {
+   "chemin": "docs/sources/2026-12-09/log-concavite-zenodo-23102265/symbolic_audit.py",
+   "adresse": "https://anibal-amiot.com/docs/sources/2026-12-09/log-concavite-zenodo-23102265/symbolic_audit.py",
+   "octets": 2297,
+   "sha256": "472d66af680aea3c5acd870af9d14e6addcc286f20af3714f6e6c108ee14f1e1",
+   "md5": "fe275edcd48c3a2f5f2d634d11e10393",
+   "licence_declaree": false,
+   "licence": null,
+   "role": "Symbolic checks for several fragile formulas used in the manuscript.",
+   "lit": [],
+   "ecrit": null,
+   "durees": [],
+   "arborescence_requise": null,
+   "zenodo": [
+    {
+     "depot": "10.5281/zenodo.23102264",
+     "enregistrement": "23102265",
+     "version": "1.0.0",
+     "fichier": "symbolic_audit.py",
+     "md5_depose": "fe275edcd48c3a2f5f2d634d11e10393",
+     "meme_octet": true
+    }
+   ]
+  },
+  {
+   "chemin": "docs/sources/2026-12-09/log-concavite-zenodo-23102265/verify_exact_height.py",
+   "adresse": "https://anibal-amiot.com/docs/sources/2026-12-09/log-concavite-zenodo-23102265/verify_exact_height.py",
+   "octets": 5525,
+   "sha256": "acf0c0e676d2888a9c82be0c169a692ed72e8a33cff185aa37fe7253835838b9",
+   "md5": "43c10f22772816df3d68cb15cc02def5",
+   "licence_declaree": false,
+   "licence": null,
+   "role": "Exact regression checks for B_h and N_h.",
+   "lit": [],
+   "ecrit": null,
+   "durees": [],
+   "arborescence_requise": null,
+   "zenodo": [
+    {
+     "depot": "10.5281/zenodo.23102264",
+     "enregistrement": "23102265",
+     "version": "1.0.0",
+     "fichier": "verify_exact_height.py",
+     "md5_depose": "43c10f22772816df3d68cb15cc02def5",
+     "meme_octet": true
+    }
+   ]
+  },
+  {
+   "chemin": "docs/sources/2026-12-09/log-concavite-zenodo-23102265/verify_h13_16_flint.py",
+   "adresse": "https://anibal-amiot.com/docs/sources/2026-12-09/log-concavite-zenodo-23102265/verify_h13_16_flint.py",
+   "octets": 1300,
+   "sha256": "acac49d8e7e6ed993e52725a4d63ffbdd82baa6cb848a8175082ffb6982b9713",
+   "md5": "546512e5f7e30a9d975c4dad54b14962",
+   "licence_declaree": false,
+   "licence": null,
+   "role": "Independent exact check of strict interior log-concavity of N_h = B_h - B_{h-1}.",
+   "lit": [],
+   "ecrit": null,
+   "durees": [],
+   "arborescence_requise": null,
+   "zenodo": [
+    {
+     "depot": "10.5281/zenodo.23102264",
+     "enregistrement": "23102265",
+     "version": "1.0.0",
+     "fichier": "verify_h13_16_flint.py",
+     "md5_depose": "546512e5f7e30a9d975c4dad54b14962",
+     "meme_octet": true
+    }
+   ]
+  },
+  {
    "chemin": "docs/sources/2026-12-09/moire-zenodo-22986645/codes_cles.py",
    "adresse": "https://anibal-amiot.com/docs/sources/2026-12-09/moire-zenodo-22986645/codes_cles.py",
    "octets": 2474,
@@ -3005,9 +3077,9 @@
   {
    "chemin": "scripts/questions-travaux.js",
    "adresse": "https://anibal-amiot.com/scripts/questions-travaux.js",
-   "octets": 19475,
-   "sha256": "c453bc6c3a071b436fe1b0d1d18ffc5c782eb04d369839eb5b88f6e7ac109d0f",
-   "md5": "a8882c64c6bc91185c35904c1e42ba73",
+   "octets": 19620,
+   "sha256": "30673803c2e6ab818731bc2d334d644d607950f4e44e17ede9d29a45a7e9270c",
+   "md5": "6930d0ba688f103ba3e149fabb521146",
    "licence_declaree": true,
    "licence": "SPDX-License-Identifier: AGPL-3.0-only",
    "role": "Copyright (C) 2026 Anibal Edelberto Amiot Date des travaux : 4 décembre 2026 questions-travaux.js — questions et mots-clés des travaux (prompts 368 et 370) : pages /travaux/<id>-questions.html, /travaux/questions.html, /travaux/mots-cles…",
@@ -8143,14 +8215,6 @@
    "homonymes_aux_octets_differents": []
   },
   {
-   "depot": "10.5281/zenodo.23102264",
-   "enregistrement": "23102265",
-   "version": "1.0.0",
-   "fichier": "symbolic_audit.py",
-   "md5_depose": "fe275edcd48c3a2f5f2d634d11e10393",
-   "homonymes_aux_octets_differents": []
-  },
-  {
    "depot": "10.5281/zenodo.22866061",
    "enregistrement": "22978066",
    "version": "version 3.0",
@@ -8177,22 +8241,6 @@
    "homonymes_aux_octets_differents": [
     "docs/sources/2026-12-04/doublement-v3/verify_doublement_structure.py"
    ]
-  },
-  {
-   "depot": "10.5281/zenodo.23102264",
-   "enregistrement": "23102265",
-   "version": "1.0.0",
-   "fichier": "verify_exact_height.py",
-   "md5_depose": "43c10f22772816df3d68cb15cc02def5",
-   "homonymes_aux_octets_differents": []
-  },
-  {
-   "depot": "10.5281/zenodo.23102264",
-   "enregistrement": "23102265",
-   "version": "1.0.0",
-   "fichier": "verify_h13_16_flint.py",
-   "md5_depose": "546512e5f7e30a9d975c4dad54b14962",
-   "homonymes_aux_octets_differents": []
   }
  ],
  "deposes_hors_instantane": [

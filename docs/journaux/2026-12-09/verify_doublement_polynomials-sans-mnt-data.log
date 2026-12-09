@@ -1,0 +1,10 @@
+checked 200 polynomials
+mismatches 0
+max degree 101
+P_1..10 totals: [(1, 2), (2, 3), (3, 4), (4, 4), (5, 4), (6, 9), (7, 4), (8, 7), (9, 8), (10, 15)]
+Traceback (most recent call last):
+  File "/tmp/claude-0/wt_merge/docs/sources/2026-12-04/doublement-v3/verify_doublement_polynomials.py", line 151, in <module>
+    with open('/mnt/data/doublement_polynomial_verification_n1_200.csv','w') as f:
+         ~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+FileNotFoundError: [Errno 2] No such file or directory: '/mnt/data/doublement_polynomial_verification_n1_200.csv'
+sortie 1 ; durée 0.2 s

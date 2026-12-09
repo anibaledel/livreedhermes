@@ -1,0 +1,358 @@
+<!DOCTYPE html><html lang="fr"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Questions : Doublement modulo n au quotient du signe : structure des cycles, synchronisation 2-adique, relèvement et sous-ensembles stables (quatre papiers de travail) — Anibal Amiot</title><meta name="description" content="11 questions sur « Doublement modulo n au quotient du signe : structure des cycles, synchronisation 2-adique, relèvement et sous-ensembles stables (quatre papiers de travail) » (Anibal Edelberto Amiot, ORCID 0009-0002-6414-9448) : définitions, comptes, preuves, limites, avec statut et script.">
+<link rel="canonical" href="https://anibal-amiot.com/travaux/doublement-modulo-n-questions.html"><meta name="author" content="Anibal Edelberto Amiot"><link rel="stylesheet" href="/style.css"><link rel="stylesheet" href="/assets/resumes.css">
+<!-- @head-icons:start — engendré depuis includes/, ne pas éditer ici (voir scripts/build-header.js) -->
+<link rel="icon" href="../favicon.ico" sizes="32x32">
+<link rel="icon" type="image/png" href="../assets/favicon-32.png" sizes="32x32">
+<link rel="apple-touch-icon" href="../assets/apple-touch-icon.png">
+<link rel="preload" href="../assets/fonts/barlow-semi-condensed/barlow-semi-condensed-latin-300-normal.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="../assets/fonts/barlow-semi-condensed/barlow-semi-condensed-latin-400-normal.woff2" as="font" type="font/woff2" crossorigin>
+<!-- @head-icons:end -->
+</head>
+<body>
+<div class="wrap">
+<!-- @header:start — engendré depuis includes/, ne pas éditer ici (voir scripts/build-header.js) -->
+<a class="skip-link" href="#contenu" style="position:absolute;left:-9999px;">Aller au contenu</a>
+<header class="site-header">
+  <img src="../assets/title-logo-footer.png" alt="La Livrée d'Hermès" width="264" height="65" style="width:264px;max-width:80%;height:auto;display:block;margin:0 auto 10px;">
+</header>
+<p class="site-libre"><a href="../licences.html">Accès libre et complet — rien n'est vendu sur ce site — licence CC BY-NC 4.0</a></p>
+<!-- @header:end -->
+<!-- @main:start -->
+<main id="contenu">
+<div class="profile-body"><div class="profile-section">
+<h1>Questions sur « Doublement modulo n au quotient du signe : structure des cycles, synchronisation 2-adique, relèvement et sous-ensembles stables (quatre papiers de travail) »</h1>
+<p><strong>Auteur</strong> : Anibal Edelberto Amiot (<a href="https://orcid.org/0009-0002-6414-9448">ORCID 0009-0002-6414-9448</a>) · <strong>Travail</strong> : <a href="https://anibal-amiot.com/travaux/doublement-modulo-n.html">Doublement modulo n au quotient du signe : structure des cycles, synchronisation 2-adique, relèvement et sous-ensembles stables (quatre papiers de travail)</a> (Quatre prépublications déposées sur Zenodo (version 1.1.1, 2 octobre 2026) ; manuscrits V3 du 1ᵉʳ octobre 2026, publication en revue à faire) · <strong>Dépôt Zenodo (DOI)</strong> : <a href="https://doi.org/10.5281/zenodo.23102045">10.5281/zenodo.23102045</a> · 11 questions, une par énoncé. Chaque réponse porte son statut (prouvé dans l'article, reproduit par un script et la date, rappelé d'un autre travail, rapporté, ouvert). Ce qui manque est signalé « à compléter par l'auteur » sur la page du travail.</p>
+<h2>Papier I : structure des cycles</h2>
+<h3 id="q-001">Que traite la série « Doublement modulo n au quotient du signe » ?</h3>
+<p>La multiplication par 2 sur ℤ/nℤ après identification de x et −x : classification des cycles et ordres multiplicatifs (papier I), synchronisation 2-adique (II), relèvement et arbres universels (III), sous-ensembles stables par le doublement et polynômes générateurs (IV).</p>
+<p class="rs-statut">Statut : énoncé de l&#39;article, résumés des papiers I à IV · <a href="https://anibal-amiot.com/travaux/doublement-modulo-n-questions.html#q-001">lien vers cette question</a></p>
+<h3 id="q-002">Pour n impair, que fait le doublement au quotient du signe ?</h3>
+<p>Il induit une permutation de Qₙ = (ℤ/nℤ)/{±1}, représenté par {0, …, ⌊n/2⌋} avec Dₙ(k) = min(2k mod n, n − (2k mod n)). Ses cycles se classent par ordre additif.</p>
+<p class="rs-statut">Statut : énoncé de l&#39;article, papier I, § 2 (proposition 2.2) · <a href="https://anibal-amiot.com/travaux/doublement-modulo-n-questions.html#q-002">lien vers cette question</a></p>
+<h3 id="q-003">Quelle est la longueur des cycles ?</h3>
+<p>Pour chaque diviseur impair d &gt; 1, un élément d&#39;ordre additif d a une orbite de longueur r(d) = min{r ≥ 1 : 2ʳ ≡ ±1 (mod d)}. Pour m impair, la signature des cycles est {1} ∪ ⋃ {r(d)^{φ(d)/(2r(d))}} sur les diviseurs d &gt; 1 de m.</p>
+<p class="rs-statut">Statut : énoncé de l&#39;article, papier I, § 3 (proposition 3.1, théorème 3.2) · <a href="https://anibal-amiot.com/travaux/doublement-modulo-n-questions.html#q-003">lien vers cette question</a></p>
+<h2>Papier II : synchronisation 2-adique</h2>
+<h3 id="q-004">Quand r(d) vaut-il la moitié de l&#39;ordre de 2 modulo d ?</h3>
+<p>Avec d = ∏ pᵢ^{eᵢ}, qᵢ = ord_{pᵢ^{eᵢ}}(2) et L = ppcm(qᵢ), r(d) = L/2 si et seulement si les valuations 2-adiques v₂(qᵢ) sont toutes égales et strictement positives ; sinon r(d) = L. Le critère ne dépend que des diviseurs premiers de d.</p>
+<p class="rs-statut">Statut : énoncé de l&#39;article, papier II, § 2 (théorème 2.1) et § 3 (corollaire 3.1) · <a href="https://anibal-amiot.com/travaux/doublement-modulo-n-questions.html#q-004">lien vers cette question</a></p>
+<h2>Papier III : relèvement 2-adique</h2>
+<h3 id="q-005">Que dit le lemme de relèvement de l&#39;ordre additif ?</h3>
+<p>Au-dessus d&#39;une cible de valuation 2-adique t de l&#39;ordre additif, il y a un prédécesseur de valuation t + 1 quand t = 0, deux quand 1 ≤ t &lt; s, et aucun quand t = s.</p>
+<p class="rs-statut">Statut : énoncé de l&#39;article, papier III, § 4 (lemme 4.1) · <a href="https://anibal-amiot.com/travaux/doublement-modulo-n-questions.html#q-005">lien vers cette question</a></p>
+<h3 id="q-006">Quelle est la structure du graphe fonctionnel pour n = 2ˢ·m ?</h3>
+<p>G_{2ˢm} = Lifts(G_m) : le cœur cyclique ne dépend que de la partie impaire m, chaque sommet cyclique non nul porte une copie de l&#39;arbre universel Tₛ, et le point fixe zéro porte Zₛ. Les cycles ne changent pas : C(2ˢm) = C(m).</p>
+<p class="rs-statut">Statut : énoncé de l&#39;article, papier III, § 6 (théorèmes 6.1 et 6.3, corollaire 6.2) · <a href="https://anibal-amiot.com/travaux/doublement-modulo-n-questions.html#q-006">lien vers cette question</a></p>
+<h3 id="q-007">La structure prédite est-elle vérifiée pour tout n jusqu&#39;à 200 ?</h3>
+<p>Oui : pour chaque 1 ≤ n ≤ 200, le script construit le graphe fonctionnel, en extrait les composantes, le cycle de chacune et une signature canonique des arbres, puis les compare à Tᵥ₂(n) et Zᵥ₂(n). Il imprime 200 graphes vérifiés et 0 écart de structure.</p>
+<p class="rs-statut">Statut : reproduit par <a href="https://anibal-amiot.com/docs/sources/2026-12-04/doublement-v3/verify_doublement_structure.py"><code>docs/sources/2026-12-04/doublement-v3/verify_doublement_structure.py</code></a>, relancé le 9 décembre 2026 (journal : <a href="https://anibal-amiot.com/docs/journaux/2026-12-09/verify_doublement_structure.log">verify_doublement_structure.log</a>) · papier III, § 8 · <a href="https://anibal-amiot.com/travaux/doublement-modulo-n-questions.html#q-007">lien vers cette question</a></p>
+<h2>Papier IV : sous-ensembles stables</h2>
+<h3 id="q-008">Quelle est la factorisation du polynôme des sous-ensembles stables ?</h3>
+<p>Pour n = 2ˢm avec m impair, Pₙ(x) = Σ_{Dₙ(S)⊆S} x^{|S|} = (1 + Zₛ(x)) ∏_{d|m, d&gt;1} (1 + Tₛ(x)^{r(d)})^{φ(d)/(2r(d))} : la partie impaire fixe les facteurs arithmétiques, la valuation s seulement les arbres universels. Pour m impair, Pₘ(x) = (1 + x) ∏ (1 + x^{r(d)})^{φ(d)/(2r(d))}.</p>
+<p class="rs-statut">Statut : énoncé de l&#39;article, papier IV, § 4 (théorème 4.1, corollaire 4.2) ; papier I, proposition 4.2 · <a href="https://anibal-amiot.com/travaux/doublement-modulo-n-questions.html#q-008">lien vers cette question</a></p>
+<h3 id="q-009">La factorisation est-elle vérifiée coefficient par coefficient ?</h3>
+<p>Oui pour 1 ≤ n ≤ 200 : 200 polynômes vérifiés, 0 écart, degré maximal 101. Le tableau du papier se retrouve dans le CSV : Pₙ(1) = 24 pour n = 12, 16 pour n = 15, 390 624 pour n = 60, 58 471 578 081 pour n = 120, 5 890 521 326 256 pour n = 144 et 96 280 148 158 231 464 pour n = 192. Le script écrit son CSV sous /mnt/data/ : il échoue si ce dossier n&#39;existe pas ; avec un chemin local, le CSV produit est identique à celui du dossier fourni.</p>
+<p class="rs-statut">Statut : reproduit par <a href="https://anibal-amiot.com/docs/sources/2026-12-04/doublement-v3/verify_doublement_polynomials.py"><code>docs/sources/2026-12-04/doublement-v3/verify_doublement_polynomials.py</code></a>, relancé le 9 décembre 2026 (journal : <a href="https://anibal-amiot.com/docs/journaux/2026-12-09/verify_doublement_polynomials.log">verify_doublement_polynomials.log</a>, <a href="https://anibal-amiot.com/docs/journaux/2026-12-09/verify_doublement_polynomials-sans-mnt-data.log">verify_doublement_polynomials-sans-mnt-data.log</a>) · papier IV, § 6 · <a href="https://anibal-amiot.com/travaux/doublement-modulo-n-questions.html#q-009">lien vers cette question</a></p>
+<h2>Vérifications, portée et état</h2>
+<h3 id="q-010">Ces vérifications valent-elles preuve ?</h3>
+<p>Non : l&#39;auteur écrit que la vérification est une évidence calculatoire finie (n ≤ 200) et non un substitut à la preuve.</p>
+<p class="rs-statut">Statut : limite déclarée par l&#39;auteur dans son texte, papier III, § 8 · <a href="https://anibal-amiot.com/travaux/doublement-modulo-n-questions.html#q-010">lien vers cette question</a></p>
+<h3 id="q-011">Où en sont les quatre papiers ?</h3>
+<p>Papiers I, II et IV : théorèmes écrits et démontrés, passe de publication à faire. Papier III : exact au niveau V3 ; une extension postérieure vers les arbres binaires de hauteur exacte n&#39;est pas encore injectée dans son PDF. Le papier sur la log-concavité (papier V) en est issu.</p>
+<p class="rs-statut">Statut : limite déclarée par l&#39;auteur dans son texte, fichier de statut du 1ᵉʳ octobre 2026 · <a href="https://anibal-amiot.com/travaux/doublement-modulo-n-questions.html#q-011">lien vers cette question</a></p>
+<hr>
+<div lang="en">
+<h2>English</h2>
+<p>11 questions, one per statement; each answer carries its status. Author: Anibal Edelberto Amiot (<a href="https://orcid.org/0009-0002-6414-9448">ORCID 0009-0002-6414-9448</a>). Work: <a href="https://anibal-amiot.com/travaux/doublement-modulo-n.html">Sign-Quotiented Doubling Modulo n: Cycle Structure, 2-Adic Synchronization, Lifting, and Forward-Closed Subsets — Four Working Papers</a>.</p>
+<h2>Paper I: cycle structure</h2>
+<h3 id="en-q-001">What does the series « Doubling modulo n after quotienting by sign » deal with?</h3>
+<p>Multiplication by 2 on ℤ/nℤ after identifying x and −x: cycle classification and multiplicative orders (paper I), 2-adic synchronization (II), lifting and universal trees (III), forward-closed subsets and generating polynomials (IV).</p>
+<p class="rs-statut">Status : statement of the article, abstracts of papers I to IV · <a href="https://anibal-amiot.com/travaux/doublement-modulo-n-questions.html#en-q-001">link to this question</a></p>
+<h3 id="en-q-002">For odd n, what does doubling on the sign quotient do?</h3>
+<p>It induces a permutation of Qₙ = (ℤ/nℤ)/{±1}, represented by {0, …, ⌊n/2⌋} with Dₙ(k) = min(2k mod n, n − (2k mod n)). Its cycles are classified by additive order.</p>
+<p class="rs-statut">Status : statement of the article, paper I, section 2 (Proposition 2.2) · <a href="https://anibal-amiot.com/travaux/doublement-modulo-n-questions.html#en-q-002">link to this question</a></p>
+<h3 id="en-q-003">What is the length of the cycles?</h3>
+<p>For each odd divisor d &gt; 1, an element of additive order d has an orbit of length r(d) = min{r ≥ 1 : 2ʳ ≡ ±1 (mod d)}. For odd m, the cycle signature is {1} ∪ ⋃ {r(d)^{φ(d)/(2r(d))}} over the divisors d &gt; 1 of m.</p>
+<p class="rs-statut">Status : statement of the article, paper I, section 3 (Proposition 3.1, Theorem 3.2) · <a href="https://anibal-amiot.com/travaux/doublement-modulo-n-questions.html#en-q-003">link to this question</a></p>
+<h2>Paper II: 2-adic synchronization</h2>
+<h3 id="en-q-004">When is r(d) half the order of 2 modulo d?</h3>
+<p>With d = ∏ pᵢ^{eᵢ}, qᵢ = ord_{pᵢ^{eᵢ}}(2) and L = lcm(qᵢ), r(d) = L/2 if and only if the 2-adic valuations v₂(qᵢ) are all equal and positive; otherwise r(d) = L. The criterion depends only on the prime divisors of d.</p>
+<p class="rs-statut">Status : statement of the article, paper II, section 2 (Theorem 2.1) and section 3 (Corollary 3.1) · <a href="https://anibal-amiot.com/travaux/doublement-modulo-n-questions.html#en-q-004">link to this question</a></p>
+<h2>Paper III: 2-adic lifting</h2>
+<h3 id="en-q-005">What does the additive-order lifting lemma say?</h3>
+<p>Above a target of 2-adic additive-order valuation t, there is one predecessor of valuation t + 1 when t = 0, two when 1 ≤ t &lt; s, and none when t = s.</p>
+<p class="rs-statut">Status : statement of the article, paper III, section 4 (Lemma 4.1) · <a href="https://anibal-amiot.com/travaux/doublement-modulo-n-questions.html#en-q-005">link to this question</a></p>
+<h3 id="en-q-006">What is the structure of the functional graph for n = 2ˢ·m?</h3>
+<p>G_{2ˢm} = Lifts(G_m): the cycle core depends only on the odd part m, every non-zero cyclic vertex carries a copy of the universal tree Tₛ, and the zero fixed point carries Zₛ. Cycles do not change: C(2ˢm) = C(m).</p>
+<p class="rs-statut">Status : statement of the article, paper III, section 6 (Theorems 6.1 and 6.3, Corollary 6.2) · <a href="https://anibal-amiot.com/travaux/doublement-modulo-n-questions.html#en-q-006">link to this question</a></p>
+<h3 id="en-q-007">Is the predicted structure checked for every n up to 200?</h3>
+<p>Yes: for every 1 ≤ n ≤ 200, the script builds the functional graph, extracts its components, the cycle of each and a canonical signature of the trees, then compares them with Tᵥ₂(n) and Zᵥ₂(n). It prints 200 graphs checked and 0 structural mismatches.</p>
+<p class="rs-statut">Status : reproduced by <a href="https://anibal-amiot.com/docs/sources/2026-12-04/doublement-v3/verify_doublement_structure.py"><code>docs/sources/2026-12-04/doublement-v3/verify_doublement_structure.py</code></a>, rerun on December 9, 2026 (log : <a href="https://anibal-amiot.com/docs/journaux/2026-12-09/verify_doublement_structure.log">verify_doublement_structure.log</a>) · paper III, section 8 · <a href="https://anibal-amiot.com/travaux/doublement-modulo-n-questions.html#en-q-007">link to this question</a></p>
+<h2>Paper IV: forward-closed subsets</h2>
+<h3 id="en-q-008">What is the factorization of the closed-subset polynomial?</h3>
+<p>For n = 2ˢm with m odd, Pₙ(x) = Σ_{Dₙ(S)⊆S} x^{|S|} = (1 + Zₛ(x)) ∏_{d|m, d&gt;1} (1 + Tₛ(x)^{r(d)})^{φ(d)/(2r(d))}: the odd part fixes the arithmetic factors, the valuation s only the universal trees. For odd m, Pₘ(x) = (1 + x) ∏ (1 + x^{r(d)})^{φ(d)/(2r(d))}.</p>
+<p class="rs-statut">Status : statement of the article, paper IV, section 4 (Theorem 4.1, Corollary 4.2); paper I, Proposition 4.2 · <a href="https://anibal-amiot.com/travaux/doublement-modulo-n-questions.html#en-q-008">link to this question</a></p>
+<h3 id="en-q-009">Is the factorization checked coefficient by coefficient?</h3>
+<p>Yes for 1 ≤ n ≤ 200: 200 polynomials checked, 0 mismatch, maximum degree 101. The paper&#39;s table is found again in the CSV: Pₙ(1) = 24 for n = 12, 16 for n = 15, 390,624 for n = 60, 58,471,578,081 for n = 120, 5,890,521,326,256 for n = 144 and 96,280,148,158,231,464 for n = 192. The script writes its CSV under /mnt/data/: it fails if that folder does not exist; with a local path, the CSV produced is identical to the one supplied.</p>
+<p class="rs-statut">Status : reproduced by <a href="https://anibal-amiot.com/docs/sources/2026-12-04/doublement-v3/verify_doublement_polynomials.py"><code>docs/sources/2026-12-04/doublement-v3/verify_doublement_polynomials.py</code></a>, rerun on December 9, 2026 (log : <a href="https://anibal-amiot.com/docs/journaux/2026-12-09/verify_doublement_polynomials.log">verify_doublement_polynomials.log</a>, <a href="https://anibal-amiot.com/docs/journaux/2026-12-09/verify_doublement_polynomials-sans-mnt-data.log">verify_doublement_polynomials-sans-mnt-data.log</a>) · paper IV, section 6 · <a href="https://anibal-amiot.com/travaux/doublement-modulo-n-questions.html#en-q-009">link to this question</a></p>
+<h2>Checks, scope and status</h2>
+<h3 id="en-q-010">Do these checks amount to a proof?</h3>
+<p>No: the author writes that the verification is finite computational evidence (n ≤ 200) and not a substitute for the proof.</p>
+<p class="rs-statut">Status : limit declared by the author in the text, paper III, section 8 · <a href="https://anibal-amiot.com/travaux/doublement-modulo-n-questions.html#en-q-010">link to this question</a></p>
+<h3 id="en-q-011">Where do the four papers stand?</h3>
+<p>Papers I, II and IV: theorems written and proved, publication pass still to do. Paper III: exact at the V3 level; a later extension to exact-height binary trees is not yet injected into its PDF. The log-concavity paper (paper V) comes from it.</p>
+<p class="rs-statut">Status : limit declared by the author in the text, status file of 1 October 2026 · <a href="https://anibal-amiot.com/travaux/doublement-modulo-n-questions.html#en-q-011">link to this question</a></p>
+</div>
+<p><a href="https://anibal-amiot.com/travaux/doublement-modulo-n.html">Page du travail</a> · <a href="https://anibal-amiot.com/travaux/questions.html">Toutes les questions</a> · <a href="https://anibal-amiot.com/travaux/mots-cles.html">Mots-clés</a> · <a href="https://anibal-amiot.com/travaux/">Travaux</a></p>
+</div></div>
+</main>
+<!-- @main:end -->
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  "@id": "https://anibal-amiot.com/travaux/doublement-modulo-n-questions.html",
+  "url": "https://anibal-amiot.com/travaux/doublement-modulo-n-questions.html",
+  "name": "Questions sur Doublement modulo n au quotient du signe : structure des cycles, synchronisation 2-adique, relèvement et sous-ensembles stables (quatre papiers de travail)",
+  "inLanguage": [
+    "fr",
+    "en"
+  ],
+  "author": {
+    "@type": "Person",
+    "name": "Anibal Edelberto Amiot",
+    "identifier": "https://orcid.org/0009-0002-6414-9448",
+    "url": "https://orcid.org/0009-0002-6414-9448",
+    "sameAs": [
+      "https://orcid.org/0009-0002-6414-9448",
+      "https://anibal-amiot.com/a-propos.html#anibal-amiot"
+    ]
+  },
+  "about": "https://anibal-amiot.com/travaux/doublement-modulo-n.html",
+  "identifier": "https://doi.org/10.5281/zenodo.23102045",
+  "license": "https://creativecommons.org/licenses/by/4.0/",
+  "isAccessibleForFree": true,
+  "mainEntity": [
+    {
+      "@type": "Question",
+      "name": "Que traite la série « Doublement modulo n au quotient du signe » ?",
+      "answerCount": 1,
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "La multiplication par 2 sur ℤ/nℤ après identification de x et −x : classification des cycles et ordres multiplicatifs (papier I), synchronisation 2-adique (II), relèvement et arbres universels (III), sous-ensembles stables par le doublement et polynômes générateurs (IV)."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Pour n impair, que fait le doublement au quotient du signe ?",
+      "answerCount": 1,
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Il induit une permutation de Qₙ = (ℤ/nℤ)/{±1}, représenté par {0, …, ⌊n/2⌋} avec Dₙ(k) = min(2k mod n, n − (2k mod n)). Ses cycles se classent par ordre additif."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Quelle est la longueur des cycles ?",
+      "answerCount": 1,
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Pour chaque diviseur impair d > 1, un élément d'ordre additif d a une orbite de longueur r(d) = min{r ≥ 1 : 2ʳ ≡ ±1 (mod d)}. Pour m impair, la signature des cycles est {1} ∪ ⋃ {r(d)^{φ(d)/(2r(d))}} sur les diviseurs d > 1 de m."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Quand r(d) vaut-il la moitié de l'ordre de 2 modulo d ?",
+      "answerCount": 1,
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Avec d = ∏ pᵢ^{eᵢ}, qᵢ = ord_{pᵢ^{eᵢ}}(2) et L = ppcm(qᵢ), r(d) = L/2 si et seulement si les valuations 2-adiques v₂(qᵢ) sont toutes égales et strictement positives ; sinon r(d) = L. Le critère ne dépend que des diviseurs premiers de d."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Que dit le lemme de relèvement de l'ordre additif ?",
+      "answerCount": 1,
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Au-dessus d'une cible de valuation 2-adique t de l'ordre additif, il y a un prédécesseur de valuation t + 1 quand t = 0, deux quand 1 ≤ t < s, et aucun quand t = s."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Quelle est la structure du graphe fonctionnel pour n = 2ˢ·m ?",
+      "answerCount": 1,
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "G_{2ˢm} = Lifts(G_m) : le cœur cyclique ne dépend que de la partie impaire m, chaque sommet cyclique non nul porte une copie de l'arbre universel Tₛ, et le point fixe zéro porte Zₛ. Les cycles ne changent pas : C(2ˢm) = C(m)."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "La structure prédite est-elle vérifiée pour tout n jusqu'à 200 ?",
+      "answerCount": 1,
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Oui : pour chaque 1 ≤ n ≤ 200, le script construit le graphe fonctionnel, en extrait les composantes, le cycle de chacune et une signature canonique des arbres, puis les compare à Tᵥ₂(n) et Zᵥ₂(n). Il imprime 200 graphes vérifiés et 0 écart de structure."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Quelle est la factorisation du polynôme des sous-ensembles stables ?",
+      "answerCount": 1,
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Pour n = 2ˢm avec m impair, Pₙ(x) = Σ_{Dₙ(S)⊆S} x^{|S|} = (1 + Zₛ(x)) ∏_{d|m, d>1} (1 + Tₛ(x)^{r(d)})^{φ(d)/(2r(d))} : la partie impaire fixe les facteurs arithmétiques, la valuation s seulement les arbres universels. Pour m impair, Pₘ(x) = (1 + x) ∏ (1 + x^{r(d)})^{φ(d)/(2r(d))}."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "La factorisation est-elle vérifiée coefficient par coefficient ?",
+      "answerCount": 1,
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Oui pour 1 ≤ n ≤ 200 : 200 polynômes vérifiés, 0 écart, degré maximal 101. Le tableau du papier se retrouve dans le CSV : Pₙ(1) = 24 pour n = 12, 16 pour n = 15, 390 624 pour n = 60, 58 471 578 081 pour n = 120, 5 890 521 326 256 pour n = 144 et 96 280 148 158 231 464 pour n = 192. Le script écrit son CSV sous /mnt/data/ : il échoue si ce dossier n'existe pas ; avec un chemin local, le CSV produit est identique à celui du dossier fourni."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Ces vérifications valent-elles preuve ?",
+      "answerCount": 1,
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Non : l'auteur écrit que la vérification est une évidence calculatoire finie (n ≤ 200) et non un substitut à la preuve."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Où en sont les quatre papiers ?",
+      "answerCount": 1,
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Papiers I, II et IV : théorèmes écrits et démontrés, passe de publication à faire. Papier III : exact au niveau V3 ; une extension postérieure vers les arbres binaires de hauteur exacte n'est pas encore injectée dans son PDF. Le papier sur la log-concavité (papier V) en est issu."
+      }
+    }
+  ]
+}
+</script>
+</div>
+<!-- @navtiles:start — engendré depuis scripts/nav-tiles.js, ne pas éditer ici (voir scripts/build-header.js) -->
+<div class="note">
+    <div class="nav-tiles nav-tiles-accueil nav-fixes">
+      <a class="nav-tile" href="../index.html"><img class="nav-tile-icon" src="../assets/nav-icons/accueil.png" alt="" width="72" height="72" loading="lazy"><span class="nav-tile-body"><span class="nav-tile-label">Accueil</span><span class="nav-tile-excerpt">Le livre, ses planches et l'ensemble des outils.</span></span></a>
+      <a class="nav-tile" href="../articles.html"><img class="nav-tile-icon" src="../assets/nav-icons/articles.png" alt="" width="72" height="72" loading="lazy"><span class="nav-tile-body"><span class="nav-tile-label">Articles</span><span class="nav-tile-excerpt">Réflexions et recherches autour de La Livrée d'Hermès.</span></span></a>
+    </div>
+
+    <div class="footer-caduceus">
+      <picture><source srcset="../assets/logo-caducee-fixe.png" media="(prefers-reduced-motion: reduce)"><img src="../assets/logo-caducee.gif" alt="La Livrée d'Hermès" width="420" height="594" loading="lazy"></picture>
+    </div>
+    <a class="site-nav-btn" href="https://anibal-amiot.com/soutenir.html" style="display:inline-block; margin:14px 0;" title="Soutenez la Livrée d'Hermès à prix libre : tout reste libre sous CC BY-NC 4.0, votre soutien finance la suite du projet.">Devenir Soutien</a>
+
+    <nav class="nav-categories" aria-label="Pages du site">
+      <details class="nav-cat">
+        <summary><span class="nav-cat-titre">Galeries</span><span class="nav-cat-nombre">4</span></summary>
+        <ul>
+          <li><a href="../galerie-animations.html"><span class="nav-cat-label">Galerie d'animations</span><span class="nav-cat-texte">Les animations des collections de fonds, en six groupes : à regarder, à prévisualiser, à télécharger en MP4.</span></a></li>
+          <li><a href="../galerie-bicolore.html"><span class="nav-cat-label">Galerie bicolore</span><span class="nav-cat-texte">142 motifs bicolores engendrés par les axes et fermés sur le cube — maille, pavage, export.</span></a></li>
+          <li><a href="../galerie-patterns-unifies.html"><span class="nav-cat-label">Galerie tricolore</span><span class="nav-cat-texte">Patterns unifiés, engendrés par mélange de teintes — sélectionnez un motif pour voir son pavage.</span></a></li>
+          <li><a href="../fonds-ecran.html"><span class="nav-cat-label">Défilé</span><span class="nav-cat-texte">Le Défilé enchaîne les motifs en plein écran, au rythme du son ou d’un minuteur réglable : choisissez une catégorie, puis lancez.</span></a></li>
+        </ul>
+      </details>
+      <details class="nav-cat">
+        <summary><span class="nav-cat-titre">Animations</span><span class="nav-cat-nombre">3</span></summary>
+        <ul>
+          <li><a href="../galerie-animations.html"><span class="nav-cat-label">Galerie d'animations</span><span class="nav-cat-texte">Les animations des collections de fonds, en six groupes : à regarder, à prévisualiser, à télécharger en MP4.</span></a></li>
+          <li><a href="../fonds-ecran.html"><span class="nav-cat-label">Fond d'écran</span><span class="nav-cat-texte">Fonds d'écran textiles plein écran, réactifs au son ou en mode méditatif à rythme réglable.</span></a></li>
+          <li><a href="../musique-chladni.html"><span class="nav-cat-label">Voir sa musique</span><span class="nav-cat-texte">Choisissez un morceau, un fichier ou le micro : la page cherche le motif de La Livrée d’Hermès dont le spectre ressemble le plus à celui du son.</span></a></li>
+        </ul>
+      </details>
+      <details class="nav-cat">
+        <summary><span class="nav-cat-titre">Tirages</span><span class="nav-cat-nombre">4</span></summary>
+        <ul>
+          <li><a href="../tirage-livree-hermes.html"><span class="nav-cat-label">Tirage du Yi King</span><span class="nav-cat-texte">Tirez un hexagramme au hasard et découvrez son carré, ou parcourez l'échiquier des 64 mutations.</span></a></li>
+          <li><a href="../360-calques.html"><span class="nav-cat-label">360 calques</span><span class="nav-cat-texte">Tirez et téléchargez les calques d'impression, prêts à imprimer.</span></a></li>
+          <li><a href="../telechargements.html"><span class="nav-cat-label">Motifs SVG</span><span class="nav-cat-texte">Téléchargez les calques d'impression en 4 catégories de combinaisons de traits, au format SVG.</span></a></li>
+          <li><a href="../hexagrammes/"><span class="nav-cat-label">Hexagrammes</span><span class="nav-cat-texte">Les 64 hexagrammes du Yi-King : jugement, trigrammes et carré magique pour chacun.</span></a></li>
+        </ul>
+      </details>
+      <details class="nav-cat">
+        <summary><span class="nav-cat-titre">Outils créatifs</span><span class="nav-cat-nombre">8</span></summary>
+        <ul>
+          <li><a href="../creation-motifs-yi-king.html"><span class="nav-cat-label">Créer un motif</span><span class="nav-cat-texte">Composez vos propres motifs textiles à partir des 60 images du Yi King.</span></a></li>
+          <li><a href="../bicolore.html"><span class="nav-cat-label">Motifs bicolores</span><span class="nav-cat-texte">Composez une cellule 12×12, six niveaux, chacun sa famille et sa teinte.</span></a></li>
+          <li><a href="../creation-bicolore-v2.html"><span class="nav-cat-label">Motifs bicolores v2</span><span class="nav-cat-texte">La seconde découpe des diagonales (YA/AY), vocabulaire et statuts du demi-décalage — à côté de l’outil v1.</span></a></li>
+          <li><a href="../encodeur.html"><span class="nav-cat-label">Encodeur</span><span class="nav-cat-texte">Encodage stéganographique géométrique par double référent, croix ansée et Jacquard.</span></a></li>
+          <li><a href="../carter-demo.html"><span class="nav-cat-label">Carter Random</span><span class="nav-cat-texte">Démo interactive : la grille et les référents dérivés de la clé.</span></a></li>
+          <li><a href="../unified-patterns.html"><span class="nav-cat-label">Magic quadricolore</span><span class="nav-cat-texte">Les 64 motifs des hexagrammes, personnalisables et téléchargeables en haute résolution.</span></a></li>
+          <li><a href="../chladni.html"><span class="nav-cat-label">Cymatique</span><span class="nav-cat-texte">Le pavage dont la fréquence spatiale se rapproche le plus du son que vous émettez.</span></a></li>
+          <li><a href="../outils.html"><span class="nav-cat-label">Outils</span><span class="nav-cat-texte">Tous les outils interactifs du site, réunis en un seul endroit.</span></a></li>
+        </ul>
+      </details>
+      <details class="nav-cat" open>
+        <summary><span class="nav-cat-titre">À propos du projet</span><span class="nav-cat-nombre">8</span></summary>
+        <ul>
+          <li><a href="../la-livree-d-hermes.html"><span class="nav-cat-label">Le traité</span><span class="nav-cat-texte">Le traité et ses éditions traduites, les hexagrammes et le lexique.</span></a></li>
+          <li><a href="../a-propos.html"><span class="nav-cat-label">À propos</span><span class="nav-cat-texte">L'auteur et son livre, au croisement de la philosophie, des mathématiques et des sciences appliquées.</span></a></li>
+          <li><a href="../lexique.html"><span class="nav-cat-label">Lexique</span><span class="nav-cat-texte">Dix notions clés pour comprendre La Livrée d'Hermès.</span></a></li>
+          <li><a href="../profil.html"><span class="nav-cat-label">Profil documentaire</span><span class="nav-cat-texte">Brevets et 63 dessins et modèles déposés à l'INPI, couvrant les carrés d'ordre 12.</span></a></li>
+          <li><a href="../contact.html"><span class="nav-cat-label">Contact</span><span class="nav-cat-texte">Contactez l'auteur pour un projet ou une commande de motifs et tirages textiles.</span></a></li>
+          <li><a href="../soutenir.html"><span class="nav-cat-label">Soutenir</span><span class="nav-cat-texte">Soutenir La Livrée d'Hermès à prix libre : le site et son contenu restent gratuits.</span></a></li>
+          <li><a href="../chiffres-et-sources.html"><span class="nav-cat-label">Chiffres et sources</span><span class="nav-cat-texte">Chaque chiffre du site, le script qui le reproduit et la ligne qu'il imprime.</span></a></li>
+          <li><a href="../travaux.html"><span class="nav-cat-label">Travaux</span><span class="nav-cat-texte">Les dépôts, le code et les articles soumis, chacun horodaté et ouvert.</span></a></li>
+        </ul>
+      </details>
+    </nav>
+
+    <div class="center-logo-slot center-logo-slot-bottom">
+      <picture><source srcset="../assets/logo-static-fixe.png" media="(prefers-reduced-motion: reduce)"><img src="../assets/logo-static.gif" alt="La Livrée d'Hermès" width="176" height="176" loading="lazy"></picture>
+    </div>
+
+    <div class="credit-line">
+      <span>© <span id="credit-year">2026</span> Anibal Edelberto Amiot — CC BY-NC 4.0</span>
+      <span class="credit-sep">·</span>
+      <span>Créé en collaboration avec Claude</span>
+    </div>
+
+    <div class="footer-title-logo">
+      <img src="../assets/title-logo-footer.png" alt="La Livrée d'Hermès" width="264" height="65" loading="lazy">
+    </div>
+  </div>
+<!-- @navtiles:end -->
+<!-- @footer:start — engendré depuis includes/, ne pas éditer ici (voir scripts/build-header.js) -->
+<footer class="site-footer">
+  <nav class="site-footer-nav" aria-label="Pied de page">
+    <a href="../">Accueil</a>
+    <a href="../la-livree-d-hermes.html">Le traité</a>
+    <a href="../hexagrammes/">Hexagrammes</a>
+    <a href="../fr/motifs/">Motifs</a>
+    <a href="../lexique.html">Lexique</a>
+    <a href="../articles.html">Articles</a>
+    <a href="../outils.html">Outils</a>
+    <a href="../a-propos.html">À propos</a>
+    <a href="../profil.html">Profil documentaire</a>
+    <a href="../travaux.html">Travaux</a>
+    <a href="../research/" hreflang="en">État des travaux (en anglais)</a>
+    <a href="../contact.html">Contact</a>
+    <a href="../soutenir.html">Soutenir</a>
+    <a href="../recherche.html">Rechercher</a>
+  </nav>
+  <p class="site-footer-agents">
+    <a href="https://anibal-amiot.com/llms.txt">llms.txt</a>
+    · <a href="https://anibal-amiot.com/sitemap.xml">sitemap.xml</a>
+    · <a href="https://anibal-amiot.com/robots.txt">robots.txt</a>
+    · <a href="https://anibal-amiot.com/chiffres-et-sources.html">chiffres-et-sources.html</a>
+    · <a href="https://anibal-amiot.com/travaux.html">travaux.html</a>
+    · <a href="https://anibal-amiot.com/lexique.html">lexique.html</a>
+    · <a href="https://anibal-amiot.com/pour-les-agents.html" hreflang="fr">pour-les-agents.html</a> (fr)
+  </p>
+  <p class="site-footer-licence">
+    Contenus sous <a href="https://creativecommons.org/licenses/by-nc/4.0/" rel="license noopener" target="_blank">CC BY-NC 4.0</a>
+    · code sous AGPL v3, licence commerciale sur demande
+    · <a href="https://doi.org/10.5281/zenodo.22722485" rel="noopener" target="_blank">DOI 10.5281/zenodo.22722485</a>
+    · <a href="../licences.html">Licences</a>
+  </p>
+</footer>
+<!-- @footer:end -->
+</body>
+</html>
