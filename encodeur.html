@@ -489,7 +489,7 @@ if('serviceWorker' in navigator){
         <div id="tab-about" class="enc-tab">
           <div class="enc-card enc-about">
             <h2>Stéganographie géométrique — chiffrer puis dissimuler</h2>
-            <p>Ce système est une application cryptographique des constructions arithmogéométriques développées dans <i>La Livrée d'Hermès</i> (Anibal Edelberto Amiot, 2026). Soumis à l'<a href="https://eprint.iacr.org" target="_blank" rel="noopener">IACR Cryptology ePrint Archive</a> en septembre 2026. Architecture revue suite à un audit cryptologique externe (2026-09-10).</p>
+            <p>Ce système est une application cryptographique des constructions arithmogéométriques développées dans <i>La Livrée d'Hermès</i> (Anibal Edelberto Amiot, 2026). Architecture revue suite à un audit cryptologique externe (2026-09-10).</p>
             <div class="enc-info-box">
               <b>Principe :</b> le message est d'abord chiffré (XChaCha20-Poly1305), puis le texte chiffré est réparti sur les blocs d'une grille de nombres — le reste est du bruit uniforme. La confidentialité vient du chiffrement, la géométrie ne fait que cacher où se trouve le texte chiffré. Sans la clé, la grille est statistiquement indiscernable du bruit aléatoire : c'est le χ² affiché dans l'onglet Démo qui en fait le contrôle, pas une affirmation.<br><br>
               <b>Clé maître :</b> 256 bits, générée aléatoirement (ou dérivée d'une passphrase, ou d'une session Exchange). Une seule clé, dérivée par HKDF-SHA256 en une clé de chiffrement et une clé de grammaire — ces deux usages ne partagent jamais le même matériel de clé.<br><br>
@@ -522,7 +522,7 @@ if('serviceWorker' in navigator){
           <div class="license-footer">
             SecuBox — Code source : <a href="https://github.com/anibaledel/livreedhermes" target="_blank" rel="noopener">AGPL v3, licence commerciale sur demande</a> ·
             Usage commercial : <a href="mailto:anibaledel@gmail.com">anibaledel@gmail.com</a> ·
-            Algorithme : <a href="https://eprint.iacr.org" target="_blank" rel="noopener">IACR ePrint 2026</a> (CC BY) ·
+            Algorithme décrit dans une note technique de l'auteur (manuscrit, non publié, pas de DOI) ·
             Brevet FR2865054 · Wikidata <a href="https://www.wikidata.org/wiki/Q141191562" target="_blank" rel="noopener">Q141191562</a>
           </div>
         </div>
@@ -574,7 +574,7 @@ if('serviceWorker' in navigator){
               <h4>Licence</h4>
               <p>Ce logiciel est distribué sous <a href="https://github.com/anibaledel/livreedhermes/blob/main/LICENSE" target="_blank" rel="noopener">GNU AGPL v3</a>.</p>
               <p>Licence commerciale sur demande, pour un usage sans les obligations de l'AGPL (intégration produit, application défense, service payant) : <a href="mailto:anibaledel@gmail.com">anibaledel@gmail.com</a> — voir aussi la <a href="https://github.com/anibaledel/livreedhermes/blob/main/LICENSE-COMMERCIAL" target="_blank" rel="noopener">licence commerciale</a>.</p>
-              <p>Algorithme décrit dans l'<a href="https://eprint.iacr.org" target="_blank" rel="noopener">IACR ePrint 2026</a> (CC BY) · Brevet antécédent : <a href="https://patents.google.com/patent/FR2865054A1/fr" target="_blank" rel="noopener">FR2865054</a> · Wikidata <a href="https://www.wikidata.org/wiki/Q141191562" target="_blank" rel="noopener">Q141191562</a></p>
+              <p>Algorithme décrit dans une note technique de l'auteur (manuscrit, non publié, pas de DOI) · Brevet antécédent : <a href="https://patents.google.com/patent/FR2865054A1/fr" target="_blank" rel="noopener">FR2865054</a> · Wikidata <a href="https://www.wikidata.org/wiki/Q141191562" target="_blank" rel="noopener">Q141191562</a></p>
             </div>
           </div>
         </div>
@@ -582,7 +582,7 @@ if('serviceWorker' in navigator){
     </div>
 
     <div class="iacr-mention">
-      Système soumis à l'<a href="https://eprint.iacr.org" target="_blank" rel="noopener">IACR Cryptology ePrint Archive</a> — Septembre 2026 · <a href="https://anibal-amiot.com" target="_blank" rel="noopener">anibal-amiot.com</a> · Wikidata <a href="https://www.wikidata.org/wiki/Q141191562" target="_blank" rel="noopener">Q141191562</a> · Brevet FR2865054
+      <a href="https://anibal-amiot.com" target="_blank" rel="noopener">anibal-amiot.com</a> · Wikidata <a href="https://www.wikidata.org/wiki/Q141191562" target="_blank" rel="noopener">Q141191562</a> · Brevet FR2865054
     </div>
   </div>
 

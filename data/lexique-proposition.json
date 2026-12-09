@@ -1031,8 +1031,15 @@
       "terme": "tiers",
       "statut": "trois sens (les citer, ne pas trancher)",
       "couvre": [],
-      "entrees": [],
-      "note": "Le mot « tiers » a trois sens distincts dans le dépôt : la loi du tiers (6/6/12/12 devient 12/12/12 dans un carré d'ordre 6), les tiers sectoriels (trois aires égales dans chaque secteur du corpus) et les tiers régionaux (un tiers de l'aire par teinte dans le losange |x|+|y| ≤ r). Chaque sens a son entrée ; ils ne se remplacent pas l'un l'autre.",
+      "entrees": [
+        {
+          "citation": "À distinguer des tiers régionaux (un tiers de l'aire par teinte dans le losange |x|+|y| ≤ r, Proposition 19) et de la loi du tiers (6/6/12/12 → 12/12/12).",
+          "source": "https://anibal-amiot.com/lexique.html#tiers",
+          "locator": "",
+          "nature": "message"
+        }
+      ],
+      "note": "Le mot « tiers » a trois sens distincts dans le dépôt : la loi du tiers (6/6/12/12 devient 12/12/12 dans un carré d'ordre 6), les tiers sectoriels (trois aires égales dans chaque secteur du corpus) et les tiers régionaux (un tiers de l'aire par teinte dans le losange |x|+|y| ≤ r). Chaque sens a son entrée ; ils ne se remplacent pas l'un l'autre. Définition de l'auteur, 3 décembre 2026 (prompt 337). La distinction des trois sens ne figure pas dans le texte déposé de Unified Patterns v2.20 (relu le 9 décembre 2026) : ce texte porte les tiers régionaux (Proposition 19) et les comptes en tiers par secteur (Proposition 20), sans la loi du tiers ni cette distinction.",
       "decision": "",
       "voir": [
         "loi du tiers",
@@ -1207,13 +1214,13 @@
           "nature": "auteur"
         },
         {
-          "citation": "Source indiquée par l'auteur : articles Carter Grids (IACR ePrint, septembre 2026), encodeur.html, précisions de l'auteur du 13 septembre 2026.",
+          "citation": "Source indiquée par l'auteur : notes Carter Grids, septembre 2026, encodeur.html, précisions de l'auteur du 13 septembre 2026.",
           "source": "message de l'auteur (prompt 337, 3 décembre 2026)",
           "locator": "",
           "nature": "reference"
         }
       ],
-      "note": "Définition de l'auteur, 3 décembre 2026, reprise telle quelle. Carter Grids (IACR ePrint) n'est pas dans le dépôt.",
+      "note": "Définition de l'auteur, 3 décembre 2026, reprise telle quelle. Les notes Carter Grids ne sont pas dans le dépôt.",
       "decision": "Décision de l'auteur, 3 décembre 2026.",
       "voir": []
     },
