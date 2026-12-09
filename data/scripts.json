@@ -2091,6 +2091,66 @@
       "sha256": "db988ba659415e00a3e4618c21e96e79d50607a9699732afb56e0d4108010fa9",
       "octets": 6433,
       "raw": "code/raw/fibres.py"
+    },
+    {
+      "id": "moire",
+      "nom": "moire.py",
+      "source": "docs/sources/2026-12-09/moire-zenodo-22986645/moire.py",
+      "role": {
+        "fr": "Contrôle les énoncés de la note « Parité et moiré » : la parité (ou exclusif) est le produit de signes sur les seize paires de familles T0 ; deux transparents donnent un ET qui diffère du ou exclusif sur 108 cases de 144 ; deux réseaux de polariseurs donnent le complément du ou exclusif ; une onde carrée n'a que des harmoniques impairs, la porteuse cosinus a les fréquences 1 et 3.",
+        "en": "Checks the statements of the note « Parity Figures as Moiré »: parity (exclusive-or) is the product of signs on the sixteen pairs of T0 families; two transparencies give an AND that differs from the exclusive-or on 108 cells of 144; two polariser gratings give the complement of the exclusive-or; a square wave has odd harmonics only, the cosine carrier has frequencies 1 and 3."
+      },
+      "entrees": {
+        "fr": "catalogue-axes.json, common.py et codes_cles.py du même dossier.",
+        "en": "catalogue-axes.json, common.py and codes_cles.py of the same folder."
+      },
+      "repertoire": "moire",
+      "commande": "python3 moire.py",
+      "sortie_attendue": [
+        "(i)  XOR = produit de signes sur les 16 paires T0 : True",
+        "(ii) T0 YANG , T0 YANG MUT : cases où ET ≠ XOR = 108/144  (ET = 36 sombres, XOR = 72)",
+        "(ii) T0 YANG , T0 YIN : cases où ET ≠ XOR = 108/144  (ET = 36 sombres, XOR = 72)",
+        "(ii) T0 YANG , T0 YIN MUT : cases où ET ≠ XOR = 108/144  (ET = 36 sombres, XOR = 72)",
+        "(ii) T0 YANG MUT , T0 YIN : cases où ET ≠ XOR = 108/144  (ET = 36 sombres, XOR = 72)",
+        "(ii) T0 YANG MUT , T0 YIN MUT : cases où ET ≠ XOR = 108/144  (ET = 36 sombres, XOR = 72)",
+        "(ii) T0 YIN , T0 YIN MUT : cases où ET ≠ XOR = 108/144  (ET = 36 sombres, XOR = 72)",
+        "(iii) XNOR (polariseurs) = complément du XOR : True",
+        "(iv) amplitudes relatives des harmoniques 1..6 de l'onde carrée : [np.float64(1.0), np.float64(0.0), np.float64(0.333), np.float64(0.0), np.float64(0.2), np.float64(0.0)]",
+        "(iv) porteuse : φ(x)·φ(2x) contient les fréquences 1 et 3 (somme/différence) : [np.float64(0.0), np.float64(1.0), np.float64(0.0), np.float64(1.0), np.float64(0.0)]"
+      ],
+      "reproduit": [
+        {
+          "corpus": "familles T0 du catalogue d'axes (grille 12 × 12)",
+          "fr": "108 cases sur 144 diffèrent entre la conjonction de deux transparents et la parité, pour chacune des six paires ; XNOR = complément du XOR ; harmoniques impairs seulement",
+          "en": "108 cells of 144 differ between the conjunction of two transparencies and the parity, for each of the six pairs; XNOR = complement of XOR; odd harmonics only"
+        }
+      ],
+      "duree": {
+        "valeur_s": 0.1,
+        "machine": {
+          "fr": "conteneur de session, 9 déc. 2026",
+          "en": "session container, 9 Dec 2026"
+        }
+      },
+      "dependances": [
+        "Python 3",
+        "NumPy ≥ 2.0 (le journal imprime np.float64)"
+      ],
+      "statut": {
+        "fr": "script de l'auteur du dépôt 22986645 (version 1.0.1), copié octet pour octet de l'archive publique et relancé le 9 déc. 2026 ; son journal est identique au journal déposé (toutes lignes). Le fichier ne porte pas d'en-tête SPDX : la licence AGPL v3 est celle de la fiche Zenodo.",
+        "en": "the author's script from deposit 22986645 (version 1.0.1), copied byte for byte from the public archive and rerun on 9 Dec 2026; its log is identical to the deposited log (all lines). The file carries no SPDX header: the AGPL v3 licence is that of the Zenodo record."
+      },
+      "travaux": [
+        "moire"
+      ],
+      "licence": "AGPL-3.0-only",
+      "notes": {
+        "fr": "Le journal déposé (moire.log) contient les dix lignes deux fois ; la sortie attendue les donne une fois.",
+        "en": "The deposited log (moire.log) contains the ten lines twice; the expected output gives them once."
+      },
+      "sha256": "424ed0505a0cacaab610aca4071d905664a16d3b80d6b909afff1fa6e0f64427",
+      "octets": 2389,
+      "raw": "code/raw/moire.py"
     }
   ]
 }
