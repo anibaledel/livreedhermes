@@ -1,0 +1,320 @@
+<!DOCTYPE html><html lang="fr"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Compte rendu de relecture — dossier Geo Pad 1.0.7, révision 9 (3 décembre 2026) — résumé, DOI, nombres — Anibal Amiot</title><meta name="description" content="Compte rendu de relecture — dossier Geo Pad 1.0.7, révision 9 (3 décembre 2026) — Anibal Edelberto Amiot (ORCID 0009-0002-6414-9448) — Compte rendu de 3 pages daté du 3 décembre 2026, signé « Gandalf » ; page de synthèse du site, avec la suite donnée par la révision 10 ; reçu le 9 décembre 2026 — pas de DOI.">
+<link rel="canonical" href="https://anibal-amiot.com/travaux/compte-rendu-relecture-geo-pad.html"><meta name="author" content="Anibal Edelberto Amiot"><link rel="stylesheet" href="/style.css"><link rel="stylesheet" href="/assets/resumes.css">
+<!-- @head-icons:start — engendré depuis includes/, ne pas éditer ici (voir scripts/build-header.js) -->
+<link rel="icon" href="../favicon.ico" sizes="32x32">
+<link rel="icon" type="image/png" href="../assets/favicon-32.png" sizes="32x32">
+<link rel="apple-touch-icon" href="../assets/apple-touch-icon.png">
+<link rel="preload" href="../assets/fonts/barlow-semi-condensed/barlow-semi-condensed-latin-300-normal.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="../assets/fonts/barlow-semi-condensed/barlow-semi-condensed-latin-400-normal.woff2" as="font" type="font/woff2" crossorigin>
+<!-- @head-icons:end -->
+</head>
+<body>
+<div class="wrap">
+<!-- @header:start — engendré depuis includes/, ne pas éditer ici (voir scripts/build-header.js) -->
+<a class="skip-link" href="#contenu" style="position:absolute;left:-9999px;">Aller au contenu</a>
+<header class="site-header">
+  <img src="../assets/title-logo-footer.png" alt="La Livrée d'Hermès" width="264" height="65" style="width:264px;max-width:80%;height:auto;display:block;margin:0 auto 10px;">
+</header>
+<p class="site-libre"><a href="../licences.html">Accès libre et complet — rien n'est vendu sur ce site — licence CC BY-NC 4.0</a></p>
+<!-- @header:end -->
+<!-- @main:start -->
+<main id="contenu">
+<div class="profile-body"><div class="profile-section">
+<h1>Compte rendu de relecture — dossier Geo Pad 1.0.7, révision 9 (3 décembre 2026)</h1>
+<p><strong>Auteur</strong> : Anibal Edelberto Amiot (<a href="https://orcid.org/0009-0002-6414-9448">ORCID 0009-0002-6414-9448</a>) · <strong>Statut</strong> : Compte rendu de 3 pages daté du 3 décembre 2026, signé « Gandalf » ; page de synthèse du site, avec la suite donnée par la révision 10 ; reçu le 9 décembre 2026 (relevé le 4 décembre 2026) · <strong>Dépôt Zenodo (DOI)</strong> : aucun (voir « À compléter ») · <strong>Type</strong> : Note · <strong>Licence</strong> : à compléter par l'auteur</p>
+<p class="rs-texte" lang="fr">Le compte rendu relit le dossier Geo Pad 1.0.7 en révision 9, sans modifier ses fichiers : les 35 empreintes sont conformes, les quatorze contrôles passent, la sortie rejouée est identique au journal livré et la preuve de la distance d = 4b² est jugée correcte (d = 36 et rayon 17 à l&#39;ordre 18, d = 100 et rayon 49 à l&#39;ordre 30). Il liste sept points de présentation et d&#39;emballage — versions, journal ancien, résultats non enregistrés, fichier manquant, doublon, licence, attribution — et rappelle les limites assumées du dossier. La révision 10 applique ces points sans modifier aucun résultat ; son contrôle a été rejoué le 9 décembre 2026.</p>
+<h2>Nombres clés, chacun avec son corpus et son statut</h2>
+<p>Aucun nombre n'est donné ici.</p>
+<p lang="en"><em>Review report — Geo Pad dossier 1.0.7, revision 9 (3 December 2026)</em></p>
+<h2>Mots-clés</h2>
+<h3>Vocabulaire de l&#39;auteur</h3>
+<ul class="rs-liste">
+<li>compte rendu de relecture — <span lang="en">review report</span> <span class="rs-corpus">(aussi : relecture ; review ; revue du dossier)</span></li>
+<li>masque à usage unique géométrique — <span lang="en">geometric one-time pad</span> <span class="rs-corpus">(aussi : one-time pad ; Geo Pad ; masque jetable)</span></li>
+<li>journal de contrôle — <span lang="en">check log</span> <span class="rs-corpus">(aussi : run_all.py --verifie ; controles/run-review.log ; quatorze contrôles)</span></li>
+<li>capacité sans encodeur — <span lang="en">capacity without encoder</span> <span class="rs-corpus">(aussi : 19 009 536 formes ; 2^24 ; 24 bits)</span></li>
+</ul>
+<h3>Termes mathématiques usuels</h3>
+<ul class="rs-liste">
+<li>distance minimale 4b² — <span lang="en">minimum distance 4b²</span> <span class="rs-corpus">(aussi : d = 4b² ; rayon de décodage ; decoding radius ; 17 et 49 erreurs)</span></li>
+<li>décodeur à parité paire — <span lang="en">even-parity decoder</span> <span class="rs-corpus">(aussi : parité paire ; programmation dynamique ; dynamic programming)</span></li>
+<li>empreintes SHA-256 — <span lang="en">SHA-256 checksums</span> <span class="rs-corpus">(aussi : sha256sum -c ; 35 empreintes ; intégrité du dossier)</span></li>
+<li>licence AGPL-3.0 — <span lang="en">AGPL-3.0 licence</span> <span class="rs-corpus">(aussi : en-têtes SPDX ; SPDX headers)</span></li>
+</ul>
+<h3>Corpus et objets</h3>
+<ul class="rs-liste">
+<li>dossier Geo Pad — <span lang="en">Geo Pad dossier</span> <span class="rs-corpus">(aussi : Geo Pad 1.0.7 ; révision 9 ; révision 10 ; rev9 ; rev10)</span></li>
+</ul>
+<h3>Formulations de recherche</h3>
+<ul class="rs-liste">
+<li>compte rendu de relecture Geo Pad — <span lang="en">Geo Pad review report</span> <span class="rs-corpus">(aussi : Geo Pad review ; relecture du 3 décembre 2026)</span></li>
+</ul>
+<p><a href="https://anibal-amiot.com/travaux/compte-rendu-relecture-geo-pad-questions.html">11 questions et réponses sur ce travail</a>, chacune avec son statut.</p>
+<h2>Termes de l'auteur</h2>
+<ul class="rs-liste">
+<li><a href="https://anibal-amiot.com/lexique.html#parite">parité</a> : La parité d&#39;une figure est définie à une région de référence près. <span class="rs-statut">(défini dans le code ou les données, 1er octobre 2026 ; lexique, entrée en français)</span></li>
+</ul>
+<h2>Dépendances : travaux cités ou prolongés</h2>
+<ul class="rs-liste">
+<li><a href="https://anibal-amiot.com/travaux/geo-pad-code.html">Protocole du masque à usage unique géométrique — code de vérification</a> / <span lang="en">Geometric one-time pad protocol — verification code</span></li>
+<li><a href="https://anibal-amiot.com/travaux/geo-pad-note.html">Un masque à usage unique géométrique sur les grilles unifiées : secret passif, gestion des clés et rejet des rejeux</a> / <span lang="en">A Geometric One-Time Pad on Unified Grids: Passive Secrecy, Key Management and Replay Rejection</span></li>
+</ul>
+
+<h2>À compléter par l'auteur</h2>
+<ul class="rs-liste">
+<li>l&#39;auteur confirme la publication de ce compte rendu sur le site (page de synthèse, PDF conservé dans docs/sources/2026-12-03/)</li>
+<li>l&#39;identité de l&#39;auteur du compte rendu (« Gandalf » est la signature du document)</li>
+<li>la deuxième copie du compte rendu annoncée : non reçue, aucune comparaison faite</li>
+</ul>
+<hr>
+<div lang="en">
+<h2>English</h2>
+<p><strong>Author</strong>: Anibal Edelberto Amiot (<a href="https://orcid.org/0009-0002-6414-9448">ORCID 0009-0002-6414-9448</a>) · <strong>Status</strong>: Three-page report dated 3 December 2026, signed « Gandalf »; synthesis page of the site, with the follow-up given by revision 10; received on 9 December 2026 (as of 4 December 2026) · <strong>Zenodo deposit (DOI)</strong>: none (see “To be completed”) · <strong>Licence</strong>: to be completed by the author</p>
+<h2>Summary</h2>
+<p class="rs-texte">The report reviews the Geo Pad 1.0.7 dossier at revision 9 without modifying its files: the 35 checksums match, the fourteen checks pass, the replayed output is identical to the supplied log and the proof of the distance d = 4b² is judged correct (d = 36 and radius 17 at order 18, d = 100 and radius 49 at order 30). It lists seven points of presentation and packaging — versions, old log, unrecorded results, missing file, duplicate, licence, attribution — and recalls the declared limits of the dossier. Revision 10 applies these points without changing any result; its check was replayed on 9 December 2026.</p>
+<h2>Key numbers, each with its corpus and status</h2>
+<p>No number is given here.</p>
+<h2>Keywords</h2>
+<h3>The author&#39;s vocabulary</h3>
+<ul class="rs-liste">
+<li>review report — <span lang="fr">compte rendu de relecture</span> <span class="rs-corpus">(also : relecture ; review ; revue du dossier)</span></li>
+<li>geometric one-time pad — <span lang="fr">masque à usage unique géométrique</span> <span class="rs-corpus">(also : one-time pad ; Geo Pad ; masque jetable)</span></li>
+<li>check log — <span lang="fr">journal de contrôle</span> <span class="rs-corpus">(also : run_all.py --verifie ; controles/run-review.log ; quatorze contrôles)</span></li>
+<li>capacity without encoder — <span lang="fr">capacité sans encodeur</span> <span class="rs-corpus">(also : 19 009 536 formes ; 2^24 ; 24 bits)</span></li>
+</ul>
+<h3>Standard mathematical terms</h3>
+<ul class="rs-liste">
+<li>minimum distance 4b² — <span lang="fr">distance minimale 4b²</span> <span class="rs-corpus">(also : d = 4b² ; rayon de décodage ; decoding radius ; 17 et 49 erreurs)</span></li>
+<li>even-parity decoder — <span lang="fr">décodeur à parité paire</span> <span class="rs-corpus">(also : parité paire ; programmation dynamique ; dynamic programming)</span></li>
+<li>SHA-256 checksums — <span lang="fr">empreintes SHA-256</span> <span class="rs-corpus">(also : sha256sum -c ; 35 empreintes ; intégrité du dossier)</span></li>
+<li>AGPL-3.0 licence — <span lang="fr">licence AGPL-3.0</span> <span class="rs-corpus">(also : en-têtes SPDX ; SPDX headers)</span></li>
+</ul>
+<h3>Corpora and objects</h3>
+<ul class="rs-liste">
+<li>Geo Pad dossier — <span lang="fr">dossier Geo Pad</span> <span class="rs-corpus">(also : Geo Pad 1.0.7 ; révision 9 ; révision 10 ; rev9 ; rev10)</span></li>
+</ul>
+<h3>Search phrasings</h3>
+<ul class="rs-liste">
+<li>Geo Pad review report — <span lang="fr">compte rendu de relecture Geo Pad</span> <span class="rs-corpus">(also : Geo Pad review ; relecture du 3 décembre 2026)</span></li>
+</ul>
+<p><a href="https://anibal-amiot.com/travaux/compte-rendu-relecture-geo-pad-questions.html#en-q-001">11 questions and answers on this work</a>, each with its status.</p>
+</div>
+<p>Licence du texte de cette page : CC BY 4.0. Source des données : <a href="https://anibal-amiot.com/data/resumes.json">data/resumes.json</a>. <a href="https://anibal-amiot.com/travaux/tableau-resultats-scripts.html">Tableau compte → script → sortie attendue</a> · <a href="https://anibal-amiot.com/llms-full.txt">llms-full.txt</a></p>
+</div></div>
+</main>
+<!-- @main:end -->
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "ScholarlyArticle",
+  "@id": "https://anibal-amiot.com/travaux/compte-rendu-relecture-geo-pad.html",
+  "url": "https://anibal-amiot.com/travaux/compte-rendu-relecture-geo-pad.html",
+  "name": "Compte rendu de relecture — dossier Geo Pad 1.0.7, révision 9 (3 décembre 2026)",
+  "alternateName": "Review report — Geo Pad dossier 1.0.7, revision 9 (3 December 2026)",
+  "inLanguage": [
+    "fr",
+    "en"
+  ],
+  "author": {
+    "@type": "Person",
+    "name": "Anibal Edelberto Amiot",
+    "identifier": "https://orcid.org/0009-0002-6414-9448",
+    "url": "https://orcid.org/0009-0002-6414-9448",
+    "sameAs": [
+      "https://orcid.org/0009-0002-6414-9448",
+      "https://anibal-amiot.com/a-propos.html#anibal-amiot"
+    ]
+  },
+  "creator": {
+    "@type": "Person",
+    "name": "Anibal Edelberto Amiot",
+    "identifier": "https://orcid.org/0009-0002-6414-9448",
+    "url": "https://orcid.org/0009-0002-6414-9448",
+    "sameAs": [
+      "https://orcid.org/0009-0002-6414-9448",
+      "https://anibal-amiot.com/a-propos.html#anibal-amiot"
+    ]
+  },
+  "description": "The report reviews the Geo Pad 1.0.7 dossier at revision 9 without modifying its files: the 35 checksums match, the fourteen checks pass, the replayed output is identical to the supplied log and the proof of the distance d = 4b² is judged correct (d = 36 and radius 17 at order 18, d = 100 and radius 49 at order 30). It lists seven points of presentation and packaging — versions, old log, unrecorded results, missing file, duplicate, licence, attribution — and recalls the declared limits of the dossier. Revision 10 applies these points without changing any result; its check was replayed on 9 December 2026.",
+  "abstract": "Le compte rendu relit le dossier Geo Pad 1.0.7 en révision 9, sans modifier ses fichiers : les 35 empreintes sont conformes, les quatorze contrôles passent, la sortie rejouée est identique au journal livré et la preuve de la distance d = 4b² est jugée correcte (d = 36 et rayon 17 à l'ordre 18, d = 100 et rayon 49 à l'ordre 30). Il liste sept points de présentation et d'emballage — versions, journal ancien, résultats non enregistrés, fichier manquant, doublon, licence, attribution — et rappelle les limites assumées du dossier. La révision 10 applique ces points sans modifier aucun résultat ; son contrôle a été rejoué le 9 décembre 2026.",
+  "datePublished": "2026-12-03",
+  "keywords": [
+    "compte rendu de relecture",
+    "review report",
+    "relecture",
+    "review",
+    "revue du dossier",
+    "dossier Geo Pad",
+    "Geo Pad dossier",
+    "Geo Pad 1.0.7",
+    "révision 9",
+    "révision 10",
+    "rev9",
+    "rev10",
+    "masque à usage unique géométrique",
+    "geometric one-time pad",
+    "one-time pad",
+    "Geo Pad",
+    "masque jetable",
+    "distance minimale 4b²",
+    "minimum distance 4b²",
+    "d = 4b²",
+    "rayon de décodage",
+    "decoding radius",
+    "17 et 49 erreurs",
+    "décodeur à parité paire",
+    "even-parity decoder",
+    "parité paire",
+    "programmation dynamique",
+    "dynamic programming",
+    "empreintes SHA-256",
+    "SHA-256 checksums",
+    "sha256sum -c",
+    "35 empreintes",
+    "intégrité du dossier",
+    "journal de contrôle",
+    "check log",
+    "run_all.py --verifie",
+    "controles/run-review.log",
+    "quatorze contrôles",
+    "licence AGPL-3.0",
+    "AGPL-3.0 licence",
+    "en-têtes SPDX",
+    "SPDX headers",
+    "capacité sans encodeur",
+    "capacity without encoder",
+    "19 009 536 formes",
+    "2^24",
+    "24 bits",
+    "compte rendu de relecture Geo Pad",
+    "Geo Pad review report",
+    "Geo Pad review",
+    "relecture du 3 décembre 2026"
+  ],
+  "isBasedOn": [
+    "https://anibal-amiot.com/travaux/geo-pad-code.html",
+    "https://anibal-amiot.com/travaux/geo-pad-note.html"
+  ]
+}
+</script>
+</div>
+<!-- @navtiles:start — engendré depuis scripts/nav-tiles.js, ne pas éditer ici (voir scripts/build-header.js) -->
+<div class="note">
+    <div class="nav-tiles nav-tiles-accueil nav-fixes">
+      <a class="nav-tile" href="../index.html"><img class="nav-tile-icon" src="../assets/nav-icons/accueil.png" alt="" width="72" height="72" loading="lazy"><span class="nav-tile-body"><span class="nav-tile-label">Accueil</span><span class="nav-tile-excerpt">Le livre, ses planches et l'ensemble des outils.</span></span></a>
+      <a class="nav-tile" href="../articles.html"><img class="nav-tile-icon" src="../assets/nav-icons/articles.png" alt="" width="72" height="72" loading="lazy"><span class="nav-tile-body"><span class="nav-tile-label">Articles</span><span class="nav-tile-excerpt">Réflexions et recherches autour de La Livrée d'Hermès.</span></span></a>
+    </div>
+
+    <div class="footer-caduceus">
+      <picture><source srcset="../assets/logo-caducee-fixe.png" media="(prefers-reduced-motion: reduce)"><img src="../assets/logo-caducee.gif" alt="La Livrée d'Hermès" width="420" height="594" loading="lazy"></picture>
+    </div>
+    <a class="site-nav-btn" href="https://anibal-amiot.com/soutenir.html" style="display:inline-block; margin:14px 0;" title="Soutenez la Livrée d'Hermès à prix libre : tout reste libre sous CC BY-NC 4.0, votre soutien finance la suite du projet.">Devenir Soutien</a>
+
+    <nav class="nav-categories" aria-label="Pages du site">
+      <details class="nav-cat">
+        <summary><span class="nav-cat-titre">Galeries</span><span class="nav-cat-nombre">4</span></summary>
+        <ul>
+          <li><a href="../galerie-animations.html"><span class="nav-cat-label">Galerie d'animations</span><span class="nav-cat-texte">Les animations des collections de fonds, en six groupes : à regarder, à prévisualiser, à télécharger en MP4.</span></a></li>
+          <li><a href="../galerie-bicolore.html"><span class="nav-cat-label">Galerie bicolore</span><span class="nav-cat-texte">142 motifs bicolores engendrés par les axes et fermés sur le cube — maille, pavage, export.</span></a></li>
+          <li><a href="../galerie-patterns-unifies.html"><span class="nav-cat-label">Galerie tricolore</span><span class="nav-cat-texte">Patterns unifiés, engendrés par mélange de teintes — sélectionnez un motif pour voir son pavage.</span></a></li>
+          <li><a href="../fonds-ecran.html"><span class="nav-cat-label">Défilé</span><span class="nav-cat-texte">Le Défilé enchaîne les motifs en plein écran, au rythme du son ou d’un minuteur réglable : choisissez une catégorie, puis lancez.</span></a></li>
+        </ul>
+      </details>
+      <details class="nav-cat">
+        <summary><span class="nav-cat-titre">Animations</span><span class="nav-cat-nombre">3</span></summary>
+        <ul>
+          <li><a href="../galerie-animations.html"><span class="nav-cat-label">Galerie d'animations</span><span class="nav-cat-texte">Les animations des collections de fonds, en six groupes : à regarder, à prévisualiser, à télécharger en MP4.</span></a></li>
+          <li><a href="../fonds-ecran.html"><span class="nav-cat-label">Fond d'écran</span><span class="nav-cat-texte">Fonds d'écran textiles plein écran, réactifs au son ou en mode méditatif à rythme réglable.</span></a></li>
+          <li><a href="../musique-chladni.html"><span class="nav-cat-label">Voir sa musique</span><span class="nav-cat-texte">Choisissez un morceau, un fichier ou le micro : la page cherche le motif de La Livrée d’Hermès dont le spectre ressemble le plus à celui du son.</span></a></li>
+        </ul>
+      </details>
+      <details class="nav-cat">
+        <summary><span class="nav-cat-titre">Tirages</span><span class="nav-cat-nombre">4</span></summary>
+        <ul>
+          <li><a href="../tirage-livree-hermes.html"><span class="nav-cat-label">Tirage du Yi King</span><span class="nav-cat-texte">Tirez un hexagramme au hasard et découvrez son carré, ou parcourez l'échiquier des 64 mutations.</span></a></li>
+          <li><a href="../360-calques.html"><span class="nav-cat-label">360 calques</span><span class="nav-cat-texte">Tirez et téléchargez les calques d'impression, prêts à imprimer.</span></a></li>
+          <li><a href="../telechargements.html"><span class="nav-cat-label">Motifs SVG</span><span class="nav-cat-texte">Téléchargez les calques d'impression en 4 catégories de combinaisons de traits, au format SVG.</span></a></li>
+          <li><a href="../hexagrammes/"><span class="nav-cat-label">Hexagrammes</span><span class="nav-cat-texte">Les 64 hexagrammes du Yi-King : jugement, trigrammes et carré magique pour chacun.</span></a></li>
+        </ul>
+      </details>
+      <details class="nav-cat">
+        <summary><span class="nav-cat-titre">Outils créatifs</span><span class="nav-cat-nombre">8</span></summary>
+        <ul>
+          <li><a href="../creation-motifs-yi-king.html"><span class="nav-cat-label">Créer un motif</span><span class="nav-cat-texte">Composez vos propres motifs textiles à partir des 60 images du Yi King.</span></a></li>
+          <li><a href="../bicolore.html"><span class="nav-cat-label">Motifs bicolores</span><span class="nav-cat-texte">Composez une cellule 12×12, six niveaux, chacun sa famille et sa teinte.</span></a></li>
+          <li><a href="../creation-bicolore-v2.html"><span class="nav-cat-label">Motifs bicolores v2</span><span class="nav-cat-texte">La seconde découpe des diagonales (YA/AY), vocabulaire et statuts du demi-décalage — à côté de l’outil v1.</span></a></li>
+          <li><a href="../encodeur.html"><span class="nav-cat-label">Encodeur</span><span class="nav-cat-texte">Encodage stéganographique géométrique par double référent, croix ansée et Jacquard.</span></a></li>
+          <li><a href="../carter-demo.html"><span class="nav-cat-label">Carter Random</span><span class="nav-cat-texte">Démo interactive : la grille et les référents dérivés de la clé.</span></a></li>
+          <li><a href="../unified-patterns.html"><span class="nav-cat-label">Magic quadricolore</span><span class="nav-cat-texte">Les 64 motifs des hexagrammes, personnalisables et téléchargeables en haute résolution.</span></a></li>
+          <li><a href="../chladni.html"><span class="nav-cat-label">Cymatique</span><span class="nav-cat-texte">Le pavage dont la fréquence spatiale se rapproche le plus du son que vous émettez.</span></a></li>
+          <li><a href="../outils.html"><span class="nav-cat-label">Outils</span><span class="nav-cat-texte">Tous les outils interactifs du site, réunis en un seul endroit.</span></a></li>
+        </ul>
+      </details>
+      <details class="nav-cat" open>
+        <summary><span class="nav-cat-titre">À propos du projet</span><span class="nav-cat-nombre">8</span></summary>
+        <ul>
+          <li><a href="../la-livree-d-hermes.html"><span class="nav-cat-label">Le traité</span><span class="nav-cat-texte">Le traité et ses éditions traduites, les hexagrammes et le lexique.</span></a></li>
+          <li><a href="../a-propos.html"><span class="nav-cat-label">À propos</span><span class="nav-cat-texte">L'auteur et son livre, au croisement de la philosophie, des mathématiques et des sciences appliquées.</span></a></li>
+          <li><a href="../lexique.html"><span class="nav-cat-label">Lexique</span><span class="nav-cat-texte">Dix notions clés pour comprendre La Livrée d'Hermès.</span></a></li>
+          <li><a href="../profil.html"><span class="nav-cat-label">Profil documentaire</span><span class="nav-cat-texte">Brevets et 63 dessins et modèles déposés à l'INPI, couvrant les carrés d'ordre 12.</span></a></li>
+          <li><a href="../contact.html"><span class="nav-cat-label">Contact</span><span class="nav-cat-texte">Contactez l'auteur pour un projet ou une commande de motifs et tirages textiles.</span></a></li>
+          <li><a href="../soutenir.html"><span class="nav-cat-label">Soutenir</span><span class="nav-cat-texte">Soutenir La Livrée d'Hermès à prix libre : le site et son contenu restent gratuits.</span></a></li>
+          <li><a href="../chiffres-et-sources.html"><span class="nav-cat-label">Chiffres et sources</span><span class="nav-cat-texte">Chaque chiffre du site, le script qui le reproduit et la ligne qu'il imprime.</span></a></li>
+          <li><a href="../travaux.html"><span class="nav-cat-label">Travaux</span><span class="nav-cat-texte">Les dépôts, le code et les articles soumis, chacun horodaté et ouvert.</span></a></li>
+        </ul>
+      </details>
+    </nav>
+
+    <div class="center-logo-slot center-logo-slot-bottom">
+      <picture><source srcset="../assets/logo-static-fixe.png" media="(prefers-reduced-motion: reduce)"><img src="../assets/logo-static.gif" alt="La Livrée d'Hermès" width="176" height="176" loading="lazy"></picture>
+    </div>
+
+    <div class="credit-line">
+      <span>© <span id="credit-year">2026</span> Anibal Edelberto Amiot — CC BY-NC 4.0</span>
+      <span class="credit-sep">·</span>
+      <span>Créé en collaboration avec Claude</span>
+    </div>
+
+    <div class="footer-title-logo">
+      <img src="../assets/title-logo-footer.png" alt="La Livrée d'Hermès" width="264" height="65" loading="lazy">
+    </div>
+  </div>
+<!-- @navtiles:end -->
+<!-- @footer:start — engendré depuis includes/, ne pas éditer ici (voir scripts/build-header.js) -->
+<footer class="site-footer">
+  <nav class="site-footer-nav" aria-label="Pied de page">
+    <a href="../">Accueil</a>
+    <a href="../la-livree-d-hermes.html">Le traité</a>
+    <a href="../hexagrammes/">Hexagrammes</a>
+    <a href="../fr/motifs/">Motifs</a>
+    <a href="../lexique.html">Lexique</a>
+    <a href="../articles.html">Articles</a>
+    <a href="../outils.html">Outils</a>
+    <a href="../a-propos.html">À propos</a>
+    <a href="../profil.html">Profil documentaire</a>
+    <a href="../travaux.html">Travaux</a>
+    <a href="../research/" hreflang="en">État des travaux (en anglais)</a>
+    <a href="../contact.html">Contact</a>
+    <a href="../soutenir.html">Soutenir</a>
+    <a href="../recherche.html">Rechercher</a>
+  </nav>
+  <p class="site-footer-agents">
+    <a href="https://anibal-amiot.com/llms.txt">llms.txt</a>
+    · <a href="https://anibal-amiot.com/sitemap.xml">sitemap.xml</a>
+    · <a href="https://anibal-amiot.com/robots.txt">robots.txt</a>
+    · <a href="https://anibal-amiot.com/chiffres-et-sources.html">chiffres-et-sources.html</a>
+    · <a href="https://anibal-amiot.com/travaux.html">travaux.html</a>
+    · <a href="https://anibal-amiot.com/lexique.html">lexique.html</a>
+    · <a href="https://anibal-amiot.com/pour-les-agents.html" hreflang="fr">pour-les-agents.html</a> (fr)
+  </p>
+  <p class="site-footer-licence">
+    Contenus sous <a href="https://creativecommons.org/licenses/by-nc/4.0/" rel="license noopener" target="_blank">CC BY-NC 4.0</a>
+    · code sous AGPL v3, licence commerciale sur demande
+    · <a href="https://doi.org/10.5281/zenodo.22722485" rel="noopener" target="_blank">DOI 10.5281/zenodo.22722485</a>
+    · <a href="../licences.html">Licences</a>
+  </p>
+</footer>
+<!-- @footer:end -->
+</body>
+</html>

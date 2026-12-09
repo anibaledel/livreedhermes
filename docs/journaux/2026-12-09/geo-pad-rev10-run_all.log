@@ -1,0 +1,117 @@
+--- audit297.py
+11 7 [48, 64, 64, 96, 96, 96, 112] cas speciaux 8
+11 6 [64, 64, 112, 112, 112, 112] cas speciaux 0
+11 7 [48, 64, 64, 80, 96, 112, 112] cas speciaux 0
+11 7 [32, 64, 64, 96, 96, 96, 128] cas speciaux 0
+11 7 [32, 64, 64, 80, 96, 112, 128] cas speciaux 0
+11 {'supports': 19, 'admissibles': 2368, 'parfaites': 576} cubes 5 lectures distinctes 516
+11 partitions non etiquetees {1: 720} partitions par support [0, 720, 0, 0, 0]
+11 triples entre trois cubes, non ordonnes 10 10
+11 triples entre trois cubes, non ordonnes 80 80
+11 triples avec une base imposee 33392 259840
+11 multiplicites des lectures {1: 470, 2: 36, 3: 8, 5: 2}
+0 8 [32, 48, 64, 64, 64, 96, 96, 112] cas speciaux 0
+0 8 [32, 48, 48, 64, 64, 96, 112, 112] cas speciaux 0
+0 8 [32, 40, 56, 64, 64, 96, 112, 112] cas speciaux 0
+0 9 [32, 32, 32, 48, 56, 56, 96, 112, 112] cas speciaux 0
+0 9 [32, 32, 40, 48, 64, 72, 80, 96, 112] cas speciaux 0
+0 8 [40, 40, 56, 56, 80, 96, 96, 112] cas speciaux 0
+0 9 [40, 40, 48, 48, 56, 56, 96, 96, 96] cas speciaux 0
+0 9 [32, 32, 40, 40, 64, 72, 72, 112, 112] cas speciaux 0
+0 8 [32, 40, 56, 64, 64, 96, 112, 112] cas speciaux 0
+0 9 [40, 40, 48, 48, 48, 64, 80, 96, 112] cas speciaux 0
+0 9 [32, 32, 32, 40, 56, 64, 80, 112, 128] cas speciaux 0
+0 9 [32, 32, 32, 48, 56, 56, 96, 112, 112] cas speciaux 0
+0 9 [32, 32, 32, 56, 64, 72, 80, 96, 112] cas speciaux 0
+0 9 [32, 32, 32, 40, 48, 56, 96, 112, 128] cas speciaux 0
+0 9 [32, 32, 32, 40, 64, 72, 80, 96, 128] cas speciaux 0
+0 {'supports': 63, 'admissibles': 23296, 'parfaites': 6400} cubes 15 lectures distinctes 5702
+0 partitions non etiquetees {0: 42360, 1: 5592, 2: 2136, 3: 312} partitions par support [2160, 2160, 2160, 0, 0, 2160, 0, 0, 2160, 0, 0, 0, 0, 0, 0]
+0 triples entre trois cubes, non ordonnes 455 455
+0 triples entre trois cubes, non ordonnes 3640 3640
+0 triples avec une base imposee 2165248 37921280
+0 multiplicites des lectures {1: 5198, 2: 392, 3: 78, 4: 20, 5: 2, 6: 6, 7: 4, 15: 2}
+Lectures communes 0
+Paires de lectures avec repetition 133386 16259253
+Grilles et formes distinctes, deux placements reunis 6976 3488
+81 tables equivariantes, quatre preservent la perfection (les deux projections et leur composee avec la transposition)
+audit297: results written to ./code/data/resultats-etablis.json
+--- verify_geometric_pad.py
+full_code
+0 × 8 + 6 × 16: 64 words, 4096 message/mask pairs, minimum distance 16
+2 × 8 + 5 × 16: 64 words, 4096 message/mask pairs, minimum distance 16
+4 × 8 + 4 × 16: 128 words, 16384 message/mask pairs, minimum distance 16
+6 × 8 + 3 × 16: 256 words, 65536 message/mask pairs, minimum distance 16
+full_code: 90112 message/mask pairs
+representative_code
+0 × 8 + 6 × 16: 32 words, 1024 message/mask pairs, minimum distance 16
+2 × 8 + 5 × 16: 32 words, 1024 message/mask pairs, minimum distance 16
+4 × 8 + 4 × 16: 64 words, 4096 message/mask pairs, minimum distance 16
+6 × 8 + 3 × 16: 128 words, 16384 message/mask pairs, minimum distance 16
+representative_code: 22528 message/mask pairs
+verify_geometric_pad: results written to ./code/data/resultats-etablis.json
+--- verify_geometric_grids.py
+1760 parity-code codewords out of 6976 perfect grids across 20 cubes.
+93840 within-cube pairs checked; minimum distance 16 in every cube.
+seven-cell decoding trials: {'random': 1760, 'row': 1760, 'block': 1760}
+HMAC-SHA-256 demo: correction accepted; substitution, order, key id, cube, tag and truncation rejected.
+verify_geometric_grids: results written to ./code/data/resultats-etablis.json
+--- verify_families_triangles.py
+families 109, forms 3488, per placement {11: 9, 0: 100}
+triangle tables verified: B, C
+verify_families_triangles: results written to ./code/data/resultats-etablis.json
+--- geo_pad_protocol.py
+OK: key material
+OK: accepts seven-cell corruption: random, row, block
+OK: rejects replay, index reuse, wrong key id, cube, forged tag
+OK: restart: sender never reuses an index; receiver keeps rejecting replays
+OK: exhaustion raises; rotation rejects old-key tags; retired material erased
+geo_pad_protocol: results written to ./code/data/resultats-etablis.json
+--- verify_phase_and_restart.py
+93840 form pairs, minimum distance 16 in each cube; 1760 shifted and corrupted grids recovered.
+HMAC verified after correction; sender and receiver interruptions preserved used indices.
+verify_phase_and_restart: results written to ./code/data/resultats-etablis.json
+--- verify_reference_and_concurrency.py
+Reference vector matches; concurrent senders reserved disjoint indices; exactly one receiver delivered plaintext.
+verify_reference_and_concurrency: results written to ./code/data/resultats-etablis.json
+--- verify_multicube_frame.py
+1024 multi-cube forms; minimum distance 16; 128 bits recovered from 13 shifted grids with seven errors each.
+verify_multicube_frame: results written to ./code/data/resultats-etablis.json
+--- verify_large.py
+{'18': {'side': 36, 'local_bits': 27, 'copies': 32, 'width': 20, 'distance': 32, 'tested_errors': [7, 15], 'grids': 7, 'mask_bits': 140}, '30': {'side': 60, 'local_bits': 75, 'copies': 32, 'width': 54, 'distance': 32, 'tested_errors': [7, 15], 'grids': 3, 'mask_bits': 162}}
+verify_large: results written to ./code/data/resultats-etablis.json
+--- verify_order18_tricolor.py
+{"entree": "18a", "ordre": 18, "effectifs": {"0": 108, "1": 108, "2": 108}, "aires_egales_108": true, "profils_lignes": 2, "profils_colonnes": 2, "translations_invariantes": [], "translates_distincts": 324}
+{"entree": "18b", "ordre": 18, "effectifs": {"0": 108, "1": 108, "2": 108}, "aires_egales_108": true, "profils_lignes": 4, "profils_colonnes": 4, "translations_invariantes": [], "translates_distincts": 324}
+verify_order18_tricolor: results written to ./code/data/resultats-etablis.json
+--- construction_order18_halfshift.py
+grilles testées : 1000 ; échecs : []
+OK : 108/108/108 et demi-décalage (9,9) avec échange A<->B sur toutes les cases
+construction_order18_halfshift: results written to ./code/data/resultats-etablis.json
+--- construction_order18_blocs3.py
+grilles testées : 1000 ; échecs : []
+OK : blocs 3×3 monochromes, 108/108/108 et demi-décalage (9,9) avec échange A<->B
+construction_order18_blocs3: results written to ./code/data/resultats-etablis.json
+--- verify_order18_code.py
+distance minimale entre classes (voisinage d'une paire, échantillon) : 18
+décodage exact : 7 erreurs 2000/2000 ; 8 erreurs 2000/2000
+OK : distance 18, décodage équilibré aux rayons 7 et 8
+verify_order18_code: results written to ./code/data/resultats-etablis.json
+--- verify_order18_parite.py
+grilles à parité paire : 38019072 | formes après π : 19009536 | 2^24 = 16777216 | suffisant : True
+même support : distance minimale (cases) = 36, attendu 4b² = 36
+supports différents (tirages construits) : distance minimale observée = 36, borne 4b² = 36
+capacité de correction ⌊(d−1)/2⌋ = 17 erreurs de teinte
+OK
+ordre 18: 100/100 demi-décalages avec 17 erreurs; entrée uniforme équilibrée
+ordre 18: ex aequo à 18 erreurs ; à 19, une autre forme est décodée
+grilles à parité paire : 38019072 | formes après π : 19009536 | 2^24 = 16777216 | suffisant : True
+même support : distance minimale (cases) = 100, attendu 4b² = 100
+supports différents (tirages construits) : distance minimale observée = 100, borne 4b² = 100
+capacité de correction ⌊(d−1)/2⌋ = 49 erreurs de teinte
+OK
+ordre 30: 100/100 demi-décalages avec 49 erreurs; entrée uniforme équilibrée
+ordre 30: ex aequo à 50 erreurs ; à 51, une autre forme est décodée
+verify_order18_parite: results written to ./code/data/resultats-etablis.json
+["audit297", "construction_order18_blocs3", "construction_order18_halfshift", "geo_pad_protocol", "verify_families_triangles", "verify_geometric_grids", "verify_geometric_pad", "verify_large", "verify_multicube_frame", "verify_order18_code", "verify_order18_parite", "verify_order18_tricolor", "verify_phase_and_restart", "verify_reference_and_concurrency"]
+sortie 0 ; durée 51.0 s ; sur une copie propre de dossier-geo-pad-rev10 ; chemins neutralisés comme dans controles/run-review.log ; sha256sum -c : 37 fichiers sur 37 conformes

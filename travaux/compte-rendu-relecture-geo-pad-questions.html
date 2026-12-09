@@ -1,0 +1,355 @@
+<!DOCTYPE html><html lang="fr"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Questions : Compte rendu de relecture — dossier Geo Pad 1.0.7, révision 9 (3 décembre 2026) — Anibal Amiot</title><meta name="description" content="11 questions sur « Compte rendu de relecture — dossier Geo Pad 1.0.7, révision 9 (3 décembre 2026) » (Anibal Edelberto Amiot, ORCID 0009-0002-6414-9448) : définitions, comptes, preuves, limites, avec statut et script.">
+<link rel="canonical" href="https://anibal-amiot.com/travaux/compte-rendu-relecture-geo-pad-questions.html"><meta name="author" content="Anibal Edelberto Amiot"><link rel="stylesheet" href="/style.css"><link rel="stylesheet" href="/assets/resumes.css">
+<!-- @head-icons:start — engendré depuis includes/, ne pas éditer ici (voir scripts/build-header.js) -->
+<link rel="icon" href="../favicon.ico" sizes="32x32">
+<link rel="icon" type="image/png" href="../assets/favicon-32.png" sizes="32x32">
+<link rel="apple-touch-icon" href="../assets/apple-touch-icon.png">
+<link rel="preload" href="../assets/fonts/barlow-semi-condensed/barlow-semi-condensed-latin-300-normal.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="../assets/fonts/barlow-semi-condensed/barlow-semi-condensed-latin-400-normal.woff2" as="font" type="font/woff2" crossorigin>
+<!-- @head-icons:end -->
+</head>
+<body>
+<div class="wrap">
+<!-- @header:start — engendré depuis includes/, ne pas éditer ici (voir scripts/build-header.js) -->
+<a class="skip-link" href="#contenu" style="position:absolute;left:-9999px;">Aller au contenu</a>
+<header class="site-header">
+  <img src="../assets/title-logo-footer.png" alt="La Livrée d'Hermès" width="264" height="65" style="width:264px;max-width:80%;height:auto;display:block;margin:0 auto 10px;">
+</header>
+<p class="site-libre"><a href="../licences.html">Accès libre et complet — rien n'est vendu sur ce site — licence CC BY-NC 4.0</a></p>
+<!-- @header:end -->
+<!-- @main:start -->
+<main id="contenu">
+<div class="profile-body"><div class="profile-section">
+<h1>Questions sur « Compte rendu de relecture — dossier Geo Pad 1.0.7, révision 9 (3 décembre 2026) »</h1>
+<p><strong>Auteur</strong> : Anibal Edelberto Amiot (<a href="https://orcid.org/0009-0002-6414-9448">ORCID 0009-0002-6414-9448</a>) · <strong>Travail</strong> : <a href="https://anibal-amiot.com/travaux/compte-rendu-relecture-geo-pad.html">Compte rendu de relecture — dossier Geo Pad 1.0.7, révision 9 (3 décembre 2026)</a> (Compte rendu de 3 pages daté du 3 décembre 2026, signé « Gandalf » ; page de synthèse du site, avec la suite donnée par la révision 10 ; reçu le 9 décembre 2026) · <strong>Dépôt Zenodo (DOI)</strong> : aucun · 11 questions, une par énoncé. Chaque réponse porte son statut (prouvé dans l'article, reproduit par un script et la date, rappelé d'un autre travail, rapporté, ouvert). Ce qui manque est signalé « à compléter par l'auteur » sur la page du travail.</p>
+<h2>Le compte rendu</h2>
+<h3 id="q-001">Qu&#39;est-ce que ce compte rendu de relecture ?</h3>
+<p>Un document de 3 pages daté du 3 décembre 2026 et signé « Gandalf », qui relit le dossier Geo Pad 1.0.7 en révision 9 (archive dossier-geo-pad-rev9.zip, 44 entrées, datée du 1er décembre 2026), sans modifier les fichiers. Une copie est conservée dans docs/sources/2026-12-03/compte-rendu-relecture-geo-pad-rev9.pdf.</p>
+<p class="rs-statut">Statut : rapporté du dépôt, non recalculé · <a href="https://anibal-amiot.com/travaux/compte-rendu-relecture-geo-pad-questions.html#q-001">lien vers cette question</a></p>
+<h3 id="q-002">Quel est le verdict ?</h3>
+<p>La révision 9 est intègre et reproductible : les 35 empreintes sont bonnes, les 14 contrôles passent, la sortie rejouée est identique ligne à ligne au journal livré, et la preuve de la distance d = 4b² tient. Sept points de présentation et d&#39;emballage restent à corriger avant diffusion ; aucun ne touche aux résultats.</p>
+<p class="rs-statut">Statut : rapporté du dépôt, non recalculé · <a href="https://anibal-amiot.com/travaux/compte-rendu-relecture-geo-pad-questions.html#q-002">lien vers cette question</a></p>
+<h2>La preuve et les contrôles</h2>
+<h3 id="q-003">Qu&#39;est-ce qui a été vérifié ?</h3>
+<p>Intégrité (sha256sum −c : 35 fichiers sur 35 conformes) ; reproduction (python code/run_all.py --verifie sur une copie, Python 3.13, NumPy 2.5 : 14 scripts sans échec, une minute) ; fidélité du journal (identique ligne à ligne, chemins neutralisés) ; données établies (resultats-etablis.json inchangé après exécution) ; lecture du code (bibliothèque standard, NumPy, SQLite, fichiers temporaires, aucun accès réseau).</p>
+<p class="rs-statut">Statut : rapporté du dépôt, non recalculé · <a href="https://anibal-amiot.com/travaux/compte-rendu-relecture-geo-pad-questions.html#q-003">lien vers cette question</a></p>
+<h3 id="q-004">Le contrôle se rejoue-t-il sur la révision 10 ?</h3>
+<p>Oui : sur une copie propre de la révision 10, sha256sum −c donne 37 fichiers sur 37 conformes et python code/run_all.py --verifie exécute les quatorze contrôles avec le code de sortie 0 en 51 s ; la sortie, chemins neutralisés, est identique ligne à ligne au journal du dossier (controles/run-review.log), hors la dernière ligne.</p>
+<p class="rs-statut">Statut : reproduit par <a href="https://anibal-amiot.com/docs/sources/2026-12-03/dossier-geo-pad-rev10/code/run_all.py"><code>docs/sources/2026-12-03/dossier-geo-pad-rev10/code/run_all.py</code></a>, relancé le 9 décembre 2026 (journal : <a href="https://anibal-amiot.com/docs/journaux/2026-12-09/geo-pad-rev10-run_all.log">geo-pad-rev10-run_all.log</a>) · contrôle de la révision 10 · <a href="https://anibal-amiot.com/travaux/compte-rendu-relecture-geo-pad-questions.html#q-004">lien vers cette question</a></p>
+<h3 id="q-005">Que dit la preuve du rayon de décodage ?</h3>
+<p>Une seule paire modifiée change soit le nombre de paires CC, soit la parité des BA : H(x, y) ≥ 2 entre deux mots admissibles distincts. Le demi-décalage π retourne les douze orientations mobiles et préserve leur parité, donc H(x, π(y)) ≥ 2 aussi. Deux options différentes sur une paire changent ses deux blocs, soit 2b² cases, d&#39;où une distance en cases d&#39;au moins 4b². Le compte rendu juge la preuve correcte.</p>
+<p class="rs-statut">Statut : rapporté du dépôt, non recalculé · <a href="https://anibal-amiot.com/travaux/compte-rendu-relecture-geo-pad-questions.html#q-005">lien vers cette question</a></p>
+<h3 id="q-006">Quelles distances et quels rayons en découlent ?</h3>
+<p>Le retournement de deux orientations dans un même support atteint la borne : d = 36 et rayon 17 pour l&#39;ordre 18, d = 100 et rayon 49 pour l&#39;ordre 30. Le script imprime « distance minimale (cases) = 36, attendu 4b² = 36 » puis « = 100, attendu 4b² = 100 », et des capacités de correction de 17 et de 49 erreurs de teinte.</p>
+<p class="rs-statut">Statut : reproduit par <a href="https://anibal-amiot.com/docs/sources/2026-12-03/dossier-geo-pad-rev10/code/verify_order18_parite.py"><code>docs/sources/2026-12-03/dossier-geo-pad-rev10/code/verify_order18_parite.py</code></a>, relancé le 9 décembre 2026 (journal : <a href="https://anibal-amiot.com/docs/journaux/2026-12-09/geo-pad-rev10-run_all.log">geo-pad-rev10-run_all.log</a>) · preuve du rayon · <a href="https://anibal-amiot.com/travaux/compte-rendu-relecture-geo-pad-questions.html#q-006">lien vers cette question</a></p>
+<h3 id="q-007">Comment le décodeur à parité paire se comporte-t-il hors du rayon ?</h3>
+<p>La programmation dynamique sur l&#39;état (nombre de paires CC, parité des BA) respecte la contrainte finale (6, 0) et tranche les égalités de façon déterministe. Les témoins se comportent comme annoncé : ex æquo à 18 erreurs puis une autre forme décodée à 19 (ordre 18), ex æquo à 50 puis autre forme à 51 (ordre 30). Aucun taux de réussite n&#39;est mesuré hors du rayon.</p>
+<p class="rs-statut">Statut : reproduit par <a href="https://anibal-amiot.com/docs/sources/2026-12-03/dossier-geo-pad-rev10/code/verify_order18_parite.py"><code>docs/sources/2026-12-03/dossier-geo-pad-rev10/code/verify_order18_parite.py</code></a>, relancé le 9 décembre 2026 (journal : <a href="https://anibal-amiot.com/docs/journaux/2026-12-09/geo-pad-rev10-run_all.log">geo-pad-rev10-run_all.log</a>) · décodeur à parité paire · <a href="https://anibal-amiot.com/travaux/compte-rendu-relecture-geo-pad-questions.html#q-007">lien vers cette question</a></p>
+<h3 id="q-008">Les formes d&#39;ordre 18 suffisent-elles pour 24 bits ?</h3>
+<p>Le script compte 38 019 072 grilles à parité paire et 19 009 536 formes après le demi-décalage π, contre 2²⁴ = 16 777 216 : suffisant. Mais aucun encodeur ne fait encore correspondre 24 bits à une forme.</p>
+<p class="rs-statut">Statut : reproduit par <a href="https://anibal-amiot.com/docs/sources/2026-12-03/dossier-geo-pad-rev10/code/verify_order18_parite.py"><code>docs/sources/2026-12-03/dossier-geo-pad-rev10/code/verify_order18_parite.py</code></a>, relancé le 9 décembre 2026 (journal : <a href="https://anibal-amiot.com/docs/journaux/2026-12-09/geo-pad-rev10-run_all.log">geo-pad-rev10-run_all.log</a>) · limites assumées (capacité) · <a href="https://anibal-amiot.com/travaux/compte-rendu-relecture-geo-pad-questions.html#q-008">lien vers cette question</a></p>
+<h2>Les sept points et la révision 10</h2>
+<h3 id="q-009">Quels sont les sept points à corriger ?</h3>
+<p>(1) Versions incohérentes entre LISEZMOI.md et code/README.md ; (2) journal de contrôle ancien (chemins d&#39;un répertoire de la révision 6) ; (3) résultats non enregistrés : neuf scripts sur quatorze écrivent le JSON, la parité paire n&#39;y laisse aucune trace ; (4) table-solutions.csv absent, que parites3.py lit ; (5) doublon par l&#39;empreinte SHA-256 entre code/NOTE-18-30.md et notes/assemblages-dossier47.md ; (6) licence : LICENSE de 41 lignes, pas le texte AGPL complet, et cinq fichiers Python sans en-tête SPDX ; (7) attribution : le README garde le nom et l&#39;adresse électronique de l&#39;auteur.</p>
+<p class="rs-statut">Statut : rapporté du dépôt, non recalculé · <a href="https://anibal-amiot.com/travaux/compte-rendu-relecture-geo-pad-questions.html#q-009">lien vers cette question</a></p>
+<h3 id="q-010">Qu&#39;a fait la révision 10 pour ces points ?</h3>
+<p>Aucun résultat, protocole ni donnée établie n&#39;a changé : les neuf entrées de resultats-etablis.json déjà présentes sont identiques à l&#39;octet près, cinq entrées s&#39;ajoutent. Points 1, 2, 5, 6 : versions alignées, journal régénéré, doublon retiré, texte intégral de l&#39;AGPL-3.0 et en-têtes SPDX. Point 3 : les cinq scripts d&#39;ordre 18 enregistrent leurs résultats. Point 4 : le fichier n&#39;existe dans aucun dossier disponible ; la dépendance est documentée dans parites3.py et le LISEZMOI. Point 7 : nom, ORCID et site gardés, adresse électronique retirée.</p>
+<p class="rs-statut">Statut : rapporté du dépôt, non recalculé · <a href="https://anibal-amiot.com/travaux/compte-rendu-relecture-geo-pad-questions.html#q-010">lien vers cette question</a></p>
+<h2>Limites assumées</h2>
+<h3 id="q-011">Quelles limites le dossier assume-t-il ?</h3>
+<p>Capacité sans encodeur (les 19 009 536 formes dépassent 2²⁴ mais aucun encodeur ne fait correspondre 24 bits à une forme, et le décodeur n&#39;est pas raccordé au protocole chiffré) ; distances échantillonnées (la distance 18 repose sur un échantillon au voisinage d&#39;une paire, le cas « supports différents » sur 300 tirages construits) ; hors rayon (optimalité appuyée par des témoins déterministes seulement) ; modèle d&#39;erreur (substitutions de teinte, cases déjà repérées, grille orientée) ; reprise (tests d&#39;interruption à deux points, ni panne électrique ni restauration d&#39;une ancienne base).</p>
+<p class="rs-statut">Statut : limite déclarée par l&#39;auteur dans son texte, limites assumées par le dossier · <a href="https://anibal-amiot.com/travaux/compte-rendu-relecture-geo-pad-questions.html#q-011">lien vers cette question</a></p>
+<hr>
+<div lang="en">
+<h2>English</h2>
+<p>11 questions, one per statement; each answer carries its status. Author: Anibal Edelberto Amiot (<a href="https://orcid.org/0009-0002-6414-9448">ORCID 0009-0002-6414-9448</a>). Work: <a href="https://anibal-amiot.com/travaux/compte-rendu-relecture-geo-pad.html">Review report — Geo Pad dossier 1.0.7, revision 9 (3 December 2026)</a>.</p>
+<h2>The review report</h2>
+<h3 id="en-q-001">What is this review report?</h3>
+<p>A 3-page document dated 3 December 2026 and signed « Gandalf », which reviews the Geo Pad 1.0.7 dossier at revision 9 (archive dossier-geo-pad-rev9.zip, 44 entries, dated 1 December 2026), without modifying the files. A copy is kept in docs/sources/2026-12-03/compte-rendu-relecture-geo-pad-rev9.pdf.</p>
+<p class="rs-statut">Status : reported from the deposit, not recomputed · <a href="https://anibal-amiot.com/travaux/compte-rendu-relecture-geo-pad-questions.html#en-q-001">link to this question</a></p>
+<h3 id="en-q-002">What is the verdict?</h3>
+<p>Revision 9 is sound and reproducible: the 35 checksums are correct, the 14 checks pass, the replayed output is identical line by line to the supplied log, and the proof of the distance d = 4b² holds. Seven points of presentation and packaging remain to be fixed before distribution; none touches the results.</p>
+<p class="rs-statut">Status : reported from the deposit, not recomputed · <a href="https://anibal-amiot.com/travaux/compte-rendu-relecture-geo-pad-questions.html#en-q-002">link to this question</a></p>
+<h2>The proof and the checks</h2>
+<h3 id="en-q-003">What was checked?</h3>
+<p>Integrity (sha256sum −c: 35 files out of 35 match); reproduction (python code/run_all.py --verifie on a copy, Python 3.13, NumPy 2.5: 14 scripts without failure, one minute); log fidelity (identical line by line, paths neutralised); established data (resultats-etablis.json unchanged after the run); code reading (standard library, NumPy, SQLite, temporary files, no network access).</p>
+<p class="rs-statut">Status : reported from the deposit, not recomputed · <a href="https://anibal-amiot.com/travaux/compte-rendu-relecture-geo-pad-questions.html#en-q-003">link to this question</a></p>
+<h3 id="en-q-004">Can the check be replayed on revision 10?</h3>
+<p>Yes: on a clean copy of revision 10, sha256sum −c gives 37 files out of 37 matching and python code/run_all.py --verifie runs the fourteen checks with exit code 0 in 51 s; the output, paths neutralised, is identical line by line to the dossier&#39;s log (controles/run-review.log), apart from the last line.</p>
+<p class="rs-statut">Status : reproduced by <a href="https://anibal-amiot.com/docs/sources/2026-12-03/dossier-geo-pad-rev10/code/run_all.py"><code>docs/sources/2026-12-03/dossier-geo-pad-rev10/code/run_all.py</code></a>, rerun on December 9, 2026 (log : <a href="https://anibal-amiot.com/docs/journaux/2026-12-09/geo-pad-rev10-run_all.log">geo-pad-rev10-run_all.log</a>) · check of revision 10 · <a href="https://anibal-amiot.com/travaux/compte-rendu-relecture-geo-pad-questions.html#en-q-004">link to this question</a></p>
+<h3 id="en-q-005">What does the decoding-radius proof say?</h3>
+<p>A single modified pair changes either the number of CC pairs or the parity of BA: H(x, y) ≥ 2 between two distinct admissible words. The half-shift π flips the twelve mobile orientations and preserves their parity, so H(x, π(y)) ≥ 2 as well. Two different options on a pair change its two blocks, 2b² cells, hence a distance in cells of at least 4b². The report judges the proof correct.</p>
+<p class="rs-statut">Status : reported from the deposit, not recomputed · <a href="https://anibal-amiot.com/travaux/compte-rendu-relecture-geo-pad-questions.html#en-q-005">link to this question</a></p>
+<h3 id="en-q-006">What distances and radii follow?</h3>
+<p>Flipping two orientations within one support reaches the bound: d = 36 and radius 17 for order 18, d = 100 and radius 49 for order 30. The script prints « minimal distance (cells) = 36, expected 4b² = 36 » then « = 100, expected 4b² = 100 », and correction capacities of 17 and 49 hue errors.</p>
+<p class="rs-statut">Status : reproduced by <a href="https://anibal-amiot.com/docs/sources/2026-12-03/dossier-geo-pad-rev10/code/verify_order18_parite.py"><code>docs/sources/2026-12-03/dossier-geo-pad-rev10/code/verify_order18_parite.py</code></a>, rerun on December 9, 2026 (log : <a href="https://anibal-amiot.com/docs/journaux/2026-12-09/geo-pad-rev10-run_all.log">geo-pad-rev10-run_all.log</a>) · radius proof · <a href="https://anibal-amiot.com/travaux/compte-rendu-relecture-geo-pad-questions.html#en-q-006">link to this question</a></p>
+<h3 id="en-q-007">How does the even-parity decoder behave outside the radius?</h3>
+<p>The dynamic programme on the state (number of CC pairs, parity of BA) respects the final constraint (6, 0) and breaks ties deterministically. The witnesses behave as announced: a tie at 18 errors then another form decoded at 19 (order 18), a tie at 50 then another form at 51 (order 30). No success rate is measured outside the radius.</p>
+<p class="rs-statut">Status : reproduced by <a href="https://anibal-amiot.com/docs/sources/2026-12-03/dossier-geo-pad-rev10/code/verify_order18_parite.py"><code>docs/sources/2026-12-03/dossier-geo-pad-rev10/code/verify_order18_parite.py</code></a>, rerun on December 9, 2026 (log : <a href="https://anibal-amiot.com/docs/journaux/2026-12-09/geo-pad-rev10-run_all.log">geo-pad-rev10-run_all.log</a>) · even-parity decoder · <a href="https://anibal-amiot.com/travaux/compte-rendu-relecture-geo-pad-questions.html#en-q-007">link to this question</a></p>
+<h3 id="en-q-008">Are the order-18 forms enough for 24 bits?</h3>
+<p>The script counts 38,019,072 even-parity grids and 19,009,536 forms after the half-shift π, against 2²⁴ = 16,777,216: enough. But no encoder yet maps 24 bits to a form.</p>
+<p class="rs-statut">Status : reproduced by <a href="https://anibal-amiot.com/docs/sources/2026-12-03/dossier-geo-pad-rev10/code/verify_order18_parite.py"><code>docs/sources/2026-12-03/dossier-geo-pad-rev10/code/verify_order18_parite.py</code></a>, rerun on December 9, 2026 (log : <a href="https://anibal-amiot.com/docs/journaux/2026-12-09/geo-pad-rev10-run_all.log">geo-pad-rev10-run_all.log</a>) · declared limits (capacity) · <a href="https://anibal-amiot.com/travaux/compte-rendu-relecture-geo-pad-questions.html#en-q-008">link to this question</a></p>
+<h2>The seven points and revision 10</h2>
+<h3 id="en-q-009">What are the seven points to fix?</h3>
+<p>(1) Inconsistent versions between LISEZMOI.md and code/README.md; (2) old check log (paths from a revision-6 directory); (3) unrecorded results: nine scripts out of fourteen write the JSON, the even parity leaves no trace; (4) table-solutions.csv missing, read by parites3.py; (5) duplicate by SHA-256 hash between code/NOTE-18-30.md and notes/assemblages-dossier47.md; (6) licence: a 41-line LICENSE, not the full AGPL text, and five Python files without an SPDX header; (7) attribution: the README keeps the author&#39;s name and e-mail address.</p>
+<p class="rs-statut">Status : reported from the deposit, not recomputed · <a href="https://anibal-amiot.com/travaux/compte-rendu-relecture-geo-pad-questions.html#en-q-009">link to this question</a></p>
+<h3 id="en-q-010">What did revision 10 do about these points?</h3>
+<p>No result, protocol or established data changed: the nine entries of resultats-etablis.json already present are byte-identical, five entries are added. Points 1, 2, 5, 6: versions aligned, log regenerated, duplicate removed, full AGPL-3.0 text and SPDX headers. Point 3: the five order-18 scripts record their results. Point 4: the file exists in no available folder; the dependency is documented in parites3.py and the LISEZMOI. Point 7: name, ORCID and website kept, e-mail address removed.</p>
+<p class="rs-statut">Status : reported from the deposit, not recomputed · <a href="https://anibal-amiot.com/travaux/compte-rendu-relecture-geo-pad-questions.html#en-q-010">link to this question</a></p>
+<h2>Declared limits</h2>
+<h3 id="en-q-011">Which limits does the dossier declare?</h3>
+<p>Capacity without encoder (the 19,009,536 forms exceed 2²⁴ but no encoder maps 24 bits to a form, and the decoder is not connected to the encrypted protocol); sampled distances (distance 18 rests on a sample near a pair, the « different supports » case on 300 constructed draws); outside the radius (optimality supported by deterministic witnesses only); error model (hue substitutions, cells already located, oriented grid); recovery (interruption tests at two points, neither power failure nor restoration of an old database).</p>
+<p class="rs-statut">Status : limit declared by the author in the text, limits declared by the dossier · <a href="https://anibal-amiot.com/travaux/compte-rendu-relecture-geo-pad-questions.html#en-q-011">link to this question</a></p>
+</div>
+<p><a href="https://anibal-amiot.com/travaux/compte-rendu-relecture-geo-pad.html">Page du travail</a> · <a href="https://anibal-amiot.com/travaux/questions.html">Toutes les questions</a> · <a href="https://anibal-amiot.com/travaux/mots-cles.html">Mots-clés</a> · <a href="https://anibal-amiot.com/travaux/">Travaux</a></p>
+</div></div>
+</main>
+<!-- @main:end -->
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  "@id": "https://anibal-amiot.com/travaux/compte-rendu-relecture-geo-pad-questions.html",
+  "url": "https://anibal-amiot.com/travaux/compte-rendu-relecture-geo-pad-questions.html",
+  "name": "Questions sur Compte rendu de relecture — dossier Geo Pad 1.0.7, révision 9 (3 décembre 2026)",
+  "inLanguage": [
+    "fr",
+    "en"
+  ],
+  "author": {
+    "@type": "Person",
+    "name": "Anibal Edelberto Amiot",
+    "identifier": "https://orcid.org/0009-0002-6414-9448",
+    "url": "https://orcid.org/0009-0002-6414-9448",
+    "sameAs": [
+      "https://orcid.org/0009-0002-6414-9448",
+      "https://anibal-amiot.com/a-propos.html#anibal-amiot"
+    ]
+  },
+  "about": "https://anibal-amiot.com/travaux/compte-rendu-relecture-geo-pad.html",
+  "license": "https://creativecommons.org/licenses/by/4.0/",
+  "isAccessibleForFree": true,
+  "mainEntity": [
+    {
+      "@type": "Question",
+      "name": "Qu'est-ce que ce compte rendu de relecture ?",
+      "answerCount": 1,
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Un document de 3 pages daté du 3 décembre 2026 et signé « Gandalf », qui relit le dossier Geo Pad 1.0.7 en révision 9 (archive dossier-geo-pad-rev9.zip, 44 entrées, datée du 1er décembre 2026), sans modifier les fichiers. Une copie est conservée dans docs/sources/2026-12-03/compte-rendu-relecture-geo-pad-rev9.pdf."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Quel est le verdict ?",
+      "answerCount": 1,
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "La révision 9 est intègre et reproductible : les 35 empreintes sont bonnes, les 14 contrôles passent, la sortie rejouée est identique ligne à ligne au journal livré, et la preuve de la distance d = 4b² tient. Sept points de présentation et d'emballage restent à corriger avant diffusion ; aucun ne touche aux résultats."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Qu'est-ce qui a été vérifié ?",
+      "answerCount": 1,
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Intégrité (sha256sum −c : 35 fichiers sur 35 conformes) ; reproduction (python code/run_all.py --verifie sur une copie, Python 3.13, NumPy 2.5 : 14 scripts sans échec, une minute) ; fidélité du journal (identique ligne à ligne, chemins neutralisés) ; données établies (resultats-etablis.json inchangé après exécution) ; lecture du code (bibliothèque standard, NumPy, SQLite, fichiers temporaires, aucun accès réseau)."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Le contrôle se rejoue-t-il sur la révision 10 ?",
+      "answerCount": 1,
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Oui : sur une copie propre de la révision 10, sha256sum −c donne 37 fichiers sur 37 conformes et python code/run_all.py --verifie exécute les quatorze contrôles avec le code de sortie 0 en 51 s ; la sortie, chemins neutralisés, est identique ligne à ligne au journal du dossier (controles/run-review.log), hors la dernière ligne."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Que dit la preuve du rayon de décodage ?",
+      "answerCount": 1,
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Une seule paire modifiée change soit le nombre de paires CC, soit la parité des BA : H(x, y) ≥ 2 entre deux mots admissibles distincts. Le demi-décalage π retourne les douze orientations mobiles et préserve leur parité, donc H(x, π(y)) ≥ 2 aussi. Deux options différentes sur une paire changent ses deux blocs, soit 2b² cases, d'où une distance en cases d'au moins 4b². Le compte rendu juge la preuve correcte."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Quelles distances et quels rayons en découlent ?",
+      "answerCount": 1,
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Le retournement de deux orientations dans un même support atteint la borne : d = 36 et rayon 17 pour l'ordre 18, d = 100 et rayon 49 pour l'ordre 30. Le script imprime « distance minimale (cases) = 36, attendu 4b² = 36 » puis « = 100, attendu 4b² = 100 », et des capacités de correction de 17 et de 49 erreurs de teinte."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Comment le décodeur à parité paire se comporte-t-il hors du rayon ?",
+      "answerCount": 1,
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "La programmation dynamique sur l'état (nombre de paires CC, parité des BA) respecte la contrainte finale (6, 0) et tranche les égalités de façon déterministe. Les témoins se comportent comme annoncé : ex æquo à 18 erreurs puis une autre forme décodée à 19 (ordre 18), ex æquo à 50 puis autre forme à 51 (ordre 30). Aucun taux de réussite n'est mesuré hors du rayon."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Les formes d'ordre 18 suffisent-elles pour 24 bits ?",
+      "answerCount": 1,
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Le script compte 38 019 072 grilles à parité paire et 19 009 536 formes après le demi-décalage π, contre 2²⁴ = 16 777 216 : suffisant. Mais aucun encodeur ne fait encore correspondre 24 bits à une forme."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Quels sont les sept points à corriger ?",
+      "answerCount": 1,
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "(1) Versions incohérentes entre LISEZMOI.md et code/README.md ; (2) journal de contrôle ancien (chemins d'un répertoire de la révision 6) ; (3) résultats non enregistrés : neuf scripts sur quatorze écrivent le JSON, la parité paire n'y laisse aucune trace ; (4) table-solutions.csv absent, que parites3.py lit ; (5) doublon par l'empreinte SHA-256 entre code/NOTE-18-30.md et notes/assemblages-dossier47.md ; (6) licence : LICENSE de 41 lignes, pas le texte AGPL complet, et cinq fichiers Python sans en-tête SPDX ; (7) attribution : le README garde le nom et l'adresse électronique de l'auteur."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Qu'a fait la révision 10 pour ces points ?",
+      "answerCount": 1,
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Aucun résultat, protocole ni donnée établie n'a changé : les neuf entrées de resultats-etablis.json déjà présentes sont identiques à l'octet près, cinq entrées s'ajoutent. Points 1, 2, 5, 6 : versions alignées, journal régénéré, doublon retiré, texte intégral de l'AGPL-3.0 et en-têtes SPDX. Point 3 : les cinq scripts d'ordre 18 enregistrent leurs résultats. Point 4 : le fichier n'existe dans aucun dossier disponible ; la dépendance est documentée dans parites3.py et le LISEZMOI. Point 7 : nom, ORCID et site gardés, adresse électronique retirée."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Quelles limites le dossier assume-t-il ?",
+      "answerCount": 1,
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Capacité sans encodeur (les 19 009 536 formes dépassent 2²⁴ mais aucun encodeur ne fait correspondre 24 bits à une forme, et le décodeur n'est pas raccordé au protocole chiffré) ; distances échantillonnées (la distance 18 repose sur un échantillon au voisinage d'une paire, le cas « supports différents » sur 300 tirages construits) ; hors rayon (optimalité appuyée par des témoins déterministes seulement) ; modèle d'erreur (substitutions de teinte, cases déjà repérées, grille orientée) ; reprise (tests d'interruption à deux points, ni panne électrique ni restauration d'une ancienne base)."
+      }
+    }
+  ]
+}
+</script>
+</div>
+<!-- @navtiles:start — engendré depuis scripts/nav-tiles.js, ne pas éditer ici (voir scripts/build-header.js) -->
+<div class="note">
+    <div class="nav-tiles nav-tiles-accueil nav-fixes">
+      <a class="nav-tile" href="../index.html"><img class="nav-tile-icon" src="../assets/nav-icons/accueil.png" alt="" width="72" height="72" loading="lazy"><span class="nav-tile-body"><span class="nav-tile-label">Accueil</span><span class="nav-tile-excerpt">Le livre, ses planches et l'ensemble des outils.</span></span></a>
+      <a class="nav-tile" href="../articles.html"><img class="nav-tile-icon" src="../assets/nav-icons/articles.png" alt="" width="72" height="72" loading="lazy"><span class="nav-tile-body"><span class="nav-tile-label">Articles</span><span class="nav-tile-excerpt">Réflexions et recherches autour de La Livrée d'Hermès.</span></span></a>
+    </div>
+
+    <div class="footer-caduceus">
+      <picture><source srcset="../assets/logo-caducee-fixe.png" media="(prefers-reduced-motion: reduce)"><img src="../assets/logo-caducee.gif" alt="La Livrée d'Hermès" width="420" height="594" loading="lazy"></picture>
+    </div>
+    <a class="site-nav-btn" href="https://anibal-amiot.com/soutenir.html" style="display:inline-block; margin:14px 0;" title="Soutenez la Livrée d'Hermès à prix libre : tout reste libre sous CC BY-NC 4.0, votre soutien finance la suite du projet.">Devenir Soutien</a>
+
+    <nav class="nav-categories" aria-label="Pages du site">
+      <details class="nav-cat">
+        <summary><span class="nav-cat-titre">Galeries</span><span class="nav-cat-nombre">4</span></summary>
+        <ul>
+          <li><a href="../galerie-animations.html"><span class="nav-cat-label">Galerie d'animations</span><span class="nav-cat-texte">Les animations des collections de fonds, en six groupes : à regarder, à prévisualiser, à télécharger en MP4.</span></a></li>
+          <li><a href="../galerie-bicolore.html"><span class="nav-cat-label">Galerie bicolore</span><span class="nav-cat-texte">142 motifs bicolores engendrés par les axes et fermés sur le cube — maille, pavage, export.</span></a></li>
+          <li><a href="../galerie-patterns-unifies.html"><span class="nav-cat-label">Galerie tricolore</span><span class="nav-cat-texte">Patterns unifiés, engendrés par mélange de teintes — sélectionnez un motif pour voir son pavage.</span></a></li>
+          <li><a href="../fonds-ecran.html"><span class="nav-cat-label">Défilé</span><span class="nav-cat-texte">Le Défilé enchaîne les motifs en plein écran, au rythme du son ou d’un minuteur réglable : choisissez une catégorie, puis lancez.</span></a></li>
+        </ul>
+      </details>
+      <details class="nav-cat">
+        <summary><span class="nav-cat-titre">Animations</span><span class="nav-cat-nombre">3</span></summary>
+        <ul>
+          <li><a href="../galerie-animations.html"><span class="nav-cat-label">Galerie d'animations</span><span class="nav-cat-texte">Les animations des collections de fonds, en six groupes : à regarder, à prévisualiser, à télécharger en MP4.</span></a></li>
+          <li><a href="../fonds-ecran.html"><span class="nav-cat-label">Fond d'écran</span><span class="nav-cat-texte">Fonds d'écran textiles plein écran, réactifs au son ou en mode méditatif à rythme réglable.</span></a></li>
+          <li><a href="../musique-chladni.html"><span class="nav-cat-label">Voir sa musique</span><span class="nav-cat-texte">Choisissez un morceau, un fichier ou le micro : la page cherche le motif de La Livrée d’Hermès dont le spectre ressemble le plus à celui du son.</span></a></li>
+        </ul>
+      </details>
+      <details class="nav-cat">
+        <summary><span class="nav-cat-titre">Tirages</span><span class="nav-cat-nombre">4</span></summary>
+        <ul>
+          <li><a href="../tirage-livree-hermes.html"><span class="nav-cat-label">Tirage du Yi King</span><span class="nav-cat-texte">Tirez un hexagramme au hasard et découvrez son carré, ou parcourez l'échiquier des 64 mutations.</span></a></li>
+          <li><a href="../360-calques.html"><span class="nav-cat-label">360 calques</span><span class="nav-cat-texte">Tirez et téléchargez les calques d'impression, prêts à imprimer.</span></a></li>
+          <li><a href="../telechargements.html"><span class="nav-cat-label">Motifs SVG</span><span class="nav-cat-texte">Téléchargez les calques d'impression en 4 catégories de combinaisons de traits, au format SVG.</span></a></li>
+          <li><a href="../hexagrammes/"><span class="nav-cat-label">Hexagrammes</span><span class="nav-cat-texte">Les 64 hexagrammes du Yi-King : jugement, trigrammes et carré magique pour chacun.</span></a></li>
+        </ul>
+      </details>
+      <details class="nav-cat">
+        <summary><span class="nav-cat-titre">Outils créatifs</span><span class="nav-cat-nombre">8</span></summary>
+        <ul>
+          <li><a href="../creation-motifs-yi-king.html"><span class="nav-cat-label">Créer un motif</span><span class="nav-cat-texte">Composez vos propres motifs textiles à partir des 60 images du Yi King.</span></a></li>
+          <li><a href="../bicolore.html"><span class="nav-cat-label">Motifs bicolores</span><span class="nav-cat-texte">Composez une cellule 12×12, six niveaux, chacun sa famille et sa teinte.</span></a></li>
+          <li><a href="../creation-bicolore-v2.html"><span class="nav-cat-label">Motifs bicolores v2</span><span class="nav-cat-texte">La seconde découpe des diagonales (YA/AY), vocabulaire et statuts du demi-décalage — à côté de l’outil v1.</span></a></li>
+          <li><a href="../encodeur.html"><span class="nav-cat-label">Encodeur</span><span class="nav-cat-texte">Encodage stéganographique géométrique par double référent, croix ansée et Jacquard.</span></a></li>
+          <li><a href="../carter-demo.html"><span class="nav-cat-label">Carter Random</span><span class="nav-cat-texte">Démo interactive : la grille et les référents dérivés de la clé.</span></a></li>
+          <li><a href="../unified-patterns.html"><span class="nav-cat-label">Magic quadricolore</span><span class="nav-cat-texte">Les 64 motifs des hexagrammes, personnalisables et téléchargeables en haute résolution.</span></a></li>
+          <li><a href="../chladni.html"><span class="nav-cat-label">Cymatique</span><span class="nav-cat-texte">Le pavage dont la fréquence spatiale se rapproche le plus du son que vous émettez.</span></a></li>
+          <li><a href="../outils.html"><span class="nav-cat-label">Outils</span><span class="nav-cat-texte">Tous les outils interactifs du site, réunis en un seul endroit.</span></a></li>
+        </ul>
+      </details>
+      <details class="nav-cat" open>
+        <summary><span class="nav-cat-titre">À propos du projet</span><span class="nav-cat-nombre">8</span></summary>
+        <ul>
+          <li><a href="../la-livree-d-hermes.html"><span class="nav-cat-label">Le traité</span><span class="nav-cat-texte">Le traité et ses éditions traduites, les hexagrammes et le lexique.</span></a></li>
+          <li><a href="../a-propos.html"><span class="nav-cat-label">À propos</span><span class="nav-cat-texte">L'auteur et son livre, au croisement de la philosophie, des mathématiques et des sciences appliquées.</span></a></li>
+          <li><a href="../lexique.html"><span class="nav-cat-label">Lexique</span><span class="nav-cat-texte">Dix notions clés pour comprendre La Livrée d'Hermès.</span></a></li>
+          <li><a href="../profil.html"><span class="nav-cat-label">Profil documentaire</span><span class="nav-cat-texte">Brevets et 63 dessins et modèles déposés à l'INPI, couvrant les carrés d'ordre 12.</span></a></li>
+          <li><a href="../contact.html"><span class="nav-cat-label">Contact</span><span class="nav-cat-texte">Contactez l'auteur pour un projet ou une commande de motifs et tirages textiles.</span></a></li>
+          <li><a href="../soutenir.html"><span class="nav-cat-label">Soutenir</span><span class="nav-cat-texte">Soutenir La Livrée d'Hermès à prix libre : le site et son contenu restent gratuits.</span></a></li>
+          <li><a href="../chiffres-et-sources.html"><span class="nav-cat-label">Chiffres et sources</span><span class="nav-cat-texte">Chaque chiffre du site, le script qui le reproduit et la ligne qu'il imprime.</span></a></li>
+          <li><a href="../travaux.html"><span class="nav-cat-label">Travaux</span><span class="nav-cat-texte">Les dépôts, le code et les articles soumis, chacun horodaté et ouvert.</span></a></li>
+        </ul>
+      </details>
+    </nav>
+
+    <div class="center-logo-slot center-logo-slot-bottom">
+      <picture><source srcset="../assets/logo-static-fixe.png" media="(prefers-reduced-motion: reduce)"><img src="../assets/logo-static.gif" alt="La Livrée d'Hermès" width="176" height="176" loading="lazy"></picture>
+    </div>
+
+    <div class="credit-line">
+      <span>© <span id="credit-year">2026</span> Anibal Edelberto Amiot — CC BY-NC 4.0</span>
+      <span class="credit-sep">·</span>
+      <span>Créé en collaboration avec Claude</span>
+    </div>
+
+    <div class="footer-title-logo">
+      <img src="../assets/title-logo-footer.png" alt="La Livrée d'Hermès" width="264" height="65" loading="lazy">
+    </div>
+  </div>
+<!-- @navtiles:end -->
+<!-- @footer:start — engendré depuis includes/, ne pas éditer ici (voir scripts/build-header.js) -->
+<footer class="site-footer">
+  <nav class="site-footer-nav" aria-label="Pied de page">
+    <a href="../">Accueil</a>
+    <a href="../la-livree-d-hermes.html">Le traité</a>
+    <a href="../hexagrammes/">Hexagrammes</a>
+    <a href="../fr/motifs/">Motifs</a>
+    <a href="../lexique.html">Lexique</a>
+    <a href="../articles.html">Articles</a>
+    <a href="../outils.html">Outils</a>
+    <a href="../a-propos.html">À propos</a>
+    <a href="../profil.html">Profil documentaire</a>
+    <a href="../travaux.html">Travaux</a>
+    <a href="../research/" hreflang="en">État des travaux (en anglais)</a>
+    <a href="../contact.html">Contact</a>
+    <a href="../soutenir.html">Soutenir</a>
+    <a href="../recherche.html">Rechercher</a>
+  </nav>
+  <p class="site-footer-agents">
+    <a href="https://anibal-amiot.com/llms.txt">llms.txt</a>
+    · <a href="https://anibal-amiot.com/sitemap.xml">sitemap.xml</a>
+    · <a href="https://anibal-amiot.com/robots.txt">robots.txt</a>
+    · <a href="https://anibal-amiot.com/chiffres-et-sources.html">chiffres-et-sources.html</a>
+    · <a href="https://anibal-amiot.com/travaux.html">travaux.html</a>
+    · <a href="https://anibal-amiot.com/lexique.html">lexique.html</a>
+    · <a href="https://anibal-amiot.com/pour-les-agents.html" hreflang="fr">pour-les-agents.html</a> (fr)
+  </p>
+  <p class="site-footer-licence">
+    Contenus sous <a href="https://creativecommons.org/licenses/by-nc/4.0/" rel="license noopener" target="_blank">CC BY-NC 4.0</a>
+    · code sous AGPL v3, licence commerciale sur demande
+    · <a href="https://doi.org/10.5281/zenodo.22722485" rel="noopener" target="_blank">DOI 10.5281/zenodo.22722485</a>
+    · <a href="../licences.html">Licences</a>
+  </p>
+</footer>
+<!-- @footer:end -->
+</body>
+</html>
