@@ -74,6 +74,18 @@
    "F": "Dos cruces, 256 coloraciones y transportes",
    "G": "Cobertura monocroma y fibras",
    "H": "Alcance, verificación, uso"
+  },
+  "article-v017": {
+   "A": "Objeto y vocabulario",
+   "B": "Las fuentes de orden 6",
+   "C": "Reunión y ensamblaje",
+   "D": "El criterio del semidesplazamiento",
+   "E": "Familias y seis niveles",
+   "F": "Caracterización con ocho parámetros",
+   "G": "Cuatro espejos y posición en la clase general",
+   "H": "Lectura a dos colores y extensiones",
+   "I": "Alcance, uso, límites",
+   "J": "Empalme regional (§8.4, S10, S11)"
   }
  },
  "questions": {
@@ -852,6 +864,284 @@
    "q-029": {
     "q": "¿Qué da el recuento de fibras en orden diez?",
     "r": "2 048 figuras = 2^(m²−3m+1) con m = 5; tres tamaños de fibra cuya suma cuadra exactamente (583 454 127 292 416); la proyección no es uniforme, y los tamaños están en la proporción 81 : 90 : 100. Programa fibres.py, relanzado el 4 de diciembre de 2026."
+   }
+  },
+  "article-v017": {
+   "q-001": {
+    "q": "¿Qué es un « motivo unificado » (unified pattern)?",
+    "r": "Un campo periódico de tres matices con tres áreas iguales tal que la traslación de medio período (σ) equivale a intercambiar dos matices, quedando fijo el tercero. §1, §6."
+   },
+   "q-002": {
+    "q": "¿Qué diferencia hay entre « unificado » y « equilibrado por tercios »?",
+    "r": "El equilibrio no implica simetría; el testigo de la fuente 2 lo muestra. §6."
+   },
+   "q-003": {
+    "q": "¿Qué es la « ley del tercio »?",
+    "r": "El reparto 6/6/12/12 de un cuadrado mágico de orden 6 pasa a 12/12/12 una vez fusionadas las dos clases pequeñas; definición fechada el 3 de diciembre de 2026 (léxico). §4."
+   },
+   "q-004": {
+    "q": "¿Cuáles son los tres sentidos de « tercio »?",
+    "r": "Ley del tercio (áreas), tercios regionales (el rombo |x|+|y| ≤ r), tercios sectoriales (artículo posterior). §4."
+   },
+   "q-005": {
+    "q": "¿Designa « Jacquard » un tejido?",
+    "r": "No: un linaje del sistema de tarjetas, no una estructura tejida. §1."
+   },
+   "q-006": {
+    "q": "¿Qué significa « mut »?",
+    "r": "Un desplazamiento de medio período (D*, P*). §7."
+   },
+   "q-007": {
+    "q": "¿Cuáles son los antecedentes (Carus, simetría de color, tejidos isonémicos, Griswold)?",
+    "r": "Una comparación resultado por resultado, sin reclamar prioridad general. §2. (Carus: página 118, fig. 216, no comprobadas por el autor.)"
+   },
+   "q-008": {
+    "q": "¿Cuáles son las cuatro lecturas numéricas B, R, G, J?",
+    "r": "B = nr+c+1, R = C−B, G = nr+n−c, J = C−G, con C = n²+1. §3.1."
+   },
+   "q-009": {
+    "q": "¿Cuántas figuras en cruz hay en orden 6?",
+    "r": "Exactamente dos (d h v / v d h / h v d y d v h / h d v / v h d). §3.2."
+   },
+   "q-010": {
+    "q": "¿Cuántas coloraciones compatibles hay?",
+    "r": "256 (2 figuras × 2 reflexiones diagonales × 64). §3.3."
+   },
+   "q-011": {
+    "q": "¿Es cada fuente un cuadrado mágico?",
+    "r": "Sí, de suma 111. §3.3."
+   },
+   "q-012": {
+    "q": "¿Cuáles son las áreas tras reunir B y R?",
+    "r": "X = B∪R, G y J tienen cada una 12 casillas en 6×6, 48 en 12×12. §4."
+   },
+   "q-013": {
+    "q": "¿Cómo se ensambla la cuadrícula de 12 por plegado?",
+    "r": "T_S(r,c) = S(f(r),f(c)), con f(r) = r si r < 6, y 11−r en caso contrario. §5.1."
+   },
+   "q-014": {
+    "q": "¿Qué vale T_U∘σ?",
+    "r": "T_(U∘τ), siendo τ el medio giro de la fuente; por tanto T_U∘σ = π∘T_U ⇔ U∘τ = π∘U. §5.1."
+   },
+   "q-015": {
+    "q": "¿Cuándo es unificado el ensamblaje?",
+    "r": "Exactamente cuando las dos diagonales de la fuente llevan la misma etiqueta G o J (cobertura antipodal monocroma). §5.2."
+   },
+   "q-016": {
+    "q": "¿Cuántas fuentes tienen una cobertura monocroma?",
+    "r": "64 (2×2×2×2³). §5.3."
+   },
+   "q-017": {
+    "q": "¿Cuántas clases de ensamblajes hay bajo las cuatro fases?",
+    "r": "64 clases (lámina 47); 16 retenidas; 8 clases gráficas tras la complementación. §5.3."
+   },
+   "q-018": {
+    "q": "¿Por qué es libre la acción de las cuatro fases?",
+    "r": "Cada espejo se distingue por una órbita horizontal, vertical o no antipodal. §5.3."
+   },
+   "q-019": {
+    "q": "¿Qué hace el script con la imagen de la lámina 47?",
+    "r": "La compara con la imagen archivada; no es una reconstrucción independiente de la maquetación de la página del libro. §5.3."
+   },
+   "q-020": {
+    "q": "¿Cómo se lee el primer ejemplo (fuente 0) en la gramática?",
+    "r": "Familia D*, A = D, B = D*, seis elecciones (1,1,1,1,0,0), igualdad exacta sobre 144 casillas; el identificador histórico 15 es solo una etiqueta. §5.3."
+   },
+   "q-021": {
+    "q": "¿Están los dieciséis representantes todos en la gramática?",
+    "r": "Sí: familia D*, 8 tablas distintas, 8 clases por cambio de nombre; 8 de 16 están directamente en la exportación de 512 cuadrículas con la asignación (G,J,X)→(V,O,M). §5.3."
+   },
+   "q-022": {
+    "q": "¿Qué dice el criterio de dos imágenes?",
+    "r": "Φ(n,A,B)∘σ = Φ(n,B,A) para las 64 palabras ⇔ B = A∘σ (mapa de niveles invariante por σ). §6."
+   },
+   "q-023": {
+    "q": "¿Cuándo se obtiene simetría de color?",
+    "r": "Si B = π∘A para una transposición π. §6."
+   },
+   "q-024": {
+    "q": "¿Es intercambiar los dos matices móviles una operación espacial?",
+    "r": "Sí: es la traslación por σ (g∘σ = π∘g). §6."
+   },
+   "q-025": {
+    "q": "¿Cómo se describen todos los campos equilibrados y unificados?",
+    "r": "Se eligen N²/6 pares de σ para el matiz fijo C y luego se orienta A/B en los N²/3 pares restantes. §6."
+   },
+   "q-026": {
+    "q": "¿Cuántos campos hay para un soporte fijo con N = 12?",
+    "r": "2⁴⁸ (24 pares de C, 48 pares móviles); 2⁴⁷ clases tras el intercambio global A/B. §6."
+   },
+   "q-027": {
+    "q": "¿Cuántos campos hay en total en la cuadrícula de lado N?",
+    "r": "M(N) = C(N²/2, N²/6)·2^(N²/3); M(6) = 76 038 144; M(12) = 2 237 799 716 180 130 446 044 365 953 433 600. S8.4."
+   },
+   "q-028": {
+    "q": "¿Cuántas clases hay bajo traslaciones?",
+    "r": "N = 6: 2 112 528; N = 12: 15 540 275 806 806 461 722 528 378 006 720 (con el nombre del matiz fijo mantenido fijo). S9.3."
+   },
+   "q-029": {
+    "q": "¿Basta el criterio de unificación para pertenecer al corpus histórico?",
+    "r": "No. §8.3."
+   },
+   "q-030": {
+    "q": "¿Cuáles son las cuatro bases y las quince familias?",
+    "r": "D, D*, P, P* (YANG, YANG-MUT, YIN, YIN-MUT); 4 + 6 + 4 + 1 = 15 familias; 360 capas. §7."
+   },
+   "q-031": {
+    "q": "¿Cuántas familias tienen ε(a) = 1?",
+    "r": "Ocho de las quince. §7."
+   },
+   "q-032": {
+    "q": "¿Cómo se generan las 512 cuadrículas?",
+    "r": "g_w(r,c) = A(r,c) si w_ℓ = 1, A′(r,c) en caso contrario; 8 pares × 64 palabras. §8."
+   },
+   "q-033": {
+    "q": "¿Por qué 1 024 construcciones dan 512 cuadrículas?",
+    "r": "Las familias gemelas producen las mismas cuadrículas con tres bits complementados. §8."
+   },
+   "q-034": {
+    "q": "¿Cuántas clases hay bajo σ, bajo cambio de nombre, bajo todas las traslaciones?",
+    "r": "256; 128; 128; con traslaciones + cambio de nombre 64. §8."
+   },
+   "q-035": {
+    "q": "¿Son las mismas las 128 clases de traslación y las 128 clases de cambio de nombre?",
+    "r": "No: son dos particiones distintas. Cada clase de traslación contiene 4 cuadrículas y las clases combinadas 8; las 256 intersecciones no vacías de tamaño 2 se deducen de estos recuentos (el script no las imprime). S8.3."
+   },
+   "q-036": {
+    "q": "¿Cuál es la clausura del corpus bajo traslaciones?",
+    "r": "128×144 = 18 432 cuadrículas nombradas; estabilizadores triviales. S8.3, §8."
+   },
+   "q-037": {
+    "q": "¿Es 12ℤ² el retículo de períodos exacto de cada cuadrícula?",
+    "r": "Sí para las 512; (6,6) es un semiperíodo coloreado. §8."
+   },
+   "q-038": {
+    "q": "¿Hay una biyección entre 256 fuentes y 256 clases?",
+    "r": "No, una mera igualdad numérica. §5, §8."
+   },
+   "q-039": {
+    "q": "¿Bastan las cuatro familias efectivas para las 360 capas?",
+    "r": "No se demuestra ni la minimalidad ni la reducción exhaustiva. §8."
+   },
+   "q-040": {
+    "q": "¿Cómo se normalizan los matices?",
+    "r": "Matiz fijo → O, los otros dos en orden creciente → V, M; 256 cuadrículas normalizadas distintas. §8.1."
+   },
+   "q-041": {
+    "q": "¿Cuál es la forma del corpus normalizado?",
+    "r": "q₀ + {w₁e₁+…+w₆e₆+αu+βv}, ocho parámetros independientes. §8.1."
+   },
+   "q-042": {
+    "q": "¿Cómo se decide la pertenencia de una cuadrícula?",
+    "r": "Defecto constante por grupo de 4, paridad par en los cuatro grupos, mismas dos diferencias de un nivel al siguiente; 88 relaciones de control. §8.1, S6."
+   },
+   "q-043": {
+    "q": "¿Cuál es la distancia mínima del código de diferencias?",
+    "r": "16; longitud 96, dimensión 8; enumerador de pesos (1+z¹⁶)⁶+192z⁴⁸. §8.1."
+   },
+   "q-044": {
+    "q": "¿Qué representan los cuatro bloques afines?",
+    "r": "D (0,0), D* (1,0), P+D (0,1), P+D* (1,1), 64 campos cada uno, disjuntos. §8.1."
+   },
+   "q-045": {
+    "q": "¿Cuántas casillas cambia cada control?",
+    "r": "Un nivel: 16; una máscara global: 48. §8.2."
+   },
+   "q-046": {
+    "q": "¿Qué son u y v?",
+    "r": "Máscaras globales, 8 casillas por nivel. §8.2."
+   },
+   "q-047": {
+    "q": "¿Cuántos campos con cuatro espejos fijos hay en el soporte histórico?",
+    "r": "64 de 2⁴⁸ (sistema de 48 bits, seis componentes libres, 2⁶): exactamente los 64 campos del bloque D*. §8.1, S9.4."
+   },
+   "q-048": {
+    "q": "¿Cuántas cuadrículas del corpus de 512 tienen los cuatro espejos?",
+    "r": "128 (64 con O fijo, 64 con M fijo), es decir 64 clases de traslación. S8.1."
+   },
+   "q-049": {
+    "q": "¿Y si se permite desplazar los ejes?",
+    "r": "256 cuadrículas tienen las cuatro direcciones, 256 solo las diagonales. S8.1."
+   },
+   "q-050": {
+    "q": "¿Cuál es la distancia de Hamming media de un campo unificado al azar al corpus?",
+    "r": "30,1 casillas en un soporte fijo (mín. 14, máx. 44), 80,2 en soportes variables; muestras de 100 000, semilla 20261204, sin traslaciones ni cambios de nombre. §8.3, S9.5."
+   },
+   "q-051": {
+    "q": "¿Puede un campo unificado quedar fuera de la gramática?",
+    "r": "Sí: intercambiar V y M en (0,1) y (6,7) conserva la unificación, difiere en 2 casillas y queda fuera de la gramática; segundo testigo (semilla 358) a distancia 85. §8.3, S8.4."
+   },
+   "q-052": {
+    "q": "¿Qué proporción de los campos del soporte pertenece a la gramática?",
+    "r": "2⁸/2⁴⁸ = 2⁻⁴⁰. §8.3."
+   },
+   "q-053": {
+    "q": "¿Qué es la lectura triangular?",
+    "r": "V y M rellenos, O cortado en cuatro triángulos según el vecino de enfrente; regla del autor del 3 de octubre de 2026 (assets/lecture-binaire.js). §9, S9.1."
+   },
+   "q-054": {
+    "q": "¿Cuándo es compatible con el semidesplazamiento?",
+    "r": "Cuando O es el matiz fijo: 256 de las 512 cuadrículas, 64 de ellas con cuatro espejos; área 72/72. §9."
+   },
+   "q-055": {
+    "q": "¿Cuántas extensiones de cuatro espejos hay?",
+    "r": "2 368 / 23 296 candidatas por matiz fijo (7 104 / 69 888 con los tres matices); 576 / 6 400 retenidas, 288 / 3 200 clases bajo 144 traslaciones. S8.2, S9.2."
+   },
+   "q-056": {
+    "q": "¿Encuentran las extensiones el corpus histórico?",
+    "r": "Entre las casillas: 64 cuadrículas, 32 clases, históricas; por los centros: ninguna de las 3 200 clases, ni siquiera tras traslación y cambio de nombre. S8.2."
+   },
+   "q-057": {
+    "q": "¿Puede concluirse que ningún mapa representa las formas por los centros?",
+    "r": "No; 640 formas de seis niveles equilibrados usan mapas adaptados. §10."
+   },
+   "q-058": {
+    "q": "¿Se recalculan los espectros, picos y familias de 64 de las extensiones?",
+    "r": "No (285 / 3 144 / 3 429; 12 / 16 / 17 picos; 109 familias). S5."
+   },
+   "q-059": {
+    "q": "¿Están establecidos los órdenes 18 y 30?",
+    "r": "No, trabajo en borrador sin publicar. §10."
+   },
+   "q-060": {
+    "q": "¿Se extiende la ley del tercio a los cuadrados autoconstruidos?",
+    "r": "Anunciado por el método del 1 de diciembre de 2026, no demostrado aquí. §4."
+   },
+   "q-061": {
+    "q": "¿Para qué sirven los ocho controles en el diseño?",
+    "r": "Reunión = equilibrio de áreas; selección de fuentes = continuidad del centro y de las costuras; seis bits = reparto de los dos matices móviles; lectura triangular = fronteras de la tercera forma. §10."
+   },
+   "q-062": {
+    "q": "¿Reclama el artículo prioridad general?",
+    "r": "No: las operaciones de superposición, los códigos lineales y las simetrías de color son clásicos; la prioridad debe evaluarse teorema por teorema. §2, §8.1, §10."
+   },
+   "q-063": {
+    "q": "¿Qué resultados se recuerdan de otros trabajos?",
+    "r": "Clasificación de las fuentes y de las 256 coloraciones [7]; criterio de dos imágenes, familias gemelas, recuentos 512/256/128, 128 bajo traslaciones [12]. §1."
+   },
+   "q-064": {
+    "q": "¿Dónde están los scripts?",
+    "r": "Depósito de scripts v1.0 (10.5281/zenodo.24789029) y v1.1 (10.5281/zenodo.24808801); cada recuento del texto remite a un script o se marca como no reproducido."
+   },
+   "q-065": {
+    "q": "¿Qué campos unificados superan el equilibrio regional?",
+    "r": "124 de los 256 campos normalizados retenidos, es decir 62 clases de 128, repartidas 10/10/32/10 en los grupos I, II, III, IV (480 controles generales, estudio 55). Por bloque: D (YANG, grupo II) 20/64; D* (YANG-MUT, grupo I) 20/64; P+D (YIN+YANG, grupo IV) 20/64; P+D* (YIN+YANG-MUT, grupo III) 64/64. El filtro no es lineal (peso tres sobre seis bits). §8.4, S10."
+   },
+   "q-066": {
+    "q": "¿Está el bloque D* equilibrado regionalmente?",
+    "r": "En parte: 20/64, es decir 20 de los 64 campos de D* (YANG-MUT, grupo I) superan el filtro. Mismas fuentes que la pregunta q-065. §8.4, S10."
+   },
+   "q-067": {
+    "q": "¿Está el equilibrio regional ligado a los cuatro espejos fijos?",
+    "r": "No: son dos propiedades distintas. El equilibrio regional no es la simetría de cuatro espejos y no redefine « unificado ». §8.4."
+   },
+   "q-068": {
+    "q": "¿Pertenece la lectura a dos colores a un código de ejes?",
+    "r": "Para 8 de las 256 salidas con O fijo (16 con complementación, es decir 2 y luego 4 por familia). El código de primer corte tiene rango 13 (14 con la constante), el de segundo corte 15 (16); las 256 salidas refinadas son distintas; coordenadas fijas, sin traslación ni rotación; no se declara equivalente a C1. S11."
+   },
+   "q-069": {
+    "q": "¿Coinciden las 128 clases del filtro regional con el corpus normalizado?",
+    "r": "Sí: las 128 clases del estudio 55 coinciden exactamente con el corpus normalizado de Unified Patterns desde la v0.27, salvo cambio global de nombre de matices, en coordenadas fijas. §8.4."
    }
   }
  }
