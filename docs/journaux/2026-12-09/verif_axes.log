@@ -1,0 +1,110 @@
+
+======================================================================
+§1 — L'extracteur (tools/axes/plaque.py) : collisions sur tout le corpus
+======================================================================
+--- data/ORIGINES (15 planches) ---
+bandesYANG MUT.svg                       sombre= 576/1152  sain
+bandesYANG PUR YIN MUT.svg               sombre= 576/1152  sain
+bandesYANG PUR YIN.svg                   sombre= 576/1152  sain
+bandesYANG PUR.svg                       sombre= 576/1152  sain
+bandesYANG YIN MUT.svg                   sombre= 576/1152  sain
+bandesYANG.svg                           sombre= 576/1152  sain
+bandesYIN MUT YANG MUT.svg               sombre= 576/1152  sain
+bandesYIN MUT.svg                        sombre= 576/1152  sain
+bandesYIN PUR YANG MUT.svg               sombre= 576/1152  sain
+bandesYIN PUR YANG PUR.svg               sombre= 576/1152  sain
+bandesYIN PUR YANG.svg                   sombre= 576/1152  sain
+bandesYIN PUR.svg                        sombre= 576/1152  sain
+bandesYIN YANG MUT.svg                   sombre= 576/1152  sain
+bandesYIN YANG.svg                       sombre= 576/1152  sain
+bandesYIN.svg                            sombre= 576/1152  sain
+--- data/ORIGINES T2 (15 planches) ---
+bandesYANG MUT.svg                       sombre= 576/1152  sain
+bandesYANG PUR YIN MUT.svg               sombre= 576/1152  sain
+bandesYANG PUR YIN.svg                   sombre= 576/1152  sain
+bandesYANG PUR.svg                       sombre= 576/1152  sain
+bandesYANG.svg                           sombre= 576/1152  sain
+bandesYIN MUT YANG MUT.svg               sombre= 576/1152  sain
+bandesYIN MUT YANG.svg                   sombre= 576/1152  sain
+bandesYIN MUT.svg                        sombre= 576/1152  sain
+bandesYIN PUR YANG MUT.svg               sombre= 576/1152  sain
+bandesYIN PUR YANG PUR.svg               sombre= 576/1152  sain
+bandesYIN PUR YANG.svg                   sombre= 576/1152  sain
+bandesYIN PUR.svg                        sombre= 576/1152  sain
+bandesYIN YANG MUT.svg                   sombre= 576/1152  sain
+bandesYIN YANG.svg                       sombre= 576/1152  sain
+bandesYIN.svg                            sombre= 576/1152  sain
+
+30/30 planches saines à 576/1152, sur tout le corpus.
+  [OK] planches saines à 576/1152, sur les 30 du corpus : (30, 30) (attendu (30, 30))
+
+======================================================================
+§3 — Le catalogue (data/AXES/catalogue.json) : auto-cohérence
+======================================================================
+  [OK] axes distincts sur 16 familles : 94 (attendu 94)
+  [OK] T COMPLET = vocabulaire = union des 16 familles : True (attendu True)
+  [OK] axes partagés entre deux familles : 30 (attendu 30)
+  [OK] dont diagonaux (D+/D-) : (15, 15, 0) (attendu (15, 15, 0))
+  [OK] effectif T0 YIN : 4 (attendu 4)
+  [OK] effectif T0 YIN MUT : 4 (attendu 4)
+  [OK] effectif T0 YANG : 2 (attendu 2)
+  [OK] effectif T0 YANG MUT : 4 (attendu 4)
+  [OK] effectif T1 YIN : 4 (attendu 4)
+  [OK] effectif T1 YIN MUT : 4 (attendu 4)
+  [OK] effectif T1 YANG : 6 (attendu 6)
+  [OK] effectif T1 YANG MUT : 8 (attendu 8)
+  [OK] effectif T2 YIN : 8 (attendu 8)
+  [OK] effectif T2 YIN MUT : 8 (attendu 8)
+  [OK] effectif T2 YANG : 12 (attendu 12)
+  [OK] effectif T2 YANG MUT : 16 (attendu 16)
+  [OK] effectif T3 YIN : 8 (attendu 8)
+  [OK] effectif T3 YIN MUT : 8 (attendu 8)
+  [OK] effectif T3 YANG : 12 (attendu 12)
+  [OK] effectif T3 YANG MUT : 16 (attendu 16)
+
+======================================================================
+§2 — Le relevé d'axes (tools/axes/releve.py) depuis les 19 PDF
+======================================================================
+  [IGNORÉ] dossier PDF introuvable (C:\Users\HP\OneDrive\Desktop\2026 SEPT\MULTI\axes seul sur gris median) — §2 non relancé, voir AXES_PDF_DIR pour pointer vers « axes seul sur gris median ».
+
+======================================================================
+§4 — La parité (tools/axes/parite.py) : test différentiel
+======================================================================
+  [OK] ORIGINES/bandesYIN.svg [C8] : 0 (attendu 0)
+  [OK] ORIGINES/bandesYIN MUT.svg [C8] : 0 (attendu 0)
+  [OK] ORIGINES/bandesYANG.svg [C8] : 0 (attendu 0)
+  [OK] ORIGINES/bandesYANG MUT.svg [C8] : 0 (attendu 0)
+  [OK] ORIGINES T2/bandesYIN.svg [C8] : 0 (attendu 0)
+  [OK] ORIGINES T2/bandesYIN MUT.svg [C8] : 0 (attendu 0)
+  [OK] ORIGINES T2/bandesYANG.svg [C8] : 288 (attendu 288)
+  [OK] ORIGINES T2/bandesYANG.svg [C1] : 0 (attendu 0)
+  [OK] ORIGINES T2/bandesYANG MUT.svg [C8] : 480 (attendu 480)
+  [OK] ORIGINES T2/bandesYANG MUT.svg [C1] : 0 (attendu 0)
+
+======================================================================
+§5 — La loi des échos (tools/axes/echos.py)
+======================================================================
+  [OK] chaîne T1 YIN : ('T0 YIN MUT', 'T0 YIN') (attendu ('T0 YIN MUT', 'T0 YIN'))
+  [OK] chaîne T1 YIN MUT : ('T0 YIN MUT', 'T0 YIN') (attendu ('T0 YIN MUT', 'T0 YIN'))
+  [OK] chaîne T3 YIN : ('T2 YIN', 'T2 YIN MUT') (attendu ('T2 YIN', 'T2 YIN MUT'))
+  [OK] chaîne T3 YIN MUT : ('T2 YIN', 'T2 YIN MUT') (attendu ('T2 YIN', 'T2 YIN MUT'))
+  [OK] chaîne T2 YANG MUT : ('T3 YANG MUT', 'T2 YANG') (attendu ('T3 YANG MUT', 'T2 YANG'))
+  [OK] chaîne T3 YANG : ('T3 YANG MUT', 'T2 YANG') (attendu ('T3 YANG MUT', 'T2 YANG'))
+  [OK] familles dont l'écho fuit : ['T0 YANG MUT', 'T1 YANG'] (attendu ['T0 YANG MUT', 'T1 YANG'])
+  [OK] cinq minimaux auto-harmoniques : ['T0 YANG', 'T0 YIN', 'T2 YANG', 'T2 YIN MUT', 'T3 YANG MUT'] (attendu ['T0 YANG', 'T0 YIN', 'T2 YANG', 'T2 YIN MUT', 'T3 YANG MUT'])
+  [OK] critère de fuite, contre-exemples sur 65 535 accords : 0 (attendu 0)
+
+======================================================================
+§6 — Le recensement des accords (tools/axes/accords.py)
+======================================================================
+  [OK] T1 (2 familles) combinaisons/dessins/échos : (120, 118, 14) (attendu (120, 118, 14))
+  [OK] T2 (3 familles) combinaisons/dessins/échos : (560, 531, 31) (attendu (560, 531, 31))
+  [OK] T3 (4 familles) combinaisons/dessins/échos : (1820, 1629, 56) (attendu (1820, 1629, 56))
+  [OK] total accords -> dessins distincts : (65535, 18431) (attendu (65535, 18431))
+  [OK] total accords clos (fermeture) : 719 (attendu 719)
+  [OK] diversité maximale à N familles : (7, 7618) (attendu (7, 7618))
+
+======================================================================
+Tout est conforme. Durée : 4.2 s.
+======================================================================
+sortie 0 ; durée 4.3 s

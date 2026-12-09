@@ -1,6 +1,6 @@
 {
  "format_version": "1.0",
- "generated_at_utc": "2026-12-04T13:16:10Z",
+ "generated_at_utc": "2026-12-09T04:22:29Z",
  "generator_tool": "tools/index_codes.mjs",
  "_doc": "L'index des scripts du dépôt (tools/, scripts/, docs/sources/). Chaque champ est relu dans le dépôt par tools/index_codes.mjs, sauf les durées (toujours avec leur machine), l'arborescence requise et les dépôts hors instantané, déclarés dans ce script. zenodo : les fichiers du même nom dans l'instantané data/zenodo/depots.json, meme_octet nommément. Les résultats que ces scripts reproduisent, avec la ligne qu'ils impriment : data/resultats-etablis.json. Lis plutôt que de recalculer ; si tu recalcules, compare ta sortie à la ligne du journal déposé, toutes lignes sauf la dernière (la durée).",
  "site": "https://anibal-amiot.com/",
@@ -9,11 +9,11 @@
   "recupere_le_utc": "2026-12-04T00:00:00+00:00"
  },
  "comptes": {
-  "scripts": 472,
-  "sans_licence_declaree": 83,
-  "deposes_meme_octet": 19,
+  "scripts": 475,
+  "sans_licence_declaree": 86,
+  "deposes_meme_octet": 22,
   "deposes_octet_different": 6,
-  "depose_absent_du_depot": 15
+  "depose_absent_du_depot": 12
  },
  "codes": [
   {
@@ -1919,6 +1919,128 @@
    ]
   },
   {
+   "chemin": "docs/sources/2026-12-09/moire-zenodo-22986645/codes_cles.py",
+   "adresse": "https://anibal-amiot.com/docs/sources/2026-12-09/moire-zenodo-22986645/codes_cles.py",
+   "octets": 2474,
+   "sha256": "79fa7b191b41c6448a5418fdd555623b3914b2aa4e5ea89989818f04d0b44f9f",
+   "md5": "ab4869c4015170886a84dfb4e99d254f",
+   "licence_declaree": false,
+   "licence": null,
+   "role": "règle canonique : systèmes de bandes (clés), dédoublonnés, parité comptée depuis la case d'angle.",
+   "lit": [],
+   "ecrit": null,
+   "durees": [],
+   "arborescence_requise": null,
+   "zenodo": [
+    {
+     "depot": "10.5281/zenodo.22986529",
+     "enregistrement": "23101928",
+     "version": "1.2.1",
+     "fichier": "codes_cles.py",
+     "md5_depose": "38bffb1e5667620ed5b3f3e2657859c1",
+     "meme_octet": false
+    },
+    {
+     "depot": "10.5281/zenodo.22965031",
+     "enregistrement": "23101285",
+     "version": "V.3",
+     "fichier": "codes_cles.py",
+     "md5_depose": "38bffb1e5667620ed5b3f3e2657859c1",
+     "meme_octet": false
+    },
+    {
+     "depot": "10.5281/zenodo.22967584",
+     "enregistrement": "22986645",
+     "version": "1.0.1",
+     "fichier": "codes_cles.py",
+     "md5_depose": "ab4869c4015170886a84dfb4e99d254f",
+     "meme_octet": true
+    },
+    {
+     "depot": "10.5281/zenodo.22966838",
+     "enregistrement": "22966839",
+     "version": "1.0.0",
+     "fichier": "codes_cles.py",
+     "md5_depose": "ab4869c4015170886a84dfb4e99d254f",
+     "meme_octet": true
+    }
+   ]
+  },
+  {
+   "chemin": "docs/sources/2026-12-09/moire-zenodo-22986645/common.py",
+   "adresse": "https://anibal-amiot.com/docs/sources/2026-12-09/moire-zenodo-22986645/common.py",
+   "octets": 2600,
+   "sha256": "e57203feabcab0f3f488865f9132357a63e6d9e1a0fa249af7617305a1a05a2f",
+   "md5": "d799fa02b17d7f901d73411a12579929",
+   "licence_declaree": false,
+   "licence": null,
+   "role": null,
+   "lit": [
+    "calques-360"
+   ],
+   "ecrit": null,
+   "durees": [],
+   "arborescence_requise": null,
+   "zenodo": [
+    {
+     "depot": "10.5281/zenodo.22986529",
+     "enregistrement": "23101928",
+     "version": "1.2.1",
+     "fichier": "common.py",
+     "md5_depose": "d799fa02b17d7f901d73411a12579929",
+     "meme_octet": true
+    },
+    {
+     "depot": "10.5281/zenodo.22965031",
+     "enregistrement": "23101285",
+     "version": "V.3",
+     "fichier": "common.py",
+     "md5_depose": "d799fa02b17d7f901d73411a12579929",
+     "meme_octet": true
+    },
+    {
+     "depot": "10.5281/zenodo.22967584",
+     "enregistrement": "22986645",
+     "version": "1.0.1",
+     "fichier": "common.py",
+     "md5_depose": "d799fa02b17d7f901d73411a12579929",
+     "meme_octet": true
+    },
+    {
+     "depot": "10.5281/zenodo.22966838",
+     "enregistrement": "22966839",
+     "version": "1.0.0",
+     "fichier": "common.py",
+     "md5_depose": "d799fa02b17d7f901d73411a12579929",
+     "meme_octet": true
+    }
+   ]
+  },
+  {
+   "chemin": "docs/sources/2026-12-09/moire-zenodo-22986645/moire.py",
+   "adresse": "https://anibal-amiot.com/docs/sources/2026-12-09/moire-zenodo-22986645/moire.py",
+   "octets": 2389,
+   "sha256": "424ed0505a0cacaab610aca4071d905664a16d3b80d6b909afff1fa6e0f64427",
+   "md5": "e363c7385755892a07e742818cc5b7af",
+   "licence_declaree": false,
+   "licence": null,
+   "role": "la parité d'axes comme moiré : ce qui est exact, ce qui ne l'est pas.",
+   "lit": [],
+   "ecrit": null,
+   "durees": [],
+   "arborescence_requise": null,
+   "zenodo": [
+    {
+     "depot": "10.5281/zenodo.22967584",
+     "enregistrement": "22986645",
+     "version": "1.0.1",
+     "fichier": "moire.py",
+     "md5_depose": "e363c7385755892a07e742818cc5b7af",
+     "meme_octet": true
+    }
+   ]
+  },
+  {
    "chemin": "scripts/_debug_grids.mjs",
    "adresse": "https://anibal-amiot.com/scripts/_debug_grids.mjs",
    "octets": 3052,
@@ -2883,9 +3005,9 @@
   {
    "chemin": "scripts/questions-travaux.js",
    "adresse": "https://anibal-amiot.com/scripts/questions-travaux.js",
-   "octets": 16378,
-   "sha256": "27cbd899dca7dd6b723518f31521e7f49400a6324cc6338c9f8489277f79ade5",
-   "md5": "dc80fb7ec246458b4b07f50226c774a8",
+   "octets": 19475,
+   "sha256": "c453bc6c3a071b436fe1b0d1d18ffc5c782eb04d369839eb5b88f6e7ac109d0f",
+   "md5": "a8882c64c6bc91185c35904c1e42ba73",
    "licence_declaree": true,
    "licence": "SPDX-License-Identifier: AGPL-3.0-only",
    "role": "Copyright (C) 2026 Anibal Edelberto Amiot Date des travaux : 4 décembre 2026 questions-travaux.js — questions et mots-clés des travaux (prompts 368 et 370) : pages /travaux/<id>-questions.html, /travaux/questions.html, /travaux/mots-cles…",
@@ -7975,28 +8097,6 @@
    ]
   },
   {
-   "depot": "10.5281/zenodo.22967584",
-   "enregistrement": "22986645",
-   "version": "1.0.1",
-   "fichier": "codes_cles.py",
-   "md5_depose": "ab4869c4015170886a84dfb4e99d254f",
-   "homonymes_aux_octets_differents": [
-    "docs/sources/2026-10-01/axes-niveaux-archive-v1.1/scripts/codes_cles.py",
-    "docs/sources/2026-10-01/one-object-v8/codes_cles.py"
-   ]
-  },
-  {
-   "depot": "10.5281/zenodo.22966838",
-   "enregistrement": "22966839",
-   "version": "1.0.0",
-   "fichier": "codes_cles.py",
-   "md5_depose": "ab4869c4015170886a84dfb4e99d254f",
-   "homonymes_aux_octets_differents": [
-    "docs/sources/2026-10-01/axes-niveaux-archive-v1.1/scripts/codes_cles.py",
-    "docs/sources/2026-10-01/one-object-v8/codes_cles.py"
-   ]
-  },
-  {
    "depot": "10.5281/zenodo.22965031",
    "enregistrement": "23101285",
    "version": "V.3",
@@ -8033,14 +8133,6 @@
     "docs/sources/2026-10-01/axes-niveaux-archive-v1.1/scripts/harmonie_N.py",
     "docs/sources/2026-10-01/one-object-v8/harmonie_N.py"
    ]
-  },
-  {
-   "depot": "10.5281/zenodo.22967584",
-   "enregistrement": "22986645",
-   "version": "1.0.1",
-   "fichier": "moire.py",
-   "md5_depose": "e363c7385755892a07e742818cc5b7af",
-   "homonymes_aux_octets_differents": []
   },
   {
    "depot": "10.5281/zenodo.22965031",

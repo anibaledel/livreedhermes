@@ -2262,14 +2262,21 @@
             "en": "A level fixed by the doubling has no preimage outside itself: it cannot be generated and must be posited, while every other level is reachable. There are two, 0° and 120°, the second existing precisely because 3 divides 12."
           },
           "statut": {
-            "code": "article",
-            "brut": "[article]"
+            "code": "reproduit",
+            "brut": "[reproduit]",
+            "date": "2026-12-09"
           },
           "scripts": [],
           "lexique": [
             "niveau"
           ],
-          "source": "fiche Zenodo 24631961 (version 2.16) ; notes originales du dossier axes-notes-originales/"
+          "source": "fiche Zenodo 24631961 (version 2.16) ; notes originales du dossier axes-notes-originales/",
+          "depot_scripts": [
+            "docs/sources/2026-10-01/axes-niveaux-archive-v1.1/scripts/verif_paper1.py"
+          ],
+          "journaux": [
+            "docs/journaux/2026-12-09/verif_paper1.log"
+          ]
         },
         {
           "id": "q-003",
@@ -2287,12 +2294,19 @@
             "en": "The orthogonal one in two steps on 24 shifts, the diagonal one in three."
           },
           "statut": {
-            "code": "article",
-            "brut": "[article]"
+            "code": "reproduit",
+            "brut": "[reproduit]",
+            "date": "2026-12-09"
           },
           "scripts": [],
           "lexique": [],
-          "source": "fiche Zenodo 24631961 (version 2.16) ; notes originales du dossier axes-notes-originales/"
+          "source": "fiche Zenodo 24631961 (version 2.16) ; notes originales du dossier axes-notes-originales/",
+          "depot_scripts": [
+            "docs/sources/2026-10-01/axes-niveaux-archive-v1.1/scripts/verif_paper1.py"
+          ],
+          "journaux": [
+            "docs/journaux/2026-12-09/verif_paper1.log"
+          ]
         },
         {
           "id": "q-004",
@@ -2306,16 +2320,23 @@
             "en": "What is the back structure made of?"
           },
           "r": {
-            "fr": "De deux tours de hauteur deux.",
-            "en": "Two towers of height two."
+            "fr": "De deux tours de hauteur deux. Le script imprime les préimages : T0 et T2 portent chacun une tour, T1 et T3 n'ont aucune préimage.",
+            "en": "Two towers of height two. The script prints the preimages: T0 and T2 each root a tower, T1 and T3 have no preimage."
           },
           "statut": {
-            "code": "article",
-            "brut": "[article]"
+            "code": "reproduit",
+            "brut": "[reproduit]",
+            "date": "2026-12-09"
           },
           "scripts": [],
           "lexique": [],
-          "source": "fiche Zenodo 24631961 (version 2.16) ; notes originales du dossier axes-notes-originales/"
+          "source": "fiche Zenodo 24631961 (version 2.16) ; notes originales du dossier axes-notes-originales/",
+          "depot_scripts": [
+            "docs/sources/2026-10-01/axes-niveaux-archive-v1.1/scripts/verif_paper1.py"
+          ],
+          "journaux": [
+            "docs/journaux/2026-12-09/verif_paper1.log"
+          ]
         },
         {
           "id": "q-005",
@@ -2358,12 +2379,21 @@
             "en": "A linear [1152, 13] code of minimum distance 288 on the triangle reading; the period 12 is itself constrained."
           },
           "statut": {
-            "code": "article",
-            "brut": "[article]"
+            "code": "reproduit",
+            "brut": "[reproduit]",
+            "date": "2026-12-09"
           },
           "scripts": [],
           "lexique": [],
-          "source": "fiche Zenodo 24631961 (version 2.16) ; notes originales du dossier axes-notes-originales/"
+          "source": "fiche Zenodo 24631961 (version 2.16) ; notes originales du dossier axes-notes-originales/",
+          "depot_scripts": [
+            "docs/sources/2026-10-01/axes-niveaux-archive-v1.1/scripts/verif_paper1.py",
+            "tools/verify_bicolore_axes_cles.mjs"
+          ],
+          "journaux": [
+            "docs/journaux/2026-12-09/verif_paper1.log",
+            "docs/journaux/2026-12-09/verify_bicolore_axes_cles.log"
+          ]
         },
         {
           "id": "q-007",
@@ -2381,37 +2411,21 @@
             "en": "Length 144, minimum distance 36; dimension 12 or 11 depending on the parity convention."
           },
           "statut": {
-            "code": "article",
-            "brut": "[article]"
+            "code": "reproduit",
+            "brut": "[reproduit]",
+            "date": "2026-12-09"
           },
           "scripts": [],
           "lexique": [
             "parite"
           ],
-          "source": "fiche Zenodo 24631961 (version 2.16) ; notes originales du dossier axes-notes-originales/"
-        },
-        {
-          "id": "q-008",
-          "theme": {
-            "fr": "Le code de contrôle",
-            "en": "The check code",
-            "code": "B"
-          },
-          "q": {
-            "fr": "La note B (lignes de niveau d'un mode propre) est-elle résumée ici ?",
-            "en": "Is note B (level lines of an eigenmode) summarised here?"
-          },
-          "r": {
-            "fr": "Pas encore : le résumé de la note B reste à compléter par l'auteur, hors de la fiche citée. Voir la page sur les lignes nodales pour le texte reçu le 4 décembre 2026.",
-            "en": "Not yet: the summary of note B remains to be completed by the author, outside the cited record. See the page on nodal lines for the text received on 4 December 2026."
-          },
-          "statut": {
-            "code": "ouvert",
-            "brut": "[ouvert]"
-          },
-          "scripts": [],
-          "lexique": [],
-          "source": "fiche Zenodo 24631961 (version 2.16) ; notes originales du dossier axes-notes-originales/"
+          "source": "fiche Zenodo 24631961 (version 2.16) ; notes originales du dossier axes-notes-originales/",
+          "depot_scripts": [
+            "docs/sources/2026-10-01/axes-niveaux-archive-v1.1/scripts/verif_paper1.py"
+          ],
+          "journaux": [
+            "docs/journaux/2026-12-09/verif_paper1.log"
+          ]
         }
       ],
       "mots_cles": [
@@ -3011,8 +3025,8 @@
             "en": "pairs of first-generation families, 12 × 12 grid"
           },
           "note": {
-            "fr": "La fiche dit que chaque énoncé est contrôlé par un script du dépôt Zenodo sur le catalogue d'axes publié ; ce script n'est pas copié dans ce dépôt.",
-            "en": "The record says each claim is checked by a script of the Zenodo deposit on the published axis catalogue; that script is not copied into this repository."
+            "fr": "Le script moire.py du dépôt Zenodo 22986645 (version 1.0.1) est copié octet pour octet dans docs/sources/2026-12-09/moire-zenodo-22986645/ ; relancé le 9 décembre 2026, il imprime 108/144 pour chacune des six paires de familles T0, et son journal est identique au journal déposé.",
+            "en": "The script moire.py of Zenodo deposit 22986645 (version 1.0.1) is copied byte for byte into docs/sources/2026-12-09/moire-zenodo-22986645/; rerun on 9 December 2026, it prints 108/144 for each of the six pairs of T0 families, and its log is identical to the deposited log."
           }
         }
       ],
@@ -3025,7 +3039,403 @@
         "one-object"
       ],
       "scripts": [],
-      "a_completer": []
+      "a_completer": [],
+      "questions": [
+        {
+          "id": "q-001",
+          "theme": {
+            "fr": "Ce qui est exact",
+            "en": "What is exact",
+            "code": "A"
+          },
+          "q": {
+            "fr": "De quoi traite la note « Parity Figures as Moiré » ?",
+            "en": "What is the note « Parity Figures as Moiré » about?"
+          },
+          "r": {
+            "fr": "Elle place la construction par parité des axes dans la théorie établie du moiré (Amidror) et sépare des énoncés qu'on confond souvent : ce qui est exact et ce qui ne l'est pas. Chaque affirmation est contrôlée par un script sur le catalogue d'axes publié.",
+            "en": "It places the axis parity construction inside the established theory of moiré (Amidror) and separates statements that are often run together: what is exact and what is not. Every claim is checked by a script on the published axis catalogue."
+          },
+          "statut": {
+            "code": "article",
+            "brut": "[article]"
+          },
+          "scripts": [],
+          "lexique": [],
+          "source": "fiche Zenodo 22986645 (version 1.0.1) et note « Parity Figures as Moiré » (parity-as-moire.md du dépôt)",
+          "section": {
+            "fr": "résumé",
+            "en": "abstract"
+          }
+        },
+        {
+          "id": "q-002",
+          "theme": {
+            "fr": "Ce qui est exact",
+            "en": "What is exact",
+            "code": "A"
+          },
+          "q": {
+            "fr": "La figure de parité est-elle un moiré multiplicatif ?",
+            "en": "Is the parity figure a multiplicative moiré?"
+          },
+          "r": {
+            "fr": "Oui, exactement : le ou exclusif sur {0, 1} est la multiplication sur {±1} (avec f ↦ 1 − 2f), donc la figure de parité d'une réunion de systèmes de bandes est le moiré multiplicatif de réseaux carrés de transmittance ±1, au sens du modèle d'Amidror. C'est une identité ; le script la contrôle sur les seize paires de familles T0 comme contrôle de l'implémentation.",
+            "en": "Yes, exactly: exclusive-or on {0, 1} is multiplication on {±1} (under f ↦ 1 − 2f), so the parity figure of a union of band systems is the multiplicative moiré of square gratings of transmittance ±1, in the sense of Amidror's model. It is an identity; the script checks it on the sixteen pairs of T0 families as a control of the implementation."
+          },
+          "statut": {
+            "code": "reproduit",
+            "brut": "[reproduit]",
+            "date": "2026-12-09"
+          },
+          "scripts": [],
+          "lexique": [
+            "parite"
+          ],
+          "source": "fiche Zenodo 22986645 (version 1.0.1) et note « Parity Figures as Moiré » (parity-as-moire.md du dépôt)",
+          "section": {
+            "fr": "§ 1",
+            "en": "section 1"
+          },
+          "depot_scripts": [
+            "docs/sources/2026-12-09/moire-zenodo-22986645/moire.py"
+          ],
+          "journaux": [
+            "docs/journaux/2026-12-09/moire.log"
+          ]
+        },
+        {
+          "id": "q-003",
+          "theme": {
+            "fr": "Ce qui ne l'est pas",
+            "en": "What is not",
+            "code": "B"
+          },
+          "q": {
+            "fr": "Deux transparents superposés produisent-ils la figure de parité ?",
+            "en": "Do two superposed transparencies produce the parity figure?"
+          },
+          "r": {
+            "fr": "Non. Un transparent a une transmittance dans {0, 1} : deux transparents superposés donnent la conjonction (ET) de deux réseaux, qui diffère de la parité sur 108 cases de 144 — trois sur quatre — pour chacune des six paires de familles T0 : 36 cases sombres pour la conjonction, 72 pour la parité.",
+            "en": "No. A transparency has transmittance in {0, 1}: two superposed transparencies give the conjunction (AND) of two gratings, which differs from the parity on 108 cells of 144 — three in four — for each of the six pairs of T0 families: 36 dark cells for the conjunction, 72 for the parity."
+          },
+          "statut": {
+            "code": "reproduit",
+            "brut": "[reproduit]",
+            "date": "2026-12-09"
+          },
+          "scripts": [],
+          "lexique": [],
+          "source": "fiche Zenodo 22986645 (version 1.0.1) et note « Parity Figures as Moiré » (parity-as-moire.md du dépôt)",
+          "section": {
+            "fr": "§ 2",
+            "en": "section 2"
+          },
+          "depot_scripts": [
+            "docs/sources/2026-12-09/moire-zenodo-22986645/moire.py"
+          ],
+          "journaux": [
+            "docs/journaux/2026-12-09/moire.log"
+          ]
+        },
+        {
+          "id": "q-004",
+          "theme": {
+            "fr": "Ce qui est exact",
+            "en": "What is exact",
+            "code": "A"
+          },
+          "q": {
+            "fr": "Deux réseaux de polariseurs produisent-ils la figure de parité ?",
+            "en": "Do two polariser gratings produce the parity figure?"
+          },
+          "r": {
+            "fr": "Oui, complémentée : avec des bandes de polariseur linéaire alternant 0° et 90°, la loi de Malus donne T = ½(1 + s₁s₂) = 1 − (f₁ ⊕ f₂), soit XNOR = 1 − XOR. Le script contrôle cette identité sur les données. Trois ou quatre réseaux ne se composent ainsi que deux à deux, ou par un réseau dont l'orientation code la parité courante.",
+            "en": "Yes, complemented: with strips of linear polariser alternating 0° and 90°, Malus's law gives T = ½(1 + s₁s₂) = 1 − (f₁ ⊕ f₂), that is XNOR = 1 − XOR. The script checks this identity on the data. Three or four gratings compose this way only pairwise, or by one grating whose orientation encodes the running parity."
+          },
+          "statut": {
+            "code": "reproduit",
+            "brut": "[reproduit]",
+            "date": "2026-12-09"
+          },
+          "scripts": [],
+          "lexique": [],
+          "source": "fiche Zenodo 22986645 (version 1.0.1) et note « Parity Figures as Moiré » (parity-as-moire.md du dépôt)",
+          "section": {
+            "fr": "§ 3",
+            "en": "section 3"
+          },
+          "depot_scripts": [
+            "docs/sources/2026-12-09/moire-zenodo-22986645/moire.py"
+          ],
+          "journaux": [
+            "docs/journaux/2026-12-09/moire.log"
+          ]
+        },
+        {
+          "id": "q-005",
+          "theme": {
+            "fr": "Ce qui ne l'est pas",
+            "en": "What is not",
+            "code": "B"
+          },
+          "q": {
+            "fr": "Le doublement est-il un harmonique des figures de parité ?",
+            "en": "Is the doubling a harmonic of the parity figures?"
+          },
+          "r": {
+            "fr": "Non. Le doublement e ↦ 2e est le deuxième harmonique de la porteuse cosinus dont les lignes de niveau sont les axes : φ(x) ↦ φ(2x), et le produit φ(x)φ(2x) n'a que les fréquences 1 et 3. Sur les figures c'est faux : une onde carrée n'a que des harmoniques impairs, de rapports 1, 0, 1/3, 0, 1/5, 0, ce que le script imprime.",
+            "en": "No. The doubling e ↦ 2e is the second harmonic of the cosine carrier whose level sets are the axes: φ(x) ↦ φ(2x), and the product φ(x)φ(2x) has only the frequencies 1 and 3. On the figures it is false: a square wave has odd harmonics only, in the ratios 1, 0, 1/3, 0, 1/5, 0, which the script prints."
+          },
+          "statut": {
+            "code": "reproduit",
+            "brut": "[reproduit]",
+            "date": "2026-12-09"
+          },
+          "scripts": [],
+          "lexique": [],
+          "source": "fiche Zenodo 22986645 (version 1.0.1) et note « Parity Figures as Moiré » (parity-as-moire.md du dépôt)",
+          "section": {
+            "fr": "§ 4",
+            "en": "section 4"
+          },
+          "depot_scripts": [
+            "docs/sources/2026-12-09/moire-zenodo-22986645/moire.py"
+          ],
+          "journaux": [
+            "docs/journaux/2026-12-09/moire.log"
+          ]
+        },
+        {
+          "id": "q-006",
+          "theme": {
+            "fr": "Ce qui est exact",
+            "en": "What is exact",
+            "code": "A"
+          },
+          "q": {
+            "fr": "Que place la note dans la théorie du moiré ?",
+            "en": "What does the note place in moiré theory?"
+          },
+          "r": {
+            "fr": "Le moiré multiplicatif d'Amidror modélise la superposition de couches de transmittance tₖ par le produit ∏ tₖ et lit le moiré dans le spectre du produit. Avec tₖ = sₖ, ce produit est la figure de parité ; les figures de la construction sont donc le moiré multiplicatif de deux, trois ou quatre réseaux carrés de transmittance signée.",
+            "en": "Amidror's multiplicative moiré models the superposition of layers of transmittance tₖ by the product ∏ tₖ and reads the moiré in the spectrum of the product. With tₖ = sₖ, this product is the parity figure; the figures of the construction are thus the multiplicative moiré of two, three or four square gratings of signed transmittance."
+          },
+          "statut": {
+            "code": "article",
+            "brut": "[article]"
+          },
+          "scripts": [],
+          "lexique": [],
+          "source": "fiche Zenodo 22986645 (version 1.0.1) et note « Parity Figures as Moiré » (parity-as-moire.md du dépôt)",
+          "section": {
+            "fr": "§ 1",
+            "en": "section 1"
+          }
+        },
+        {
+          "id": "q-007",
+          "theme": {
+            "fr": "Portée et limites",
+            "en": "Scope and limits",
+            "code": "C"
+          },
+          "q": {
+            "fr": "Que démontre la note de nouveau ?",
+            "en": "What does the note prove that is new?"
+          },
+          "r": {
+            "fr": "Rien : elle place une construction dans une théorie établie, dit lesquels de ses énoncés sont des identités (§ 1, § 3) et lesquels sont faux tels qu'on les formule d'habitude (§ 2, seconde moitié du § 4), puis s'arrête. Aucun réseau n'a été imprimé et aucun polariseur découpé.",
+            "en": "Nothing: it places one construction inside an established theory, says which of its statements are identities (sections 1 and 3) and which are false as commonly phrased (section 2, second half of section 4), and stops. No grating was printed and no polariser cut."
+          },
+          "statut": {
+            "code": "limite",
+            "brut": "[limite]"
+          },
+          "scripts": [],
+          "lexique": [],
+          "source": "fiche Zenodo 22986645 (version 1.0.1) et note « Parity Figures as Moiré » (parity-as-moire.md du dépôt)",
+          "section": {
+            "fr": "§ 5",
+            "en": "section 5"
+          }
+        },
+        {
+          "id": "q-008",
+          "theme": {
+            "fr": "Portée et limites",
+            "en": "Scope and limits",
+            "code": "C"
+          },
+          "q": {
+            "fr": "Quelle mesure la note propose-t-elle ?",
+            "en": "What measurement does the note suggest?"
+          },
+          "r": {
+            "fr": "Deux réseaux de polariseurs découpés dans les familles T0, vus contre une table lumineuse : ils montreraient les quinze images du métier, sans leurs teintes, une paire à la fois. Elle coûte une feuille de film polarisant et un après-midi ; elle n'a pas été faite.",
+            "en": "Two polariser gratings cut from the T0 families, viewed against a light box: they would show the fifteen images of the loom, minus their tints, one pair at a time. It costs a sheet of polarising film and an afternoon; it has not been done."
+          },
+          "statut": {
+            "code": "ouvert",
+            "brut": "[ouvert]"
+          },
+          "scripts": [],
+          "lexique": [],
+          "source": "fiche Zenodo 22986645 (version 1.0.1) et note « Parity Figures as Moiré » (parity-as-moire.md du dépôt)",
+          "section": {
+            "fr": "§ 5",
+            "en": "section 5"
+          }
+        },
+        {
+          "id": "q-009",
+          "theme": {
+            "fr": "Portée et limites",
+            "en": "Scope and limits",
+            "code": "C"
+          },
+          "q": {
+            "fr": "Sous quelles licences la note est-elle déposée ?",
+            "en": "Under which licences is the note deposited?"
+          },
+          "r": {
+            "fr": "Texte et figures sous CC BY 4.0 ; code sous AGPL v3, licence commerciale sur demande.",
+            "en": "Text and figures under CC BY 4.0; code under AGPL v3, commercial licence on request."
+          },
+          "statut": {
+            "code": "rapporte",
+            "brut": "[rapporte]"
+          },
+          "scripts": [],
+          "lexique": [],
+          "source": "fiche Zenodo 22986645 (version 1.0.1) et note « Parity Figures as Moiré » (parity-as-moire.md du dépôt)"
+        }
+      ],
+      "mots_cles": [
+        {
+          "terme": {
+            "fr": "moiré",
+            "en": "moiré",
+            "es": "muaré"
+          },
+          "categorie": "standard",
+          "synonymes": [
+            "phénomène de moiré",
+            "moire pattern",
+            "moiré pattern"
+          ]
+        },
+        {
+          "terme": {
+            "fr": "moiré multiplicatif",
+            "en": "multiplicative moiré"
+          },
+          "categorie": "standard",
+          "synonymes": [
+            "superposition multiplicative",
+            "produit de transmittances",
+            "Amidror"
+          ]
+        },
+        {
+          "terme": {
+            "fr": "parité",
+            "en": "parity"
+          },
+          "categorie": "vocabulaire",
+          "synonymes": [
+            "règle de parité",
+            "ou exclusif",
+            "XOR",
+            "exclusive or"
+          ],
+          "lexique": "parite"
+        },
+        {
+          "terme": {
+            "fr": "figure de parité",
+            "en": "parity figure"
+          },
+          "categorie": "vocabulaire",
+          "synonymes": [
+            "union de systèmes de bandes",
+            "parity of band systems"
+          ]
+        },
+        {
+          "terme": {
+            "fr": "transparents superposés",
+            "en": "superposed transparencies"
+          },
+          "categorie": "corpus",
+          "synonymes": [
+            "conjonction ET",
+            "108 cases sur 144",
+            "two transparencies",
+            "AND of gratings"
+          ]
+        },
+        {
+          "terme": {
+            "fr": "polariseurs 0°/90°",
+            "en": "polarisers 0°/90°"
+          },
+          "categorie": "standard",
+          "synonymes": [
+            "loi de Malus",
+            "Malus's law",
+            "XNOR",
+            "réseaux de polariseurs",
+            "polariser gratings"
+          ]
+        },
+        {
+          "terme": {
+            "fr": "onde carrée",
+            "en": "square wave"
+          },
+          "categorie": "standard",
+          "synonymes": [
+            "harmoniques impairs",
+            "odd harmonics",
+            "réseau carré"
+          ]
+        },
+        {
+          "terme": {
+            "fr": "porteuse cosinus",
+            "en": "cosine carrier"
+          },
+          "categorie": "standard",
+          "synonymes": [
+            "deuxième harmonique",
+            "second harmonic",
+            "doublement de l'écart"
+          ]
+        },
+        {
+          "terme": {
+            "fr": "familles T0",
+            "en": "T0 families"
+          },
+          "categorie": "vocabulaire",
+          "synonymes": [
+            "familles de première génération",
+            "first-generation families"
+          ]
+        },
+        {
+          "terme": {
+            "fr": "les figures de parité sont-elles un moiré",
+            "en": "are parity figures a moiré"
+          },
+          "categorie": "requete",
+          "synonymes": [
+            "parity as moiré",
+            "parité et moiré"
+          ]
+        }
+      ]
     },
     {
       "id": "unified-patterns-v219",
@@ -6031,7 +6441,7 @@
       "scripts": [],
       "a_completer": [
         "date de rédaction, version et statut de publication",
-        "nom du script du dépôt qui reproduit chaque correspondance (non fourni avec le texte)",
+        "nom du script du dépôt qui reproduit chaque correspondance : tools/verify_cymatique_plate_modes.mjs relancé le 9 décembre 2026 ; l'auteur confirme que c'est le script visé",
         "DOI éventuel"
       ],
       "questions": [
@@ -6056,7 +6466,11 @@
           },
           "scripts": [],
           "lexique": [],
-          "source": "texte « lignes nodales » reçu de l'auteur le 4 décembre 2026"
+          "source": "texte « lignes nodales » reçu de l'auteur le 4 décembre 2026",
+          "section": {
+            "fr": "section « Ce que cet article établit »",
+            "en": "section “What this article establishes”"
+          }
         },
         {
           "id": "q-002",
@@ -6070,16 +6484,28 @@
             "en": "Which correspondences are stated to be exact?"
           },
           "r": {
-            "fr": "Trois, vérifiées au pixel près : écart 0 et mode (2,2) à bords fixes ; écarts 0 et 3 et mode (4,4) à bords fixes ; écarts 1,5 et 4,5 et mode (4,4) à bords libres.",
-            "en": "Three, checked to the pixel: offset 0 and mode (2,2) with fixed edges; offsets 0 and 3 and mode (4,4) with fixed edges; offsets 1.5 and 4.5 and mode (4,4) with free edges."
+            "fr": "Trois, vérifiées au pixel près : écart 0 et mode (2,2) à bords fixes ; écarts 0 et 3 et mode (4,4) à bords fixes ; écarts 1,5 et 4,5 et mode (4,4) à bords libres. Le script compare, triangle par triangle, le motif engendré au signe de la fonction propre : 0 écart sur 1 152 pour chacune des trois ; le contrôle --essai (un triangle inversé) échoue bien.",
+            "en": "Three, checked to the pixel: offset 0 and mode (2,2) with fixed edges; offsets 0 and 3 and mode (4,4) with fixed edges; offsets 1.5 and 4.5 and mode (4,4) with free edges. The script compares, triangle by triangle, the generated pattern with the sign of the eigenfunction: 0 differences out of 1,152 for each of the three; the --essai control (one triangle flipped) does fail."
           },
           "statut": {
-            "code": "article",
-            "brut": "[article]"
+            "code": "reproduit",
+            "brut": "[reproduit]",
+            "date": "2026-12-09"
           },
           "scripts": [],
           "lexique": [],
-          "source": "texte « lignes nodales » reçu de l'auteur le 4 décembre 2026"
+          "source": "texte « lignes nodales » reçu de l'auteur le 4 décembre 2026",
+          "depot_scripts": [
+            "tools/verify_cymatique_plate_modes.mjs"
+          ],
+          "journaux": [
+            "docs/journaux/2026-12-09/verify_cymatique_plate_modes.log",
+            "docs/journaux/2026-12-09/verify_cymatique_plate_modes-essai.log"
+          ],
+          "section": {
+            "fr": "section « Ce que cet article établit »",
+            "en": "section “What this article establishes”"
+          }
         },
         {
           "id": "q-003",
@@ -6104,7 +6530,11 @@
           "lexique": [
             "mut-mutant"
           ],
-          "source": "texte « lignes nodales » reçu de l'auteur le 4 décembre 2026"
+          "source": "texte « lignes nodales » reçu de l'auteur le 4 décembre 2026",
+          "section": {
+            "fr": "section « La mutation est une condition au bord »",
+            "en": "section “The mutation is a boundary condition”"
+          }
         },
         {
           "id": "q-004",
@@ -6127,7 +6557,11 @@
           },
           "scripts": [],
           "lexique": [],
-          "source": "texte « lignes nodales » reçu de l'auteur le 4 décembre 2026"
+          "source": "texte « lignes nodales » reçu de l'auteur le 4 décembre 2026",
+          "section": {
+            "fr": "section « Une seule onde, sept coupes »",
+            "en": "section “One wave, seven cuts”"
+          }
         },
         {
           "id": "q-005",
@@ -6141,16 +6575,27 @@
             "en": "What does the formula f = 128 k² say?"
           },
           "r": {
-            "fr": "C'est la loi de fréquence d'une plaque appuyée ; elle place le mode fondamental (2,2) à 256 Hz.",
-            "en": "It is the frequency law of a simply supported plate; it places the fundamental mode (2,2) at 256 Hz."
+            "fr": "C'est la loi de fréquence d'une plaque appuyée ; elle place le mode fondamental (2,2) à 256 Hz. Le script mesure k² = 2 pour le mode (2,2), soit 256 Hz, et k² = 8 pour le mode (4,4), soit 1 024 Hz.",
+            "en": "It is the frequency law of a simply supported plate; it places the fundamental mode (2,2) at 256 Hz. The script measures k² = 2 for mode (2,2), i.e. 256 Hz, and k² = 8 for mode (4,4), i.e. 1,024 Hz."
           },
           "statut": {
-            "code": "article",
-            "brut": "[article]"
+            "code": "reproduit",
+            "brut": "[reproduit]",
+            "date": "2026-12-09"
           },
           "scripts": [],
           "lexique": [],
-          "source": "texte « lignes nodales » reçu de l'auteur le 4 décembre 2026"
+          "source": "texte « lignes nodales » reçu de l'auteur le 4 décembre 2026",
+          "depot_scripts": [
+            "tools/verify_cymatique_plate_modes.mjs"
+          ],
+          "journaux": [
+            "docs/journaux/2026-12-09/verify_cymatique_plate_modes.log"
+          ],
+          "section": {
+            "fr": "section « La fréquence n'est pas une convention »",
+            "en": "section “The frequency is not a convention”"
+          }
         },
         {
           "id": "q-006",
@@ -6168,12 +6613,16 @@
             "en": "No, the text says so: the sign of a product of sines is a checkerboard."
           },
           "statut": {
-            "code": "article",
-            "brut": "[article]"
+            "code": "limite",
+            "brut": "[limite]"
           },
           "scripts": [],
           "lexique": [],
-          "source": "texte « lignes nodales » reçu de l'auteur le 4 décembre 2026"
+          "source": "texte « lignes nodales » reçu de l'auteur le 4 décembre 2026",
+          "section": {
+            "fr": "section « Ce que cet article n'établit pas »",
+            "en": "section “What this article does not establish”"
+          }
         },
         {
           "id": "q-007",
@@ -6191,12 +6640,16 @@
             "en": "No: they follow another architecture, according to the text."
           },
           "statut": {
-            "code": "article",
-            "brut": "[article]"
+            "code": "limite",
+            "brut": "[limite]"
           },
           "scripts": [],
           "lexique": [],
-          "source": "texte « lignes nodales » reçu de l'auteur le 4 décembre 2026"
+          "source": "texte « lignes nodales » reçu de l'auteur le 4 décembre 2026",
+          "section": {
+            "fr": "section « Ce que cet article n'établit pas »",
+            "en": "section “What this article does not establish”"
+          }
         },
         {
           "id": "q-008",
@@ -6210,16 +6663,55 @@
             "en": "Was any physical measurement made?"
           },
           "r": {
-            "fr": "Aucune mesure physique n'a été faite ; les correspondances sont calculées. Le statut de publication, la date et le script reproduisant chaque correspondance ne sont pas encore fournis.",
-            "en": "No physical measurement was made; the correspondences are computed. The publication status, the date and the script reproducing each correspondence are not yet provided."
+            "fr": "Aucune mesure physique n'a été conduite : rien n'a été vibré, mesuré ni entendu. La correspondance est exacte ; son interprétation physique reste à valider par l'expérience.",
+            "en": "No physical measurement was made: nothing was vibrated, measured or heard. The correspondence is exact; its physical interpretation remains to be validated by experiment."
           },
           "statut": {
-            "code": "ouvert",
-            "brut": "[ouvert]"
+            "code": "limite",
+            "brut": "[limite]"
           },
           "scripts": [],
           "lexique": [],
-          "source": "texte « lignes nodales » reçu de l'auteur le 4 décembre 2026"
+          "source": "texte « lignes nodales » reçu de l'auteur le 4 décembre 2026",
+          "section": {
+            "fr": "section « Ce que cet article n'établit pas »",
+            "en": "section “What this article does not establish”"
+          }
+        },
+        {
+          "id": "q-009",
+          "theme": {
+            "fr": "Vérification",
+            "en": "Verification",
+            "code": "C"
+          },
+          "q": {
+            "fr": "Quel script reproduit chaque correspondance ?",
+            "en": "Which script reproduces each correspondence?"
+          },
+          "r": {
+            "fr": "Le texte dit que chaque correspondance se reproduit par un script du dépôt qui rend l'écart en nombre de triangles différents sur 1 152, sans le nommer. Le script du dépôt dont l'en-tête décrit cette comparaison est tools/verify_cymatique_plate_modes.mjs ; il est relancé ici et rend 0 écart pour les trois correspondances. L'auteur doit confirmer que c'est le script visé. Les sept coupes de cos(πx/3) et la correspondance entre mutation et condition au bord ne sont pas relancées par lui.",
+            "en": "The text says each correspondence is reproduced by a script of the repository that returns the difference as a number of differing triangles out of 1,152, without naming it. The repository script whose header describes this comparison is tools/verify_cymatique_plate_modes.mjs; it is rerun here and returns 0 differences for the three correspondences. The author must confirm it is the script meant. The seven cuts of cos(πx/3) and the match between mutation and boundary condition are not rerun by it."
+          },
+          "statut": {
+            "code": "reproduit",
+            "brut": "[reproduit]",
+            "date": "2026-12-09"
+          },
+          "scripts": [],
+          "lexique": [],
+          "source": "texte « lignes nodales » reçu de l'auteur le 4 décembre 2026",
+          "depot_scripts": [
+            "tools/verify_cymatique_plate_modes.mjs"
+          ],
+          "journaux": [
+            "docs/journaux/2026-12-09/verify_cymatique_plate_modes.log",
+            "docs/journaux/2026-12-09/verify_cymatique_plate_modes-essai.log"
+          ],
+          "section": {
+            "fr": "section « Vérification »",
+            "en": "section “Verification”"
+          }
         }
       ],
       "mots_cles": [
@@ -6381,7 +6873,7 @@
       "scripts": [],
       "a_completer": [
         "statut de publication et DOI",
-        "scripts de vérification (non fournis avec le PDF)",
+        "scripts de vérification : verif_paper1.py, niveaux_v2.py et codes_cles.py (archive axes-niveaux-archive-v1.1) relancés le 9 décembre 2026 ; l'auteur confirme qu'ils sont bien ceux du § 9",
         "date exacte de la version 1.1"
       ],
       "questions": [
@@ -6406,7 +6898,11 @@
           },
           "scripts": [],
           "lexique": [],
-          "source": "texte « A vocabulary of axes » version 1.1 d'octobre 2026"
+          "source": "texte « A vocabulary of axes » version 1.1 d'octobre 2026",
+          "section": {
+            "fr": "résumé et § 1–2",
+            "en": "abstract and sections 1–2"
+          }
         },
         {
           "id": "q-002",
@@ -6429,7 +6925,11 @@
           },
           "scripts": [],
           "lexique": [],
-          "source": "texte « A vocabulary of axes » version 1.1 d'octobre 2026"
+          "source": "texte « A vocabulary of axes » version 1.1 d'octobre 2026",
+          "section": {
+            "fr": "§ 2 (définition)",
+            "en": "section 2 (definition)"
+          }
         },
         {
           "id": "q-003",
@@ -6443,19 +6943,30 @@
             "en": "Why are only two levels posited?"
           },
           "r": {
-            "fr": "Un niveau fixé par le doublement n'a pas d'antécédent hors de lui-même : il ne peut être engendré et doit être posé. Il y en a exactement deux, 0° et 120°, le second parce que 3 divise 12.",
-            "en": "A level fixed by the doubling has no preimage outside itself: it cannot be generated and must be posited. There are exactly two, 0° and 120°, the second because 3 divides 12."
+            "fr": "Un niveau fixé par le doublement n'a pas d'antécédent hors de lui-même : il ne peut être engendré et doit être posé. Il y en a exactement deux, 0° et 120°, le second parce que 3 divise 12. Le script relancé retrouve, pour la période 12, le niveau 0° et le niveau fixe non nul d'écart 4 (120°), seul niveau fixe non nul.",
+            "en": "A level fixed by the doubling has no preimage outside itself: it cannot be generated and must be posited. There are exactly two, 0° and 120°, the second because 3 divides 12. The rerun script finds, for period 12, the level 0° and the single non-zero fixed level at offset 4 (120°)."
           },
           "statut": {
-            "code": "article",
-            "brut": "[article]"
+            "code": "reproduit",
+            "brut": "[reproduit]",
+            "date": "2026-12-09"
           },
           "scripts": [],
           "lexique": [
             "niveau",
             "tiers-sectoriels"
           ],
-          "source": "texte « A vocabulary of axes » version 1.1 d'octobre 2026"
+          "source": "texte « A vocabulary of axes » version 1.1 d'octobre 2026",
+          "depot_scripts": [
+            "docs/sources/2026-10-01/axes-niveaux-archive-v1.1/scripts/verif_paper1.py"
+          ],
+          "journaux": [
+            "docs/journaux/2026-12-09/verif_paper1.log"
+          ],
+          "section": {
+            "fr": "§ 2 et § 6 (théorème 8)",
+            "en": "sections 2 and 6 (Theorem 8)"
+          }
         },
         {
           "id": "q-004",
@@ -6469,16 +6980,27 @@
             "en": "In how many steps does the vocabulary close?"
           },
           "r": {
-            "fr": "L'orthogonal se ferme en deux pas sur 24 écarts, union des huit familles orthogonales ; le diagonal se ferme en trois pas, aussi sur 24.",
-            "en": "The orthogonal vocabulary closes in two steps on 24 offsets, the union of the eight orthogonal families; the diagonal one closes in three steps, also on 24."
+            "fr": "L'orthogonal se ferme en deux pas sur 24 écarts, union des huit familles orthogonales ; le diagonal se ferme en trois pas, aussi sur 24. Tailles imprimées par le script : 6, 12, 24 (orthogonal) et 7, 14, 20, 24 (diagonal).",
+            "en": "The orthogonal vocabulary closes in two steps on 24 offsets, the union of the eight orthogonal families; the diagonal one closes in three steps, also on 24. Sizes printed by the script: 6, 12, 24 (orthogonal) and 7, 14, 20, 24 (diagonal)."
           },
           "statut": {
-            "code": "article",
-            "brut": "[article]"
+            "code": "reproduit",
+            "brut": "[reproduit]",
+            "date": "2026-12-09"
           },
           "scripts": [],
           "lexique": [],
-          "source": "texte « A vocabulary of axes » version 1.1 d'octobre 2026"
+          "source": "texte « A vocabulary of axes » version 1.1 d'octobre 2026",
+          "depot_scripts": [
+            "docs/sources/2026-10-01/axes-niveaux-archive-v1.1/scripts/verif_paper1.py"
+          ],
+          "journaux": [
+            "docs/journaux/2026-12-09/verif_paper1.log"
+          ],
+          "section": {
+            "fr": "§ 2 (théorèmes 1 et 2)",
+            "en": "section 2 (Theorems 1 and 2)"
+          }
         },
         {
           "id": "q-005",
@@ -6492,8 +7014,8 @@
             "en": "How does it relate to the fifteen families of a hand-fixed system?"
           },
           "r": {
-            "fr": "La première génération (quatre familles) donne, une à une, les quinze familles d'un système de motifs fixé à la main ; la vérification sur les soixante images publiées réussit soixante fois sur soixante.",
-            "en": "The first generation (four families) gives, one by one, the fifteen families of a hand-fixed pattern system; the check on the sixty published images succeeds sixty times out of sixty."
+            "fr": "La première génération (quatre familles) donne, une à une, les quinze familles d'un système de motifs fixé à la main ; la vérification sur les soixante images publiées réussit soixante fois sur soixante. Cette vérification sur les images publiées n'a pas été relancée le 9 décembre 2026 : le dossier des PDF d'axes n'est pas dans le dépôt.",
+            "en": "The first generation (four families) gives, one by one, the fifteen families of a hand-fixed pattern system; the check on the sixty published images succeeds sixty times out of sixty. This check against the published images was not rerun on 9 December 2026: the folder of axis PDFs is not in the repository."
           },
           "statut": {
             "code": "article",
@@ -6501,7 +7023,11 @@
           },
           "scripts": [],
           "lexique": [],
-          "source": "texte « A vocabulary of axes » version 1.1 d'octobre 2026"
+          "source": "texte « A vocabulary of axes » version 1.1 d'octobre 2026",
+          "section": {
+            "fr": "§ 2.1",
+            "en": "section 2.1"
+          }
         },
         {
           "id": "q-006",
@@ -6511,22 +7037,33 @@
             "code": "B"
           },
           "q": {
-            "fr": "Que vaut le critère de réversibilité de la règle de parité ?",
-            "en": "What does the reversibility criterion of the parity rule give?"
+            "fr": "Que décide le critère vérifié sur les 65 535 accords ?",
+            "en": "What does the criterion checked on the 65,535 chords decide?"
           },
           "r": {
-            "fr": "Le texte donne un critère explicite, vérifié sur les 65 535 sous-ensembles, pour la réversibilité de la règle de parité.",
-            "en": "The text gives an explicit criterion, checked on the 65,535 subsets, for the reversibility of the parity rule."
+            "fr": "Il décide quand itérer le doublement fait sortir du vocabulaire : l'image d'un accord par le doublement sort du vocabulaire si et seulement si l'accord contient T0 YANG MUT ou T1 YANG. Le script le vérifie sur les 65 535 accords, sans contre-exemple ; 719 accords sont harmoniquement clos.",
+            "en": "It decides when iterating the doubling leaves the vocabulary: the image of a chord under the doubling leaves the vocabulary if and only if the chord contains T0 YANG MUT or T1 YANG. The script checks it on all 65,535 chords, with no counterexample; 719 chords are harmonically closed."
           },
           "statut": {
-            "code": "article",
-            "brut": "[article]"
+            "code": "reproduit",
+            "brut": "[reproduit]",
+            "date": "2026-12-09"
           },
           "scripts": [],
-          "lexique": [
-            "parite"
+          "lexique": [],
+          "source": "texte « A vocabulary of axes » version 1.1 d'octobre 2026",
+          "depot_scripts": [
+            "docs/sources/2026-10-01/axes-niveaux-archive-v1.1/scripts/verif_paper1.py",
+            "tools/verif_axes.py"
           ],
-          "source": "texte « A vocabulary of axes » version 1.1 d'octobre 2026"
+          "journaux": [
+            "docs/journaux/2026-12-09/verif_paper1.log",
+            "docs/journaux/2026-12-09/verif_axes.log"
+          ],
+          "section": {
+            "fr": "§ 4 (théorème 4)",
+            "en": "section 4 (Theorem 4)"
+          }
         },
         {
           "id": "q-007",
@@ -6540,16 +7077,29 @@
             "en": "Which linear check codes does the text give?"
           },
           "r": {
-            "fr": "Deux : [1152, 13] de distance minimale 288 (lecture triangulaire) et [144, 12] de distance 36 (cellule carrée).",
-            "en": "Two: [1152, 13] with minimum distance 288 (triangular reading) and [144, 12] with distance 36 (square cell)."
+            "fr": "Deux : [1152, 13] de distance minimale 288 (lecture triangulaire) et [144, 12] de distance 36 (cellule carrée). Pour la lecture par cellule, le script imprime le rang 12 sans ancrage et 11 avec l'ancrage de la région de référence claire.",
+            "en": "Two: [1152, 13] with minimum distance 288 (triangular reading) and [144, 12] with distance 36 (square cell). For the cell reading, the script prints rank 12 without anchoring and 11 with the light reference region anchored."
           },
           "statut": {
-            "code": "article",
-            "brut": "[article]"
+            "code": "reproduit",
+            "brut": "[reproduit]",
+            "date": "2026-12-09"
           },
           "scripts": [],
           "lexique": [],
-          "source": "texte « A vocabulary of axes » version 1.1 d'octobre 2026"
+          "source": "texte « A vocabulary of axes » version 1.1 d'octobre 2026",
+          "depot_scripts": [
+            "docs/sources/2026-10-01/axes-niveaux-archive-v1.1/scripts/verif_paper1.py",
+            "tools/verify_bicolore_axes_cles.mjs"
+          ],
+          "journaux": [
+            "docs/journaux/2026-12-09/verif_paper1.log",
+            "docs/journaux/2026-12-09/verify_bicolore_axes_cles.log"
+          ],
+          "section": {
+            "fr": "§ 5.4 (théorème 6)",
+            "en": "section 5.4 (Theorem 6)"
+          }
         },
         {
           "id": "q-008",
@@ -6559,20 +7109,148 @@
             "code": "B"
           },
           "q": {
-            "fr": "Les scripts de vérification sont-ils publiés ?",
-            "en": "Are the check scripts published?"
+            "fr": "Les nombres de l'article sont-ils reproductibles par des scripts ?",
+            "en": "Can the numbers of the paper be reproduced by scripts?"
           },
           "r": {
-            "fr": "Pas avec le PDF : les scripts de vérification, le statut de publication, le DOI et la date exacte de la version 1.1 restent à compléter par l'auteur.",
-            "en": "Not with the PDF: the check scripts, the publication status, the DOI and the exact date of version 1.1 remain to be completed by the author."
+            "fr": "Le § 9 dit que chaque nombre est imprimé par un script qui lit les sources vectorielles publiées. Le dépôt contient, dans l'archive axes-niveaux-archive-v1.1, verif_paper1.py, niveaux_v2.py et codes_cles.py, et verif_axes.py dans tools/ ; les trois premiers sont relancés ici. Le statut de publication, le DOI et la date exacte de la version 1.1 restent à compléter par l'auteur.",
+            "en": "Section 9 says every number is printed by a script that reads the published vector sources. The repository holds, in the axes-niveaux-archive-v1.1 archive, verif_paper1.py, niveaux_v2.py and codes_cles.py, and verif_axes.py in tools/; they are rerun here. The publication status, the DOI and the exact date of version 1.1 remain to be completed by the author."
           },
           "statut": {
-            "code": "ouvert",
-            "brut": "[ouvert]"
+            "code": "article",
+            "brut": "[article]"
           },
           "scripts": [],
           "lexique": [],
-          "source": "texte « A vocabulary of axes » version 1.1 d'octobre 2026"
+          "source": "texte « A vocabulary of axes » version 1.1 d'octobre 2026",
+          "section": {
+            "fr": "§ 9",
+            "en": "section 9"
+          }
+        },
+        {
+          "id": "q-009",
+          "theme": {
+            "fr": "Vérifications et codes",
+            "en": "Checks and codes",
+            "code": "B"
+          },
+          "q": {
+            "fr": "L'application des axes aux figures est-elle réversible ?",
+            "en": "Is the map from axes to figures reversible?"
+          },
+          "r": {
+            "fr": "La règle de parité est injective sur les systèmes de bandes ; sur les planches testées, une figure détermine l'accord qui l'a produite, aux trois relations près que satisfont les familles. L'article précise que ce n'est vrai sans réserve que pour les systèmes de bandes.",
+            "en": "The parity rule is injective on band systems; on the plates tested, a figure determines the chord that produced it, up to the three relations the families satisfy. The paper states that this holds without qualification only for band systems."
+          },
+          "statut": {
+            "code": "article",
+            "brut": "[article]"
+          },
+          "scripts": [],
+          "lexique": [
+            "parite"
+          ],
+          "source": "texte « A vocabulary of axes » version 1.1 d'octobre 2026",
+          "section": {
+            "fr": "§ 5.2 (théorèmes 5 et 7)",
+            "en": "section 5.2 (Theorems 5 and 7)"
+          }
+        },
+        {
+          "id": "q-010",
+          "theme": {
+            "fr": "Vérifications et codes",
+            "en": "Checks and codes",
+            "code": "B"
+          },
+          "q": {
+            "fr": "Que change la seconde découpe de la version 1.1 ?",
+            "en": "What does the second cut of version 1.1 change?"
+          },
+          "r": {
+            "fr": "Douze éléments, YA1–YA6 et AY1–AY6, partitionnent les 288 diagonales de cellule et donnent un générateur par nœud de l'arbre du doublement. Le code passe de [1152, 13, 288] à [1152, 15, 288] sur C8 et de [144, 12, 36] à [144, 14, 36] sur C1 ; la mutation est le décalage e ↦ e + 3 aussi sur les diagonales. Le script imprime aussi le compte 127 = 2⁷ − 1 de cordes réunions de niveaux complets.",
+            "en": "Twelve elements, YA1–YA6 and AY1–AY6, partition the 288 cell diagonals and give one generator per node of the doubling tree. The code passes from [1152, 13, 288] to [1152, 15, 288] on C8 and from [144, 12, 36] to [144, 14, 36] on C1; the mutation is the shift e ↦ e + 3 on the diagonals as well. The script also prints the count 127 = 2⁷ − 1 of chords that are unions of complete levels."
+          },
+          "statut": {
+            "code": "reproduit",
+            "brut": "[reproduit]",
+            "date": "2026-12-09"
+          },
+          "scripts": [],
+          "lexique": [],
+          "source": "texte « A vocabulary of axes » version 1.1 d'octobre 2026",
+          "depot_scripts": [
+            "docs/sources/2026-10-01/axes-niveaux-archive-v1.1/scripts/niveaux_v2.py"
+          ],
+          "journaux": [
+            "docs/journaux/2026-12-09/niveaux_v2.log"
+          ],
+          "section": {
+            "fr": "§ 5.5 (proposition 3, théorème 9)",
+            "en": "section 5.5 (Proposition 3, Theorem 9)"
+          }
+        },
+        {
+          "id": "q-011",
+          "theme": {
+            "fr": "Vérifications et codes",
+            "en": "Checks and codes",
+            "code": "B"
+          },
+          "q": {
+            "fr": "La période 12 est-elle un choix ?",
+            "en": "Is the period 12 a choice?"
+          },
+          "r": {
+            "fr": "Non, elle est contrainte : la descente par doublement se termine sans cycle exactement pour N = 2ᵃ ou 3·2ᵃ, et un niveau fixe non trivial existe exactement quand 3 divise N. Exiger en plus une profondeur d'au moins deux laisse 12, 24, 48. Le script énumère tous les N ≤ 48.",
+            "en": "No, it is constrained: the descent under doubling terminates without a cycle exactly for N = 2ᵃ or 3·2ᵃ, and a non-trivial fixed level exists exactly when 3 divides N. Requiring in addition a depth of at least two leaves 12, 24, 48. The script enumerates every N ≤ 48."
+          },
+          "statut": {
+            "code": "reproduit",
+            "brut": "[reproduit]",
+            "date": "2026-12-09"
+          },
+          "scripts": [],
+          "lexique": [],
+          "source": "texte « A vocabulary of axes » version 1.1 d'octobre 2026",
+          "depot_scripts": [
+            "docs/sources/2026-10-01/axes-niveaux-archive-v1.1/scripts/verif_paper1.py"
+          ],
+          "journaux": [
+            "docs/journaux/2026-12-09/verif_paper1.log"
+          ],
+          "section": {
+            "fr": "§ 6 (théorème 8)",
+            "en": "section 6 (Theorem 8)"
+          }
+        },
+        {
+          "id": "q-012",
+          "theme": {
+            "fr": "Vérifications et codes",
+            "en": "Checks and codes",
+            "code": "B"
+          },
+          "q": {
+            "fr": "Que l'article ne prétend-il pas ?",
+            "en": "What does the paper not claim?"
+          },
+          "r": {
+            "fr": "C'est une base de travail : l'auteur ne revendique aucune profondeur pour la construction, ne fait aucune affirmation physique, et ne règle pas la question de savoir pourquoi le doublement serait l'opération. Les comptes du § 2 dépendent de l'origine choisie et n'ont pas de sens hors du système qui les définit.",
+            "en": "It is a working basis: the author claims no depth for the construction, makes no physical claim, and does not settle why the doubling should be the operation. The counts of section 2 depend on the origin chosen and carry no meaning outside the system that defines them."
+          },
+          "statut": {
+            "code": "limite",
+            "brut": "[limite]"
+          },
+          "scripts": [],
+          "lexique": [],
+          "source": "texte « A vocabulary of axes » version 1.1 d'octobre 2026",
+          "section": {
+            "fr": "§ 7",
+            "en": "section 7"
+          }
         }
       ],
       "mots_cles": [

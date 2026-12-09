@@ -1,5 +1,5 @@
 <!DOCTYPE html><html lang="fr"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Questions : Les axes sont des lignes nodales : correspondance entre le système de motifs et les modes propres d&#39;une plaque carrée — Anibal Amiot</title><meta name="description" content="8 questions sur « Les axes sont des lignes nodales : correspondance entre le système de motifs et les modes propres d&#39;une plaque carrée » (Anibal Edelberto Amiot, ORCID 0009-0002-6414-9448) : définitions, comptes, preuves, limites, avec statut et script.">
+<title>Questions : Les axes sont des lignes nodales : correspondance entre le système de motifs et les modes propres d&#39;une plaque carrée — Anibal Amiot</title><meta name="description" content="9 questions sur « Les axes sont des lignes nodales : correspondance entre le système de motifs et les modes propres d&#39;une plaque carrée » (Anibal Edelberto Amiot, ORCID 0009-0002-6414-9448) : définitions, comptes, preuves, limites, avec statut et script.">
 <link rel="canonical" href="https://anibal-amiot.com/travaux/axes-lignes-nodales-questions.html"><meta name="author" content="Anibal Edelberto Amiot"><link rel="stylesheet" href="/style.css"><link rel="stylesheet" href="/assets/resumes.css">
 <!-- @head-icons:start — engendré depuis includes/, ne pas éditer ici (voir scripts/build-header.js) -->
 <link rel="icon" href="../favicon.ico" sizes="32x32">
@@ -22,63 +22,71 @@
 <main id="contenu">
 <div class="profile-body"><div class="profile-section">
 <h1>Questions sur « Les axes sont des lignes nodales : correspondance entre le système de motifs et les modes propres d&#39;une plaque carrée »</h1>
-<p><strong>Auteur</strong> : Anibal Edelberto Amiot (<a href="https://orcid.org/0009-0002-6414-9448">ORCID 0009-0002-6414-9448</a>) · <strong>Travail</strong> : <a href="https://anibal-amiot.com/travaux/axes-lignes-nodales.html">Les axes sont des lignes nodales : correspondance entre le système de motifs et les modes propres d&#39;une plaque carrée</a> (Texte reçu de l&#39;auteur le 4 décembre 2026 ; date de rédaction et statut de publication à compléter) · <strong>Dépôt Zenodo (DOI)</strong> : aucun · 8 questions, une par énoncé. Chaque réponse porte son statut (prouvé dans l'article, reproduit par un script et la date, rappelé d'un autre travail, rapporté, ouvert). Ce qui manque est signalé « à compléter par l'auteur » sur la page du travail.</p>
+<p><strong>Auteur</strong> : Anibal Edelberto Amiot (<a href="https://orcid.org/0009-0002-6414-9448">ORCID 0009-0002-6414-9448</a>) · <strong>Travail</strong> : <a href="https://anibal-amiot.com/travaux/axes-lignes-nodales.html">Les axes sont des lignes nodales : correspondance entre le système de motifs et les modes propres d&#39;une plaque carrée</a> (Texte reçu de l&#39;auteur le 4 décembre 2026 ; date de rédaction et statut de publication à compléter) · <strong>Dépôt Zenodo (DOI)</strong> : aucun · 9 questions, une par énoncé. Chaque réponse porte son statut (prouvé dans l'article, reproduit par un script et la date, rappelé d'un autre travail, rapporté, ouvert). Ce qui manque est signalé « à compléter par l'auteur » sur la page du travail.</p>
 <h2>Les correspondances</h2>
 <h3 id="q-001">Que démontre le texte sur les lignes nodales ?</h3>
 <p>Que les axes d&#39;une grille de douze cases de côté, positionnés par un écart au centre, sont les lignes nodales de modes propres d&#39;une plaque carrée.</p>
-<p class="rs-statut">Statut : énoncé de l&#39;article (§ cité) · <a href="https://anibal-amiot.com/travaux/axes-lignes-nodales-questions.html#q-001">lien vers cette question</a></p>
+<p class="rs-statut">Statut : énoncé de l&#39;article, section « Ce que cet article établit » · <a href="https://anibal-amiot.com/travaux/axes-lignes-nodales-questions.html#q-001">lien vers cette question</a></p>
 <h3 id="q-002">Quelles correspondances sont annoncées exactes ?</h3>
-<p>Trois, vérifiées au pixel près : écart 0 et mode (2,2) à bords fixes ; écarts 0 et 3 et mode (4,4) à bords fixes ; écarts 1,5 et 4,5 et mode (4,4) à bords libres.</p>
-<p class="rs-statut">Statut : énoncé de l&#39;article (§ cité) · <a href="https://anibal-amiot.com/travaux/axes-lignes-nodales-questions.html#q-002">lien vers cette question</a></p>
+<p>Trois, vérifiées au pixel près : écart 0 et mode (2,2) à bords fixes ; écarts 0 et 3 et mode (4,4) à bords fixes ; écarts 1,5 et 4,5 et mode (4,4) à bords libres. Le script compare, triangle par triangle, le motif engendré au signe de la fonction propre : 0 écart sur 1 152 pour chacune des trois ; le contrôle --essai (un triangle inversé) échoue bien.</p>
+<p class="rs-statut">Statut : reproduit par <a href="https://anibal-amiot.com/tools/verify_cymatique_plate_modes.mjs"><code>tools/verify_cymatique_plate_modes.mjs</code></a>, relancé le 9 décembre 2026 (journal : <a href="https://anibal-amiot.com/docs/journaux/2026-12-09/verify_cymatique_plate_modes.log">verify_cymatique_plate_modes.log</a>, <a href="https://anibal-amiot.com/docs/journaux/2026-12-09/verify_cymatique_plate_modes-essai.log">verify_cymatique_plate_modes-essai.log</a>) · section « Ce que cet article établit » · <a href="https://anibal-amiot.com/travaux/axes-lignes-nodales-questions.html#q-002">lien vers cette question</a></p>
 <h3 id="q-003">À quoi correspond la mutation dans ce cadre ?</h3>
 <p>Le décalage d&#39;un quart de période (trois unités sur douze) correspond au changement de condition au bord : plaque encastrée ou libre.</p>
-<p class="rs-statut">Statut : énoncé de l&#39;article (§ cité) · Lexique : <a href="https://anibal-amiot.com/lexique.html#mut-mutant">mut (mutant)</a> · <a href="https://anibal-amiot.com/travaux/axes-lignes-nodales-questions.html#q-003">lien vers cette question</a></p>
+<p class="rs-statut">Statut : énoncé de l&#39;article, section « La mutation est une condition au bord » · Lexique : <a href="https://anibal-amiot.com/lexique.html#mut-mutant">mut (mutant)</a> · <a href="https://anibal-amiot.com/travaux/axes-lignes-nodales-questions.html#q-003">lien vers cette question</a></p>
 <h3 id="q-004">Que sont les sept jeux d&#39;écarts des quatre générations ?</h3>
 <p>Des courbes de niveau de cos(πx/3) aux angles 0° à 180° par pas de 30° ; quatre sur sept se vérifient exactement.</p>
-<p class="rs-statut">Statut : énoncé de l&#39;article (§ cité) · <a href="https://anibal-amiot.com/travaux/axes-lignes-nodales-questions.html#q-004">lien vers cette question</a></p>
+<p class="rs-statut">Statut : énoncé de l&#39;article, section « Une seule onde, sept coupes » · <a href="https://anibal-amiot.com/travaux/axes-lignes-nodales-questions.html#q-004">lien vers cette question</a></p>
 <h3 id="q-005">Que dit la formule f = 128 k² ?</h3>
-<p>C&#39;est la loi de fréquence d&#39;une plaque appuyée ; elle place le mode fondamental (2,2) à 256 Hz.</p>
-<p class="rs-statut">Statut : énoncé de l&#39;article (§ cité) · <a href="https://anibal-amiot.com/travaux/axes-lignes-nodales-questions.html#q-005">lien vers cette question</a></p>
+<p>C&#39;est la loi de fréquence d&#39;une plaque appuyée ; elle place le mode fondamental (2,2) à 256 Hz. Le script mesure k² = 2 pour le mode (2,2), soit 256 Hz, et k² = 8 pour le mode (4,4), soit 1 024 Hz.</p>
+<p class="rs-statut">Statut : reproduit par <a href="https://anibal-amiot.com/tools/verify_cymatique_plate_modes.mjs"><code>tools/verify_cymatique_plate_modes.mjs</code></a>, relancé le 9 décembre 2026 (journal : <a href="https://anibal-amiot.com/docs/journaux/2026-12-09/verify_cymatique_plate_modes.log">verify_cymatique_plate_modes.log</a>) · section « La fréquence n&#39;est pas une convention » · <a href="https://anibal-amiot.com/travaux/axes-lignes-nodales-questions.html#q-005">lien vers cette question</a></p>
 <h2>Les limites</h2>
 <h3 id="q-006">La correspondance est-elle mathématiquement profonde ?</h3>
 <p>Non, le texte le déclare : le signe d&#39;un produit de sinus est un damier.</p>
-<p class="rs-statut">Statut : énoncé de l&#39;article (§ cité) · <a href="https://anibal-amiot.com/travaux/axes-lignes-nodales-questions.html#q-006">lien vers cette question</a></p>
+<p class="rs-statut">Statut : limite déclarée par l&#39;auteur dans son texte, section « Ce que cet article n&#39;établit pas » · <a href="https://anibal-amiot.com/travaux/axes-lignes-nodales-questions.html#q-006">lien vers cette question</a></p>
 <h3 id="q-007">Les familles diagonales suivent-elles la même correspondance ?</h3>
 <p>Non : elles suivent une autre architecture, selon le texte.</p>
-<p class="rs-statut">Statut : énoncé de l&#39;article (§ cité) · <a href="https://anibal-amiot.com/travaux/axes-lignes-nodales-questions.html#q-007">lien vers cette question</a></p>
+<p class="rs-statut">Statut : limite déclarée par l&#39;auteur dans son texte, section « Ce que cet article n&#39;établit pas » · <a href="https://anibal-amiot.com/travaux/axes-lignes-nodales-questions.html#q-007">lien vers cette question</a></p>
 <h3 id="q-008">Y a-t-il eu une mesure physique ?</h3>
-<p>Aucune mesure physique n&#39;a été faite ; les correspondances sont calculées. Le statut de publication, la date et le script reproduisant chaque correspondance ne sont pas encore fournis.</p>
-<p class="rs-statut">Statut : ouvert : non démontré · <a href="https://anibal-amiot.com/travaux/axes-lignes-nodales-questions.html#q-008">lien vers cette question</a></p>
+<p>Aucune mesure physique n&#39;a été conduite : rien n&#39;a été vibré, mesuré ni entendu. La correspondance est exacte ; son interprétation physique reste à valider par l&#39;expérience.</p>
+<p class="rs-statut">Statut : limite déclarée par l&#39;auteur dans son texte, section « Ce que cet article n&#39;établit pas » · <a href="https://anibal-amiot.com/travaux/axes-lignes-nodales-questions.html#q-008">lien vers cette question</a></p>
+<h2>Vérification</h2>
+<h3 id="q-009">Quel script reproduit chaque correspondance ?</h3>
+<p>Le texte dit que chaque correspondance se reproduit par un script du dépôt qui rend l&#39;écart en nombre de triangles différents sur 1 152, sans le nommer. Le script du dépôt dont l&#39;en-tête décrit cette comparaison est tools/verify_cymatique_plate_modes.mjs ; il est relancé ici et rend 0 écart pour les trois correspondances. L&#39;auteur doit confirmer que c&#39;est le script visé. Les sept coupes de cos(πx/3) et la correspondance entre mutation et condition au bord ne sont pas relancées par lui.</p>
+<p class="rs-statut">Statut : reproduit par <a href="https://anibal-amiot.com/tools/verify_cymatique_plate_modes.mjs"><code>tools/verify_cymatique_plate_modes.mjs</code></a>, relancé le 9 décembre 2026 (journal : <a href="https://anibal-amiot.com/docs/journaux/2026-12-09/verify_cymatique_plate_modes.log">verify_cymatique_plate_modes.log</a>, <a href="https://anibal-amiot.com/docs/journaux/2026-12-09/verify_cymatique_plate_modes-essai.log">verify_cymatique_plate_modes-essai.log</a>) · section « Vérification » · <a href="https://anibal-amiot.com/travaux/axes-lignes-nodales-questions.html#q-009">lien vers cette question</a></p>
 <hr>
 <div lang="en">
 <h2>English</h2>
-<p>8 questions, one per statement; each answer carries its status. Author: Anibal Edelberto Amiot (<a href="https://orcid.org/0009-0002-6414-9448">ORCID 0009-0002-6414-9448</a>). Work: <a href="https://anibal-amiot.com/travaux/axes-lignes-nodales.html">Axes are nodal lines: a correspondence between the pattern system and the eigenmodes of a square plate</a>.</p>
+<p>9 questions, one per statement; each answer carries its status. Author: Anibal Edelberto Amiot (<a href="https://orcid.org/0009-0002-6414-9448">ORCID 0009-0002-6414-9448</a>). Work: <a href="https://anibal-amiot.com/travaux/axes-lignes-nodales.html">Axes are nodal lines: a correspondence between the pattern system and the eigenmodes of a square plate</a>.</p>
 <h2>The correspondences</h2>
 <h3 id="en-q-001">What does the text on nodal lines establish?</h3>
 <p>That the axes of a grid twelve cells on a side, positioned by an offset from the centre, are the nodal lines of eigenmodes of a square plate.</p>
-<p class="rs-statut">Status : statement of the article (section cited) · <a href="https://anibal-amiot.com/travaux/axes-lignes-nodales-questions.html#en-q-001">link to this question</a></p>
+<p class="rs-statut">Status : statement of the article, section “What this article establishes” · <a href="https://anibal-amiot.com/travaux/axes-lignes-nodales-questions.html#en-q-001">link to this question</a></p>
 <h3 id="en-q-002">Which correspondences are stated to be exact?</h3>
-<p>Three, checked to the pixel: offset 0 and mode (2,2) with fixed edges; offsets 0 and 3 and mode (4,4) with fixed edges; offsets 1.5 and 4.5 and mode (4,4) with free edges.</p>
-<p class="rs-statut">Status : statement of the article (section cited) · <a href="https://anibal-amiot.com/travaux/axes-lignes-nodales-questions.html#en-q-002">link to this question</a></p>
+<p>Three, checked to the pixel: offset 0 and mode (2,2) with fixed edges; offsets 0 and 3 and mode (4,4) with fixed edges; offsets 1.5 and 4.5 and mode (4,4) with free edges. The script compares, triangle by triangle, the generated pattern with the sign of the eigenfunction: 0 differences out of 1,152 for each of the three; the --essai control (one triangle flipped) does fail.</p>
+<p class="rs-statut">Status : reproduced by <a href="https://anibal-amiot.com/tools/verify_cymatique_plate_modes.mjs"><code>tools/verify_cymatique_plate_modes.mjs</code></a>, rerun on December 9, 2026 (log : <a href="https://anibal-amiot.com/docs/journaux/2026-12-09/verify_cymatique_plate_modes.log">verify_cymatique_plate_modes.log</a>, <a href="https://anibal-amiot.com/docs/journaux/2026-12-09/verify_cymatique_plate_modes-essai.log">verify_cymatique_plate_modes-essai.log</a>) · section “What this article establishes” · <a href="https://anibal-amiot.com/travaux/axes-lignes-nodales-questions.html#en-q-002">link to this question</a></p>
 <h3 id="en-q-003">What does the mutation correspond to in this framework?</h3>
 <p>The quarter-period shift (three units out of twelve) corresponds to a change of boundary condition: clamped or free plate.</p>
-<p class="rs-statut">Status : statement of the article (section cited) · Lexicon : <a href="https://anibal-amiot.com/lexique.html#mut-mutant">mut (mutant)</a> · <a href="https://anibal-amiot.com/travaux/axes-lignes-nodales-questions.html#en-q-003">link to this question</a></p>
+<p class="rs-statut">Status : statement of the article, section “The mutation is a boundary condition” · Lexicon : <a href="https://anibal-amiot.com/lexique.html#mut-mutant">mut (mutant)</a> · <a href="https://anibal-amiot.com/travaux/axes-lignes-nodales-questions.html#en-q-003">link to this question</a></p>
 <h3 id="en-q-004">What are the seven offset sets of the four generations?</h3>
 <p>Level curves of cos(πx/3) at angles 0° to 180° in steps of 30°; four out of seven check exactly.</p>
-<p class="rs-statut">Status : statement of the article (section cited) · <a href="https://anibal-amiot.com/travaux/axes-lignes-nodales-questions.html#en-q-004">link to this question</a></p>
+<p class="rs-statut">Status : statement of the article, section “One wave, seven cuts” · <a href="https://anibal-amiot.com/travaux/axes-lignes-nodales-questions.html#en-q-004">link to this question</a></p>
 <h3 id="en-q-005">What does the formula f = 128 k² say?</h3>
-<p>It is the frequency law of a simply supported plate; it places the fundamental mode (2,2) at 256 Hz.</p>
-<p class="rs-statut">Status : statement of the article (section cited) · <a href="https://anibal-amiot.com/travaux/axes-lignes-nodales-questions.html#en-q-005">link to this question</a></p>
+<p>It is the frequency law of a simply supported plate; it places the fundamental mode (2,2) at 256 Hz. The script measures k² = 2 for mode (2,2), i.e. 256 Hz, and k² = 8 for mode (4,4), i.e. 1,024 Hz.</p>
+<p class="rs-statut">Status : reproduced by <a href="https://anibal-amiot.com/tools/verify_cymatique_plate_modes.mjs"><code>tools/verify_cymatique_plate_modes.mjs</code></a>, rerun on December 9, 2026 (log : <a href="https://anibal-amiot.com/docs/journaux/2026-12-09/verify_cymatique_plate_modes.log">verify_cymatique_plate_modes.log</a>) · section “The frequency is not a convention” · <a href="https://anibal-amiot.com/travaux/axes-lignes-nodales-questions.html#en-q-005">link to this question</a></p>
 <h2>The limits</h2>
 <h3 id="en-q-006">Is the correspondence mathematically deep?</h3>
 <p>No, the text says so: the sign of a product of sines is a checkerboard.</p>
-<p class="rs-statut">Status : statement of the article (section cited) · <a href="https://anibal-amiot.com/travaux/axes-lignes-nodales-questions.html#en-q-006">link to this question</a></p>
+<p class="rs-statut">Status : limit declared by the author in the text, section “What this article does not establish” · <a href="https://anibal-amiot.com/travaux/axes-lignes-nodales-questions.html#en-q-006">link to this question</a></p>
 <h3 id="en-q-007">Do the diagonal families follow the same correspondence?</h3>
 <p>No: they follow another architecture, according to the text.</p>
-<p class="rs-statut">Status : statement of the article (section cited) · <a href="https://anibal-amiot.com/travaux/axes-lignes-nodales-questions.html#en-q-007">link to this question</a></p>
+<p class="rs-statut">Status : limit declared by the author in the text, section “What this article does not establish” · <a href="https://anibal-amiot.com/travaux/axes-lignes-nodales-questions.html#en-q-007">link to this question</a></p>
 <h3 id="en-q-008">Was any physical measurement made?</h3>
-<p>No physical measurement was made; the correspondences are computed. The publication status, the date and the script reproducing each correspondence are not yet provided.</p>
-<p class="rs-statut">Status : open: not proved · <a href="https://anibal-amiot.com/travaux/axes-lignes-nodales-questions.html#en-q-008">link to this question</a></p>
+<p>No physical measurement was made: nothing was vibrated, measured or heard. The correspondence is exact; its physical interpretation remains to be validated by experiment.</p>
+<p class="rs-statut">Status : limit declared by the author in the text, section “What this article does not establish” · <a href="https://anibal-amiot.com/travaux/axes-lignes-nodales-questions.html#en-q-008">link to this question</a></p>
+<h2>Verification</h2>
+<h3 id="en-q-009">Which script reproduces each correspondence?</h3>
+<p>The text says each correspondence is reproduced by a script of the repository that returns the difference as a number of differing triangles out of 1,152, without naming it. The repository script whose header describes this comparison is tools/verify_cymatique_plate_modes.mjs; it is rerun here and returns 0 differences for the three correspondences. The author must confirm it is the script meant. The seven cuts of cos(πx/3) and the match between mutation and boundary condition are not rerun by it.</p>
+<p class="rs-statut">Status : reproduced by <a href="https://anibal-amiot.com/tools/verify_cymatique_plate_modes.mjs"><code>tools/verify_cymatique_plate_modes.mjs</code></a>, rerun on December 9, 2026 (log : <a href="https://anibal-amiot.com/docs/journaux/2026-12-09/verify_cymatique_plate_modes.log">verify_cymatique_plate_modes.log</a>, <a href="https://anibal-amiot.com/docs/journaux/2026-12-09/verify_cymatique_plate_modes-essai.log">verify_cymatique_plate_modes-essai.log</a>) · section “Verification” · <a href="https://anibal-amiot.com/travaux/axes-lignes-nodales-questions.html#en-q-009">link to this question</a></p>
 </div>
 <p><a href="https://anibal-amiot.com/travaux/axes-lignes-nodales.html">Page du travail</a> · <a href="https://anibal-amiot.com/travaux/questions.html">Toutes les questions</a> · <a href="https://anibal-amiot.com/travaux/mots-cles.html">Mots-clés</a> · <a href="https://anibal-amiot.com/travaux/">Travaux</a></p>
 </div></div>
@@ -124,7 +132,7 @@
       "answerCount": 1,
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Trois, vérifiées au pixel près : écart 0 et mode (2,2) à bords fixes ; écarts 0 et 3 et mode (4,4) à bords fixes ; écarts 1,5 et 4,5 et mode (4,4) à bords libres."
+        "text": "Trois, vérifiées au pixel près : écart 0 et mode (2,2) à bords fixes ; écarts 0 et 3 et mode (4,4) à bords fixes ; écarts 1,5 et 4,5 et mode (4,4) à bords libres. Le script compare, triangle par triangle, le motif engendré au signe de la fonction propre : 0 écart sur 1 152 pour chacune des trois ; le contrôle --essai (un triangle inversé) échoue bien."
       }
     },
     {
@@ -151,7 +159,7 @@
       "answerCount": 1,
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "C'est la loi de fréquence d'une plaque appuyée ; elle place le mode fondamental (2,2) à 256 Hz."
+        "text": "C'est la loi de fréquence d'une plaque appuyée ; elle place le mode fondamental (2,2) à 256 Hz. Le script mesure k² = 2 pour le mode (2,2), soit 256 Hz, et k² = 8 pour le mode (4,4), soit 1 024 Hz."
       }
     },
     {
@@ -178,7 +186,16 @@
       "answerCount": 1,
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Aucune mesure physique n'a été faite ; les correspondances sont calculées. Le statut de publication, la date et le script reproduisant chaque correspondance ne sont pas encore fournis."
+        "text": "Aucune mesure physique n'a été conduite : rien n'a été vibré, mesuré ni entendu. La correspondance est exacte ; son interprétation physique reste à valider par l'expérience."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Quel script reproduit chaque correspondance ?",
+      "answerCount": 1,
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Le texte dit que chaque correspondance se reproduit par un script du dépôt qui rend l'écart en nombre de triangles différents sur 1 152, sans le nommer. Le script du dépôt dont l'en-tête décrit cette comparaison est tools/verify_cymatique_plate_modes.mjs ; il est relancé ici et rend 0 écart pour les trois correspondances. L'auteur doit confirmer que c'est le script visé. Les sept coupes de cos(πx/3) et la correspondance entre mutation et condition au bord ne sont pas relancées par lui."
       }
     }
   ]

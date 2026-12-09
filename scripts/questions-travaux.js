@@ -21,7 +21,17 @@ const STATUT_TXT = {
   soumission: { fr: 'contrôlé indépendamment le 4 décembre 2026, avec un script du paquet de soumission ; ce script est fourni avec la soumission et n\'est pas dans la version 1.1 publiée ; publication à confirmer', en: 'independently checked on 4 December 2026, with a script of the submission package; the script ships with the submission and is not in the published version 1.1; publication to be confirmed' },
   recompte: { fr: 'recompté le 4 décembre 2026 sur le fichier public du dépôt, par une vérification locale non versée au dépôt', en: 'recounted on 4 December 2026 on the public file of the deposit, by a local check not stored in the repository' },
   ouvert: { fr: 'ouvert : non démontré', en: 'open: not proved' },
+  // prompt du 9 décembre 2026 : script du dépôt relancé à la date de la question (statut.date) ; limite écrite par l'auteur dans son texte
+  reproduit: { fr: 'reproduit par', en: 'reproduced by' },
+  limite: { fr: "limite déclarée par l'auteur dans son texte", en: "limit declared by the author in the text" },
 };
+const MOIS = { fr: ['janvier', 'février', 'mars', 'avril', 'mai', 'juin', 'juillet', 'août', 'septembre', 'octobre', 'novembre', 'décembre'], en: ['January', 'February', 'March', 'April', 'May', 'June', 'July', 'August', 'September', 'October', 'November', 'December'] };
+const dateLongue = (iso, l) => { const [y, m, d] = iso.split('-').map(Number); return l === 'fr' ? `${d === 1 ? '1er' : d} ${MOIS.fr[m - 1]} ${y}` : `${MOIS.en[m - 1]} ${d}, ${y}`; };
+const fs = require('fs');
+const path = require('path');
+const RACINE = path.join(__dirname, '..');
+let CODES = null;
+const codeParChemin = (c) => { if (!CODES) CODES = new Map(JSON.parse(fs.readFileSync(path.join(RACINE, 'data/codes.json'), 'utf8')).codes.map((x) => [x.chemin, x])); return CODES.get(c); };
 const CATEGORIES = { vocabulaire: { fr: "Vocabulaire de l'auteur", en: "The author's vocabulary" }, standard: { fr: 'Termes mathématiques usuels', en: 'Standard mathematical terms' }, corpus: { fr: 'Corpus et objets', en: 'Corpora and objects' }, requete: { fr: 'Formulations de recherche', en: 'Search phrasings' } };
 const INTERDITS = /\b(premier|inédit|inédite|sans précédent|first ever|unprecedented)\b/i;
 
@@ -41,6 +51,14 @@ function verifier() {
       if (!q.source) C.echec(`${t.id}/${q.id} : question sans « source »`);
       if (!q.statut || !STATUT_TXT[q.statut.code]) C.echec(`${t.id}/${q.id} : réponse sans statut reconnu`);
       if (q.statut && q.statut.code === 'soumission' && !(q.scripts_soumission || []).length) C.echec(`${t.id}/${q.id} : statut « soumission » sans script nommé`);
+      if (q.statut && q.statut.code === 'reproduit') {
+        if (!(q.depot_scripts || []).length) C.echec(`${t.id}/${q.id} : statut « reproduit » sans script du dépôt nommé`);
+        if (!q.statut.date || !/^\d{4}-\d{2}-\d{2}$/.test(q.statut.date)) C.echec(`${t.id}/${q.id} : statut « reproduit » sans date de relance (statut.date)`);
+        for (const c of q.depot_scripts || []) if (!codeParChemin(c)) C.echec(`${t.id}/${q.id} : script « ${c} » absent de data/codes.json`);
+        for (const j of q.journaux || []) if (!fs.existsSync(path.join(RACINE, j))) C.echec(`${t.id}/${q.id} : journal « ${j} » introuvable`);
+        if (!(q.journaux || []).length) C.echec(`${t.id}/${q.id} : statut « reproduit » sans journal déposé`);
+      }
+      if (q.section && (!q.section.fr || !q.section.en)) C.echec(`${t.id}/${q.id} : renvoi « section » sans forme FR et EN`);
       if (q.statut && q.statut.code === 'script') {
         if (!(q.scripts || []).length) C.echec(`${t.id}/${q.id} : statut « script » sans script nommé`);
         for (const s of q.scripts || []) if (!C.scrParId.get(s)) C.echec(`${t.id}/${q.id} : script « ${s} » absent de data/scripts.json`);
@@ -69,11 +87,32 @@ function verifier() {
   }
 }
 
+function statutBase(q, l) {
+  const c = q.statut.code;
+  let base = STATUT_TXT[c][l];
+  if (c === 'article') base = l === 'fr' ? "énoncé de l'article" : 'statement of the article';
+  if (q.section && (c === 'article' || c === 'limite')) base += `, ${q.section[l]}`;
+  return base;
+}
+
 function statutHtml(q, l) {
   const sc = (q.scripts || []).map((s) => { const x = C.scrParId.get(s); return x ? `<a href="${C.urlScript(s)}">${C.esc(x.nom)}</a>` : ''; }).join(', ');
-  const base = STATUT_TXT[q.statut.code][l];
+  const base = statutBase(q, l);
   const ss = (q.scripts_soumission || []).map((s) => `<code>${C.esc(s)}</code>`).join(', ');
-  return `${C.esc(base)}${sc ? ` : ${sc}` : ''}${ss ? ` : ${ss}` : ''}`;
+  let rep = '';
+  if (q.statut.code === 'reproduit') {
+    const lst = (q.depot_scripts || []).map((c) => { const x = codeParChemin(c); return x ? `<a href="${C.esc(x.adresse)}"><code>${C.esc(c)}</code></a>` : `<code>${C.esc(c)}</code>`; }).join(', ');
+    const jr = (q.journaux || []).map((j) => `<a href="${C.SITE}/${C.esc(j)}">${C.esc(path.basename(j))}</a>`).join(', ');
+    rep = ` ${lst}, ${l === 'fr' ? 'relancé le' : 'rerun on'} ${dateLongue(q.statut.date, l)} (${l === 'fr' ? 'journal' : 'log'} : ${jr})${q.section ? ` · ${C.esc(q.section[l])}` : ''}`;
+  }
+  return `${C.esc(base)}${sc ? ` : ${sc}` : ''}${ss ? ` : ${ss}` : ''}${rep}`;
+}
+
+function statutTexte(q) {
+  const base = statutBase(q, 'fr');
+  const sc = (q.scripts || []).length ? ` (${q.scripts.join(', ')})` : '';
+  const rep = q.statut.code === 'reproduit' ? ` ${(q.depot_scripts || []).join(', ')}, relancé le ${dateLongue(q.statut.date, 'fr')}${q.section ? ` · ${q.section.fr}` : ''}` : '';
+  return `${base}${sc}${rep}`;
 }
 
 function blocQuestion(t, q, l) {
@@ -204,7 +243,7 @@ ${C.FIN}`;
 function texteBrut(t) {
   const out = [];
   if ((t.mots_cles || []).length) out.push(`Mots-clés / Keywords : ${t.mots_cles.map((m) => `${m.terme.fr} (${m.terme.en}${(m.synonymes || []).length ? `; ${m.synonymes.join('; ')}` : ''})`).join(' | ')}`);
-  if ((t.questions || []).length) out.push(`Questions (${t.questions.length}) — ${urlQuestions(t)}\n${t.questions.map((q) => `- ${q.id} Q : ${q.q.fr} / ${q.q.en}\n  R : ${q.r.fr} / ${q.r.en}\n  Statut : ${STATUT_TXT[q.statut.code].fr}${(q.scripts || []).length ? ` (${q.scripts.join(', ')})` : ''}`).join('\n')}`);
+  if ((t.questions || []).length) out.push(`Questions (${t.questions.length}) — ${urlQuestions(t)}\n${t.questions.map((q) => `- ${q.id} Q : ${q.q.fr} / ${q.q.en}\n  R : ${q.r.fr} / ${q.r.en}\n  Statut : ${statutTexte(q)}`).join('\n')}`);
   return out.join('\n');
 }
 
