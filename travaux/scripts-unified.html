@@ -1,5 +1,5 @@
 <!DOCTYPE html><html lang="fr"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Scripts et données de « From Ansate Crosses to Unified Patterns » (v0.16) et de Unified Patterns v2.19 — résumé, DOI, nombres — Anibal Amiot</title><meta name="description" content="Scripts et données de « From Ansate Crosses to Unified Patterns » (v0.16) et de Unified Patterns v2.19 — Anibal Edelberto Amiot (ORCID 0009-0002-6414-9448) — Version 1.1 publiée sur Zenodo le 4 décembre 2026 (version 1.0 : 3 décembre 2026, 10.5281/zenodo.24789029), sur la décision écrite de l&#39;auteur — DOI 10.5281/zenodo.24808801.">
+<title>Scripts et données de « From Ansate Crosses to Unified Patterns » (v0.30) et de Unified Patterns v2.20 — résumé, DOI, nombres — Anibal Amiot</title><meta name="description" content="Scripts et données de « From Ansate Crosses to Unified Patterns » (v0.30) et de Unified Patterns v2.20 — Anibal Edelberto Amiot (ORCID 0009-0002-6414-9448) — Version 1.1 publiée sur Zenodo le 4 décembre 2026 (version 1.0 : 3 décembre 2026, 10.5281/zenodo.24789029), sur la décision écrite de l&#39;auteur — DOI 10.5281/zenodo.24808801.">
 <link rel="canonical" href="https://anibal-amiot.com/travaux/scripts-unified.html"><meta name="author" content="Anibal Edelberto Amiot"><link rel="stylesheet" href="/style.css"><link rel="stylesheet" href="/assets/resumes.css">
 <!-- @head-icons:start — engendré depuis includes/, ne pas éditer ici (voir scripts/build-header.js) -->
 <link rel="icon" href="../favicon.ico" sizes="32x32">
@@ -21,8 +21,8 @@
 <!-- @main:start -->
 <main id="contenu">
 <div class="profile-body"><div class="profile-section">
-<h1>Scripts et données de « From Ansate Crosses to Unified Patterns » (v0.16) et de Unified Patterns v2.19</h1>
-<p><strong>Auteur</strong> : Anibal Edelberto Amiot (<a href="https://orcid.org/0009-0002-6414-9448">ORCID 0009-0002-6414-9448</a>) · <strong>Statut</strong> : Version 1.1 publiée sur Zenodo le 4 décembre 2026 (version 1.0 : 3 décembre 2026, 10.5281/zenodo.24789029), sur la décision écrite de l&#39;auteur (relevé le 4 décembre 2026) · <strong>Dépôt Zenodo (DOI)</strong> : version : <a href="https://doi.org/10.5281/zenodo.24808801">10.5281/zenodo.24808801</a> · toutes versions : <a href="https://doi.org/10.5281/zenodo.24789028">10.5281/zenodo.24789028</a> · <strong>Type</strong> : Code · <strong>Licence</strong> : AGPL-3.0-only (code) ; données CC BY-NC 4.0 ; textes CC BY 4.0</p>
+<h1>Scripts et données de « From Ansate Crosses to Unified Patterns » (v0.30) et de Unified Patterns v2.20</h1>
+<p><strong>Auteur</strong> : Anibal Edelberto Amiot (<a href="https://orcid.org/0009-0002-6414-9448">ORCID 0009-0002-6414-9448</a>) · <strong>Statut</strong> : Version 1.1 publiée sur Zenodo le 4 décembre 2026 (version 1.0 : 3 décembre 2026, 10.5281/zenodo.24789029), sur la décision écrite de l&#39;auteur (relevé le 4 décembre 2026) · <strong>Dépôt Zenodo (DOI)</strong> : version : <a href="https://doi.org/10.5281/zenodo.24808801">10.5281/zenodo.24808801</a> · toutes versions : <a href="https://doi.org/10.5281/zenodo.24789028">10.5281/zenodo.24789028</a> · <strong>Type</strong> : Code · <strong>Licence</strong> : AGPL-3.0-only (code) ; données CC BY-NC 4.0 ; textes CC BY 4.0 · <strong>Version et date de dépôt (Zenodo)</strong> : version 1.1, déposée le 4 décembre 2026 (fiche Zenodo relevée le 9 décembre 2026) · <a href="#citer">citer ce travail</a></p>
 <p class="rs-texte" lang="fr">Scripts et données qui reproduisent les comptes de l&#39;article « From Ansate Crosses to Unified Patterns » (v0.16) et de Unified Patterns v2.19 : les 512 grilles de la grammaire à six niveaux, leurs classes sous le demi-décalage, le renommage des teintes et le groupe Γ ; les 64 compositions, les 64 sources à couverture monochrome et les 16 classes sélectionnées ; la correspondance des seize représentants ; le contre-exemple de la source 2 ; les types de motifs pour N = 6 à 30 ; les 256 sources de référence ; le corpus de référence de 256 grilles. La version 1.1 (4 décembre 2026) ajoute les dossiers checks/ et extensions/ : classes sous translations des 512 grilles, axes décalés, union des 288 et 3 200 formes, énumération des 76 038 144 champs d&#39;ordre 6, dénombrements de Burnside (N = 6 et N = 12), champs à quatre miroirs, distances, corpus de 256 grilles sans numérotation King Wen et reconstruction indépendante des candidats à quatre axes ; elle renomme audit_independent.py en check_sources.py et audit_assemblage.py en check_assembly.py et retire l&#39;adresse électronique de lecture-binaire.js. run_all.sh les relance et affiche OK ou l&#39;écart : 33 OK, 0 écart, 1 non relancé (export PNG des figures 4 et 5, inkscape absent) avec les données Chladni v2.16 ; sans elles, 24 OK et 4 non relancés. Les comptes qu&#39;aucun script ne reproduit sont listés dans LISEZMOI_statut.md.</p>
 <h2>Nombres clés, chacun avec son corpus et son statut</h2>
 <ul class="rs-nb">
@@ -47,12 +47,23 @@
 <li><strong>256 grilles, 128 paires de demi-décalage, 64 classes de translation complète</strong> <span class="rs-corpus">[corpus : corpus de 256 grilles]</span><br><span class="rs-statut">Statut : reproduit par corpus_256_reproducible.py le 4 décembre 2026. Ligne imprimée : <code>256 grids, 128 half-shift pairs, 64 full-translation classes; all independent binary checks passed.</code>. Script : <a href="https://anibal-amiot.com/code/corpus_256_reproducible.html">corpus_256_reproducible.py</a>.</span></li>
 <li><strong>7 104 candidats, 576 retenus ; 69 888 candidats, 6 400 retenus ; zéro écart d&#39;indicateurs</strong> <span class="rs-corpus">[corpus : candidats 7 104 / 69 888 (576 / 6 400 retenus)]</span><br><span class="rs-statut">Statut : reproduit par rebuild_four_axes.py le 4 décembre 2026. Ligne imprimée : <code>&#39;generated&#39;: 7104</code>. Script : <a href="https://anibal-amiot.com/code/rebuild_four_axes.html">rebuild_four_axes.py</a>.</span></li>
 </ul>
-<p lang="en"><em>Scripts and data for &quot;From Ansate Crosses to Unified Patterns&quot; (v0.16) and Unified Patterns v2.19</em></p>
+<h2 id="citer">Citer ce travail</h2>
+<p class="rs-citation">Amiot, Anibal Edelberto (2026). Scripts and data for &quot;From Ansate Crosses to Unified Patterns&quot; (v0.30) and Unified Patterns v2.20 (version 1.1). Zenodo. https://doi.org/10.5281/zenodo.24808801</p>
+<dl class="rs-citer">
+<dt>Auteur</dt><dd>Anibal Edelberto Amiot</dd>
+<dt>Titre</dt><dd>Scripts and data for &quot;From Ansate Crosses to Unified Patterns&quot; (v0.30) and Unified Patterns v2.20</dd>
+<dt>Version</dt><dd>1.1</dd>
+<dt>DOI de la version</dt><dd><a href="https://doi.org/10.5281/zenodo.24808801">doi:10.5281/zenodo.24808801</a></dd>
+<dt>Licence</dt><dd>AGPL-3.0 (la fiche Zenodo écrit « apgl-v3 »)</dd>
+<dt>Date de dépôt</dt><dd><time datetime="2026-12-04">4 décembre 2026</time></dd>
+</dl>
+<p class="rs-meta">Données de la fiche Zenodo relevée le 9 décembre 2026.</p>
+<p lang="en"><em>Scripts and data for &quot;From Ansate Crosses to Unified Patterns&quot; (v0.30) and Unified Patterns v2.20</em></p>
 
 <h2>Termes de l'auteur</h2>
 <ul class="rs-liste">
-<li><a href="https://anibal-amiot.com/lexique.html#unifie-pattern-unifie">unifié / pattern unifié</a> : Un motif de 12 × 12 est dit unifié si le translater d&#39;une demi-période — six cases dans les deux directions — revient à échanger ses deux images génératrices. <span class="rs-statut">(défini par l&#39;auteur, Anibal Amiot, 3 déc. 2026, 3 décembre 2026 ; lexique, entrée en français)</span></li>
-<li><a href="https://anibal-amiot.com/lexique.html#demi-decalage-demi-periode">demi-décalage / demi-période</a> : Un motif de 12 × 12 est dit unifié si le translater d&#39;une demi-période — six cases dans les deux directions — revient à échanger ses deux images génératrices. <span class="rs-statut">(défini par l&#39;auteur, 3 décembre 2026 ; lexique, entrée en français)</span></li>
+<li><a href="https://anibal-amiot.com/lexique.html#unifie-pattern-unifie">unifié / pattern unifié</a> : Un motif de 12 × 12 est dit unifié si le translater d&#39;une demi-période — six cases dans les deux directions — revient à échanger ses deux images génératrices. <span class="rs-statut">(défini par l&#39;auteur, Anibal Amiot, 3 déc. 2026, 4 décembre 2026 ; lexique, entrée en français)</span></li>
+<li><a href="https://anibal-amiot.com/lexique.html#demi-decalage-demi-periode">demi-décalage / demi-période</a> : Un motif de 12 × 12 est dit unifié si le translater d&#39;une demi-période — six cases dans les deux directions — revient à échanger ses deux images génératrices. <span class="rs-statut">(défini par l&#39;auteur, 4 décembre 2026 ; lexique, entrée en français)</span></li>
 <li><a href="https://anibal-amiot.com/lexique.html#grammaire-a-six-niveaux">grammaire à six niveaux</a> : Un cube (même teinte fixe, même socle : tools/orbites_produits_quatre_axes.py) PORTE la grammaire s&#39;il existe une carte de six niveaux <span class="rs-statut">(défini dans le code ou les données, 28 novembre 2026 ; lexique, entrée en français)</span></li>
 <li><a href="https://anibal-amiot.com/lexique.html#tiers-sectoriels">tiers sectoriels</a> : On partage l&#39;octant 0 ≤ y ≤ x, x + y ≤ n par des rayons issus du centre. Dans chaque secteur, les trois teintes occupent trois aires égales, avec une dominance périphérique non constante. Les coupes font partie de la définition du corpus (à l&#39;ordre 18, y = x/2 ; à l&#39;ordre 30, coupes en (24,6), (21,9), (18,12)). À distinguer des tiers régionaux (un tiers de l&#39;aire par teinte dans le losange |x|+|y| ≤ r, Proposition 19) et de la loi du tiers (6/6/12/12 → 12/12/12). Comptes : ordre 18, 172 motifs ; ordre 30, 379 920 = 16 × 23 745. <span class="rs-statut">(défini par l&#39;auteur, Anibal Amiot, 3 déc. 2026 — version de travail, non publiée, 3 décembre 2026 ; lexique, entrée en français)</span></li>
 <li><a href="https://anibal-amiot.com/lexique.html#loi-du-tiers">loi du tiers</a> : mon expression d&#39;un principe pour le choix du 6/6/12/12 dans un carré de six et aboutir à mes 8 ou 16 carrés magiques unified patterns, qui généralise et un critère des unified patterns <span class="rs-statut">(défini par l&#39;auteur, Anibal Amiot, 3 déc. 2026, 3 décembre 2026 ; lexique, entrée en français)</span></li>
@@ -102,7 +113,7 @@
 <hr>
 <div lang="en">
 <h2>English</h2>
-<p><strong>Author</strong>: Anibal Edelberto Amiot (<a href="https://orcid.org/0009-0002-6414-9448">ORCID 0009-0002-6414-9448</a>) · <strong>Status</strong>: Version 1.1 published on Zenodo on 4 December 2026 (version 1.0: 3 December 2026, 10.5281/zenodo.24789029), on the author&#39;s written decision (as of 4 December 2026) · <strong>Zenodo deposit (DOI)</strong>: version: <a href="https://doi.org/10.5281/zenodo.24808801">10.5281/zenodo.24808801</a> · all versions: <a href="https://doi.org/10.5281/zenodo.24789028">10.5281/zenodo.24789028</a> · <strong>Licence</strong>: AGPL-3.0-only (code) ; données CC BY-NC 4.0 ; textes CC BY 4.0</p>
+<p><strong>Author</strong>: Anibal Edelberto Amiot (<a href="https://orcid.org/0009-0002-6414-9448">ORCID 0009-0002-6414-9448</a>) · <strong>Status</strong>: Version 1.1 published on Zenodo on 4 December 2026 (version 1.0: 3 December 2026, 10.5281/zenodo.24789029), on the author&#39;s written decision (as of 4 December 2026) · <strong>Zenodo deposit (DOI)</strong>: version: <a href="https://doi.org/10.5281/zenodo.24808801">10.5281/zenodo.24808801</a> · all versions: <a href="https://doi.org/10.5281/zenodo.24789028">10.5281/zenodo.24789028</a> · <strong>Licence</strong>: AGPL-3.0-only (code) ; données CC BY-NC 4.0 ; textes CC BY 4.0 · <strong>Version and deposit date (Zenodo)</strong>: version 1.1, deposited on December 4, 2026 (Zenodo record retrieved on December 9, 2026) · <a href="#citer-en">cite this work</a></p>
 <h2>Summary</h2>
 <p class="rs-texte">Scripts and data that reproduce the counts of the article &#39;From Ansate Crosses to Unified Patterns&#39; (v0.16) and of Unified Patterns v2.19: the 512 grids of the six-level grammar, their classes under the half-shift, renaming of tints and the group Γ; the 64 compositions, the 64 sources with monochrome cover and the 16 selected classes; the correspondence of the sixteen representatives; the counter-example of source 2; the motif types for N = 6 to 30; the 256 reference sources; the 256-grid reference corpus. Version 1.1 (4 December 2026) adds the checks/ and extensions/ folders: classes of the 512 grids under translations, shifted axes, union of the 288 and 3,200 forms, enumeration of the 76,038,144 order-6 fields, Burnside counts (N = 6 and N = 12), four-mirror fields, distances, the 256-grid corpus without King Wen numbering and the independent rebuild of the four-axes candidates; it renames audit_independent.py to check_sources.py and audit_assemblage.py to check_assembly.py and removes the e-mail address from lecture-binaire.js. run_all.sh reruns them and prints OK or the discrepancy: 33 OK, 0 discrepancy, 1 not rerun (PNG export of figures 4 and 5, inkscape absent) with the Chladni v2.16 data; without it, 24 OK and 4 not rerun. The counts that no script reproduces are listed in LISEZMOI_statut.md.</p>
 <h2>Key numbers, each with its corpus and status</h2>
@@ -128,6 +139,17 @@
 <li><strong>256 grids, 128 half-shift pairs, 64 full-translation classes</strong> <span class="rs-corpus">[corpus : 256-grid corpus]</span><br><span class="rs-statut">Status : reproduced by corpus_256_reproducible.py on 4 December 2026. Printed line : <code>256 grids, 128 half-shift pairs, 64 full-translation classes; all independent binary checks passed.</code>. Script : <a href="https://anibal-amiot.com/code/corpus_256_reproducible.html">corpus_256_reproducible.py</a>.</span></li>
 <li><strong>7,104 candidates, 576 retained; 69,888 candidates, 6,400 retained; zero flag mismatches</strong> <span class="rs-corpus">[corpus : 7,104 / 69,888 candidates (576 / 6,400 retained)]</span><br><span class="rs-statut">Status : reproduced by rebuild_four_axes.py on 4 December 2026. Printed line : <code>&#39;generated&#39;: 7104</code>. Script : <a href="https://anibal-amiot.com/code/rebuild_four_axes.html">rebuild_four_axes.py</a>.</span></li>
 </ul>
+<h2 id="citer-en">Cite this work</h2>
+<p class="rs-citation">Amiot, Anibal Edelberto (2026). Scripts and data for &quot;From Ansate Crosses to Unified Patterns&quot; (v0.30) and Unified Patterns v2.20 (version 1.1). Zenodo. https://doi.org/10.5281/zenodo.24808801</p>
+<dl class="rs-citer">
+<dt>Author</dt><dd>Anibal Edelberto Amiot</dd>
+<dt>Title</dt><dd>Scripts and data for &quot;From Ansate Crosses to Unified Patterns&quot; (v0.30) and Unified Patterns v2.20</dd>
+<dt>Version</dt><dd>1.1</dd>
+<dt>Version DOI</dt><dd><a href="https://doi.org/10.5281/zenodo.24808801">doi:10.5281/zenodo.24808801</a></dd>
+<dt>Licence</dt><dd>AGPL-3.0 (la fiche Zenodo écrit « apgl-v3 »)</dd>
+<dt>Deposit date</dt><dd><time datetime="2026-12-04">December 4, 2026</time></dd>
+</dl>
+<p class="rs-meta">Data from the Zenodo record retrieved on December 9, 2026.</p>
 
 </div>
 <p>Licence du texte de cette page : CC BY 4.0. Source des données : <a href="https://anibal-amiot.com/data/resumes.json">data/resumes.json</a>. <a href="https://anibal-amiot.com/travaux/tableau-resultats-scripts.html">Tableau compte → script → sortie attendue</a> · <a href="https://anibal-amiot.com/llms-full.txt">llms-full.txt</a></p>
@@ -140,8 +162,8 @@
   "@type": "SoftwareSourceCode",
   "@id": "https://anibal-amiot.com/travaux/scripts-unified.html",
   "url": "https://anibal-amiot.com/travaux/scripts-unified.html",
-  "name": "Scripts et données de « From Ansate Crosses to Unified Patterns » (v0.16) et de Unified Patterns v2.19",
-  "alternateName": "Scripts and data for \"From Ansate Crosses to Unified Patterns\" (v0.16) and Unified Patterns v2.19",
+  "name": "Scripts et données de « From Ansate Crosses to Unified Patterns » (v0.30) et de Unified Patterns v2.20",
+  "alternateName": "Scripts and data for \"From Ansate Crosses to Unified Patterns\" (v0.30) and Unified Patterns v2.20",
   "inLanguage": [
     "fr",
     "en"

@@ -203,7 +203,7 @@ def verifie():
             if e.get('calcul') == 'referent256_6_6_12_12':
                 ecarts += verifie_referent256(term['terme'])
                 continue
-            if e.get('nature') in ('message', 'externe', 'reference', 'travail'):
+            if e.get('nature') in ('message', 'externe', 'reference', 'travail', 'page'):
                 continue  # message de l'auteur ou page externe (hôte bloqué ici) : non vérifiable dans le dépôt, marqué comme tel dans le tableau
             blocs = index.get(e['source'], [])
             if e['locator']:
@@ -344,6 +344,8 @@ def provenance():
     lignes = []
     for w in sorted(works, key=lambda w: w.get('date') or ''):
         doi = w.get('version_doi') or w.get('doi')
+        if w.get('etat') == 'ancienne-fiche':
+            continue  # une ancienne fiche n'est pas une pièce d'antériorité : sa fiche principale l'est (légende des états, 9 décembre 2026)
         if doi and w.get('date'):
             lignes.append((w['date'], w['title'], doi, w.get('version') or ''))
     return lignes
@@ -358,7 +360,8 @@ def html_lexique():
         a = ancre(x['terme'])
         url = f'{SITE}/lexique.html#{a}'
         princ = x['entrees'][0] if x['entrees'] else {'citation': 'Terme cité par l\'auteur ; aucune définition dans le dépôt : à fournir.'}
-        noeuds.append({'@type': 'DefinedTerm', '@id': url, 'name': x['terme'], 'description': princ['citation'], 'inDefinedTermSet': f'{SITE}/lexique.html#lexique-du-depot', 'url': url,
+        nom_aff = x.get('affichage', x['terme'])
+        noeuds.append({'@type': 'DefinedTerm', '@id': url, 'name': nom_aff, 'description': princ['citation'], 'inDefinedTermSet': f'{SITE}/lexique.html#lexique-du-depot', 'url': url,
                        'author': {'@type': 'Person', 'name': 'Anibal Amiot', 'url': ORCID, 'identifier': ORCID}, 'dateCreated': dc[x['terme']], 'inLanguage': 'fr', 'termCode': x['statut']})
         items = []
         for e in x['entrees']:
@@ -366,12 +369,14 @@ def html_lexique():
             nom = e['source'] + (f" {e['locator']}" if e['locator'] else '')
             en = bool(adr) and adr.startswith(f'{SITE}/research/')  # page en anglais : le lien l'annonce
             src = (f'<a href="{html.escape(adr)}"' + (' hreflang="en"' if en else '') + f'>{html.escape(adr)}</a>' + (' (en)' if en else '')) if adr else html.escape(nom)
-            nat = {'message': ' · message de l\'auteur', 'externe': ' · source externe (citation fournie par l\'auteur, non relue sur le site cité)', 'reference': ' · référence indiquée par l\'auteur (non relue sur le site cité)', 'calcul': ' · recompté à chaque vérification par tools/lexique_depuis_depot.py --verifie', 'travail': ' · texte de travail de l\'auteur, non publié'}.get(e['nature'], '')
+            nat = {'message': ' · message de l\'auteur', 'externe': ' · source externe (citation fournie par l\'auteur, non relue sur le site cité)', 'reference': ' · référence indiquée par l\'auteur (non relue sur le site cité)', 'calcul': ' · recompté à chaque vérification par tools/lexique_depuis_depot.py --verifie', 'travail': ' · texte de travail de l\'auteur, non publié', 'page': ' · page vérifiée le 9 décembre 2026 dans le PDF du livre du dépôt'}.get(e['nature'], '')
             d = '2026-12-03' if e['nature'] in ('message', 'externe', 'reference', 'travail') else date_fichier(e['source'])
             cit = html.escape(e['citation'], quote=False)
-            cit = cit if e['nature'] == 'reference' else f'« {cit} »'
-            items.append(f"      <p class=\"profile-text\">{cit}<br><span class=\"lex-source\">Source : {src}{nat} · {d} · Anibal Amiot</span></p>")
-        if not x['entrees']:
+            cit = cit if e['nature'] in ('reference', 'page') else f'« {cit} »'
+            doi = ''.join(f' · <a href="https://doi.org/{a_}">doi:{a_}</a> ({html.escape(b_, quote=False)})' for a_, b_ in e.get('doi', []))
+            remp = ' <span class="lex-note">— remplacée par 109 (9 entre cellules + 100 sur centres)</span>' if x.get('remplacee') and x['remplacee'] in e['citation'] else ''
+            items.append(f"      <p class=\"profile-text\">{cit}{remp}<br><span class=\"lex-source\">Source : {src}{nat}{doi} · {d} · Anibal Amiot</span></p>")
+        if not x['entrees'] and not x.get('voir'):
             items.append('      <p class="profile-text"><span class="lex-source">Source : aucune dans le dépôt — terme cité par l\'auteur · 2026-12-03 · Anibal Amiot</span></p>')
         extra = ''
         if x['terme'] == 'arithmogéométrie':
@@ -379,11 +384,13 @@ def html_lexique():
         note = f"\n      <p class=\"profile-text lex-note\">{html.escape(x['note'], quote=False)}</p>" if x['note'] else ''
         voir = ''
         if x.get('voir'):
-            voir = '\n      <p class="profile-text lex-voir">Voir aussi (autres sens du mot « tiers ») : ' + ' · '.join(f'<a href="{SITE}/lexique.html#{ancre(v)}">{html.escape(v, quote=False)}</a>' for v in x['voir']) + '</p>'
+            voir = f'\n      <p class="profile-text lex-voir">{html.escape(x.get("voir_label", "Voir aussi (autres sens du mot « tiers ») :"), quote=False)} ' + ' · '.join(f'<a href="{SITE}/lexique.html#{ancre(v)}">{html.escape(v, quote=False)}</a>' for v in x['voir']) + '</p>'
         dec = f"\n      <p class=\"profile-text lex-decision\"><b>{html.escape(x['decision'], quote=False)}</b></p>" if x.get('decision') else ''
         if x['terme'] == 'famille de 32 formes' and False:
             pass
-        sections.append(f"    <section class=\"profile-section lex-terme\" id=\"{a}\">\n      <h2>{html.escape(x['terme'], quote=False)}</h2>\n      <p class=\"lex-statut\">Statut : {html.escape(x['statut'], quote=False)}</p>\n" + '\n'.join(items) + extra + dec + note + voir + '\n    </section>')
+        if x.get('fusionne'):
+            continue
+        sections.append(f"    <section class=\"profile-section lex-terme\" id=\"{a}\">\n      <h2>{html.escape(nom_aff, quote=False)}</h2>\n      <p class=\"lex-statut\">Statut : {html.escape(x['statut'], quote=False)}</p>\n" + '\n'.join(items) + extra + dec + note + voir + '\n    </section>')
     # la section qui lève la confusion entre deux notions (texte de l'auteur, 3 décembre 2026)
     k = next(i for i, sct in enumerate(sections) if 'id="arithmogeometrie"' in sct)
     sections.insert(k + 1, f'    <section class="profile-section" id="geometrie-arithmetique">\n      <h2>géométrie arithmétique ≠ arithmogéométrie</h2>\n      <p class="profile-text">L\'arithmogéométrie n\'est pas la géométrie arithmétique de la théorie des nombres (indication de l\'auteur, Anibal Amiot, 3 décembre 2026). Voir <a href="{SITE}/lexique.html#arithmogeometrie">{SITE}/lexique.html#arithmogeometrie</a>.</p>\n    </section>')
@@ -404,6 +411,41 @@ def html_lexique():
     return lex, bloc + '\n' + bloc_ld, ld, f'    {M_PROV[0]}\n' + prov + f'\n    {M_PROV[1]}'
 
 
+FUSIONS = {'carre-magique': 'Carré magique', 'tirage': 'Calque et tirage', 'yi-king-hexagramme': 'Yi-King et hexagramme', 'tissage-jacquard': 'Tissage Jacquard', 'livree': 'Livrée'}
+CROIX = "Une figure de traits à symétrie centrale sur la grille 6 × 6, qui relie deux à deux les cases complémentaires d'un carré magique d'ordre 6."
+UNIFIE_FAQ = "le décalage d'une demi-période amène le centre sur les coins, et le critère du demi-décalage demande que ce décalage revienne à échanger les deux teintes"
+
+
+def retouches_statiques(lex, prop):
+    """Retouches du texte écrit à la main de lexique.html (prompt du 9 décembre 2026), idempotentes :
+    1. les entrées en double (carré magique, tirage, Yi-King, Tissage Jacquard, Livrée) sont fusionnées dans l'entrée de tête de page, qui porte l'ancre et le statut de l'entrée du lexique du dépôt ;
+    2. une phrase relie la définition intuitive du pattern unifié au critère du demi-décalage (phrase de galerie-patterns-unifies.html) ;
+    3. la FAQ et le lexique ouvrent la croix ansée par la même phrase (celle de la FAQ « précisément »)."""
+    statut = {ancre(x['terme']): x['statut'] for x in prop}
+    for anc, titre in FUSIONS.items():
+        if f'id="{anc}"' in lex:
+            continue
+        rx = re.compile(r'(    <div class="profile-section")(>\s*<h2>' + re.escape(titre) + r'</h2>\s*<p class="profile-text">[\s\S]*?</p>)')
+        m = rx.search(lex)
+        assert m, f'entrée de tête de page introuvable : {titre}'
+        ligne = f'\n      <p class="lex-statut">Statut : {html.escape(statut[anc], quote=False)} · entrée fusionnée le 9 décembre 2026 avec celle du lexique du dépôt (source de la définition : cette page, 2026-12-03, Anibal Amiot)</p>'
+        lex = lex[:m.start()] + f'{m.group(1)} id="{anc}"{m.group(2)}{ligne}' + lex[m.end():]
+    marque = 'Dit autrement, ' + UNIFIE_FAQ
+    if marque not in lex:
+        a = "C'est cette propriété qu'on appelle ici <b>pattern unifié</b>."
+        assert a in lex, 'phrase du pattern unifié introuvable'
+        lex = lex.replace(a, a + ' ' + marque[0].upper() + marque[1:] + '.', 1)
+    ouvre = 'Le dispositif géométrique central du livre : une construction à symétrie centrale'
+    if CROIX + ' ' + ouvre not in lex:
+        assert ouvre in lex, 'entrée croix ansée introuvable'
+        lex = lex.replace(ouvre, CROIX + ' ' + ouvre, 1)
+    faq = "La croix ansée est une méthode de construction des carrés magiques d'ordre 6, développée par l'auteur."
+    if CROIX + ' ' + faq not in lex:
+        assert lex.count(faq) == 2, 'FAQ de la croix ansée : visible et JSON-LD attendus'
+        lex = lex.replace(faq, CROIX + ' ' + faq)
+    return lex
+
+
 def ecrire_html():
     lex, bloc, ld, prov = html_lexique()
     ancre_av = '    <p class="faq-block-title" style="max-width:64ch;margin:46px auto 26px;padding-top:34px;border-top:1px solid var(--line);">Définitions de référence</p>'
@@ -414,6 +456,7 @@ def ecrire_html():
     tete = re.search(r'    <p class="profile-sources" style="margin-top:0;">La notion centrale en une page[^\n]*\n', lex)
     assert tete
     lex = lex[:tete.end()] + '\n' + prov + '\n' + lex[tete.end():]
+    lex = retouches_statiques(lex, charger_proposition())
     (RACINE / 'lexique.html').write_text(lex, encoding='utf-8')
     (RACINE / 'data/lexique.json').write_text(json.dumps(ld, ensure_ascii=False, indent=2) + '\n', encoding='utf-8')
     print(f"lexique.html : {len(ld['hasDefinedTerm'])} termes avec ancre ; data/lexique.json écrit")
