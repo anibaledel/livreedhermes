@@ -1,0 +1,24 @@
+name: Règle bicolore UP (dossier 397)
+
+# La règle bicolore UP (tools/bicolore_up.py) rejoue verifier.py du dossier bicolore-UP, livraison 397, sur les
+# 64 champs unifiés normalisés : négatif exact par le décalage (6,6), 288 triangles de chaque couleur.
+# Auteur des travaux : Anibal Edelberto Amiot, 9 décembre 2026. --essai prouve que le contrôle refuse un champ faussé.
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+
+permissions:
+  contents: read
+
+jobs:
+  check:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.x'
+      - run: python3 tools/check_bicolore_up.py
+      - run: python3 tools/check_bicolore_up.py --essai
