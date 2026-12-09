@@ -29,18 +29,45 @@
 <li><strong>Inégalité strictement log-concave confirmée par calcul exact pour tout h ≤ 16 (deux implémentations : h ≤ 12 et h ≤ 16)</strong> <span class="rs-corpus">[corpus : hauteurs h de 1 à 16]</span><br><span class="rs-statut">Statut : compte de l&#39;auteur, non reproduit par un script du dépôt. undefined</span></li>
 </ul>
 <p lang="en"><em>Strict Log-Concavity Across All Scales for Exact-Height Plane Binary Trees</em></p>
-
+<h2>Mots-clés</h2>
+<h3>Vocabulaire de l&#39;auteur</h3>
+<ul class="rs-liste">
+<li>hauteur exacte — <span lang="en">exact height</span> <span class="rs-corpus">(aussi : colonne de hauteur exacte ; exact-height column ; N_h)</span></li>
+<li>théorème asymptotique — <span lang="en">eventual theorem</span> <span class="rs-corpus">(aussi : pour h assez grand ; h assez grand ; sans h₀ explicite ; no explicit h0)</span></li>
+</ul>
+<h3>Termes mathématiques usuels</h3>
+<ul class="rs-liste">
+<li>log-concavité stricte — <span lang="en">strict log-concavity</span> · <span lang="es">log-concavidad estricta</span> <span class="rs-corpus">(aussi : suite log-concave ; N² &gt; N·N ; log-concave sequence)</span></li>
+<li>arbres binaires plans — <span lang="en">plane binary trees</span> <span class="rs-corpus">(aussi : arbres binaires planaires ; rooted plane binary trees ; arbres enracinés)</span></li>
+<li>polynômes B_h — <span lang="en">polynomials B_h</span> <span class="rs-corpus">(aussi : B_{h+1} = x(1 + B_h)² ; itérés de polynômes ; polynomial iterates)</span></li>
+<li>régimes asymptotiques — <span lang="en">asymptotic regimes</span> <span class="rs-corpus">(aussi : huit régimes ; bord gauche ; selle sous-critique ; quasi-pôle ; croisement h³ ; Fatou–Böttcher)</span></li>
+<li>méthode du col — <span lang="en">saddle-point method</span> <span class="rs-corpus">(aussi : selle ; saddle point ; analytic combinatorics)</span></li>
+<li>combinatoire analytique — <span lang="en">analytic combinatorics</span> <span class="rs-corpus">(aussi : Flajolet–Odlyzko ; Flajolet Odlyzko)</span></li>
+<li>positivité totale — <span lang="en">total positivity</span> <span class="rs-corpus">(aussi : TN₂ ; TN₄ ; mineurs de colonnes adjacentes ; adjacent-column minors)</span></li>
+<li>coefficients de ballot — <span lang="en">ballot coefficients</span> <span class="rs-corpus">(aussi : nombres de ballot ; ballot numbers)</span></li>
+</ul>
+<h3>Formulations de recherche</h3>
+<ul class="rs-liste">
+<li>log-concavité des arbres binaires de hauteur exacte — <span lang="en">log-concavity of exact-height binary trees</span> <span class="rs-corpus">(aussi : papier V ; paper V)</span></li>
+</ul>
+<p><a href="https://anibal-amiot.com/travaux/log-concavite-hauteur-exacte-questions.html">13 questions et réponses sur ce travail</a>, chacune avec son statut.</p>
 <h2>Termes de l'auteur</h2>
 
 <h2>Dépendances : travaux cités ou prolongés</h2>
 <ul class="rs-liste">
 <li><a href="https://anibal-amiot.com/travaux/doublement-modulo-n.html">Doublement modulo n au quotient du signe : structure des cycles, synchronisation 2-adique, relèvement et sous-ensembles stables (quatre papiers de travail)</a> / <span lang="en">Sign-Quotiented Doubling Modulo n: Cycle Structure, 2-Adic Synchronization, Lifting, and Forward-Closed Subsets — Four Working Papers</span></li>
 </ul>
-
+<h2>Scripts liés</h2>
+<ul class="rs-liste">
+<li><a href="https://anibal-amiot.com/code/verify_exact_height.html">verify_exact_height.py</a> : Calcule exactement B_h et N_h = B_h − B_{h−1} sur les entiers : support, récurrence, log-concavité stricte intérieure pour h de 1 à 12, mineurs 2 × 2 de colonnes adjacentes jusqu&#39;à h = 11 et contre-exemple connu de TN₄. <span lang="en">/ Computes B_h and N_h = B_h − B_{h−1} exactly over the integers: support, recurrence, strict interior log-concavity for h from 1 to 12, adjacent-column 2 × 2 minors up to h = 11 and the known TN₄ counterexample.</span></li>
+<li><a href="https://anibal-amiot.com/code/symbolic_audit.html">symbolic_audit.py</a> : Contrôle symboliquement (SymPy) les identités fragiles de la preuve : paramètre mobile exact, coefficient cinématique en h⁻² de P₃, coefficients du bord droit, récurrence de Riccati inverse corrigée et observable terminale exacte. <span lang="en">/ Symbolically checks (SymPy) the fragile identities of the proof: exact mobile parameter, kinematic coefficient of P₃ at h⁻², right-edge coefficients, corrected inverse Riccati recurrence and exact terminal observable.</span></li>
+<li><a href="https://anibal-amiot.com/code/verify_h13_16_flint.html">verify_h13_16_flint.py</a> : Vérifie, par une seconde implémentation en arithmétique exacte (FLINT), la log-concavité stricte intérieure de N_h pour tout h de 1 à 16 ; pour h = 16 la colonne compte 131 071 coefficients. <span lang="en">/ Checks, with a second implementation in exact arithmetic (FLINT), the strict interior log-concavity of N_h for every h from 1 to 16; for h = 16 the column has 131,071 coefficients.</span></li>
+</ul>
 <h2>À compléter par l'auteur</h2>
 <ul class="rs-liste">
 <li>valeur effective de h₀ (le registre des constantes à extraire est dans le dépôt Zenodo, notes/EFFECTIVE_H0_LEDGER.md)</li>
 <li>relecture par un spécialiste (à organiser par l&#39;auteur)</li>
+<li>version de référence : le PDF de 31 pages du dépôt Zenodo 23102265 (auteur nommé, § 1 « origine » et « statut de cette version ») ; le PDF de 29 pages du dossier d&#39;arbitrage du 1ᵉʳ octobre est une copie anonymisée (« Author omitted in this working copy ») sans ces deux passages : à confirmer par l&#39;auteur</li>
 </ul>
 <hr>
 <div lang="en">
@@ -52,7 +79,28 @@
 <ul class="rs-nb">
 <li><strong>Strict log-concavity confirmed by exact computation for every h ≤ 16 (two implementations: h ≤ 12 and h ≤ 16)</strong> <span class="rs-corpus">[corpus : heights h from 1 to 16]</span><br><span class="rs-statut">Status : the author&#39;s count, not reproduced by a script of the repository. undefined</span></li>
 </ul>
-
+<h2>Keywords</h2>
+<h3>The author&#39;s vocabulary</h3>
+<ul class="rs-liste">
+<li>exact height — <span lang="fr">hauteur exacte</span> <span class="rs-corpus">(also : colonne de hauteur exacte ; exact-height column ; N_h)</span></li>
+<li>eventual theorem — <span lang="fr">théorème asymptotique</span> <span class="rs-corpus">(also : pour h assez grand ; h assez grand ; sans h₀ explicite ; no explicit h0)</span></li>
+</ul>
+<h3>Standard mathematical terms</h3>
+<ul class="rs-liste">
+<li>strict log-concavity — <span lang="fr">log-concavité stricte</span> <span class="rs-corpus">(also : suite log-concave ; N² &gt; N·N ; log-concave sequence)</span></li>
+<li>plane binary trees — <span lang="fr">arbres binaires plans</span> <span class="rs-corpus">(also : arbres binaires planaires ; rooted plane binary trees ; arbres enracinés)</span></li>
+<li>polynomials B_h — <span lang="fr">polynômes B_h</span> <span class="rs-corpus">(also : B_{h+1} = x(1 + B_h)² ; itérés de polynômes ; polynomial iterates)</span></li>
+<li>asymptotic regimes — <span lang="fr">régimes asymptotiques</span> <span class="rs-corpus">(also : huit régimes ; bord gauche ; selle sous-critique ; quasi-pôle ; croisement h³ ; Fatou–Böttcher)</span></li>
+<li>saddle-point method — <span lang="fr">méthode du col</span> <span class="rs-corpus">(also : selle ; saddle point ; analytic combinatorics)</span></li>
+<li>analytic combinatorics — <span lang="fr">combinatoire analytique</span> <span class="rs-corpus">(also : Flajolet–Odlyzko ; Flajolet Odlyzko)</span></li>
+<li>total positivity — <span lang="fr">positivité totale</span> <span class="rs-corpus">(also : TN₂ ; TN₄ ; mineurs de colonnes adjacentes ; adjacent-column minors)</span></li>
+<li>ballot coefficients — <span lang="fr">coefficients de ballot</span> <span class="rs-corpus">(also : nombres de ballot ; ballot numbers)</span></li>
+</ul>
+<h3>Search phrasings</h3>
+<ul class="rs-liste">
+<li>log-concavity of exact-height binary trees — <span lang="fr">log-concavité des arbres binaires de hauteur exacte</span> <span class="rs-corpus">(also : papier V ; paper V)</span></li>
+</ul>
+<p><a href="https://anibal-amiot.com/travaux/log-concavite-hauteur-exacte-questions.html#en-q-001">13 questions and answers on this work</a>, each with its status.</p>
 </div>
 <p>Licence du texte de cette page : CC BY 4.0. Source des données : <a href="https://anibal-amiot.com/data/resumes.json">data/resumes.json</a>. <a href="https://anibal-amiot.com/travaux/tableau-resultats-scripts.html">Tableau compte → script → sortie attendue</a> · <a href="https://anibal-amiot.com/llms-full.txt">llms-full.txt</a></p>
 </div></div>
@@ -102,8 +150,73 @@
   "copyrightNotice": "CC BY 4.0 (fiche Zenodo) ; code AGPL-3.0",
   "dateModified": "2026-10-02",
   "datePublished": "2026-10-02",
+  "keywords": [
+    "log-concavité stricte",
+    "strict log-concavity",
+    "log-concavidad estricta",
+    "suite log-concave",
+    "N² > N·N",
+    "log-concave sequence",
+    "arbres binaires plans",
+    "plane binary trees",
+    "arbres binaires planaires",
+    "rooted plane binary trees",
+    "arbres enracinés",
+    "hauteur exacte",
+    "exact height",
+    "colonne de hauteur exacte",
+    "exact-height column",
+    "N_h",
+    "polynômes B_h",
+    "polynomials B_h",
+    "B_{h+1} = x(1 + B_h)²",
+    "itérés de polynômes",
+    "polynomial iterates",
+    "théorème asymptotique",
+    "eventual theorem",
+    "pour h assez grand",
+    "h assez grand",
+    "sans h₀ explicite",
+    "no explicit h0",
+    "régimes asymptotiques",
+    "asymptotic regimes",
+    "huit régimes",
+    "bord gauche",
+    "selle sous-critique",
+    "quasi-pôle",
+    "croisement h³",
+    "Fatou–Böttcher",
+    "méthode du col",
+    "saddle-point method",
+    "selle",
+    "saddle point",
+    "analytic combinatorics",
+    "combinatoire analytique",
+    "analytic combinatorics",
+    "Flajolet–Odlyzko",
+    "Flajolet Odlyzko",
+    "positivité totale",
+    "total positivity",
+    "TN₂",
+    "TN₄",
+    "mineurs de colonnes adjacentes",
+    "adjacent-column minors",
+    "coefficients de ballot",
+    "ballot coefficients",
+    "nombres de ballot",
+    "ballot numbers",
+    "log-concavité des arbres binaires de hauteur exacte",
+    "log-concavity of exact-height binary trees",
+    "papier V",
+    "paper V"
+  ],
   "isBasedOn": [
     "https://anibal-amiot.com/travaux/doublement-modulo-n.html"
+  ],
+  "hasPart": [
+    "https://anibal-amiot.com/code/verify_exact_height.html",
+    "https://anibal-amiot.com/code/symbolic_audit.html",
+    "https://anibal-amiot.com/code/verify_h13_16_flint.html"
   ]
 }
 </script>

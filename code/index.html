@@ -1,5 +1,5 @@
 <!DOCTYPE html><html lang="fr"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Scripts : commande, sortie attendue, SHA-256 — Anibal Amiot</title><meta name="description" content="41 scripts de Anibal Edelberto Amiot : rôle, commande exacte, sortie attendue, durée, SHA-256 et texte brut.">
+<title>Scripts : commande, sortie attendue, SHA-256 — Anibal Amiot</title><meta name="description" content="44 scripts de Anibal Edelberto Amiot : rôle, commande exacte, sortie attendue, durée, SHA-256 et texte brut.">
 <link rel="canonical" href="https://anibal-amiot.com/code/"><meta name="author" content="Anibal Edelberto Amiot"><link rel="stylesheet" href="/style.css"><link rel="stylesheet" href="/assets/resumes.css">
 <!-- @head-icons:start — engendré depuis includes/, ne pas éditer ici (voir scripts/build-header.js) -->
 <link rel="icon" href="../favicon.ico" sizes="32x32">
@@ -22,7 +22,7 @@
 <main id="contenu">
 <div class="profile-body"><div class="profile-section">
 <h1>Scripts : commande exacte, sortie attendue, empreinte</h1>
-<p>41 scripts, relevés le 4 décembre 2026. Chaque page donne le rôle, la commande exacte, la sortie attendue, la durée (dépend de la machine), le SHA-256 et un lien vers le texte brut (AGPL-3.0-only). Code de l'auteur Anibal Edelberto Amiot, <a href="https://orcid.org/0009-0002-6414-9448">ORCID 0009-0002-6414-9448</a>. <span lang="en">41 scripts: role, exact command, expected output, duration, SHA-256 and raw text.</span></p>
+<p>44 scripts, relevés le 4 décembre 2026. Chaque page donne le rôle, la commande exacte, la sortie attendue, la durée (dépend de la machine), le SHA-256 et un lien vers le texte brut (AGPL-3.0-only). Code de l'auteur Anibal Edelberto Amiot, <a href="https://orcid.org/0009-0002-6414-9448">ORCID 0009-0002-6414-9448</a>. <span lang="en">44 scripts: role, exact command, expected output, duration, SHA-256 and raw text.</span></p>
 <ul class="rs-liste">
 <li><a href="https://anibal-amiot.com/code/check_six_levels.html">check_six_levels.py</a> — Construit les 512 grilles de la grammaire à six niveaux (8 paires, 512 mots) et vérifie l&#39;équilibre 48/48/48 et le demi-décalage par transposition. <code>python3 check_six_levels.py</code> — <a href="https://anibal-amiot.com/code/raw/check_six_levels.py">texte brut</a></li>
 <li><a href="https://anibal-amiot.com/code/verify_quotients.html">verify_quotients.py</a> — Compte les classes des 512 grilles sous le demi-décalage σ, sous le renommage des teintes et sous le groupe Γ (8 symétries du carré × σ × S3). <code>python3 verify_quotients.py</code> — <a href="https://anibal-amiot.com/code/raw/verify_quotients.py">texte brut</a></li>
@@ -65,6 +65,9 @@
 <li><a href="https://anibal-amiot.com/code/croix_construction.html">construction.py</a> — Construit, sans solveur et sans résoudre le système sur GF(2), une croix ansée magique à tout ordre singulièrement pair de 6 à 30 et vérifie bijectivité, lignes, colonnes, diagonales et figure conforme. <code>python3 construction.py</code> — <a href="https://anibal-amiot.com/code/raw/construction.py">texte brut</a></li>
 <li><a href="https://anibal-amiot.com/code/croix_fibres.html">fibres.py</a> — Compte les figures et les tailles de fibres complètes à l&#39;ordre 10 et compare au total de recollement : 2 048 figures (2^(m²−3m+1) avec m = 5) ; les trois tailles de fibres sont entre elles comme 81 : 90 : 100. <code>python3 fibres.py</code> — <a href="https://anibal-amiot.com/code/raw/fibres.py">texte brut</a></li>
 <li><a href="https://anibal-amiot.com/code/moire.html">moire.py</a> — Contrôle les énoncés de la note « Parité et moiré » : la parité (ou exclusif) est le produit de signes sur les seize paires de familles T0 ; deux transparents donnent un ET qui diffère du ou exclusif sur 108 cases de 144 ; deux réseaux de polariseurs donnent le complément du ou exclusif ; une onde carrée n&#39;a que des harmoniques impairs, la porteuse cosinus a les fréquences 1 et 3. <code>python3 moire.py</code> — <a href="https://anibal-amiot.com/code/raw/moire.py">texte brut</a></li>
+<li><a href="https://anibal-amiot.com/code/verify_exact_height.html">verify_exact_height.py</a> — Calcule exactement B_h et N_h = B_h − B_{h−1} sur les entiers : support, récurrence, log-concavité stricte intérieure pour h de 1 à 12, mineurs 2 × 2 de colonnes adjacentes jusqu&#39;à h = 11 et contre-exemple connu de TN₄. <code>python3 verify_exact_height.py</code> — <a href="https://anibal-amiot.com/code/raw/verify_exact_height.py">texte brut</a></li>
+<li><a href="https://anibal-amiot.com/code/symbolic_audit.html">symbolic_audit.py</a> — Contrôle symboliquement (SymPy) les identités fragiles de la preuve : paramètre mobile exact, coefficient cinématique en h⁻² de P₃, coefficients du bord droit, récurrence de Riccati inverse corrigée et observable terminale exacte. <code>python3 symbolic_audit.py</code> — <a href="https://anibal-amiot.com/code/raw/symbolic_audit.py">texte brut</a></li>
+<li><a href="https://anibal-amiot.com/code/verify_h13_16_flint.html">verify_h13_16_flint.py</a> — Vérifie, par une seconde implémentation en arithmétique exacte (FLINT), la log-concavité stricte intérieure de N_h pour tout h de 1 à 16 ; pour h = 16 la colonne compte 131 071 coefficients. <code>python3 verify_h13_16_flint.py</code> — <a href="https://anibal-amiot.com/code/raw/verify_h13_16_flint.py">texte brut</a></li>
 </ul>
 <p><a href="https://anibal-amiot.com/travaux/">Travaux</a> · <a href="https://anibal-amiot.com/travaux/tableau-resultats-scripts.html">Tableau compte → script → sortie attendue → statut</a></p>
 </div></div>
@@ -332,6 +335,24 @@
       "position": 41,
       "url": "https://anibal-amiot.com/code/moire.html",
       "name": "moire.py"
+    },
+    {
+      "@type": "ListItem",
+      "position": 42,
+      "url": "https://anibal-amiot.com/code/verify_exact_height.html",
+      "name": "verify_exact_height.py"
+    },
+    {
+      "@type": "ListItem",
+      "position": 43,
+      "url": "https://anibal-amiot.com/code/symbolic_audit.html",
+      "name": "symbolic_audit.py"
+    },
+    {
+      "@type": "ListItem",
+      "position": 44,
+      "url": "https://anibal-amiot.com/code/verify_h13_16_flint.html",
+      "name": "verify_h13_16_flint.py"
     }
   ]
 }
