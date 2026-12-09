@@ -483,31 +483,28 @@ Nombres :
 - résumé de la note [B] (identification avec les lignes de niveau d'un mode propre) : à compléter par l'auteur, hors de la fiche citée
 
 Mots-clés / Keywords : règle de parité (parity rule; parité; injective sur les systèmes de bandes; band systems) | niveau (level; niveaux posés; 0° et 120°; posited levels) | doublement du décalage (doubling of the offset; une seule opération; single operation; origine forcée) | famille d'axes (15 combinaisons des 4 bases) (axis family (15 combinations of the 4 bases); quinze familles; 15 combinaisons) | figures de Chladni (Chladni figures; figures acoustiques) | structure arrière (back structure; deux tours de hauteur deux; two towers of height two) | code C₈ [1152, 13, 288] (C₈ code [1152, 13, 288]; code linéaire; lecture par triangles; triangle reading) | code C₁ [144, 12, 36] (C₁ code [144, 12, 36]; cellule carrée; square cell) | période 12 contrainte (constrained period 12; 3 divise 12; 3 divides 12)
-Questions (8) — https://anibal-amiot.com/travaux/axes-parite-questions.html
+Questions (7) — https://anibal-amiot.com/travaux/axes-parite-questions.html
 - q-001 Q : Le vocabulaire de la construction est-il choisi ou engendré ? / Is the vocabulary of the construction chosen or generated?
   R : Engendré : une seule opération suffit, le doublement du décalage d'une droite autour du centre, et l'origine est forcée. / Generated: a single operation suffices, the doubling of a line's offset around the centre, and the origin is forced.
-  Statut : énoncé de l'article (§ cité)
+  Statut : énoncé de l'article
 - q-002 Q : Pourquoi y a-t-il exactement deux niveaux posés ? / Why are there exactly two posited levels?
   R : Un niveau fixé par le doublement n'a pas de préimage hors de lui-même : il ne peut être engendré et doit être posé, tandis que tout autre niveau est atteignable. Il y en a deux, 0° et 120°, le second existant précisément parce que 3 divise 12. / A level fixed by the doubling has no preimage outside itself: it cannot be generated and must be posited, while every other level is reachable. There are two, 0° and 120°, the second existing precisely because 3 divides 12.
-  Statut : énoncé de l'article (§ cité)
+  Statut : reproduit par docs/sources/2026-10-01/axes-niveaux-archive-v1.1/scripts/verif_paper1.py, relancé le 9 décembre 2026
 - q-003 Q : En combien d'étapes les vocabulaires se ferment-ils ? / In how many steps do the vocabularies close?
   R : L'orthogonal en deux étapes sur 24 décalages, le diagonal en trois. / The orthogonal one in two steps on 24 shifts, the diagonal one in three.
-  Statut : énoncé de l'article (§ cité)
+  Statut : reproduit par docs/sources/2026-10-01/axes-niveaux-archive-v1.1/scripts/verif_paper1.py, relancé le 9 décembre 2026
 - q-004 Q : De quoi est faite la structure arrière ? / What is the back structure made of?
-  R : De deux tours de hauteur deux. / Two towers of height two.
-  Statut : énoncé de l'article (§ cité)
+  R : De deux tours de hauteur deux. Le script imprime les préimages : T0 et T2 portent chacun une tour, T1 et T3 n'ont aucune préimage. / Two towers of height two. The script prints the preimages: T0 and T2 each root a tower, T1 and T3 have no preimage.
+  Statut : reproduit par docs/sources/2026-10-01/axes-niveaux-archive-v1.1/scripts/verif_paper1.py, relancé le 9 décembre 2026
 - q-005 Q : La règle de parité est-elle injective ? / Is the parity rule injective?
   R : La règle de parité qui transforme un ensemble d'axes en figure est injective sur les systèmes de bandes. / The parity rule that turns a set of axes into a figure is injective on the band systems.
-  Statut : énoncé de l'article (§ cité)
+  Statut : énoncé de l'article
 - q-006 Q : Quel contrôle d'intégrité la construction offre-t-elle ? / What integrity check does the construction offer?
   R : Un code linéaire [1152, 13] de distance minimale 288 sur la lecture par triangles ; la période 12 est elle-même contrainte. / A linear [1152, 13] code of minimum distance 288 on the triangle reading; the period 12 is itself constrained.
-  Statut : énoncé de l'article (§ cité)
+  Statut : reproduit par docs/sources/2026-10-01/axes-niveaux-archive-v1.1/scripts/verif_paper1.py, tools/verify_bicolore_axes_cles.mjs, relancé le 9 décembre 2026
 - q-007 Q : Quel est le code sur la cellule carrée ? / What is the code on the square cell?
   R : Longueur 144, distance minimale 36 ; dimension 12 ou 11 selon la convention de parité. / Length 144, minimum distance 36; dimension 12 or 11 depending on the parity convention.
-  Statut : énoncé de l'article (§ cité)
-- q-008 Q : La note B (lignes de niveau d'un mode propre) est-elle résumée ici ? / Is note B (level lines of an eigenmode) summarised here?
-  R : Pas encore : le résumé de la note B reste à compléter par l'auteur, hors de la fiche citée. Voir la page sur les lignes nodales pour le texte reçu le 4 décembre 2026. / Not yet: the summary of note B remains to be completed by the author, outside the cited record. See the page on nodal lines for the text received on 4 December 2026.
-  Statut : ouvert : non démontré
+  Statut : reproduit par docs/sources/2026-10-01/axes-niveaux-archive-v1.1/scripts/verif_paper1.py, relancé le 9 décembre 2026
 
 #### Un objet, trois descriptions : axes, images et grilles d'un système de motifs Jacquard / One Object, Three Descriptions: Axes, Images and Grids of a Jacquard Pattern System
 Anibal Edelberto Amiot (ORCID 0009-0002-6414-9448) — Article — Prépublication (version 1.4.0, 5 novembre 2026) / Preprint (version 1.4.0, 5 November 2026) — DOI version 10.5281/zenodo.23986406, DOI concept 10.5281/zenodo.22986529 — CC BY 4.0 (textes), AGPL-3.0 (code)
@@ -529,10 +526,10 @@ Mots-clés / Keywords : un objet, trois descriptions (one object, three descript
 Questions (10) — https://anibal-amiot.com/travaux/one-object-questions.html
 - q-001 Q : De quoi traite l'article « One Object, Three Descriptions » ? / What is the paper « One Object, Three Descriptions » about?
   R : Il montre que trois descriptions séparées d'un système de motifs Jacquard présentent une seule structure finie. / It shows that three separate descriptions of a Jacquard pattern system present one finite structure.
-  Statut : énoncé de l'article (§ cité)
+  Statut : énoncé de l'article
 - q-002 Q : Quelles sont les trois descriptions ? / What are the three descriptions?
   R : Seize familles d'axes combinées par une règle de parité ; soixante images à trois teintes avec 512 grilles ; les lignes de niveau d'un mode propre de plaque carrée. / Sixteen families of axes combined by a parity rule; sixty three-tint images with 512 grids; the level sets of a square-plate eigenmode.
-  Statut : énoncé de l'article (§ cité)
+  Statut : énoncé de l'article
 - q-003 Q : Combien de grilles unifiées, de pavages et d'orbites ? / How many unified grids, tilings and orbits?
   R : 512 grilles unifiées, 256 pavages du plan et 128 orbites de symétrie. Ces comptes sont rappelés du travail sur les grilles unifiées, non recalculés ici. / 512 unified grids, 256 tilings of the plane and 128 symmetry orbits. These counts are recalled from the work on unified grids, not recomputed here.
   Statut : résultat rappelé d'un autre travail, non recalculé ici
@@ -544,10 +541,10 @@ Questions (10) — https://anibal-amiot.com/travaux/one-object-questions.html
   Statut : résultat rappelé d'un autre travail, non recalculé ici
 - q-006 Q : Les théorèmes historiques sont-ils conservés ? / Are the historical theorems kept?
   R : Oui : les théorèmes historiques sont conservés ; la version 1.2.1 est gardée dans historique-v1.2.1/. / Yes: the historical theorems are kept; version 1.2.1 is kept in historique-v1.2.1/.
-  Statut : énoncé de l'article (§ cité)
+  Statut : énoncé de l'article
 - q-007 Q : Que relient les nouvelles sections 10 et 11 ? / What do the new Sections 10 and 11 connect?
   R : La description aux sources équilibrées de la croix ansée et à leurs strates, aux équivalences graphiques entre elles, et aux 62 classes sélectionnées avec leurs 52 signatures spectrales radiales. / The description to the balanced ansate-cross sources and their strata, to the graphical equivalences between them, and to the 62 selected classes with their 52 radial spectral signatures.
-  Statut : énoncé de l'article (§ cité)
+  Statut : énoncé de l'article
 - q-008 Q : Combien de classes sélectionnées et de signatures spectrales ? / How many selected classes and spectral signatures?
   R : 62 classes sélectionnées et 52 signatures spectrales radiales. Ce sont des résultats finis à la période douze ; aucun script indexé du site ne les recalcule. / 62 selected classes and 52 radial spectral signatures. They are finite results at period twelve; no indexed script of the site recomputes them.
   Statut : rapporté du dépôt, non recalculé
@@ -570,6 +567,36 @@ Nombres :
 - 108 cases sur 144 : différence entre la conjonction de deux transparents et la parité / 108 cells of 144: difference between the conjunction of two transparencies and the parity [corpus : paires de familles de première génération, grille 12 × 12] — compte de l'auteur, non reproduit par un script du dépôt
 
 Dépendances : https://anibal-amiot.com/travaux/axes-parite.html ; https://anibal-amiot.com/travaux/one-object.html
+
+Mots-clés / Keywords : moiré (moiré; phénomène de moiré; moire pattern; moiré pattern) | moiré multiplicatif (multiplicative moiré; superposition multiplicative; produit de transmittances; Amidror) | parité (parity; règle de parité; ou exclusif; XOR; exclusive or) | figure de parité (parity figure; union de systèmes de bandes; parity of band systems) | transparents superposés (superposed transparencies; conjonction ET; 108 cases sur 144; two transparencies; AND of gratings) | polariseurs 0°/90° (polarisers 0°/90°; loi de Malus; Malus's law; XNOR; réseaux de polariseurs; polariser gratings) | onde carrée (square wave; harmoniques impairs; odd harmonics; réseau carré) | porteuse cosinus (cosine carrier; deuxième harmonique; second harmonic; doublement de l'écart) | familles T0 (T0 families; familles de première génération; first-generation families) | les figures de parité sont-elles un moiré (are parity figures a moiré; parity as moiré; parité et moiré)
+Questions (9) — https://anibal-amiot.com/travaux/moire-questions.html
+- q-001 Q : De quoi traite la note « Parity Figures as Moiré » ? / What is the note « Parity Figures as Moiré » about?
+  R : Elle place la construction par parité des axes dans la théorie établie du moiré (Amidror) et sépare des énoncés qu'on confond souvent : ce qui est exact et ce qui ne l'est pas. Chaque affirmation est contrôlée par un script sur le catalogue d'axes publié. / It places the axis parity construction inside the established theory of moiré (Amidror) and separates statements that are often run together: what is exact and what is not. Every claim is checked by a script on the published axis catalogue.
+  Statut : énoncé de l'article, résumé
+- q-002 Q : La figure de parité est-elle un moiré multiplicatif ? / Is the parity figure a multiplicative moiré?
+  R : Oui, exactement : le ou exclusif sur {0, 1} est la multiplication sur {±1} (avec f ↦ 1 − 2f), donc la figure de parité d'une réunion de systèmes de bandes est le moiré multiplicatif de réseaux carrés de transmittance ±1, au sens du modèle d'Amidror. C'est une identité ; le script la contrôle sur les seize paires de familles T0 comme contrôle de l'implémentation. / Yes, exactly: exclusive-or on {0, 1} is multiplication on {±1} (under f ↦ 1 − 2f), so the parity figure of a union of band systems is the multiplicative moiré of square gratings of transmittance ±1, in the sense of Amidror's model. It is an identity; the script checks it on the sixteen pairs of T0 families as a control of the implementation.
+  Statut : reproduit par docs/sources/2026-12-09/moire-zenodo-22986645/moire.py, relancé le 9 décembre 2026 · § 1
+- q-003 Q : Deux transparents superposés produisent-ils la figure de parité ? / Do two superposed transparencies produce the parity figure?
+  R : Non. Un transparent a une transmittance dans {0, 1} : deux transparents superposés donnent la conjonction (ET) de deux réseaux, qui diffère de la parité sur 108 cases de 144 — trois sur quatre — pour chacune des six paires de familles T0 : 36 cases sombres pour la conjonction, 72 pour la parité. / No. A transparency has transmittance in {0, 1}: two superposed transparencies give the conjunction (AND) of two gratings, which differs from the parity on 108 cells of 144 — three in four — for each of the six pairs of T0 families: 36 dark cells for the conjunction, 72 for the parity.
+  Statut : reproduit par docs/sources/2026-12-09/moire-zenodo-22986645/moire.py, relancé le 9 décembre 2026 · § 2
+- q-004 Q : Deux réseaux de polariseurs produisent-ils la figure de parité ? / Do two polariser gratings produce the parity figure?
+  R : Oui, complémentée : avec des bandes de polariseur linéaire alternant 0° et 90°, la loi de Malus donne T = ½(1 + s₁s₂) = 1 − (f₁ ⊕ f₂), soit XNOR = 1 − XOR. Le script contrôle cette identité sur les données. Trois ou quatre réseaux ne se composent ainsi que deux à deux, ou par un réseau dont l'orientation code la parité courante. / Yes, complemented: with strips of linear polariser alternating 0° and 90°, Malus's law gives T = ½(1 + s₁s₂) = 1 − (f₁ ⊕ f₂), that is XNOR = 1 − XOR. The script checks this identity on the data. Three or four gratings compose this way only pairwise, or by one grating whose orientation encodes the running parity.
+  Statut : reproduit par docs/sources/2026-12-09/moire-zenodo-22986645/moire.py, relancé le 9 décembre 2026 · § 3
+- q-005 Q : Le doublement est-il un harmonique des figures de parité ? / Is the doubling a harmonic of the parity figures?
+  R : Non. Le doublement e ↦ 2e est le deuxième harmonique de la porteuse cosinus dont les lignes de niveau sont les axes : φ(x) ↦ φ(2x), et le produit φ(x)φ(2x) n'a que les fréquences 1 et 3. Sur les figures c'est faux : une onde carrée n'a que des harmoniques impairs, de rapports 1, 0, 1/3, 0, 1/5, 0, ce que le script imprime. / No. The doubling e ↦ 2e is the second harmonic of the cosine carrier whose level sets are the axes: φ(x) ↦ φ(2x), and the product φ(x)φ(2x) has only the frequencies 1 and 3. On the figures it is false: a square wave has odd harmonics only, in the ratios 1, 0, 1/3, 0, 1/5, 0, which the script prints.
+  Statut : reproduit par docs/sources/2026-12-09/moire-zenodo-22986645/moire.py, relancé le 9 décembre 2026 · § 4
+- q-006 Q : Que place la note dans la théorie du moiré ? / What does the note place in moiré theory?
+  R : Le moiré multiplicatif d'Amidror modélise la superposition de couches de transmittance tₖ par le produit ∏ tₖ et lit le moiré dans le spectre du produit. Avec tₖ = sₖ, ce produit est la figure de parité ; les figures de la construction sont donc le moiré multiplicatif de deux, trois ou quatre réseaux carrés de transmittance signée. / Amidror's multiplicative moiré models the superposition of layers of transmittance tₖ by the product ∏ tₖ and reads the moiré in the spectrum of the product. With tₖ = sₖ, this product is the parity figure; the figures of the construction are thus the multiplicative moiré of two, three or four square gratings of signed transmittance.
+  Statut : énoncé de l'article, § 1
+- q-007 Q : Que démontre la note de nouveau ? / What does the note prove that is new?
+  R : Rien : elle place une construction dans une théorie établie, dit lesquels de ses énoncés sont des identités (§ 1, § 3) et lesquels sont faux tels qu'on les formule d'habitude (§ 2, seconde moitié du § 4), puis s'arrête. Aucun réseau n'a été imprimé et aucun polariseur découpé. / Nothing: it places one construction inside an established theory, says which of its statements are identities (sections 1 and 3) and which are false as commonly phrased (section 2, second half of section 4), and stops. No grating was printed and no polariser cut.
+  Statut : limite déclarée par l'auteur dans son texte, § 5
+- q-008 Q : Quelle mesure la note propose-t-elle ? / What measurement does the note suggest?
+  R : Deux réseaux de polariseurs découpés dans les familles T0, vus contre une table lumineuse : ils montreraient les quinze images du métier, sans leurs teintes, une paire à la fois. Elle coûte une feuille de film polarisant et un après-midi ; elle n'a pas été faite. / Two polariser gratings cut from the T0 families, viewed against a light box: they would show the fifteen images of the loom, minus their tints, one pair at a time. It costs a sheet of polarising film and an afternoon; it has not been done.
+  Statut : ouvert : non démontré
+- q-009 Q : Sous quelles licences la note est-elle déposée ? / Under which licences is the note deposited?
+  R : Texte et figures sous CC BY 4.0 ; code sous AGPL v3, licence commerciale sur demande. / Text and figures under CC BY 4.0; code under AGPL v3, commercial licence on request.
+  Statut : rapporté du dépôt, non recalculé
 
 #### Unified Patterns, version 2.19 (version de travail) / Unified Patterns, version 2.19 (working version)
 Anibal Edelberto Amiot (ORCID 0009-0002-6414-9448) — Article — Version 2.19 : version de travail non publiée (texte du 5 novembre 2026, copie de travail harmonisée du 6 novembre). La version 2.20 du 6 novembre 2026 est déposée sur Zenodo (10.5281/zenodo.23991050) ; la dernière version du même concept est la 4.0 du 27 novembre 2026 (10.5281/zenodo.24594128), qui porte le matériel de la note du demi-décalage / Version 2.19: unpublished working version (text of 5 November 2026, harmonised working copy of 6 November). Version 2.20 of 6 November 2026 is deposited on Zenodo (10.5281/zenodo.23991050); the latest version of the same concept is 4.0 of 27 November 2026 (10.5281/zenodo.24594128), which carries the material of the half-shift note — DOI version 10.5281/zenodo.23991050, DOI concept 10.5281/zenodo.22862110
@@ -629,16 +656,16 @@ Questions (69) — https://anibal-amiot.com/travaux/article-v017-questions.html
   Statut : définition de l'auteur, datée (lexique)
 - q-005 Q : « Jacquard » désigne-t-il un tissage ? / Does 'Jacquard' denote a weave?
   R : non : une filiation du système à cartes, pas une structure tissée. §1. / No: a lineage of the card system, not a woven structure. §1.
-  Statut : énoncé de l'article (§ cité)
+  Statut : énoncé de l'article
 - q-006 Q : Que veut dire « mut » ? / What does 'mut' mean?
   R : décalage d'une demi-période (D*, P*). §7. / A shift by half a period (D*, P*). §7.
   Statut : définition de l'auteur, datée (lexique)
 - q-007 Q : Quels antécédents (Carus, symétrie colorée, tissus isonémaux, Griswold) ? / What are the antecedents (Carus, colour symmetry, isonemal fabrics, Griswold)?
   R : comparaison résultat par résultat, sans prétendre à une priorité générale. §2. / A result-by-result comparison, without claiming general priority. §2. (Carus: page 118, fig. 216 not checked by the author.)
-  Statut : énoncé de l'article (§ cité)
+  Statut : énoncé de l'article
 - q-008 Q : Quelles sont les quatre lectures numériques B, R, G, J ? / What are the four numerical readings B, R, G, J?
   R : B=nr+c+1, R=C−B, G=nr+n−c, J=C−G, C=n²+1. §3.1. / B = nr+c+1, R = C−B, G = nr+n−c, J = C−G, with C = n²+1. §3.1.
-  Statut : énoncé de l'article (§ cité)
+  Statut : énoncé de l'article
 - q-009 Q : Combien de figures en croix à l'ordre 6 ? / How many cross figures are there at order 6?
   R : exactement deux (d h v / v d h / h v d et d v h / h d v / v h d). §3.2. / Exactly two (d h v / v d h / h v d and d v h / h d v / v h d). §3.2.
   Statut : résultat rappelé d'un autre travail, non recalculé ici
@@ -650,13 +677,13 @@ Questions (69) — https://anibal-amiot.com/travaux/article-v017-questions.html
   Statut : reproduit par le script nommé, relancé le 4 décembre 2026 depuis le paquet de scripts v1.1 (check_sources)
 - q-012 Q : Quelles aires après réunion de B et R ? / What are the areas after merging B and R?
   R : X=B∪R, G, J ont chacune 12 cellules sur 6×6, 48 sur 12×12. §4. / X = B∪R, G and J each have 12 cells on 6×6, 48 on 12×12. §4.
-  Statut : énoncé de l'article (§ cité)
+  Statut : énoncé de l'article
 - q-013 Q : Comment assemble-t-on la grille de 12 par repliement ? / How is the 12-grid assembled by folding?
   R : T_S(r,c)=S(f(r),f(c)), f(r)=r si r<6, sinon 11−r. §5.1. / T_S(r,c) = S(f(r),f(c)), with f(r) = r if r < 6, else 11−r. §5.1.
-  Statut : énoncé de l'article (§ cité)
+  Statut : énoncé de l'article
 - q-014 Q : Que vaut T_U∘σ ? / What is T_U∘σ?
   R : T_(U∘τ), τ demi-tour de la source ; donc T_U∘σ=π∘T_U ⇔ U∘τ=π∘U. §5.1. / T_(U∘τ), τ being the half-turn of the source; hence T_U∘σ = π∘T_U ⇔ U∘τ = π∘U. §5.1.
-  Statut : énoncé de l'article (§ cité)
+  Statut : énoncé de l'article
 - q-015 Q : Quand l'assemblage est-il unifié ? / When is the assembly unified?
   R : exactement quand les deux diagonales de la source portent la même étiquette G ou J (couverture antipodale monochrome). §5.2. / Exactly when the two diagonals of the source carry the same label G or J (monochrome antipodal cover). §5.2.
   Statut : reproduit par le script nommé, relancé le 4 décembre 2026 depuis le paquet de scripts v1.1 (check_assembly)
@@ -668,10 +695,10 @@ Questions (69) — https://anibal-amiot.com/travaux/article-v017-questions.html
   Statut : reproduit par le script nommé, relancé le 4 décembre 2026 depuis le paquet de scripts v1.1 (check_assembly)
 - q-018 Q : Pourquoi l'action des quatre phases est-elle libre ? / Why is the action of the four phases free?
   R : chaque miroir est distingué par une orbite horizontale, verticale ou non antipodale. §5.3. / Each mirror is distinguished by a horizontal, vertical or non-antipodal orbit. §5.3.
-  Statut : énoncé de l'article (§ cité)
+  Statut : énoncé de l'article
 - q-019 Q : Que fait le script sur l'image de la planche 47 ? / What does the script do on the image of plate 47?
   R : compare à l'image archivée ; ce n'est pas une reconstruction indépendante de la mise en page du livre. §5.3. / It compares with the archived image; it is not an independent reconstruction of the book's page layout. §5.3.
-  Statut : énoncé de l'article (§ cité)
+  Statut : énoncé de l'article
 - q-020 Q : Comment le premier exemple (source 0) se lit-il dans la grammaire ? / How is the first example (source 0) read in the grammar?
   R : famille D*, A=D, B=D*, six choix (1,1,1,1,0,0), égalité exacte sur 144 cellules ; l'identifiant historique 15 n'est qu'une étiquette. §5.3. / Family D*, A = D, B = D*, six choices (1,1,1,1,0,0), exact equality on 144 cells; the historical identifier 15 is only a label. §5.3.
   Statut : reproduit par le script nommé, relancé le 4 décembre 2026 depuis le paquet de scripts v1.1 (correspondance16)
@@ -686,10 +713,10 @@ Questions (69) — https://anibal-amiot.com/travaux/article-v017-questions.html
   Statut : résultat rappelé d'un autre travail, non recalculé ici
 - q-024 Q : Échanger les deux teintes mobiles est-il une opération spatiale ? / Is exchanging the two mobile tints a spatial operation?
   R : oui : c'est la translation par σ (g∘σ=π∘g). §6. / Yes: it is the translation by σ (g∘σ = π∘g). §6.
-  Statut : énoncé de l'article (§ cité)
+  Statut : énoncé de l'article
 - q-025 Q : Comment décrire tous les champs équilibrés et unifiés ? / How are all balanced and unified fields described?
   R : choisir N²/6 paires de σ pour la teinte fixe C, orienter A/B sur les N²/3 paires restantes. §6. / Choose N²/6 pairs of σ for the fixed tint C, then orient A/B on the remaining N²/3 pairs. §6.
-  Statut : énoncé de l'article (§ cité)
+  Statut : énoncé de l'article
 - q-026 Q : Combien de champs pour un support fixé à N=12 ? / How many fields for a fixed support at N = 12?
   R : 2⁴⁸ (24 paires de C, 48 paires mobiles) ; 2⁴⁷ classes après échange global A/B. §6. / 2⁴⁸ (24 pairs of C, 48 mobile pairs); 2⁴⁷ classes after global A/B exchange. §6.
   Statut : reproduit par le script nommé, relancé le 4 décembre 2026 depuis le paquet de scripts v1.1 (general)
@@ -701,10 +728,10 @@ Questions (69) — https://anibal-amiot.com/travaux/article-v017-questions.html
   Statut : reproduit par le script nommé, relancé le 4 décembre 2026 depuis le paquet de scripts v1.1 (check_burnside_graph, general)
 - q-029 Q : Le critère d'unification suffit-il à appartenir au corpus historique ? / Does the unification criterion suffice to belong to the historical corpus?
   R : non. §8.3. / No. §8.3.
-  Statut : énoncé de l'article (§ cité)
+  Statut : énoncé de l'article
 - q-030 Q : Quelles sont les quatre bases et les quinze familles ? / What are the four bases and the fifteen families?
   R : D, D*, P, P* (YANG, YANG-MUT, YIN, YIN-MUT) ; 4 + 6 + 4 + 1 = 15 familles ; 360 calques. §7. / D, D*, P, P* (YANG, YANG-MUT, YIN, YIN-MUT); 4 + 6 + 4 + 1 = 15 families; 360 layers. §7.
-  Statut : énoncé de l'article (§ cité)
+  Statut : énoncé de l'article
 - q-031 Q : Combien de familles ont ε(a)=1 ? / How many families have ε(a) = 1?
   R : huit des quinze. §7. / Eight of the fifteen. §7.
   Statut : résultat rappelé d'un autre travail, non recalculé ici
@@ -728,7 +755,7 @@ Questions (69) — https://anibal-amiot.com/travaux/article-v017-questions.html
   Statut : reproduit par le script nommé, relancé le 4 décembre 2026 depuis le paquet de scripts v1.1 (verify_translations)
 - q-038 Q : Y a-t-il une bijection entre 256 sources et 256 classes ? / Is there a bijection between 256 sources and 256 classes?
   R : non, simple égalité numérique. §5, §8. / No, a mere numerical equality. §5, §8.
-  Statut : énoncé de l'article (§ cité)
+  Statut : énoncé de l'article
 - q-039 Q : Les quatre familles effectives suffisent-elles pour les 360 calques ? / Do the four effective families suffice for the 360 layers?
   R : ni minimalité ni réduction exhaustive prouvées. §8. / Neither minimality nor exhaustive reduction is proved. §8.
   Statut : ouvert : non démontré
@@ -743,16 +770,16 @@ Questions (69) — https://anibal-amiot.com/travaux/article-v017-questions.html
   Statut : reproduit par le script nommé, relancé le 4 décembre 2026 depuis le paquet de scripts v1.1 (verify_translations)
 - q-043 Q : Quelle est la distance minimale du code de différences ? / What is the minimum distance of the difference code?
   R : 16 ; longueur 96, dimension 8 ; énumérateur de poids (1+z¹⁶)⁶+192z⁴⁸. §8.1. / 16; length 96, dimension 8; weight enumerator (1+z¹⁶)⁶+192z⁴⁸. §8.1.
-  Statut : énoncé de l'article (§ cité)
+  Statut : énoncé de l'article
 - q-044 Q : Que représentent les quatre blocs affines ? / What do the four affine blocks represent?
   R : D (0,0), D* (1,0), P+D (0,1), P+D* (1,1), 64 champs chacun, disjoints. §8.1. / D (0,0), D* (1,0), P+D (0,1), P+D* (1,1), 64 fields each, disjoint. §8.1.
   Statut : reproduit par le script nommé, relancé le 4 décembre 2026 depuis le paquet de scripts v1.1 (verify_translations)
 - q-045 Q : Chaque contrôle change combien de cellules ? / How many cells does each control change?
   R : un niveau : 16 ; un masque global : 48. §8.2. / One level: 16; one global mask: 48. §8.2.
-  Statut : énoncé de l'article (§ cité)
+  Statut : énoncé de l'article
 - q-046 Q : Que sont u et v ? / What are u and v?
   R : masques globaux, 8 cellules par niveau. §8.2. / Global masks, 8 cells per level. §8.2.
-  Statut : énoncé de l'article (§ cité)
+  Statut : énoncé de l'article
 - q-047 Q : Combien de champs à quatre miroirs fixes sur le support historique ? / How many fields with four fixed mirrors on the historical support?
   R : 64 sur 2⁴⁸ (système de 48 bits, six composantes libres, 2⁶), ce sont exactement les 64 champs du bloc D*. §8.1, S9.4. / 64 out of 2⁴⁸ (48-bit system, six free components, 2⁶): exactly the 64 fields of block D*. §8.1, S9.4.
   Statut : reproduit par le script nommé, relancé le 4 décembre 2026 depuis le paquet de scripts v1.1 (general)
@@ -770,10 +797,10 @@ Questions (69) — https://anibal-amiot.com/travaux/article-v017-questions.html
   Statut : reproduit par le script nommé, relancé le 4 décembre 2026 depuis le paquet de scripts v1.1 (verify_checks)
 - q-052 Q : Quelle proportion de champs du support appartient à la grammaire ? / What share of the fields of the support belongs to the grammar?
   R : 2⁸/2⁴⁸ = 2⁻⁴⁰. §8.3. / 2⁸/2⁴⁸ = 2⁻⁴⁰. §8.3.
-  Statut : énoncé de l'article (§ cité)
+  Statut : énoncé de l'article
 - q-053 Q : Qu'est-ce que la lecture triangulaire ? / What is the triangular reading?
   R : V et M pleins, O découpé en quatre triangles selon le voisin faisant face ; règle de l'auteur du 3 oct. 2026 (assets/lecture-binaire.js). §9, S9.1. / V and M filled, O cut into four triangles according to the facing neighbour; the author's rule of 3 Oct 2026 (assets/lecture-binaire.js). §9, S9.1.
-  Statut : énoncé de l'article (§ cité)
+  Statut : énoncé de l'article
 - q-054 Q : Quand est-elle compatible avec le demi-décalage ? / When is it compatible with the half-shift?
   R : quand O est la teinte fixe : 256 des 512 grilles, dont 64 à quatre miroirs ; aire 72/72. §9. / When O is the fixed tint: 256 of the 512 grids, 64 of them with four mirrors; area 72/72. §9.
   Statut : reproduit par le script nommé, relancé le 4 décembre 2026 depuis le paquet de scripts v1.1 (corpus_256_reproducible)
@@ -785,7 +812,7 @@ Questions (69) — https://anibal-amiot.com/travaux/article-v017-questions.html
   Statut : reproduit par le script nommé, relancé le 4 décembre 2026 depuis le paquet de scripts v1.1 (verify_checks)
 - q-057 Q : Peut-on conclure qu'aucune carte ne représente les formes des centres ? / Can we conclude that no map represents the forms through centres?
   R : non ; 640 formes à six niveaux équilibrés utilisent des cartes adaptées. §10. / No; 640 balanced six-level forms use adapted maps. §10.
-  Statut : énoncé de l'article (§ cité)
+  Statut : énoncé de l'article
 - q-058 Q : Les spectres, pics et familles de 64 des extensions sont-ils recalculés ? / Are the spectra, peaks and families of 64 of the extensions recomputed?
   R : non (285 / 3 144 / 3 429 ; 12 / 16 / 17 pics ; 109 familles). S5. / No (285 / 3,144 / 3,429; 12 / 16 / 17 peaks; 109 families). S5.
   Statut : rapporté du dépôt, non recalculé
@@ -797,16 +824,16 @@ Questions (69) — https://anibal-amiot.com/travaux/article-v017-questions.html
   Statut : ouvert : non démontré
 - q-061 Q : À quoi servent les huit contrôles pour un concepteur ? / What are the eight controls for in design?
   R : fusion = équilibre des aires ; sélection des sources = continuité centre/coutures ; six bits = répartition des deux teintes mobiles ; lecture triangulaire = frontières de la troisième forme. §10. / Merging = balance of areas; source selection = continuity of centre and seams; six bits = distribution of the two mobile tints; triangular reading = boundaries of the third form. §10.
-  Statut : énoncé de l'article (§ cité)
+  Statut : énoncé de l'article
 - q-062 Q : L'article revendique-t-il une priorité générale ? / Does the article claim general priority?
   R : non : opérations de superposition, codes linéaires, symétries colorées sont classiques ; priorité à évaluer théorème par théorème. §2, §8.1, §10. / No: superposition operations, linear codes and colour symmetries are classical; priority is to be assessed theorem by theorem. §2, §8.1, §10.
-  Statut : énoncé de l'article (§ cité)
+  Statut : énoncé de l'article
 - q-063 Q : Quels résultats sont rappelés d'autres travaux ? / Which results are recalled from other works?
   R : classification des sources et 256 colorations ; critère à deux images, familles jumelles, comptes 512/256/128, 128 sous translations. §1. / Classification of the sources and the 256 colourings [7]; the two-image criterion, twin families, counts 512/256/128, 128 under translations [12]. §1.
-  Statut : énoncé de l'article (§ cité)
+  Statut : énoncé de l'article
 - q-064 Q : Où trouver les scripts ? / Where are the scripts?
   R : paquet de scripts v1.0 (10.5281/zenodo.24789029) et v1.1 (10.5281/zenodo.24808801, publié le 4 déc. 2026) ; chaque compte du texte renvoie à un script ou est marqué non reproduit. / Script deposit v1.0 (10.5281/zenodo.24789029) and v1.1 (10.5281/zenodo.24808801); each count of the text points to a script or is marked not reproduced.
-  Statut : énoncé de l'article (§ cité)
+  Statut : énoncé de l'article
 - q-065 Q : Quels champs unifiés passent l'équilibre régional ? / Which unified fields pass the regional balance?
   R : 124 des 256 champs normalisés retenus, soit 62 classes sur 128, réparties 10/10/32/10 entre les groupes I, II, III, IV (480 contrôles généraux, étude 55). Par bloc : D (YANG, groupe II) 20/64 ; D* (YANG-MUT, groupe I) 20/64 ; P+D (YIN+YANG, groupe IV) 20/64 ; P+D* (YIN+YANG-MUT, groupe III) 64/64. Le filtre n'est pas linéaire (poids trois sur six bits). §8.4, S10. / 124 of the 256 retained normalised fields, i.e. 62 classes out of 128, spread 10/10/32/10 over groups I, II, III, IV (480 general checks, study 55). By block: D (YANG, group II) 20/64; D* (YANG-MUT, group I) 20/64; P+D (YIN+YANG, group IV) 20/64; P+D* (YIN+YANG-MUT, group III) 64/64. The filter is not linear (weight three on six bits). §8.4, S10.
   Statut : contrôlé indépendamment le 4 décembre 2026, avec un script du paquet de soumission ; ce script est fourni avec la soumission et n'est pas dans la version 1.1 publiée ; publication à confirmer
@@ -978,35 +1005,38 @@ Dépendances : https://anibal-amiot.com/travaux/axes-chladni-v216.html
 
 À compléter par l'auteur :
 - date de rédaction, version et statut de publication
-- nom du script du dépôt qui reproduit chaque correspondance (non fourni avec le texte)
+- nom du script du dépôt qui reproduit chaque correspondance : tools/verify_cymatique_plate_modes.mjs relancé le 9 décembre 2026 ; l'auteur confirme que c'est le script visé
 - DOI éventuel
 
 Mots-clés / Keywords : lignes nodales (nodal lines; lignes de nœuds; nodal curves; courbes nodales) | modes propres d'une plaque carrée (eigenmodes of a square plate; plaque carrée; square plate; vibrations de plaque) | bords fixes (fixed edges; plaque encastrée; clamped plate; conditions aux limites) | bords libres (free edges; plaque libre; free plate) | figures de Chladni (Chladni figures; figures acoustiques; Chladni patterns) | mutation (mutation; quart de période; changement de condition au bord) | écart au centre (offset from the centre; position des axes; axis offset) | f = 128 k² (f = 128 k²; fréquence 256 Hz; mode fondamental (2,2); plaque appuyée; simply supported plate) | lignes nodales et axes Jacquard (nodal lines and Jacquard axes; axes de grille 12 × 12; grid axes as nodal lines)
-Questions (8) — https://anibal-amiot.com/travaux/axes-lignes-nodales-questions.html
+Questions (9) — https://anibal-amiot.com/travaux/axes-lignes-nodales-questions.html
 - q-001 Q : Que démontre le texte sur les lignes nodales ? / What does the text on nodal lines establish?
   R : Que les axes d'une grille de douze cases de côté, positionnés par un écart au centre, sont les lignes nodales de modes propres d'une plaque carrée. / That the axes of a grid twelve cells on a side, positioned by an offset from the centre, are the nodal lines of eigenmodes of a square plate.
-  Statut : énoncé de l'article (§ cité)
+  Statut : énoncé de l'article, section « Ce que cet article établit »
 - q-002 Q : Quelles correspondances sont annoncées exactes ? / Which correspondences are stated to be exact?
-  R : Trois, vérifiées au pixel près : écart 0 et mode (2,2) à bords fixes ; écarts 0 et 3 et mode (4,4) à bords fixes ; écarts 1,5 et 4,5 et mode (4,4) à bords libres. / Three, checked to the pixel: offset 0 and mode (2,2) with fixed edges; offsets 0 and 3 and mode (4,4) with fixed edges; offsets 1.5 and 4.5 and mode (4,4) with free edges.
-  Statut : énoncé de l'article (§ cité)
+  R : Trois, vérifiées au pixel près : écart 0 et mode (2,2) à bords fixes ; écarts 0 et 3 et mode (4,4) à bords fixes ; écarts 1,5 et 4,5 et mode (4,4) à bords libres. Le script compare, triangle par triangle, le motif engendré au signe de la fonction propre : 0 écart sur 1 152 pour chacune des trois ; le contrôle --essai (un triangle inversé) échoue bien. / Three, checked to the pixel: offset 0 and mode (2,2) with fixed edges; offsets 0 and 3 and mode (4,4) with fixed edges; offsets 1.5 and 4.5 and mode (4,4) with free edges. The script compares, triangle by triangle, the generated pattern with the sign of the eigenfunction: 0 differences out of 1,152 for each of the three; the --essai control (one triangle flipped) does fail.
+  Statut : reproduit par tools/verify_cymatique_plate_modes.mjs, relancé le 9 décembre 2026 · section « Ce que cet article établit »
 - q-003 Q : À quoi correspond la mutation dans ce cadre ? / What does the mutation correspond to in this framework?
   R : Le décalage d'un quart de période (trois unités sur douze) correspond au changement de condition au bord : plaque encastrée ou libre. / The quarter-period shift (three units out of twelve) corresponds to a change of boundary condition: clamped or free plate.
-  Statut : énoncé de l'article (§ cité)
+  Statut : énoncé de l'article, section « La mutation est une condition au bord »
 - q-004 Q : Que sont les sept jeux d'écarts des quatre générations ? / What are the seven offset sets of the four generations?
   R : Des courbes de niveau de cos(πx/3) aux angles 0° à 180° par pas de 30° ; quatre sur sept se vérifient exactement. / Level curves of cos(πx/3) at angles 0° to 180° in steps of 30°; four out of seven check exactly.
-  Statut : énoncé de l'article (§ cité)
+  Statut : énoncé de l'article, section « Une seule onde, sept coupes »
 - q-005 Q : Que dit la formule f = 128 k² ? / What does the formula f = 128 k² say?
-  R : C'est la loi de fréquence d'une plaque appuyée ; elle place le mode fondamental (2,2) à 256 Hz. / It is the frequency law of a simply supported plate; it places the fundamental mode (2,2) at 256 Hz.
-  Statut : énoncé de l'article (§ cité)
+  R : C'est la loi de fréquence d'une plaque appuyée ; elle place le mode fondamental (2,2) à 256 Hz. Le script mesure k² = 2 pour le mode (2,2), soit 256 Hz, et k² = 8 pour le mode (4,4), soit 1 024 Hz. / It is the frequency law of a simply supported plate; it places the fundamental mode (2,2) at 256 Hz. The script measures k² = 2 for mode (2,2), i.e. 256 Hz, and k² = 8 for mode (4,4), i.e. 1,024 Hz.
+  Statut : reproduit par tools/verify_cymatique_plate_modes.mjs, relancé le 9 décembre 2026 · section « La fréquence n'est pas une convention »
 - q-006 Q : La correspondance est-elle mathématiquement profonde ? / Is the correspondence mathematically deep?
   R : Non, le texte le déclare : le signe d'un produit de sinus est un damier. / No, the text says so: the sign of a product of sines is a checkerboard.
-  Statut : énoncé de l'article (§ cité)
+  Statut : limite déclarée par l'auteur dans son texte, section « Ce que cet article n'établit pas »
 - q-007 Q : Les familles diagonales suivent-elles la même correspondance ? / Do the diagonal families follow the same correspondence?
   R : Non : elles suivent une autre architecture, selon le texte. / No: they follow another architecture, according to the text.
-  Statut : énoncé de l'article (§ cité)
+  Statut : limite déclarée par l'auteur dans son texte, section « Ce que cet article n'établit pas »
 - q-008 Q : Y a-t-il eu une mesure physique ? / Was any physical measurement made?
-  R : Aucune mesure physique n'a été faite ; les correspondances sont calculées. Le statut de publication, la date et le script reproduisant chaque correspondance ne sont pas encore fournis. / No physical measurement was made; the correspondences are computed. The publication status, the date and the script reproducing each correspondence are not yet provided.
-  Statut : ouvert : non démontré
+  R : Aucune mesure physique n'a été conduite : rien n'a été vibré, mesuré ni entendu. La correspondance est exacte ; son interprétation physique reste à valider par l'expérience. / No physical measurement was made: nothing was vibrated, measured or heard. The correspondence is exact; its physical interpretation remains to be validated by experiment.
+  Statut : limite déclarée par l'auteur dans son texte, section « Ce que cet article n'établit pas »
+- q-009 Q : Quel script reproduit chaque correspondance ? / Which script reproduces each correspondence?
+  R : Le texte dit que chaque correspondance se reproduit par un script du dépôt qui rend l'écart en nombre de triangles différents sur 1 152, sans le nommer. Le script du dépôt dont l'en-tête décrit cette comparaison est tools/verify_cymatique_plate_modes.mjs ; il est relancé ici et rend 0 écart pour les trois correspondances. L'auteur doit confirmer que c'est le script visé. Les sept coupes de cos(πx/3) et la correspondance entre mutation et condition au bord ne sont pas relancées par lui. / The text says each correspondence is reproduced by a script of the repository that returns the difference as a number of differing triangles out of 1,152, without naming it. The repository script whose header describes this comparison is tools/verify_cymatique_plate_modes.mjs; it is rerun here and returns 0 differences for the three correspondences. The author must confirm it is the script meant. The seven cuts of cos(πx/3) and the match between mutation and boundary condition are not rerun by it.
+  Statut : reproduit par tools/verify_cymatique_plate_modes.mjs, relancé le 9 décembre 2026 · section « Vérification »
 
 #### Un vocabulaire d'axes engendré par un doublement inverse, et la construction de parité qu'il porte (version 1.1) / A Vocabulary of Axes Generated by an Inverse Doubling, and the Parity Construction It Supports (version 1.1)
 Anibal Edelberto Amiot (ORCID 0009-0002-6414-9448) — Article — Version 1.1 d'octobre 2026 ; statut de publication et DOI à compléter / Version 1.1 of October 2026; publication status and DOI to be completed — pas de DOI
@@ -1023,35 +1053,47 @@ Dépendances : https://anibal-amiot.com/travaux/axes-chladni-v216.html
 
 À compléter par l'auteur :
 - statut de publication et DOI
-- scripts de vérification (non fournis avec le PDF)
+- scripts de vérification : verif_paper1.py, niveaux_v2.py et codes_cles.py (archive axes-niveaux-archive-v1.1) relancés le 9 décembre 2026 ; l'auteur confirme qu'ils sont bien ceux du § 9
 - date exacte de la version 1.1
 
 Mots-clés / Keywords : vocabulaire des axes (vocabulary of axes; A vocabulary of axes; vocabulaire engendré; generated vocabulary) | doublement de l'écart (doubling of the offset; doublement du décalage; offset doubling; inverse du doublement) | niveaux posés 0° et 120° (posited levels 0° and 120°; deux niveaux; 3 divise 12; 3 divides 12) | tiers sectoriels (sector thirds; 120°; tiers de secteur) | règle de parité (parity rule; réversibilité de la parité; 65 535 sous-ensembles; 65,535 subsets) | mutation (mutation; mutant; mutation de l'axe) | code [1152, 13, 288] ([1152, 13, 288] code; code linéaire de contrôle; lecture triangulaire; triangular reading) | code [144, 12, 36] ([144, 12, 36] code; cellule carrée; square cell) | quinze familles (fifteen families; quatre bases; 60 images publiées; sixty published images) | quel est le vocabulaire des axes Jacquard (what is the vocabulary of Jacquard axes; axes Jacquard; vocabulary of Jacquard axes)
-Questions (8) — https://anibal-amiot.com/travaux/vocabulaire-des-axes-questions.html
+Questions (12) — https://anibal-amiot.com/travaux/vocabulaire-des-axes-questions.html
 - q-001 Q : Qu'établit le texte sur le vocabulaire des axes ? / What does the text establish about the vocabulary of axes?
   R : Que le vocabulaire d'une construction finie de figures en lignes droites sur un carré est engendré plutôt que choisi. / That the vocabulary of a finite construction of straight-line figures on a square is generated rather than chosen.
-  Statut : énoncé de l'article (§ cité)
+  Statut : énoncé de l'article, résumé et § 1–2
 - q-002 Q : Quelle est l'opération et quel est le vocabulaire ? / What is the operation and what is the vocabulary?
   R : L'opération est le doublement de l'écart au centre ; le vocabulaire est le plus petit ensemble de droites stable par l'inverse de ce doublement. / The operation is the doubling of the offset from the centre; the vocabulary is the smallest set of lines stable under the inverse of this doubling.
-  Statut : énoncé de l'article (§ cité)
+  Statut : énoncé de l'article, § 2 (définition)
 - q-003 Q : Pourquoi deux niveaux seulement sont-ils posés ? / Why are only two levels posited?
-  R : Un niveau fixé par le doublement n'a pas d'antécédent hors de lui-même : il ne peut être engendré et doit être posé. Il y en a exactement deux, 0° et 120°, le second parce que 3 divise 12. / A level fixed by the doubling has no preimage outside itself: it cannot be generated and must be posited. There are exactly two, 0° and 120°, the second because 3 divides 12.
-  Statut : énoncé de l'article (§ cité)
+  R : Un niveau fixé par le doublement n'a pas d'antécédent hors de lui-même : il ne peut être engendré et doit être posé. Il y en a exactement deux, 0° et 120°, le second parce que 3 divise 12. Le script relancé retrouve, pour la période 12, le niveau 0° et le niveau fixe non nul d'écart 4 (120°), seul niveau fixe non nul. / A level fixed by the doubling has no preimage outside itself: it cannot be generated and must be posited. There are exactly two, 0° and 120°, the second because 3 divides 12. The rerun script finds, for period 12, the level 0° and the single non-zero fixed level at offset 4 (120°).
+  Statut : reproduit par docs/sources/2026-10-01/axes-niveaux-archive-v1.1/scripts/verif_paper1.py, relancé le 9 décembre 2026 · § 2 et § 6 (théorème 8)
 - q-004 Q : En combien de pas le vocabulaire se ferme-t-il ? / In how many steps does the vocabulary close?
-  R : L'orthogonal se ferme en deux pas sur 24 écarts, union des huit familles orthogonales ; le diagonal se ferme en trois pas, aussi sur 24. / The orthogonal vocabulary closes in two steps on 24 offsets, the union of the eight orthogonal families; the diagonal one closes in three steps, also on 24.
-  Statut : énoncé de l'article (§ cité)
+  R : L'orthogonal se ferme en deux pas sur 24 écarts, union des huit familles orthogonales ; le diagonal se ferme en trois pas, aussi sur 24. Tailles imprimées par le script : 6, 12, 24 (orthogonal) et 7, 14, 20, 24 (diagonal). / The orthogonal vocabulary closes in two steps on 24 offsets, the union of the eight orthogonal families; the diagonal one closes in three steps, also on 24. Sizes printed by the script: 6, 12, 24 (orthogonal) and 7, 14, 20, 24 (diagonal).
+  Statut : reproduit par docs/sources/2026-10-01/axes-niveaux-archive-v1.1/scripts/verif_paper1.py, relancé le 9 décembre 2026 · § 2 (théorèmes 1 et 2)
 - q-005 Q : Quel lien avec les quinze familles d'un système fixé à la main ? / How does it relate to the fifteen families of a hand-fixed system?
-  R : La première génération (quatre familles) donne, une à une, les quinze familles d'un système de motifs fixé à la main ; la vérification sur les soixante images publiées réussit soixante fois sur soixante. / The first generation (four families) gives, one by one, the fifteen families of a hand-fixed pattern system; the check on the sixty published images succeeds sixty times out of sixty.
-  Statut : énoncé de l'article (§ cité)
-- q-006 Q : Que vaut le critère de réversibilité de la règle de parité ? / What does the reversibility criterion of the parity rule give?
-  R : Le texte donne un critère explicite, vérifié sur les 65 535 sous-ensembles, pour la réversibilité de la règle de parité. / The text gives an explicit criterion, checked on the 65,535 subsets, for the reversibility of the parity rule.
-  Statut : énoncé de l'article (§ cité)
+  R : La première génération (quatre familles) donne, une à une, les quinze familles d'un système de motifs fixé à la main ; la vérification sur les soixante images publiées réussit soixante fois sur soixante. Cette vérification sur les images publiées n'a pas été relancée le 9 décembre 2026 : le dossier des PDF d'axes n'est pas dans le dépôt. / The first generation (four families) gives, one by one, the fifteen families of a hand-fixed pattern system; the check on the sixty published images succeeds sixty times out of sixty. This check against the published images was not rerun on 9 December 2026: the folder of axis PDFs is not in the repository.
+  Statut : énoncé de l'article, § 2.1
+- q-006 Q : Que décide le critère vérifié sur les 65 535 accords ? / What does the criterion checked on the 65,535 chords decide?
+  R : Il décide quand itérer le doublement fait sortir du vocabulaire : l'image d'un accord par le doublement sort du vocabulaire si et seulement si l'accord contient T0 YANG MUT ou T1 YANG. Le script le vérifie sur les 65 535 accords, sans contre-exemple ; 719 accords sont harmoniquement clos. / It decides when iterating the doubling leaves the vocabulary: the image of a chord under the doubling leaves the vocabulary if and only if the chord contains T0 YANG MUT or T1 YANG. The script checks it on all 65,535 chords, with no counterexample; 719 chords are harmonically closed.
+  Statut : reproduit par docs/sources/2026-10-01/axes-niveaux-archive-v1.1/scripts/verif_paper1.py, tools/verif_axes.py, relancé le 9 décembre 2026 · § 4 (théorème 4)
 - q-007 Q : Quels codes linéaires de contrôle le texte donne-t-il ? / Which linear check codes does the text give?
-  R : Deux : [1152, 13] de distance minimale 288 (lecture triangulaire) et [144, 12] de distance 36 (cellule carrée). / Two: [1152, 13] with minimum distance 288 (triangular reading) and [144, 12] with distance 36 (square cell).
-  Statut : énoncé de l'article (§ cité)
-- q-008 Q : Les scripts de vérification sont-ils publiés ? / Are the check scripts published?
-  R : Pas avec le PDF : les scripts de vérification, le statut de publication, le DOI et la date exacte de la version 1.1 restent à compléter par l'auteur. / Not with the PDF: the check scripts, the publication status, the DOI and the exact date of version 1.1 remain to be completed by the author.
-  Statut : ouvert : non démontré
+  R : Deux : [1152, 13] de distance minimale 288 (lecture triangulaire) et [144, 12] de distance 36 (cellule carrée). Pour la lecture par cellule, le script imprime le rang 12 sans ancrage et 11 avec l'ancrage de la région de référence claire. / Two: [1152, 13] with minimum distance 288 (triangular reading) and [144, 12] with distance 36 (square cell). For the cell reading, the script prints rank 12 without anchoring and 11 with the light reference region anchored.
+  Statut : reproduit par docs/sources/2026-10-01/axes-niveaux-archive-v1.1/scripts/verif_paper1.py, tools/verify_bicolore_axes_cles.mjs, relancé le 9 décembre 2026 · § 5.4 (théorème 6)
+- q-008 Q : Les nombres de l'article sont-ils reproductibles par des scripts ? / Can the numbers of the paper be reproduced by scripts?
+  R : Le § 9 dit que chaque nombre est imprimé par un script qui lit les sources vectorielles publiées. Le dépôt contient, dans l'archive axes-niveaux-archive-v1.1, verif_paper1.py, niveaux_v2.py et codes_cles.py, et verif_axes.py dans tools/ ; les trois premiers sont relancés ici. Le statut de publication, le DOI et la date exacte de la version 1.1 restent à compléter par l'auteur. / Section 9 says every number is printed by a script that reads the published vector sources. The repository holds, in the axes-niveaux-archive-v1.1 archive, verif_paper1.py, niveaux_v2.py and codes_cles.py, and verif_axes.py in tools/; they are rerun here. The publication status, the DOI and the exact date of version 1.1 remain to be completed by the author.
+  Statut : énoncé de l'article, § 9
+- q-009 Q : L'application des axes aux figures est-elle réversible ? / Is the map from axes to figures reversible?
+  R : La règle de parité est injective sur les systèmes de bandes ; sur les planches testées, une figure détermine l'accord qui l'a produite, aux trois relations près que satisfont les familles. L'article précise que ce n'est vrai sans réserve que pour les systèmes de bandes. / The parity rule is injective on band systems; on the plates tested, a figure determines the chord that produced it, up to the three relations the families satisfy. The paper states that this holds without qualification only for band systems.
+  Statut : énoncé de l'article, § 5.2 (théorèmes 5 et 7)
+- q-010 Q : Que change la seconde découpe de la version 1.1 ? / What does the second cut of version 1.1 change?
+  R : Douze éléments, YA1–YA6 et AY1–AY6, partitionnent les 288 diagonales de cellule et donnent un générateur par nœud de l'arbre du doublement. Le code passe de [1152, 13, 288] à [1152, 15, 288] sur C8 et de [144, 12, 36] à [144, 14, 36] sur C1 ; la mutation est le décalage e ↦ e + 3 aussi sur les diagonales. Le script imprime aussi le compte 127 = 2⁷ − 1 de cordes réunions de niveaux complets. / Twelve elements, YA1–YA6 and AY1–AY6, partition the 288 cell diagonals and give one generator per node of the doubling tree. The code passes from [1152, 13, 288] to [1152, 15, 288] on C8 and from [144, 12, 36] to [144, 14, 36] on C1; the mutation is the shift e ↦ e + 3 on the diagonals as well. The script also prints the count 127 = 2⁷ − 1 of chords that are unions of complete levels.
+  Statut : reproduit par docs/sources/2026-10-01/axes-niveaux-archive-v1.1/scripts/niveaux_v2.py, relancé le 9 décembre 2026 · § 5.5 (proposition 3, théorème 9)
+- q-011 Q : La période 12 est-elle un choix ? / Is the period 12 a choice?
+  R : Non, elle est contrainte : la descente par doublement se termine sans cycle exactement pour N = 2ᵃ ou 3·2ᵃ, et un niveau fixe non trivial existe exactement quand 3 divise N. Exiger en plus une profondeur d'au moins deux laisse 12, 24, 48. Le script énumère tous les N ≤ 48. / No, it is constrained: the descent under doubling terminates without a cycle exactly for N = 2ᵃ or 3·2ᵃ, and a non-trivial fixed level exists exactly when 3 divides N. Requiring in addition a depth of at least two leaves 12, 24, 48. The script enumerates every N ≤ 48.
+  Statut : reproduit par docs/sources/2026-10-01/axes-niveaux-archive-v1.1/scripts/verif_paper1.py, relancé le 9 décembre 2026 · § 6 (théorème 8)
+- q-012 Q : Que l'article ne prétend-il pas ? / What does the paper not claim?
+  R : C'est une base de travail : l'auteur ne revendique aucune profondeur pour la construction, ne fait aucune affirmation physique, et ne règle pas la question de savoir pourquoi le doublement serait l'opération. Les comptes du § 2 dépendent de l'origine choisie et n'ont pas de sens hors du système qui les définit. / It is a working basis: the author claims no depth for the construction, makes no physical claim, and does not settle why the doubling should be the operation. The counts of section 2 depend on the origin chosen and carry no meaning outside the system that defines them.
+  Statut : limite déclarée par l'auteur dans son texte, § 7
 
 #### Les 3 200 formes à quatre axes des pavages 12 × 12 à trois couleurs, axes par le milieu des cases (jeu de données complet) / The 3,200 four-axis forms of three-colour 12×12 tilings with axes through cell centres — complete dataset
 Anibal Edelberto Amiot (ORCID 0009-0002-6414-9448) — Jeu de données — Publié (version 1.0.0, 1ᵉʳ décembre 2026) / Published (version 1.0.0, 1 December 2026) — DOI version 10.5281/zenodo.24708018, DOI concept 10.5281/zenodo.24708017 — CC BY-NC 4.0
@@ -1137,46 +1179,46 @@ Mots-clés / Keywords : croix ansée (ansate cross; deux croix d'ordre six; les 
 Questions (29) — https://anibal-amiot.com/travaux/croix-ansee-article-questions.html
 - q-001 Q : Que démontre l'article sur la croix ansée ? / What does the article on the ansate cross prove?
   R : Quatre lectures numériques d'une grille donnent un cadre commun pour construire des carrés magiques d'ordre pair à partir d'appariements complémentaires prescrits : théorème de réalisation suffisante, puis sélection par compatibilité locale, réflexion de couleur et équilibre géométrique. Aux ordres singulièrement pairs, l'équilibre force n = 6t, t impair. Résumé, §1. / Four numerical readings of a grid give a common framework for constructing even-order magic squares from prescribed complementary pairings: a sufficient realisation theorem, then the selection imposed by local compatibility, colour reflection and geometric balance. At singly even orders the balance forces n = 6t with t odd. Abstract, §1.
-  Statut : énoncé de l'article (§ cité)
+  Statut : énoncé de l'article
 - q-002 Q : Combien de croix ansées d'ordre six l'article considère-t-il ? / How many order-six ansate crosses does the article consider?
   R : Deux : ce sont les deux candidats historiques de « strict I » à l'ordre six (deux cycles orientés d'ordre trois) ; chaque croix compte dix-huit paires complémentaires, six horizontales, six verticales et six antipodales. §1, §4. / Two: they are the two historical candidates of 'strict I' at order six (two directed three-cycles); each cross has eighteen complementary pairs, six horizontal, six vertical and six antipodal. §1, §4.
-  Statut : énoncé de l'article (§ cité)
+  Statut : énoncé de l'article
 - q-003 Q : Quelles sont les quatre lectures numériques d'une grille ? / What are the four numerical readings of a grid?
   R : Avec n = 2m et C = n² + 1 : B = nr + c + 1, R = C − B, V = nr + n − c, J = C − V (bleu, rouge, vert ou gris, jaune). Une fois l'étiquette choisie, la valeur d'une case ne dépend d'aucune autre. §2. / With n = 2m and C = n² + 1: B = nr + c + 1, R = C − B, V = nr + n − c, J = C − V (blue, red, green or grey, yellow). Once the label is chosen, a cell's value depends on no other cell. §2.
-  Statut : énoncé de l'article (§ cité)
+  Statut : énoncé de l'article
 - q-004 Q : Qu'énonce le théorème de réalisation commune ? / What does the common realisation theorem state?
   R : Une figure est réalisée par un carré magique normal dans le modèle à quatre lectures si elle a d sur la diagonale du quotient, un nombre pair de v ou d dans chaque ligne du quotient et un nombre pair de h ou d dans chaque colonne. §2, théorème 1. / A figure is realised by a normal magic square in the four-reading model if it has d on the quotient diagonal, an even number of v or d in each quotient row and an even number of h or d in each quotient column. §2, Theorem 1.
-  Statut : énoncé de l'article (§ cité)
+  Statut : énoncé de l'article
 - q-005 Q : Le théorème de réalisation est-il aussi nécessaire ? / Is the realisation theorem also necessary?
   R : Non : c'est un théorème suffisant. Les permutations données choisissent des états locaux utiles ; aucune nécessité n'est affirmée pour toutes les réalisations sous I⁺. §2. / No: it is a sufficient theorem. The permutations given select useful local states; no necessity is claimed for all realisations under I⁺. §2.
-  Statut : énoncé de l'article (§ cité)
+  Statut : énoncé de l'article
 - q-006 Q : Qu'est-ce que la réflexion de couleur ? / What is the colour reflection?
   R : L(c, r) = κ(L(r, c)), où κ échange B et R et fixe V et J. Elle échange les types géométriques h et v et conserve d ; c'est un énoncé sur les étiquettes et la géométrie des paires, non l'égalité des valeurs numériques. §3. / L(c, r) = κ(L(r, c)), where κ exchanges B and R and fixes V and J. It exchanges the geometric types h and v and preserves d; it is a statement about labels and pairing geometry, not equality of numerical entries. §3.
-  Statut : énoncé de l'article (§ cité)
+  Statut : énoncé de l'article
 - q-007 Q : À quelle condition la lecture est-elle un carré magique normal sous réflexion de couleur ? / When is the reading a normal magic square under colour reflection?
   R : Pour des mots compatibles, la réflexion de couleur et I⁺ : si et seulement si chaque ligne compte autant d'étiquettes dans {B, V} que dans {R, J}. Les totaux globaux de couleur ne peuvent pas remplacer cette condition de ligne. §3, lemme 2. / For compatible words, colour reflection and I⁺: if and only if each row has as many labels in {B, V} as in {R, J}. Global colour totals cannot replace this row condition. §3, Lemma 2.
-  Statut : énoncé de l'article (§ cité)
+  Statut : énoncé de l'article
 - q-008 Q : Quand les trois aires fusionnées sont-elles égales ? / When are the three merged areas equal?
   R : Avec d orbites antipodales du quotient : #B = #R = m² − d, #V = #J = m² + d, H = V = m² − d, D = 2d. Les aires de BR, V, J sont égales si et seulement si H = V = D, si et seulement si d = m²/3. §3, théorème 3. / With d antipodal quotient orbits: #B = #R = m² − d, #V = #J = m² + d, H = V = m² − d, D = 2d. The areas of BR, V, J are equal if and only if H = V = D, if and only if d = m²/3. §3, Theorem 3.
-  Statut : énoncé de l'article (§ cité)
+  Statut : énoncé de l'article
 - q-009 Q : Pourquoi l'ordre singulièrement pair est-il de la forme 6t avec t impair ? / Why is a singly even order of the form 6t with t odd?
   R : À l'ordre singulièrement pair, m est impair et l'équilibre force 3 | m, donc n = 6t avec t impair. C'est une nécessité arithmétique dans la classe définie, non une caractérisation du support géométrique. §3. / At singly even order m is odd and the balance forces 3 | m, hence n = 6t with t odd. This is an arithmetic necessity within the defined class, not a characterisation of the geometric support. §3.
-  Statut : énoncé de l'article (§ cité)
+  Statut : énoncé de l'article
 - q-010 Q : Qu'est-ce que « strict I » ? / What is 'strict I'?
   R : La condition I⁺ augmentée de l'absence de d hors de la diagonale du quotient. Un candidat historique est une figure stricte avec un nombre impair de h dans chaque ligne du quotient et un nombre impair de v dans chaque colonne. §4. / Condition I⁺ plus the absence of d off the quotient diagonal. A historical candidate is a strict figure with an odd number of h in every quotient row and an odd number of v in every quotient column. §4.
-  Statut : énoncé de l'article (§ cité)
+  Statut : énoncé de l'article
 - q-011 Q : Combien de candidats historiques existe-t-il, et lesquels sont réalisables ? / How many historical candidates are there, and which are realisable?
   R : Pour m ≥ 3 il y en a 2^(m²−3m+1) ; tous sont réalisables si m est impair, aucun si m est pair. À m = 3, les deux candidats sont les deux cycles orientés d'ordre trois, c'est-à-dire les deux croix initiales. §4, théorème 4. / For m ≥ 3 there are 2^(m²−3m+1); all are realisable when m is odd, none when m is even. At m = 3 the two candidates are the two directed three-cycles, i.e. the two initial crosses. §4, Theorem 4.
-  Statut : énoncé de l'article (§ cité)
+  Statut : énoncé de l'article
 - q-012 Q : Pourquoi strict I se limite-t-il à l'ordre six sous réflexion de couleur et équilibre ? / Why is strict I limited to order six under colour reflection and balance?
   R : Sous strict I, d = m ; avec la compatibilité, la réflexion de couleur et l'équilibre du théorème 3, m² = 3m, donc m = 3, soit l'ordre six. Pour croître en gardant cette symétrie et cet équilibre, il faut élargir strict I. §4. / Under strict I, d = m; with compatibility, colour reflection and the balance of Theorem 3, m² = 3m, hence m = 3, i.e. order six. To grow while keeping this symmetry and balance, strict I must be enlarged. §4.
-  Statut : énoncé de l'article (§ cité)
+  Statut : énoncé de l'article
 - q-013 Q : Quels ordres singulièrement pairs retiennent des tiers égaux dans les gnomons ? / Which singly even orders keep equal thirds in the gnomons?
   R : Les ordres 6, 18, 30, 42… (n_q = 12q − 6) ; les gnomons décrivent des aires, non une règle d'insertion qui conserverait les anciens nombres. Pour n_q, l'incrément est 288(q − 1). §5. / Orders 6, 18, 30, 42… (n_q = 12q − 6); the gnomons describe areas, not an insertion rule that would keep the old numbers. For n_q the increment is 288(q − 1). §5.
-  Statut : énoncé de l'article (§ cité)
+  Statut : énoncé de l'article
 - q-014 Q : Quel est le support antipodal périodique ? / What is the periodic antipodal support?
   R : Pour n = 6t, m = 3t, avec f(r) = min(r mod 6, 5 − (r mod 6)) : d en (r, c) si et seulement si f(r) = f(c). Il occupe trois blocs t × t, avec t entrées par ligne et d = 3t² = m²/3. §5, support I₆. / For n = 6t, m = 3t, with f(r) = min(r mod 6, 5 − (r mod 6)): d at (r, c) if and only if f(r) = f(c). It occupies three t × t blocks, with t entries per row and d = 3t² = m²/3. §5, support I₆.
-  Statut : énoncé de l'article (§ cité)
+  Statut : énoncé de l'article
 - q-015 Q : Combien de figures périodiques réalisables existe-t-il à chaque ordre ? / How many realisable periodic figures are there at each order?
   R : Exactement F(t) = 2^(3t²−3t+1) en coordonnées fixes : 2 à l'ordre 6, 2^19 = 524 288 à l'ordre 18, 2^61 à l'ordre 30, 2^127 à l'ordre 42. Toute réalisation de cette classe a H = V = D = 6t², #B = #R = 6t², #V = #J = 12t². §5, théorème 5. / Exactly F(t) = 2^(3t²−3t+1) in fixed coordinates: 2 at order 6, 2^19 = 524,288 at order 18, 2^61 at order 30, 2^127 at order 42. Every realisation in this class has H = V = D = 6t², #B = #R = 6t², #V = #J = 12t². §5, Theorem 5.
   Statut : reproduit par le script nommé, relancé le 4 décembre 2026 depuis le paquet de scripts v1.1 (croix_audit_run_all)
@@ -1185,7 +1227,7 @@ Questions (29) — https://anibal-amiot.com/travaux/croix-ansee-article-question
   Statut : reproduit par le script nommé, relancé le 4 décembre 2026 depuis le paquet de scripts v1.1 (croix_verify_v35, croix_audit_run_all)
 - q-017 Q : Comment une source d'ordre six est-elle codée ? / How is an order-six source coded?
   R : Par huit bits indépendants : la figure, la diagonale de réflexion, trois étiquettes antipodales et trois choix locaux. C'est un code pour cette famille, non un décompte de tous les carrés magiques d'ordre six. §6. / By eight independent bits: the figure, the reflection diagonal, three antipodal labels and three local choices. It is a code for this family, not a count of all order-six magic squares. §6.
-  Statut : énoncé de l'article (§ cité)
+  Statut : énoncé de l'article
 - q-018 Q : Combien de classes de miroir les 256 colorations forment-elles ? / How many mirror classes do the 256 colourings form?
   R : 64 classes de miroir, ou 32 après identification de la complémentation, seize par croix : l'action du groupe d'ordre huit est libre. §6. / 64 mirror classes, or 32 after also identifying complementation, sixteen per cross: the action of the order-eight group is free. §6.
   Statut : reproduit par le script nommé, relancé le 4 décembre 2026 depuis le paquet de scripts v1.1 (croix_audit_run_all)
@@ -1200,22 +1242,22 @@ Questions (29) — https://anibal-amiot.com/travaux/croix-ansee-article-question
   Statut : reproduit par le script nommé, relancé le 4 décembre 2026 depuis le paquet de scripts v1.1 (croix_audit_run_all, croix_verify_v35)
 - q-022 Q : À quelle condition une figure admet-elle un recouvrement monochrome ? / When does a figure admit a monochrome covering?
   R : Une figure admissible du théorème 5 admet une coloration compatible magique dont tout le support antipodal est monochrome si et seulement si elle est régulière par lignes (t orbites de chaque type par ligne du quotient) ; avec J fixé il y a alors 2^(3t²) colorations. §7, théorème 7. / An admissible figure of Theorem 5 has a compatible magic colouring with its whole antipodal support monochrome if and only if it is row-regular (t orbits of each type in each quotient row); with J fixed there are then 2^(3t²) colourings. §7, Theorem 7.
-  Statut : énoncé de l'article (§ cité)
+  Statut : énoncé de l'article
 - q-023 Q : Combien de figures régulières par lignes à l'ordre dix-huit ? / How many row-regular figures are there at order eighteen?
   R : 17 984 parmi les 524 288 figures admissibles ; exactement deux figures admissibles sont constantes sur les blocs hors support et prolongent les deux croix initiales. §7. / 17,984 among the 524,288 admissible figures; exactly two admissible figures are constant on the off-support blocks and extend the two initial crosses. §7.
   Statut : reproduit par le script nommé, relancé le 4 décembre 2026 depuis le paquet de scripts v1.1 (croix_audit_run_all)
 - q-024 Q : Quelle est la taille d'une fibre complète à l'ordre dix-huit ? / What is the size of a complete fibre at order eighteen?
   R : Pour une figure régulière par lignes, 2^27 · 992³ par réflexion ; les 256 transports canoniques et les 2 048 colorations à miroirs sont des sous-familles de ces fibres bien plus grandes. §7, supplément S4. / For a row-regular figure, 2^27 · 992³ per reflection; the 256 canonical transports and the 2,048 mirror colourings are subfamilies of these much larger fibres. §7, Supplement S4.
-  Statut : énoncé de l'article (§ cité)
+  Statut : énoncé de l'article
 - q-025 Q : Comment les preuves sont-elles accompagnées de vérifications finies ? / How are the proofs accompanied by finite checks?
   R : Une reconstruction indépendante retrouve exactement les 256 sources historiques et leurs quotients ; à dix-huit, un témoin numérique par figure (524 288) vérifie valeurs, lignes, colonnes, diagonales, réflexion de couleur, comptes et appariements. C'est exhaustif en figures à cet ordre, non en colorations. §8. / An independent reconstruction recovers exactly the 256 historical sources and their quotients; at eighteen, one numerical witness per figure (524,288) checks values, rows, columns, diagonals, colour reflection, counts and pairings. It is exhaustive in figures at that order, not in colourings. §8.
   Statut : reproduit par le script nommé, relancé le 4 décembre 2026 depuis le paquet de scripts v1.1 (croix_audit_run_all)
 - q-026 Q : La classe stricte est-elle spatialement auto-complémentaire ? / Is the strict class spatially self-complementary?
   R : Non (supplément S1) ; cela la distingue de telles familles sans exclure tout carré produit par une construction plus large. §8. / No (Supplement S1); this distinguishes it from such families without excluding every square produced by a broader construction. §8.
-  Statut : énoncé de l'article (§ cité)
+  Statut : énoncé de l'article
 - q-027 Q : L'article revendique-t-il une priorité ? / Does the article claim priority?
   R : Non : aucune priorité n'est revendiquée pour chaque exemple individuel ; les paires complémentaires sont classiques, la classification porte sur des appariements prescrits et des ensembles de valeurs locales fixés dans le modèle à quatre lectures, en coordonnées fixes, non sur tous les carrés magiques. §1, §8. / No: no priority is claimed for every individual example; complementary pairs are classical, the classification concerns prescribed pairings and fixed local value sets in the four-reading model, in fixed coordinates, not all magic squares. §1, §8.
-  Statut : énoncé de l'article (§ cité)
+  Statut : énoncé de l'article
 - q-028 Q : Peut-on construire une croix ansée magique à tout ordre singulièrement pair ? / Can a magic ansate cross be built at every singly even order?
   R : Le programme construction.py du dépôt de scripts 24706382 en construit une aux ordres 6, 10, 14, 18, 22, 26 et 30, sans solveur ni système sur GF(2) : carré bijectif, lignes, colonnes et diagonales magiques, figure conforme, et son complément. Relancé le 4 déc. 2026 ; cela ne démontre rien au-delà de ces sept ordres. Dépôt 24706381. / The program construction.py of script deposit 24706382 builds one at orders 6, 10, 14, 18, 22, 26 and 30, with no solver and no GF(2) system: bijective square, magic rows, columns and diagonals, conforming figure, and its complement. Rerun on 4 Dec 2026; this proves nothing beyond these seven orders. Deposit 24706381.
   Statut : reproduit par le script nommé, relancé le 4 décembre 2026 depuis le paquet de scripts v1.1 (croix_construction)

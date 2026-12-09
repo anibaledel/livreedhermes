@@ -1,0 +1,324 @@
+<!DOCTYPE html><html lang="fr"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Questions : Les figures de parité comme moiré : ce qui est exact et ce qui ne l&#39;est pas — Anibal Amiot</title><meta name="description" content="9 questions sur « Les figures de parité comme moiré : ce qui est exact et ce qui ne l&#39;est pas » (Anibal Edelberto Amiot, ORCID 0009-0002-6414-9448) : définitions, comptes, preuves, limites, avec statut et script.">
+<link rel="canonical" href="https://anibal-amiot.com/travaux/moire-questions.html"><meta name="author" content="Anibal Edelberto Amiot"><link rel="stylesheet" href="/style.css"><link rel="stylesheet" href="/assets/resumes.css">
+<!-- @head-icons:start — engendré depuis includes/, ne pas éditer ici (voir scripts/build-header.js) -->
+<link rel="icon" href="../favicon.ico" sizes="32x32">
+<link rel="icon" type="image/png" href="../assets/favicon-32.png" sizes="32x32">
+<link rel="apple-touch-icon" href="../assets/apple-touch-icon.png">
+<link rel="preload" href="../assets/fonts/barlow-semi-condensed/barlow-semi-condensed-latin-300-normal.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="../assets/fonts/barlow-semi-condensed/barlow-semi-condensed-latin-400-normal.woff2" as="font" type="font/woff2" crossorigin>
+<!-- @head-icons:end -->
+</head>
+<body>
+<div class="wrap">
+<!-- @header:start — engendré depuis includes/, ne pas éditer ici (voir scripts/build-header.js) -->
+<a class="skip-link" href="#contenu" style="position:absolute;left:-9999px;">Aller au contenu</a>
+<header class="site-header">
+  <img src="../assets/title-logo-footer.png" alt="La Livrée d'Hermès" width="264" height="65" style="width:264px;max-width:80%;height:auto;display:block;margin:0 auto 10px;">
+</header>
+<p class="site-libre"><a href="../licences.html">Accès libre et complet — rien n'est vendu sur ce site — licence CC BY-NC 4.0</a></p>
+<!-- @header:end -->
+<!-- @main:start -->
+<main id="contenu">
+<div class="profile-body"><div class="profile-section">
+<h1>Questions sur « Les figures de parité comme moiré : ce qui est exact et ce qui ne l&#39;est pas »</h1>
+<p><strong>Auteur</strong> : Anibal Edelberto Amiot (<a href="https://orcid.org/0009-0002-6414-9448">ORCID 0009-0002-6414-9448</a>) · <strong>Travail</strong> : <a href="https://anibal-amiot.com/travaux/moire.html">Les figures de parité comme moiré : ce qui est exact et ce qui ne l&#39;est pas</a> (Prépublication (version 1.0.1, 27 septembre 2026)) · <strong>Dépôt Zenodo (DOI)</strong> : <a href="https://doi.org/10.5281/zenodo.22986645">10.5281/zenodo.22986645</a> · 9 questions, une par énoncé. Chaque réponse porte son statut (prouvé dans l'article, reproduit par un script et la date, rappelé d'un autre travail, rapporté, ouvert). Ce qui manque est signalé « à compléter par l'auteur » sur la page du travail.</p>
+<h2>Ce qui est exact</h2>
+<h3 id="q-001">De quoi traite la note « Parity Figures as Moiré » ?</h3>
+<p>Elle place la construction par parité des axes dans la théorie établie du moiré (Amidror) et sépare des énoncés qu&#39;on confond souvent : ce qui est exact et ce qui ne l&#39;est pas. Chaque affirmation est contrôlée par un script sur le catalogue d&#39;axes publié.</p>
+<p class="rs-statut">Statut : énoncé de l&#39;article, résumé · <a href="https://anibal-amiot.com/travaux/moire-questions.html#q-001">lien vers cette question</a></p>
+<h3 id="q-002">La figure de parité est-elle un moiré multiplicatif ?</h3>
+<p>Oui, exactement : le ou exclusif sur {0, 1} est la multiplication sur {±1} (avec f ↦ 1 − 2f), donc la figure de parité d&#39;une réunion de systèmes de bandes est le moiré multiplicatif de réseaux carrés de transmittance ±1, au sens du modèle d&#39;Amidror. C&#39;est une identité ; le script la contrôle sur les seize paires de familles T0 comme contrôle de l&#39;implémentation.</p>
+<p class="rs-statut">Statut : reproduit par <a href="https://anibal-amiot.com/docs/sources/2026-12-09/moire-zenodo-22986645/moire.py"><code>docs/sources/2026-12-09/moire-zenodo-22986645/moire.py</code></a>, relancé le 9 décembre 2026 (journal : <a href="https://anibal-amiot.com/docs/journaux/2026-12-09/moire.log">moire.log</a>) · § 1 · Lexique : <a href="https://anibal-amiot.com/lexique.html#parite">parité</a> · <a href="https://anibal-amiot.com/travaux/moire-questions.html#q-002">lien vers cette question</a></p>
+<h3 id="q-004">Deux réseaux de polariseurs produisent-ils la figure de parité ?</h3>
+<p>Oui, complémentée : avec des bandes de polariseur linéaire alternant 0° et 90°, la loi de Malus donne T = ½(1 + s₁s₂) = 1 − (f₁ ⊕ f₂), soit XNOR = 1 − XOR. Le script contrôle cette identité sur les données. Trois ou quatre réseaux ne se composent ainsi que deux à deux, ou par un réseau dont l&#39;orientation code la parité courante.</p>
+<p class="rs-statut">Statut : reproduit par <a href="https://anibal-amiot.com/docs/sources/2026-12-09/moire-zenodo-22986645/moire.py"><code>docs/sources/2026-12-09/moire-zenodo-22986645/moire.py</code></a>, relancé le 9 décembre 2026 (journal : <a href="https://anibal-amiot.com/docs/journaux/2026-12-09/moire.log">moire.log</a>) · § 3 · <a href="https://anibal-amiot.com/travaux/moire-questions.html#q-004">lien vers cette question</a></p>
+<h3 id="q-006">Que place la note dans la théorie du moiré ?</h3>
+<p>Le moiré multiplicatif d&#39;Amidror modélise la superposition de couches de transmittance tₖ par le produit ∏ tₖ et lit le moiré dans le spectre du produit. Avec tₖ = sₖ, ce produit est la figure de parité ; les figures de la construction sont donc le moiré multiplicatif de deux, trois ou quatre réseaux carrés de transmittance signée.</p>
+<p class="rs-statut">Statut : énoncé de l&#39;article, § 1 · <a href="https://anibal-amiot.com/travaux/moire-questions.html#q-006">lien vers cette question</a></p>
+<h2>Ce qui ne l&#39;est pas</h2>
+<h3 id="q-003">Deux transparents superposés produisent-ils la figure de parité ?</h3>
+<p>Non. Un transparent a une transmittance dans {0, 1} : deux transparents superposés donnent la conjonction (ET) de deux réseaux, qui diffère de la parité sur 108 cases de 144 — trois sur quatre — pour chacune des six paires de familles T0 : 36 cases sombres pour la conjonction, 72 pour la parité.</p>
+<p class="rs-statut">Statut : reproduit par <a href="https://anibal-amiot.com/docs/sources/2026-12-09/moire-zenodo-22986645/moire.py"><code>docs/sources/2026-12-09/moire-zenodo-22986645/moire.py</code></a>, relancé le 9 décembre 2026 (journal : <a href="https://anibal-amiot.com/docs/journaux/2026-12-09/moire.log">moire.log</a>) · § 2 · <a href="https://anibal-amiot.com/travaux/moire-questions.html#q-003">lien vers cette question</a></p>
+<h3 id="q-005">Le doublement est-il un harmonique des figures de parité ?</h3>
+<p>Non. Le doublement e ↦ 2e est le deuxième harmonique de la porteuse cosinus dont les lignes de niveau sont les axes : φ(x) ↦ φ(2x), et le produit φ(x)φ(2x) n&#39;a que les fréquences 1 et 3. Sur les figures c&#39;est faux : une onde carrée n&#39;a que des harmoniques impairs, de rapports 1, 0, 1/3, 0, 1/5, 0, ce que le script imprime.</p>
+<p class="rs-statut">Statut : reproduit par <a href="https://anibal-amiot.com/docs/sources/2026-12-09/moire-zenodo-22986645/moire.py"><code>docs/sources/2026-12-09/moire-zenodo-22986645/moire.py</code></a>, relancé le 9 décembre 2026 (journal : <a href="https://anibal-amiot.com/docs/journaux/2026-12-09/moire.log">moire.log</a>) · § 4 · <a href="https://anibal-amiot.com/travaux/moire-questions.html#q-005">lien vers cette question</a></p>
+<h2>Portée et limites</h2>
+<h3 id="q-007">Que démontre la note de nouveau ?</h3>
+<p>Rien : elle place une construction dans une théorie établie, dit lesquels de ses énoncés sont des identités (§ 1, § 3) et lesquels sont faux tels qu&#39;on les formule d&#39;habitude (§ 2, seconde moitié du § 4), puis s&#39;arrête. Aucun réseau n&#39;a été imprimé et aucun polariseur découpé.</p>
+<p class="rs-statut">Statut : limite déclarée par l&#39;auteur dans son texte, § 5 · <a href="https://anibal-amiot.com/travaux/moire-questions.html#q-007">lien vers cette question</a></p>
+<h3 id="q-008">Quelle mesure la note propose-t-elle ?</h3>
+<p>Deux réseaux de polariseurs découpés dans les familles T0, vus contre une table lumineuse : ils montreraient les quinze images du métier, sans leurs teintes, une paire à la fois. Elle coûte une feuille de film polarisant et un après-midi ; elle n&#39;a pas été faite.</p>
+<p class="rs-statut">Statut : ouvert : non démontré · <a href="https://anibal-amiot.com/travaux/moire-questions.html#q-008">lien vers cette question</a></p>
+<h3 id="q-009">Sous quelles licences la note est-elle déposée ?</h3>
+<p>Texte et figures sous CC BY 4.0 ; code sous AGPL v3, licence commerciale sur demande.</p>
+<p class="rs-statut">Statut : rapporté du dépôt, non recalculé · <a href="https://anibal-amiot.com/travaux/moire-questions.html#q-009">lien vers cette question</a></p>
+<hr>
+<div lang="en">
+<h2>English</h2>
+<p>9 questions, one per statement; each answer carries its status. Author: Anibal Edelberto Amiot (<a href="https://orcid.org/0009-0002-6414-9448">ORCID 0009-0002-6414-9448</a>). Work: <a href="https://anibal-amiot.com/travaux/moire.html">Parity Figures as Moiré: What Is Exact and What Is Not</a>.</p>
+<h2>What is exact</h2>
+<h3 id="en-q-001">What is the note « Parity Figures as Moiré » about?</h3>
+<p>It places the axis parity construction inside the established theory of moiré (Amidror) and separates statements that are often run together: what is exact and what is not. Every claim is checked by a script on the published axis catalogue.</p>
+<p class="rs-statut">Status : statement of the article, abstract · <a href="https://anibal-amiot.com/travaux/moire-questions.html#en-q-001">link to this question</a></p>
+<h3 id="en-q-002">Is the parity figure a multiplicative moiré?</h3>
+<p>Yes, exactly: exclusive-or on {0, 1} is multiplication on {±1} (under f ↦ 1 − 2f), so the parity figure of a union of band systems is the multiplicative moiré of square gratings of transmittance ±1, in the sense of Amidror&#39;s model. It is an identity; the script checks it on the sixteen pairs of T0 families as a control of the implementation.</p>
+<p class="rs-statut">Status : reproduced by <a href="https://anibal-amiot.com/docs/sources/2026-12-09/moire-zenodo-22986645/moire.py"><code>docs/sources/2026-12-09/moire-zenodo-22986645/moire.py</code></a>, rerun on December 9, 2026 (log : <a href="https://anibal-amiot.com/docs/journaux/2026-12-09/moire.log">moire.log</a>) · section 1 · Lexicon : <a href="https://anibal-amiot.com/lexique.html#parite">parité</a> · <a href="https://anibal-amiot.com/travaux/moire-questions.html#en-q-002">link to this question</a></p>
+<h3 id="en-q-004">Do two polariser gratings produce the parity figure?</h3>
+<p>Yes, complemented: with strips of linear polariser alternating 0° and 90°, Malus&#39;s law gives T = ½(1 + s₁s₂) = 1 − (f₁ ⊕ f₂), that is XNOR = 1 − XOR. The script checks this identity on the data. Three or four gratings compose this way only pairwise, or by one grating whose orientation encodes the running parity.</p>
+<p class="rs-statut">Status : reproduced by <a href="https://anibal-amiot.com/docs/sources/2026-12-09/moire-zenodo-22986645/moire.py"><code>docs/sources/2026-12-09/moire-zenodo-22986645/moire.py</code></a>, rerun on December 9, 2026 (log : <a href="https://anibal-amiot.com/docs/journaux/2026-12-09/moire.log">moire.log</a>) · section 3 · <a href="https://anibal-amiot.com/travaux/moire-questions.html#en-q-004">link to this question</a></p>
+<h3 id="en-q-006">What does the note place in moiré theory?</h3>
+<p>Amidror&#39;s multiplicative moiré models the superposition of layers of transmittance tₖ by the product ∏ tₖ and reads the moiré in the spectrum of the product. With tₖ = sₖ, this product is the parity figure; the figures of the construction are thus the multiplicative moiré of two, three or four square gratings of signed transmittance.</p>
+<p class="rs-statut">Status : statement of the article, section 1 · <a href="https://anibal-amiot.com/travaux/moire-questions.html#en-q-006">link to this question</a></p>
+<h2>What is not</h2>
+<h3 id="en-q-003">Do two superposed transparencies produce the parity figure?</h3>
+<p>No. A transparency has transmittance in {0, 1}: two superposed transparencies give the conjunction (AND) of two gratings, which differs from the parity on 108 cells of 144 — three in four — for each of the six pairs of T0 families: 36 dark cells for the conjunction, 72 for the parity.</p>
+<p class="rs-statut">Status : reproduced by <a href="https://anibal-amiot.com/docs/sources/2026-12-09/moire-zenodo-22986645/moire.py"><code>docs/sources/2026-12-09/moire-zenodo-22986645/moire.py</code></a>, rerun on December 9, 2026 (log : <a href="https://anibal-amiot.com/docs/journaux/2026-12-09/moire.log">moire.log</a>) · section 2 · <a href="https://anibal-amiot.com/travaux/moire-questions.html#en-q-003">link to this question</a></p>
+<h3 id="en-q-005">Is the doubling a harmonic of the parity figures?</h3>
+<p>No. The doubling e ↦ 2e is the second harmonic of the cosine carrier whose level sets are the axes: φ(x) ↦ φ(2x), and the product φ(x)φ(2x) has only the frequencies 1 and 3. On the figures it is false: a square wave has odd harmonics only, in the ratios 1, 0, 1/3, 0, 1/5, 0, which the script prints.</p>
+<p class="rs-statut">Status : reproduced by <a href="https://anibal-amiot.com/docs/sources/2026-12-09/moire-zenodo-22986645/moire.py"><code>docs/sources/2026-12-09/moire-zenodo-22986645/moire.py</code></a>, rerun on December 9, 2026 (log : <a href="https://anibal-amiot.com/docs/journaux/2026-12-09/moire.log">moire.log</a>) · section 4 · <a href="https://anibal-amiot.com/travaux/moire-questions.html#en-q-005">link to this question</a></p>
+<h2>Scope and limits</h2>
+<h3 id="en-q-007">What does the note prove that is new?</h3>
+<p>Nothing: it places one construction inside an established theory, says which of its statements are identities (sections 1 and 3) and which are false as commonly phrased (section 2, second half of section 4), and stops. No grating was printed and no polariser cut.</p>
+<p class="rs-statut">Status : limit declared by the author in the text, section 5 · <a href="https://anibal-amiot.com/travaux/moire-questions.html#en-q-007">link to this question</a></p>
+<h3 id="en-q-008">What measurement does the note suggest?</h3>
+<p>Two polariser gratings cut from the T0 families, viewed against a light box: they would show the fifteen images of the loom, minus their tints, one pair at a time. It costs a sheet of polarising film and an afternoon; it has not been done.</p>
+<p class="rs-statut">Status : open: not proved · <a href="https://anibal-amiot.com/travaux/moire-questions.html#en-q-008">link to this question</a></p>
+<h3 id="en-q-009">Under which licences is the note deposited?</h3>
+<p>Text and figures under CC BY 4.0; code under AGPL v3, commercial licence on request.</p>
+<p class="rs-statut">Status : reported from the deposit, not recomputed · <a href="https://anibal-amiot.com/travaux/moire-questions.html#en-q-009">link to this question</a></p>
+</div>
+<p><a href="https://anibal-amiot.com/travaux/moire.html">Page du travail</a> · <a href="https://anibal-amiot.com/travaux/questions.html">Toutes les questions</a> · <a href="https://anibal-amiot.com/travaux/mots-cles.html">Mots-clés</a> · <a href="https://anibal-amiot.com/travaux/">Travaux</a></p>
+</div></div>
+</main>
+<!-- @main:end -->
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  "@id": "https://anibal-amiot.com/travaux/moire-questions.html",
+  "url": "https://anibal-amiot.com/travaux/moire-questions.html",
+  "name": "Questions sur Les figures de parité comme moiré : ce qui est exact et ce qui ne l'est pas",
+  "inLanguage": [
+    "fr",
+    "en"
+  ],
+  "author": {
+    "@type": "Person",
+    "name": "Anibal Edelberto Amiot",
+    "identifier": "https://orcid.org/0009-0002-6414-9448",
+    "url": "https://orcid.org/0009-0002-6414-9448",
+    "sameAs": [
+      "https://orcid.org/0009-0002-6414-9448",
+      "https://anibal-amiot.com/a-propos.html#anibal-amiot"
+    ]
+  },
+  "about": "https://anibal-amiot.com/travaux/moire.html",
+  "identifier": "https://doi.org/10.5281/zenodo.22986645",
+  "license": "https://creativecommons.org/licenses/by/4.0/",
+  "isAccessibleForFree": true,
+  "mainEntity": [
+    {
+      "@type": "Question",
+      "name": "De quoi traite la note « Parity Figures as Moiré » ?",
+      "answerCount": 1,
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Elle place la construction par parité des axes dans la théorie établie du moiré (Amidror) et sépare des énoncés qu'on confond souvent : ce qui est exact et ce qui ne l'est pas. Chaque affirmation est contrôlée par un script sur le catalogue d'axes publié."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "La figure de parité est-elle un moiré multiplicatif ?",
+      "answerCount": 1,
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Oui, exactement : le ou exclusif sur {0, 1} est la multiplication sur {±1} (avec f ↦ 1 − 2f), donc la figure de parité d'une réunion de systèmes de bandes est le moiré multiplicatif de réseaux carrés de transmittance ±1, au sens du modèle d'Amidror. C'est une identité ; le script la contrôle sur les seize paires de familles T0 comme contrôle de l'implémentation."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Deux transparents superposés produisent-ils la figure de parité ?",
+      "answerCount": 1,
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Non. Un transparent a une transmittance dans {0, 1} : deux transparents superposés donnent la conjonction (ET) de deux réseaux, qui diffère de la parité sur 108 cases de 144 — trois sur quatre — pour chacune des six paires de familles T0 : 36 cases sombres pour la conjonction, 72 pour la parité."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Deux réseaux de polariseurs produisent-ils la figure de parité ?",
+      "answerCount": 1,
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Oui, complémentée : avec des bandes de polariseur linéaire alternant 0° et 90°, la loi de Malus donne T = ½(1 + s₁s₂) = 1 − (f₁ ⊕ f₂), soit XNOR = 1 − XOR. Le script contrôle cette identité sur les données. Trois ou quatre réseaux ne se composent ainsi que deux à deux, ou par un réseau dont l'orientation code la parité courante."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Le doublement est-il un harmonique des figures de parité ?",
+      "answerCount": 1,
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Non. Le doublement e ↦ 2e est le deuxième harmonique de la porteuse cosinus dont les lignes de niveau sont les axes : φ(x) ↦ φ(2x), et le produit φ(x)φ(2x) n'a que les fréquences 1 et 3. Sur les figures c'est faux : une onde carrée n'a que des harmoniques impairs, de rapports 1, 0, 1/3, 0, 1/5, 0, ce que le script imprime."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Que place la note dans la théorie du moiré ?",
+      "answerCount": 1,
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Le moiré multiplicatif d'Amidror modélise la superposition de couches de transmittance tₖ par le produit ∏ tₖ et lit le moiré dans le spectre du produit. Avec tₖ = sₖ, ce produit est la figure de parité ; les figures de la construction sont donc le moiré multiplicatif de deux, trois ou quatre réseaux carrés de transmittance signée."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Que démontre la note de nouveau ?",
+      "answerCount": 1,
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Rien : elle place une construction dans une théorie établie, dit lesquels de ses énoncés sont des identités (§ 1, § 3) et lesquels sont faux tels qu'on les formule d'habitude (§ 2, seconde moitié du § 4), puis s'arrête. Aucun réseau n'a été imprimé et aucun polariseur découpé."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Quelle mesure la note propose-t-elle ?",
+      "answerCount": 1,
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Deux réseaux de polariseurs découpés dans les familles T0, vus contre une table lumineuse : ils montreraient les quinze images du métier, sans leurs teintes, une paire à la fois. Elle coûte une feuille de film polarisant et un après-midi ; elle n'a pas été faite."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Sous quelles licences la note est-elle déposée ?",
+      "answerCount": 1,
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Texte et figures sous CC BY 4.0 ; code sous AGPL v3, licence commerciale sur demande."
+      }
+    }
+  ]
+}
+</script>
+</div>
+<!-- @navtiles:start — engendré depuis scripts/nav-tiles.js, ne pas éditer ici (voir scripts/build-header.js) -->
+<div class="note">
+    <div class="nav-tiles nav-tiles-accueil nav-fixes">
+      <a class="nav-tile" href="../index.html"><img class="nav-tile-icon" src="../assets/nav-icons/accueil.png" alt="" width="72" height="72" loading="lazy"><span class="nav-tile-body"><span class="nav-tile-label">Accueil</span><span class="nav-tile-excerpt">Le livre, ses planches et l'ensemble des outils.</span></span></a>
+      <a class="nav-tile" href="../articles.html"><img class="nav-tile-icon" src="../assets/nav-icons/articles.png" alt="" width="72" height="72" loading="lazy"><span class="nav-tile-body"><span class="nav-tile-label">Articles</span><span class="nav-tile-excerpt">Réflexions et recherches autour de La Livrée d'Hermès.</span></span></a>
+    </div>
+
+    <div class="footer-caduceus">
+      <picture><source srcset="../assets/logo-caducee-fixe.png" media="(prefers-reduced-motion: reduce)"><img src="../assets/logo-caducee.gif" alt="La Livrée d'Hermès" width="420" height="594" loading="lazy"></picture>
+    </div>
+    <a class="site-nav-btn" href="https://anibal-amiot.com/soutenir.html" style="display:inline-block; margin:14px 0;" title="Soutenez la Livrée d'Hermès à prix libre : tout reste libre sous CC BY-NC 4.0, votre soutien finance la suite du projet.">Devenir Soutien</a>
+
+    <nav class="nav-categories" aria-label="Pages du site">
+      <details class="nav-cat">
+        <summary><span class="nav-cat-titre">Galeries</span><span class="nav-cat-nombre">4</span></summary>
+        <ul>
+          <li><a href="../galerie-animations.html"><span class="nav-cat-label">Galerie d'animations</span><span class="nav-cat-texte">Les animations des collections de fonds, en six groupes : à regarder, à prévisualiser, à télécharger en MP4.</span></a></li>
+          <li><a href="../galerie-bicolore.html"><span class="nav-cat-label">Galerie bicolore</span><span class="nav-cat-texte">142 motifs bicolores engendrés par les axes et fermés sur le cube — maille, pavage, export.</span></a></li>
+          <li><a href="../galerie-patterns-unifies.html"><span class="nav-cat-label">Galerie tricolore</span><span class="nav-cat-texte">Patterns unifiés, engendrés par mélange de teintes — sélectionnez un motif pour voir son pavage.</span></a></li>
+          <li><a href="../fonds-ecran.html"><span class="nav-cat-label">Défilé</span><span class="nav-cat-texte">Le Défilé enchaîne les motifs en plein écran, au rythme du son ou d’un minuteur réglable : choisissez une catégorie, puis lancez.</span></a></li>
+        </ul>
+      </details>
+      <details class="nav-cat">
+        <summary><span class="nav-cat-titre">Animations</span><span class="nav-cat-nombre">3</span></summary>
+        <ul>
+          <li><a href="../galerie-animations.html"><span class="nav-cat-label">Galerie d'animations</span><span class="nav-cat-texte">Les animations des collections de fonds, en six groupes : à regarder, à prévisualiser, à télécharger en MP4.</span></a></li>
+          <li><a href="../fonds-ecran.html"><span class="nav-cat-label">Fond d'écran</span><span class="nav-cat-texte">Fonds d'écran textiles plein écran, réactifs au son ou en mode méditatif à rythme réglable.</span></a></li>
+          <li><a href="../musique-chladni.html"><span class="nav-cat-label">Voir sa musique</span><span class="nav-cat-texte">Choisissez un morceau, un fichier ou le micro : la page cherche le motif de La Livrée d’Hermès dont le spectre ressemble le plus à celui du son.</span></a></li>
+        </ul>
+      </details>
+      <details class="nav-cat">
+        <summary><span class="nav-cat-titre">Tirages</span><span class="nav-cat-nombre">4</span></summary>
+        <ul>
+          <li><a href="../tirage-livree-hermes.html"><span class="nav-cat-label">Tirage du Yi King</span><span class="nav-cat-texte">Tirez un hexagramme au hasard et découvrez son carré, ou parcourez l'échiquier des 64 mutations.</span></a></li>
+          <li><a href="../360-calques.html"><span class="nav-cat-label">360 calques</span><span class="nav-cat-texte">Tirez et téléchargez les calques d'impression, prêts à imprimer.</span></a></li>
+          <li><a href="../telechargements.html"><span class="nav-cat-label">Motifs SVG</span><span class="nav-cat-texte">Téléchargez les calques d'impression en 4 catégories de combinaisons de traits, au format SVG.</span></a></li>
+          <li><a href="../hexagrammes/"><span class="nav-cat-label">Hexagrammes</span><span class="nav-cat-texte">Les 64 hexagrammes du Yi-King : jugement, trigrammes et carré magique pour chacun.</span></a></li>
+        </ul>
+      </details>
+      <details class="nav-cat">
+        <summary><span class="nav-cat-titre">Outils créatifs</span><span class="nav-cat-nombre">8</span></summary>
+        <ul>
+          <li><a href="../creation-motifs-yi-king.html"><span class="nav-cat-label">Créer un motif</span><span class="nav-cat-texte">Composez vos propres motifs textiles à partir des 60 images du Yi King.</span></a></li>
+          <li><a href="../bicolore.html"><span class="nav-cat-label">Motifs bicolores</span><span class="nav-cat-texte">Composez une cellule 12×12, six niveaux, chacun sa famille et sa teinte.</span></a></li>
+          <li><a href="../creation-bicolore-v2.html"><span class="nav-cat-label">Motifs bicolores v2</span><span class="nav-cat-texte">La seconde découpe des diagonales (YA/AY), vocabulaire et statuts du demi-décalage — à côté de l’outil v1.</span></a></li>
+          <li><a href="../encodeur.html"><span class="nav-cat-label">Encodeur</span><span class="nav-cat-texte">Encodage stéganographique géométrique par double référent, croix ansée et Jacquard.</span></a></li>
+          <li><a href="../carter-demo.html"><span class="nav-cat-label">Carter Random</span><span class="nav-cat-texte">Démo interactive : la grille et les référents dérivés de la clé.</span></a></li>
+          <li><a href="../unified-patterns.html"><span class="nav-cat-label">Magic quadricolore</span><span class="nav-cat-texte">Les 64 motifs des hexagrammes, personnalisables et téléchargeables en haute résolution.</span></a></li>
+          <li><a href="../chladni.html"><span class="nav-cat-label">Cymatique</span><span class="nav-cat-texte">Le pavage dont la fréquence spatiale se rapproche le plus du son que vous émettez.</span></a></li>
+          <li><a href="../outils.html"><span class="nav-cat-label">Outils</span><span class="nav-cat-texte">Tous les outils interactifs du site, réunis en un seul endroit.</span></a></li>
+        </ul>
+      </details>
+      <details class="nav-cat" open>
+        <summary><span class="nav-cat-titre">À propos du projet</span><span class="nav-cat-nombre">8</span></summary>
+        <ul>
+          <li><a href="../la-livree-d-hermes.html"><span class="nav-cat-label">Le traité</span><span class="nav-cat-texte">Le traité et ses éditions traduites, les hexagrammes et le lexique.</span></a></li>
+          <li><a href="../a-propos.html"><span class="nav-cat-label">À propos</span><span class="nav-cat-texte">L'auteur et son livre, au croisement de la philosophie, des mathématiques et des sciences appliquées.</span></a></li>
+          <li><a href="../lexique.html"><span class="nav-cat-label">Lexique</span><span class="nav-cat-texte">Dix notions clés pour comprendre La Livrée d'Hermès.</span></a></li>
+          <li><a href="../profil.html"><span class="nav-cat-label">Profil documentaire</span><span class="nav-cat-texte">Brevets et 63 dessins et modèles déposés à l'INPI, couvrant les carrés d'ordre 12.</span></a></li>
+          <li><a href="../contact.html"><span class="nav-cat-label">Contact</span><span class="nav-cat-texte">Contactez l'auteur pour un projet ou une commande de motifs et tirages textiles.</span></a></li>
+          <li><a href="../soutenir.html"><span class="nav-cat-label">Soutenir</span><span class="nav-cat-texte">Soutenir La Livrée d'Hermès à prix libre : le site et son contenu restent gratuits.</span></a></li>
+          <li><a href="../chiffres-et-sources.html"><span class="nav-cat-label">Chiffres et sources</span><span class="nav-cat-texte">Chaque chiffre du site, le script qui le reproduit et la ligne qu'il imprime.</span></a></li>
+          <li><a href="../travaux.html"><span class="nav-cat-label">Travaux</span><span class="nav-cat-texte">Les dépôts, le code et les articles soumis, chacun horodaté et ouvert.</span></a></li>
+        </ul>
+      </details>
+    </nav>
+
+    <div class="center-logo-slot center-logo-slot-bottom">
+      <picture><source srcset="../assets/logo-static-fixe.png" media="(prefers-reduced-motion: reduce)"><img src="../assets/logo-static.gif" alt="La Livrée d'Hermès" width="176" height="176" loading="lazy"></picture>
+    </div>
+
+    <div class="credit-line">
+      <span>© <span id="credit-year">2026</span> Anibal Edelberto Amiot — CC BY-NC 4.0</span>
+      <span class="credit-sep">·</span>
+      <span>Créé en collaboration avec Claude</span>
+    </div>
+
+    <div class="footer-title-logo">
+      <img src="../assets/title-logo-footer.png" alt="La Livrée d'Hermès" width="264" height="65" loading="lazy">
+    </div>
+  </div>
+<!-- @navtiles:end -->
+<!-- @footer:start — engendré depuis includes/, ne pas éditer ici (voir scripts/build-header.js) -->
+<footer class="site-footer">
+  <nav class="site-footer-nav" aria-label="Pied de page">
+    <a href="../">Accueil</a>
+    <a href="../la-livree-d-hermes.html">Le traité</a>
+    <a href="../hexagrammes/">Hexagrammes</a>
+    <a href="../fr/motifs/">Motifs</a>
+    <a href="../lexique.html">Lexique</a>
+    <a href="../articles.html">Articles</a>
+    <a href="../outils.html">Outils</a>
+    <a href="../a-propos.html">À propos</a>
+    <a href="../profil.html">Profil documentaire</a>
+    <a href="../travaux.html">Travaux</a>
+    <a href="../research/" hreflang="en">État des travaux (en anglais)</a>
+    <a href="../contact.html">Contact</a>
+    <a href="../soutenir.html">Soutenir</a>
+    <a href="../recherche.html">Rechercher</a>
+  </nav>
+  <p class="site-footer-agents">
+    <a href="https://anibal-amiot.com/llms.txt">llms.txt</a>
+    · <a href="https://anibal-amiot.com/sitemap.xml">sitemap.xml</a>
+    · <a href="https://anibal-amiot.com/robots.txt">robots.txt</a>
+    · <a href="https://anibal-amiot.com/chiffres-et-sources.html">chiffres-et-sources.html</a>
+    · <a href="https://anibal-amiot.com/travaux.html">travaux.html</a>
+    · <a href="https://anibal-amiot.com/lexique.html">lexique.html</a>
+    · <a href="https://anibal-amiot.com/pour-les-agents.html" hreflang="fr">pour-les-agents.html</a> (fr)
+  </p>
+  <p class="site-footer-licence">
+    Contenus sous <a href="https://creativecommons.org/licenses/by-nc/4.0/" rel="license noopener" target="_blank">CC BY-NC 4.0</a>
+    · code sous AGPL v3, licence commerciale sur demande
+    · <a href="https://doi.org/10.5281/zenodo.22722485" rel="noopener" target="_blank">DOI 10.5281/zenodo.22722485</a>
+    · <a href="../licences.html">Licences</a>
+  </p>
+</footer>
+<!-- @footer:end -->
+</body>
+</html>

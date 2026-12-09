@@ -1,0 +1,11 @@
+(i)  XOR = produit de signes sur les 16 paires T0 : True
+(ii) T0 YANG , T0 YANG MUT : cases où ET ≠ XOR = 108/144  (ET = 36 sombres, XOR = 72)
+(ii) T0 YANG , T0 YIN : cases où ET ≠ XOR = 108/144  (ET = 36 sombres, XOR = 72)
+(ii) T0 YANG , T0 YIN MUT : cases où ET ≠ XOR = 108/144  (ET = 36 sombres, XOR = 72)
+(ii) T0 YANG MUT , T0 YIN : cases où ET ≠ XOR = 108/144  (ET = 36 sombres, XOR = 72)
+(ii) T0 YANG MUT , T0 YIN MUT : cases où ET ≠ XOR = 108/144  (ET = 36 sombres, XOR = 72)
+(ii) T0 YIN , T0 YIN MUT : cases où ET ≠ XOR = 108/144  (ET = 36 sombres, XOR = 72)
+(iii) XNOR (polariseurs) = complément du XOR : True
+(iv) amplitudes relatives des harmoniques 1..6 de l'onde carrée : [np.float64(1.0), np.float64(0.0), np.float64(0.333), np.float64(0.0), np.float64(0.2), np.float64(0.0)]
+(iv) porteuse : φ(x)·φ(2x) contient les fréquences 1 et 3 (somme/différence) : [np.float64(0.0), np.float64(1.0), np.float64(0.0), np.float64(1.0), np.float64(0.0)]
+sortie 0 ; durée 0.1 s
