@@ -257,7 +257,8 @@ def section(data, code):
         p.append("    <tbody>")
         for m in mans:
             tr = m["travail"][code]
-            cells = [(t["man_cols"][0], f'<span class="rs-title">{esc(m["title"])}</span>'), (t["man_cols"][1], esc(etat_label(m["etat"], code))),
+            lien = f'<a href="{SITE}/{m["page"]}{"#en-tete" if m["id"] == "article-up-v030" and code == "fr" else ("#en-tete-en" if m["id"] == "article-up-v030" else "")}">{esc(m["title"])}</a>' if m.get("page") else esc(m["title"])
+            cells = [(t["man_cols"][0], f'<span class="rs-title">{lien}</span>'), (t["man_cols"][1], esc(etat_label(m["etat"], code))),
                      (t["man_cols"][2], esc(m["public"][code])), (t["man_cols"][3], esc(tr)), (t["man_cols"][4], esc(m["soumise"][code])), (t["man_cols"][5], esc(m["note"][code]))]
             tds = "".join(f'<td data-label="{esc(lab)}">{val}</td>' for lab, val in cells)
             p.append(f'      <tr id="{code}-{esc(m["id"])}">{tds}</tr>')

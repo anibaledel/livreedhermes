@@ -161,6 +161,22 @@ function nombresHtml(t, l, resolus) {
   }).join('\n')}\n</ul>`;
 }
 
+// bloc « en quatre lignes » (prompt 384, point 2) : chaque ligne reprend les chiffres de la page et renvoie à sa question et à son statut
+function enTeteHtml(t, l) {
+  if (!t.en_tete) return '';
+  const qs = new Map((t.questions || []).map((q) => [q.id, q]));
+  const lignes = t.en_tete.lignes.map((x) => {
+    const liens = x.questions.map((id) => {
+      const q = qs.get(id);
+      if (!q) { echec(`${t.id} : en_tete renvoie à la question inconnue ${id}`); return ''; }
+      const ancre = l === 'fr' ? id : `en-${id}`;
+      return `<a href="${Q.urlQuestions(t)}#${ancre}">${esc(q.q[l])}</a> (${l === 'fr' ? 'statut' : 'status'} : ${Q.statutHtml(q, l)})`;
+    }).join(' ; ');
+    return `<li>${esc(x[l])} — ${liens}</li>`;
+  }).join('\n');
+  return `<div class="rs-entete" id="${l === 'fr' ? 'en-tete' : 'en-tete-en'}">\n<h2>${esc(t.en_tete.titre[l])}</h2>\n<ol class="rs-liste">\n${lignes}\n</ol>\n<p>${esc(t.en_tete.avertissement[l])}</p>\n</div>\n`;
+}
+
 function pageTravail(t, resolus) {
   const url = urlTravail(t.id);
   const statut = t.statut;
@@ -188,7 +204,7 @@ function pageTravail(t, resolus) {
 <div class="profile-body"><div class="profile-section">
 <h1>${esc(t.titre.fr)}</h1>
 <p><strong>Auteur</strong> : ${esc(AUTEUR.nom)} (<a href="${ORCID_URL}">ORCID ${AUTEUR.orcid}</a>) · <strong>Statut</strong> : ${esc(statut.fr)} (relevé le ${dateTxt(DATE, 'fr')}) · <strong>Dépôt Zenodo (DOI)</strong> : ${doiLigne} · <strong>Type</strong> : ${TYPE_FR[t.type]} · <strong>Licence</strong> : ${t.licence ? esc(t.licence) : 'à compléter par l\'auteur'}</p>
-<p class="rs-texte" lang="fr">${esc(t.resume.fr)}</p>
+${enTeteHtml(t, 'fr')}<p class="rs-texte" lang="fr">${esc(t.resume.fr)}</p>
 <h2>Nombres clés, chacun avec son corpus et son statut</h2>
 ${nombresHtml(t, 'fr', resolus)}
 <p lang="en"><em>${esc(t.titre.en)}</em></p>
@@ -202,7 +218,7 @@ ${ac ? `<h2>À compléter par l'auteur</h2>\n${ac}` : ''}
 <div lang="en">
 <h2>English</h2>
 <p><strong>Author</strong>: ${esc(AUTEUR.nom)} (<a href="${ORCID_URL}">ORCID ${AUTEUR.orcid}</a>) · <strong>Status</strong>: ${esc(statut.en)} (as of ${dateTxt(DATE, 'en')}) · <strong>Zenodo deposit (DOI)</strong>: ${doiLigneEn} · <strong>Licence</strong>: ${t.licence ? esc(t.licence) : 'to be completed by the author'}</p>
-<h2>Summary</h2>
+${enTeteHtml(t, 'en')}<h2>Summary</h2>
 <p class="rs-texte">${esc(t.resume.en)}</p>
 <h2>Key numbers, each with its corpus and status</h2>
 ${nombresHtml(t, 'en', resolus)}

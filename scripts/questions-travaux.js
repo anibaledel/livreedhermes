@@ -248,4 +248,4 @@ function texteBrut(t) {
   return out.join('\n');
 }
 
-module.exports = { init, verifier, pageQuestions, pageToutesQuestions, pageMotsCles, blocTravail, texteBrut, urlQuestions, avecQuestions, avecMots, motsFlat };
+module.exports = { init, verifier, statutHtml, pageQuestions, pageToutesQuestions, pageMotsCles, blocTravail, texteBrut, urlQuestions, avecQuestions, avecMots, motsFlat };

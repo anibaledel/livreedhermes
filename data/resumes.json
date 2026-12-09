@@ -5800,7 +5800,49 @@
           ]
         }
       ],
-      "etat": "manuscrit"
+      "etat": "manuscrit",
+      "en_tete": {
+        "titre": {
+          "fr": "Unified Patterns en quatre lignes",
+          "en": "Unified Patterns in four lines"
+        },
+        "lignes": [
+          {
+            "fr": "La construction : les sources d'ordre 6 (256 colorations compatibles) et la loi du tiers (6/6/12/12 devient 12/12/12 après réunion des deux petites classes).",
+            "en": "The construction: the order-6 sources (256 compatible colourings) and the law of thirds (6/6/12/12 becomes 12/12/12 after merging the two small classes).",
+            "questions": [
+              "q-010",
+              "q-003"
+            ]
+          },
+          {
+            "fr": "Le critère du demi-décalage : Φ(n,A,B)∘σ = Φ(n,B,A) pour les 64 mots si et seulement si B = A∘σ.",
+            "en": "The half-shift criterion: Φ(n,A,B)∘σ = Φ(n,B,A) for the 64 words if and only if B = A∘σ.",
+            "questions": [
+              "q-022"
+            ]
+          },
+          {
+            "fr": "La grammaire à six niveaux : 2⁸ champs sur 2⁴⁸ par support, soit une proportion de 2⁻⁴⁰, avec un corpus normalisé à huit paramètres dont le code de différences est [96, 8, 16].",
+            "en": "The six-level grammar: 2⁸ fields out of 2⁴⁸ per support, a proportion of 2⁻⁴⁰, with an eight-parameter normalised corpus whose difference code is [96, 8, 16].",
+            "questions": [
+              "q-052",
+              "q-041"
+            ]
+          },
+          {
+            "fr": "La distance minimale 16 : le code de différences a pour longueur 96, dimension 8 et distance minimale 16.",
+            "en": "The minimum distance 16: the difference code has length 96, dimension 8 and minimum distance 16.",
+            "questions": [
+              "q-043"
+            ]
+          }
+        ],
+        "avertissement": {
+          "fr": "Le texte compagnon Unified Patterns v2.20 est un texte de travail déposé sur Zenodo ; le manuscrit v0.30, dont ces quatre lignes viennent, n'est pas public. Chiffres repris de cette page, rien de nouveau.",
+          "en": "The companion text Unified Patterns v2.20 is a working text deposited on Zenodo; manuscript v0.30, from which these four lines come, is not public. Figures taken from this page, nothing new."
+        }
+      }
     },
     {
       "id": "scripts-unified",
