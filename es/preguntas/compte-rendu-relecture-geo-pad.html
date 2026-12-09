@@ -1,0 +1,306 @@
+<!DOCTYPE html><html lang="es"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Preguntas sobre « Independent review by Gérald Kerma — Geo Pad dossier 1.0.7, revision 9 (3 December 2026) » — Anibal Amiot</title><meta name="description" content="11 preguntas sobre « Independent review by Gérald Kerma — Geo Pad dossier 1.0.7, revision 9 (3 December 2026) » (Anibal Edelberto Amiot, ORCID 0009-0002-6414-9448): definiciones, recuentos, pruebas y límites, con su estado y su script. Traducción para revisar.">
+<link rel="canonical" href="https://anibal-amiot.com/es/preguntas/compte-rendu-relecture-geo-pad.html"><meta name="author" content="Anibal Edelberto Amiot"><link rel="stylesheet" href="/style.css"><link rel="stylesheet" href="/assets/resumes.css">
+<!-- @head-icons:start — engendré depuis includes/, ne pas éditer ici (voir scripts/build-header.js) -->
+<link rel="icon" href="../../favicon.ico" sizes="32x32">
+<link rel="icon" type="image/png" href="../../assets/favicon-32.png" sizes="32x32">
+<link rel="apple-touch-icon" href="../../assets/apple-touch-icon.png">
+<link rel="preload" href="../../assets/fonts/barlow-semi-condensed/barlow-semi-condensed-latin-300-normal.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="../../assets/fonts/barlow-semi-condensed/barlow-semi-condensed-latin-400-normal.woff2" as="font" type="font/woff2" crossorigin>
+<!-- @head-icons:end -->
+</head>
+<body>
+<div class="wrap">
+<!-- @header:start — engendré depuis includes/, ne pas éditer ici (voir scripts/build-header.js) -->
+<a class="skip-link" href="#contenu" style="position:absolute;left:-9999px;">Ir al contenido</a>
+<header class="site-header">
+  <img src="../../assets/title-logo-footer.png" alt="La Livrée d'Hermès" width="264" height="65" style="width:264px;max-width:80%;height:auto;display:block;margin:0 auto 10px;">
+</header>
+<p class="site-libre"><a href="../../licences.html" hreflang="fr">Acceso libre y completo — en este sitio no se vende nada — licencia CC BY-NC 4.0 (francés)</a></p>
+<!-- @header:end -->
+<!-- @main:start -->
+<main id="contenu">
+<div class="profile-body"><div class="profile-section">
+<h1>Preguntas sobre « Independent review by Gérald Kerma — Geo Pad dossier 1.0.7, revision 9 (3 December 2026) »</h1>
+<p><strong>Autor</strong> : Anibal Edelberto Amiot (<a href="https://orcid.org/0009-0002-6414-9448">ORCID 0009-0002-6414-9448</a>) · <strong>Trabajo</strong> : <a href="https://anibal-amiot.com/travaux/compte-rendu-relecture-geo-pad.html" hreflang="fr">Independent review by Gérald Kerma — Geo Pad dossier 1.0.7, revision 9 (3 December 2026) (fr)</a> · <strong>Depósito Zenodo (DOI)</strong> : sin DOI</p>
+<p class="rs-corpus">Traducción del francés y del inglés, para revisar. El estado de cada respuesta es el de la versión francesa.</p>
+<h2>Lo que juzgó Gérald Kerma (revisión del 3 de diciembre de 2026, revisión 9)</h2>
+<h3 id="q-001">¿Qué es esta revisión independiente?</h3>
+<p>Una revisión de Gérald Kerma, revisor humano independiente: no participó en la escritura del código ni de los dossiers que revisó. Fechada el 3 de diciembre de 2026 (3 páginas, firmada « Gandalf »), trata del dossier Geo Pad 1.0.7 en la revisión 9 (archivo dossier-geo-pad-rev9.zip, 44 entradas, fechado el 1 de diciembre de 2026), sin modificar los archivos. Se conserva una copia en docs/sources/2026-12-03/compte-rendu-relecture-geo-pad-rev9.pdf.</p>
+<p class="rs-statut">Estado : tomado del depósito, no recalculado · <a href="https://anibal-amiot.com/es/preguntas/compte-rendu-relecture-geo-pad.html#q-001">enlace a esta pregunta</a></p>
+<h3 id="q-002">¿Cuál es el juicio de Gérald Kerma?</h3>
+<p>Según Gérald Kerma, la revisión 9 es íntegra y reproducible: las 35 huellas son correctas, los 14 controles pasan, la salida repetida es idéntica línea a línea al registro entregado, y la demostración de la distancia d = 4b² se sostiene. Quedan siete puntos de presentación y de empaquetado por corregir antes de la difusión; ninguno afecta a los resultados.</p>
+<p class="rs-statut">Estado : tomado del depósito, no recalculado · <a href="https://anibal-amiot.com/es/preguntas/compte-rendu-relecture-geo-pad.html#q-002">enlace a esta pregunta</a></p>
+<h3 id="q-003">¿Qué comprobó Gérald Kerma?</h3>
+<p>Gérald Kerma hizo estas comprobaciones sobre la revisión 9; no son las de la repetición de la revisión 10 que figura más abajo. Integridad (sha256sum −c: 35 archivos de 35 conformes); reproducción (python code/run_all.py --verifie sobre una copia, Python 3.13, NumPy 2.5: 14 scripts sin fallo, un minuto); fidelidad del registro (idéntico línea a línea, rutas neutralizadas); datos establecidos (resultats-etablis.json sin cambios tras la ejecución); lectura del código (biblioteca estándar, NumPy, SQLite, archivos temporales, ningún acceso a la red).</p>
+<p class="rs-statut">Estado : tomado del depósito, no recalculado · <a href="https://anibal-amiot.com/es/preguntas/compte-rendu-relecture-geo-pad.html#q-003">enlace a esta pregunta</a></p>
+<h3 id="q-005">¿Qué dice la demostración del radio de decodificación?</h3>
+<p>Según Gérald Kerma, un solo par modificado cambia el número de pares CC o la paridad de BA: H(x, y) ≥ 2 entre dos palabras admisibles distintas. El semidesplazamiento π voltea las doce orientaciones móviles y conserva su paridad, de modo que también H(x, π(y)) ≥ 2. Dos opciones distintas en un par cambian sus dos bloques, 2b² casillas, de donde una distancia en casillas de al menos 4b². La revisión juzga correcta la demostración.</p>
+<p class="rs-statut">Estado : tomado del depósito, no recalculado · <a href="https://anibal-amiot.com/es/preguntas/compte-rendu-relecture-geo-pad.html#q-005">enlace a esta pregunta</a></p>
+<h3 id="q-009">¿Qué siete puntos pide corregir Gérald Kerma?</h3>
+<p>(1) Versiones incoherentes entre LISEZMOI.md y code/README.md; (2) registro de control antiguo (rutas de un directorio de la revisión 6); (3) resultados no registrados: nueve scripts de catorce escriben el JSON, la paridad par no deja rastro; (4) falta table-solutions.csv, que lee parites3.py; (5) duplicado por huella SHA-256 entre code/NOTE-18-30.md y notes/assemblages-dossier47.md; (6) licencia: un LICENSE de 41 líneas, no el texto completo de la AGPL, y cinco archivos Python sin cabecera SPDX; (7) atribución: el README conserva el nombre y la dirección de correo electrónico del autor.</p>
+<p class="rs-statut">Estado : tomado del depósito, no recalculado · <a href="https://anibal-amiot.com/es/preguntas/compte-rendu-relecture-geo-pad.html#q-009">enlace a esta pregunta</a></p>
+<h2>Lo que reprodujo run_all.py --verifie (9 de diciembre de 2026, revisión 10)</h2>
+<h3 id="q-004">¿Puede repetirse el control sobre la revisión 10?</h3>
+<p>Esta repetición es nuestra, distinta de la revisión de Gérald Kerma. Sí: sobre una copia limpia de la revisión 10, sha256sum −c da 37 archivos de 37 conformes y python code/run_all.py --verifie ejecuta los catorce controles con código de salida 0 en 51 s; la salida, con rutas neutralizadas, es idéntica línea a línea al registro del dossier (controles/run-review.log), salvo la última línea.</p>
+<p class="rs-statut">Estado : reproducido por <code>docs/sources/2026-12-03/dossier-geo-pad-rev10/code/run_all.py</code>, relanzado el 9 de diciembre de 2026 (registro : <a href="https://anibal-amiot.com/docs/journaux/2026-12-09/geo-pad-rev10-run_all.log">geo-pad-rev10-run_all.log</a>) · control de la revisión 10 · <a href="https://anibal-amiot.com/es/preguntas/compte-rendu-relecture-geo-pad.html#q-004">enlace a esta pregunta</a></p>
+<h3 id="q-006">¿Qué distancias y radios se deducen?</h3>
+<p>Voltear dos orientaciones dentro de un mismo soporte alcanza la cota: d = 36 y radio 17 para el orden 18, d = 100 y radio 49 para el orden 30. El script imprime « distancia mínima (casillas) = 36, esperado 4b² = 36 » y luego « = 100, esperado 4b² = 100 », y capacidades de corrección de 17 y 49 errores de matiz.</p>
+<p class="rs-statut">Estado : reproducido por <code>docs/sources/2026-12-03/dossier-geo-pad-rev10/code/verify_order18_parite.py</code>, relanzado el 9 de diciembre de 2026 (registro : <a href="https://anibal-amiot.com/docs/journaux/2026-12-09/geo-pad-rev10-run_all.log">geo-pad-rev10-run_all.log</a>) · demostración del radio · <a href="https://anibal-amiot.com/es/preguntas/compte-rendu-relecture-geo-pad.html#q-006">enlace a esta pregunta</a></p>
+<h3 id="q-007">¿Cómo se comporta el decodificador de paridad par fuera del radio?</h3>
+<p>La programación dinámica sobre el estado (número de pares CC, paridad de BA) respeta la restricción final (6, 0) y resuelve los empates de forma determinista. Los testigos se comportan como se anunció: empate a 18 errores y luego otra forma decodificada a 19 (orden 18), empate a 50 y otra forma a 51 (orden 30). No se mide ninguna tasa de éxito fuera del radio.</p>
+<p class="rs-statut">Estado : reproducido por <code>docs/sources/2026-12-03/dossier-geo-pad-rev10/code/verify_order18_parite.py</code>, relanzado el 9 de diciembre de 2026 (registro : <a href="https://anibal-amiot.com/docs/journaux/2026-12-09/geo-pad-rev10-run_all.log">geo-pad-rev10-run_all.log</a>) · decodificador de paridad par · <a href="https://anibal-amiot.com/es/preguntas/compte-rendu-relecture-geo-pad.html#q-007">enlace a esta pregunta</a></p>
+<h3 id="q-008">¿Bastan las formas de orden 18 para 24 bits?</h3>
+<p>El script cuenta 38 019 072 cuadrículas de paridad par y 19 009 536 formas tras el semidesplazamiento π, frente a 2²⁴ = 16 777 216: suficiente. Pero ningún codificador hace todavía corresponder 24 bits a una forma.</p>
+<p class="rs-statut">Estado : reproducido por <code>docs/sources/2026-12-03/dossier-geo-pad-rev10/code/verify_order18_parite.py</code>, relanzado el 9 de diciembre de 2026 (registro : <a href="https://anibal-amiot.com/docs/journaux/2026-12-09/geo-pad-rev10-run_all.log">geo-pad-rev10-run_all.log</a>) · límites declarados (capacidad) · <a href="https://anibal-amiot.com/es/preguntas/compte-rendu-relecture-geo-pad.html#q-008">enlace a esta pregunta</a></p>
+<h2>El seguimiento: la revisión 10</h2>
+<h3 id="q-010">¿Qué hizo la revisión 10 con estos puntos?</h3>
+<p>Ningún resultado, protocolo ni dato establecido cambió: las nueve entradas de resultats-etablis.json ya presentes son idénticas byte a byte, se añaden cinco entradas. Puntos 1, 2, 5, 6: versiones alineadas, registro regenerado, duplicado retirado, texto íntegro de la AGPL-3.0 y cabeceras SPDX. Punto 3: los cinco scripts de orden 18 registran sus resultados. Punto 4: el archivo no existe en ninguna carpeta disponible; la dependencia se documenta en parites3.py y en el LISEZMOI. Punto 7: nombre, ORCID y sitio conservados, dirección de correo electrónico retirada.</p>
+<p class="rs-statut">Estado : tomado del depósito, no recalculado · <a href="https://anibal-amiot.com/es/preguntas/compte-rendu-relecture-geo-pad.html#q-010">enlace a esta pregunta</a></p>
+<h2>Límites declarados por el dossier</h2>
+<h3 id="q-011">¿Qué límites declara el dossier?</h3>
+<p>Capacidad sin codificador (las 19 009 536 formas superan 2²⁴ pero ningún codificador hace corresponder 24 bits a una forma, y el decodificador no está conectado al protocolo cifrado); distancias muestreadas (la distancia 18 se apoya en una muestra cerca de un par, el caso « soportes distintos » en 300 sorteos construidos); fuera del radio (optimalidad respaldada solo por testigos deterministas); modelo de error (sustituciones de matiz, casillas ya localizadas, cuadrícula orientada); recuperación (pruebas de interrupción en dos puntos, ni corte eléctrico ni restauración de una base antigua).</p>
+<p class="rs-statut">Estado : límite declarado por el autor en su texto, límites declarados por el dossier · <a href="https://anibal-amiot.com/es/preguntas/compte-rendu-relecture-geo-pad.html#q-011">enlace a esta pregunta</a></p>
+<p><a href="https://anibal-amiot.com/travaux/compte-rendu-relecture-geo-pad.html" hreflang="fr">Página del trabajo (en francés)</a> · <a href="https://anibal-amiot.com/travaux/compte-rendu-relecture-geo-pad-questions.html" hreflang="fr">Preguntas en francés e inglés (fr)</a></p>
+</div></div>
+</main>
+<!-- @main:end -->
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  "@id": "https://anibal-amiot.com/es/preguntas/compte-rendu-relecture-geo-pad.html",
+  "url": "https://anibal-amiot.com/es/preguntas/compte-rendu-relecture-geo-pad.html",
+  "name": "Preguntas sobre « Independent review by Gérald Kerma — Geo Pad dossier 1.0.7, revision 9 (3 December 2026) »",
+  "inLanguage": "es",
+  "author": {
+    "@type": "Person",
+    "name": "Anibal Edelberto Amiot",
+    "identifier": "https://orcid.org/0009-0002-6414-9448",
+    "url": "https://orcid.org/0009-0002-6414-9448",
+    "sameAs": [
+      "https://orcid.org/0009-0002-6414-9448",
+      "https://anibal-amiot.com/a-propos.html#anibal-amiot"
+    ]
+  },
+  "about": "https://anibal-amiot.com/travaux/compte-rendu-relecture-geo-pad.html",
+  "isAccessibleForFree": true,
+  "mainEntity": [
+    {
+      "@type": "Question",
+      "name": "¿Qué es esta revisión independiente?",
+      "answerCount": 1,
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Una revisión de Gérald Kerma, revisor humano independiente: no participó en la escritura del código ni de los dossiers que revisó. Fechada el 3 de diciembre de 2026 (3 páginas, firmada « Gandalf »), trata del dossier Geo Pad 1.0.7 en la revisión 9 (archivo dossier-geo-pad-rev9.zip, 44 entradas, fechado el 1 de diciembre de 2026), sin modificar los archivos. Se conserva una copia en docs/sources/2026-12-03/compte-rendu-relecture-geo-pad-rev9.pdf."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "¿Cuál es el juicio de Gérald Kerma?",
+      "answerCount": 1,
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Según Gérald Kerma, la revisión 9 es íntegra y reproducible: las 35 huellas son correctas, los 14 controles pasan, la salida repetida es idéntica línea a línea al registro entregado, y la demostración de la distancia d = 4b² se sostiene. Quedan siete puntos de presentación y de empaquetado por corregir antes de la difusión; ninguno afecta a los resultados."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "¿Qué comprobó Gérald Kerma?",
+      "answerCount": 1,
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Gérald Kerma hizo estas comprobaciones sobre la revisión 9; no son las de la repetición de la revisión 10 que figura más abajo. Integridad (sha256sum −c: 35 archivos de 35 conformes); reproducción (python code/run_all.py --verifie sobre una copia, Python 3.13, NumPy 2.5: 14 scripts sin fallo, un minuto); fidelidad del registro (idéntico línea a línea, rutas neutralizadas); datos establecidos (resultats-etablis.json sin cambios tras la ejecución); lectura del código (biblioteca estándar, NumPy, SQLite, archivos temporales, ningún acceso a la red)."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "¿Qué dice la demostración del radio de decodificación?",
+      "answerCount": 1,
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Según Gérald Kerma, un solo par modificado cambia el número de pares CC o la paridad de BA: H(x, y) ≥ 2 entre dos palabras admisibles distintas. El semidesplazamiento π voltea las doce orientaciones móviles y conserva su paridad, de modo que también H(x, π(y)) ≥ 2. Dos opciones distintas en un par cambian sus dos bloques, 2b² casillas, de donde una distancia en casillas de al menos 4b². La revisión juzga correcta la demostración."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "¿Qué siete puntos pide corregir Gérald Kerma?",
+      "answerCount": 1,
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "(1) Versiones incoherentes entre LISEZMOI.md y code/README.md; (2) registro de control antiguo (rutas de un directorio de la revisión 6); (3) resultados no registrados: nueve scripts de catorce escriben el JSON, la paridad par no deja rastro; (4) falta table-solutions.csv, que lee parites3.py; (5) duplicado por huella SHA-256 entre code/NOTE-18-30.md y notes/assemblages-dossier47.md; (6) licencia: un LICENSE de 41 líneas, no el texto completo de la AGPL, y cinco archivos Python sin cabecera SPDX; (7) atribución: el README conserva el nombre y la dirección de correo electrónico del autor."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "¿Puede repetirse el control sobre la revisión 10?",
+      "answerCount": 1,
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Esta repetición es nuestra, distinta de la revisión de Gérald Kerma. Sí: sobre una copia limpia de la revisión 10, sha256sum −c da 37 archivos de 37 conformes y python code/run_all.py --verifie ejecuta los catorce controles con código de salida 0 en 51 s; la salida, con rutas neutralizadas, es idéntica línea a línea al registro del dossier (controles/run-review.log), salvo la última línea."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "¿Qué distancias y radios se deducen?",
+      "answerCount": 1,
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Voltear dos orientaciones dentro de un mismo soporte alcanza la cota: d = 36 y radio 17 para el orden 18, d = 100 y radio 49 para el orden 30. El script imprime « distancia mínima (casillas) = 36, esperado 4b² = 36 » y luego « = 100, esperado 4b² = 100 », y capacidades de corrección de 17 y 49 errores de matiz."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "¿Cómo se comporta el decodificador de paridad par fuera del radio?",
+      "answerCount": 1,
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "La programación dinámica sobre el estado (número de pares CC, paridad de BA) respeta la restricción final (6, 0) y resuelve los empates de forma determinista. Los testigos se comportan como se anunció: empate a 18 errores y luego otra forma decodificada a 19 (orden 18), empate a 50 y otra forma a 51 (orden 30). No se mide ninguna tasa de éxito fuera del radio."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "¿Bastan las formas de orden 18 para 24 bits?",
+      "answerCount": 1,
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "El script cuenta 38 019 072 cuadrículas de paridad par y 19 009 536 formas tras el semidesplazamiento π, frente a 2²⁴ = 16 777 216: suficiente. Pero ningún codificador hace todavía corresponder 24 bits a una forma."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "¿Qué hizo la revisión 10 con estos puntos?",
+      "answerCount": 1,
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Ningún resultado, protocolo ni dato establecido cambió: las nueve entradas de resultats-etablis.json ya presentes son idénticas byte a byte, se añaden cinco entradas. Puntos 1, 2, 5, 6: versiones alineadas, registro regenerado, duplicado retirado, texto íntegro de la AGPL-3.0 y cabeceras SPDX. Punto 3: los cinco scripts de orden 18 registran sus resultados. Punto 4: el archivo no existe en ninguna carpeta disponible; la dependencia se documenta en parites3.py y en el LISEZMOI. Punto 7: nombre, ORCID y sitio conservados, dirección de correo electrónico retirada."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "¿Qué límites declara el dossier?",
+      "answerCount": 1,
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Capacidad sin codificador (las 19 009 536 formas superan 2²⁴ pero ningún codificador hace corresponder 24 bits a una forma, y el decodificador no está conectado al protocolo cifrado); distancias muestreadas (la distancia 18 se apoya en una muestra cerca de un par, el caso « soportes distintos » en 300 sorteos construidos); fuera del radio (optimalidad respaldada solo por testigos deterministas); modelo de error (sustituciones de matiz, casillas ya localizadas, cuadrícula orientada); recuperación (pruebas de interrupción en dos puntos, ni corte eléctrico ni restauración de una base antigua)."
+      }
+    }
+  ]
+}
+</script>
+</div>
+<!-- @navtiles:start — engendré depuis scripts/nav-tiles.js, ne pas éditer ici (voir scripts/build-header.js) -->
+<div class="note">
+    <div class="nav-tiles nav-tiles-accueil nav-fixes">
+      <a class="nav-tile" href="../../es/"><img class="nav-tile-icon" src="../../assets/nav-icons/accueil.png" alt="" width="72" height="72" loading="lazy"><span class="nav-tile-body"><span class="nav-tile-label">Inicio</span><span class="nav-tile-excerpt">El libro, sus láminas y el conjunto de las herramientas.</span></span></a>
+      <a class="nav-tile" href="../../articles.html" hreflang="fr"><img class="nav-tile-icon" src="../../assets/nav-icons/articles.png" alt="" width="72" height="72" loading="lazy"><span class="nav-tile-body"><span class="nav-tile-label">Artículos <span class="lien-langue">(francés)</span></span><span class="nav-tile-excerpt">Reflexiones e investigaciones en torno a La Livrée d'Hermès.</span></span></a>
+    </div>
+
+    <div class="footer-caduceus">
+      <picture><source srcset="../../assets/logo-caducee-fixe.png" media="(prefers-reduced-motion: reduce)"><img src="../../assets/logo-caducee.gif" alt="La Livrée d'Hermès" width="420" height="594" loading="lazy"></picture>
+    </div>
+    <a class="site-nav-btn" href="https://anibal-amiot.com/es/apoyar/" style="display:inline-block; margin:14px 0;" title="Apoye La Livrée d'Hermès al precio que quiera: todo es libre bajo CC BY-NC 4.0; su apoyo financia la continuación del proyecto.">Hágase Colaborador/a</a>
+
+    <nav class="nav-categories" aria-label="Páginas del sitio">
+      <details class="nav-cat">
+        <summary><span class="nav-cat-titre">Galerías</span><span class="nav-cat-nombre">4</span></summary>
+        <ul>
+          <li><a href="../../es/animaciones/"><span class="nav-cat-label">Galería de animaciones</span><span class="nav-cat-texte">Las animaciones de las colecciones de fondos, en seis grupos: para ver, previsualizar y descargar en MP4.</span></a></li>
+          <li><a href="../../es/galeria-bicolor/"><span class="nav-cat-label">Galería bicolor</span><span class="nav-cat-texte">142 motivos bicolores generados por los ejes y cerrados sobre el cubo — grano de lectura, teselado, exportación.</span></a></li>
+          <li><a href="../../es/galeria-tricolor/"><span class="nav-cat-label">Galería tricolor</span><span class="nav-cat-texte">Motivos unificados, generados por mezcla de matices — seleccione un motivo para ver su teselado.</span></a></li>
+          <li><a href="../../es/fondos-de-pantalla/"><span class="nav-cat-label">Desfile</span><span class="nav-cat-texte">El Desfile encadena los motivos a pantalla completa, al ritmo del sonido o de un temporizador regulable: elige una categoría y lánzalo.</span></a></li>
+        </ul>
+      </details>
+      <details class="nav-cat">
+        <summary><span class="nav-cat-titre">Animaciones</span><span class="nav-cat-nombre">3</span></summary>
+        <ul>
+          <li><a href="../../es/animaciones/"><span class="nav-cat-label">Galería de animaciones</span><span class="nav-cat-texte">Las animaciones de las colecciones de fondos, en seis grupos: para ver, previsualizar y descargar en MP4.</span></a></li>
+          <li><a href="../../es/fondos-de-pantalla/"><span class="nav-cat-label">Fondo de pantalla</span><span class="nav-cat-texte">Fondos de pantalla textiles a pantalla completa, reactivos al sonido o en modo meditativo a ritmo regulable.</span></a></li>
+          <li><a href="../../es/ver-tu-musica/"><span class="nav-cat-label">Ver tu música</span><span class="nav-cat-texte">Elige una pieza, un archivo o el micrófono: la página busca el motivo de La Livrée d’Hermès cuyo espectro más se parece al del sonido.</span></a></li>
+        </ul>
+      </details>
+      <details class="nav-cat">
+        <summary><span class="nav-cat-titre">Tiradas e impresiones</span><span class="nav-cat-nombre">4</span></summary>
+        <ul>
+          <li><a href="../../es/tirada-del-yi-king/"><span class="nav-cat-label">Tirada del Yi King</span><span class="nav-cat-texte">Saque un hexagrama al azar y descubra su cuadrado, o recorra el tablero de las 64 mutaciones.</span></a></li>
+          <li><a href="../../es/360-capas/"><span class="nav-cat-label">360 capas</span><span class="nav-cat-texte">Realice la tirada y descargue las capas de impresión, listas para imprimir.</span></a></li>
+          <li><a href="../../es/descargas/"><span class="nav-cat-label">Motivos SVG</span><span class="nav-cat-texte">Descargue las capas de impresión en 4 categorías de combinaciones de rasgos, en formato SVG.</span></a></li>
+          <li><a href="../../es/hexagramas/"><span class="nav-cat-label">Hexagramas</span><span class="nav-cat-texte">Los 64 hexagramas del Yi King: juicio, trigramas y el cuadrado mágico asociado a cada uno.</span></a></li>
+        </ul>
+      </details>
+      <details class="nav-cat">
+        <summary><span class="nav-cat-titre">Herramientas creativas</span><span class="nav-cat-nombre">8</span></summary>
+        <ul>
+          <li><a href="../../es/crear-un-motivo/"><span class="nav-cat-label">Crear un motivo</span><span class="nav-cat-texte">Componga sus propios motivos textiles a partir de las 60 imágenes del Yi King.</span></a></li>
+          <li><a href="../../es/motivos-bicolores/"><span class="nav-cat-label">Motivos bicolores</span><span class="nav-cat-texte">Componga una celda de 12×12: seis niveles, cada uno con su familia y su matiz.</span></a></li>
+          <li><a href="../../creation-bicolore-v2.html" hreflang="fr"><span class="nav-cat-label">Motivos bicolores v2 <span class="lien-langue">(francés)</span></span><span class="nav-cat-texte">El segundo corte de las diagonales (YA/AY), vocabulario y estados del semidesplazamiento — junto a la herramienta v1.</span></a></li>
+          <li><a href="../../es/codificador/"><span class="nav-cat-label">Codificador</span><span class="nav-cat-texte">Codificación esteganográfica geométrica por doble referente, cruz ansada y Jacquard.</span></a></li>
+          <li><a href="../../carter-demo.html" hreflang="fr"><span class="nav-cat-label">Carter Random <span class="lien-langue">(francés)</span></span><span class="nav-cat-texte">Demostración interactiva: la cuadrícula y los referentes derivados de la clave.</span></a></li>
+          <li><a href="../../es/motivos-unificados/"><span class="nav-cat-label">Magic quadricolore</span><span class="nav-cat-texte">Los 64 motivos de los hexagramas, personalizables y descargables en alta resolución.</span></a></li>
+          <li><a href="../../es/chladni/"><span class="nav-cat-label">Cimática</span><span class="nav-cat-texte">El teselado cuya frecuencia espacial se acerca más al sonido que usted emite.</span></a></li>
+          <li><a href="../../es/herramientas/"><span class="nav-cat-label">Herramientas</span><span class="nav-cat-texte">Todas las herramientas interactivas del sitio, reunidas en un solo lugar.</span></a></li>
+        </ul>
+      </details>
+      <details class="nav-cat">
+        <summary><span class="nav-cat-titre">Acerca del proyecto</span><span class="nav-cat-nombre">8</span></summary>
+        <ul>
+          <li><a href="../../es/libro/"><span class="nav-cat-label">El tratado</span><span class="nav-cat-texte">El tratado y sus ediciones traducidas, los hexagramas y el léxico.</span></a></li>
+          <li><a href="../../a-propos.html" hreflang="fr"><span class="nav-cat-label">Acerca de <span class="lien-langue">(francés)</span></span><span class="nav-cat-texte">El autor y su libro, en la encrucijada de la filosofía, las matemáticas y las ciencias aplicadas.</span></a></li>
+          <li><a href="../../es/lexico/"><span class="nav-cat-label">Léxico</span><span class="nav-cat-texte">Diez nociones clave para comprender La Livrée d'Hermès.</span></a></li>
+          <li><a href="../../es/perfil-documental/"><span class="nav-cat-label">Perfil documental</span><span class="nav-cat-texte">Patentes y 63 dibujos y modelos registrados en el INPI, que cubren los cuadrados de orden 12.</span></a></li>
+          <li><a href="../../es/contacto/"><span class="nav-cat-label">Contacto</span><span class="nav-cat-texte">Contacte con el autor para un proyecto o un encargo de motivos e impresiones textiles.</span></a></li>
+          <li><a href="../../es/apoyar/"><span class="nav-cat-label">Apoyar</span><span class="nav-cat-texte">Apoyar La Livrée d'Hermès a precio libre: el sitio y su contenido siguen siendo gratuitos.</span></a></li>
+          <li><a href="../../es/cifras-y-fuentes/"><span class="nav-cat-label">Cifras y fuentes</span><span class="nav-cat-texte">Cada cifra del sitio, el script que la reproduce y la línea que imprime.</span></a></li>
+          <li><a href="../../travaux.html" hreflang="fr"><span class="nav-cat-label">Trabajos <span class="lien-langue">(francés)</span></span><span class="nav-cat-texte">Los depósitos, el código y los artículos presentados, cada uno fechado y abierto.</span></a></li>
+        </ul>
+      </details>
+    </nav>
+
+    <div class="center-logo-slot center-logo-slot-bottom">
+      <picture><source srcset="../../assets/logo-static-fixe.png" media="(prefers-reduced-motion: reduce)"><img src="../../assets/logo-static.gif" alt="La Livrée d'Hermès" width="176" height="176" loading="lazy"></picture>
+    </div>
+
+    <div class="credit-line">
+      <span>© <span id="credit-year">2026</span> Anibal Edelberto Amiot — CC BY-NC 4.0</span>
+      <span class="credit-sep">·</span>
+      <span>Creado en colaboración con Claude</span>
+    </div>
+
+    <div class="footer-title-logo">
+      <img src="../../assets/title-logo-footer.png" alt="La Livrée d'Hermès" width="264" height="65" loading="lazy">
+    </div>
+  </div>
+<!-- @navtiles:end -->
+<!-- @footer:start — engendré depuis includes/, ne pas éditer ici (voir scripts/build-header.js) -->
+<footer class="site-footer">
+  <nav class="site-footer-nav" aria-label="Pie de página">
+    <a href="../../es/">Inicio</a>
+    <a href="../../es/libro/">El libro</a>
+    <a href="../../es/hexagramas/">Hexagramas</a>
+    <a href="../../es/lexico/">Léxico</a>
+    <a href="../../motifs/" hreflang="en">Motivos (inglés)</a>
+    <a href="../../es/perfil-documental/">Perfil del autor</a>
+    <a href="../../research/" hreflang="en">Estado de los trabajos (inglés)</a>
+    <a href="../../es/contacto/">Contacto</a>
+    <a href="../../es/apoyar/">Apoyar el proyecto</a>
+    <a href="../../es/buscar/">Buscar</a>
+  </nav>
+  <p class="site-footer-agents">
+    <a href="https://anibal-amiot.com/llms.txt">llms.txt</a>
+    · <a href="https://anibal-amiot.com/sitemap.xml">sitemap.xml</a>
+    · <a href="https://anibal-amiot.com/robots.txt">robots.txt</a>
+    · <a href="https://anibal-amiot.com/es/cifras-y-fuentes/">es/cifras-y-fuentes/</a>
+    · <a href="https://anibal-amiot.com/travaux.html" hreflang="fr">travaux.html</a> (FR)
+    · <a href="https://anibal-amiot.com/es/lexico/">es/lexico/</a>
+    · <a href="https://anibal-amiot.com/pour-les-agents.html" hreflang="fr">pour-les-agents.html</a> (FR)
+  </p>
+  <p class="site-footer-licence">
+    Contenidos bajo <a href="https://creativecommons.org/licenses/by-nc/4.0/" rel="license noopener" target="_blank">CC BY-NC 4.0</a>
+    · código bajo AGPL v3, licencia comercial a petición
+    · <a href="https://doi.org/10.5281/zenodo.22722485" rel="noopener" target="_blank">DOI 10.5281/zenodo.22722485</a>
+    · <a href="../../licences.html" hreflang="fr">Licencias (francés)</a>
+  </p>
+</footer>
+<!-- @footer:end -->
+</body>
+</html>

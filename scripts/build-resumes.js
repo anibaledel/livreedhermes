@@ -402,13 +402,28 @@ const verifie = process.argv.includes('--verifie');
 
 const Q = require('./questions-travaux.js');
 Q.init({ SITE, RES, SCR, esc, AUTEUR, ORCID_URL, DOCTYPE, FIN, ld, auteurLd, urlTravail, urlScript, doiUrl, lienDoi, lexParAncre, scrParId, echec });
+const QL = require('./questions-langues.js');
+QL.init({ SITE, RES, SCR, esc, AUTEUR, ORCID_URL, DOCTYPE, FIN, ld, auteurLd, urlTravail, urlScript, doiUrl, lienDoi, lexParAncre, scrParId, echec }, Q);
 
 function main() {
   const R = resolusTous();
   Q.verifier();
+  QL.verifier();
   const pages = new Map();
   for (const t of RES.travaux) { verifierDoi(t); pages.set(`travaux/${t.id}.html`, pageTravail(t, R.get(t.id))); }
-  for (const t of Q.avecQuestions()) pages.set(`travaux/${t.id}-questions.html`, Q.pageQuestions(t));
+  for (const t of Q.avecQuestions()) {
+    let h = Q.pageQuestions(t);
+    const ls = QL.langues(t);
+    if (ls.length) {
+      const NOM = { es: 'Español', th: 'ไทย' };
+      const liens = ls.map((l) => `<a href="${QL.urlQuestionsL(t, l)}" hreflang="${l}">${NOM[l]} (${l === 'es' ? 'traducción para revisar' : 'แปลรอการตรวจทาน'})</a>`).join(' · ');
+      const marque = `<p><a href="${urlTravail(t.id)}">Page du travail</a>`;
+      if (!h.includes(marque)) echec(`${t.id} : marque introuvable pour les liens ES/TH`);
+      h = h.replace(marque, () => `<p>Autres langues : ${liens}</p>\n${marque}`);
+    }
+    pages.set(`travaux/${t.id}-questions.html`, h);
+  }
+  for (const [rel, h] of QL.pages()) pages.set(rel, h);
   if (Q.avecQuestions().length) pages.set('travaux/questions.html', Q.pageToutesQuestions());
   if (Q.avecMots().length) pages.set('travaux/mots-cles.html', Q.pageMotsCles());
   pages.set('travaux/index.html', pageIndexTravaux(R));

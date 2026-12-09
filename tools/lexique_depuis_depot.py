@@ -369,7 +369,7 @@ def html_lexique():
             nom = e['source'] + (f" {e['locator']}" if e['locator'] else '')
             en = bool(adr) and adr.startswith(f'{SITE}/research/')  # page en anglais : le lien l'annonce
             src = (f'<a href="{html.escape(adr)}"' + (' hreflang="en"' if en else '') + f'>{html.escape(adr)}</a>' + (' (en)' if en else '')) if adr else html.escape(nom)
-            nat = {'message': ' · message de l\'auteur', 'externe': ' · source externe (citation fournie par l\'auteur, non relue sur le site cité)', 'reference': ' · référence indiquée par l\'auteur (non relue sur le site cité)', 'calcul': ' · recompté à chaque vérification par tools/lexique_depuis_depot.py --verifie', 'travail': ' · texte de travail de l\'auteur, non publié', 'page': ' · page vérifiée le 9 décembre 2026 dans le PDF du livre du dépôt'}.get(e['nature'], '')
+            nat = {'message': ' · message de l\'auteur', 'externe': ' · source externe (citation fournie par l\'auteur, non relue sur le site cité)', 'reference': ' · référence indiquée par l\'auteur (non relue sur le site cité)', 'calcul': ' · recompté à chaque vérification par tools/lexique_depuis_depot.py --verifie', 'travail': ' · texte de l\'auteur déposé sur Zenodo (version 2.19 conservée dans la 2.20), non reproduit dans ce dépôt', 'page': ' · page vérifiée le 9 décembre 2026 dans le PDF du livre du dépôt'}.get(e['nature'], '')
             d = '2026-12-03' if e['nature'] in ('message', 'externe', 'reference', 'travail') else date_fichier(e['source'])
             cit = html.escape(e['citation'], quote=False)
             cit = cit if e['nature'] in ('reference', 'page') else f'« {cit} »'

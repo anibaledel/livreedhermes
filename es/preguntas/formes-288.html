@@ -1,0 +1,355 @@
+<!DOCTYPE html><html lang="es"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Preguntas sobre « The 288 four-axis forms of three-colour 12×12 tilings — La Livrée d&#39;Hermès (data, images and scripts) » — Anibal Amiot</title><meta name="description" content="15 preguntas sobre « The 288 four-axis forms of three-colour 12×12 tilings — La Livrée d&#39;Hermès (data, images and scripts) » (Anibal Edelberto Amiot, ORCID 0009-0002-6414-9448): definiciones, recuentos, pruebas y límites, con su estado y su script. Traducción para revisar.">
+<link rel="canonical" href="https://anibal-amiot.com/es/preguntas/formes-288.html"><meta name="author" content="Anibal Edelberto Amiot"><link rel="stylesheet" href="/style.css"><link rel="stylesheet" href="/assets/resumes.css">
+<!-- @head-icons:start — engendré depuis includes/, ne pas éditer ici (voir scripts/build-header.js) -->
+<link rel="icon" href="../../favicon.ico" sizes="32x32">
+<link rel="icon" type="image/png" href="../../assets/favicon-32.png" sizes="32x32">
+<link rel="apple-touch-icon" href="../../assets/apple-touch-icon.png">
+<link rel="preload" href="../../assets/fonts/barlow-semi-condensed/barlow-semi-condensed-latin-300-normal.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="../../assets/fonts/barlow-semi-condensed/barlow-semi-condensed-latin-400-normal.woff2" as="font" type="font/woff2" crossorigin>
+<!-- @head-icons:end -->
+</head>
+<body>
+<div class="wrap">
+<!-- @header:start — engendré depuis includes/, ne pas éditer ici (voir scripts/build-header.js) -->
+<a class="skip-link" href="#contenu" style="position:absolute;left:-9999px;">Ir al contenido</a>
+<header class="site-header">
+  <img src="../../assets/title-logo-footer.png" alt="La Livrée d'Hermès" width="264" height="65" style="width:264px;max-width:80%;height:auto;display:block;margin:0 auto 10px;">
+</header>
+<p class="site-libre"><a href="../../licences.html" hreflang="fr">Acceso libre y completo — en este sitio no se vende nada — licencia CC BY-NC 4.0 (francés)</a></p>
+<!-- @header:end -->
+<!-- @main:start -->
+<main id="contenu">
+<div class="profile-body"><div class="profile-section">
+<h1>Preguntas sobre « The 288 four-axis forms of three-colour 12×12 tilings — La Livrée d&#39;Hermès (data, images and scripts) »</h1>
+<p><strong>Autor</strong> : Anibal Edelberto Amiot (<a href="https://orcid.org/0009-0002-6414-9448">ORCID 0009-0002-6414-9448</a>) · <strong>Trabajo</strong> : <a href="https://anibal-amiot.com/travaux/formes-288.html" hreflang="fr">The 288 four-axis forms of three-colour 12×12 tilings — La Livrée d&#39;Hermès (data, images and scripts) (fr)</a> · <strong>Depósito Zenodo (DOI)</strong> : <a href="https://doi.org/10.5281/zenodo.24689476">10.5281/zenodo.24689476</a></p>
+<p class="rs-corpus">Traducción del francés y del inglés, para revisar. El estado de cada respuesta es el de la versión francesa.</p>
+<h2>Las 288 formas</h2>
+<h3 id="q-001">¿Qué son las 288 formas de cuatro ejes?</h3>
+<p>Una familia de 288 teselados de 12 × 12 de tres matices (V, M, O) con cuatro ejes de espejo (vertical, horizontal y las dos diagonales), un solo motivo en el teselado (el desplazamiento de seis casillas en cada dirección intercambia dos matices), 48 / 48 / 48 casillas por matiz, legibles por la lectura binaria del corpus. Cada forma es una clase salvo traslación del toro, dada por una cuadrícula representante.</p>
+<p class="rs-statut">Estado : tomado del depósito, no recalculado · <a href="https://anibal-amiot.com/es/preguntas/formes-288.html#q-001">enlace a esta pregunta</a></p>
+<h3 id="q-002">¿Por qué 288 = 32 + 256?</h3>
+<p>32 formas son las del corpus ya depositado que tienen cuatro ejes; 256 son nuevas, construidas con capas nuevas simétricas respecto al centro de la casilla, que no están entre las 360 láminas del juego completo. El archivo de datos lleva 32 formas marcadas « corpus » y 4 × 64 formas para las bases A a D.</p>
+<p class="rs-statut">Estado : recontado el 4 de diciembre de 2026 sobre el archivo público del depósito, mediante una comprobación local no incluida en el depósito · <a href="https://anibal-amiot.com/es/preguntas/formes-288.html#q-002">enlace a esta pregunta</a></p>
+<h3 id="q-003">¿Tienen realmente las 288 formas cuatro espejos, tres matices de 48 casillas y el semidesplazamiento?</h3>
+<p>Sí, las 288: 48 / 48 / 48 casillas por matiz, cuatro espejos (c → 11 − c, r → 11 − r, transposición, antitransposición) que fijan cada cuadrícula, y un desplazamiento (6, 6) que intercambia dos matices. Recontado sobre el archivo público.</p>
+<p class="rs-statut">Estado : recontado el 4 de diciembre de 2026 sobre el archivo público del depósito, mediante una comprobación local no incluida en el depósito · <a href="https://anibal-amiot.com/es/preguntas/formes-288.html#q-003">enlace a esta pregunta</a></p>
+<h3 id="q-004">¿Qué significa « legible por la lectura binaria del corpus »?</h3>
+<p>La cuadrícula se lee como 72 casillas oscuras y 72 claras, y el desplazamiento (6, 6) invierte la lectura.</p>
+<p class="rs-statut">Estado : tomado del depósito, no recalculado · <a href="https://anibal-amiot.com/es/preguntas/formes-288.html#q-004">enlace a esta pregunta</a></p>
+<h2>Las cinco bases (zócalos)</h2>
+<h3 id="q-005">¿Cuántas bases superan la lectura binaria?</h3>
+<p>Cinco: el tipo del corpus (8 casillas fijas en cada uno de los seis niveles, 32 formas) y cuatro tipos A a D (64 formas cada uno) con pesos desiguales. La base de una cuadrícula es el conjunto de sus 48 casillas del matiz fijo.</p>
+<p class="rs-statut">Estado : tomado del depósito, no recalculado · <a href="https://anibal-amiot.com/es/preguntas/formes-288.html#q-005">enlace a esta pregunta</a></p>
+<h3 id="q-006">¿Cuáles son las casillas fijas por nivel de cada base?</h3>
+<p>Corpus: 8, 8, 8, 8, 8, 8; A: 8, 16, 0, 8, 8, 8; B: 0, 8, 0, 8, 24, 8; C: 8, 0, 0, 8, 24, 8; D: 24, 0, 0, 8, 8, 8 (niveles 1 a 6). Los tipos A a D tienen 64 formas cada uno, el corpus 32; recontado sobre el archivo público.</p>
+<p class="rs-statut">Estado : recontado el 4 de diciembre de 2026 sobre el archivo público del depósito, mediante una comprobación local no incluida en el depósito · <a href="https://anibal-amiot.com/es/preguntas/formes-288.html#q-006">enlace a esta pregunta</a></p>
+<h3 id="q-007">¿Cuántas cuadrículas distintas dan los 64 hexagramas por tipo de base?</h3>
+<p>64 para el corpus (los seis trazos pesan lo mismo: distancia = 16 × distancia de Hamming) y para el tipo A (pesos desiguales); 32 para B, C y D, donde un nivel no cambia nada (trazo 5 para B y C, trazo 1 para D). El campo se había corregido en la versión 1.1 (32 en lugar de 64).</p>
+<p class="rs-statut">Estado : tomado del depósito, no recalculado · <a href="https://anibal-amiot.com/es/preguntas/formes-288.html#q-007">enlace a esta pregunta</a></p>
+<h2>Límites y relación con las 3 200 formas</h2>
+<h3 id="q-008">¿Se cierran las 256 formas nuevas sobre el cubo?</h3>
+<p>No: no se cierran sobre el cubo, quedan fuera de la clasificación de la nota del semidesplazamiento (teorema 3). Las láminas de sus capas no se han estudiado.</p>
+<p class="rs-statut">Estado : tomado del depósito, no recalculado · <a href="https://anibal-amiot.com/es/preguntas/formes-288.html#q-008">enlace a esta pregunta</a></p>
+<h3 id="q-009">¿Por qué solo las formas cuyos ejes pasan entre las casillas?</h3>
+<p>Solo estas formas se alcanzan con el mapa de seis niveles del sistema. Existen otras 3 200 formas perfectas de cuatro ejes, con ejes por el centro de las casillas, que necesitan otro mapa; tienen su propio depósito (10.5281/zenodo.24708017).</p>
+<p class="rs-statut">Estado : tomado del depósito, no recalculado · <a href="https://anibal-amiot.com/es/preguntas/formes-288.html#q-009">enlace a esta pregunta</a></p>
+<h3 id="q-010">¿Cuántas parejas de capas de cuatro ejes hay?</h3>
+<p>3 552 parejas de capas de cuatro ejes, de las cuales 288 son perfectas para la lectura binaria (archivo couches-quatre-axes.json del depósito).</p>
+<p class="rs-statut">Estado : tomado del depósito, no recalculado · <a href="https://anibal-amiot.com/es/preguntas/formes-288.html#q-010">enlace a esta pregunta</a></p>
+<h3 id="q-011">¿Recupera el paquete de scripts v1.1 las 288 formas?</h3>
+<p>verify_checks.py reconstruye 7 104 candidatas « entre las casillas » (2 368 por matiz fijo), retiene 576, es decir 288 clases salvo traslación (cada clase contiene dos cuadrículas), y recupera 32 clases de traslación históricas. Relanzado el 4 de diciembre de 2026 con los datos de Chladni v2.16.</p>
+<p class="rs-statut">Estado : reproducido por el script indicado, relanzado el 4 de diciembre de 2026 desde el paquete de scripts v1.1 : <a href="https://anibal-amiot.com/code/verify_checks.html" hreflang="fr">verify_checks.py</a> · <a href="https://anibal-amiot.com/es/preguntas/formes-288.html#q-011">enlace a esta pregunta</a></p>
+<h3 id="q-012">¿Se solapan las 288 y las 3 200 formas?</h3>
+<p>No: salvo traslación, 288 + 3 200 = 3 488 formas, con intersección vacía (check_union.py, relanzado el 4 de diciembre de 2026).</p>
+<p class="rs-statut">Estado : reproducido por el script indicado, relanzado el 4 de diciembre de 2026 desde el paquete de scripts v1.1 : <a href="https://anibal-amiot.com/code/check_union.html" hreflang="fr">check_union.py</a> · <a href="https://anibal-amiot.com/es/preguntas/formes-288.html#q-012">enlace a esta pregunta</a></p>
+<h2>Contenido, versiones, licencia</h2>
+<h3 id="q-013">¿Qué contiene el depósito?</h3>
+<p>data/ (las 288 formas en JSON y CSV, las 3 552 parejas de capas), svg/ (una imagen por forma), planches/ (tres láminas PNG), repro/ (los scripts que lo recalculan todo, que deben ejecutarse desde una copia del repositorio con las mismas rutas relativas), scripts-article/ y verif_article/ (versión 1.3), SHA256SUMS.txt y LISEZMOI.md. Las 335 sumas de control coinciden (comprobado el 4 de diciembre de 2026).</p>
+<p class="rs-statut">Estado : recontado el 4 de diciembre de 2026 sobre el archivo público del depósito, mediante una comprobación local no incluida en el depósito · <a href="https://anibal-amiot.com/es/preguntas/formes-288.html#q-013">enlace a esta pregunta</a></p>
+<h3 id="q-014">¿Qué cambiaron las versiones 1.1, 1.2 y 1.3?</h3>
+<p>1.1: corrección del campo grilles_distinctes_sur_64 para las bases B, C y D (32 en lugar de 64); 1.2: corrección de una línea del script de reproducción, que escribía 64 para esas bases; 1.3: adición de los scripts del artículo sobre cuadrículas unificadas de cuatro espejos (scripts-article/, ejecutados con --verifie) y de verificaciones independientes (verif_article/). Nada más cambia: mismas cuadrículas, mismas parejas, mismas imágenes.</p>
+<p class="rs-statut">Estado : tomado del depósito, no recalculado · <a href="https://anibal-amiot.com/es/preguntas/formes-288.html#q-014">enlace a esta pregunta</a></p>
+<h3 id="q-015">¿Con qué licencia?</h3>
+<p>Datos e imágenes: CC BY-NC 4.0 (uso no comercial); scripts: AGPL v3, licencia comercial a petición. No se atribuye ningún significado a los motivos.</p>
+<p class="rs-statut">Estado : tomado del depósito, no recalculado · <a href="https://anibal-amiot.com/es/preguntas/formes-288.html#q-015">enlace a esta pregunta</a></p>
+<p><a href="https://anibal-amiot.com/travaux/formes-288.html" hreflang="fr">Página del trabajo (en francés)</a> · <a href="https://anibal-amiot.com/travaux/formes-288-questions.html" hreflang="fr">Preguntas en francés e inglés (fr)</a></p>
+</div></div>
+</main>
+<!-- @main:end -->
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  "@id": "https://anibal-amiot.com/es/preguntas/formes-288.html",
+  "url": "https://anibal-amiot.com/es/preguntas/formes-288.html",
+  "name": "Preguntas sobre « The 288 four-axis forms of three-colour 12×12 tilings — La Livrée d'Hermès (data, images and scripts) »",
+  "inLanguage": "es",
+  "author": {
+    "@type": "Person",
+    "name": "Anibal Edelberto Amiot",
+    "identifier": "https://orcid.org/0009-0002-6414-9448",
+    "url": "https://orcid.org/0009-0002-6414-9448",
+    "sameAs": [
+      "https://orcid.org/0009-0002-6414-9448",
+      "https://anibal-amiot.com/a-propos.html#anibal-amiot"
+    ]
+  },
+  "about": "https://anibal-amiot.com/travaux/formes-288.html",
+  "identifier": "https://doi.org/10.5281/zenodo.24689476",
+  "isAccessibleForFree": true,
+  "mainEntity": [
+    {
+      "@type": "Question",
+      "name": "¿Qué son las 288 formas de cuatro ejes?",
+      "answerCount": 1,
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Una familia de 288 teselados de 12 × 12 de tres matices (V, M, O) con cuatro ejes de espejo (vertical, horizontal y las dos diagonales), un solo motivo en el teselado (el desplazamiento de seis casillas en cada dirección intercambia dos matices), 48 / 48 / 48 casillas por matiz, legibles por la lectura binaria del corpus. Cada forma es una clase salvo traslación del toro, dada por una cuadrícula representante."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "¿Por qué 288 = 32 + 256?",
+      "answerCount": 1,
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "32 formas son las del corpus ya depositado que tienen cuatro ejes; 256 son nuevas, construidas con capas nuevas simétricas respecto al centro de la casilla, que no están entre las 360 láminas del juego completo. El archivo de datos lleva 32 formas marcadas « corpus » y 4 × 64 formas para las bases A a D."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "¿Tienen realmente las 288 formas cuatro espejos, tres matices de 48 casillas y el semidesplazamiento?",
+      "answerCount": 1,
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Sí, las 288: 48 / 48 / 48 casillas por matiz, cuatro espejos (c → 11 − c, r → 11 − r, transposición, antitransposición) que fijan cada cuadrícula, y un desplazamiento (6, 6) que intercambia dos matices. Recontado sobre el archivo público."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "¿Qué significa « legible por la lectura binaria del corpus »?",
+      "answerCount": 1,
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "La cuadrícula se lee como 72 casillas oscuras y 72 claras, y el desplazamiento (6, 6) invierte la lectura."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "¿Cuántas bases superan la lectura binaria?",
+      "answerCount": 1,
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Cinco: el tipo del corpus (8 casillas fijas en cada uno de los seis niveles, 32 formas) y cuatro tipos A a D (64 formas cada uno) con pesos desiguales. La base de una cuadrícula es el conjunto de sus 48 casillas del matiz fijo."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "¿Cuáles son las casillas fijas por nivel de cada base?",
+      "answerCount": 1,
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Corpus: 8, 8, 8, 8, 8, 8; A: 8, 16, 0, 8, 8, 8; B: 0, 8, 0, 8, 24, 8; C: 8, 0, 0, 8, 24, 8; D: 24, 0, 0, 8, 8, 8 (niveles 1 a 6). Los tipos A a D tienen 64 formas cada uno, el corpus 32; recontado sobre el archivo público."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "¿Cuántas cuadrículas distintas dan los 64 hexagramas por tipo de base?",
+      "answerCount": 1,
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "64 para el corpus (los seis trazos pesan lo mismo: distancia = 16 × distancia de Hamming) y para el tipo A (pesos desiguales); 32 para B, C y D, donde un nivel no cambia nada (trazo 5 para B y C, trazo 1 para D). El campo se había corregido en la versión 1.1 (32 en lugar de 64)."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "¿Se cierran las 256 formas nuevas sobre el cubo?",
+      "answerCount": 1,
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "No: no se cierran sobre el cubo, quedan fuera de la clasificación de la nota del semidesplazamiento (teorema 3). Las láminas de sus capas no se han estudiado."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "¿Por qué solo las formas cuyos ejes pasan entre las casillas?",
+      "answerCount": 1,
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Solo estas formas se alcanzan con el mapa de seis niveles del sistema. Existen otras 3 200 formas perfectas de cuatro ejes, con ejes por el centro de las casillas, que necesitan otro mapa; tienen su propio depósito (10.5281/zenodo.24708017)."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "¿Cuántas parejas de capas de cuatro ejes hay?",
+      "answerCount": 1,
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "3 552 parejas de capas de cuatro ejes, de las cuales 288 son perfectas para la lectura binaria (archivo couches-quatre-axes.json del depósito)."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "¿Recupera el paquete de scripts v1.1 las 288 formas?",
+      "answerCount": 1,
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "verify_checks.py reconstruye 7 104 candidatas « entre las casillas » (2 368 por matiz fijo), retiene 576, es decir 288 clases salvo traslación (cada clase contiene dos cuadrículas), y recupera 32 clases de traslación históricas. Relanzado el 4 de diciembre de 2026 con los datos de Chladni v2.16."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "¿Se solapan las 288 y las 3 200 formas?",
+      "answerCount": 1,
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "No: salvo traslación, 288 + 3 200 = 3 488 formas, con intersección vacía (check_union.py, relanzado el 4 de diciembre de 2026)."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "¿Qué contiene el depósito?",
+      "answerCount": 1,
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "data/ (las 288 formas en JSON y CSV, las 3 552 parejas de capas), svg/ (una imagen por forma), planches/ (tres láminas PNG), repro/ (los scripts que lo recalculan todo, que deben ejecutarse desde una copia del repositorio con las mismas rutas relativas), scripts-article/ y verif_article/ (versión 1.3), SHA256SUMS.txt y LISEZMOI.md. Las 335 sumas de control coinciden (comprobado el 4 de diciembre de 2026)."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "¿Qué cambiaron las versiones 1.1, 1.2 y 1.3?",
+      "answerCount": 1,
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "1.1: corrección del campo grilles_distinctes_sur_64 para las bases B, C y D (32 en lugar de 64); 1.2: corrección de una línea del script de reproducción, que escribía 64 para esas bases; 1.3: adición de los scripts del artículo sobre cuadrículas unificadas de cuatro espejos (scripts-article/, ejecutados con --verifie) y de verificaciones independientes (verif_article/). Nada más cambia: mismas cuadrículas, mismas parejas, mismas imágenes."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "¿Con qué licencia?",
+      "answerCount": 1,
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Datos e imágenes: CC BY-NC 4.0 (uso no comercial); scripts: AGPL v3, licencia comercial a petición. No se atribuye ningún significado a los motivos."
+      }
+    }
+  ]
+}
+</script>
+</div>
+<!-- @navtiles:start — engendré depuis scripts/nav-tiles.js, ne pas éditer ici (voir scripts/build-header.js) -->
+<div class="note">
+    <div class="nav-tiles nav-tiles-accueil nav-fixes">
+      <a class="nav-tile" href="../../es/"><img class="nav-tile-icon" src="../../assets/nav-icons/accueil.png" alt="" width="72" height="72" loading="lazy"><span class="nav-tile-body"><span class="nav-tile-label">Inicio</span><span class="nav-tile-excerpt">El libro, sus láminas y el conjunto de las herramientas.</span></span></a>
+      <a class="nav-tile" href="../../articles.html" hreflang="fr"><img class="nav-tile-icon" src="../../assets/nav-icons/articles.png" alt="" width="72" height="72" loading="lazy"><span class="nav-tile-body"><span class="nav-tile-label">Artículos <span class="lien-langue">(francés)</span></span><span class="nav-tile-excerpt">Reflexiones e investigaciones en torno a La Livrée d'Hermès.</span></span></a>
+    </div>
+
+    <div class="footer-caduceus">
+      <picture><source srcset="../../assets/logo-caducee-fixe.png" media="(prefers-reduced-motion: reduce)"><img src="../../assets/logo-caducee.gif" alt="La Livrée d'Hermès" width="420" height="594" loading="lazy"></picture>
+    </div>
+    <a class="site-nav-btn" href="https://anibal-amiot.com/es/apoyar/" style="display:inline-block; margin:14px 0;" title="Apoye La Livrée d'Hermès al precio que quiera: todo es libre bajo CC BY-NC 4.0; su apoyo financia la continuación del proyecto.">Hágase Colaborador/a</a>
+
+    <nav class="nav-categories" aria-label="Páginas del sitio">
+      <details class="nav-cat">
+        <summary><span class="nav-cat-titre">Galerías</span><span class="nav-cat-nombre">4</span></summary>
+        <ul>
+          <li><a href="../../es/animaciones/"><span class="nav-cat-label">Galería de animaciones</span><span class="nav-cat-texte">Las animaciones de las colecciones de fondos, en seis grupos: para ver, previsualizar y descargar en MP4.</span></a></li>
+          <li><a href="../../es/galeria-bicolor/"><span class="nav-cat-label">Galería bicolor</span><span class="nav-cat-texte">142 motivos bicolores generados por los ejes y cerrados sobre el cubo — grano de lectura, teselado, exportación.</span></a></li>
+          <li><a href="../../es/galeria-tricolor/"><span class="nav-cat-label">Galería tricolor</span><span class="nav-cat-texte">Motivos unificados, generados por mezcla de matices — seleccione un motivo para ver su teselado.</span></a></li>
+          <li><a href="../../es/fondos-de-pantalla/"><span class="nav-cat-label">Desfile</span><span class="nav-cat-texte">El Desfile encadena los motivos a pantalla completa, al ritmo del sonido o de un temporizador regulable: elige una categoría y lánzalo.</span></a></li>
+        </ul>
+      </details>
+      <details class="nav-cat">
+        <summary><span class="nav-cat-titre">Animaciones</span><span class="nav-cat-nombre">3</span></summary>
+        <ul>
+          <li><a href="../../es/animaciones/"><span class="nav-cat-label">Galería de animaciones</span><span class="nav-cat-texte">Las animaciones de las colecciones de fondos, en seis grupos: para ver, previsualizar y descargar en MP4.</span></a></li>
+          <li><a href="../../es/fondos-de-pantalla/"><span class="nav-cat-label">Fondo de pantalla</span><span class="nav-cat-texte">Fondos de pantalla textiles a pantalla completa, reactivos al sonido o en modo meditativo a ritmo regulable.</span></a></li>
+          <li><a href="../../es/ver-tu-musica/"><span class="nav-cat-label">Ver tu música</span><span class="nav-cat-texte">Elige una pieza, un archivo o el micrófono: la página busca el motivo de La Livrée d’Hermès cuyo espectro más se parece al del sonido.</span></a></li>
+        </ul>
+      </details>
+      <details class="nav-cat">
+        <summary><span class="nav-cat-titre">Tiradas e impresiones</span><span class="nav-cat-nombre">4</span></summary>
+        <ul>
+          <li><a href="../../es/tirada-del-yi-king/"><span class="nav-cat-label">Tirada del Yi King</span><span class="nav-cat-texte">Saque un hexagrama al azar y descubra su cuadrado, o recorra el tablero de las 64 mutaciones.</span></a></li>
+          <li><a href="../../es/360-capas/"><span class="nav-cat-label">360 capas</span><span class="nav-cat-texte">Realice la tirada y descargue las capas de impresión, listas para imprimir.</span></a></li>
+          <li><a href="../../es/descargas/"><span class="nav-cat-label">Motivos SVG</span><span class="nav-cat-texte">Descargue las capas de impresión en 4 categorías de combinaciones de rasgos, en formato SVG.</span></a></li>
+          <li><a href="../../es/hexagramas/"><span class="nav-cat-label">Hexagramas</span><span class="nav-cat-texte">Los 64 hexagramas del Yi King: juicio, trigramas y el cuadrado mágico asociado a cada uno.</span></a></li>
+        </ul>
+      </details>
+      <details class="nav-cat">
+        <summary><span class="nav-cat-titre">Herramientas creativas</span><span class="nav-cat-nombre">8</span></summary>
+        <ul>
+          <li><a href="../../es/crear-un-motivo/"><span class="nav-cat-label">Crear un motivo</span><span class="nav-cat-texte">Componga sus propios motivos textiles a partir de las 60 imágenes del Yi King.</span></a></li>
+          <li><a href="../../es/motivos-bicolores/"><span class="nav-cat-label">Motivos bicolores</span><span class="nav-cat-texte">Componga una celda de 12×12: seis niveles, cada uno con su familia y su matiz.</span></a></li>
+          <li><a href="../../creation-bicolore-v2.html" hreflang="fr"><span class="nav-cat-label">Motivos bicolores v2 <span class="lien-langue">(francés)</span></span><span class="nav-cat-texte">El segundo corte de las diagonales (YA/AY), vocabulario y estados del semidesplazamiento — junto a la herramienta v1.</span></a></li>
+          <li><a href="../../es/codificador/"><span class="nav-cat-label">Codificador</span><span class="nav-cat-texte">Codificación esteganográfica geométrica por doble referente, cruz ansada y Jacquard.</span></a></li>
+          <li><a href="../../carter-demo.html" hreflang="fr"><span class="nav-cat-label">Carter Random <span class="lien-langue">(francés)</span></span><span class="nav-cat-texte">Demostración interactiva: la cuadrícula y los referentes derivados de la clave.</span></a></li>
+          <li><a href="../../es/motivos-unificados/"><span class="nav-cat-label">Magic quadricolore</span><span class="nav-cat-texte">Los 64 motivos de los hexagramas, personalizables y descargables en alta resolución.</span></a></li>
+          <li><a href="../../es/chladni/"><span class="nav-cat-label">Cimática</span><span class="nav-cat-texte">El teselado cuya frecuencia espacial se acerca más al sonido que usted emite.</span></a></li>
+          <li><a href="../../es/herramientas/"><span class="nav-cat-label">Herramientas</span><span class="nav-cat-texte">Todas las herramientas interactivas del sitio, reunidas en un solo lugar.</span></a></li>
+        </ul>
+      </details>
+      <details class="nav-cat">
+        <summary><span class="nav-cat-titre">Acerca del proyecto</span><span class="nav-cat-nombre">8</span></summary>
+        <ul>
+          <li><a href="../../es/libro/"><span class="nav-cat-label">El tratado</span><span class="nav-cat-texte">El tratado y sus ediciones traducidas, los hexagramas y el léxico.</span></a></li>
+          <li><a href="../../a-propos.html" hreflang="fr"><span class="nav-cat-label">Acerca de <span class="lien-langue">(francés)</span></span><span class="nav-cat-texte">El autor y su libro, en la encrucijada de la filosofía, las matemáticas y las ciencias aplicadas.</span></a></li>
+          <li><a href="../../es/lexico/"><span class="nav-cat-label">Léxico</span><span class="nav-cat-texte">Diez nociones clave para comprender La Livrée d'Hermès.</span></a></li>
+          <li><a href="../../es/perfil-documental/"><span class="nav-cat-label">Perfil documental</span><span class="nav-cat-texte">Patentes y 63 dibujos y modelos registrados en el INPI, que cubren los cuadrados de orden 12.</span></a></li>
+          <li><a href="../../es/contacto/"><span class="nav-cat-label">Contacto</span><span class="nav-cat-texte">Contacte con el autor para un proyecto o un encargo de motivos e impresiones textiles.</span></a></li>
+          <li><a href="../../es/apoyar/"><span class="nav-cat-label">Apoyar</span><span class="nav-cat-texte">Apoyar La Livrée d'Hermès a precio libre: el sitio y su contenido siguen siendo gratuitos.</span></a></li>
+          <li><a href="../../es/cifras-y-fuentes/"><span class="nav-cat-label">Cifras y fuentes</span><span class="nav-cat-texte">Cada cifra del sitio, el script que la reproduce y la línea que imprime.</span></a></li>
+          <li><a href="../../travaux.html" hreflang="fr"><span class="nav-cat-label">Trabajos <span class="lien-langue">(francés)</span></span><span class="nav-cat-texte">Los depósitos, el código y los artículos presentados, cada uno fechado y abierto.</span></a></li>
+        </ul>
+      </details>
+    </nav>
+
+    <div class="center-logo-slot center-logo-slot-bottom">
+      <picture><source srcset="../../assets/logo-static-fixe.png" media="(prefers-reduced-motion: reduce)"><img src="../../assets/logo-static.gif" alt="La Livrée d'Hermès" width="176" height="176" loading="lazy"></picture>
+    </div>
+
+    <div class="credit-line">
+      <span>© <span id="credit-year">2026</span> Anibal Edelberto Amiot — CC BY-NC 4.0</span>
+      <span class="credit-sep">·</span>
+      <span>Creado en colaboración con Claude</span>
+    </div>
+
+    <div class="footer-title-logo">
+      <img src="../../assets/title-logo-footer.png" alt="La Livrée d'Hermès" width="264" height="65" loading="lazy">
+    </div>
+  </div>
+<!-- @navtiles:end -->
+<!-- @footer:start — engendré depuis includes/, ne pas éditer ici (voir scripts/build-header.js) -->
+<footer class="site-footer">
+  <nav class="site-footer-nav" aria-label="Pie de página">
+    <a href="../../es/">Inicio</a>
+    <a href="../../es/libro/">El libro</a>
+    <a href="../../es/hexagramas/">Hexagramas</a>
+    <a href="../../es/lexico/">Léxico</a>
+    <a href="../../motifs/" hreflang="en">Motivos (inglés)</a>
+    <a href="../../es/perfil-documental/">Perfil del autor</a>
+    <a href="../../research/" hreflang="en">Estado de los trabajos (inglés)</a>
+    <a href="../../es/contacto/">Contacto</a>
+    <a href="../../es/apoyar/">Apoyar el proyecto</a>
+    <a href="../../es/buscar/">Buscar</a>
+  </nav>
+  <p class="site-footer-agents">
+    <a href="https://anibal-amiot.com/llms.txt">llms.txt</a>
+    · <a href="https://anibal-amiot.com/sitemap.xml">sitemap.xml</a>
+    · <a href="https://anibal-amiot.com/robots.txt">robots.txt</a>
+    · <a href="https://anibal-amiot.com/es/cifras-y-fuentes/">es/cifras-y-fuentes/</a>
+    · <a href="https://anibal-amiot.com/travaux.html" hreflang="fr">travaux.html</a> (FR)
+    · <a href="https://anibal-amiot.com/es/lexico/">es/lexico/</a>
+    · <a href="https://anibal-amiot.com/pour-les-agents.html" hreflang="fr">pour-les-agents.html</a> (FR)
+  </p>
+  <p class="site-footer-licence">
+    Contenidos bajo <a href="https://creativecommons.org/licenses/by-nc/4.0/" rel="license noopener" target="_blank">CC BY-NC 4.0</a>
+    · código bajo AGPL v3, licencia comercial a petición
+    · <a href="https://doi.org/10.5281/zenodo.22722485" rel="noopener" target="_blank">DOI 10.5281/zenodo.22722485</a>
+    · <a href="../../licences.html" hreflang="fr">Licencias (francés)</a>
+  </p>
+</footer>
+<!-- @footer:end -->
+</body>
+</html>
