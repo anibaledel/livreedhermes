@@ -5,13 +5,16 @@
 """statuts_depots.py — tableau « dépôt / soumission » de tous les travaux (prompt 383). LECTURE SEULE : rien n'est écrit sur Zenodo.
 
 Sources : data/resumes.json (les travaux), research/status.json (les concepts Zenodo du registre), data/zenodo/depots.json (l'instantané des fiches),
-data/soumissions.json (les soumissions relevées, avec leur source). Un fait absent de ces sources est écrit « inconnu — à demander à Anibal ».
-Sortie : docs/zenodo/statuts-depots-soumissions.md et .csv
+soumissions.json (les soumissions relevées, avec leur source), registre interne tenu hors du dépôt. Un fait absent de ces sources est écrit « inconnu — à demander à Anibal ».
+Sortie : statuts-depots-soumissions.md et .csv, dans le dossier du registre interne.
+Dossier du registre interne (hors dépôt, non publié) : variable d'environnement REGISTRE_INTERNE, sinon ~/registre-interne/.
+Ce dossier doit contenir soumissions.json ; le script s'arrête avec un message s'il est absent.
 Usage : python3 tools/statuts_depots.py
 """
 import csv, json, os, re
 
 R = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
+INTERNE = os.path.expanduser(os.environ.get('REGISTRE_INTERNE') or '~/registre-interne')
 lire = lambda f: json.load(open(os.path.join(R, f), encoding='utf-8'))
 INCONNU = "inconnu — à demander à Anibal"
 SITE = 'https://anibal-amiot.com'
@@ -23,7 +26,9 @@ for f in sorted(lire('data/zenodo/depots.json')['depots'], key=lambda f: (f.get(
     if f.get('conceptDoi'): fiches[str(f['conceptDoi']).split('zenodo.')[-1]] = f   # la dernière version publiée de chaque concept
 # enregistrements dont le lien vers la page du site a été écrit sur Zenodo le 4 déc. 2026 (docs/zenodo/liens-site-APPLIQUE.md, fiche-24808801-APPLIQUE.md, fiche-23184828-APPLIQUE.md)
 LIES = {'23189276', '24508470', '24594128', '24689476', '24631961', '23986406', '22986645', '24714921', '24710144', '24808801', '23184828'}
-sou = lire('data/soumissions.json')['travaux']
+if not os.path.exists(os.path.join(INTERNE, 'soumissions.json')):
+    sys.exit(f"registre interne introuvable : {os.path.join(INTERNE, 'soumissions.json')} (définir REGISTRE_INTERNE)")
+sou = json.load(open(os.path.join(INTERNE, 'soumissions.json'), encoding='utf-8'))['travaux']
 
 # Prêt à soumettre ? : (valeur, raison en une phrase) — jugement fondé sur les sources du dépôt, « à vérifier » quand elles ne tranchent pas
 PRET = {
@@ -144,7 +149,7 @@ for c, w in st.items():
       'page': ('—' if ancienne else f"{SITE}/travaux/"), 'lien_doi_page': ('renvoie vers la fiche principale' if ancienne else 'à vérifier'), 'pret': 'sans objet' if ancienne else DEFAUT[0], 'raison': ('ancienne fiche, conservée telle que publiée' if ancienne else DEFAUT[1])})
 
 COLS = ['portee', 'id', 'titre_fiche', 'titre_site', 'doi_concept', 'doi_derniere_version', 'version', 'date', 'licence', 'type', 'texte_depose', 'soumis', 'source_soumission', 'page', 'lien_doi_page', 'pret', 'raison']
-with open(os.path.join(R, 'docs/zenodo/statuts-depots-soumissions.csv'), 'w', encoding='utf-8', newline='') as o:
+with open(os.path.join(INTERNE, 'statuts-depots-soumissions.csv'), 'w', encoding='utf-8', newline='') as o:
     w = csv.DictWriter(o, fieldnames=COLS); w.writeheader(); w.writerows(lignes)
 print(len(lignes), 'lignes ;', sum(1 for l in lignes if l['portee'] == 'travail'), 'travaux')
 json.dump(lignes, open('/tmp/statuts_lignes.json', 'w'), ensure_ascii=False)
@@ -170,5 +175,5 @@ def md():
             o += [f"- {f['date']} — {f['fait']} _(source : {f['source']})_" for f in s['faits']]
             o += [f"- **Statut** : {s['statut']}", ""]
     o.append(STATIQUE)
-    open(os.path.join(R, 'docs/zenodo/statuts-depots-soumissions.md'), 'w', encoding='utf-8').write('\n'.join(o) + '\n')
+    open(os.path.join(INTERNE, 'statuts-depots-soumissions.md'), 'w', encoding='utf-8').write('\n'.join(o) + '\n')
 md()

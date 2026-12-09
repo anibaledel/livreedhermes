@@ -487,7 +487,7 @@
         <div id="tab-about" class="enc-tab">
           <div class="enc-card enc-about">
             <h2>Geometric steganography — encrypt, then conceal</h2>
-            <p>This system is a cryptographic application of the arithmo-geometric constructions developed in <i>La Livrée d'Hermès</i> (Anibal Edelberto Amiot, 2026). Submitted to the <a href="https://eprint.iacr.org" target="_blank" rel="noopener">IACR Cryptology ePrint Archive</a> in September 2026. Architecture revised following an external cryptological audit (2026-09-10).</p>
+            <p>This system is a cryptographic application of the arithmo-geometric constructions developed in <i>La Livrée d'Hermès</i> (Anibal Edelberto Amiot, 2026). Architecture revised following an external cryptological audit (2026-09-10).</p>
             <div class="enc-info-box">
               <b>Principle:</b> the message is first encrypted (XChaCha20-Poly1305), then the ciphertext is spread across the blocks of a grid of numbers — the rest is uniform noise. Confidentiality comes from the encryption; the geometry only hides where the ciphertext is. Without the key, the grid is statistically indistinguishable from random noise: it is the χ² displayed in the Demo tab that checks this, not an assertion.<br><br>
               <b>Master key:</b> 256 bits, randomly generated (or derived from a passphrase, or from an Exchange session). A single key, derived by HKDF-SHA256 into an encryption key and a grammar key — these two uses never share the same key material.<br><br>
@@ -520,7 +520,7 @@
           <div class="license-footer">
             SecuBox — Source code: <a href="https://github.com/anibaledel/livreedhermes" target="_blank" rel="noopener">AGPL v3, commercial licence on request</a> ·
             Commercial use: <a href="mailto:anibaledel@gmail.com">anibaledel@gmail.com</a> ·
-            Algorithm: <a href="https://eprint.iacr.org" target="_blank" rel="noopener">IACR ePrint 2026</a> (CC BY) ·
+            Algorithm described in a technical note by the author (manuscript, not published, no DOI) ·
             Patent FR2865054 · Wikidata <a href="https://www.wikidata.org/wiki/Q141191562" target="_blank" rel="noopener">Q141191562</a>
           </div>
         </div>
@@ -572,7 +572,7 @@
               <h4>Licence</h4>
               <p>This software is distributed under the <a href="https://github.com/anibaledel/livreedhermes/blob/main/LICENSE" target="_blank" rel="noopener">GNU AGPL v3</a>.</p>
               <p>Commercial licence on request, for use without the obligations of the AGPL (product integration, defence application, paid service): <a href="mailto:anibaledel@gmail.com">anibaledel@gmail.com</a> — see also the <a href="https://github.com/anibaledel/livreedhermes/blob/main/LICENSE-COMMERCIAL" target="_blank" rel="noopener">commercial licence</a>.</p>
-              <p>Algorithm described in the <a href="https://eprint.iacr.org" target="_blank" rel="noopener">IACR ePrint 2026</a> (CC BY) · Prior patent: <a href="https://patents.google.com/patent/FR2865054A1/fr" target="_blank" rel="noopener">FR2865054</a> · Wikidata <a href="https://www.wikidata.org/wiki/Q141191562" target="_blank" rel="noopener">Q141191562</a></p>
+              <p>Algorithm described in a technical note by the author (manuscript, not published, no DOI) · Prior patent: <a href="https://patents.google.com/patent/FR2865054A1/fr" target="_blank" rel="noopener">FR2865054</a> · Wikidata <a href="https://www.wikidata.org/wiki/Q141191562" target="_blank" rel="noopener">Q141191562</a></p>
             </div>
           </div>
         </div>
@@ -580,7 +580,7 @@
     </div>
 
     <div class="iacr-mention">
-      System submitted to the <a href="https://eprint.iacr.org" target="_blank" rel="noopener">IACR Cryptology ePrint Archive</a> — September 2026 · <a href="https://anibal-amiot.com" target="_blank" rel="noopener">anibal-amiot.com</a> · Wikidata <a href="https://www.wikidata.org/wiki/Q141191562" target="_blank" rel="noopener">Q141191562</a> · Patent FR2865054
+      <a href="https://anibal-amiot.com" target="_blank" rel="noopener">anibal-amiot.com</a> · Wikidata <a href="https://www.wikidata.org/wiki/Q141191562" target="_blank" rel="noopener">Q141191562</a> · Patent FR2865054
     </div>
   </div>
 

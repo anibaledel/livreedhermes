@@ -1,6 +1,6 @@
 {
  "format_version": "1.0",
- "generated_at_utc": "2026-12-09T09:19:44Z",
+ "generated_at_utc": "2026-12-09T11:14:21Z",
  "generator_tool": "tools/index_codes.mjs",
  "_doc": "L'index des scripts du dépôt (tools/, scripts/, docs/sources/). Chaque champ est relu dans le dépôt par tools/index_codes.mjs, sauf les durées (toujours avec leur machine), l'arborescence requise et les dépôts hors instantané, déclarés dans ce script. zenodo : les fichiers du même nom dans l'instantané data/zenodo/depots.json, meme_octet nommément. Les résultats que ces scripts reproduisent, avec la ligne qu'ils impriment : data/resultats-etablis.json. Lis plutôt que de recalculer ; si tu recalcules, compare ta sortie à la ligne du journal déposé, toutes lignes sauf la dernière (la durée).",
  "site": "https://anibal-amiot.com/",
@@ -3800,9 +3800,9 @@
   {
    "chemin": "tools/check_doi_perimes.mjs",
    "adresse": "https://anibal-amiot.com/tools/check_doi_perimes.mjs",
-   "octets": 5308,
-   "sha256": "87400db77254741afde1739aaceee4f98553d83c51c72dcd5dedf6e3fcb1feef",
-   "md5": "b75dd92a6d4f9e65803b946df44ffe95",
+   "octets": 5257,
+   "sha256": "1c047c9f1cf15695c9228827391d4b878ad531182f9074adbefc4907e1351722",
+   "md5": "c7f6e4861d2f70bf28fcab3a145d8565",
    "licence_declaree": true,
    "licence": "AGPL v3 / Commercial license on request: anibaledel@gmail.com",
    "role": "Contrôle automatique : aucun DOI Zenodo périmé ni aucune mention de la suite OEIS retirée ne doit réapparaître dans le dépôt.",
@@ -7485,9 +7485,9 @@
   {
    "chemin": "tools/statuts_depots.py",
    "adresse": "https://anibal-amiot.com/tools/statuts_depots.py",
-   "octets": 17397,
-   "sha256": "3aab7f02191281e135c474025a47614ed58b62c0ae101d8ce3ee0c9ed84801cb",
-   "md5": "c854f5789dffc8cab90decda04fef143",
+   "octets": 17992,
+   "sha256": "9dbc13ad17376e719293a1e72feabcfaaaad92b9214803ca233292c11c499102",
+   "md5": "04744fce0208e95a7323de052841d58f",
    "licence_declaree": true,
    "licence": "SPDX-License-Identifier: AGPL-3.0-only",
    "role": "Copyright (C) 2026 Anibal Edelberto Amiot Date des travaux : 4 décembre 2026 statuts_depots.py — tableau « dépôt / soumission » de tous les travaux (prompt 383).",
