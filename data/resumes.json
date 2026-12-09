@@ -2221,6 +2221,306 @@
       "scripts": [],
       "a_completer": [
         "résumé de la note [B] (identification avec les lignes de niveau d'un mode propre) : à compléter par l'auteur, hors de la fiche citée"
+      ],
+      "questions": [
+        {
+          "id": "q-001",
+          "theme": {
+            "fr": "La construction",
+            "en": "The construction",
+            "code": "A"
+          },
+          "q": {
+            "fr": "Le vocabulaire de la construction est-il choisi ou engendré ?",
+            "en": "Is the vocabulary of the construction chosen or generated?"
+          },
+          "r": {
+            "fr": "Engendré : une seule opération suffit, le doublement du décalage d'une droite autour du centre, et l'origine est forcée.",
+            "en": "Generated: a single operation suffices, the doubling of a line's offset around the centre, and the origin is forced."
+          },
+          "statut": {
+            "code": "article",
+            "brut": "[article]"
+          },
+          "scripts": [],
+          "lexique": [],
+          "source": "fiche Zenodo 24631961 (version 2.16) ; notes originales du dossier axes-notes-originales/"
+        },
+        {
+          "id": "q-002",
+          "theme": {
+            "fr": "La construction",
+            "en": "The construction",
+            "code": "A"
+          },
+          "q": {
+            "fr": "Pourquoi y a-t-il exactement deux niveaux posés ?",
+            "en": "Why are there exactly two posited levels?"
+          },
+          "r": {
+            "fr": "Un niveau fixé par le doublement n'a pas de préimage hors de lui-même : il ne peut être engendré et doit être posé, tandis que tout autre niveau est atteignable. Il y en a deux, 0° et 120°, le second existant précisément parce que 3 divise 12.",
+            "en": "A level fixed by the doubling has no preimage outside itself: it cannot be generated and must be posited, while every other level is reachable. There are two, 0° and 120°, the second existing precisely because 3 divides 12."
+          },
+          "statut": {
+            "code": "article",
+            "brut": "[article]"
+          },
+          "scripts": [],
+          "lexique": [
+            "niveau"
+          ],
+          "source": "fiche Zenodo 24631961 (version 2.16) ; notes originales du dossier axes-notes-originales/"
+        },
+        {
+          "id": "q-003",
+          "theme": {
+            "fr": "La construction",
+            "en": "The construction",
+            "code": "A"
+          },
+          "q": {
+            "fr": "En combien d'étapes les vocabulaires se ferment-ils ?",
+            "en": "In how many steps do the vocabularies close?"
+          },
+          "r": {
+            "fr": "L'orthogonal en deux étapes sur 24 décalages, le diagonal en trois.",
+            "en": "The orthogonal one in two steps on 24 shifts, the diagonal one in three."
+          },
+          "statut": {
+            "code": "article",
+            "brut": "[article]"
+          },
+          "scripts": [],
+          "lexique": [],
+          "source": "fiche Zenodo 24631961 (version 2.16) ; notes originales du dossier axes-notes-originales/"
+        },
+        {
+          "id": "q-004",
+          "theme": {
+            "fr": "La construction",
+            "en": "The construction",
+            "code": "A"
+          },
+          "q": {
+            "fr": "De quoi est faite la structure arrière ?",
+            "en": "What is the back structure made of?"
+          },
+          "r": {
+            "fr": "De deux tours de hauteur deux.",
+            "en": "Two towers of height two."
+          },
+          "statut": {
+            "code": "article",
+            "brut": "[article]"
+          },
+          "scripts": [],
+          "lexique": [],
+          "source": "fiche Zenodo 24631961 (version 2.16) ; notes originales du dossier axes-notes-originales/"
+        },
+        {
+          "id": "q-005",
+          "theme": {
+            "fr": "La construction",
+            "en": "The construction",
+            "code": "A"
+          },
+          "q": {
+            "fr": "La règle de parité est-elle injective ?",
+            "en": "Is the parity rule injective?"
+          },
+          "r": {
+            "fr": "La règle de parité qui transforme un ensemble d'axes en figure est injective sur les systèmes de bandes.",
+            "en": "The parity rule that turns a set of axes into a figure is injective on the band systems."
+          },
+          "statut": {
+            "code": "article",
+            "brut": "[article]"
+          },
+          "scripts": [],
+          "lexique": [
+            "parite"
+          ],
+          "source": "fiche Zenodo 24631961 (version 2.16) ; notes originales du dossier axes-notes-originales/"
+        },
+        {
+          "id": "q-006",
+          "theme": {
+            "fr": "Le code de contrôle",
+            "en": "The check code",
+            "code": "B"
+          },
+          "q": {
+            "fr": "Quel contrôle d'intégrité la construction offre-t-elle ?",
+            "en": "What integrity check does the construction offer?"
+          },
+          "r": {
+            "fr": "Un code linéaire [1152, 13] de distance minimale 288 sur la lecture par triangles ; la période 12 est elle-même contrainte.",
+            "en": "A linear [1152, 13] code of minimum distance 288 on the triangle reading; the period 12 is itself constrained."
+          },
+          "statut": {
+            "code": "article",
+            "brut": "[article]"
+          },
+          "scripts": [],
+          "lexique": [],
+          "source": "fiche Zenodo 24631961 (version 2.16) ; notes originales du dossier axes-notes-originales/"
+        },
+        {
+          "id": "q-007",
+          "theme": {
+            "fr": "Le code de contrôle",
+            "en": "The check code",
+            "code": "B"
+          },
+          "q": {
+            "fr": "Quel est le code sur la cellule carrée ?",
+            "en": "What is the code on the square cell?"
+          },
+          "r": {
+            "fr": "Longueur 144, distance minimale 36 ; dimension 12 ou 11 selon la convention de parité.",
+            "en": "Length 144, minimum distance 36; dimension 12 or 11 depending on the parity convention."
+          },
+          "statut": {
+            "code": "article",
+            "brut": "[article]"
+          },
+          "scripts": [],
+          "lexique": [
+            "parite"
+          ],
+          "source": "fiche Zenodo 24631961 (version 2.16) ; notes originales du dossier axes-notes-originales/"
+        },
+        {
+          "id": "q-008",
+          "theme": {
+            "fr": "Le code de contrôle",
+            "en": "The check code",
+            "code": "B"
+          },
+          "q": {
+            "fr": "La note B (lignes de niveau d'un mode propre) est-elle résumée ici ?",
+            "en": "Is note B (level lines of an eigenmode) summarised here?"
+          },
+          "r": {
+            "fr": "Pas encore : le résumé de la note B reste à compléter par l'auteur, hors de la fiche citée. Voir la page sur les lignes nodales pour le texte reçu le 4 décembre 2026.",
+            "en": "Not yet: the summary of note B remains to be completed by the author, outside the cited record. See the page on nodal lines for the text received on 4 December 2026."
+          },
+          "statut": {
+            "code": "ouvert",
+            "brut": "[ouvert]"
+          },
+          "scripts": [],
+          "lexique": [],
+          "source": "fiche Zenodo 24631961 (version 2.16) ; notes originales du dossier axes-notes-originales/"
+        }
+      ],
+      "mots_cles": [
+        {
+          "terme": {
+            "fr": "règle de parité",
+            "en": "parity rule"
+          },
+          "categorie": "vocabulaire",
+          "synonymes": [
+            "parité",
+            "injective sur les systèmes de bandes",
+            "band systems"
+          ],
+          "lexique": "parite"
+        },
+        {
+          "terme": {
+            "fr": "niveau",
+            "en": "level"
+          },
+          "categorie": "vocabulaire",
+          "synonymes": [
+            "niveaux posés",
+            "0° et 120°",
+            "posited levels"
+          ],
+          "lexique": "niveau"
+        },
+        {
+          "terme": {
+            "fr": "doublement du décalage",
+            "en": "doubling of the offset"
+          },
+          "categorie": "vocabulaire",
+          "synonymes": [
+            "une seule opération",
+            "single operation",
+            "origine forcée"
+          ]
+        },
+        {
+          "terme": {
+            "fr": "famille d'axes (15 combinaisons des 4 bases)",
+            "en": "axis family (15 combinations of the 4 bases)"
+          },
+          "categorie": "vocabulaire",
+          "synonymes": [
+            "quinze familles",
+            "15 combinaisons"
+          ],
+          "lexique": "famille-d-axes-15-combinaisons-des-4-bases"
+        },
+        {
+          "terme": {
+            "fr": "figures de Chladni",
+            "en": "Chladni figures"
+          },
+          "categorie": "vocabulaire",
+          "synonymes": [
+            "figures acoustiques"
+          ],
+          "lexique": "figures-de-chladni"
+        },
+        {
+          "terme": {
+            "fr": "structure arrière",
+            "en": "back structure"
+          },
+          "categorie": "vocabulaire",
+          "synonymes": [
+            "deux tours de hauteur deux",
+            "two towers of height two"
+          ]
+        },
+        {
+          "terme": {
+            "fr": "code C₈ [1152, 13, 288]",
+            "en": "C₈ code [1152, 13, 288]"
+          },
+          "categorie": "standard",
+          "synonymes": [
+            "code linéaire",
+            "lecture par triangles",
+            "triangle reading"
+          ]
+        },
+        {
+          "terme": {
+            "fr": "code C₁ [144, 12, 36]",
+            "en": "C₁ code [144, 12, 36]"
+          },
+          "categorie": "standard",
+          "synonymes": [
+            "cellule carrée",
+            "square cell"
+          ]
+        },
+        {
+          "terme": {
+            "fr": "période 12 contrainte",
+            "en": "constrained period 12"
+          },
+          "categorie": "corpus",
+          "synonymes": [
+            "3 divise 12",
+            "3 divides 12"
+          ]
+        }
       ]
     },
     {
@@ -5353,6 +5653,303 @@
         "date de rédaction, version et statut de publication",
         "nom du script du dépôt qui reproduit chaque correspondance (non fourni avec le texte)",
         "DOI éventuel"
+      ],
+      "questions": [
+        {
+          "id": "q-001",
+          "theme": {
+            "fr": "Les correspondances",
+            "en": "The correspondences",
+            "code": "A"
+          },
+          "q": {
+            "fr": "Que démontre le texte sur les lignes nodales ?",
+            "en": "What does the text on nodal lines establish?"
+          },
+          "r": {
+            "fr": "Que les axes d'une grille de douze cases de côté, positionnés par un écart au centre, sont les lignes nodales de modes propres d'une plaque carrée.",
+            "en": "That the axes of a grid twelve cells on a side, positioned by an offset from the centre, are the nodal lines of eigenmodes of a square plate."
+          },
+          "statut": {
+            "code": "article",
+            "brut": "[article]"
+          },
+          "scripts": [],
+          "lexique": [],
+          "source": "texte « lignes nodales » reçu de l'auteur le 4 décembre 2026"
+        },
+        {
+          "id": "q-002",
+          "theme": {
+            "fr": "Les correspondances",
+            "en": "The correspondences",
+            "code": "A"
+          },
+          "q": {
+            "fr": "Quelles correspondances sont annoncées exactes ?",
+            "en": "Which correspondences are stated to be exact?"
+          },
+          "r": {
+            "fr": "Trois, vérifiées au pixel près : écart 0 et mode (2,2) à bords fixes ; écarts 0 et 3 et mode (4,4) à bords fixes ; écarts 1,5 et 4,5 et mode (4,4) à bords libres.",
+            "en": "Three, checked to the pixel: offset 0 and mode (2,2) with fixed edges; offsets 0 and 3 and mode (4,4) with fixed edges; offsets 1.5 and 4.5 and mode (4,4) with free edges."
+          },
+          "statut": {
+            "code": "article",
+            "brut": "[article]"
+          },
+          "scripts": [],
+          "lexique": [],
+          "source": "texte « lignes nodales » reçu de l'auteur le 4 décembre 2026"
+        },
+        {
+          "id": "q-003",
+          "theme": {
+            "fr": "Les correspondances",
+            "en": "The correspondences",
+            "code": "A"
+          },
+          "q": {
+            "fr": "À quoi correspond la mutation dans ce cadre ?",
+            "en": "What does the mutation correspond to in this framework?"
+          },
+          "r": {
+            "fr": "Le décalage d'un quart de période (trois unités sur douze) correspond au changement de condition au bord : plaque encastrée ou libre.",
+            "en": "The quarter-period shift (three units out of twelve) corresponds to a change of boundary condition: clamped or free plate."
+          },
+          "statut": {
+            "code": "article",
+            "brut": "[article]"
+          },
+          "scripts": [],
+          "lexique": [
+            "mut-mutant"
+          ],
+          "source": "texte « lignes nodales » reçu de l'auteur le 4 décembre 2026"
+        },
+        {
+          "id": "q-004",
+          "theme": {
+            "fr": "Les correspondances",
+            "en": "The correspondences",
+            "code": "A"
+          },
+          "q": {
+            "fr": "Que sont les sept jeux d'écarts des quatre générations ?",
+            "en": "What are the seven offset sets of the four generations?"
+          },
+          "r": {
+            "fr": "Des courbes de niveau de cos(πx/3) aux angles 0° à 180° par pas de 30° ; quatre sur sept se vérifient exactement.",
+            "en": "Level curves of cos(πx/3) at angles 0° to 180° in steps of 30°; four out of seven check exactly."
+          },
+          "statut": {
+            "code": "article",
+            "brut": "[article]"
+          },
+          "scripts": [],
+          "lexique": [],
+          "source": "texte « lignes nodales » reçu de l'auteur le 4 décembre 2026"
+        },
+        {
+          "id": "q-005",
+          "theme": {
+            "fr": "Les correspondances",
+            "en": "The correspondences",
+            "code": "A"
+          },
+          "q": {
+            "fr": "Que dit la formule f = 128 k² ?",
+            "en": "What does the formula f = 128 k² say?"
+          },
+          "r": {
+            "fr": "C'est la loi de fréquence d'une plaque appuyée ; elle place le mode fondamental (2,2) à 256 Hz.",
+            "en": "It is the frequency law of a simply supported plate; it places the fundamental mode (2,2) at 256 Hz."
+          },
+          "statut": {
+            "code": "article",
+            "brut": "[article]"
+          },
+          "scripts": [],
+          "lexique": [],
+          "source": "texte « lignes nodales » reçu de l'auteur le 4 décembre 2026"
+        },
+        {
+          "id": "q-006",
+          "theme": {
+            "fr": "Les limites",
+            "en": "The limits",
+            "code": "B"
+          },
+          "q": {
+            "fr": "La correspondance est-elle mathématiquement profonde ?",
+            "en": "Is the correspondence mathematically deep?"
+          },
+          "r": {
+            "fr": "Non, le texte le déclare : le signe d'un produit de sinus est un damier.",
+            "en": "No, the text says so: the sign of a product of sines is a checkerboard."
+          },
+          "statut": {
+            "code": "article",
+            "brut": "[article]"
+          },
+          "scripts": [],
+          "lexique": [],
+          "source": "texte « lignes nodales » reçu de l'auteur le 4 décembre 2026"
+        },
+        {
+          "id": "q-007",
+          "theme": {
+            "fr": "Les limites",
+            "en": "The limits",
+            "code": "B"
+          },
+          "q": {
+            "fr": "Les familles diagonales suivent-elles la même correspondance ?",
+            "en": "Do the diagonal families follow the same correspondence?"
+          },
+          "r": {
+            "fr": "Non : elles suivent une autre architecture, selon le texte.",
+            "en": "No: they follow another architecture, according to the text."
+          },
+          "statut": {
+            "code": "article",
+            "brut": "[article]"
+          },
+          "scripts": [],
+          "lexique": [],
+          "source": "texte « lignes nodales » reçu de l'auteur le 4 décembre 2026"
+        },
+        {
+          "id": "q-008",
+          "theme": {
+            "fr": "Les limites",
+            "en": "The limits",
+            "code": "B"
+          },
+          "q": {
+            "fr": "Y a-t-il eu une mesure physique ?",
+            "en": "Was any physical measurement made?"
+          },
+          "r": {
+            "fr": "Aucune mesure physique n'a été faite ; les correspondances sont calculées. Le statut de publication, la date et le script reproduisant chaque correspondance ne sont pas encore fournis.",
+            "en": "No physical measurement was made; the correspondences are computed. The publication status, the date and the script reproducing each correspondence are not yet provided."
+          },
+          "statut": {
+            "code": "ouvert",
+            "brut": "[ouvert]"
+          },
+          "scripts": [],
+          "lexique": [],
+          "source": "texte « lignes nodales » reçu de l'auteur le 4 décembre 2026"
+        }
+      ],
+      "mots_cles": [
+        {
+          "terme": {
+            "fr": "lignes nodales",
+            "en": "nodal lines",
+            "es": "líneas nodales"
+          },
+          "categorie": "standard",
+          "synonymes": [
+            "lignes de nœuds",
+            "nodal curves",
+            "courbes nodales"
+          ]
+        },
+        {
+          "terme": {
+            "fr": "modes propres d'une plaque carrée",
+            "en": "eigenmodes of a square plate"
+          },
+          "categorie": "standard",
+          "synonymes": [
+            "plaque carrée",
+            "square plate",
+            "vibrations de plaque"
+          ]
+        },
+        {
+          "terme": {
+            "fr": "bords fixes",
+            "en": "fixed edges"
+          },
+          "categorie": "standard",
+          "synonymes": [
+            "plaque encastrée",
+            "clamped plate",
+            "conditions aux limites"
+          ]
+        },
+        {
+          "terme": {
+            "fr": "bords libres",
+            "en": "free edges"
+          },
+          "categorie": "standard",
+          "synonymes": [
+            "plaque libre",
+            "free plate"
+          ]
+        },
+        {
+          "terme": {
+            "fr": "figures de Chladni",
+            "en": "Chladni figures"
+          },
+          "categorie": "vocabulaire",
+          "synonymes": [
+            "figures acoustiques",
+            "Chladni patterns"
+          ],
+          "lexique": "figures-de-chladni"
+        },
+        {
+          "terme": {
+            "fr": "mutation",
+            "en": "mutation"
+          },
+          "categorie": "vocabulaire",
+          "synonymes": [
+            "quart de période",
+            "changement de condition au bord"
+          ],
+          "lexique": "mut-mutant"
+        },
+        {
+          "terme": {
+            "fr": "écart au centre",
+            "en": "offset from the centre"
+          },
+          "categorie": "vocabulaire",
+          "synonymes": [
+            "position des axes",
+            "axis offset"
+          ]
+        },
+        {
+          "terme": {
+            "fr": "f = 128 k²",
+            "en": "f = 128 k²"
+          },
+          "categorie": "corpus",
+          "synonymes": [
+            "fréquence 256 Hz",
+            "mode fondamental (2,2)",
+            "plaque appuyée",
+            "simply supported plate"
+          ]
+        },
+        {
+          "terme": {
+            "fr": "lignes nodales et axes Jacquard",
+            "en": "nodal lines and Jacquard axes"
+          },
+          "categorie": "requete",
+          "synonymes": [
+            "axes de grille 12 × 12",
+            "grid axes as nodal lines"
+          ]
+        }
       ]
     },
     {
@@ -5406,6 +6003,319 @@
         "statut de publication et DOI",
         "scripts de vérification (non fournis avec le PDF)",
         "date exacte de la version 1.1"
+      ],
+      "questions": [
+        {
+          "id": "q-001",
+          "theme": {
+            "fr": "Un vocabulaire engendré",
+            "en": "A generated vocabulary",
+            "code": "A"
+          },
+          "q": {
+            "fr": "Qu'établit le texte sur le vocabulaire des axes ?",
+            "en": "What does the text establish about the vocabulary of axes?"
+          },
+          "r": {
+            "fr": "Que le vocabulaire d'une construction finie de figures en lignes droites sur un carré est engendré plutôt que choisi.",
+            "en": "That the vocabulary of a finite construction of straight-line figures on a square is generated rather than chosen."
+          },
+          "statut": {
+            "code": "article",
+            "brut": "[article]"
+          },
+          "scripts": [],
+          "lexique": [],
+          "source": "texte « A vocabulary of axes » version 1.1 d'octobre 2026"
+        },
+        {
+          "id": "q-002",
+          "theme": {
+            "fr": "Un vocabulaire engendré",
+            "en": "A generated vocabulary",
+            "code": "A"
+          },
+          "q": {
+            "fr": "Quelle est l'opération et quel est le vocabulaire ?",
+            "en": "What is the operation and what is the vocabulary?"
+          },
+          "r": {
+            "fr": "L'opération est le doublement de l'écart au centre ; le vocabulaire est le plus petit ensemble de droites stable par l'inverse de ce doublement.",
+            "en": "The operation is the doubling of the offset from the centre; the vocabulary is the smallest set of lines stable under the inverse of this doubling."
+          },
+          "statut": {
+            "code": "article",
+            "brut": "[article]"
+          },
+          "scripts": [],
+          "lexique": [],
+          "source": "texte « A vocabulary of axes » version 1.1 d'octobre 2026"
+        },
+        {
+          "id": "q-003",
+          "theme": {
+            "fr": "Un vocabulaire engendré",
+            "en": "A generated vocabulary",
+            "code": "A"
+          },
+          "q": {
+            "fr": "Pourquoi deux niveaux seulement sont-ils posés ?",
+            "en": "Why are only two levels posited?"
+          },
+          "r": {
+            "fr": "Un niveau fixé par le doublement n'a pas d'antécédent hors de lui-même : il ne peut être engendré et doit être posé. Il y en a exactement deux, 0° et 120°, le second parce que 3 divise 12.",
+            "en": "A level fixed by the doubling has no preimage outside itself: it cannot be generated and must be posited. There are exactly two, 0° and 120°, the second because 3 divides 12."
+          },
+          "statut": {
+            "code": "article",
+            "brut": "[article]"
+          },
+          "scripts": [],
+          "lexique": [
+            "niveau",
+            "tiers-sectoriels"
+          ],
+          "source": "texte « A vocabulary of axes » version 1.1 d'octobre 2026"
+        },
+        {
+          "id": "q-004",
+          "theme": {
+            "fr": "Un vocabulaire engendré",
+            "en": "A generated vocabulary",
+            "code": "A"
+          },
+          "q": {
+            "fr": "En combien de pas le vocabulaire se ferme-t-il ?",
+            "en": "In how many steps does the vocabulary close?"
+          },
+          "r": {
+            "fr": "L'orthogonal se ferme en deux pas sur 24 écarts, union des huit familles orthogonales ; le diagonal se ferme en trois pas, aussi sur 24.",
+            "en": "The orthogonal vocabulary closes in two steps on 24 offsets, the union of the eight orthogonal families; the diagonal one closes in three steps, also on 24."
+          },
+          "statut": {
+            "code": "article",
+            "brut": "[article]"
+          },
+          "scripts": [],
+          "lexique": [],
+          "source": "texte « A vocabulary of axes » version 1.1 d'octobre 2026"
+        },
+        {
+          "id": "q-005",
+          "theme": {
+            "fr": "Vérifications et codes",
+            "en": "Checks and codes",
+            "code": "B"
+          },
+          "q": {
+            "fr": "Quel lien avec les quinze familles d'un système fixé à la main ?",
+            "en": "How does it relate to the fifteen families of a hand-fixed system?"
+          },
+          "r": {
+            "fr": "La première génération (quatre familles) donne, une à une, les quinze familles d'un système de motifs fixé à la main ; la vérification sur les soixante images publiées réussit soixante fois sur soixante.",
+            "en": "The first generation (four families) gives, one by one, the fifteen families of a hand-fixed pattern system; the check on the sixty published images succeeds sixty times out of sixty."
+          },
+          "statut": {
+            "code": "article",
+            "brut": "[article]"
+          },
+          "scripts": [],
+          "lexique": [],
+          "source": "texte « A vocabulary of axes » version 1.1 d'octobre 2026"
+        },
+        {
+          "id": "q-006",
+          "theme": {
+            "fr": "Vérifications et codes",
+            "en": "Checks and codes",
+            "code": "B"
+          },
+          "q": {
+            "fr": "Que vaut le critère de réversibilité de la règle de parité ?",
+            "en": "What does the reversibility criterion of the parity rule give?"
+          },
+          "r": {
+            "fr": "Le texte donne un critère explicite, vérifié sur les 65 535 sous-ensembles, pour la réversibilité de la règle de parité.",
+            "en": "The text gives an explicit criterion, checked on the 65,535 subsets, for the reversibility of the parity rule."
+          },
+          "statut": {
+            "code": "article",
+            "brut": "[article]"
+          },
+          "scripts": [],
+          "lexique": [
+            "parite"
+          ],
+          "source": "texte « A vocabulary of axes » version 1.1 d'octobre 2026"
+        },
+        {
+          "id": "q-007",
+          "theme": {
+            "fr": "Vérifications et codes",
+            "en": "Checks and codes",
+            "code": "B"
+          },
+          "q": {
+            "fr": "Quels codes linéaires de contrôle le texte donne-t-il ?",
+            "en": "Which linear check codes does the text give?"
+          },
+          "r": {
+            "fr": "Deux : [1152, 13] de distance minimale 288 (lecture triangulaire) et [144, 12] de distance 36 (cellule carrée).",
+            "en": "Two: [1152, 13] with minimum distance 288 (triangular reading) and [144, 12] with distance 36 (square cell)."
+          },
+          "statut": {
+            "code": "article",
+            "brut": "[article]"
+          },
+          "scripts": [],
+          "lexique": [],
+          "source": "texte « A vocabulary of axes » version 1.1 d'octobre 2026"
+        },
+        {
+          "id": "q-008",
+          "theme": {
+            "fr": "Vérifications et codes",
+            "en": "Checks and codes",
+            "code": "B"
+          },
+          "q": {
+            "fr": "Les scripts de vérification sont-ils publiés ?",
+            "en": "Are the check scripts published?"
+          },
+          "r": {
+            "fr": "Pas avec le PDF : les scripts de vérification, le statut de publication, le DOI et la date exacte de la version 1.1 restent à compléter par l'auteur.",
+            "en": "Not with the PDF: the check scripts, the publication status, the DOI and the exact date of version 1.1 remain to be completed by the author."
+          },
+          "statut": {
+            "code": "ouvert",
+            "brut": "[ouvert]"
+          },
+          "scripts": [],
+          "lexique": [],
+          "source": "texte « A vocabulary of axes » version 1.1 d'octobre 2026"
+        }
+      ],
+      "mots_cles": [
+        {
+          "terme": {
+            "fr": "vocabulaire des axes",
+            "en": "vocabulary of axes"
+          },
+          "categorie": "vocabulaire",
+          "synonymes": [
+            "A vocabulary of axes",
+            "vocabulaire engendré",
+            "generated vocabulary"
+          ]
+        },
+        {
+          "terme": {
+            "fr": "doublement de l'écart",
+            "en": "doubling of the offset"
+          },
+          "categorie": "vocabulaire",
+          "synonymes": [
+            "doublement du décalage",
+            "offset doubling",
+            "inverse du doublement"
+          ]
+        },
+        {
+          "terme": {
+            "fr": "niveaux posés 0° et 120°",
+            "en": "posited levels 0° and 120°"
+          },
+          "categorie": "vocabulaire",
+          "synonymes": [
+            "deux niveaux",
+            "3 divise 12",
+            "3 divides 12"
+          ],
+          "lexique": "niveau"
+        },
+        {
+          "terme": {
+            "fr": "tiers sectoriels",
+            "en": "sector thirds"
+          },
+          "categorie": "vocabulaire",
+          "synonymes": [
+            "120°",
+            "tiers de secteur"
+          ],
+          "lexique": "tiers-sectoriels"
+        },
+        {
+          "terme": {
+            "fr": "règle de parité",
+            "en": "parity rule"
+          },
+          "categorie": "vocabulaire",
+          "synonymes": [
+            "réversibilité de la parité",
+            "65 535 sous-ensembles",
+            "65,535 subsets"
+          ],
+          "lexique": "parite"
+        },
+        {
+          "terme": {
+            "fr": "mutation",
+            "en": "mutation"
+          },
+          "categorie": "vocabulaire",
+          "synonymes": [
+            "mutant",
+            "mutation de l'axe"
+          ],
+          "lexique": "mut-mutant"
+        },
+        {
+          "terme": {
+            "fr": "code [1152, 13, 288]",
+            "en": "[1152, 13, 288] code"
+          },
+          "categorie": "standard",
+          "synonymes": [
+            "code linéaire de contrôle",
+            "lecture triangulaire",
+            "triangular reading"
+          ]
+        },
+        {
+          "terme": {
+            "fr": "code [144, 12, 36]",
+            "en": "[144, 12, 36] code"
+          },
+          "categorie": "standard",
+          "synonymes": [
+            "cellule carrée",
+            "square cell"
+          ]
+        },
+        {
+          "terme": {
+            "fr": "quinze familles",
+            "en": "fifteen families"
+          },
+          "categorie": "corpus",
+          "synonymes": [
+            "quatre bases",
+            "60 images publiées",
+            "sixty published images"
+          ]
+        },
+        {
+          "terme": {
+            "fr": "quel est le vocabulaire des axes Jacquard",
+            "en": "what is the vocabulary of Jacquard axes"
+          },
+          "categorie": "requete",
+          "synonymes": [
+            "axes Jacquard",
+            "vocabulary of Jacquard axes"
+          ]
+        }
       ]
     },
     {
