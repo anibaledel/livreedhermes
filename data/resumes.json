@@ -1039,7 +1039,527 @@
       ],
       "scripts": [],
       "a_completer": [
-        "dépôt des 3 200 formes à axes par les centres (10.5281/zenodo.24708017) : fiche à écrire"
+        "page des 3 200 formes : voir /travaux/formes-3200.html (dépôt 10.5281/zenodo.24708017)"
+      ],
+      "questions": [
+        {
+          "id": "q-001",
+          "theme": {
+            "fr": "Les 288 formes",
+            "en": "The 288 forms",
+            "code": "A"
+          },
+          "q": {
+            "fr": "Que sont les 288 formes à quatre axes ?",
+            "en": "What are the 288 four-axis forms?"
+          },
+          "r": {
+            "fr": "Une famille de 288 pavages 12 × 12 à trois teintes (V, M, O) qui ont quatre axes de miroir (vertical, horizontal et les deux diagonales), un seul motif au pavage (le décalage de six cases dans chaque direction échange deux teintes), 48 / 48 / 48 cases par teinte, et qui sont lisibles par la lecture binaire du corpus. Chaque forme est une classe à translation torique près, donnée par une grille représentante.",
+            "en": "A family of 288 three-tint 12 × 12 tilings (V, M, O) with four mirror axes (vertical, horizontal and the two diagonals), a single motif in the tiling (the shift by six cells in each direction exchanges two tints), 48 / 48 / 48 cells per tint, readable by the binary reading of the corpus. Each form is a class up to torus translation, given by one representative grid."
+          },
+          "statut": {
+            "code": "rapporte",
+            "brut": "[rapporte]"
+          },
+          "scripts": [],
+          "lexique": [
+            "quatre-miroirs",
+            "demi-decalage-demi-periode"
+          ],
+          "source": "fiche Zenodo 24689476 (version 1.3) et LISEZMOI.md du dépôt, n° 1"
+        },
+        {
+          "id": "q-002",
+          "theme": {
+            "fr": "Les 288 formes",
+            "en": "The 288 forms",
+            "code": "A"
+          },
+          "q": {
+            "fr": "Pourquoi 288 = 32 + 256 ?",
+            "en": "Why is 288 = 32 + 256?"
+          },
+          "r": {
+            "fr": "32 formes sont celles du corpus déjà déposé qui ont quatre axes ; 256 sont nouvelles, construites avec des couches nouvelles symétriques autour du centre de la cellule, qui ne font pas partie des 360 plaques du jeu complet. Le fichier de données porte 32 formes marquées « corpus » et 4 × 64 formes pour les socles A à D.",
+            "en": "32 forms are those of the already deposited corpus that have four axes; 256 are new, built from new layers symmetric about the centre of the cell, which are not among the 360 plates of the complete set. The data file carries 32 forms marked 'corpus' and 4 × 64 forms for the bases A to D."
+          },
+          "statut": {
+            "code": "recompte",
+            "brut": "[recompte]"
+          },
+          "scripts": [],
+          "lexique": [],
+          "source": "fiche Zenodo 24689476 (version 1.3) et LISEZMOI.md du dépôt, n° 2"
+        },
+        {
+          "id": "q-003",
+          "theme": {
+            "fr": "Les 288 formes",
+            "en": "The 288 forms",
+            "code": "A"
+          },
+          "q": {
+            "fr": "Les 288 formes ont-elles bien quatre miroirs, trois teintes à 48 cases et le demi-décalage ?",
+            "en": "Do the 288 forms really have four mirrors, three tints of 48 cells and the half-shift?"
+          },
+          "r": {
+            "fr": "Oui, pour les 288 : 48 / 48 / 48 cases par teinte, quatre miroirs (c → 11 − c, r → 11 − r, transposition, anti-transposition) qui fixent chaque grille, et un décalage (6, 6) qui échange deux teintes. Recompté sur le fichier public.",
+            "en": "Yes, for all 288: 48 / 48 / 48 cells per tint, four mirrors (c → 11 − c, r → 11 − r, transposition, anti-transposition) fixing each grid, and a (6, 6) shift exchanging two tints. Recounted on the public file."
+          },
+          "statut": {
+            "code": "recompte",
+            "brut": "[recompte]"
+          },
+          "scripts": [],
+          "lexique": [],
+          "source": "fiche Zenodo 24689476 (version 1.3) et LISEZMOI.md du dépôt, n° 3"
+        },
+        {
+          "id": "q-004",
+          "theme": {
+            "fr": "Les 288 formes",
+            "en": "The 288 forms",
+            "code": "A"
+          },
+          "q": {
+            "fr": "Que veut dire « lisible par la lecture binaire du corpus » ?",
+            "en": "What does 'readable by the binary reading of the corpus' mean?"
+          },
+          "r": {
+            "fr": "La grille se lit en 72 cases sombres et 72 claires, la lecture étant inversée par le décalage (6, 6).",
+            "en": "The grid reads as 72 dark and 72 light cells, the reading being inverted by the (6, 6) shift."
+          },
+          "statut": {
+            "code": "rapporte",
+            "brut": "[rapporte]"
+          },
+          "scripts": [],
+          "lexique": [],
+          "source": "fiche Zenodo 24689476 (version 1.3) et LISEZMOI.md du dépôt, n° 4"
+        },
+        {
+          "id": "q-005",
+          "theme": {
+            "fr": "Les cinq socles",
+            "en": "The five bases (socles)",
+            "code": "B"
+          },
+          "q": {
+            "fr": "Combien de socles passent la lecture binaire ?",
+            "en": "How many bases pass the binary reading?"
+          },
+          "r": {
+            "fr": "Cinq : le type du corpus (8 cases fixes à chacun des six niveaux, 32 formes) et quatre types A à D (64 formes chacun) à poids inégaux. Le socle d'une grille est l'ensemble de ses 48 cases de la teinte fixe.",
+            "en": "Five: the corpus type (8 fixed cells at each of the six levels, 32 forms) and four types A to D (64 forms each) with unequal weights. The base of a grid is the set of its 48 cells of the fixed tint."
+          },
+          "statut": {
+            "code": "rapporte",
+            "brut": "[rapporte]"
+          },
+          "scripts": [],
+          "lexique": [],
+          "source": "fiche Zenodo 24689476 (version 1.3) et LISEZMOI.md du dépôt, n° 5"
+        },
+        {
+          "id": "q-006",
+          "theme": {
+            "fr": "Les cinq socles",
+            "en": "The five bases (socles)",
+            "code": "B"
+          },
+          "q": {
+            "fr": "Quelles sont les cases fixes par niveau de chaque socle ?",
+            "en": "What are the fixed cells per level of each base?"
+          },
+          "r": {
+            "fr": "Corpus : 8, 8, 8, 8, 8, 8 ; A : 8, 16, 0, 8, 8, 8 ; B : 0, 8, 0, 8, 24, 8 ; C : 8, 0, 0, 8, 24, 8 ; D : 24, 0, 0, 8, 8, 8 (niveaux 1 à 6). Les types A à D comptent 64 formes chacun, le corpus 32 ; recompté sur le fichier public.",
+            "en": "Corpus: 8, 8, 8, 8, 8, 8; A: 8, 16, 0, 8, 8, 8; B: 0, 8, 0, 8, 24, 8; C: 8, 0, 0, 8, 24, 8; D: 24, 0, 0, 8, 8, 8 (levels 1 to 6). Types A to D have 64 forms each, the corpus 32; recounted on the public file."
+          },
+          "statut": {
+            "code": "recompte",
+            "brut": "[recompte]"
+          },
+          "scripts": [],
+          "lexique": [],
+          "source": "fiche Zenodo 24689476 (version 1.3) et LISEZMOI.md du dépôt, n° 6"
+        },
+        {
+          "id": "q-007",
+          "theme": {
+            "fr": "Les cinq socles",
+            "en": "The five bases (socles)",
+            "code": "B"
+          },
+          "q": {
+            "fr": "Combien de grilles distinctes les 64 hexagrammes donnent-ils par type de socle ?",
+            "en": "How many distinct grids do the 64 hexagrams give per type of base?"
+          },
+          "r": {
+            "fr": "64 pour le corpus (les six traits pèsent le même poids : distance = 16 × distance de Hamming) et pour le type A (poids inégaux) ; 32 pour B, C et D, où un niveau ne change rien (le trait 5 pour B et C, le trait 1 pour D). Le champ avait été corrigé en version 1.1 (32 au lieu de 64).",
+            "en": "64 for the corpus (the six lines carry the same weight: distance = 16 × Hamming distance) and for type A (unequal weights); 32 for B, C and D, where one level changes nothing (line 5 for B and C, line 1 for D). The field had been corrected in version 1.1 (32 instead of 64)."
+          },
+          "statut": {
+            "code": "rapporte",
+            "brut": "[rapporte]"
+          },
+          "scripts": [],
+          "lexique": [],
+          "source": "fiche Zenodo 24689476 (version 1.3) et LISEZMOI.md du dépôt, n° 7"
+        },
+        {
+          "id": "q-008",
+          "theme": {
+            "fr": "Limites et lien avec les 3 200 formes",
+            "en": "Limits and link with the 3,200 forms",
+            "code": "C"
+          },
+          "q": {
+            "fr": "Les 256 formes nouvelles ferment-elles le cube ?",
+            "en": "Do the 256 new forms close up on the cube?"
+          },
+          "r": {
+            "fr": "Non : elles ne ferment pas le cube, elles tombent hors de la classification de la note sur le demi-décalage (théorème 3). Les plaques de leurs couches n'ont pas été étudiées.",
+            "en": "No: they do not close up on the cube, they fall outside the classification of the half-shift note (Theorem 3). The plates of their layers have not been studied."
+          },
+          "statut": {
+            "code": "rapporte",
+            "brut": "[rapporte]"
+          },
+          "scripts": [],
+          "lexique": [
+            "cubes-affines"
+          ],
+          "source": "fiche Zenodo 24689476 (version 1.3) et LISEZMOI.md du dépôt, n° 8"
+        },
+        {
+          "id": "q-009",
+          "theme": {
+            "fr": "Limites et lien avec les 3 200 formes",
+            "en": "Limits and link with the 3,200 forms",
+            "code": "C"
+          },
+          "q": {
+            "fr": "Pourquoi seulement les formes dont les axes passent entre les cases ?",
+            "en": "Why only the forms whose axes pass between cells?"
+          },
+          "r": {
+            "fr": "Seules ces formes sont atteintes avec la carte des six niveaux du système. 3 200 autres formes parfaites à quatre axes, dont les axes passent par le milieu des cases, existent et demandent une autre carte ; elles ont leur propre dépôt (10.5281/zenodo.24708017).",
+            "en": "Only these forms are reached with the six-level map of the system. 3,200 further perfect four-axis forms, with axes through cell centres, exist and need another map; they have their own deposit (10.5281/zenodo.24708017)."
+          },
+          "statut": {
+            "code": "rapporte",
+            "brut": "[rapporte]"
+          },
+          "scripts": [],
+          "lexique": [],
+          "source": "fiche Zenodo 24689476 (version 1.3) et LISEZMOI.md du dépôt, n° 9"
+        },
+        {
+          "id": "q-010",
+          "theme": {
+            "fr": "Limites et lien avec les 3 200 formes",
+            "en": "Limits and link with the 3,200 forms",
+            "code": "C"
+          },
+          "q": {
+            "fr": "Combien de couples de couches à quatre axes existe-t-il ?",
+            "en": "How many four-axis layer couples are there?"
+          },
+          "r": {
+            "fr": "3 552 couples de couches à quatre axes, dont 288 sont parfaits à la lecture binaire (fichier couches-quatre-axes.json du dépôt).",
+            "en": "3,552 four-axis layer couples, of which 288 are perfect for the binary reading (file couches-quatre-axes.json of the deposit)."
+          },
+          "statut": {
+            "code": "rapporte",
+            "brut": "[rapporte]"
+          },
+          "scripts": [],
+          "lexique": [],
+          "source": "fiche Zenodo 24689476 (version 1.3) et LISEZMOI.md du dépôt, n° 10"
+        },
+        {
+          "id": "q-011",
+          "theme": {
+            "fr": "Limites et lien avec les 3 200 formes",
+            "en": "Limits and link with the 3,200 forms",
+            "code": "C"
+          },
+          "q": {
+            "fr": "Le paquet de scripts v1.1 retrouve-t-il les 288 formes ?",
+            "en": "Does script package v1.1 recover the 288 forms?"
+          },
+          "r": {
+            "fr": "Oui : verify_checks.py reconstruit 7 104 candidats « entre les cases » (2 368 par teinte fixe), en retient 576, soit 288 classes à translation près (chaque classe compte deux grilles), et retrouve 32 classes de translation historiques. Relancé le 4 déc. 2026 avec les données de Chladni v2.16.",
+            "en": "verify_checks.py rebuilds 7,104 'between cells' candidates (2,368 per fixed tint), retains 576, i.e. 288 classes up to translation (each class holds two grids), and recovers 32 historical translation classes. Rerun on 4 Dec 2026 with the Chladni v2.16 data."
+          },
+          "statut": {
+            "code": "script",
+            "brut": "[script]"
+          },
+          "scripts": [
+            "verify_checks"
+          ],
+          "lexique": [
+            "quatre-miroirs"
+          ],
+          "source": "fiche Zenodo 24689476 (version 1.3) et LISEZMOI.md du dépôt, n° 11"
+        },
+        {
+          "id": "q-012",
+          "theme": {
+            "fr": "Limites et lien avec les 3 200 formes",
+            "en": "Limits and link with the 3,200 forms",
+            "code": "C"
+          },
+          "q": {
+            "fr": "Les 288 et les 3 200 formes se recoupent-elles ?",
+            "en": "Do the 288 and the 3,200 forms overlap?"
+          },
+          "r": {
+            "fr": "Non : à translation près, 288 + 3 200 = 3 488 formes, intersection vide (check_union.py, relancé le 4 déc. 2026).",
+            "en": "No: up to translation, 288 + 3,200 = 3,488 forms, empty intersection (check_union.py, rerun on 4 Dec 2026)."
+          },
+          "statut": {
+            "code": "script",
+            "brut": "[script]"
+          },
+          "scripts": [
+            "check_union"
+          ],
+          "lexique": [],
+          "source": "fiche Zenodo 24689476 (version 1.3) et LISEZMOI.md du dépôt, n° 12"
+        },
+        {
+          "id": "q-013",
+          "theme": {
+            "fr": "Contenu, versions, licence",
+            "en": "Contents, versions, licence",
+            "code": "D"
+          },
+          "q": {
+            "fr": "Que contient le dépôt ?",
+            "en": "What does the deposit contain?"
+          },
+          "r": {
+            "fr": "data/ (les 288 formes en JSON et CSV, les 3 552 couples de couches), svg/ (une image par forme), planches/ (trois planches PNG), repro/ (les scripts qui recalculent tout, à lancer depuis une copie du dépôt aux mêmes chemins relatifs), scripts-article/ et verif_article/ (version 1.3), SHA256SUMS.txt et LISEZMOI.md. Les 335 empreintes concordent (vérifié le 4 déc. 2026).",
+            "en": "data/ (the 288 forms in JSON and CSV, the 3,552 layer couples), svg/ (one image per form), planches/ (three PNG sheets), repro/ (the scripts that recompute everything, to be run from a copy of the repository at the same relative paths), scripts-article/ and verif_article/ (version 1.3), SHA256SUMS.txt and LISEZMOI.md. All 335 checksums match (checked on 4 Dec 2026)."
+          },
+          "statut": {
+            "code": "recompte",
+            "brut": "[recompte]"
+          },
+          "scripts": [],
+          "lexique": [],
+          "source": "fiche Zenodo 24689476 (version 1.3) et LISEZMOI.md du dépôt, n° 13"
+        },
+        {
+          "id": "q-014",
+          "theme": {
+            "fr": "Contenu, versions, licence",
+            "en": "Contents, versions, licence",
+            "code": "D"
+          },
+          "q": {
+            "fr": "Qu'ont changé les versions 1.1, 1.2 et 1.3 ?",
+            "en": "What did versions 1.1, 1.2 and 1.3 change?"
+          },
+          "r": {
+            "fr": "1.1 : correction du champ grilles_distinctes_sur_64 pour les socles B, C et D (32 au lieu de 64) ; 1.2 : correction d'une ligne du script de reproduction, qui écrivait 64 pour ces socles ; 1.3 : ajout des scripts de l'article sur les grilles unifiées à quatre miroirs (scripts-article/, lancés avec --verifie) et des vérifications indépendantes (verif_article/). Rien d'autre ne change : mêmes grilles, mêmes couples, mêmes images.",
+            "en": "1.1: correction of the field grilles_distinctes_sur_64 for bases B, C and D (32 instead of 64); 1.2: correction of one line of the reproduction script, which wrote 64 for these bases; 1.3: addition of the scripts of the article on four-mirror unified grids (scripts-article/, run with --verifie) and of independent verifications (verif_article/). Nothing else changes: same grids, same couples, same images."
+          },
+          "statut": {
+            "code": "rapporte",
+            "brut": "[rapporte]"
+          },
+          "scripts": [],
+          "lexique": [],
+          "source": "fiche Zenodo 24689476 (version 1.3) et LISEZMOI.md du dépôt, n° 14"
+        },
+        {
+          "id": "q-015",
+          "theme": {
+            "fr": "Contenu, versions, licence",
+            "en": "Contents, versions, licence",
+            "code": "D"
+          },
+          "q": {
+            "fr": "Sous quelle licence ?",
+            "en": "Under which licence?"
+          },
+          "r": {
+            "fr": "Données et images : CC BY-NC 4.0 (usage non commercial) ; scripts : AGPL v3, licence commerciale sur demande. Aucun sens n'est attribué aux motifs.",
+            "en": "Data and images: CC BY-NC 4.0 (non-commercial use); scripts: AGPL v3, commercial licence on request. No meaning is attributed to the patterns."
+          },
+          "statut": {
+            "code": "rapporte",
+            "brut": "[rapporte]"
+          },
+          "scripts": [],
+          "lexique": [],
+          "source": "fiche Zenodo 24689476 (version 1.3) et LISEZMOI.md du dépôt, n° 15"
+        }
+      ],
+      "mots_cles": [
+        {
+          "terme": {
+            "fr": "quatre miroirs",
+            "en": "four mirrors",
+            "es": "cuatro espejos"
+          },
+          "categorie": "vocabulaire",
+          "synonymes": [
+            "quatre axes",
+            "formes à quatre axes",
+            "four-axis forms",
+            "four mirror axes",
+            "axes de miroir"
+          ],
+          "lexique": "quatre-miroirs"
+        },
+        {
+          "terme": {
+            "fr": "demi-décalage",
+            "en": "half-shift",
+            "es": "semidesplazamiento"
+          },
+          "categorie": "vocabulaire",
+          "synonymes": [
+            "décalage de six cases",
+            "translation de demi-période",
+            "half-translation"
+          ],
+          "lexique": "demi-decalage-demi-periode"
+        },
+        {
+          "terme": {
+            "fr": "unified pattern",
+            "en": "unified pattern",
+            "es": "patrón unificado"
+          },
+          "categorie": "vocabulaire",
+          "synonymes": [
+            "motif unifié",
+            "champ unifié"
+          ],
+          "lexique": "unifie-pattern-unifie"
+        },
+        {
+          "terme": {
+            "fr": "lecture binaire",
+            "en": "binary reading",
+            "es": "lectura binaria"
+          },
+          "categorie": "vocabulaire",
+          "synonymes": [
+            "lecture binaire du corpus",
+            "72 sombres 72 clairs",
+            "lecture triangulaire"
+          ]
+        },
+        {
+          "terme": {
+            "fr": "socle",
+            "en": "base (socle)",
+            "es": "base (zócalo)"
+          },
+          "categorie": "vocabulaire",
+          "synonymes": [
+            "teinte fixe",
+            "socles A à D",
+            "fixed-tint bases",
+            "cases fixes par niveau"
+          ]
+        },
+        {
+          "terme": {
+            "fr": "cube",
+            "en": "cube",
+            "es": "cubo"
+          },
+          "categorie": "vocabulaire",
+          "synonymes": [
+            "fermer le cube",
+            "cube de six panneaux"
+          ],
+          "lexique": "cubes-affines"
+        },
+        {
+          "terme": {
+            "fr": "tricolore",
+            "en": "three-colour",
+            "es": "tricolor"
+          },
+          "categorie": "vocabulaire",
+          "synonymes": [
+            "trois teintes",
+            "V, M, O",
+            "grille 12 × 12 à trois couleurs"
+          ],
+          "lexique": "tricolore"
+        },
+        {
+          "terme": {
+            "fr": "symétrie de miroir",
+            "en": "mirror symmetry",
+            "es": "simetría especular"
+          },
+          "categorie": "standard",
+          "synonymes": [
+            "réflexion",
+            "symétrie diagonale",
+            "dihedral symmetry"
+          ]
+        },
+        {
+          "terme": {
+            "fr": "classe modulo les translations",
+            "en": "class up to translation",
+            "es": "clase módulo traslaciones"
+          },
+          "categorie": "standard",
+          "synonymes": [
+            "translation torique",
+            "torus translation",
+            "orbite"
+          ]
+        },
+        {
+          "terme": {
+            "fr": "288 formes",
+            "en": "288 forms",
+            "es": "288 formas"
+          },
+          "categorie": "corpus",
+          "synonymes": [
+            "288 formes à quatre axes",
+            "256 nouvelles formes",
+            "32 formes du corpus"
+          ]
+        },
+        {
+          "terme": {
+            "fr": "3 552 couples de couches",
+            "en": "3,552 layer couples",
+            "es": "3552 pares de capas"
+          },
+          "categorie": "corpus",
+          "synonymes": [
+            "couples de couches à quatre axes",
+            "couches symétriques autour du centre de la cellule"
+          ]
+        },
+        {
+          "terme": {
+            "fr": "motif périodique à trois couleurs",
+            "en": "periodic three-tint pattern",
+            "es": "patrón periódico de tres colores"
+          },
+          "categorie": "requete",
+          "synonymes": [
+            "pavage 12 × 12 à trois teintes",
+            "three-colour 12×12 tiling"
+          ]
+        }
       ]
     },
     {
@@ -4516,7 +5036,7 @@
         "croix_fibres"
       ],
       "a_completer": [
-        "article soumis à Mathematics Magazine (manuscrit v3.5, voir croix-ansee-mm) : date de soumission à compléter"
+        "précision de l'auteur (4 déc. 2026) : cette révision (protocole) a été soumise à la RPM puis retirée ; elle n'est pas le manuscrit en évaluation à Mathematics Magazine, qui est la v3.5 (voir croix-ansee-mm)"
       ],
       "questions": [
         {
