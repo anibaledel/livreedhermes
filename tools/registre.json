@@ -135,6 +135,18 @@
    "sait_echouer": false
   },
   {
+   "fichier": "tools/balayage_nombres_sans_source.py",
+   "role": "quelles pages du site donnent trois nombres ou plus sans lien vers leur source ?",
+   "lit": [
+    "fr/motifs"
+   ],
+   "ecrit": [],
+   "appele_par": [],
+   "utilise_par": [],
+   "etat": "ponctuel",
+   "sait_echouer": false
+  },
+  {
    "fichier": "tools/bicolore_galerie_comptes.mjs",
    "role": "Les comptes de la galerie bicolore par les axes — reconstruit depuis le catalogue vérifié (data/AXES/catalogue.json, chantier axes-loi-parite), pas depuis l'ancienne table RAW_ECARTS (voir assets/bicolore-axes.js).",
    "lit": [],

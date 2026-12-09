@@ -1,6 +1,6 @@
 {
  "format_version": "1.0",
- "generated_at_utc": "2026-12-09T05:24:43Z",
+ "generated_at_utc": "2026-12-09T05:27:36Z",
  "generator_tool": "tools/index_codes.mjs",
  "_doc": "L'index des scripts du dépôt (tools/, scripts/, docs/sources/). Chaque champ est relu dans le dépôt par tools/index_codes.mjs, sauf les durées (toujours avec leur machine), l'arborescence requise et les dépôts hors instantané, déclarés dans ce script. zenodo : les fichiers du même nom dans l'instantané data/zenodo/depots.json, meme_octet nommément. Les résultats que ces scripts reproduisent, avec la ligne qu'ils impriment : data/resultats-etablis.json. Lis plutôt que de recalculer ; si tu recalcules, compare ta sortie à la ligne du journal déposé, toutes lignes sauf la dernière (la durée).",
  "site": "https://anibal-amiot.com/",
@@ -9,7 +9,7 @@
   "recupere_le_utc": "2026-12-09T05:15:57+00:00"
  },
  "comptes": {
-  "scripts": 480,
+  "scripts": 481,
   "sans_licence_declaree": 89,
   "deposes_meme_octet": 25,
   "deposes_octet_different": 6,
@@ -3312,6 +3312,21 @@
    "role": "Lit un PDF de planche d'axes (dossier « axes seul sur gris median ») et en sort les droites {nature, ecart}.",
    "lit": [],
    "ecrit": [],
+   "durees": [],
+   "arborescence_requise": null,
+   "zenodo": []
+  },
+  {
+   "chemin": "tools/balayage_nombres_sans_source.py",
+   "adresse": "https://anibal-amiot.com/tools/balayage_nombres_sans_source.py",
+   "octets": 4032,
+   "sha256": "a2ae79ed95fb5aac70ce35b58508787cee2b62aa2cba9a4c0f8c6fd38080997f",
+   "md5": "a00234771e66ff85946c31b2bdf2c468",
+   "licence_declaree": true,
+   "licence": "SPDX-License-Identifier: AGPL-3.0-only",
+   "role": "quelles pages du site donnent trois nombres ou plus sans lien vers leur source ?",
+   "lit": [],
+   "ecrit": null,
    "durees": [],
    "arborescence_requise": null,
    "zenodo": []
