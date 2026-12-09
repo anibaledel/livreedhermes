@@ -30,9 +30,9 @@ ok(c12.filter((c) => c.origine === 'N' && c.pic.join() === '4,4').length === 171
 ok(/^10\.5281\/zenodo\.25011337$/.test(G.zenodo.doi_concept), 'le DOI du champ est le DOI de concept 10.5281/zenodo.25011337');
 
 for (const [l, A] of Object.entries(G.adresses)) {
-  const f = A.page; ok(existsSync(path.join(ROOT, f)), `${l} : ${f} absente`); if (!existsSync(path.join(ROOT, f))) continue;
+  const f = A.page.endsWith('/') ? `${A.page}index.html` : A.page; ok(existsSync(path.join(ROOT, f)), `${l} : ${f} absente`); if (!existsSync(path.join(ROOT, f))) continue;
   const h = lire(f), T = G.textes[l], zone = (h.match(/<!-- @galerie-up:start[\s\S]*?<!-- @galerie-up:end -->/) || [''])[0];
-  ok(h.includes(`<link rel="canonical" href="https://anibal-amiot.com/${f}">`), `${l} : canonique`);
+  ok(h.includes(`<link rel="canonical" href="https://anibal-amiot.com/${A.page}">`), `${l} : canonique`);
   ok(new RegExp(`<html lang="${l}"`).test(h), `${l} : attribut lang`);
   ok((h.match(/<figure class="gb-fig"/g) || []).length === 20 + 32 + 314, `${l} : 366 figures`);
   const figs = h.match(/<figure class="gb-fig"[\s\S]*?<\/figure>/g) || [];
@@ -41,7 +41,7 @@ for (const [l, A] of Object.entries(G.adresses)) {
   ok(h.includes(T.regle1) && h.includes(T.regle2.replace(/"/g, '&quot;')), `${l} : la règle en deux lignes`);
   ok(h.includes(T.auteurLigne) && h.includes('CC BY-NC 4.0'), `${l} : auteur, date et licence`);
   ok(h.includes('https://doi.org/10.5281/zenodo.25011337') && !/zenodo\.(25011338|25011490)/.test(h), `${l} : DOI de concept 25011337 seul`);
-  ok(/lexique\.html#bicolore/.test(h) && /lexique\.html#tricolore/.test(h) && /lexique\.html#unifie-pattern-unifie/.test(h), `${l} : renvois au lexique`);
+  ok(l === 'fr' ? (/lexique\.html#bicolore/.test(h) && /lexique\.html#tricolore/.test(h) && /lexique\.html#unifie-pattern-unifie/.test(h)) : h.includes(`href="${A.lexique}"`), `${l} : renvoi au lexique (fr : aux trois définitions ; autres langues : au lexique de la langue)`);
   ok(h.includes('data-filtre="pic44"') && h.includes('171'), `${l} : filtre du pic dominant (4,4)`);
   ok(!/refus|soumis|soumission|ePrint|rejected|rejet|submitted|submission/i.test(T.intro + T.regle1 + T.depotOrdre6 + T.depotOrdre12 + T.filtreNote + zone.replace(/<script[\s\S]*?<\/script>/g, '').replace(/<[^>]+>/g, ' ')), `${l} : aucun refus ni aucune soumission (zone de la galerie ; l'en-tête du site est commun à toutes les pages)`);
   ok(!/@|\b0[1-9]( ?\d{2}){4}\b/.test(zone.replace(/<[^>]+>/g, ' ')), `${l} : ni adresse électronique ni téléphone`);

@@ -1,6 +1,6 @@
 {
  "format_version": "1.0",
- "generated_at_utc": "2026-12-09T14:50:03Z",
+ "generated_at_utc": "2026-12-09T15:07:28Z",
  "generator_tool": "tools/index_codes.mjs",
  "_doc": "L'index des scripts du dépôt (tools/, scripts/, docs/sources/). Chaque champ est relu dans le dépôt par tools/index_codes.mjs, sauf les durées (toujours avec leur machine), l'arborescence requise et les dépôts hors instantané, déclarés dans ce script. zenodo : les fichiers du même nom dans l'instantané data/zenodo/depots.json, meme_octet nommément. Les résultats que ces scripts reproduisent, avec la ligne qu'ils impriment : data/resultats-etablis.json. Lis plutôt que de recalculer ; si tu recalcules, compare ta sortie à la ligne du journal déposé, toutes lignes sauf la dernière (la durée).",
  "site": "https://anibal-amiot.com/",
@@ -2253,9 +2253,9 @@
   {
    "chemin": "scripts/build-galerie-bicolore-up.js",
    "adresse": "https://anibal-amiot.com/scripts/build-galerie-bicolore-up.js",
-   "octets": 11969,
-   "sha256": "1150426c70fe9e56f685f682b7152cc5d1467100267c4791135df0d226fd101d",
-   "md5": "38aa3c0d842a987a7f84d6e675c8d109",
+   "octets": 12208,
+   "sha256": "5e1e840aa00d9dd4613b7f68c9bd2a283af2572763fa5cd91765d850e313ea5a",
+   "md5": "8d08eefb1933fcc21bcb188bb1f63937",
    "licence_declaree": true,
    "licence": "© Anibal Edelberto Amiot 2026 — La Livrée d'Hermès — AGPL v3 / licence commerciale sur demande : voir LICENSE",
    "role": "La page « Galerie bicolore UP » (galerie-bicolore-up.html) : les motifs unifiés 12 × 12 lus en deux couleurs par la règle des triangles (dossiers 397, 400, 408 et 409, Anibal Edelberto Amiot, 9 décembre 2026).",
@@ -4111,9 +4111,9 @@
   {
    "chemin": "tools/check_galerie_bicolore_up.mjs",
    "adresse": "https://anibal-amiot.com/tools/check_galerie_bicolore_up.mjs",
-   "octets": 5018,
-   "sha256": "c2194a0184392ca2b368d9a3732692e603e9cd4693560f90e85632cd426dbfc0",
-   "md5": "2f263b72f6ccc73c8ece1646a1db7f06",
+   "octets": 5193,
+   "sha256": "57ea2e5e97dbebcf0bea880e79cf8cde28c864f1a6c2f6de64c5e462cda18d5d",
+   "md5": "973bd01847f411972befa71461378c41",
    "licence_declaree": true,
    "licence": "AGPL v3 / licence commerciale sur demande : voir LICENSE",
    "role": "Auteur des travaux : Anibal Edelberto Amiot, 9 décembre 2026.",

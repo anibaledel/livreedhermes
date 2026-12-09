@@ -26,6 +26,7 @@ const IM = JSON.parse(fs.readFileSync(path.join(ROOT, 'data/galerie-bicolore-up-
 const esc = (s) => String(s).replace(/[&<>"]/g, (c) => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' }[c]));
 const remplir = (g, v) => g.replace(/\{(\w+)\}/g, (m, k) => (k in v ? v[k] : m));
 const zone = (nom, corps) => `<!-- @${nom}:start — engendré par scripts/build-galerie-bicolore-up.js depuis data/galerie-bicolore-up.json, ne pas éditer ici -->\n${corps.replace(/\n+$/, '')}\n<!-- @${nom}:end -->`;
+const fichierDe = (u) => (u.endsWith('/') ? `${u}index.html` : u);
 const dimensions = (f) => { const b = fs.readFileSync(path.join(ROOT, f)); return [b.readUInt32BE(16), b.readUInt32BE(20)]; };
 
 const erreurs = [];
@@ -34,7 +35,7 @@ for (const s of IM.sections) for (const c of s.classes) for (const k of ['tricol
 if (erreurs.length) { for (const e of erreurs) console.error(`ÉCHEC ${e}`); process.exit(1); }
 
 function page(l) {
-  const T = G.textes[l], A = G.adresses[l], u = A.page, canon = `${SITE}/${u}`, p = '../'.repeat(u.split('/').length - 1);
+  const T = G.textes[l], A = G.adresses[l], u = A.page, canon = `${SITE}/${u}`, p = '../'.repeat(fichierDe(u).split('/').length - 1);
   const origine = (o, ext) => (o === 'H' ? T.origineH : ext ? T.origineE : T.origineN);
   const figure = (c, nom, orig, extra = '', exterieure = false) => {
     const [w, h] = dimensions(c.bicolore);
@@ -127,10 +128,10 @@ ${c12.map(fig12).join('\n')}
 </dialog>
 <section class="gb-encadre" aria-labelledby="gb-vocab">
   <h2 id="gb-vocab">${esc(T.vocabTitre)}</h2>
-  <p>${esc(T.vocab)}<a href="${A.lexique}#bicolore" hreflang="fr">${esc(T.lienBicolore)}</a> · <a href="${A.lexique}#tricolore" hreflang="fr">${esc(T.lienTricolore)}</a> · <a href="${A.lexique}#unifie-pattern-unifie" hreflang="fr">${esc(T.lienUnifie)}</a>.</p>
+  <p>${esc(T.vocab)}${l === 'fr' ? `<a href="${A.lexique}#bicolore">${esc(T.lienBicolore)}</a> · <a href="${A.lexique}#tricolore">${esc(T.lienTricolore)}</a> · <a href="${A.lexique}#unifie-pattern-unifie">${esc(T.lienUnifie)}</a>${esc(T.vocabSuite)}` : `<a href="${A.lexique}">${esc(T.lienLexique)}</a>${esc(T.vocabSuite)}`}</p>
   <h2>${esc(T.depotTitre)}</h2>
   <p>${esc(T.depotOrdre6)}<a href="https://doi.org/${G.zenodo.doi_concept}">${G.zenodo.doi_concept}</a>${esc(G.zenodo.ordre12_depose ? T.depotOrdre12Depose : T.depotOrdre12)}</p>
-  <p><a href="${A.gammes}">${esc(T.retourGammes)}</a></p>
+  <p><a href="${A.gammes}"${/gammes\.html$/.test(A.gammes) && l !== 'fr' ? ' hreflang="fr"' : ''}>${esc(T.retourGammes)}</a></p>
 </section>
 <p class="gb-licence">${esc(T.licenceLigne)}</p>
 </div>
@@ -163,7 +164,7 @@ const ecarts = [];
 let ecrites = 0;
 const langues = Object.keys(G.textes);
 for (const { l, u, tete, corps } of langues.map(page)) {
-  const f = path.join(ROOT, u);
+  const f = path.join(ROOT, fichierDe(u));
   const avant = fs.existsSync(f) ? fs.readFileSync(f, 'utf8') : null;
   let s;
   if (avant && avant.includes('<!-- @galerie-up:start')) {
@@ -173,7 +174,7 @@ for (const { l, u, tete, corps } of langues.map(page)) {
     s = `<!DOCTYPE html>\n<html lang="${lang}">\n<head>\n<meta charset="UTF-8">\n<meta name="viewport" content="width=device-width, initial-scale=1.0">\n${tete}\n</head>\n<body>\n<div class="wrap">\n<main id="contenu">\n<!-- @langues:start -->\n<!-- @langues:end -->\n${corps}\n</main>\n</div>\n</body>\n</html>\n`;
   }
   if (s === avant) continue;
-  ecarts.push(u);
+  ecarts.push(fichierDe(u));
   if (!verifie) { fs.mkdirSync(path.dirname(f), { recursive: true }); fs.writeFileSync(f, s, 'utf8'); ecrites++; }
 }
 if (verifie) {
