@@ -1,5 +1,5 @@
 <!DOCTYPE html><html lang="fr"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Nombre de sous-ensembles de ℤ/nℤ stables par négation et doublement : termes jusqu&#39;à n = 200 et programme — résumé, DOI, nombres — Anibal Amiot</title><meta name="description" content="Nombre de sous-ensembles de ℤ/nℤ stables par négation et doublement : termes jusqu&#39;à n = 200 et programme — Anibal Edelberto Amiot (ORCID 0009-0002-6414-9448) — Publié (version 1.0, 27 septembre 2026) — DOI 10.5281/zenodo.22991227.">
+<title>Nombre de sous-ensembles de ℤ/nℤ stables par négation et doublement : termes jusqu&#39;à n = 200 et programme — résumé, DOI, nombres — Anibal Amiot</title><meta name="description" content="Nombre de sous-ensembles de ℤ/nℤ stables par négation et doublement : termes jusqu&#39;à n = 200 et programme — Anibal Edelberto Amiot (ORCID 0009-0002-6414-9448) — Publié (version 1.0.1, 10 décembre 2026) — DOI 10.5281/zenodo.25062297.">
 <link rel="canonical" href="https://anibal-amiot.com/travaux/sous-ensembles-negation-doublement.html"><meta name="author" content="Anibal Edelberto Amiot"><link rel="stylesheet" href="/style.css"><link rel="stylesheet" href="/assets/resumes.css">
 <!-- @head-icons:start — engendré depuis includes/, ne pas éditer ici (voir scripts/build-header.js) -->
 <link rel="icon" href="../favicon.ico" sizes="32x32">
@@ -22,23 +22,23 @@
 <main id="contenu">
 <div class="profile-body"><div class="profile-section">
 <h1>Nombre de sous-ensembles de ℤ/nℤ stables par négation et doublement : termes jusqu&#39;à n = 200 et programme</h1>
-<p><strong>Auteur</strong> : Anibal Edelberto Amiot (<a href="https://orcid.org/0009-0002-6414-9448">ORCID 0009-0002-6414-9448</a>) · <strong>Statut</strong> : Publié (version 1.0, 27 septembre 2026) (relevé le 4 décembre 2026) · <strong>Dépôt Zenodo (DOI)</strong> : version : <a href="https://doi.org/10.5281/zenodo.22991227">10.5281/zenodo.22991227</a> · toutes versions : <a href="https://doi.org/10.5281/zenodo.22991226">10.5281/zenodo.22991226</a> · <strong>Type</strong> : Jeu de données · <strong>Licence</strong> : CC BY 4.0 (données) ; AGPL-3.0 (code) · <strong>Version et date de dépôt (Zenodo)</strong> : version 1.0, déposée le 27 septembre 2026 (fiche Zenodo relevée le 9 décembre 2026) · <a href="#citer">citer ce travail</a></p>
+<p><strong>Auteur</strong> : Anibal Edelberto Amiot (<a href="https://orcid.org/0009-0002-6414-9448">ORCID 0009-0002-6414-9448</a>) · <strong>Statut</strong> : Publié (version 1.0.1, 10 décembre 2026) (relevé le 4 décembre 2026) · <strong>Dépôt Zenodo (DOI)</strong> : version : <a href="https://doi.org/10.5281/zenodo.25062297">10.5281/zenodo.25062297</a> · toutes versions : <a href="https://doi.org/10.5281/zenodo.22991226">10.5281/zenodo.22991226</a> · <strong>Type</strong> : Jeu de données · <strong>Licence</strong> : CC BY-NC 4.0 (données) ; AGPL-3.0 (code) · <strong>Version et date de dépôt (Zenodo)</strong> : version 1.0.1, déposée le 10 décembre 2026 (fiche Zenodo relevée le 11 décembre 2026) · <a href="#citer">citer ce travail</a></p>
 <p class="rs-texte" lang="fr">a(n) est le nombre de sous-ensembles S de ℤ/nℤ tels que S = −S et 2S ⊆ S, c&#39;est-à-dire de sous-ensembles des niveaux {0, …, ⌊n/2⌋} stables par j ↦ min(2j mod n, n − 2j mod n). Premiers termes : 2, 3, 4, 4, 4, 9, 4, 7, 8, 15, 4, 24, 4, 27, 16, 28, 8, 81, 4, 104, … Pour n impair, a(n) = 2^k où k est le nombre d&#39;orbites du groupe engendré par x ↦ 2x et x ↦ −x ; pour n pair, le graphe fonctionnel porte des arbres enracinés en 0 et, quand 3 divise n, en n/3, et c&#39;est une forêt exactement quand n = 2^a ou 3·2^a. Le dépôt contient le fichier b (n et a(n) pour n = 1 à 200) et le programme a400466.py. La suite compte les sous-vocabulaires de la construction d&#39;axes d&#39;un système de motifs Jacquard 12 × 12 (n = 12).</p>
 <h2>Nombres clés, chacun avec son corpus et son statut</h2>
 <ul class="rs-nb">
 <li><strong>termes 2, 3, 4, 4, 4, 9, 4, 7, 8, 15, 4, 24, … ; contrôle par force brute pour n ≤ 20 : ok</strong> <span class="rs-corpus">[corpus : n de 1 à 45 ; contrôle pour n ≤ 20]</span><br><span class="rs-statut">Statut : reproduit par a400466.py le 4 décembre 2026. Ligne imprimée : <code>2, 3, 4, 4, 4, 9, 4, 7, 8, 15, 4, 24, 4, 27, 16, 28, 8, 81, 4, 104</code>. Script : <a href="https://anibal-amiot.com/code/a400466.html">a400466.py</a>.</span></li>
 </ul>
 <h2 id="citer">Citer ce travail</h2>
-<p class="rs-citation">Amiot, Anibal Edelberto (2026). Number of subsets of Z/nZ closed under negation and doubling: terms to n = 200 and program (version 1.0). Zenodo. https://doi.org/10.5281/zenodo.22991227</p>
+<p class="rs-citation">Amiot, Anibal Edelberto (2026). Number of subsets of Z/nZ closed under negation and doubling: terms to n = 200 and program (version 1.0.1). Zenodo. https://doi.org/10.5281/zenodo.25062297</p>
 <dl class="rs-citer">
 <dt>Auteur</dt><dd>Anibal Edelberto Amiot</dd>
 <dt>Titre</dt><dd>Number of subsets of Z/nZ closed under negation and doubling: terms to n = 200 and program</dd>
-<dt>Version</dt><dd>1.0</dd>
-<dt>DOI de la version</dt><dd><a href="https://doi.org/10.5281/zenodo.22991227">doi:10.5281/zenodo.22991227</a></dd>
-<dt>Licence</dt><dd>CC BY 4.0</dd>
-<dt>Date de dépôt</dt><dd><time datetime="2026-09-27">27 septembre 2026</time></dd>
+<dt>Version</dt><dd>1.0.1</dd>
+<dt>DOI de la version</dt><dd><a href="https://doi.org/10.5281/zenodo.25062297">doi:10.5281/zenodo.25062297</a></dd>
+<dt>Licence</dt><dd>CC BY-NC 4.0</dd>
+<dt>Date de dépôt</dt><dd><time datetime="2026-12-10">10 décembre 2026</time></dd>
 </dl>
-<p class="rs-meta">Données de la fiche Zenodo relevée le 9 décembre 2026.</p>
+<p class="rs-meta">Données de la fiche Zenodo relevée le 11 décembre 2026.</p>
 <p lang="en"><em>Number of subsets of Z/nZ closed under negation and doubling: terms to n = 200 and program</em></p>
 
 <h2>Termes de l'auteur</h2>
@@ -60,7 +60,7 @@
 <hr>
 <div lang="en">
 <h2>English</h2>
-<p><strong>Author</strong>: Anibal Edelberto Amiot (<a href="https://orcid.org/0009-0002-6414-9448">ORCID 0009-0002-6414-9448</a>) · <strong>Status</strong>: Published (version 1.0, 27 September 2026) (as of 4 December 2026) · <strong>Zenodo deposit (DOI)</strong>: version: <a href="https://doi.org/10.5281/zenodo.22991227">10.5281/zenodo.22991227</a> · all versions: <a href="https://doi.org/10.5281/zenodo.22991226">10.5281/zenodo.22991226</a> · <strong>Licence</strong>: CC BY 4.0 (données) ; AGPL-3.0 (code) · <strong>Version and deposit date (Zenodo)</strong>: version 1.0, deposited on September 27, 2026 (Zenodo record retrieved on December 9, 2026) · <a href="#citer-en">cite this work</a></p>
+<p><strong>Author</strong>: Anibal Edelberto Amiot (<a href="https://orcid.org/0009-0002-6414-9448">ORCID 0009-0002-6414-9448</a>) · <strong>Status</strong>: Published (version 1.0.1, 10 December 2026) (as of 4 December 2026) · <strong>Zenodo deposit (DOI)</strong>: version: <a href="https://doi.org/10.5281/zenodo.25062297">10.5281/zenodo.25062297</a> · all versions: <a href="https://doi.org/10.5281/zenodo.22991226">10.5281/zenodo.22991226</a> · <strong>Licence</strong>: CC BY-NC 4.0 (données) ; AGPL-3.0 (code) · <strong>Version and deposit date (Zenodo)</strong>: version 1.0.1, deposited on December 10, 2026 (Zenodo record retrieved on December 11, 2026) · <a href="#citer-en">cite this work</a></p>
 <h2>Summary</h2>
 <p class="rs-texte">a(n) is the number of subsets S of ℤ/nℤ with S = −S and 2S ⊆ S, i.e. of subsets of the levels {0, …, ⌊n/2⌋} closed under j ↦ min(2j mod n, n − 2j mod n). First terms: 2, 3, 4, 4, 4, 9, 4, 7, 8, 15, 4, 24, 4, 27, 16, 28, 8, 81, 4, 104, … For odd n, a(n) = 2^k with k the number of orbits of the group generated by x ↦ 2x and x ↦ −x; for even n, the functional graph carries trees rooted at 0 and, when 3 divides n, at n/3, and is a forest exactly when n = 2^a or 3·2^a. The deposit holds the b-file (n and a(n) for n = 1 to 200) and the program a400466.py. The sequence counts the sub-vocabularies of the axis construction of a 12 × 12 Jacquard pattern system (n = 12).</p>
 <h2>Key numbers, each with its corpus and status</h2>
@@ -68,19 +68,19 @@
 <li><strong>terms 2, 3, 4, 4, 4, 9, 4, 7, 8, 15, 4, 24, …; brute-force check for n ≤ 20: ok</strong> <span class="rs-corpus">[corpus : n from 1 to 45; check for n ≤ 20]</span><br><span class="rs-statut">Status : reproduced by a400466.py on 4 December 2026. Printed line : <code>2, 3, 4, 4, 4, 9, 4, 7, 8, 15, 4, 24, 4, 27, 16, 28, 8, 81, 4, 104</code>. Script : <a href="https://anibal-amiot.com/code/a400466.html">a400466.py</a>.</span></li>
 </ul>
 <h2 id="citer-en">Cite this work</h2>
-<p class="rs-citation">Amiot, Anibal Edelberto (2026). Number of subsets of Z/nZ closed under negation and doubling: terms to n = 200 and program (version 1.0). Zenodo. https://doi.org/10.5281/zenodo.22991227</p>
+<p class="rs-citation">Amiot, Anibal Edelberto (2026). Number of subsets of Z/nZ closed under negation and doubling: terms to n = 200 and program (version 1.0.1). Zenodo. https://doi.org/10.5281/zenodo.25062297</p>
 <dl class="rs-citer">
 <dt>Author</dt><dd>Anibal Edelberto Amiot</dd>
 <dt>Title</dt><dd>Number of subsets of Z/nZ closed under negation and doubling: terms to n = 200 and program</dd>
-<dt>Version</dt><dd>1.0</dd>
-<dt>Version DOI</dt><dd><a href="https://doi.org/10.5281/zenodo.22991227">doi:10.5281/zenodo.22991227</a></dd>
-<dt>Licence</dt><dd>CC BY 4.0</dd>
-<dt>Deposit date</dt><dd><time datetime="2026-09-27">September 27, 2026</time></dd>
+<dt>Version</dt><dd>1.0.1</dd>
+<dt>Version DOI</dt><dd><a href="https://doi.org/10.5281/zenodo.25062297">doi:10.5281/zenodo.25062297</a></dd>
+<dt>Licence</dt><dd>CC BY-NC 4.0</dd>
+<dt>Deposit date</dt><dd><time datetime="2026-12-10">December 10, 2026</time></dd>
 </dl>
-<p class="rs-meta">Data from the Zenodo record retrieved on December 9, 2026.</p>
+<p class="rs-meta">Data from the Zenodo record retrieved on December 11, 2026.</p>
 
 </div>
-<p>Licence du texte de cette page : CC BY 4.0. Source des données : <a href="https://anibal-amiot.com/data/resumes.json">data/resumes.json</a>. <a href="https://anibal-amiot.com/travaux/tableau-resultats-scripts.html">Tableau compte → script → sortie attendue</a> · <a href="https://anibal-amiot.com/llms-full.txt">llms-full.txt</a></p>
+<p>Licence du texte de cette page : CC BY-NC 4.0. Source des données : <a href="https://anibal-amiot.com/data/resumes.json">data/resumes.json</a>. <a href="https://anibal-amiot.com/travaux/tableau-resultats-scripts.html">Tableau compte → script → sortie attendue</a> · <a href="https://anibal-amiot.com/llms-full.txt">llms-full.txt</a></p>
 </div></div>
 </main>
 <!-- @main:end -->
@@ -118,15 +118,15 @@
   },
   "description": "a(n) is the number of subsets S of ℤ/nℤ with S = −S and 2S ⊆ S, i.e. of subsets of the levels {0, …, ⌊n/2⌋} closed under j ↦ min(2j mod n, n − 2j mod n). First terms: 2, 3, 4, 4, 4, 9, 4, 7, 8, 15, 4, 24, 4, 27, 16, 28, 8, 81, 4, 104, … For odd n, a(n) = 2^k with k the number of orbits of the group generated by x ↦ 2x and x ↦ −x; for even n, the functional graph carries trees rooted at 0 and, when 3 divides n, at n/3, and is a forest exactly when n = 2^a or 3·2^a. The deposit holds the b-file (n and a(n) for n = 1 to 200) and the program a400466.py. The sequence counts the sub-vocabularies of the axis construction of a 12 × 12 Jacquard pattern system (n = 12).",
   "abstract": "a(n) est le nombre de sous-ensembles S de ℤ/nℤ tels que S = −S et 2S ⊆ S, c'est-à-dire de sous-ensembles des niveaux {0, …, ⌊n/2⌋} stables par j ↦ min(2j mod n, n − 2j mod n). Premiers termes : 2, 3, 4, 4, 4, 9, 4, 7, 8, 15, 4, 24, 4, 27, 16, 28, 8, 81, 4, 104, … Pour n impair, a(n) = 2^k où k est le nombre d'orbites du groupe engendré par x ↦ 2x et x ↦ −x ; pour n pair, le graphe fonctionnel porte des arbres enracinés en 0 et, quand 3 divise n, en n/3, et c'est une forêt exactement quand n = 2^a ou 3·2^a. Le dépôt contient le fichier b (n et a(n) pour n = 1 à 200) et le programme a400466.py. La suite compte les sous-vocabulaires de la construction d'axes d'un système de motifs Jacquard 12 × 12 (n = 12).",
-  "identifier": "https://doi.org/10.5281/zenodo.22991227",
+  "identifier": "https://doi.org/10.5281/zenodo.25062297",
   "sameAs": [
-    "https://doi.org/10.5281/zenodo.22991227",
-    "https://zenodo.org/records/22991227",
+    "https://doi.org/10.5281/zenodo.25062297",
+    "https://zenodo.org/records/25062297",
     "https://doi.org/10.5281/zenodo.22991226"
   ],
-  "license": "https://creativecommons.org/licenses/by/4.0/",
-  "copyrightNotice": "CC BY 4.0 (données) ; AGPL-3.0 (code)",
-  "dateModified": "2026-09-27",
+  "license": "https://creativecommons.org/licenses/by-nc/4.0/",
+  "copyrightNotice": "CC BY-NC 4.0 (données) ; AGPL-3.0 (code)",
+  "dateModified": "2026-12-10",
   "datePublished": "2026-09-27",
   "isBasedOn": [
     "https://anibal-amiot.com/travaux/doublement-modulo-n.html",

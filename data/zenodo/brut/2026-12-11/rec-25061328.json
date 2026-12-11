@@ -1,0 +1,256 @@
+{
+ "created": "2026-12-11T17:26:55.914142+00:00",
+ "modified": "2026-12-11T17:40:32.427512+00:00",
+ "id": 25061328,
+ "conceptrecid": "22967584",
+ "doi": "10.5281/zenodo.25061328",
+ "conceptdoi": "10.5281/zenodo.22967584",
+ "doi_url": "https://doi.org/10.5281/zenodo.25061328",
+ "metadata": {
+  "title": "Parity Figures as Moiré: What Is Exact and What Is Not",
+  "doi": "10.5281/zenodo.25061328",
+  "publication_date": "2026-12-10",
+  "description": "<p>A short note placing the parity construction of [A] (doi:10.5281/zenodo.22965031) inside the established theory of moiré (Amidror), and separating three statements usually run together. (1) The parity figure of a union of band systems is exactly the multiplicative moiré of square gratings of transmittance ±1: exclusive-or on {0,1} is multiplication on {±1}. (2) Two printed transparencies laid on one another do not produce it: they produce the conjunction of two {0,1} gratings, which differs from the parity on 108 cells of 144 for every pair of first-generation families. (3) Two gratings of linear-polariser strips at 0°/90° do produce it, complemented, exactly (Malus's law: XNOR = 1 − XOR). (4) The doubling homothety of [A] is the second harmonic of the cosine carrier whose level sets are the axes, not of the square-wave figures, which have odd harmonics only. Every claim is checked by a script on the published axis catalogue. Nothing new is proved; no grating was printed and no polariser cut. The measurement suggested — two polariser gratings cut from the first-generation families, viewed against a light box — would show the fifteen images of the loom of [O] (doi:10.5281/zenodo.22986529), minus their tints, one pair at a time.</p><p><strong>Licences.</strong> Text and figures: CC BY-NC 4.0. Code: AGPL v3; commercial licence on request.</p><p><strong>Version 1.0.1.</strong> References [A] and [O] corrected (deposit title and concept DOIs); licence line aligned with the record. No claim changed.</p>\n<p><strong>Author.</strong> Anibal Edelberto Amiot &mdash; ORCID 0009-0002-6414-9448 &mdash; Wikidata Q141191562 &mdash; <a href=\"https://anibal-amiot.com/\">anibal-amiot.com</a>. Page on the author's site: <a href=\"https://anibal-amiot.com/travaux/parity-figures-as-moire/\">https://anibal-amiot.com/travaux/parity-figures-as-moire/</a>.</p>",
+  "access_right": "open",
+  "creators": [
+   {
+    "name": "Amiot, Anibal Edelberto",
+    "affiliation": "Independent researcher",
+    "orcid": "0009-0002-6414-9448"
+   }
+  ],
+  "keywords": [
+   "moiré",
+   "multiplicative moiré",
+   "parity figures",
+   "square gratings",
+   "polarisation moiré",
+   "Jacquard weaving",
+   "harmonics",
+   "Amidror"
+  ],
+  "related_identifiers": [
+   {
+    "identifier": "10.5281/zenodo.22965031",
+    "relation": "isReferencedBy",
+    "resource_type": "publication-preprint",
+    "scheme": "doi"
+   },
+   {
+    "identifier": "10.5281/zenodo.22966838",
+    "relation": "isReferencedBy",
+    "resource_type": "publication-preprint",
+    "scheme": "doi"
+   },
+   {
+    "identifier": "10.5281/zenodo.22945021",
+    "relation": "isDocumentedBy",
+    "resource_type": "publication-report",
+    "scheme": "doi"
+   },
+   {
+    "identifier": "10.5281/zenodo.22722485",
+    "relation": "isReferencedBy",
+    "resource_type": "publication-book",
+    "scheme": "doi"
+   },
+   {
+    "identifier": "https://github.com/anibaledel/livreedhermes",
+    "relation": "isSupplementedBy",
+    "resource_type": "software",
+    "scheme": "url"
+   },
+   {
+    "identifier": "https://anibal-amiot.com/travaux/parity-figures-as-moire/",
+    "relation": "isDocumentedBy",
+    "scheme": "url"
+   },
+   {
+    "identifier": "https://anibal-amiot.com/travaux/moire.html",
+    "relation": "isDocumentedBy",
+    "resource_type": "other",
+    "scheme": "url"
+   },
+   {
+    "identifier": "10.5281/zenodo.22967584",
+    "relation": "isVersionOf",
+    "resource_type": "publication-preprint",
+    "scheme": "doi"
+   },
+   {
+    "identifier": "10.5281/zenodo.22986645",
+    "relation": "isNewVersionOf",
+    "resource_type": "publication-preprint",
+    "scheme": "doi"
+   }
+  ],
+  "version": "1.0.2",
+  "language": "eng",
+  "custom": {
+   "code:codeRepository": "https://github.com/anibaledel/livreedhermes"
+  },
+  "resource_type": {
+   "title": "Preprint",
+   "type": "publication",
+   "subtype": "preprint"
+  },
+  "alternate_identifiers": [
+   {
+    "identifier": "Q141191562"
+   }
+  ],
+  "license": {
+   "id": "cc-by-nc-4.0"
+  },
+  "relations": {
+   "version": [
+    {
+     "index": 2,
+     "is_last": true,
+     "parent": {
+      "pid_type": "recid",
+      "pid_value": "22967584"
+     }
+    }
+   ]
+  },
+  "notes": "<p><span><span>Code sous licence AGPL v3. Licence commerciale&nbsp;: anibaledel@gmail.com</span></span></p>\n\nLicence changed to CC BY-NC 4.0 from this version. Earlier versions remain available under the licence they carried."
+ },
+ "title": "Parity Figures as Moiré: What Is Exact and What Is Not",
+ "links": {
+  "self": "https://zenodo.org/api/records/25061328",
+  "self_html": "https://zenodo.org/records/25061328",
+  "preview_html": "https://zenodo.org/records/25061328?preview=1",
+  "doi": "https://doi.org/10.5281/zenodo.25061328",
+  "self_doi": "https://doi.org/10.5281/zenodo.25061328",
+  "self_doi_html": "https://zenodo.org/doi/10.5281/zenodo.25061328",
+  "reserve_doi": "https://zenodo.org/api/records/25061328/draft/pids/doi",
+  "parent": "https://zenodo.org/api/records/22967584",
+  "parent_html": "https://zenodo.org/records/22967584",
+  "parent_doi": "https://doi.org/10.5281/zenodo.22967584",
+  "parent_doi_html": "https://zenodo.org/doi/10.5281/zenodo.22967584",
+  "self_iiif_manifest": "https://zenodo.org/api/iiif/record:25061328/manifest",
+  "self_iiif_sequence": "https://zenodo.org/api/iiif/record:25061328/sequence/default",
+  "files": "https://zenodo.org/api/records/25061328/files",
+  "media_files": "https://zenodo.org/api/records/25061328/media-files",
+  "thumbnails": {
+   "10": "https://zenodo.org/api/iiif/record:25061328:parity-as-moire.pdf/full/%5E10,/0/default.jpg",
+   "50": "https://zenodo.org/api/iiif/record:25061328:parity-as-moire.pdf/full/%5E50,/0/default.jpg",
+   "100": "https://zenodo.org/api/iiif/record:25061328:parity-as-moire.pdf/full/%5E100,/0/default.jpg",
+   "250": "https://zenodo.org/api/iiif/record:25061328:parity-as-moire.pdf/full/%5E250,/0/default.jpg",
+   "750": "https://zenodo.org/api/iiif/record:25061328:parity-as-moire.pdf/full/%5E750,/0/default.jpg",
+   "1200": "https://zenodo.org/api/iiif/record:25061328:parity-as-moire.pdf/full/%5E1200,/0/default.jpg"
+  },
+  "latest": "https://zenodo.org/api/records/25061328/versions/latest",
+  "latest_html": "https://zenodo.org/records/25061328/latest",
+  "versions": "https://zenodo.org/api/records/25061328/versions",
+  "draft": "https://zenodo.org/api/records/25061328/draft",
+  "access_links": "https://zenodo.org/api/records/25061328/access/links",
+  "access_grants": "https://zenodo.org/api/records/25061328/access/grants",
+  "access_users": "https://zenodo.org/api/records/25061328/access/users",
+  "access_request": "https://zenodo.org/api/records/25061328/access/request",
+  "access": "https://zenodo.org/api/records/25061328/access",
+  "communities": "https://zenodo.org/api/records/25061328/communities",
+  "communities-suggestions": "https://zenodo.org/api/records/25061328/communities-suggestions",
+  "request_deletion": "https://zenodo.org/api/records/25061328/request-deletion",
+  "file_modification": "https://zenodo.org/api/records/25061328/file-modification",
+  "quota_increase": "https://zenodo.org/api/records/25061328/quota-increase",
+  "requests": "https://zenodo.org/api/records/25061328/requests"
+ },
+ "updated": "2026-12-11T17:40:32.427512+00:00",
+ "recid": "25061328",
+ "revision": 4,
+ "files": [
+  {
+   "id": "283445d0-4462-410e-a9d3-95e934cb0df0",
+   "key": "common.py",
+   "size": 2600,
+   "checksum": "md5:d799fa02b17d7f901d73411a12579929",
+   "links": {
+    "self": "https://zenodo.org/api/records/25061328/files/common.py/content"
+   }
+  },
+  {
+   "id": "ca748e58-70c5-49b3-a291-2d223cfdd73b",
+   "key": "codes_cles.py",
+   "size": 2474,
+   "checksum": "md5:ab4869c4015170886a84dfb4e99d254f",
+   "links": {
+    "self": "https://zenodo.org/api/records/25061328/files/codes_cles.py/content"
+   }
+  },
+  {
+   "id": "667e0dd0-9536-4594-84ab-46dcb55ec741",
+   "key": "parity-as-moire.pdf",
+   "size": 90245,
+   "checksum": "md5:6f5159970b3463beab3630fa02daedf5",
+   "links": {
+    "self": "https://zenodo.org/api/records/25061328/files/parity-as-moire.pdf/content"
+   }
+  },
+  {
+   "id": "6d2bce78-2f72-400f-8e7b-4db8a67969d3",
+   "key": "moire.log",
+   "size": 980,
+   "checksum": "md5:a7d8f79e7a167a4fad8b3e72f7d1a57e",
+   "links": {
+    "self": "https://zenodo.org/api/records/25061328/files/moire.log/content"
+   }
+  },
+  {
+   "id": "cf91524e-557d-4203-ac30-7696582005fe",
+   "key": "catalogue-axes.json",
+   "size": 24424,
+   "checksum": "md5:caccd7a5f58b527277798b2f10afbc94",
+   "links": {
+    "self": "https://zenodo.org/api/records/25061328/files/catalogue-axes.json/content"
+   }
+  },
+  {
+   "id": "347563b2-390b-4b07-87e8-ebaf06a2aed4",
+   "key": "parity-as-moire.md",
+   "size": 6320,
+   "checksum": "md5:5041dc5c8392b2f45c91953a799a97d6",
+   "links": {
+    "self": "https://zenodo.org/api/records/25061328/files/parity-as-moire.md/content"
+   }
+  },
+  {
+   "id": "14c57b6a-bc88-4359-87d6-dbdcf473d747",
+   "key": "zenodo-metadata.json",
+   "size": 2654,
+   "checksum": "md5:caeaa747f379581ab44e94ccd268d14d",
+   "links": {
+    "self": "https://zenodo.org/api/records/25061328/files/zenodo-metadata.json/content"
+   }
+  },
+  {
+   "id": "057626d4-06ce-4bd7-a5cf-5e0192947bd9",
+   "key": "moire.py",
+   "size": 2389,
+   "checksum": "md5:e363c7385755892a07e742818cc5b7af",
+   "links": {
+    "self": "https://zenodo.org/api/records/25061328/files/moire.py/content"
+   }
+  }
+ ],
+ "swh": {},
+ "owners": [
+  {
+   "id": "1839585"
+  }
+ ],
+ "status": "published",
+ "stats": {
+  "downloads": 80,
+  "unique_downloads": 80,
+  "views": 45,
+  "unique_views": 42,
+  "version_downloads": 0,
+  "version_unique_downloads": 0,
+  "version_unique_views": 0,
+  "version_views": 0
+ },
+ "state": "done",
+ "submitted": true
+}

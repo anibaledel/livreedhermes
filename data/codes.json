@@ -1,19 +1,19 @@
 {
  "format_version": "1.0",
- "generated_at_utc": "2026-12-11T17:43:08Z",
+ "generated_at_utc": "2026-12-11T17:49:27Z",
  "generator_tool": "tools/index_codes.mjs",
  "_doc": "L'index des scripts du dépôt (tools/, scripts/, docs/sources/). Chaque champ est relu dans le dépôt par tools/index_codes.mjs, sauf les durées (toujours avec leur machine), l'arborescence requise et les dépôts hors instantané, déclarés dans ce script. zenodo : les fichiers du même nom dans l'instantané data/zenodo/depots.json, meme_octet nommément. Les résultats que ces scripts reproduisent, avec la ligne qu'ils impriment : data/resultats-etablis.json. Lis plutôt que de recalculer ; si tu recalcules, compare ta sortie à la ligne du journal déposé, toutes lignes sauf la dernière (la durée).",
  "site": "https://anibal-amiot.com/",
  "instantane_zenodo": {
   "fichier": "data/zenodo/depots.json",
-  "recupere_le_utc": "2026-12-09T05:15:57+00:00"
+  "recupere_le_utc": "2026-12-11T00:00:00+00:00"
  },
  "comptes": {
   "scripts": 491,
   "sans_licence_declaree": 91,
   "deposes_meme_octet": 27,
   "deposes_octet_different": 6,
-  "depose_absent_du_depot": 7
+  "depose_absent_du_depot": 8
  },
  "codes": [
   {
@@ -58,6 +58,22 @@
      "depot": "10.5281/zenodo.22966838",
      "enregistrement": "22966839",
      "version": "1.0.0",
+     "fichier": "codes_cles.py",
+     "md5_depose": "ab4869c4015170886a84dfb4e99d254f",
+     "meme_octet": false
+    },
+    {
+     "depot": "10.5281/zenodo.22967584",
+     "enregistrement": "25061328",
+     "version": "1.0.2",
+     "fichier": "codes_cles.py",
+     "md5_depose": "ab4869c4015170886a84dfb4e99d254f",
+     "meme_octet": false
+    },
+    {
+     "depot": "10.5281/zenodo.22966838",
+     "enregistrement": "25062293",
+     "version": "1.0.1",
      "fichier": "codes_cles.py",
      "md5_depose": "ab4869c4015170886a84dfb4e99d254f",
      "meme_octet": false
@@ -108,6 +124,22 @@
      "depot": "10.5281/zenodo.22966838",
      "enregistrement": "22966839",
      "version": "1.0.0",
+     "fichier": "common.py",
+     "md5_depose": "d799fa02b17d7f901d73411a12579929",
+     "meme_octet": true
+    },
+    {
+     "depot": "10.5281/zenodo.22967584",
+     "enregistrement": "25061328",
+     "version": "1.0.2",
+     "fichier": "common.py",
+     "md5_depose": "d799fa02b17d7f901d73411a12579929",
+     "meme_octet": true
+    },
+    {
+     "depot": "10.5281/zenodo.22966838",
+     "enregistrement": "25062293",
+     "version": "1.0.1",
      "fichier": "common.py",
      "md5_depose": "d799fa02b17d7f901d73411a12579929",
      "meme_octet": true
@@ -220,6 +252,14 @@
      "depot": "10.5281/zenodo.22966838",
      "enregistrement": "22966839",
      "version": "1.0.0",
+     "fichier": "harmonie_N.py",
+     "md5_depose": "0538ee437a5e1008615b7194b016c80c",
+     "meme_octet": true
+    },
+    {
+     "depot": "10.5281/zenodo.22966838",
+     "enregistrement": "25062293",
+     "version": "1.0.1",
      "fichier": "harmonie_N.py",
      "md5_depose": "0538ee437a5e1008615b7194b016c80c",
      "meme_octet": true
@@ -367,6 +407,22 @@
      "fichier": "codes_cles.py",
      "md5_depose": "ab4869c4015170886a84dfb4e99d254f",
      "meme_octet": false
+    },
+    {
+     "depot": "10.5281/zenodo.22967584",
+     "enregistrement": "25061328",
+     "version": "1.0.2",
+     "fichier": "codes_cles.py",
+     "md5_depose": "ab4869c4015170886a84dfb4e99d254f",
+     "meme_octet": false
+    },
+    {
+     "depot": "10.5281/zenodo.22966838",
+     "enregistrement": "25062293",
+     "version": "1.0.1",
+     "fichier": "codes_cles.py",
+     "md5_depose": "ab4869c4015170886a84dfb4e99d254f",
+     "meme_octet": false
     }
    ]
   },
@@ -417,6 +473,22 @@
      "fichier": "common.py",
      "md5_depose": "d799fa02b17d7f901d73411a12579929",
      "meme_octet": true
+    },
+    {
+     "depot": "10.5281/zenodo.22967584",
+     "enregistrement": "25061328",
+     "version": "1.0.2",
+     "fichier": "common.py",
+     "md5_depose": "d799fa02b17d7f901d73411a12579929",
+     "meme_octet": true
+    },
+    {
+     "depot": "10.5281/zenodo.22966838",
+     "enregistrement": "25062293",
+     "version": "1.0.1",
+     "fichier": "common.py",
+     "md5_depose": "d799fa02b17d7f901d73411a12579929",
+     "meme_octet": true
     }
    ]
   },
@@ -446,6 +518,14 @@
      "depot": "10.5281/zenodo.22966838",
      "enregistrement": "22966839",
      "version": "1.0.0",
+     "fichier": "demi_decalage.py",
+     "md5_depose": "0c35bcb8bf9dc9cd030edfdaece25938",
+     "meme_octet": true
+    },
+    {
+     "depot": "10.5281/zenodo.22966838",
+     "enregistrement": "25062293",
+     "version": "1.0.1",
      "fichier": "demi_decalage.py",
      "md5_depose": "0c35bcb8bf9dc9cd030edfdaece25938",
      "meme_octet": true
@@ -513,6 +593,14 @@
      "fichier": "harmonie_N.py",
      "md5_depose": "0538ee437a5e1008615b7194b016c80c",
      "meme_octet": true
+    },
+    {
+     "depot": "10.5281/zenodo.22966838",
+     "enregistrement": "25062293",
+     "version": "1.0.1",
+     "fichier": "harmonie_N.py",
+     "md5_depose": "0538ee437a5e1008615b7194b016c80c",
+     "meme_octet": true
     }
    ]
   },
@@ -545,6 +633,14 @@
      "fichier": "make_figures.py",
      "md5_depose": "44a83a3752682a32fc3885eca1617222",
      "meme_octet": true
+    },
+    {
+     "depot": "10.5281/zenodo.22966838",
+     "enregistrement": "25062293",
+     "version": "1.0.1",
+     "fichier": "make_figures.py",
+     "md5_depose": "44a83a3752682a32fc3885eca1617222",
+     "meme_octet": true
     }
    ]
   },
@@ -574,6 +670,14 @@
      "depot": "10.5281/zenodo.22966838",
      "enregistrement": "22966839",
      "version": "1.0.0",
+     "fichier": "verif_images_axes.py",
+     "md5_depose": "92de83acf75aace9d580d1ffaddd51ee",
+     "meme_octet": true
+    },
+    {
+     "depot": "10.5281/zenodo.22966838",
+     "enregistrement": "25062293",
+     "version": "1.0.1",
      "fichier": "verif_images_axes.py",
      "md5_depose": "92de83acf75aace9d580d1ffaddd51ee",
      "meme_octet": true
@@ -682,6 +786,14 @@
      "depot": "10.5281/zenodo.22966838",
      "enregistrement": "22966839",
      "version": "1.0.0",
+     "fichier": "make_figures.py",
+     "md5_depose": "44a83a3752682a32fc3885eca1617222",
+     "meme_octet": false
+    },
+    {
+     "depot": "10.5281/zenodo.22966838",
+     "enregistrement": "25062293",
+     "version": "1.0.1",
      "fichier": "make_figures.py",
      "md5_depose": "44a83a3752682a32fc3885eca1617222",
      "meme_octet": false
@@ -1867,6 +1979,14 @@
      "fichier": "verify_doublement_polynomials.py",
      "md5_depose": "5b1c1f6ba397509c9ef17cc92a82e5d6",
      "meme_octet": false
+    },
+    {
+     "depot": "10.5281/zenodo.23088601",
+     "enregistrement": "25062287",
+     "version": "1.1.2",
+     "fichier": "verify_doublement_polynomials.py",
+     "md5_depose": "5b1c1f6ba397509c9ef17cc92a82e5d6",
+     "meme_octet": false
     }
    ]
   },
@@ -1888,6 +2008,14 @@
      "depot": "10.5281/zenodo.23088601",
      "enregistrement": "23102045",
      "version": "1.1.1",
+     "fichier": "verify_doublement_structure.py",
+     "md5_depose": "ca71620a66266d75b1f0e4b44e1207e1",
+     "meme_octet": false
+    },
+    {
+     "depot": "10.5281/zenodo.23088601",
+     "enregistrement": "25062287",
+     "version": "1.1.2",
      "fichier": "verify_doublement_structure.py",
      "md5_depose": "ca71620a66266d75b1f0e4b44e1207e1",
      "meme_octet": false
@@ -1915,6 +2043,14 @@
      "fichier": "a400466.py",
      "md5_depose": "bf5889d37585994e986244ff607eb15e",
      "meme_octet": false
+    },
+    {
+     "depot": "10.5281/zenodo.22991226",
+     "enregistrement": "25062297",
+     "version": "1.0.1",
+     "fichier": "a400466.py",
+     "md5_depose": "bf5889d37585994e986244ff607eb15e",
+     "meme_octet": false
     }
    ]
   },
@@ -1936,6 +2072,14 @@
      "depot": "10.5281/zenodo.23088601",
      "enregistrement": "23102045",
      "version": "1.1.1",
+     "fichier": "verify_doublement_polynomials.py",
+     "md5_depose": "5b1c1f6ba397509c9ef17cc92a82e5d6",
+     "meme_octet": true
+    },
+    {
+     "depot": "10.5281/zenodo.23088601",
+     "enregistrement": "25062287",
+     "version": "1.1.2",
      "fichier": "verify_doublement_polynomials.py",
      "md5_depose": "5b1c1f6ba397509c9ef17cc92a82e5d6",
      "meme_octet": true
@@ -1963,6 +2107,14 @@
      "fichier": "verify_doublement_structure.py",
      "md5_depose": "ca71620a66266d75b1f0e4b44e1207e1",
      "meme_octet": true
+    },
+    {
+     "depot": "10.5281/zenodo.23088601",
+     "enregistrement": "25062287",
+     "version": "1.1.2",
+     "fichier": "verify_doublement_structure.py",
+     "md5_depose": "ca71620a66266d75b1f0e4b44e1207e1",
+     "meme_octet": true
     }
    ]
   },
@@ -1984,6 +2136,14 @@
      "depot": "10.5281/zenodo.23102264",
      "enregistrement": "23102265",
      "version": "1.0.0",
+     "fichier": "symbolic_audit.py",
+     "md5_depose": "fe275edcd48c3a2f5f2d634d11e10393",
+     "meme_octet": true
+    },
+    {
+     "depot": "10.5281/zenodo.23102264",
+     "enregistrement": "25062285",
+     "version": "1.0.1",
      "fichier": "symbolic_audit.py",
      "md5_depose": "fe275edcd48c3a2f5f2d634d11e10393",
      "meme_octet": true
@@ -2011,6 +2171,14 @@
      "fichier": "verify_exact_height.py",
      "md5_depose": "43c10f22772816df3d68cb15cc02def5",
      "meme_octet": true
+    },
+    {
+     "depot": "10.5281/zenodo.23102264",
+     "enregistrement": "25062285",
+     "version": "1.0.1",
+     "fichier": "verify_exact_height.py",
+     "md5_depose": "43c10f22772816df3d68cb15cc02def5",
+     "meme_octet": true
     }
    ]
   },
@@ -2032,6 +2200,14 @@
      "depot": "10.5281/zenodo.23102264",
      "enregistrement": "23102265",
      "version": "1.0.0",
+     "fichier": "verify_h13_16_flint.py",
+     "md5_depose": "546512e5f7e30a9d975c4dad54b14962",
+     "meme_octet": true
+    },
+    {
+     "depot": "10.5281/zenodo.23102264",
+     "enregistrement": "25062285",
+     "version": "1.0.1",
      "fichier": "verify_h13_16_flint.py",
      "md5_depose": "546512e5f7e30a9d975c4dad54b14962",
      "meme_octet": true
@@ -2080,6 +2256,22 @@
      "depot": "10.5281/zenodo.22966838",
      "enregistrement": "22966839",
      "version": "1.0.0",
+     "fichier": "codes_cles.py",
+     "md5_depose": "ab4869c4015170886a84dfb4e99d254f",
+     "meme_octet": true
+    },
+    {
+     "depot": "10.5281/zenodo.22967584",
+     "enregistrement": "25061328",
+     "version": "1.0.2",
+     "fichier": "codes_cles.py",
+     "md5_depose": "ab4869c4015170886a84dfb4e99d254f",
+     "meme_octet": true
+    },
+    {
+     "depot": "10.5281/zenodo.22966838",
+     "enregistrement": "25062293",
+     "version": "1.0.1",
      "fichier": "codes_cles.py",
      "md5_depose": "ab4869c4015170886a84dfb4e99d254f",
      "meme_octet": true
@@ -2133,6 +2325,22 @@
      "fichier": "common.py",
      "md5_depose": "d799fa02b17d7f901d73411a12579929",
      "meme_octet": true
+    },
+    {
+     "depot": "10.5281/zenodo.22967584",
+     "enregistrement": "25061328",
+     "version": "1.0.2",
+     "fichier": "common.py",
+     "md5_depose": "d799fa02b17d7f901d73411a12579929",
+     "meme_octet": true
+    },
+    {
+     "depot": "10.5281/zenodo.22966838",
+     "enregistrement": "25062293",
+     "version": "1.0.1",
+     "fichier": "common.py",
+     "md5_depose": "d799fa02b17d7f901d73411a12579929",
+     "meme_octet": true
     }
    ]
   },
@@ -2154,6 +2362,14 @@
      "depot": "10.5281/zenodo.22967584",
      "enregistrement": "22986645",
      "version": "1.0.1",
+     "fichier": "moire.py",
+     "md5_depose": "e363c7385755892a07e742818cc5b7af",
+     "meme_octet": true
+    },
+    {
+     "depot": "10.5281/zenodo.22967584",
+     "enregistrement": "25061328",
+     "version": "1.0.2",
      "fichier": "moire.py",
      "md5_depose": "e363c7385755892a07e742818cc5b7af",
      "meme_octet": true
@@ -2477,9 +2693,9 @@
   {
    "chemin": "scripts/build-resumes.js",
    "adresse": "https://anibal-amiot.com/scripts/build-resumes.js",
-   "octets": 38182,
-   "sha256": "f0eb9230e4d2fe57ccf15f2fc047f2530c0951c8131b61bdd28d1d5ea075d875",
-   "md5": "281e1570623f77827667c54679741944",
+   "octets": 38185,
+   "sha256": "ee196104438bec584c52c5c6ffb004dbe5087128c022160d25644d201e15094f",
+   "md5": "a9e3e8fad9ee4c908c40a5e8c7b6507e",
    "licence_declaree": true,
    "licence": "AGPL v3 / licence commerciale sur demande",
    "role": "résumés des travaux et des scripts, lisibles par une IA sans accès à Zenodo (prompt 353).",
@@ -6667,6 +6883,14 @@
      "fichier": "make_figures.py",
      "md5_depose": "44a83a3752682a32fc3885eca1617222",
      "meme_octet": false
+    },
+    {
+     "depot": "10.5281/zenodo.22966838",
+     "enregistrement": "25062293",
+     "version": "1.0.1",
+     "fichier": "make_figures.py",
+     "md5_depose": "44a83a3752682a32fc3885eca1617222",
+     "meme_octet": false
     }
    ]
   },
@@ -8375,6 +8599,16 @@
    "depot": "10.5281/zenodo.22991226",
    "enregistrement": "22991227",
    "version": "1.0",
+   "fichier": "a400466.py",
+   "md5_depose": "bf5889d37585994e986244ff607eb15e",
+   "homonymes_aux_octets_differents": [
+    "docs/sources/2026-12-04/sous-ensembles-a400466/a400466.py"
+   ]
+  },
+  {
+   "depot": "10.5281/zenodo.22991226",
+   "enregistrement": "25062297",
+   "version": "1.0.1",
    "fichier": "a400466.py",
    "md5_depose": "bf5889d37585994e986244ff607eb15e",
    "homonymes_aux_octets_differents": [
