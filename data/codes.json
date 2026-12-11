@@ -1,6 +1,6 @@
 {
  "format_version": "1.0",
- "generated_at_utc": "2026-12-09T15:07:28Z",
+ "generated_at_utc": "2026-12-11T17:43:08Z",
  "generator_tool": "tools/index_codes.mjs",
  "_doc": "L'index des scripts du dépôt (tools/, scripts/, docs/sources/). Chaque champ est relu dans le dépôt par tools/index_codes.mjs, sauf les durées (toujours avec leur machine), l'arborescence requise et les dépôts hors instantané, déclarés dans ce script. zenodo : les fichiers du même nom dans l'instantané data/zenodo/depots.json, meme_octet nommément. Les résultats que ces scripts reproduisent, avec la ligne qu'ils impriment : data/resultats-etablis.json. Lis plutôt que de recalculer ; si tu recalcules, compare ta sortie à la ligne du journal déposé, toutes lignes sauf la dernière (la durée).",
  "site": "https://anibal-amiot.com/",
@@ -9,7 +9,7 @@
   "recupere_le_utc": "2026-12-09T05:15:57+00:00"
  },
  "comptes": {
-  "scripts": 492,
+  "scripts": 491,
   "sans_licence_declaree": 91,
   "deposes_meme_octet": 27,
   "deposes_octet_different": 6,
@@ -7568,21 +7568,6 @@
    "role": "parmi des spectres de sons (réels ou synthétiques), lesquels répondent au critère « unified », et que valent-ils face au corpus (prompt 327).",
    "lit": [],
    "ecrit": [],
-   "durees": [],
-   "arborescence_requise": null,
-   "zenodo": []
-  },
-  {
-   "chemin": "tools/statuts_depots.py",
-   "adresse": "https://anibal-amiot.com/tools/statuts_depots.py",
-   "octets": 17992,
-   "sha256": "9dbc13ad17376e719293a1e72feabcfaaaad92b9214803ca233292c11c499102",
-   "md5": "04744fce0208e95a7323de052841d58f",
-   "licence_declaree": true,
-   "licence": "SPDX-License-Identifier: AGPL-3.0-only",
-   "role": "Copyright (C) 2026 Anibal Edelberto Amiot Date des travaux : 4 décembre 2026 statuts_depots.py — tableau « dépôt / soumission » de tous les travaux (prompt 383).",
-   "lit": [],
-   "ecrit": null,
    "durees": [],
    "arborescence_requise": null,
    "zenodo": []
