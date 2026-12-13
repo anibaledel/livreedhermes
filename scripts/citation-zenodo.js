@@ -45,6 +45,45 @@ function exportCitation(f, l) {
   return `<details class="rs-export"><summary>${S}</summary>\n<pre class="rs-bibtex" lang="en">${esc(bib)}</pre>\n<pre class="rs-ris" lang="en">${esc(ris)}</pre>\n</details>\n`;
 }
 
+// Les autres versions d'un même concept, lues dans les réponses brutes du dernier instantané (rec-*.json, champ conceptrecid) :
+// une version qui n'y figure pas n'est pas listée, rien n'est reconstitué.
+const BRUT = (() => {
+  const base = path.join(__dirname, '..', 'data', 'zenodo', 'brut');
+  const dossiers = fs.readdirSync(base).filter((n) => /^\d{4}-\d{2}-\d{2}$/.test(n)).sort();
+  const dossier = path.join(base, dossiers[dossiers.length - 1]);
+  const parConcept = new Map();
+  for (const f of fs.readdirSync(dossier).filter((n) => /^rec-\d+\.json$/.test(n))) {
+    const r = JSON.parse(fs.readFileSync(path.join(dossier, f), 'utf8'));
+    const c = String(r.conceptrecid || '');
+    if (!c || !r.metadata || String(r.id) === c) continue; // la fiche portant l'identifiant du concept est un alias de la dernière version, pas une version
+    if (!parConcept.has(c)) parConcept.set(c, []);
+    parConcept.get(c).push({ id: String(r.id), version: r.metadata.version || null, date: r.metadata.publication_date, licence: (r.metadata.license && r.metadata.license.id) || null });
+  }
+  return parConcept;
+})();
+
+function blocAnterieures(doiConcept, doiVersion, l) {
+  if (!doiConcept || !doiVersion) return '';
+  const toutes = BRUT.get(String(doiConcept).replace(/^.*zenodo\./, '')) || [];
+  const courant = String(doiVersion).replace(/^.*zenodo\./, '');
+  const cur = toutes.find((v) => v.id === courant);
+  if (!cur) return '';
+  const T = {
+    fr: { ant: 'Versions antérieures', plus: 'Version plus récente', sans: 'sans numéro de version', v: 'version', note: "Versions présentes dans l'instantané des fiches Zenodo ; une version absente de l'instantané n'est pas listée." },
+    en: { ant: 'Earlier versions', plus: 'Newer version', sans: 'no version number', v: 'version', note: 'Versions present in the Zenodo records snapshot; a version missing from the snapshot is not listed.' },
+    es: { ant: 'Versiones anteriores', plus: 'Versión más reciente', sans: 'sin número de versión', v: 'versión', note: 'Versiones presentes en la instantánea de las fichas de Zenodo; una versión ausente no se lista. (traducción para revisar)' },
+    th: { ant: 'เวอร์ชันก่อนหน้า', plus: 'เวอร์ชันที่ใหม่กว่า', sans: 'ไม่มีหมายเลขเวอร์ชัน', v: 'เวอร์ชัน', note: 'เวอร์ชันที่มีอยู่ในสำเนาหน้า Zenodo ที่บันทึกไว้ เวอร์ชันที่ไม่อยู่ในสำเนาจะไม่แสดง (แปลรอการตรวจทาน)' },
+  }[l];
+  const ordre = (a, b) => (b.date + b.id).localeCompare(a.date + a.id);
+  const ligne = (v) => `<li>${v.version ? `${T.v} ${esc(v.version)}` : T.sans}, <time datetime="${v.date}">${dateLongue(v.date, l)}</time> — <a href="https://doi.org/10.5281/zenodo.${v.id}">doi:10.5281/zenodo.${v.id}</a>${v.licence ? ` (${esc((LICENCES[v.licence] || v.licence).replace(/ \(la fiche.*$/, ''))})` : ''}</li>`;
+  const avant = toutes.filter((v) => v.id !== courant && (v.date + v.id) < (cur.date + cur.id)).sort(ordre);
+  const apres = toutes.filter((v) => v.id !== courant && (v.date + v.id) > (cur.date + cur.id)).sort(ordre);
+  let out = '';
+  if (apres.length) out += `<p class="rs-meta">${T.plus} : ${apres.map((v) => `<a href="https://doi.org/10.5281/zenodo.${v.id}">doi:10.5281/zenodo.${v.id}</a> (${v.version ? esc(v.version) : T.sans}, ${dateLongue(v.date, l)})`).join(' ; ')}</p>\n`;
+  if (avant.length) out += `<details class="rs-anterieures"><summary>${T.ant} (${avant.length})</summary>\n<ul class="rs-liste">\n${avant.map(ligne).join('\n')}\n</ul>\n<p class="rs-meta">${T.note}</p>\n</details>\n`;
+  return out;
+}
+
 // le bloc « Citer ce travail » : auteur, titre, DOI de version, licence, date
 function blocCiter(doiVersion, l, opts = {}) {
   const f = fiche(doiVersion);
@@ -62,4 +101,4 @@ function blocCiter(doiVersion, l, opts = {}) {
   const ligne = `Amiot, Anibal Edelberto (${an}). ${esc(f.titre)} ${f.version ? ` (${({ fr: 'version', en: 'version', es: 'versión', th: 'เวอร์ชัน' })[l]} ${esc(f.version)})` : ''}. Zenodo. https://doi.org/${f.doi}`;
   return `<h2 id="citer${l === 'fr' ? '' : '-' + l}">${T.h}</h2>\n${note}<p class="rs-citation">${ligne}</p>\n<dl class="rs-citer">\n<dt>${T.auteur}</dt><dd>Anibal Edelberto Amiot</dd>\n<dt>${T.titre}</dt><dd>${esc(f.titre)}</dd>\n<dt>${T.version}</dt><dd>${f.version ? esc(f.version) : '—'}</dd>\n<dt>${T.doi}</dt><dd><a href="https://doi.org/${f.doi}">doi:${f.doi}</a></dd>\n<dt>${T.licence}</dt><dd>${f.licence ? esc(f.licence) : '—'}</dd>\n<dt>${T.date}</dt><dd><time datetime="${f.date}">${dateLongue(f.date, l)}</time></dd>\n</dl>\n${exportCitation(f, l)}<p class="rs-meta">${T.rel}</p>\n`;
 }
-module.exports = { fiche, ligneVersionDate, blocCiter, RELEVE, dateLongue };
+module.exports = { fiche, ligneVersionDate, blocCiter, blocAnterieures, RELEVE, dateLongue };
