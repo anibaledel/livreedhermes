@@ -3468,7 +3468,7 @@
         "premiere": null,
         "version": "2026-11-05"
       },
-      "licence": "texte CC BY 4.0 ; code AGPL-3.0 ; données et fichiers engendrés CC BY-NC 4.0 (fiche Zenodo)",
+      "licence": "texte CC BY 4.0 ; code AGPL-3.0 ; données et fichiers engendrés CC BY-NC 4.0 (fiche Zenodo) — version historique : ces licences sont celles affichées par la fiche Zenodo de la version 2.20 (5 novembre 2026), conservée telle que publiée ; les textes publiés depuis le site sont sous CC BY-NC 4.0 (voir la page des licences)",
       "resume": {
         "fr": "Article compagnon sur les unified patterns, version 2.20 déposée sur Zenodo le 5 novembre 2026 (versions 2.18 et 2.19 conservées dans le dépôt). Un motif de 12 × 12 est dit unifié si le translaté d'une demi-période (six cases dans les deux directions) revient à échanger ses deux images génératrices ; la définition de l'auteur est « pattern équilibré avec demi-décalage ». La règle s'étend aux ordres 18 et 30 par les tiers sectoriels : l'octant est partagé par des rayons issus du centre, et dans chaque secteur les trois teintes occupent trois aires égales. La version 2.20 étend la section 24 (stabilisateur par translation XOR du corpus directionnel de 379 920 motifs à l'ordre 30, équilibre du losange entier aux ordres source 18, 30 et 42, partition du corpus équilibré d'ordre 18 en 858 familles de 256 motifs) et ajoute une expérience d'écoute, sonification calculée et non mesure physique. Les comptes finis valent dans les domaines énoncés ; ils ne classent ni tous les motifs ni tous les carrés magiques. Les comptes des ordres 18 et 30 sont des comptes de l'auteur : aucun script du dépôt ne les reproduit à la date du 9 décembre 2026. Le manuscrit v0.30, distinct, n'est pas public.",
         "en": "Companion article on unified patterns, version 2.20 deposited on Zenodo on 5 November 2026 (versions 2.18 and 2.19 kept in the deposit). A 12 × 12 pattern is called unified if translating by half a period (six cells in both directions) amounts to exchanging its two generating images; the author's definition is 'a balanced pattern with half-shift'. The rule extends to orders 18 and 30 through sector thirds: the octant is divided by rays from the centre, and in each sector the three tints occupy three equal areas. Version 2.20 extends Section 24 (the XOR-translation stabiliser of the directional corpus of 379,920 patterns at order 30, whole-diamond balance at source orders 18, 30 and 42, the partition of the order-18 balanced corpus into 858 families of 256 patterns) and adds a listening experiment, a computed sonification and not a physical measurement. The finite counts hold within the stated domains; they classify neither all patterns nor all magic squares. The counts at orders 18 and 30 are the author's counts: no script of the repository reproduces them as of 9 December 2026. Manuscript v0.30, which is distinct, is not public."
@@ -9033,7 +9033,7 @@
       "type": "article",
       "schema": "ScholarlyArticle",
       "titre": {
-        "fr": "Réalisation à tout ordre pair et symétrie colorée de parité simple des carrés magiques (Even-Order Realisation and Singly Even Colour Symmetry of Magic Squares)",
+        "fr": "Réalisation en ordre pair et symétrie des couleurs des carrés magiques d'ordre simplement pair (Even-Order Realisation and Singly Even Colour Symmetry of Magic Squares)",
         "en": "Even-Order Realisation and Singly Even Colour Symmetry of Magic Squares"
       },
       "statut": {
@@ -9084,6 +9084,39 @@
             "fr": "ordres singulièrement pairs de 6 à 30",
             "en": "singly even orders from 6 to 30"
           }
+        },
+        {
+          "texte": {
+            "fr": "524 288 figures périodiques à l'ordre 18, dont 17 984 régulières par lignes",
+            "en": "524,288 periodic figures at order 18, of which 17,984 row-regular"
+          },
+          "statut": "auteur",
+          "corpus": {
+            "fr": "figures d'appariement périodiques, révision 226 (théorème 5, section 7)",
+            "en": "periodic pairing figures, revision 226 (Theorem 5, Section 7)"
+          }
+        },
+        {
+          "texte": {
+            "fr": "fibre complète d'une figure régulière à l'ordre 18 : 2²⁷·992³ = 131 022 203 612 299 264 par réflexion",
+            "en": "complete fibre of a regular figure at order 18: 2²⁷·992³ = 131,022,203,612,299,264 per reflection"
+          },
+          "statut": "auteur",
+          "corpus": {
+            "fr": "figure régulière par lignes à l'ordre 18, révision 226 (supplément S4)",
+            "en": "row-regular figure at order 18, revision 226 (Supplement S4)"
+          }
+        },
+        {
+          "texte": {
+            "fr": "65 536 sources à deux graines à l'ordre 18 (32 768 à réflexion commune, 1 024 avec recouvrement uniforme)",
+            "en": "65,536 two-seed sources at order 18 (32,768 with common reflection, 1,024 with uniform covering)"
+          },
+          "statut": "auteur",
+          "corpus": {
+            "fr": "champ 3 × 3 de blocs d'ordre 6, révision 226 (supplément S3)",
+            "en": "3 × 3 field of order-6 blocks, revision 226 (Supplement S3)"
+          }
         }
       ],
       "termes": [
@@ -9101,7 +9134,9 @@
         "croix_fibres"
       ],
       "a_completer": [
-        "précision de l'auteur : cette révision n'est pas le manuscrit en évaluation à Mathematics Magazine, qui est la v3.5 (voir croix-ansee-mm)"
+        "précision de l'auteur : cette révision n'est pas le manuscrit en évaluation à Mathematics Magazine, qui est la v3.5 (voir croix-ansee-mm)",
+        "rév. 226 : les décomptes ajoutés (524 288, 17 984, fibre à l'ordre 18, 65 536) sont ceux du texte ; ils ont été relancés le 13 déc. 2026 avec le paquet de vérification du dépôt 25062284 (cinq contrôles réussis) mais ce paquet n'est pas dans le dépôt du site : à rattacher à data/scripts.json",
+        "rév. 226 : la traduction française du titre (« Réalisation en ordre pair et symétrie des couleurs des carrés magiques d'ordre simplement pair ») est celle de l'auteur, du 13 déc. 2026 ; le résumé et les réponses françaises restent à relire"
       ],
       "questions": [
         {
@@ -9127,7 +9162,7 @@
           "lexique": [
             "croix-ansee"
           ],
-          "source": "rev223-en.md (dépôt 24706412), n° 1"
+          "source": "révision 226 (11 déc. 2026, dépôt 25062284), question reprise de la rév. 223 (n° 1) et vérifiée sur le texte de la rév. 226"
         },
         {
           "id": "q-002",
@@ -9152,7 +9187,7 @@
           "lexique": [
             "croix-ansee"
           ],
-          "source": "rev223-en.md (dépôt 24706412), n° 2"
+          "source": "révision 226 (11 déc. 2026, dépôt 25062284), question reprise de la rév. 223 (n° 2) et vérifiée sur le texte de la rév. 226"
         },
         {
           "id": "q-003",
@@ -9175,7 +9210,7 @@
           },
           "scripts": [],
           "lexique": [],
-          "source": "rev223-en.md (dépôt 24706412), n° 3"
+          "source": "révision 226 (11 déc. 2026, dépôt 25062284), question reprise de la rév. 223 (n° 3) et vérifiée sur le texte de la rév. 226"
         },
         {
           "id": "q-004",
@@ -9198,7 +9233,7 @@
           },
           "scripts": [],
           "lexique": [],
-          "source": "rev223-en.md (dépôt 24706412), n° 4"
+          "source": "révision 226 (11 déc. 2026, dépôt 25062284), question reprise de la rév. 223 (n° 4) et vérifiée sur le texte de la rév. 226"
         },
         {
           "id": "q-005",
@@ -9221,7 +9256,7 @@
           },
           "scripts": [],
           "lexique": [],
-          "source": "rev223-en.md (dépôt 24706412), n° 5"
+          "source": "révision 226 (11 déc. 2026, dépôt 25062284), question reprise de la rév. 223 (n° 5) et vérifiée sur le texte de la rév. 226"
         },
         {
           "id": "q-006",
@@ -9244,7 +9279,7 @@
           },
           "scripts": [],
           "lexique": [],
-          "source": "rev223-en.md (dépôt 24706412), n° 6"
+          "source": "révision 226 (11 déc. 2026, dépôt 25062284), question reprise de la rév. 223 (n° 6) et vérifiée sur le texte de la rév. 226"
         },
         {
           "id": "q-007",
@@ -9267,7 +9302,7 @@
           },
           "scripts": [],
           "lexique": [],
-          "source": "rev223-en.md (dépôt 24706412), n° 7"
+          "source": "révision 226 (11 déc. 2026, dépôt 25062284), question reprise de la rév. 223 (n° 7) et vérifiée sur le texte de la rév. 226"
         },
         {
           "id": "q-008",
@@ -9292,7 +9327,7 @@
           "lexique": [
             "loi-du-tiers"
           ],
-          "source": "rev223-en.md (dépôt 24706412), n° 8",
+          "source": "révision 226 (11 déc. 2026, dépôt 25062284), question reprise de la rév. 223 (n° 8) et vérifiée sur le texte de la rév. 226",
           "variantes": {
             "fr": [
               "Quelle condition donne trois aires égales ?"
@@ -9320,7 +9355,7 @@
           },
           "scripts": [],
           "lexique": [],
-          "source": "rev223-en.md (dépôt 24706412), n° 9"
+          "source": "révision 226 (11 déc. 2026, dépôt 25062284), question reprise de la rév. 223 (n° 9) et vérifiée sur le texte de la rév. 226"
         },
         {
           "id": "q-010",
@@ -9343,7 +9378,7 @@
           },
           "scripts": [],
           "lexique": [],
-          "source": "rev223-en.md (dépôt 24706412), n° 10"
+          "source": "révision 226 (11 déc. 2026, dépôt 25062284), question reprise de la rév. 223 (n° 10) et vérifiée sur le texte de la rév. 226"
         },
         {
           "id": "q-011",
@@ -9366,7 +9401,7 @@
           },
           "scripts": [],
           "lexique": [],
-          "source": "rev223-en.md (dépôt 24706412), n° 11"
+          "source": "révision 226 (11 déc. 2026, dépôt 25062284), question reprise de la rév. 223 (n° 11) et vérifiée sur le texte de la rév. 226"
         },
         {
           "id": "q-012",
@@ -9389,7 +9424,7 @@
           },
           "scripts": [],
           "lexique": [],
-          "source": "rev223-en.md (dépôt 24706412), n° 12"
+          "source": "révision 226 (11 déc. 2026, dépôt 25062284), question reprise de la rév. 223 (n° 12) et vérifiée sur le texte de la rév. 226"
         },
         {
           "id": "q-013",
@@ -9412,7 +9447,7 @@
           },
           "scripts": [],
           "lexique": [],
-          "source": "rev223-en.md (dépôt 24706412), n° 13"
+          "source": "révision 226 (11 déc. 2026, dépôt 25062284), question reprise de la rév. 223 (n° 13) et vérifiée sur le texte de la rév. 226"
         },
         {
           "id": "q-014",
@@ -9435,7 +9470,7 @@
           },
           "scripts": [],
           "lexique": [],
-          "source": "rev223-en.md (dépôt 24706412), n° 14"
+          "source": "révision 226 (11 déc. 2026, dépôt 25062284), question reprise de la rév. 223 (n° 14) et vérifiée sur le texte de la rév. 226"
         },
         {
           "id": "q-015",
@@ -9460,7 +9495,7 @@
             "croix_audit_run_all"
           ],
           "lexique": [],
-          "source": "rev223-en.md (dépôt 24706412), n° 15",
+          "source": "révision 226 (11 déc. 2026, dépôt 25062284), question reprise de la rév. 223 (n° 15) et vérifiée sur le texte de la rév. 226",
           "variantes": {
             "fr": [
               "Combien de figures d'appariement périodiques à l'ordre 18 ?"
@@ -9493,7 +9528,7 @@
           "lexique": [
             "croix-ansee"
           ],
-          "source": "rev223-en.md (dépôt 24706412), n° 16",
+          "source": "révision 226 (11 déc. 2026, dépôt 25062284), question reprise de la rév. 223 (n° 16) et vérifiée sur le texte de la rév. 226",
           "variantes": {
             "fr": [
               "Combien de carrés magiques d'ordre 6 colorés issus de la croix ansée ?"
@@ -9521,7 +9556,7 @@
           },
           "scripts": [],
           "lexique": [],
-          "source": "rev223-en.md (dépôt 24706412), n° 17"
+          "source": "révision 226 (11 déc. 2026, dépôt 25062284), question reprise de la rév. 223 (n° 17) et vérifiée sur le texte de la rév. 226"
         },
         {
           "id": "q-018",
@@ -9546,7 +9581,7 @@
             "croix_audit_run_all"
           ],
           "lexique": [],
-          "source": "rev223-en.md (dépôt 24706412), n° 18"
+          "source": "révision 226 (11 déc. 2026, dépôt 25062284), question reprise de la rév. 223 (n° 18) et vérifiée sur le texte de la rév. 226"
         },
         {
           "id": "q-019",
@@ -9571,7 +9606,7 @@
             "croix_audit_run_all"
           ],
           "lexique": [],
-          "source": "rev223-en.md (dépôt 24706412), n° 19"
+          "source": "révision 226 (11 déc. 2026, dépôt 25062284), question reprise de la rév. 223 (n° 19) et vérifiée sur le texte de la rév. 226"
         },
         {
           "id": "q-020",
@@ -9596,7 +9631,7 @@
             "croix_audit_run_all"
           ],
           "lexique": [],
-          "source": "rev223-en.md (dépôt 24706412), n° 20"
+          "source": "révision 226 (11 déc. 2026, dépôt 25062284), question reprise de la rév. 223 (n° 20) et vérifiée sur le texte de la rév. 226"
         },
         {
           "id": "q-021",
@@ -9622,7 +9657,7 @@
             "croix_verify_v35"
           ],
           "lexique": [],
-          "source": "rev223-en.md (dépôt 24706412), n° 21"
+          "source": "révision 226 (11 déc. 2026, dépôt 25062284), question reprise de la rév. 223 (n° 21) et vérifiée sur le texte de la rév. 226"
         },
         {
           "id": "q-022",
@@ -9645,7 +9680,7 @@
           },
           "scripts": [],
           "lexique": [],
-          "source": "rev223-en.md (dépôt 24706412), n° 22"
+          "source": "révision 226 (11 déc. 2026, dépôt 25062284), question reprise de la rév. 223 (n° 22) et vérifiée sur le texte de la rév. 226"
         },
         {
           "id": "q-023",
@@ -9670,7 +9705,7 @@
             "croix_audit_run_all"
           ],
           "lexique": [],
-          "source": "rev223-en.md (dépôt 24706412), n° 23"
+          "source": "révision 226 (11 déc. 2026, dépôt 25062284), question reprise de la rév. 223 (n° 23) et vérifiée sur le texte de la rév. 226"
         },
         {
           "id": "q-024",
@@ -9693,7 +9728,7 @@
           },
           "scripts": [],
           "lexique": [],
-          "source": "rev223-en.md (dépôt 24706412), n° 24"
+          "source": "révision 226 (11 déc. 2026, dépôt 25062284), question reprise de la rév. 223 (n° 24) et vérifiée sur le texte de la rév. 226"
         },
         {
           "id": "q-025",
@@ -9718,7 +9753,7 @@
             "croix_audit_run_all"
           ],
           "lexique": [],
-          "source": "rev223-en.md (dépôt 24706412), n° 25"
+          "source": "révision 226 (11 déc. 2026, dépôt 25062284), question reprise de la rév. 223 (n° 25) et vérifiée sur le texte de la rév. 226"
         },
         {
           "id": "q-026",
@@ -9741,7 +9776,7 @@
           },
           "scripts": [],
           "lexique": [],
-          "source": "rev223-en.md (dépôt 24706412), n° 26"
+          "source": "révision 226 (11 déc. 2026, dépôt 25062284), question reprise de la rév. 223 (n° 26) et vérifiée sur le texte de la rév. 226"
         },
         {
           "id": "q-027",
@@ -9764,7 +9799,7 @@
           },
           "scripts": [],
           "lexique": [],
-          "source": "rev223-en.md (dépôt 24706412), n° 27"
+          "source": "révision 226 (11 déc. 2026, dépôt 25062284), question reprise de la rév. 223 (n° 27) et vérifiée sur le texte de la rév. 226"
         },
         {
           "id": "q-028",
@@ -9778,8 +9813,8 @@
             "en": "Can a magic ansate cross be built at every singly even order?"
           },
           "r": {
-            "fr": "Le programme construction.py du dépôt de scripts 24706382 en construit une aux ordres 6, 10, 14, 18, 22, 26 et 30, sans solveur ni système sur GF(2) : carré bijectif, lignes, colonnes et diagonales magiques, figure conforme, et son complément. Relancé le 4 déc. 2026 ; cela ne démontre rien au-delà de ces sept ordres. Dépôt 24706381.",
-            "en": "The program construction.py of script deposit 24706382 builds one at orders 6, 10, 14, 18, 22, 26 and 30, with no solver and no GF(2) system: bijective square, magic rows, columns and diagonals, conforming figure, and its complement. Rerun on 4 Dec 2026; this proves nothing beyond these seven orders. Deposit 24706381."
+            "fr": "Révision 223 (version antérieure du dépôt ; ce point ne figure plus dans la révision 226) : Le programme construction.py du dépôt de scripts 24706382 en construit une aux ordres 6, 10, 14, 18, 22, 26 et 30, sans solveur ni système sur GF(2) : carré bijectif, lignes, colonnes et diagonales magiques, figure conforme, et son complément. Relancé le 4 déc. 2026 ; cela ne démontre rien au-delà de ces sept ordres. Dépôt 24706381.",
+            "en": "Revision 223 (earlier version of the record; this point is no longer in revision 226): The program construction.py of script deposit 24706382 builds one at orders 6, 10, 14, 18, 22, 26 and 30, with no solver and no GF(2) system: bijective square, magic rows, columns and diagonals, conforming figure, and its complement. Rerun on 4 Dec 2026; this proves nothing beyond these seven orders. Deposit 24706381."
           },
           "statut": {
             "code": "script",
@@ -9789,7 +9824,7 @@
             "croix_construction"
           ],
           "lexique": [],
-          "source": "rev223-en.md (dépôt 24706412), n° 28"
+          "source": "rev223-en.md (dépôt 24706412), n° 28 ; absente de la rév. 226"
         },
         {
           "id": "q-029",
@@ -9803,8 +9838,8 @@
             "en": "What does the fibre count at order ten give?"
           },
           "r": {
-            "fr": "2 048 figures = 2^(m²−3m+1) avec m = 5 ; trois tailles de fibres dont le total recolle exactement (583 454 127 292 416) ; la projection n'est pas uniforme, et les tailles sont entre elles comme 81 : 90 : 100. Programme fibres.py, relancé le 4 déc. 2026.",
-            "en": "2,048 figures = 2^(m²−3m+1) with m = 5; three fibre sizes whose total sews exactly (583,454,127,292,416); the projection is not uniform, and the sizes are in the ratio 81 : 90 : 100. Program fibres.py, rerun on 4 Dec 2026."
+            "fr": "Révision 223 (version antérieure du dépôt ; ce point ne figure plus dans la révision 226) : 2 048 figures = 2^(m²−3m+1) avec m = 5 ; trois tailles de fibres dont le total recolle exactement (583 454 127 292 416) ; la projection n'est pas uniforme, et les tailles sont entre elles comme 81 : 90 : 100. Programme fibres.py, relancé le 4 déc. 2026.",
+            "en": "Revision 223 (earlier version of the record; this point is no longer in revision 226): 2,048 figures = 2^(m²−3m+1) with m = 5; three fibre sizes whose total sews exactly (583,454,127,292,416); the projection is not uniform, and the sizes are in the ratio 81 : 90 : 100. Program fibres.py, rerun on 4 Dec 2026."
           },
           "statut": {
             "code": "script",
@@ -9814,7 +9849,78 @@
             "croix_fibres"
           ],
           "lexique": [],
-          "source": "rev223-en.md (dépôt 24706412), n° 29"
+          "source": "rev223-en.md (dépôt 24706412), n° 29 ; absente de la rév. 226"
+        },
+        {
+          "id": "q-030",
+          "theme": {
+            "fr": "Deux croix, 256 colorations et transports",
+            "en": "Two crosses, 256 colourings and transports",
+            "code": "F"
+          },
+          "q": {
+            "fr": "Comment chacune des 256 sources de la figure 3 est-elle identifiée ?",
+            "en": "How is each of the 256 sources of Figure 3 identified?"
+          },
+          "r": {
+            "fr": "Par l'octet ordonné (f, e, d₀, d₁, d₂, v₀, v₁, v₂) : f choisit la croix, e la diagonale de réflexion (e = 1 : réflexion gauche–droite du représentant principal), d_i le label V (0) ou J (1) de l'orbite diagonale i, v_i le mot local de l'orbite verticale de la ligne i (BBVV ou VVBB si d est J, RRJJ ou JJRR si d est V). Le fichier figure3-concordance.csv (256 lignes) relie chaque position de la figure aux identifiants historique et généré, qui ne sont pas des paramètres de construction. Supplément S5.",
+            "en": "By the ordered octet (f, e, d₀, d₁, d₂, v₀, v₁, v₂): f picks the cross, e the reflection diagonal (e = 1: left–right reflection of the principal representative), d_i the label V (0) or J (1) of diagonal orbit i, v_i the local word of the vertical orbit of row i (BBVV or VVBB if d is J, RRJJ or JJRR if d is V). The file figure3-concordance.csv (256 rows) links each figure position to its historical and generated identifiers, which are not construction parameters. Supplement S5."
+          },
+          "statut": {
+            "code": "article",
+            "brut": "[article]"
+          },
+          "scripts": [],
+          "lexique": [
+            "croix-ansee"
+          ],
+          "source": "révision 226 (11 déc. 2026, dépôt 25062284), ajout de la rév. 226"
+        },
+        {
+          "id": "q-031",
+          "theme": {
+            "fr": "Deux croix, 256 colorations et transports",
+            "en": "Two crosses, 256 colourings and transports",
+            "code": "F"
+          },
+          "q": {
+            "fr": "Que construit le supplément S3 à partir de deux graines d'ordre six ?",
+            "en": "What does Supplement S3 build from two order-six seeds?"
+          },
+          "r": {
+            "fr": "Avec deux graines A et T et U = T tourné d'un demi-tour, le champ 3 × 3 de blocs (T U T / U A U) est magique normal à l'ordre dix-huit, avec 54 paires de chaque type et des totaux de couleurs 54, 54, 108, 108 : 256² = 65 536 sorties distinctes, 32 768 avec la même diagonale de réflexion, 1 024 avec en plus un recouvrement uniforme de la même teinte. Le dictionnaire des quarts 3 × 3 compte 496 tuiles ; la famille correspondante a 2^(2t²+t) colorations. Supplément S3.",
+            "en": "With two seeds A and T and U = T turned by a half-turn, the 3 × 3 field of blocks (T U T / U A U) is normal magic at order eighteen, with 54 pairs of each type and colour totals 54, 54, 108, 108: 256² = 65,536 distinct outputs, 32,768 with the same reflection diagonal, 1,024 with in addition a uniform covering in the same tint. The dictionary of 3 × 3 quarters has 496 tiles; the corresponding family has 2^(2t²+t) colourings. Supplement S3."
+          },
+          "statut": {
+            "code": "article",
+            "brut": "[article]"
+          },
+          "scripts": [],
+          "lexique": [],
+          "source": "révision 226 (11 déc. 2026, dépôt 25062284), ajout de la rév. 226"
+        },
+        {
+          "id": "q-032",
+          "theme": {
+            "fr": "Portée, vérification, usage",
+            "en": "Scope, verification, use",
+            "code": "H"
+          },
+          "q": {
+            "fr": "Qu'a-t-on relancé pour la révision 226 ?",
+            "en": "What was rerun for revision 226?"
+          },
+          "r": {
+            "fr": "Le paquet de vérification du dépôt 25062284 (check_dictionary, check_historical, check_full_order18, check_constructions, check_original_scripts) : les cinq contrôles réussissent le 13 décembre 2026. Ils retrouvent les 524 288 figures d'ordre dix-huit (un témoin numérique par figure), les 17 984 figures régulières par lignes, 2 653 profils de degrés verticaux, 23 tailles de fibres complètes (fibre de 131 022 203 612 299 264 à dix-huit par réflexion), les 256 transports canoniques aux ordres 6 à 66 et les 256 sources historiques. Ces contrôles ne sont pas exhaustifs en colorations.",
+            "en": "The verification package of record 25062284 (check_dictionary, check_historical, check_full_order18, check_constructions, check_original_scripts): the five checks pass on 13 December 2026. They recover the 524,288 order-eighteen figures (one numerical witness per figure), the 17,984 row-regular figures, 2,653 vertical-degree profiles, 23 complete-fibre sizes (a fibre of 131,022,203,612,299,264 at eighteen per reflection), the 256 canonical transports at orders 6 to 66 and the 256 historical sources. These checks are not exhaustive in colourings."
+          },
+          "statut": {
+            "code": "article",
+            "brut": "[article]"
+          },
+          "scripts": [],
+          "lexique": [],
+          "source": "révision 226 (11 déc. 2026, dépôt 25062284), ajout de la rév. 226"
         }
       ],
       "mots_cles": [

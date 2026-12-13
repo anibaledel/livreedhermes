@@ -158,6 +158,19 @@ function localiser(fragment, lang) {
   });
 }
 
+// Mention posée sous l'en-tête des pages traduites pour lesquelles aucun relecteur natif n'est passé
+// (décision d'Anibal du 13 décembre 2026) ; une langue se retire de cette liste quand sa relecture est faite.
+const TRADUCTION_AUTO = {
+  es: 'Traducción automática, revisión en curso.',
+  th: 'แปลโดยเครื่อง อยู่ระหว่างการตรวจทาน',
+  zh: '机器翻译，校对进行中。',
+  ru: 'Машинный перевод, вычитка продолжается.',
+  pt: 'Tradução automática, revisão em curso.',
+  hi: 'मशीनी अनुवाद, समीक्षा जारी है।',
+};
+const mentionTraduction = (lang) => (TRADUCTION_AUTO[lang]
+  ? `<p class="other-langs trad-auto" lang="${lang === 'zh' ? 'zh-Hans' : lang}">${TRADUCTION_AUTO[lang]}</p>\n` : '');
+
 function rendre(nom, prefixe, lang = 'fr') {
   // La zone garde son nom (@footer) ; seul le fragment change avec la langue.
   const fragment = nom === 'footer' && FRAGMENTS[`footer-${lang}`] ? `footer-${lang}` : nom;
@@ -169,7 +182,7 @@ function rendre(nom, prefixe, lang = 'fr') {
     .split('{{SKIP}}').join(TEXTE_EVITEMENT[lang])
     .split('{{LIBRE}}').join(LICENCES.ligne[lang] || LICENCES.ligne.en)
     .split('{{LICLIEN}}').join(LICENCES.lien[lang] || LICENCES.lien.en);
-  return zone(nom, corps);
+  return zone(nom, nom === 'header' ? corps + mentionTraduction(lang) : corps);
 }
 
 /* Même principe que rendre(), mais le corps vient de scripts/nav-tiles.js
