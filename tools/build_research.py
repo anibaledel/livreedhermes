@@ -235,7 +235,7 @@ def section(data, code):
                  f'<span class="rs-title">{esc(w["title"])}</span>'
                  f'<span class="rs-summary" lang="{code}">{esc(w["summary_" + code])}</span>'),
                 ("", t["cols"][1], esc(TYPES[w["type"]][i])),
-                ("", t["cols"][2], esc(w["version"])),
+                ("", t["cols"][2], esc(w.get("version") or "—")),
                 ("", t["cols"][3], esc(etat_label(w.get("etat"), code))),
                 ("", t["cols"][4], esc(w[status_key])),
                 ("", t["cols"][5], doi_link(w.get("doi"))),
@@ -293,11 +293,12 @@ def jsonld(data):
             "@id": f"{PAGE_URL}#{w['id']}",
             "name": w["title"],
             "author": {"@id": PERSON_ID},
-            "version": w["version"],
             "dateModified": w["date"],
             "creativeWorkStatus": w["status_en"],
             "url": f"https://doi.org/{w['doi']}" if w.get("doi") else f"{PAGE_URL}#en-{w['id']}",
         }
+        if w.get("version"):
+            el["version"] = w["version"]
         if w.get("doi"):
             el["identifier"] = f"https://doi.org/{w['doi']}"
         if w.get("license"):
@@ -421,7 +422,7 @@ def llms_block(data):
     L.append("")
     for w in data["works"]:
         name = f"[{w['title']}](https://doi.org/{w['doi']})" if w.get("doi") else w["title"]
-        L.append(f"- {name}: {w['version']}, {w['status_en']}" + (f" [state: {etat_label(w.get('etat'), 'en')}]" if w.get("etat") else ""))
+        L.append(f"- {name}: {w.get('version') or '—'}, {w['status_en']}" + (f" [state: {etat_label(w.get('etat'), 'en')}]" if w.get("etat") else ""))
     L.append("")
     if data.get("manuscripts"):
         L.append("## Manuscripts not deposited (public version / working revision / submitted version)")

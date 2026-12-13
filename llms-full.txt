@@ -1571,6 +1571,57 @@ Questions (11) — https://anibal-amiot.com/travaux/compte-rendu-relecture-geo-p
   R : Capacité sans encodeur (les 19 009 536 formes dépassent 2²⁴ mais aucun encodeur ne fait correspondre 24 bits à une forme, et le décodeur n'est pas raccordé au protocole chiffré) ; distances échantillonnées (la distance 18 repose sur un échantillon au voisinage d'une paire, le cas « supports différents » sur 300 tirages construits) ; hors rayon (optimalité appuyée par des témoins déterministes seulement) ; modèle d'erreur (substitutions de teinte, cases déjà repérées, grille orientée) ; reprise (tests d'interruption à deux points, ni panne électrique ni restauration d'une ancienne base). / Capacity without encoder (the 19,009,536 forms exceed 2²⁴ but no encoder maps 24 bits to a form, and the decoder is not connected to the encrypted protocol); sampled distances (distance 18 rests on a sample near a pair, the « different supports » case on 300 constructed draws); outside the radius (optimality supported by deterministic witnesses only); error model (hue substitutions, cells already located, oriented grid); recovery (interruption tests at two points, neither power failure nor restoration of an old database).
   Statut : limite déclarée par l'auteur dans son texte, limites assumées par le dossier
 
+#### Gammes bicolore et tricolore UP : 12 + 24 classes issues de l'ordre 6 et 314 classes d'ordre 12, avec règle des triangles, spectres, code et données / Bicolour and tricolour UP scales: 12 + 24 classes from order 6 and 314 order-12 classes, with the triangle rule, spectra, code and data
+Anibal Edelberto Amiot (ORCID 0009-0002-6414-9448) — Jeu de données — Publié sur Zenodo le 9 décembre 2026 (sans numéro de version sur la fiche) / Published on Zenodo on 9 December 2026 (no version number on the record) — DOI version 10.5281/zenodo.25015733, DOI concept 10.5281/zenodo.25011337 — CC BY-NC 4.0
+https://anibal-amiot.com/travaux/gammes-bicolore-tricolore-up.html
+
+Gammes d'images tricolores (champs UP) et bicolores dérivées des motifs unifiés tricolores 12 × 12 de La Livrée d'Hermès. Règle (décembre 2026) : la case dont la teinte est fixée par le décalage (6,6) est découpée en quatre triangles N, E, S, O ; chaque triangle prend la couleur de la première case non jaune rencontrée dans sa direction (grille torique). Le décalage (6,6) donne alors exactement le négatif. Contenu : 314 classes UP d'ordre 12 (22 historiques, 292 extérieures à la grammaire de référence) en tricolore et bicolore, avec spectres périodiques ; 12 classes nouvelles aux isométries (24 aux translations), 8 références historiques, 96 motifs bicolores nouveaux distincts (négatifs inclus), PNG 1200 px et SVG, script de génération et de vérification, données JSON (64 champs UP normalisés), sommes SHA-256.
+
+Tricolour image scales (UP fields) and bicolour ones derived from the 12 × 12 tricolour unified patterns of La Livrée d'Hermès. Rule (December 2026): the cell whose tint is fixed by the (6,6) shift is cut into four triangles N, E, S, W; each triangle takes the colour of the first non-yellow cell met in its direction (toroidal grid). The (6,6) shift then gives exactly the negative. Contents: 314 order-12 UP classes (22 historical, 292 outside the reference grammar) in tricolour and bicolour, with periodic spectra; 12 new classes under isometries (24 under translations), 8 historical references, 96 distinct new bicolour patterns (negatives included), 1200 px PNG and SVG, generation and verification script, JSON data (64 normalised UP fields), SHA-256 sums.
+
+Nombres :
+- (aucun)
+
+Dépendances : https://anibal-amiot.com/travaux/livree-hermes.html ; https://anibal-amiot.com/travaux/jeu-unifie-96.html
+
+À compléter par l'auteur :
+- aucun nombre de ce dépôt n'est encore relié à un script relancé et à une ligne du journal déposé : à compléter
+- la fiche Zenodo ne porte pas de numéro de version
+
+#### Données des notes sur les UP magiques d'ordre douze : dictionnaires de blocs, solutions, champs tricolores et classes / Data of the notes on magic unified patterns of order twelve: block dictionaries, solutions, tricolour fields and classes
+Anibal Edelberto Amiot (ORCID 0009-0002-6414-9448) — Jeu de données — Publié sur Zenodo le 9 décembre 2026 (sans numéro de version sur la fiche) / Published on Zenodo on 9 December 2026 (no version number on the record) — DOI version 10.5281/zenodo.25018494, DOI concept 10.5281/zenodo.25018493 — CC BY-NC 4.0
+https://anibal-amiot.com/travaux/notes-up12-donnees.html
+
+Données de calcul associées aux notes « Rigidité des équilibres dans les UP magiques d'ordre douze » et « Dictionnaires de blocs de trois et dénombrement des UP magiques d'ordre douze » : blocs orientés, solutions et champs tricolores des branches A↔G, A↔J, G↔J, signatures, classes de motifs, certificats. Fichiers dédupliqués. Les textes et le code sont déposés séparément.
+
+Calculation data associated with the notes 'Balance rigidity in magic Unified Patterns of order twelve' and 'Dictionaries of blocks of three and enumeration of magic unified patterns of order twelve': oriented blocks, solutions and tricolour fields of the branches A↔G, A↔J, G↔J, signatures, pattern classes, certificates. Files are deduplicated. The texts and the code are deposited separately.
+
+Nombres :
+- (aucun)
+
+Dépendances : https://anibal-amiot.com/travaux/livree-hermes.html ; https://anibal-amiot.com/travaux/jeu-unifie-96.html ; https://anibal-amiot.com/travaux/notes-up12-code.html
+
+À compléter par l'auteur :
+- aucun nombre de ce dépôt n'est encore relié à un script relancé et à une ligne du journal déposé : à compléter
+- la fiche Zenodo ne porte pas de numéro de version
+
+#### Code des notes sur les UP magiques d'ordre douze : générateurs, vérificateurs et contre-vérifications / Code of the notes on magic unified patterns of order twelve: generators, verifiers and cross-checks
+Anibal Edelberto Amiot (ORCID 0009-0002-6414-9448) — Code — Publié sur Zenodo le 9 décembre 2026 (sans numéro de version sur la fiche) / Published on Zenodo on 9 December 2026 (no version number on the record) — DOI version 10.5281/zenodo.25018496, DOI concept 10.5281/zenodo.25018495 — AGPL-3.0-only
+https://anibal-amiot.com/travaux/notes-up12-code.html
+
+Scripts Python (NumPy, SymPy) des notes sur les UP magiques d'ordre douze : génération exacte par signatures, treize sommes, lemmes, témoin, réduction à 24/25 coordonnées, énumérations et contre-vérifications. Les scripts lisent les données du dépôt de données associé (même arborescence).
+
+Python scripts (NumPy, SymPy) of the notes on magic unified patterns of order twelve: exact generation by signatures, thirteen sums, lemmas, witness, reduction to 24/25 coordinates, enumerations and cross-checks. The scripts read the data of the associated data deposit (same tree).
+
+Nombres :
+- (aucun)
+
+Dépendances : https://anibal-amiot.com/travaux/livree-hermes.html ; https://anibal-amiot.com/travaux/jeu-unifie-96.html ; https://anibal-amiot.com/travaux/notes-up12-donnees.html
+
+À compléter par l'auteur :
+- aucun nombre de ce dépôt n'est encore relié à un script relancé et à une ligne du journal déposé : à compléter
+- la fiche Zenodo ne porte pas de numéro de version
+
 #### Scripts
 - check_six_levels.py — Construit les 512 grilles de la grammaire à six niveaux (8 paires, 512 mots) et vérifie l'équilibre 48/48/48 et le demi-décalage par transposition. Commande : python3 check_six_levels.py (dossier article-v0.16/dossier-v0.14). SHA-256 51d668b694e5d67e6d184e2c115ca4b78623724c1005e66858765fce4d7dd5d4. https://anibal-amiot.com/code/check_six_levels.html ; texte brut https://anibal-amiot.com/code/raw/check_six_levels.py
 - verify_quotients.py — Compte les classes des 512 grilles sous le demi-décalage σ, sous le renommage des teintes et sous le groupe Γ (8 symétries du carré × σ × S3). Commande : python3 verify_quotients.py (dossier article-v0.16/scripts). SHA-256 ccf241a883624b013a8a50a1afc2021dae016c3553f339ece0579dd93ca0f1f4. https://anibal-amiot.com/code/verify_quotients.html ; texte brut https://anibal-amiot.com/code/raw/verify_quotients.py
