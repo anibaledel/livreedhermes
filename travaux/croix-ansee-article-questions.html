@@ -1,5 +1,5 @@
 <!DOCTYPE html><html lang="fr"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Questions : Réalisation à tout ordre pair et symétrie colorée de parité simple des carrés magiques (Even-Order Realisation and Singly Even Colour Symmetry of Magic Squares) — Anibal Amiot</title><meta name="description" content="29 questions sur « Réalisation à tout ordre pair et symétrie colorée de parité simple des carrés magiques (Even-Order Realisation and Singly Even Colour Symmetry of Magic Squares) » (Anibal Edelberto Amiot, ORCID 0009-0002-6414-9448) : définitions, comptes, preuves, limites, avec statut et script.">
+<title>Questions : Réalisation en ordre pair et symétrie des couleurs des carrés magiques d&#39;ordre simplement pair (Even-Order Realisation and Singly Even Colour Symmetry of Magic Squares) — Anibal Amiot</title><meta name="description" content="32 questions sur « Réalisation en ordre pair et symétrie des couleurs des carrés magiques d&#39;ordre simplement pair (Even-Order Realisation and Singly Even Colour Symmetry of Magic Squares) » (Anibal Edelberto Amiot, ORCID 0009-0002-6414-9448) : définitions, comptes, preuves, limites, avec statut et script.">
 <link rel="canonical" href="https://anibal-amiot.com/travaux/croix-ansee-article-questions.html"><meta name="author" content="Anibal Edelberto Amiot"><link rel="stylesheet" href="/style.css"><link rel="stylesheet" href="/assets/resumes.css">
 <!-- @head-icons:start — engendré depuis includes/, ne pas éditer ici (voir scripts/build-header.js) -->
 <link rel="icon" href="../favicon.ico" sizes="32x32">
@@ -21,8 +21,8 @@
 <!-- @main:start -->
 <main id="contenu">
 <div class="profile-body"><div class="profile-section">
-<h1>Questions sur « Réalisation à tout ordre pair et symétrie colorée de parité simple des carrés magiques (Even-Order Realisation and Singly Even Colour Symmetry of Magic Squares) »</h1>
-<p><strong>Auteur</strong> : Anibal Edelberto Amiot (<a href="https://orcid.org/0009-0002-6414-9448">ORCID 0009-0002-6414-9448</a>) · <strong>Travail</strong> : <a href="https://anibal-amiot.com/travaux/croix-ansee-article.html">Réalisation à tout ordre pair et symétrie colorée de parité simple des carrés magiques (Even-Order Realisation and Singly Even Colour Symmetry of Magic Squares)</a> (Publié sur Zenodo, révision 226 du 11 décembre 2026, en anglais ; le titre a changé (« The Ansate Cross: Even-Order Realisation and Singly Even Colour Symmetry » jusqu&#39;à la révision 223) ; les révisions antérieures, dont la 223, restent dans les versions précédentes du dépôt) · <strong>Dépôt Zenodo (DOI)</strong> : <a href="https://doi.org/10.5281/zenodo.25062284">10.5281/zenodo.25062284</a> · 29 questions, une par énoncé. Chaque réponse porte son statut (prouvé dans l'article, reproduit par un script et la date, rappelé d'un autre travail, rapporté, ouvert). Ce qui manque est signalé « à compléter par l'auteur » sur la page du travail.</p>
+<h1>Questions sur « Réalisation en ordre pair et symétrie des couleurs des carrés magiques d&#39;ordre simplement pair (Even-Order Realisation and Singly Even Colour Symmetry of Magic Squares) »</h1>
+<p><strong>Auteur</strong> : Anibal Edelberto Amiot (<a href="https://orcid.org/0009-0002-6414-9448">ORCID 0009-0002-6414-9448</a>) · <strong>Travail</strong> : <a href="https://anibal-amiot.com/travaux/croix-ansee-article.html">Réalisation en ordre pair et symétrie des couleurs des carrés magiques d&#39;ordre simplement pair (Even-Order Realisation and Singly Even Colour Symmetry of Magic Squares)</a> (Publié sur Zenodo, révision 226 du 11 décembre 2026, en anglais ; le titre a changé (« The Ansate Cross: Even-Order Realisation and Singly Even Colour Symmetry » jusqu&#39;à la révision 223) ; les révisions antérieures, dont la 223, restent dans les versions précédentes du dépôt) · <strong>Dépôt Zenodo (DOI)</strong> : <a href="https://doi.org/10.5281/zenodo.25062284">10.5281/zenodo.25062284</a> · 32 questions, une par énoncé. Chaque réponse porte son statut (prouvé dans l'article, reproduit par un script et la date, rappelé d'un autre travail, rapporté, ouvert). Ce qui manque est signalé « à compléter par l'auteur » sur la page du travail.</p>
 <h2>Objet et résultat principal</h2>
 <h3 id="q-001">Que démontre l&#39;article sur la croix ansée ?</h3>
 <p>Quatre lectures numériques d&#39;une grille donnent un cadre commun pour construire des carrés magiques d&#39;ordre pair à partir d&#39;appariements complémentaires prescrits : théorème de réalisation suffisante, puis sélection par compatibilité locale, réflexion de couleur et équilibre géométrique. Aux ordres singulièrement pairs, l&#39;équilibre force n = 6t, t impair. Résumé, §1.</p>
@@ -89,6 +89,12 @@
 <h3 id="q-020">256 est-il la taille des fibres complètes ?</h3>
 <p>Non : 256 est constant dans la famille canonique, ce n&#39;est pas la taille des fibres complètes. Une autre famille à miroirs synchronisés compte 2^(q²+7) colorations quand t = 2q − 1, soit 2 048 à dix-huit. §6.</p>
 <p class="rs-statut">Statut : reproduit par le script nommé, relancé le 4 décembre 2026 depuis le paquet de scripts v1.1 : <a href="https://anibal-amiot.com/code/croix_audit_run_all.html">run_all.py</a> · <a href="https://anibal-amiot.com/travaux/croix-ansee-article-questions.html#q-020">lien vers cette question</a></p>
+<h3 id="q-030">Comment chacune des 256 sources de la figure 3 est-elle identifiée ?</h3>
+<p>Par l&#39;octet ordonné (f, e, d₀, d₁, d₂, v₀, v₁, v₂) : f choisit la croix, e la diagonale de réflexion (e = 1 : réflexion gauche–droite du représentant principal), d_i le label V (0) ou J (1) de l&#39;orbite diagonale i, v_i le mot local de l&#39;orbite verticale de la ligne i (BBVV ou VVBB si d est J, RRJJ ou JJRR si d est V). Le fichier figure3-concordance.csv (256 lignes) relie chaque position de la figure aux identifiants historique et généré, qui ne sont pas des paramètres de construction. Supplément S5.</p>
+<p class="rs-statut">Statut : énoncé de l&#39;article · Lexique : <a href="https://anibal-amiot.com/lexique.html#croix-ansee">croix ansée</a> · <a href="https://anibal-amiot.com/travaux/croix-ansee-article-questions.html#q-030">lien vers cette question</a></p>
+<h3 id="q-031">Que construit le supplément S3 à partir de deux graines d&#39;ordre six ?</h3>
+<p>Avec deux graines A et T et U = T tourné d&#39;un demi-tour, le champ 3 × 3 de blocs (T U T / U A U) est magique normal à l&#39;ordre dix-huit, avec 54 paires de chaque type et des totaux de couleurs 54, 54, 108, 108 : 256² = 65 536 sorties distinctes, 32 768 avec la même diagonale de réflexion, 1 024 avec en plus un recouvrement uniforme de la même teinte. Le dictionnaire des quarts 3 × 3 compte 496 tuiles ; la famille correspondante a 2^(2t²+t) colorations. Supplément S3.</p>
+<p class="rs-statut">Statut : énoncé de l&#39;article · <a href="https://anibal-amiot.com/travaux/croix-ansee-article-questions.html#q-031">lien vers cette question</a></p>
 <h2>Recouvrement monochrome et fibres</h2>
 <h3 id="q-021">Combien de sources ont un recouvrement antipodal monochrome ?</h3>
 <p>64 des 256 : deux teintes de recouvrement, deux figures, deux diagonales de réflexion et 2³ choix locaux. Elles forment seize classes de miroir, ou huit après identification de la complémentation. §6.</p>
@@ -113,15 +119,18 @@
 <p>Non : aucune priorité n&#39;est revendiquée pour chaque exemple individuel ; les paires complémentaires sont classiques, la classification porte sur des appariements prescrits et des ensembles de valeurs locales fixés dans le modèle à quatre lectures, en coordonnées fixes, non sur tous les carrés magiques. §1, §8.</p>
 <p class="rs-statut">Statut : énoncé de l&#39;article · <a href="https://anibal-amiot.com/travaux/croix-ansee-article-questions.html#q-027">lien vers cette question</a></p>
 <h3 id="q-028">Peut-on construire une croix ansée magique à tout ordre singulièrement pair ?</h3>
-<p>Le programme construction.py du dépôt de scripts 24706382 en construit une aux ordres 6, 10, 14, 18, 22, 26 et 30, sans solveur ni système sur GF(2) : carré bijectif, lignes, colonnes et diagonales magiques, figure conforme, et son complément. Relancé le 4 déc. 2026 ; cela ne démontre rien au-delà de ces sept ordres. Dépôt 24706381.</p>
+<p>Révision 223 (version antérieure du dépôt ; ce point ne figure plus dans la révision 226) : Le programme construction.py du dépôt de scripts 24706382 en construit une aux ordres 6, 10, 14, 18, 22, 26 et 30, sans solveur ni système sur GF(2) : carré bijectif, lignes, colonnes et diagonales magiques, figure conforme, et son complément. Relancé le 4 déc. 2026 ; cela ne démontre rien au-delà de ces sept ordres. Dépôt 24706381.</p>
 <p class="rs-statut">Statut : reproduit par le script nommé, relancé le 4 décembre 2026 depuis le paquet de scripts v1.1 : <a href="https://anibal-amiot.com/code/croix_construction.html">construction.py</a> · <a href="https://anibal-amiot.com/travaux/croix-ansee-article-questions.html#q-028">lien vers cette question</a></p>
 <h3 id="q-029">Que donne le comptage des fibres à l&#39;ordre dix ?</h3>
-<p>2 048 figures = 2^(m²−3m+1) avec m = 5 ; trois tailles de fibres dont le total recolle exactement (583 454 127 292 416) ; la projection n&#39;est pas uniforme, et les tailles sont entre elles comme 81 : 90 : 100. Programme fibres.py, relancé le 4 déc. 2026.</p>
+<p>Révision 223 (version antérieure du dépôt ; ce point ne figure plus dans la révision 226) : 2 048 figures = 2^(m²−3m+1) avec m = 5 ; trois tailles de fibres dont le total recolle exactement (583 454 127 292 416) ; la projection n&#39;est pas uniforme, et les tailles sont entre elles comme 81 : 90 : 100. Programme fibres.py, relancé le 4 déc. 2026.</p>
 <p class="rs-statut">Statut : reproduit par le script nommé, relancé le 4 décembre 2026 depuis le paquet de scripts v1.1 : <a href="https://anibal-amiot.com/code/croix_fibres.html">fibres.py</a> · <a href="https://anibal-amiot.com/travaux/croix-ansee-article-questions.html#q-029">lien vers cette question</a></p>
+<h3 id="q-032">Qu&#39;a-t-on relancé pour la révision 226 ?</h3>
+<p>Le paquet de vérification du dépôt 25062284 (check_dictionary, check_historical, check_full_order18, check_constructions, check_original_scripts) : les cinq contrôles réussissent le 13 décembre 2026. Ils retrouvent les 524 288 figures d&#39;ordre dix-huit (un témoin numérique par figure), les 17 984 figures régulières par lignes, 2 653 profils de degrés verticaux, 23 tailles de fibres complètes (fibre de 131 022 203 612 299 264 à dix-huit par réflexion), les 256 transports canoniques aux ordres 6 à 66 et les 256 sources historiques. Ces contrôles ne sont pas exhaustifs en colorations.</p>
+<p class="rs-statut">Statut : énoncé de l&#39;article · <a href="https://anibal-amiot.com/travaux/croix-ansee-article-questions.html#q-032">lien vers cette question</a></p>
 <hr>
 <div lang="en">
 <h2>English</h2>
-<p>29 questions, one per statement; each answer carries its status. Author: Anibal Edelberto Amiot (<a href="https://orcid.org/0009-0002-6414-9448">ORCID 0009-0002-6414-9448</a>). Work: <a href="https://anibal-amiot.com/travaux/croix-ansee-article.html">Even-Order Realisation and Singly Even Colour Symmetry of Magic Squares</a>.</p>
+<p>32 questions, one per statement; each answer carries its status. Author: Anibal Edelberto Amiot (<a href="https://orcid.org/0009-0002-6414-9448">ORCID 0009-0002-6414-9448</a>). Work: <a href="https://anibal-amiot.com/travaux/croix-ansee-article.html">Even-Order Realisation and Singly Even Colour Symmetry of Magic Squares</a>.</p>
 <h2>Object and main result</h2>
 <h3 id="en-q-001">What does the article on the ansate cross prove?</h3>
 <p>Four numerical readings of a grid give a common framework for constructing even-order magic squares from prescribed complementary pairings: a sufficient realisation theorem, then the selection imposed by local compatibility, colour reflection and geometric balance. At singly even orders the balance forces n = 6t with t odd. Abstract, §1.</p>
@@ -188,6 +197,12 @@
 <h3 id="en-q-020">Is 256 the size of the complete fibres?</h3>
 <p>No: 256 is constant in the canonical family, not the size of the complete fibres. A different synchronised-mirror family has 2^(q²+7) colourings when t = 2q − 1, i.e. 2,048 at eighteen. §6.</p>
 <p class="rs-statut">Status : reproduced by the named script, rerun on 4 December 2026 from script package v1.1 : <a href="https://anibal-amiot.com/code/croix_audit_run_all.html">run_all.py</a> · <a href="https://anibal-amiot.com/travaux/croix-ansee-article-questions.html#en-q-020">link to this question</a></p>
+<h3 id="en-q-030">How is each of the 256 sources of Figure 3 identified?</h3>
+<p>By the ordered octet (f, e, d₀, d₁, d₂, v₀, v₁, v₂): f picks the cross, e the reflection diagonal (e = 1: left–right reflection of the principal representative), d_i the label V (0) or J (1) of diagonal orbit i, v_i the local word of the vertical orbit of row i (BBVV or VVBB if d is J, RRJJ or JJRR if d is V). The file figure3-concordance.csv (256 rows) links each figure position to its historical and generated identifiers, which are not construction parameters. Supplement S5.</p>
+<p class="rs-statut">Status : statement of the article · Lexicon : <a href="https://anibal-amiot.com/lexique.html#croix-ansee">croix ansée</a> · <a href="https://anibal-amiot.com/travaux/croix-ansee-article-questions.html#en-q-030">link to this question</a></p>
+<h3 id="en-q-031">What does Supplement S3 build from two order-six seeds?</h3>
+<p>With two seeds A and T and U = T turned by a half-turn, the 3 × 3 field of blocks (T U T / U A U) is normal magic at order eighteen, with 54 pairs of each type and colour totals 54, 54, 108, 108: 256² = 65,536 distinct outputs, 32,768 with the same reflection diagonal, 1,024 with in addition a uniform covering in the same tint. The dictionary of 3 × 3 quarters has 496 tiles; the corresponding family has 2^(2t²+t) colourings. Supplement S3.</p>
+<p class="rs-statut">Status : statement of the article · <a href="https://anibal-amiot.com/travaux/croix-ansee-article-questions.html#en-q-031">link to this question</a></p>
 <h2>Monochrome covering and fibres</h2>
 <h3 id="en-q-021">How many sources have a monochrome antipodal covering?</h3>
 <p>64 of the 256: two covering tints, two figures, two reflection diagonals and 2³ local choices. They form sixteen mirror classes, or eight after identifying complementation. §6.</p>
@@ -212,13 +227,15 @@
 <p>No: no priority is claimed for every individual example; complementary pairs are classical, the classification concerns prescribed pairings and fixed local value sets in the four-reading model, in fixed coordinates, not all magic squares. §1, §8.</p>
 <p class="rs-statut">Status : statement of the article · <a href="https://anibal-amiot.com/travaux/croix-ansee-article-questions.html#en-q-027">link to this question</a></p>
 <h3 id="en-q-028">Can a magic ansate cross be built at every singly even order?</h3>
-<p>The program construction.py of script deposit 24706382 builds one at orders 6, 10, 14, 18, 22, 26 and 30, with no solver and no GF(2) system: bijective square, magic rows, columns and diagonals, conforming figure, and its complement. Rerun on 4 Dec 2026; this proves nothing beyond these seven orders. Deposit 24706381.</p>
+<p>Revision 223 (earlier version of the record; this point is no longer in revision 226): The program construction.py of script deposit 24706382 builds one at orders 6, 10, 14, 18, 22, 26 and 30, with no solver and no GF(2) system: bijective square, magic rows, columns and diagonals, conforming figure, and its complement. Rerun on 4 Dec 2026; this proves nothing beyond these seven orders. Deposit 24706381.</p>
 <p class="rs-statut">Status : reproduced by the named script, rerun on 4 December 2026 from script package v1.1 : <a href="https://anibal-amiot.com/code/croix_construction.html">construction.py</a> · <a href="https://anibal-amiot.com/travaux/croix-ansee-article-questions.html#en-q-028">link to this question</a></p>
 <h3 id="en-q-029">What does the fibre count at order ten give?</h3>
-<p>2,048 figures = 2^(m²−3m+1) with m = 5; three fibre sizes whose total sews exactly (583,454,127,292,416); the projection is not uniform, and the sizes are in the ratio 81 : 90 : 100. Program fibres.py, rerun on 4 Dec 2026.</p>
+<p>Revision 223 (earlier version of the record; this point is no longer in revision 226): 2,048 figures = 2^(m²−3m+1) with m = 5; three fibre sizes whose total sews exactly (583,454,127,292,416); the projection is not uniform, and the sizes are in the ratio 81 : 90 : 100. Program fibres.py, rerun on 4 Dec 2026.</p>
 <p class="rs-statut">Status : reproduced by the named script, rerun on 4 December 2026 from script package v1.1 : <a href="https://anibal-amiot.com/code/croix_fibres.html">fibres.py</a> · <a href="https://anibal-amiot.com/travaux/croix-ansee-article-questions.html#en-q-029">link to this question</a></p>
+<h3 id="en-q-032">What was rerun for revision 226?</h3>
+<p>The verification package of record 25062284 (check_dictionary, check_historical, check_full_order18, check_constructions, check_original_scripts): the five checks pass on 13 December 2026. They recover the 524,288 order-eighteen figures (one numerical witness per figure), the 17,984 row-regular figures, 2,653 vertical-degree profiles, 23 complete-fibre sizes (a fibre of 131,022,203,612,299,264 at eighteen per reflection), the 256 canonical transports at orders 6 to 66 and the 256 historical sources. These checks are not exhaustive in colourings.</p>
+<p class="rs-statut">Status : statement of the article · <a href="https://anibal-amiot.com/travaux/croix-ansee-article-questions.html#en-q-032">link to this question</a></p>
 </div>
-<p>Autres langues : <a href="https://anibal-amiot.com/es/preguntas/croix-ansee-article.html" hreflang="es">Español (traducción para revisar)</a> · <a href="https://anibal-amiot.com/th/questions/croix-ansee-article.html" hreflang="th">ไทย (แปลรอการตรวจทาน)</a></p>
 <p><a href="https://anibal-amiot.com/travaux/croix-ansee-article.html">Page du travail</a> · <a href="https://anibal-amiot.com/travaux/questions.html">Toutes les questions</a> · <a href="https://anibal-amiot.com/travaux/mots-cles.html">Mots-clés</a> · <a href="https://anibal-amiot.com/travaux/">Travaux</a></p>
 </div></div>
 </main>
@@ -229,7 +246,7 @@
   "@type": "FAQPage",
   "@id": "https://anibal-amiot.com/travaux/croix-ansee-article-questions.html",
   "url": "https://anibal-amiot.com/travaux/croix-ansee-article-questions.html",
-  "name": "Questions sur Réalisation à tout ordre pair et symétrie colorée de parité simple des carrés magiques (Even-Order Realisation and Singly Even Colour Symmetry of Magic Squares)",
+  "name": "Questions sur Réalisation en ordre pair et symétrie des couleurs des carrés magiques d'ordre simplement pair (Even-Order Realisation and Singly Even Colour Symmetry of Magic Squares)",
   "inLanguage": [
     "fr",
     "en"
@@ -498,7 +515,7 @@
       "answerCount": 1,
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Le programme construction.py du dépôt de scripts 24706382 en construit une aux ordres 6, 10, 14, 18, 22, 26 et 30, sans solveur ni système sur GF(2) : carré bijectif, lignes, colonnes et diagonales magiques, figure conforme, et son complément. Relancé le 4 déc. 2026 ; cela ne démontre rien au-delà de ces sept ordres. Dépôt 24706381."
+        "text": "Révision 223 (version antérieure du dépôt ; ce point ne figure plus dans la révision 226) : Le programme construction.py du dépôt de scripts 24706382 en construit une aux ordres 6, 10, 14, 18, 22, 26 et 30, sans solveur ni système sur GF(2) : carré bijectif, lignes, colonnes et diagonales magiques, figure conforme, et son complément. Relancé le 4 déc. 2026 ; cela ne démontre rien au-delà de ces sept ordres. Dépôt 24706381."
       }
     },
     {
@@ -507,7 +524,34 @@
       "answerCount": 1,
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "2 048 figures = 2^(m²−3m+1) avec m = 5 ; trois tailles de fibres dont le total recolle exactement (583 454 127 292 416) ; la projection n'est pas uniforme, et les tailles sont entre elles comme 81 : 90 : 100. Programme fibres.py, relancé le 4 déc. 2026."
+        "text": "Révision 223 (version antérieure du dépôt ; ce point ne figure plus dans la révision 226) : 2 048 figures = 2^(m²−3m+1) avec m = 5 ; trois tailles de fibres dont le total recolle exactement (583 454 127 292 416) ; la projection n'est pas uniforme, et les tailles sont entre elles comme 81 : 90 : 100. Programme fibres.py, relancé le 4 déc. 2026."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Comment chacune des 256 sources de la figure 3 est-elle identifiée ?",
+      "answerCount": 1,
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Par l'octet ordonné (f, e, d₀, d₁, d₂, v₀, v₁, v₂) : f choisit la croix, e la diagonale de réflexion (e = 1 : réflexion gauche–droite du représentant principal), d_i le label V (0) ou J (1) de l'orbite diagonale i, v_i le mot local de l'orbite verticale de la ligne i (BBVV ou VVBB si d est J, RRJJ ou JJRR si d est V). Le fichier figure3-concordance.csv (256 lignes) relie chaque position de la figure aux identifiants historique et généré, qui ne sont pas des paramètres de construction. Supplément S5."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Que construit le supplément S3 à partir de deux graines d'ordre six ?",
+      "answerCount": 1,
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Avec deux graines A et T et U = T tourné d'un demi-tour, le champ 3 × 3 de blocs (T U T / U A U) est magique normal à l'ordre dix-huit, avec 54 paires de chaque type et des totaux de couleurs 54, 54, 108, 108 : 256² = 65 536 sorties distinctes, 32 768 avec la même diagonale de réflexion, 1 024 avec en plus un recouvrement uniforme de la même teinte. Le dictionnaire des quarts 3 × 3 compte 496 tuiles ; la famille correspondante a 2^(2t²+t) colorations. Supplément S3."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Qu'a-t-on relancé pour la révision 226 ?",
+      "answerCount": 1,
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Le paquet de vérification du dépôt 25062284 (check_dictionary, check_historical, check_full_order18, check_constructions, check_original_scripts) : les cinq contrôles réussissent le 13 décembre 2026. Ils retrouvent les 524 288 figures d'ordre dix-huit (un témoin numérique par figure), les 17 984 figures régulières par lignes, 2 653 profils de degrés verticaux, 23 tailles de fibres complètes (fibre de 131 022 203 612 299 264 à dix-huit par réflexion), les 256 transports canoniques aux ordres 6 à 66 et les 256 sources historiques. Ces contrôles ne sont pas exhaustifs en colorations."
       }
     }
   ]
