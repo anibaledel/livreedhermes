@@ -19,7 +19,6 @@ const ZONE = (z) => `<!-- @${z}:start — engendré depuis includes/, ne pas éd
 const echecs = [];
 const echec = (m) => echecs.push(m);
 
-const ccby = TRAV.depots.filter((d) => d.licence === 'CC BY 4.0').map((d) => d.titre);
 const enonces = (l) => LIC.enonces.map((e) => e[l] || e.en);
 const bloc = (l) => {
   const r = l === 'fr' ? '' : ` <span class="lic-relire">(${esc(LIC.relire[l])})</span>`;
@@ -32,8 +31,7 @@ const tableau = (l) => {
     const url = LIC.licences_urls[r[1]];
     if (url) lic = `<a href="${url}" rel="license noopener">${esc(r[1])}</a>`;
     let cel0 = esc(r[0]);
-    if (i === 2) cel0 += `<br><small>${ccby.map(esc).join(' · ')}</small>`;
-    return `<tr><td>${cel0}</td><td>${lic}</td><td>${esc(r[2])}</td><td>${esc(r[3])}${i < 2 || i === 3 ? ` — <a href="licence-commerciale.html">${esc(t.cols[3])}</a>` : ''}</td></tr>`;
+    return `<tr><td>${cel0}</td><td>${lic}</td><td>${esc(r[2])}</td><td>${esc(r[3])}${i < 3 ? ` — <a href="licence-commerciale.html">${esc(t.cols[3])}</a>` : ''}</td></tr>`;
   }).join('\n');
   return `<section lang="${l}" class="lic-langue">\n<h3>${esc(NOMS[l])}</h3>\n<table class="lic-tab">\n<caption>${esc(t.titre)}</caption>\n<thead><tr>${t.cols.map((c) => `<th scope="col">${esc(c)}</th>`).join('')}</tr></thead>\n<tbody>\n${lignes}\n</tbody>\n</table>\n${l === 'fr' ? '' : `<p class="lic-relire">${esc(LIC.relire[l])}</p>\n`}</section>`;
 };
@@ -67,7 +65,7 @@ const ldPage = (nom, desc, url) => ({ '@context': 'https://schema.org', '@type':
 const pages = {};
 {
   const titre = 'Licences du site : gratuit, accès complet, CC BY-NC';
-  const desc = "Rien à acheter : tout est libre en lecture et en téléchargement. Textes et images CC BY-NC 4.0, articles CC BY 4.0, code AGPL-3.0-only.";
+  const desc = "Rien à acheter : tout est libre en lecture et en téléchargement. Textes, images et articles CC BY-NC 4.0, code AGPL-3.0-only.";
   const url = `${SITE}/licences.html`;
   pages['licences.html'] = `${HEAD(titre, desc, url, ldPage('Licences', desc, url))}
 <h1>Licences</h1>
@@ -77,7 +75,7 @@ ${LIC.langues.map(bloc).join('\n')}
 <h2>Type de contenu, licence, ce qui est permis</h2>
 <p>Chaque ligne renvoie au texte officiel de la licence et à la page <a href="licence-commerciale.html">licence commerciale</a>. Ce tableau ne résume pas le texte des licences : seul le texte officiel fait foi.</p>
 ${['fr', 'en', 'es', 'th'].map(tableau).join('\n')}
-<p>Textes officiels : <a href="${LIC.licences_urls['CC BY-NC 4.0']}" rel="license noopener">CC BY-NC 4.0</a> · <a href="${LIC.licences_urls['CC BY 4.0']}" rel="license noopener">CC BY 4.0</a> · <a href="${LIC.licences_urls['AGPL-3.0-only']}" rel="license noopener">AGPL-3.0</a>. Auteur : Anibal Edelberto Amiot (<a href="${ORCID}">ORCID 0009-0002-6414-9448</a>).</p>
+<p>Textes officiels : <a href="${LIC.licences_urls['CC BY-NC 4.0']}" rel="license noopener">CC BY-NC 4.0</a> · <a href="${LIC.licences_urls['AGPL-3.0-only']}" rel="license noopener">AGPL-3.0</a>. Auteur : Anibal Edelberto Amiot (<a href="${ORCID}">ORCID 0009-0002-6414-9448</a>).</p>
 <p class="lic-pied">© Anibal Edelberto Amiot — <a href="licence-commerciale.html">licence commerciale sur demande</a></p>
 ${FIN}`;
 }
