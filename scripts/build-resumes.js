@@ -158,6 +158,15 @@ function termesHtml(t, l) {
   }).join('\n');
   return items ? `<ul class="rs-liste">\n${items}\n</ul>` : '';
 }
+// la section anglaise : les termes de l'auteur renvoient aux entrées du lexique, qui sont en français (aucune traduction n'est inventée)
+function termesHtmlEn(t) {
+  const items = (t.termes || []).map((a) => {
+    const x = lexParAncre.get(a);
+    if (!x) return '';
+    return `<li><a href="${SITE}/lexique.html#${a}" hreflang="fr"><span lang="fr">${esc(x.name)}</span></a> <span class="rs-statut">(lexicon entry in French; defined by the author, ${dateTxt(x.dateCreated, 'en')})</span></li>`;
+  }).filter(Boolean).join('\n');
+  return items ? `<h2>Author's terms</h2>\n<ul class="rs-liste">\n${items}\n</ul>\n` : '';
+}
 const lienDoi = (d) => (d ? `<a href="${doiUrl(d)}">${d}</a>` : null);
 
 function nombresHtml(t, l, resolus) {
@@ -216,7 +225,7 @@ function pageTravail(t, resolus) {
 ${enTeteHtml(t, 'fr')}<p class="rs-texte" lang="fr">${esc(t.resume.fr)}</p>
 <h2>Nombres clés, chacun avec son corpus et son statut</h2>
 ${nombresHtml(t, 'fr', resolus)}
-${CZ.blocCiter(t.doi_version, 'fr')}<p lang="en"><em>${esc(t.titre.en)}</em></p>
+${CZ.blocCiter(t.doi_version, 'fr')}${CZ.blocAnterieures(t.doi_concept, t.doi_version, 'fr')}<p lang="en"><em>${esc(t.titre.en)}</em></p>
 ${Q.blocTravail(t).fr}
 <h2>Termes de l'auteur</h2>
 ${termesHtml(t, 'fr')}
@@ -231,7 +240,8 @@ ${enTeteHtml(t, 'en')}<h2>Summary</h2>
 <p class="rs-texte">${esc(t.resume.en)}</p>
 <h2>Key numbers, each with its corpus and status</h2>
 ${nombresHtml(t, 'en', resolus)}
-${CZ.blocCiter(t.doi_version, 'en')}${Q.blocTravail(t).en}
+${CZ.blocCiter(t.doi_version, 'en')}${CZ.blocAnterieures(t.doi_concept, t.doi_version, 'en')}${Q.blocTravail(t).en}
+${termesHtmlEn(t)}
 </div>
 <p>Licence du texte de cette page : CC BY-NC 4.0. Source des données : <a href="${SITE}/data/resumes.json">data/resumes.json</a>. <a href="${SITE}/travaux/tableau-resultats-scripts.html">Tableau compte → script → sortie attendue</a> · <a href="${SITE}/llms-full.txt">llms-full.txt</a></p>
 </div></div>

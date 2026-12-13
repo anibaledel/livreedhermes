@@ -1,6 +1,6 @@
 {
  "format_version": "1.0",
- "generated_at_utc": "2026-12-13T12:11:41Z",
+ "generated_at_utc": "2026-12-13T12:22:57Z",
  "generator_tool": "tools/index_codes.mjs",
  "_doc": "L'index des scripts du dépôt (tools/, scripts/, docs/sources/). Chaque champ est relu dans le dépôt par tools/index_codes.mjs, sauf les durées (toujours avec leur machine), l'arborescence requise et les dépôts hors instantané, déclarés dans ce script. zenodo : les fichiers du même nom dans l'instantané data/zenodo/depots.json, meme_octet nommément. Les résultats que ces scripts reproduisent, avec la ligne qu'ils impriment : data/resultats-etablis.json. Lis plutôt que de recalculer ; si tu recalcules, compare ta sortie à la ligne du journal déposé, toutes lignes sauf la dernière (la durée).",
  "site": "https://anibal-amiot.com/",
@@ -2720,9 +2720,9 @@
   {
    "chemin": "scripts/build-resumes.js",
    "adresse": "https://anibal-amiot.com/scripts/build-resumes.js",
-   "octets": 38944,
-   "sha256": "f5aaf8de766a8224f79688d4141429be724d3404564f4d6827816122fa55ac0b",
-   "md5": "4bc59cedb664c65e1841dd3fe389d867",
+   "octets": 39702,
+   "sha256": "f7488a0610b5e546621d6f77cc50ca22e404bd56a3494e332a5d45629321f27c",
+   "md5": "b58d0e238c08f826c54b7f9763b38579",
    "licence_declaree": true,
    "licence": "AGPL v3 / licence commerciale sur demande",
    "role": "résumés des travaux et des scripts, lisibles par une IA sans accès à Zenodo (prompt 353).",
@@ -2855,9 +2855,9 @@
   {
    "chemin": "scripts/citation-zenodo.js",
    "adresse": "https://anibal-amiot.com/scripts/citation-zenodo.js",
-   "octets": 8325,
-   "sha256": "06bb928071748934f4494ad01db45f288c3e47539d37e52326ebb0fb04a87f82",
-   "md5": "0023dd936a6ef0d1e11bd5666f556e63",
+   "octets": 12158,
+   "sha256": "24589b71a8671f3a981c4f888f85d0fac3d86d32c45b5cc556f91c22242b44d9",
+   "md5": "5396033d99e1101bfcc1b19a78dcf671",
    "licence_declaree": true,
    "licence": "SPDX-License-Identifier: AGPL-3.0-only",
    "role": "Copyright (C) 2026 Anibal Edelberto Amiot Date des travaux : 9 décembre 2026 citation-zenodo.js — la date de dépôt, la version et le bloc « Citer ce travail », tirés de l'instantané des fiches Zenodo (data/zenodo/depots.json).",
