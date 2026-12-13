@@ -5852,17 +5852,17 @@
         "en": "Scripts and data for \"From Ansate Crosses to Unified Patterns\" (v0.30) and Unified Patterns v2.20"
       },
       "statut": {
-        "fr": "Version 1.1 publiée sur Zenodo le 4 décembre 2026 (version 1.0 : 3 décembre 2026, 10.5281/zenodo.24789029), sur la décision écrite de l'auteur",
-        "en": "Version 1.1 published on Zenodo on 4 December 2026 (version 1.0: 3 December 2026, 10.5281/zenodo.24789029), on the author's written decision",
-        "date": "2026-12-04"
+        "fr": "Version 1.1.1 publiée sur Zenodo le 11 décembre 2026 (version 1.1 : 4 décembre 2026, 10.5281/zenodo.24808801 ; version 1.0 : 3 décembre 2026, 10.5281/zenodo.24789029)",
+        "en": "Version 1.1.1 published on Zenodo on 11 December 2026 (version 1.1: 4 December 2026, 10.5281/zenodo.24808801; version 1.0: 3 December 2026, 10.5281/zenodo.24789029)",
+        "date": "2026-12-11"
       },
-      "doi_version": "10.5281/zenodo.24808801",
+      "doi_version": "10.5281/zenodo.25096324",
       "doi_concept": "10.5281/zenodo.24789028",
       "dates": {
         "premiere": "2026-12-03",
-        "version": "2026-12-04"
+        "version": "2026-12-11"
       },
-      "licence": "AGPL-3.0-only (code) ; données CC BY-NC 4.0 ; textes CC BY 4.0",
+      "licence": "AGPL-3.0-only (code) ; données et textes CC BY-NC 4.0",
       "resume": {
         "fr": "Scripts et données qui reproduisent les comptes de l'article « From Ansate Crosses to Unified Patterns » (v0.16) et de Unified Patterns v2.19 : les 512 grilles de la grammaire à six niveaux, leurs classes sous le demi-décalage, le renommage des teintes et le groupe Γ ; les 64 compositions, les 64 sources à couverture monochrome et les 16 classes sélectionnées ; la correspondance des seize représentants ; le contre-exemple de la source 2 ; les types de motifs pour N = 6 à 30 ; les 256 sources de référence ; le corpus de référence de 256 grilles. La version 1.1 (4 décembre 2026) ajoute les dossiers checks/ et extensions/ : classes sous translations des 512 grilles, axes décalés, union des 288 et 3 200 formes, énumération des 76 038 144 champs d'ordre 6, dénombrements de Burnside (N = 6 et N = 12), champs à quatre miroirs, distances, corpus de 256 grilles sans numérotation King Wen et reconstruction indépendante des candidats à quatre axes ; elle renomme audit_independent.py en check_sources.py et audit_assemblage.py en check_assembly.py et retire l'adresse électronique de lecture-binaire.js. run_all.sh les relance et affiche OK ou l'écart : 33 OK, 0 écart, 1 non relancé (export PNG des figures 4 et 5, inkscape absent) avec les données Chladni v2.16 ; sans elles, 24 OK et 4 non relancés. Les comptes qu'aucun script ne reproduit sont listés dans LISEZMOI_statut.md.",
         "en": "Scripts and data that reproduce the counts of the article 'From Ansate Crosses to Unified Patterns' (v0.16) and of Unified Patterns v2.19: the 512 grids of the six-level grammar, their classes under the half-shift, renaming of tints and the group Γ; the 64 compositions, the 64 sources with monochrome cover and the 16 selected classes; the correspondence of the sixteen representatives; the counter-example of source 2; the motif types for N = 6 to 30; the 256 reference sources; the 256-grid reference corpus. Version 1.1 (4 December 2026) adds the checks/ and extensions/ folders: classes of the 512 grids under translations, shifted axes, union of the 288 and 3,200 forms, enumeration of the 76,038,144 order-6 fields, Burnside counts (N = 6 and N = 12), four-mirror fields, distances, the 256-grid corpus without King Wen numbering and the independent rebuild of the four-axes candidates; it renames audit_independent.py to check_sources.py and audit_assemblage.py to check_assembly.py and removes the e-mail address from lecture-binaire.js. run_all.sh reruns them and prints OK or the discrepancy: 33 OK, 0 discrepancy, 1 not rerun (PNG export of figures 4 and 5, inkscape absent) with the Chladni v2.16 data; without it, 24 OK and 4 not rerun. The counts that no script reproduces are listed in LISEZMOI_statut.md."
@@ -9033,21 +9033,21 @@
       "type": "article",
       "schema": "ScholarlyArticle",
       "titre": {
-        "fr": "La croix ansée : réalisation à tout ordre pair et symétrie colorée de parité simple (The Ansate Cross: Even-Order Realisation and Singly Even Colour Symmetry)",
-        "en": "The Ansate Cross: Even-Order Realisation and Singly Even Colour Symmetry"
+        "fr": "Réalisation à tout ordre pair et symétrie colorée de parité simple des carrés magiques (Even-Order Realisation and Singly Even Colour Symmetry of Magic Squares)",
+        "en": "Even-Order Realisation and Singly Even Colour Symmetry of Magic Squares"
       },
       "statut": {
-        "fr": "Publié sur Zenodo, révision 223.1 du 1ᵉʳ décembre 2026 (texte de la révision 223 du 5 novembre 2026), en français et en anglais ; les révisions antérieures restent dans les versions précédentes du dépôt",
-        "en": "Published on Zenodo, revision 223.1 of 1 December 2026 (text of revision 223 of 5 November 2026), in French and English; earlier revisions remain in the earlier versions of the record",
-        "date": "2026-12-01"
+        "fr": "Publié sur Zenodo, révision 226 du 11 décembre 2026, en anglais ; le titre a changé (« The Ansate Cross: Even-Order Realisation and Singly Even Colour Symmetry » jusqu'à la révision 223) ; les révisions antérieures, dont la 223, restent dans les versions précédentes du dépôt",
+        "en": "Published on Zenodo, revision 226 of 11 December 2026, in English; the title changed (\"The Ansate Cross: Even-Order Realisation and Singly Even Colour Symmetry\" up to revision 223); earlier revisions, including 223, remain in the earlier versions of the record",
+        "date": "2026-12-11"
       },
-      "doi_version": "10.5281/zenodo.24706412",
+      "doi_version": "10.5281/zenodo.25062284",
       "doi_concept": "10.5281/zenodo.23269974",
       "dates": {
         "premiere": "2026-10-09",
-        "version": "2026-12-01"
+        "version": "2026-12-11"
       },
-      "licence": "CC BY 4.0",
+      "licence": "CC BY-NC 4.0",
       "resume": {
         "fr": "Quatre lectures numériques d'une grille fournissent un cadre commun pour construire des carrés magiques d'ordre pair à partir d'appariements complémentaires prescrits. On démontre un théorème de réalisation suffisante, puis on étudie la sélection imposée par la compatibilité locale, la réflexion de couleur et l'équilibre géométrique. Dans une sous-classe définie précisément, trois aires égales après réunion de deux couleurs équivalent à des nombres égaux de paires complémentaires horizontales, verticales et antipodales ; aux ordres singulièrement pairs, cet équilibre force n = 6t avec t impair. Le cas historique « strict I » est conservé avec ses preuves ; sous les exigences supplémentaires de réflexion de couleur et d'aires égales, il se limite à l'ordre six. Un support antipodal périodique permet la croissance en préservant la symétrie, avec exactement 2^(3t²−3t+1) figures réalisables. Le texte retrouve les deux croix et leurs 256 colorations, distingue transports canoniques et fibres complètes, et caractérise les figures admettant un recouvrement antipodal entièrement monochrome. Cette sélection prépare les assemblages symétriques de l'article compagnon. Cette version ne contient que le texte ; les scripts sont dans le dépôt de scripts 10.5281/zenodo.24706381.",
         "en": "Four numerical readings of a grid provide a common framework for constructing even-order magic squares from prescribed complementary pairings. A sufficient realisation theorem is proved, then the selection imposed by local compatibility, colour reflection and geometric balance is studied. Within a precisely defined subclass, three equal areas after merging two colours are equivalent to equal numbers of horizontal, vertical and antipodal complementary pairs; at singly even orders this balance forces n = 6t with t odd. The historical strict-I case is retained with its proofs; under the additional colour-reflection and equal-area requirements it is limited to order six. A periodic antipodal support permits growth while preserving symmetry, with exactly 2^(3t²−3t+1) realisable figures. The text recovers the two crosses and their 256 colourings, distinguishes canonical transports from complete fibres, and characterises the figures admitting an entirely monochrome antipodal covering. This selection prepares the symmetric assemblies of the companion paper. This version holds the text only; the scripts are in the script record 10.5281/zenodo.24706381."
@@ -9997,15 +9997,15 @@
         "en": "The Ansate Cross — verification code for a self-constructing method of order-6 magic squares"
       },
       "statut": {
-        "fr": "Publié sur Zenodo, version 4.0.1 du 5 novembre 2026 (première version 1.0.0 du 20 août 2026, sous le DOI 10.5281/zenodo.22029521)",
-        "en": "Published on Zenodo, version 4.0.1 of 5 November 2026 (first version 1.0.0 of 20 August 2026, under DOI 10.5281/zenodo.22029521)",
-        "date": "2026-11-05"
+        "fr": "Publié sur Zenodo, version 4.0.2 du 11 décembre 2026 (première version 1.0.0 du 20 août 2026, sous le DOI 10.5281/zenodo.22029521)",
+        "en": "Published on Zenodo, version 4.0.2 of 11 December 2026 (first version 1.0.0 of 20 August 2026, under DOI 10.5281/zenodo.22029521)",
+        "date": "2026-12-11"
       },
-      "doi_version": "10.5281/zenodo.23983584",
+      "doi_version": "10.5281/zenodo.25096350",
       "doi_concept": "10.5281/zenodo.22866061",
       "dates": {
         "premiere": "2026-08-20",
-        "version": "2026-11-05"
+        "version": "2026-12-11"
       },
       "licence": "AGPL-3.0-only",
       "resume": {
@@ -10057,15 +10057,15 @@
         "en": "The Ansate Cross: Even-Order Realisation and Singly Even Colour Symmetry — verification scripts"
       },
       "statut": {
-        "fr": "Publié sur Zenodo, version 1.0.0 du 1ᵉʳ décembre 2026",
-        "en": "Published on Zenodo, version 1.0.0 of 1 December 2026",
-        "date": "2026-12-01"
+        "fr": "Publié sur Zenodo, version 1.0.1 du 11 décembre 2026 (première version 1.0.0 du 1ᵉʳ décembre 2026)",
+        "en": "Published on Zenodo, version 1.0.1 of 11 December 2026 (first version 1.0.0 of 1 December 2026)",
+        "date": "2026-12-11"
       },
-      "doi_version": "10.5281/zenodo.24706382",
+      "doi_version": "10.5281/zenodo.25096337",
       "doi_concept": "10.5281/zenodo.24706381",
       "dates": {
         "premiere": "2026-12-01",
-        "version": "2026-12-01"
+        "version": "2026-12-11"
       },
       "licence": "AGPL-3.0-only ; données de référence CC BY-NC 4.0",
       "resume": {

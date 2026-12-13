@@ -1,19 +1,19 @@
 {
  "format_version": "1.0",
- "generated_at_utc": "2026-12-11T17:49:27Z",
+ "generated_at_utc": "2026-12-13T08:31:30Z",
  "generator_tool": "tools/index_codes.mjs",
  "_doc": "L'index des scripts du dépôt (tools/, scripts/, docs/sources/). Chaque champ est relu dans le dépôt par tools/index_codes.mjs, sauf les durées (toujours avec leur machine), l'arborescence requise et les dépôts hors instantané, déclarés dans ce script. zenodo : les fichiers du même nom dans l'instantané data/zenodo/depots.json, meme_octet nommément. Les résultats que ces scripts reproduisent, avec la ligne qu'ils impriment : data/resultats-etablis.json. Lis plutôt que de recalculer ; si tu recalcules, compare ta sortie à la ligne du journal déposé, toutes lignes sauf la dernière (la durée).",
  "site": "https://anibal-amiot.com/",
  "instantane_zenodo": {
   "fichier": "data/zenodo/depots.json",
-  "recupere_le_utc": "2026-12-11T00:00:00+00:00"
+  "recupere_le_utc": "2026-12-13T00:00:00+00:00"
  },
  "comptes": {
   "scripts": 491,
   "sans_licence_declaree": 91,
   "deposes_meme_octet": 27,
-  "deposes_octet_different": 6,
-  "depose_absent_du_depot": 8
+  "deposes_octet_different": 9,
+  "depose_absent_du_depot": 15
  },
  "codes": [
   {
@@ -1103,7 +1103,16 @@
    "ecrit": null,
    "durees": [],
    "arborescence_requise": null,
-   "zenodo": []
+   "zenodo": [
+    {
+     "depot": "10.5281/zenodo.23269974",
+     "enregistrement": "25062284",
+     "version": "226",
+     "fichier": "run_all.py",
+     "md5_depose": "1da3d42c21f01d29805a9912964865c7",
+     "meme_octet": false
+    }
+   ]
   },
   {
    "chemin": "docs/sources/2026-12-01/geo-pad-protocole-v1.0.5/verify_families_triangles.py",
@@ -1373,7 +1382,16 @@
    "ecrit": null,
    "durees": [],
    "arborescence_requise": null,
-   "zenodo": []
+   "zenodo": [
+    {
+     "depot": "10.5281/zenodo.23269974",
+     "enregistrement": "25062284",
+     "version": "226",
+     "fichier": "run_all.py",
+     "md5_depose": "1da3d42c21f01d29805a9912964865c7",
+     "meme_octet": false
+    }
+   ]
   },
   {
    "chemin": "docs/sources/2026-12-03/dossier-geo-pad-rev10/code/verify_families_triangles.py",
@@ -1718,7 +1736,16 @@
    "ecrit": null,
    "durees": [],
    "arborescence_requise": null,
-   "zenodo": []
+   "zenodo": [
+    {
+     "depot": "10.5281/zenodo.23269974",
+     "enregistrement": "25062284",
+     "version": "226",
+     "fichier": "run_all.py",
+     "md5_depose": "1da3d42c21f01d29805a9912964865c7",
+     "meme_octet": false
+    }
+   ]
   },
   {
    "chemin": "docs/sources/2026-12-03/dossier-geo-pad-rev9/code/verify_families_triangles.py",
@@ -8616,6 +8643,54 @@
    ]
   },
   {
+   "depot": "10.5281/zenodo.23269974",
+   "enregistrement": "25062284",
+   "version": "226",
+   "fichier": "check_constructions.py",
+   "md5_depose": "84eedc54d5aee716d0bc020492243681",
+   "homonymes_aux_octets_differents": []
+  },
+  {
+   "depot": "10.5281/zenodo.23269974",
+   "enregistrement": "25062284",
+   "version": "226",
+   "fichier": "check_counts.py",
+   "md5_depose": "a2820dd4251b74be202d76abd8468adb",
+   "homonymes_aux_octets_differents": []
+  },
+  {
+   "depot": "10.5281/zenodo.23269974",
+   "enregistrement": "25062284",
+   "version": "226",
+   "fichier": "check_dictionary.py",
+   "md5_depose": "c1010382314811764963e40c92db8d37",
+   "homonymes_aux_octets_differents": []
+  },
+  {
+   "depot": "10.5281/zenodo.23269974",
+   "enregistrement": "25062284",
+   "version": "226",
+   "fichier": "check_full_order18.py",
+   "md5_depose": "9a0d2f5a717a0993548adf0923e353be",
+   "homonymes_aux_octets_differents": []
+  },
+  {
+   "depot": "10.5281/zenodo.23269974",
+   "enregistrement": "25062284",
+   "version": "226",
+   "fichier": "check_historical.py",
+   "md5_depose": "24836a4cb5aa6bf486f2d4464f051147",
+   "homonymes_aux_octets_differents": []
+  },
+  {
+   "depot": "10.5281/zenodo.23269974",
+   "enregistrement": "25062284",
+   "version": "226",
+   "fichier": "check_original_scripts.py",
+   "md5_depose": "431c7452b3f468b2cfd001ff237a9dab",
+   "homonymes_aux_octets_differents": []
+  },
+  {
    "depot": "10.5281/zenodo.22965031",
    "enregistrement": "23101285",
    "version": "V.3",
@@ -8651,6 +8726,18 @@
    "homonymes_aux_octets_differents": [
     "docs/sources/2026-10-01/axes-niveaux-archive-v1.1/scripts/harmonie_N.py",
     "docs/sources/2026-10-01/one-object-v8/harmonie_N.py"
+   ]
+  },
+  {
+   "depot": "10.5281/zenodo.23269974",
+   "enregistrement": "25062284",
+   "version": "226",
+   "fichier": "run_all.py",
+   "md5_depose": "1da3d42c21f01d29805a9912964865c7",
+   "homonymes_aux_octets_differents": [
+    "docs/sources/2026-12-01/geo-pad-protocole-v1.0.5/run_all.py",
+    "docs/sources/2026-12-03/dossier-geo-pad-rev10/code/run_all.py",
+    "docs/sources/2026-12-03/dossier-geo-pad-rev9/code/run_all.py"
    ]
   },
   {
