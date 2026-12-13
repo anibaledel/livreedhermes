@@ -34,13 +34,13 @@ const escapeHtml = (s) => String(s).replace(/[&<>"']/g, (c) =>
 const doiUrl = (doi) => `https://doi.org/${doi}`;
 
 const TYPES = {
-  book: { schema: 'Book', cff: 'book', fr: 'Livre', en: 'Book', zh: '书籍', ru: 'Книга', pt: 'Livro', hi: 'पुस्तक', de: 'Buch', it: 'Libro', ja: '書籍' },
-  preprint: { schema: 'ScholarlyArticle', cff: 'article', fr: 'Prépublication', en: 'Preprint', zh: '预印本', ru: 'Препринт', pt: 'Pré-publicação', hi: 'प्रीप्रिंट', de: 'Preprint', it: 'Preprint', ja: 'プレプリント' },
-  article: { schema: 'ScholarlyArticle', cff: 'article', fr: 'Article', en: 'Article', zh: '论文', ru: 'Статья', pt: 'Artigo', hi: 'लेख', de: 'Artikel', it: 'Articolo', ja: '論文' },
-  dataset: { schema: 'Dataset', cff: 'data', fr: 'Jeu de données', en: 'Dataset', zh: '数据集', ru: 'Набор данных', pt: 'Conjunto de dados', hi: 'डेटासेट', de: 'Datensatz', it: 'Dataset', ja: 'データセット' },
-  software: { schema: 'SoftwareSourceCode', cff: 'software', fr: 'Code et données', en: 'Code and data', zh: '代码与数据', ru: 'Код и данные', pt: 'Código e dados', hi: 'कोड और डेटा', de: 'Code und Daten', it: 'Codice e dati', ja: 'コードとデータ' },
-  repository: { schema: 'SoftwareSourceCode', cff: 'software', fr: 'Dépôt de code', en: 'Code repository', zh: '代码仓库', ru: 'Репозиторий кода', pt: 'Repositório de código', hi: 'कोड रिपॉज़िटरी', de: 'Code-Repository', it: 'Repository di codice', ja: 'コードリポジトリ' },
-  report: { schema: 'Report', cff: 'report', fr: 'Compte rendu', en: 'Report', zh: '报告', ru: 'Отчёт', pt: 'Relatório', hi: 'प्रगति-विवरण', de: 'Bericht', it: 'Resoconto', ja: '報告' },
+  book: { schema: 'Book', cff: 'book', fr: 'Livre', en: 'Book', zh: '书籍', ru: 'Книга', pt: 'Livro', hi: 'पुस्तक', de: 'Buch', it: 'Libro', ja: '書籍', es: 'Libro', th: 'หนังสือ' },
+  preprint: { schema: 'ScholarlyArticle', cff: 'article', fr: 'Prépublication', en: 'Preprint', zh: '预印本', ru: 'Препринт', pt: 'Pré-publicação', hi: 'प्रीप्रिंट', de: 'Preprint', it: 'Preprint', ja: 'プレプリント', es: 'Preprint', th: 'พรีพรินต์' },
+  article: { schema: 'ScholarlyArticle', cff: 'article', fr: 'Article', en: 'Article', zh: '论文', ru: 'Статья', pt: 'Artigo', hi: 'लेख', de: 'Artikel', it: 'Articolo', ja: '論文', es: 'Artículo', th: 'บทความ' },
+  dataset: { schema: 'Dataset', cff: 'data', fr: 'Jeu de données', en: 'Dataset', zh: '数据集', ru: 'Набор данных', pt: 'Conjunto de dados', hi: 'डेटासेट', de: 'Datensatz', it: 'Dataset', ja: 'データセット', es: 'Conjunto de datos', th: 'ชุดข้อมูล' },
+  software: { schema: 'SoftwareSourceCode', cff: 'software', fr: 'Code et données', en: 'Code and data', zh: '代码与数据', ru: 'Код и данные', pt: 'Código e dados', hi: 'कोड और डेटा', de: 'Code und Daten', it: 'Codice e dati', ja: 'コードとデータ', es: 'Código y datos', th: 'โค้ดและข้อมูล' },
+  repository: { schema: 'SoftwareSourceCode', cff: 'software', fr: 'Dépôt de code', en: 'Code repository', zh: '代码仓库', ru: 'Репозиторий кода', pt: 'Repositório de código', hi: 'कोड रिपॉज़िटरी', de: 'Code-Repository', it: 'Repository di codice', ja: 'コードリポジトリ', es: 'Repositorio de código', th: 'คลังโค้ด' },
+  report: { schema: 'Report', cff: 'report', fr: 'Compte rendu', en: 'Report', zh: '报告', ru: 'Отчёт', pt: 'Relatório', hi: 'प्रगति-विवरण', de: 'Bericht', it: 'Resoconto', ja: '報告', es: 'Informe', th: 'รายงาน' },
 };
 const LICENCES = {
   'CC BY 4.0': 'https://creativecommons.org/licenses/by/4.0/',
@@ -62,6 +62,8 @@ const MOIS = {
   hi: ['जनवरी', 'फ़रवरी', 'मार्च', 'अप्रैल', 'मई', 'जून', 'जुलाई', 'अगस्त', 'सितंबर', 'अक्टूबर', 'नवंबर', 'दिसंबर'],
   de: ['Januar', 'Februar', 'März', 'April', 'Mai', 'Juni', 'Juli', 'August', 'September', 'Oktober', 'November', 'Dezember'],
   it: ['gennaio', 'febbraio', 'marzo', 'aprile', 'maggio', 'giugno', 'luglio', 'agosto', 'settembre', 'ottobre', 'novembre', 'dicembre'],
+  es: ['enero', 'febrero', 'marzo', 'abril', 'mayo', 'junio', 'julio', 'agosto', 'septiembre', 'octubre', 'noviembre', 'diciembre'],
+  th: ['มกราคม', 'กุมภาพันธ์', 'มีนาคม', 'เมษายน', 'พฤษภาคม', 'มิถุนายน', 'กรกฎาคม', 'สิงหาคม', 'กันยายน', 'ตุลาคม', 'พฤศจิกายน', 'ธันวาคม'],
   ru: ['января', 'февраля', 'марта', 'апреля', 'мая', 'июня', 'июля', 'августа', 'сентября', 'октября', 'ноября', 'декабря'],
 };
 function dateLisible(iso, lang) {
@@ -70,6 +72,8 @@ function dateLisible(iso, lang) {
   if (lang === 'de') return `${j}. ${MOIS.de[m - 1]} ${a}`;
   if (lang === 'it') return `${j === 1 ? '1º' : j} ${MOIS.it[m - 1]} ${a}`;
   if (lang === 'ru') return `${j} ${MOIS.ru[m - 1]} ${a} г.`;
+  if (lang === 'es') return `${j === 1 ? '1.º' : j} de ${MOIS.es[m - 1]} de ${a}`;
+  if (lang === 'th') return `${j} ${MOIS.th[m - 1]} ${a}`;
   if (lang === 'pt') return `${j} de ${MOIS.pt[m - 1]} de ${a}`;
   if (lang === 'hi') return `${j} ${MOIS.hi[m - 1]} ${a}`;
   return lang === 'fr' ? `${j === 1 ? '1er' : j} ${MOIS.fr[m - 1]} ${a}` : `${MOIS.en[m - 1]} ${j}, ${a}`;
@@ -85,6 +89,8 @@ const T = {
   de: { statut: 'Status', toutes: 'alle Versionen, zum Zitieren', version: 'Version', cetteVersion: 'DOI dieser Version', premiere: 'erste Version am', anterieur: 'siehe auch die' },
   it: { statut: 'stato', toutes: 'tutte le versioni, da citare', version: 'versione', cetteVersion: 'DOI di questa versione', premiere: 'prima versione il', anterieur: 'vedi anche la' },
   ja: { statut: '状態', toutes: '全バージョン、引用用', version: 'バージョン', cetteVersion: 'このバージョンの DOI', premiere: '初版：', anterieur: '関連：' },
+  es: { statut: 'estado', toutes: 'todas las versiones, para citar', version: 'versión', cetteVersion: 'DOI de esta versión', premiere: 'primera versión el', anterieur: 'véase también la' },
+  th: { statut: 'สถานะ', toutes: 'ทุกฉบับ ใช้อ้างอิงเลขนี้', version: 'ฉบับ', cetteVersion: 'DOI ของฉบับนี้', premiere: 'ฉบับแรกเมื่อ', anterieur: 'ดูเพิ่มที่' },
   ru: { statut: 'статус', toutes: 'все версии, для цитирования', version: 'версия', cetteVersion: 'DOI этой версии', premiere: 'первая версия —', anterieur: 'см. также' },
 };
 // Le tableau des versions de référence, en tête de chaque liste : les mêmes
@@ -98,6 +104,8 @@ const VERSIONS_REF = {
   de: { titre: 'Referenzversionen', col: ['Hinterlegung', 'Version', 'DOI der Version', 'Datum'], maj: (d) => `Tabelle aus research/status.json, zuletzt aktualisiert am ${d}.` },
   it: { titre: 'Versioni di riferimento', col: ['Deposito', 'Versione', 'DOI della versione', 'Data'], maj: (d) => `Tabella tratta da research/status.json, aggiornata il ${d}.` },
   ja: { titre: '参照バージョン', col: ['寄託', 'バージョン', 'バージョンの DOI', '日付'], maj: (d) => `この表は research/status.json から作成。最終更新：${d}。` },
+  es: { titre: 'Versiones de referencia', col: ['Depósito', 'Versión', 'DOI de la versión', 'Fecha'], maj: (d) => `Tabla tomada de research/status.json, actualizada el ${d}.` },
+  th: { titre: 'ฉบับอ้างอิง', col: ['คลัง', 'ฉบับ', 'DOI ของฉบับ', 'วันที่'], maj: (d) => `ตารางนี้ดึงจาก research/status.json อัปเดตล่าสุด ${d}` },
   ru: { titre: 'Актуальные версии', col: ['Публикация', 'Версия', 'DOI версии', 'Дата'], maj: (d) => `Таблица составлена по research/status.json, обновлено ${d}.` },
   pt: { titre: 'Versões de referência', col: ['Depósito', 'Versão', 'DOI da versão', 'Data'], maj: (d) => `Tabela tirada de research/status.json, atualizada em ${d}.` },
   hi: { titre: 'संदर्भ संस्करण', col: ['जमा', 'संस्करण', 'संस्करण का DOI', 'तिथि'], maj: (d) => `यह तालिका research/status.json से ली गई है, अंतिम अद्यतन ${d}।` },
@@ -118,7 +126,7 @@ function versionsHtml(lang) {
 // encore écrite par Anibal ni relue (décision du 7 octobre 2026 — rien ne parle
 // en son nom sans sa relecture) ; la page omet alors la description dans cette
 // langue au lieu d'en inventer une. Voir TODO-RELECTURE.md.
-for (const lang of ['fr', 'en', 'zh', 'ru', 'pt', 'hi', 'de', 'it', 'ja']) {
+for (const lang of ['fr', 'en', 'es', 'th', 'zh', 'ru', 'pt', 'hi', 'de', 'it', 'ja']) {
   for (const x of [...DONNEES.sections, ...DONNEES.depots.flatMap((d) => [d.anterieur, d.renvoi]).filter(Boolean)]) {
     if (!x[lang]) throw new Error(`data/travaux.json : texte « ${lang} » manquant (${x.titre || x.id || x.doi})`);
   }
@@ -134,7 +142,7 @@ const libelleVersion = (v) => v.replace(/^version\s+/i, '');
 // commande exacte et la ligne imprimée, recopiés du résultat établi — rien n'est
 // inventé : un dépôt sans résultat établi n'a pas de bloc, seulement son DOI.
 const RESULTATS = Object.fromEntries(JSON.parse(fs.readFileSync(path.join(__dirname, '..', 'data', 'resultats-etablis.json'), 'utf8')).resultats.map((r) => [r.id, r]));
-const VERIFIER = { fr: 'Vérifier', en: 'Verify', zh: '验证', ru: 'Проверить', pt: 'Verificar', hi: 'सत्यापित करें', de: 'Prüfen', it: 'Verificare', ja: '検証' };
+const VERIFIER = { fr: 'Vérifier', en: 'Verify', zh: '验证', ru: 'Проверить', es: 'Verificar', th: 'ตรวจสอบ', pt: 'Verificar', hi: 'सत्यापित करें', de: 'Prüfen', it: 'Verificare', ja: '検証' };
 const { adresseDans } = require('./langues.js');
 const { etatLabel, legendeHtml } = require('./etats.js');
 function lienChiffres(lang) {
@@ -202,6 +210,8 @@ const PHRASE_LICENCES = {
   ja: (l) => `本サイトのライセンスは ${LICENCE_SITE} です。以下の各寄託は、公開時のライセンスを保持しており、各項目に明記しています：${l.map(([n, k]) => `${n} が ${k} 件`).join('、')}。`,
   pt: (l) => `Este site está sob licença ${LICENCE_SITE}. Cada depósito abaixo mantém a licença sob a qual foi publicado, indicada em cada um: ${et(l.map(([n, k]) => `${n} para ${k}`), 'e')}.`,
   hi: (l) => `यह साइट ${LICENCE_SITE} लाइसेंस के अंतर्गत है। नीचे का हर जमा उसी लाइसेंस को बनाए रखता है जिसके अंतर्गत वह प्रकाशित हुआ था, जो हर एक के साथ दिया गया है: ${l.map(([n, k]) => `${k} ${k > 1 ? 'जमाओं' : 'जमा'} के लिए ${n}`).join(', ')}।`,
+  es: (l) => `Este sitio está bajo licencia ${LICENCE_SITE}. Cada depósito de abajo conserva la licencia con la que se publicó, indicada en cada uno: ${et(l.map(([n, k]) => `${n} para ${k}`), 'y')}.`,
+  th: (l) => `เว็บไซต์นี้ใช้สัญญาอนุญาต ${LICENCE_SITE} แต่ละคลังด้านล่างคงสัญญาอนุญาตที่ใช้ตอนเผยแพร่ ซึ่งระบุไว้กับแต่ละรายการ: ${l.map(([n, k]) => `${n} จำนวน ${k} รายการ`).join(', ')}`,
   ru: (l) => `Этот сайт распространяется по лицензии ${LICENCE_SITE}. Каждая публикация ниже сохраняет лицензию, под которой она была опубликована; лицензия указана у каждой: ${l.map(([n, k]) => `${n} — ${k}`).join(', ')}.`,
 };
 function et(xs, mot) { return xs.length < 2 ? xs.join('') : `${xs.slice(0, -1).join(', ')} ${mot} ${xs[xs.length - 1]}`; }
@@ -295,6 +305,8 @@ function zone(s, nom, contenu, rel) {
 for (const [rel, lang, url, nom] of [
   ['travaux.html', 'fr', `${SITE}/travaux.html`, 'Travaux — Anibal Edelberto Amiot'],
   ['en/works/index.html', 'en', `${SITE}/en/works/`, 'Research deposits — Anibal Edelberto Amiot'],
+  ['es/trabajos/index.html', 'es', `${SITE}/es/trabajos/`, 'Trabajos de investigación — Anibal Edelberto Amiot'],
+  ['th/works/index.html', 'th', `${SITE}/th/works/`, 'ผลงานวิจัย — Anibal Edelberto Amiot'],
   ['zh/works/index.html', 'zh-Hans', `${SITE}/zh/works/`, '研究存档 — Anibal Edelberto Amiot'],
   ['ru/works/index.html', 'ru', `${SITE}/ru/works/`, 'Научные публикации — Anibal Edelberto Amiot'],
   ['pt/works/index.html', 'pt-PT', `${SITE}/pt/works/`, 'Trabalhos de investigação — Anibal Edelberto Amiot'],

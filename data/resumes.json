@@ -11397,6 +11397,125 @@
         }
       ],
       "etat": null
+    },
+    {
+      "id": "gammes-bicolore-tricolore-up",
+      "type": "jeu de données",
+      "schema": "Dataset",
+      "titre": {
+        "fr": "Gammes bicolore et tricolore UP : 12 + 24 classes issues de l'ordre 6 et 314 classes d'ordre 12, avec règle des triangles, spectres, code et données",
+        "en": "Bicolour and tricolour UP scales: 12 + 24 classes from order 6 and 314 order-12 classes, with the triangle rule, spectra, code and data"
+      },
+      "statut": {
+        "fr": "Publié sur Zenodo le 9 décembre 2026 (sans numéro de version sur la fiche)",
+        "en": "Published on Zenodo on 9 December 2026 (no version number on the record)",
+        "date": "2026-12-09"
+      },
+      "doi_version": "10.5281/zenodo.25015733",
+      "doi_concept": "10.5281/zenodo.25011337",
+      "dates": {
+        "premiere": "2026-12-09",
+        "version": "2026-12-09"
+      },
+      "licence": "CC BY-NC 4.0",
+      "resume": {
+        "fr": "Gammes d'images tricolores (champs UP) et bicolores dérivées des motifs unifiés tricolores 12 × 12 de La Livrée d'Hermès. Règle (décembre 2026) : la case dont la teinte est fixée par le décalage (6,6) est découpée en quatre triangles N, E, S, O ; chaque triangle prend la couleur de la première case non jaune rencontrée dans sa direction (grille torique). Le décalage (6,6) donne alors exactement le négatif. Contenu : 314 classes UP d'ordre 12 (22 historiques, 292 extérieures à la grammaire de référence) en tricolore et bicolore, avec spectres périodiques ; 12 classes nouvelles aux isométries (24 aux translations), 8 références historiques, 96 motifs bicolores nouveaux distincts (négatifs inclus), PNG 1200 px et SVG, script de génération et de vérification, données JSON (64 champs UP normalisés), sommes SHA-256.",
+        "en": "Tricolour image scales (UP fields) and bicolour ones derived from the 12 × 12 tricolour unified patterns of La Livrée d'Hermès. Rule (December 2026): the cell whose tint is fixed by the (6,6) shift is cut into four triangles N, E, S, W; each triangle takes the colour of the first non-yellow cell met in its direction (toroidal grid). The (6,6) shift then gives exactly the negative. Contents: 314 order-12 UP classes (22 historical, 292 outside the reference grammar) in tricolour and bicolour, with periodic spectra; 12 new classes under isometries (24 under translations), 8 historical references, 96 distinct new bicolour patterns (negatives included), 1200 px PNG and SVG, generation and verification script, JSON data (64 normalised UP fields), SHA-256 sums."
+      },
+      "nombres": [],
+      "termes": [
+        "unifie-pattern-unifie"
+      ],
+      "depend_de": [
+        "livree-hermes",
+        "jeu-unifie-96"
+      ],
+      "scripts": [],
+      "a_completer": [
+        "aucun nombre de ce dépôt n'est encore relié à un script relancé et à une ligne du journal déposé : à compléter",
+        "la fiche Zenodo ne porte pas de numéro de version"
+      ],
+      "etat": "publie"
+    },
+    {
+      "id": "notes-up12-donnees",
+      "type": "jeu de données",
+      "schema": "Dataset",
+      "titre": {
+        "fr": "Données des notes sur les UP magiques d'ordre douze : dictionnaires de blocs, solutions, champs tricolores et classes",
+        "en": "Data of the notes on magic unified patterns of order twelve: block dictionaries, solutions, tricolour fields and classes"
+      },
+      "statut": {
+        "fr": "Publié sur Zenodo le 9 décembre 2026 (sans numéro de version sur la fiche)",
+        "en": "Published on Zenodo on 9 December 2026 (no version number on the record)",
+        "date": "2026-12-09"
+      },
+      "doi_version": "10.5281/zenodo.25018494",
+      "doi_concept": "10.5281/zenodo.25018493",
+      "dates": {
+        "premiere": "2026-12-09",
+        "version": "2026-12-09"
+      },
+      "licence": "CC BY-NC 4.0",
+      "resume": {
+        "fr": "Données de calcul associées aux notes « Rigidité des équilibres dans les UP magiques d'ordre douze » et « Dictionnaires de blocs de trois et dénombrement des UP magiques d'ordre douze » : blocs orientés, solutions et champs tricolores des branches A↔G, A↔J, G↔J, signatures, classes de motifs, certificats. Fichiers dédupliqués. Les textes et le code sont déposés séparément.",
+        "en": "Calculation data associated with the notes 'Balance rigidity in magic Unified Patterns of order twelve' and 'Dictionaries of blocks of three and enumeration of magic unified patterns of order twelve': oriented blocks, solutions and tricolour fields of the branches A↔G, A↔J, G↔J, signatures, pattern classes, certificates. Files are deduplicated. The texts and the code are deposited separately."
+      },
+      "nombres": [],
+      "termes": [
+        "unifie-pattern-unifie"
+      ],
+      "depend_de": [
+        "livree-hermes",
+        "jeu-unifie-96",
+        "notes-up12-code"
+      ],
+      "scripts": [],
+      "a_completer": [
+        "aucun nombre de ce dépôt n'est encore relié à un script relancé et à une ligne du journal déposé : à compléter",
+        "la fiche Zenodo ne porte pas de numéro de version"
+      ],
+      "etat": "publie"
+    },
+    {
+      "id": "notes-up12-code",
+      "type": "code",
+      "schema": "SoftwareSourceCode",
+      "titre": {
+        "fr": "Code des notes sur les UP magiques d'ordre douze : générateurs, vérificateurs et contre-vérifications",
+        "en": "Code of the notes on magic unified patterns of order twelve: generators, verifiers and cross-checks"
+      },
+      "statut": {
+        "fr": "Publié sur Zenodo le 9 décembre 2026 (sans numéro de version sur la fiche)",
+        "en": "Published on Zenodo on 9 December 2026 (no version number on the record)",
+        "date": "2026-12-09"
+      },
+      "doi_version": "10.5281/zenodo.25018496",
+      "doi_concept": "10.5281/zenodo.25018495",
+      "dates": {
+        "premiere": "2026-12-09",
+        "version": "2026-12-09"
+      },
+      "licence": "AGPL-3.0-only",
+      "resume": {
+        "fr": "Scripts Python (NumPy, SymPy) des notes sur les UP magiques d'ordre douze : génération exacte par signatures, treize sommes, lemmes, témoin, réduction à 24/25 coordonnées, énumérations et contre-vérifications. Les scripts lisent les données du dépôt de données associé (même arborescence).",
+        "en": "Python scripts (NumPy, SymPy) of the notes on magic unified patterns of order twelve: exact generation by signatures, thirteen sums, lemmas, witness, reduction to 24/25 coordinates, enumerations and cross-checks. The scripts read the data of the associated data deposit (same tree)."
+      },
+      "nombres": [],
+      "termes": [
+        "unifie-pattern-unifie"
+      ],
+      "depend_de": [
+        "livree-hermes",
+        "jeu-unifie-96",
+        "notes-up12-donnees"
+      ],
+      "scripts": [],
+      "a_completer": [
+        "aucun nombre de ce dépôt n'est encore relié à un script relancé et à une ligne du journal déposé : à compléter",
+        "la fiche Zenodo ne porte pas de numéro de version"
+      ],
+      "etat": "publie"
     }
   ]
 }
