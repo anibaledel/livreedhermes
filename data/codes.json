@@ -1,6 +1,6 @@
 {
  "format_version": "1.0",
- "generated_at_utc": "2026-12-13T13:38:57Z",
+ "generated_at_utc": "2026-12-13T14:14:24Z",
  "generator_tool": "tools/index_codes.mjs",
  "_doc": "L'index des scripts du dépôt (tools/, scripts/, docs/sources/). Chaque champ est relu dans le dépôt par tools/index_codes.mjs, sauf les durées (toujours avec leur machine), l'arborescence requise et les dépôts hors instantané, déclarés dans ce script. zenodo : les fichiers du même nom dans l'instantané data/zenodo/depots.json, meme_octet nommément. Les résultats que ces scripts reproduisent, avec la ligne qu'ils impriment : data/resultats-etablis.json. Lis plutôt que de recalculer ; si tu recalcules, compare ta sortie à la ligne du journal déposé, toutes lignes sauf la dernière (la durée).",
  "site": "https://anibal-amiot.com/",
@@ -9,11 +9,11 @@
   "recupere_le_utc": "2026-12-13T00:00:00+00:00"
  },
  "comptes": {
-  "scripts": 492,
+  "scripts": 526,
   "sans_licence_declaree": 91,
-  "deposes_meme_octet": 27,
+  "deposes_meme_octet": 34,
   "deposes_octet_different": 9,
-  "depose_absent_du_depot": 19
+  "depose_absent_du_depot": 12
  },
  "codes": [
   {
@@ -2404,6 +2404,587 @@
    ]
   },
   {
+   "chemin": "docs/sources/2026-12-13/croix-ansee-rev226-verification/original-rev223/tools/compte_croix.py",
+   "adresse": "https://anibal-amiot.com/docs/sources/2026-12-13/croix-ansee-rev226-verification/original-rev223/tools/compte_croix.py",
+   "octets": 9038,
+   "sha256": "a0121ae5d81db039f6cd44626117d4edf8cddbf29bdcbbeb50475d1f787d017d",
+   "md5": "43f4de5deff65de46d62aa2c1b633a0b",
+   "licence_declaree": true,
+   "licence": "AGPL v3 / licence commerciale sur demande : anibaledel@gmail.com",
+   "role": "COMBIEN de croix ansées à l'ordre n ?",
+   "lit": [],
+   "ecrit": null,
+   "durees": [],
+   "arborescence_requise": null,
+   "zenodo": []
+  },
+  {
+   "chemin": "docs/sources/2026-12-13/croix-ansee-rev226-verification/original-rev223/tools/compte_etiquetages.py",
+   "adresse": "https://anibal-amiot.com/docs/sources/2026-12-13/croix-ansee-rev226-verification/original-rev223/tools/compte_etiquetages.py",
+   "octets": 5484,
+   "sha256": "1b2dff3207abbc5670e4d23a7f7d15a61ee0199877ccc08f1d4e5fdfff5affb3",
+   "md5": "d2b0da8e2791b282c4b3655a6bd609bc",
+   "licence_declaree": true,
+   "licence": "AGPL v3 / licence commerciale sur demande : anibaledel@gmail.com",
+   "role": "combien d'étiquetages magiques à quatre classes existe-t-il à l'ordre n ?",
+   "lit": [],
+   "ecrit": null,
+   "durees": [],
+   "arborescence_requise": null,
+   "zenodo": []
+  },
+  {
+   "chemin": "docs/sources/2026-12-13/croix-ansee-rev226-verification/original-rev223/tools/compte_figures.py",
+   "adresse": "https://anibal-amiot.com/docs/sources/2026-12-13/croix-ansee-rev226-verification/original-rev223/tools/compte_figures.py",
+   "octets": 8933,
+   "sha256": "905b98ad983aebf53aa70d5a828982bf47b49ab2b97e1ae747ce9404bf461761",
+   "md5": "05557a09f17a5bc9cc1782e862848755",
+   "licence_declaree": true,
+   "licence": "AGPL v3 / licence commerciale sur demande : anibaledel@gmail.com",
+   "role": "combien de figures candidates à l'ordre n, et pourquoi c'est toujours une puissance de deux.",
+   "lit": [],
+   "ecrit": null,
+   "durees": [],
+   "arborescence_requise": null,
+   "zenodo": []
+  },
+  {
+   "chemin": "docs/sources/2026-12-13/croix-ansee-rev226-verification/original-rev223/tools/congruences.py",
+   "adresse": "https://anibal-amiot.com/docs/sources/2026-12-13/croix-ansee-rev226-verification/original-rev223/tools/congruences.py",
+   "octets": 5397,
+   "sha256": "4266a06c15c725d2a3efa99a81c046a8603691a92529ef270ac2adb21640ea52",
+   "md5": "df51d233cc8224e7ef606396dc8298d3",
+   "licence_declaree": true,
+   "licence": "AGPL v3 / licence commerciale sur demande : anibaledel@gmail.com",
+   "role": "l'obstruction est-elle une CONGRUENCE, et à quel module ?",
+   "lit": [],
+   "ecrit": null,
+   "durees": [],
+   "arborescence_requise": null,
+   "zenodo": []
+  },
+  {
+   "chemin": "docs/sources/2026-12-13/croix-ansee-rev226-verification/original-rev223/tools/construction.py",
+   "adresse": "https://anibal-amiot.com/docs/sources/2026-12-13/croix-ansee-rev226-verification/original-rev223/tools/construction.py",
+   "octets": 19876,
+   "sha256": "7791f027c3a0a212937d5cda6f25f1b9e9b493165be6d11c6d3e13048a1e1052",
+   "md5": "60b522c97da9615ee3a56c598b6a4d3d",
+   "licence_declaree": true,
+   "licence": "AGPL v3 / licence commerciale sur demande : anibaledel@gmail.com",
+   "role": "toute figure candidate est réalisable à m impair.",
+   "lit": [],
+   "ecrit": null,
+   "durees": [],
+   "arborescence_requise": null,
+   "zenodo": []
+  },
+  {
+   "chemin": "docs/sources/2026-12-13/croix-ansee-rev226-verification/original-rev223/tools/croix_ansee_n.py",
+   "adresse": "https://anibal-amiot.com/docs/sources/2026-12-13/croix-ansee-rev226-verification/original-rev223/tools/croix_ansee_n.py",
+   "octets": 6390,
+   "sha256": "e6475d20f799a962a53019525c3bcdc5cdda4812929b87acde52829cbb5468a2",
+   "md5": "017457e5bbae4eb209b117455d570c29",
+   "licence_declaree": true,
+   "licence": "AGPL v3 / licence commerciale sur demande : anibaledel@gmail.com",
+   "role": "les critères de la planche 040 à l'ordre n.",
+   "lit": [],
+   "ecrit": null,
+   "durees": [],
+   "arborescence_requise": null,
+   "zenodo": []
+  },
+  {
+   "chemin": "docs/sources/2026-12-13/croix-ansee-rev226-verification/original-rev223/tools/croix_auto.py",
+   "adresse": "https://anibal-amiot.com/docs/sources/2026-12-13/croix-ansee-rev226-verification/original-rev223/tools/croix_auto.py",
+   "octets": 9743,
+   "sha256": "2aee727e69359ef3ba8068399ba23d546cd6f2f40c4475a56b3b150fb4a2b818",
+   "md5": "f1f89500f6810c894565dba5e60b3afc",
+   "licence_declaree": true,
+   "licence": "AGPL v3 / licence commerciale sur demande : anibaledel@gmail.com",
+   "role": "la croix ansée n'est pas un dessin libre : le carré la donne.",
+   "lit": [
+    "carres-ordre-6"
+   ],
+   "ecrit": null,
+   "durees": [],
+   "arborescence_requise": null,
+   "zenodo": []
+  },
+  {
+   "chemin": "docs/sources/2026-12-13/croix-ansee-rev226-verification/original-rev223/tools/croix_existence.py",
+   "adresse": "https://anibal-amiot.com/docs/sources/2026-12-13/croix-ansee-rev226-verification/original-rev223/tools/croix_existence.py",
+   "octets": 4298,
+   "sha256": "1b87bc5ad34a6f449d549636980e161fb3387b1e0e835d4e48c5a0cf53cb2263",
+   "md5": "b4acc27ec843a624b95ea9324af9b11b",
+   "licence_declaree": true,
+   "licence": "AGPL v3 / licence commerciale sur demande : anibaledel@gmail.com",
+   "role": "à quels ordres existe-t-il une croix ansée ?",
+   "lit": [],
+   "ecrit": null,
+   "durees": [],
+   "arborescence_requise": null,
+   "zenodo": []
+  },
+  {
+   "chemin": "docs/sources/2026-12-13/croix-ansee-rev226-verification/original-rev223/tools/ecarts.py",
+   "adresse": "https://anibal-amiot.com/docs/sources/2026-12-13/croix-ansee-rev226-verification/original-rev223/tools/ecarts.py",
+   "octets": 16193,
+   "sha256": "0aca7de8d309ccb9ee81e37d7033546ef3410c77e2e4becc32e297d09043c70c",
+   "md5": "a244fb6011aef2678f4b3f3e304e550f",
+   "licence_declaree": true,
+   "licence": "AGPL v3 / licence commerciale sur demande : anibaledel@gmail.com",
+   "role": "les écarts de somme de ligne, et la vraie forme de l'obstruction.",
+   "lit": [],
+   "ecrit": null,
+   "durees": [],
+   "arborescence_requise": null,
+   "zenodo": []
+  },
+  {
+   "chemin": "docs/sources/2026-12-13/croix-ansee-rev226-verification/original-rev223/tools/enum6.py",
+   "adresse": "https://anibal-amiot.com/docs/sources/2026-12-13/croix-ansee-rev226-verification/original-rev223/tools/enum6.py",
+   "octets": 3615,
+   "sha256": "6b600695f0c5dc41ed5915648a4531668f2da9d158c5cc5c8bfb41283ccec1c7",
+   "md5": "48794bb883c0b67f6310f09cbde8b311",
+   "licence_declaree": true,
+   "licence": "AGPL v3 / licence commerciale sur demande : anibaledel@gmail.com",
+   "role": "les 18 432 étiquetages magiques d'ordre 6, et ceux qui pavent.",
+   "lit": [],
+   "ecrit": null,
+   "durees": [],
+   "arborescence_requise": null,
+   "zenodo": []
+  },
+  {
+   "chemin": "docs/sources/2026-12-13/croix-ansee-rev226-verification/original-rev223/tools/exhaustif6.py",
+   "adresse": "https://anibal-amiot.com/docs/sources/2026-12-13/croix-ansee-rev226-verification/original-rev223/tools/exhaustif6.py",
+   "octets": 7249,
+   "sha256": "669c892426522cbce983d5ab8f418b8f71096b36040b332fffd6d5dfabc37157",
+   "md5": "5c77f0c88b425532ae15a2f33b425e2b",
+   "licence_declaree": true,
+   "licence": "AGPL v3 / licence commerciale sur demande : anibaledel@gmail.com",
+   "role": "les 18 432 graines contre les 256 motifs, sans exception.",
+   "lit": [],
+   "ecrit": null,
+   "durees": [],
+   "arborescence_requise": null,
+   "zenodo": []
+  },
+  {
+   "chemin": "docs/sources/2026-12-13/croix-ansee-rev226-verification/original-rev223/tools/fibres.py",
+   "adresse": "https://anibal-amiot.com/docs/sources/2026-12-13/croix-ansee-rev226-verification/original-rev223/tools/fibres.py",
+   "octets": 6415,
+   "sha256": "6abc232886378fbb48f0887f6fbcbbe937d81ff19816e27f9723098a70842169",
+   "md5": "0117880db4a56196d5d1562e7b4efcf8",
+   "licence_declaree": true,
+   "licence": "AGPL v3 / licence commerciale sur demande : anibaledel@gmail.com",
+   "role": "combien d'étiquetages réalisent UNE figure donnée.",
+   "lit": [],
+   "ecrit": null,
+   "durees": [],
+   "arborescence_requise": null,
+   "zenodo": []
+  },
+  {
+   "chemin": "docs/sources/2026-12-13/croix-ansee-rev226-verification/original-rev223/tools/graine_sat.py",
+   "adresse": "https://anibal-amiot.com/docs/sources/2026-12-13/croix-ansee-rev226-verification/original-rev223/tools/graine_sat.py",
+   "octets": 4413,
+   "sha256": "6a1de3c59210f030dc9768150449c1a50a7573a12792d4a6bec5e88a20c6c56c",
+   "md5": "17815dfe7e22be0a14e7f025c93d112c",
+   "licence_declaree": true,
+   "licence": "AGPL v3 / licence commerciale sur demande : anibaledel@gmail.com",
+   "role": "existe-t-il un étiquetage magique à quatre classes d'ordre n lorsque n n'est pas multiple de 6 ?",
+   "lit": [],
+   "ecrit": null,
+   "durees": [],
+   "arborescence_requise": null,
+   "zenodo": []
+  },
+  {
+   "chemin": "docs/sources/2026-12-13/croix-ansee-rev226-verification/original-rev223/tools/identite.py",
+   "adresse": "https://anibal-amiot.com/docs/sources/2026-12-13/croix-ansee-rev226-verification/original-rev223/tools/identite.py",
+   "octets": 3920,
+   "sha256": "8534f13c80f7a9da58f04f36c84216fb89f8b53e5b3af2eee2dfd6e675410051",
+   "md5": "6c3e6754265b0a8c77b78e95fdd849fb",
+   "licence_declaree": true,
+   "licence": "AGPL v3 / licence commerciale sur demande : anibaledel@gmail.com",
+   "role": "l'identité exacte des sommes de lignes, et sa forme (*).",
+   "lit": [],
+   "ecrit": null,
+   "durees": [],
+   "arborescence_requise": null,
+   "zenodo": []
+  },
+  {
+   "chemin": "docs/sources/2026-12-13/croix-ansee-rev226-verification/original-rev223/tools/ligne_necessaire.py",
+   "adresse": "https://anibal-amiot.com/docs/sources/2026-12-13/croix-ansee-rev226-verification/original-rev223/tools/ligne_necessaire.py",
+   "octets": 5145,
+   "sha256": "b9375a6eec476889ee9eeb149a85c8a665327d789f2539f48d9324a5008bd9d2",
+   "md5": "c14aa932247d9cc2ca71f1c67a508d5e",
+   "licence_declaree": true,
+   "licence": "AGPL v3 / licence commerciale sur demande : anibaledel@gmail.com",
+   "role": "à quelles lignes l'égalité d'effectifs est-elle forcée ?",
+   "lit": [],
+   "ecrit": null,
+   "durees": [],
+   "arborescence_requise": null,
+   "zenodo": []
+  },
+  {
+   "chemin": "docs/sources/2026-12-13/croix-ansee-rev226-verification/original-rev223/tools/lldh_commun.py",
+   "adresse": "https://anibal-amiot.com/docs/sources/2026-12-13/croix-ansee-rev226-verification/original-rev223/tools/lldh_commun.py",
+   "octets": 4883,
+   "sha256": "04ddba97d07ba53b8a2620c896d5c03c5a584117472d01db9f775d0ef8728939",
+   "md5": "96da8de1f23eadd6994cc34147488866",
+   "licence_declaree": true,
+   "licence": "AGPL v3 / licence commerciale sur demande : anibaledel@gmail.com",
+   "role": "ce que les vérificateurs des carrés d'ordre 6 partagent : la lecture du référent, le protocole, le carré, l'assemblage, le test magique, et les conventions des trigrammes.",
+   "lit": [
+    "carres-ordre-6"
+   ],
+   "ecrit": null,
+   "durees": [],
+   "arborescence_requise": null,
+   "zenodo": []
+  },
+  {
+   "chemin": "docs/sources/2026-12-13/croix-ansee-rev226-verification/original-rev223/tools/localise.py",
+   "adresse": "https://anibal-amiot.com/docs/sources/2026-12-13/croix-ansee-rev226-verification/original-rev223/tools/localise.py",
+   "octets": 3344,
+   "sha256": "3afa72576537d82cd95c620f8962df807865f05572c973eb9a1469895180970f",
+   "md5": "d8a54cf2a2f81197fe4eedc0ca68d861",
+   "licence_declaree": true,
+   "licence": "AGPL v3 / licence commerciale sur demande : anibaledel@gmail.com",
+   "role": "quelles équations de magicité créent l'obstruction ?",
+   "lit": [],
+   "ecrit": null,
+   "durees": [],
+   "arborescence_requise": null,
+   "zenodo": []
+  },
+  {
+   "chemin": "docs/sources/2026-12-13/croix-ansee-rev226-verification/original-rev223/tools/miroirs_graine.py",
+   "adresse": "https://anibal-amiot.com/docs/sources/2026-12-13/croix-ansee-rev226-verification/original-rev223/tools/miroirs_graine.py",
+   "octets": 4081,
+   "sha256": "238b7367d265a8ece2630fcf0f7820726698748008dba1338f877bf7f2cabd4d",
+   "md5": "cfa838192944611954939eb15a574ea4",
+   "licence_declaree": true,
+   "licence": "AGPL v3 / licence commerciale sur demande : anibaledel@gmail.com",
+   "role": "la règle des miroirs dépend-elle de l'ordre de la graine ?",
+   "lit": [],
+   "ecrit": null,
+   "durees": [],
+   "arborescence_requise": null,
+   "zenodo": []
+  },
+  {
+   "chemin": "docs/sources/2026-12-13/croix-ansee-rev226-verification/original-rev223/tools/parite.py",
+   "adresse": "https://anibal-amiot.com/docs/sources/2026-12-13/croix-ansee-rev226-verification/original-rev223/tools/parite.py",
+   "octets": 10091,
+   "sha256": "6630341b450fcf2f91e7f52acb6bdd78b4cec40f10b936f0f49bc66becd92322",
+   "md5": "7a54aa2ae13d0a9cbbd648f7a5553280",
+   "licence_declaree": true,
+   "licence": "AGPL v3 / licence commerciale sur demande : anibaledel@gmail.com",
+   "role": "pourquoi n/2 doit être impair.",
+   "lit": [],
+   "ecrit": null,
+   "durees": [],
+   "arborescence_requise": null,
+   "zenodo": []
+  },
+  {
+   "chemin": "docs/sources/2026-12-13/croix-ansee-rev226-verification/original-rev223/tools/pavage_miroirs.py",
+   "adresse": "https://anibal-amiot.com/docs/sources/2026-12-13/croix-ansee-rev226-verification/original-rev223/tools/pavage_miroirs.py",
+   "octets": 21321,
+   "sha256": "7bba76cd3cc661e9a266233ba2fc7feb297bcb01cea4cbbed9fb0c40f0e1a965",
+   "md5": "838993a61ba9a536ae7fccbc081d3b30",
+   "licence_declaree": true,
+   "licence": "AGPL v3 / licence commerciale sur demande : anibaledel@gmail.com",
+   "role": "la méthode : un carré d'ordre 6 pavé par miroirs alternés donne un carré magique d'ordre 6m aux ordres testés ici ; sa validité pour tout m reste à démontrer.",
+   "lit": [],
+   "ecrit": null,
+   "durees": [],
+   "arborescence_requise": null,
+   "zenodo": []
+  },
+  {
+   "chemin": "docs/sources/2026-12-13/croix-ansee-rev226-verification/original-rev223/tools/profils.py",
+   "adresse": "https://anibal-amiot.com/docs/sources/2026-12-13/croix-ansee-rev226-verification/original-rev223/tools/profils.py",
+   "octets": 4880,
+   "sha256": "23fcd23a1eaf620f503294c76296b4bb4ce589147fc485c12b1390e94e375a82",
+   "md5": "97ffd088abe95021679fa318e444bdd2",
+   "licence_declaree": true,
+   "licence": "AGPL v3 / licence commerciale sur demande : anibaledel@gmail.com",
+   "role": "les profils SYMÉTRIQUES (a, a, b, b) réalisables à l'ordre n.",
+   "lit": [],
+   "ecrit": null,
+   "durees": [],
+   "arborescence_requise": null,
+   "zenodo": []
+  },
+  {
+   "chemin": "docs/sources/2026-12-13/croix-ansee-rev226-verification/original-rev223/tools/protocole_general.py",
+   "adresse": "https://anibal-amiot.com/docs/sources/2026-12-13/croix-ansee-rev226-verification/original-rev223/tools/protocole_general.py",
+   "octets": 7672,
+   "sha256": "13db2ffa55e2fb955af992d76e44d9adc3f47893912c129b14f9ab62884e6e32",
+   "md5": "a4c784fa4fa16c328490c545969c1e02",
+   "licence_declaree": true,
+   "licence": "AGPL v3 / licence commerciale sur demande : anibaledel@gmail.com",
+   "role": "le protocole en vocabulaire standard, à tout ordre pair.",
+   "lit": [],
+   "ecrit": null,
+   "durees": [],
+   "arborescence_requise": null,
+   "zenodo": []
+  },
+  {
+   "chemin": "docs/sources/2026-12-13/croix-ansee-rev226-verification/original-rev223/tools/recollement.py",
+   "adresse": "https://anibal-amiot.com/docs/sources/2026-12-13/croix-ansee-rev226-verification/original-rev223/tools/recollement.py",
+   "octets": 27283,
+   "sha256": "c6bd595584a5981603e3829cef37d2f38d1c3a904be79ee03fc555803c8a8b73",
+   "md5": "9163cd7976d8562c715e24dddbc3ccb7",
+   "licence_declaree": true,
+   "licence": "AGPL v3 / licence commerciale sur demande : anibaledel@gmail.com",
+   "role": "le problème global comme somme nulle de m objets locaux.",
+   "lit": [],
+   "ecrit": null,
+   "durees": [],
+   "arborescence_requise": null,
+   "zenodo": []
+  },
+  {
+   "chemin": "docs/sources/2026-12-13/croix-ansee-rev226-verification/original-rev223/tools/reseau.py",
+   "adresse": "https://anibal-amiot.com/docs/sources/2026-12-13/croix-ansee-rev226-verification/original-rev223/tools/reseau.py",
+   "octets": 11934,
+   "sha256": "a28b9a3d1269cc11f27863c28c238f823b3a3418c1e214001cd3f461560b6f9a",
+   "md5": "9c9d9f1114a50c35bdddf5793df56a02",
+   "licence_declaree": true,
+   "licence": "AGPL v3 / licence commerciale sur demande : anibaledel@gmail.com",
+   "role": "l'ensemble 𝒟_n des vecteurs d'écarts atteignables, exactement.",
+   "lit": [],
+   "ecrit": null,
+   "durees": [],
+   "arborescence_requise": null,
+   "zenodo": []
+  },
+  {
+   "chemin": "docs/sources/2026-12-13/croix-ansee-rev226-verification/original-rev223/tools/suite_croix.py",
+   "adresse": "https://anibal-amiot.com/docs/sources/2026-12-13/croix-ansee-rev226-verification/original-rev223/tools/suite_croix.py",
+   "octets": 6701,
+   "sha256": "79efc7be391bf26be559297af71a7d8def5670daefc1b626714f13f8aa8fdaea",
+   "md5": "3b142ea6bbd595d44907beea645df11b",
+   "licence_declaree": true,
+   "licence": "AGPL v3 / licence commerciale sur demande : anibaledel@gmail.com",
+   "role": "combien de croix ansées à l'ordre n ?",
+   "lit": [],
+   "ecrit": null,
+   "durees": [],
+   "arborescence_requise": null,
+   "zenodo": []
+  },
+  {
+   "chemin": "docs/sources/2026-12-13/croix-ansee-rev226-verification/original-rev223/tools/verifie_portee.py",
+   "adresse": "https://anibal-amiot.com/docs/sources/2026-12-13/croix-ansee-rev226-verification/original-rev223/tools/verifie_portee.py",
+   "octets": 7781,
+   "sha256": "a29d4bb0319bcf6ea0beb643380836b3cca662b1a0b8a346289149f5719834e0",
+   "md5": "bfdc1d4f513cc5645ef2f0e464485c34",
+   "licence_declaree": true,
+   "licence": "AGPL v3 / licence commerciale sur demande : anibaledel@gmail.com",
+   "role": "la règle des miroirs en assertion, et sa vraie portée.",
+   "lit": [
+    "carres-ordre-6"
+   ],
+   "ecrit": null,
+   "durees": [],
+   "arborescence_requise": null,
+   "zenodo": []
+  },
+  {
+   "chemin": "docs/sources/2026-12-13/croix-ansee-rev226-verification/original-rev223/tools/verifie_temoins.py",
+   "adresse": "https://anibal-amiot.com/docs/sources/2026-12-13/croix-ansee-rev226-verification/original-rev223/tools/verifie_temoins.py",
+   "octets": 12758,
+   "sha256": "1f3855d65120317a8ce0beccb390934f380b1c46f9c4bf8db4242d0c57bbc486",
+   "md5": "3546c1153caa0dcdd54b636e6879e8d2",
+   "licence_declaree": true,
+   "licence": "AGPL v3 / licence commerciale sur demande : anibaledel@gmail.com",
+   "role": "contrôle les témoins du dépôt, SANS SOLVEUR.",
+   "lit": [],
+   "ecrit": null,
+   "durees": [],
+   "arborescence_requise": null,
+   "zenodo": []
+  },
+  {
+   "chemin": "docs/sources/2026-12-13/croix-ansee-rev226-verification/verification/check_constructions.py",
+   "adresse": "https://anibal-amiot.com/docs/sources/2026-12-13/croix-ansee-rev226-verification/verification/check_constructions.py",
+   "octets": 4109,
+   "sha256": "81d61a4c34661773ad6ad5112c0c93dc07b03e5159c250e99cda15dc6a175269",
+   "md5": "84eedc54d5aee716d0bc020492243681",
+   "licence_declaree": true,
+   "licence": "SPDX-License-Identifier: AGPL-3.0-only",
+   "role": "Independent finite tests of the stated subfamilies; not proofs at all orders.",
+   "lit": [],
+   "ecrit": null,
+   "durees": [],
+   "arborescence_requise": null,
+   "zenodo": [
+    {
+     "depot": "10.5281/zenodo.23269974",
+     "enregistrement": "25062284",
+     "version": "226",
+     "fichier": "check_constructions.py",
+     "md5_depose": "84eedc54d5aee716d0bc020492243681",
+     "meme_octet": true
+    }
+   ]
+  },
+  {
+   "chemin": "docs/sources/2026-12-13/croix-ansee-rev226-verification/verification/check_counts.py",
+   "adresse": "https://anibal-amiot.com/docs/sources/2026-12-13/croix-ansee-rev226-verification/verification/check_counts.py",
+   "octets": 1954,
+   "sha256": "9bf8dad6a838bf57ae05e99179f73fc29106366689a6010a862e2aca20abdf9a",
+   "md5": "a2820dd4251b74be202d76abd8468adb",
+   "licence_declaree": true,
+   "licence": "Independent supplementary check, revision 225. Code: AGPL-3.0-only.",
+   "role": null,
+   "lit": [],
+   "ecrit": null,
+   "durees": [],
+   "arborescence_requise": null,
+   "zenodo": [
+    {
+     "depot": "10.5281/zenodo.23269974",
+     "enregistrement": "25062284",
+     "version": "226",
+     "fichier": "check_counts.py",
+     "md5_depose": "a2820dd4251b74be202d76abd8468adb",
+     "meme_octet": true
+    }
+   ]
+  },
+  {
+   "chemin": "docs/sources/2026-12-13/croix-ansee-rev226-verification/verification/check_dictionary.py",
+   "adresse": "https://anibal-amiot.com/docs/sources/2026-12-13/croix-ansee-rev226-verification/verification/check_dictionary.py",
+   "octets": 3832,
+   "sha256": "780797ac19cee9ffd296b258bf9800680f4cf1ff478076f912c24b55570a7210",
+   "md5": "c1010382314811764963e40c92db8d37",
+   "licence_declaree": true,
+   "licence": "Independent supplementary check, revision 225. Code: AGPL-3.0-only.",
+   "role": null,
+   "lit": [],
+   "ecrit": null,
+   "durees": [],
+   "arborescence_requise": null,
+   "zenodo": [
+    {
+     "depot": "10.5281/zenodo.23269974",
+     "enregistrement": "25062284",
+     "version": "226",
+     "fichier": "check_dictionary.py",
+     "md5_depose": "c1010382314811764963e40c92db8d37",
+     "meme_octet": true
+    }
+   ]
+  },
+  {
+   "chemin": "docs/sources/2026-12-13/croix-ansee-rev226-verification/verification/check_full_order18.py",
+   "adresse": "https://anibal-amiot.com/docs/sources/2026-12-13/croix-ansee-rev226-verification/verification/check_full_order18.py",
+   "octets": 3681,
+   "sha256": "e7f582dc2c8bfb52f2be3bef8efbf9331b8c605d678a9dc3b553266cdf617b7e",
+   "md5": "9a0d2f5a717a0993548adf0923e353be",
+   "licence_declaree": true,
+   "licence": "SPDX-License-Identifier: AGPL-3.0-only",
+   "role": "Additional independent audit, 11 December 2026.",
+   "lit": [],
+   "ecrit": null,
+   "durees": [],
+   "arborescence_requise": null,
+   "zenodo": [
+    {
+     "depot": "10.5281/zenodo.23269974",
+     "enregistrement": "25062284",
+     "version": "226",
+     "fichier": "check_full_order18.py",
+     "md5_depose": "9a0d2f5a717a0993548adf0923e353be",
+     "meme_octet": true
+    }
+   ]
+  },
+  {
+   "chemin": "docs/sources/2026-12-13/croix-ansee-rev226-verification/verification/check_historical.py",
+   "adresse": "https://anibal-amiot.com/docs/sources/2026-12-13/croix-ansee-rev226-verification/verification/check_historical.py",
+   "octets": 3719,
+   "sha256": "6260aa0bdc18d3d6a4c736c3fc820ceee415f90d96d02c36e739142871337a69",
+   "md5": "24836a4cb5aa6bf486f2d4464f051147",
+   "licence_declaree": true,
+   "licence": "SPDX-License-Identifier: AGPL-3.0-only",
+   "role": "Pointwise concordance with the original revision-223 reference and Figure 3.",
+   "lit": [
+    "carres-ordre-6"
+   ],
+   "ecrit": null,
+   "durees": [],
+   "arborescence_requise": null,
+   "zenodo": [
+    {
+     "depot": "10.5281/zenodo.23269974",
+     "enregistrement": "25062284",
+     "version": "226",
+     "fichier": "check_historical.py",
+     "md5_depose": "24836a4cb5aa6bf486f2d4464f051147",
+     "meme_octet": true
+    }
+   ]
+  },
+  {
+   "chemin": "docs/sources/2026-12-13/croix-ansee-rev226-verification/verification/check_original_scripts.py",
+   "adresse": "https://anibal-amiot.com/docs/sources/2026-12-13/croix-ansee-rev226-verification/verification/check_original_scripts.py",
+   "octets": 777,
+   "sha256": "0d6cdce6362e0993f03089059f5bed1396a79000b9a42952ff8b1c5e2c4d6cf4",
+   "md5": "431c7452b3f468b2cfd001ff237a9dab",
+   "licence_declaree": true,
+   "licence": "SPDX-License-Identifier: AGPL-3.0-only",
+   "role": null,
+   "lit": [],
+   "ecrit": null,
+   "durees": [],
+   "arborescence_requise": null,
+   "zenodo": [
+    {
+     "depot": "10.5281/zenodo.23269974",
+     "enregistrement": "25062284",
+     "version": "226",
+     "fichier": "check_original_scripts.py",
+     "md5_depose": "431c7452b3f468b2cfd001ff237a9dab",
+     "meme_octet": true
+    }
+   ]
+  },
+  {
+   "chemin": "docs/sources/2026-12-13/croix-ansee-rev226-verification/verification/run_all.py",
+   "adresse": "https://anibal-amiot.com/docs/sources/2026-12-13/croix-ansee-rev226-verification/verification/run_all.py",
+   "octets": 984,
+   "sha256": "7e90fc511baf2e84009ab9b8f515daf488837e27c2ab96e344f200531f3a1633",
+   "md5": "1da3d42c21f01d29805a9912964865c7",
+   "licence_declaree": true,
+   "licence": "SPDX-License-Identifier: AGPL-3.0-only",
+   "role": null,
+   "lit": [],
+   "ecrit": null,
+   "durees": [],
+   "arborescence_requise": null,
+   "zenodo": [
+    {
+     "depot": "10.5281/zenodo.23269974",
+     "enregistrement": "25062284",
+     "version": "226",
+     "fichier": "run_all.py",
+     "md5_depose": "1da3d42c21f01d29805a9912964865c7",
+     "meme_octet": true
+    }
+   ]
+  },
+  {
    "chemin": "scripts/_debug_grids.mjs",
    "adresse": "https://anibal-amiot.com/scripts/_debug_grids.mjs",
    "octets": 3052,
@@ -2720,9 +3301,9 @@
   {
    "chemin": "scripts/build-resumes.js",
    "adresse": "https://anibal-amiot.com/scripts/build-resumes.js",
-   "octets": 39702,
-   "sha256": "f7488a0610b5e546621d6f77cc50ca22e404bd56a3494e332a5d45629321f27c",
-   "md5": "b58d0e238c08f826c54b7f9763b38579",
+   "octets": 40373,
+   "sha256": "cfc99364d5acb790860e2c071926dc1d22a70030cd3af8f27e25756681176a57",
+   "md5": "9b6f6f102e8e1eac995a863a75a59bbb",
    "licence_declaree": true,
    "licence": "AGPL v3 / licence commerciale sur demande",
    "role": "résumés des travaux et des scripts, lisibles par une IA sans accès à Zenodo (prompt 353).",
@@ -8658,54 +9239,6 @@
    ]
   },
   {
-   "depot": "10.5281/zenodo.23269974",
-   "enregistrement": "25062284",
-   "version": "226",
-   "fichier": "check_constructions.py",
-   "md5_depose": "84eedc54d5aee716d0bc020492243681",
-   "homonymes_aux_octets_differents": []
-  },
-  {
-   "depot": "10.5281/zenodo.23269974",
-   "enregistrement": "25062284",
-   "version": "226",
-   "fichier": "check_counts.py",
-   "md5_depose": "a2820dd4251b74be202d76abd8468adb",
-   "homonymes_aux_octets_differents": []
-  },
-  {
-   "depot": "10.5281/zenodo.23269974",
-   "enregistrement": "25062284",
-   "version": "226",
-   "fichier": "check_dictionary.py",
-   "md5_depose": "c1010382314811764963e40c92db8d37",
-   "homonymes_aux_octets_differents": []
-  },
-  {
-   "depot": "10.5281/zenodo.23269974",
-   "enregistrement": "25062284",
-   "version": "226",
-   "fichier": "check_full_order18.py",
-   "md5_depose": "9a0d2f5a717a0993548adf0923e353be",
-   "homonymes_aux_octets_differents": []
-  },
-  {
-   "depot": "10.5281/zenodo.23269974",
-   "enregistrement": "25062284",
-   "version": "226",
-   "fichier": "check_historical.py",
-   "md5_depose": "24836a4cb5aa6bf486f2d4464f051147",
-   "homonymes_aux_octets_differents": []
-  },
-  {
-   "depot": "10.5281/zenodo.23269974",
-   "enregistrement": "25062284",
-   "version": "226",
-   "fichier": "check_original_scripts.py",
-   "md5_depose": "431c7452b3f468b2cfd001ff237a9dab",
-   "homonymes_aux_octets_differents": []
-  },
-  {
    "depot": "10.5281/zenodo.22965031",
    "enregistrement": "23101285",
    "version": "V.3",
@@ -8741,18 +9274,6 @@
    "homonymes_aux_octets_differents": [
     "docs/sources/2026-10-01/axes-niveaux-archive-v1.1/scripts/harmonie_N.py",
     "docs/sources/2026-10-01/one-object-v8/harmonie_N.py"
-   ]
-  },
-  {
-   "depot": "10.5281/zenodo.23269974",
-   "enregistrement": "25062284",
-   "version": "226",
-   "fichier": "run_all.py",
-   "md5_depose": "1da3d42c21f01d29805a9912964865c7",
-   "homonymes_aux_octets_differents": [
-    "docs/sources/2026-12-01/geo-pad-protocole-v1.0.5/run_all.py",
-    "docs/sources/2026-12-03/dossier-geo-pad-rev10/code/run_all.py",
-    "docs/sources/2026-12-03/dossier-geo-pad-rev9/code/run_all.py"
    ]
   },
   {

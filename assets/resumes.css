@@ -3,3 +3,9 @@
  .rs-texte{max-width:72ch;line-height:1.6}.rs-texte a,.rs-meta a,.rs-liste a{text-decoration:underline;text-underline-offset:.16em}
  .rs-nb li{margin:.5em 0}.rs-corpus{opacity:.8}.rs-statut{font-size:.92em}.rs-sortie{white-space:pre-wrap;overflow-x:auto;padding:8px 10px;border:1px solid currentColor;border-radius:4px}
  .rs-table{border-collapse:collapse;width:100%;font-size:.92em}.rs-table th,.rs-table td{border:1px solid rgba(128,128,128,.5);padding:5px 8px;text-align:left;vertical-align:top}
+
+/* suivi éditorial en trois champs séparés (version déposée / version soumise / statut éditorial) */
+.rs-suivi{ display:grid; grid-template-columns:max-content 1fr; gap:4px 14px; margin:12px 0 18px; padding:10px 14px; border:1px solid var(--line); }
+.rs-suivi dt{ font-weight:600; color:var(--gold); }
+.rs-suivi dd{ margin:0; }
+@media (max-width:600px){ .rs-suivi{ grid-template-columns:1fr; } .rs-suivi dd{ margin-bottom:6px; } }

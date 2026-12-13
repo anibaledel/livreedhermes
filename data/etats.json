@@ -1,30 +1,37 @@
 {
-  "_doc": "Une seule légende d'états, lue par tools/build_research.py (/research/), scripts/build-travaux.js (/travaux.html et ses versions) et scripts/build-resumes.js (/travaux/). Un travail dont l'état de publication n'est pas établi n'a pas d'état (etat null) : rien n'est présumé. Les fichiers de travail ne sont jamais présentés comme des versions publiées.",
+  "_doc": "Une seule légende d'états, lue par tools/build_research.py (/research/), scripts/build-travaux.js (/travaux.html et ses versions) et scripts/build-resumes.js (/travaux/). Un travail dont le statut n'est pas établi n'a pas d'état (etat null) : rien n'est présumé. Les fichiers de travail ne sont jamais présentés comme des versions publiées. Vocabulaire du 13 décembre 2026 : déposé publiquement / soumis / accepté / publié en revue ; la nature du document (article, prépublication, jeu de données, code, livre, compte rendu) est un champ distinct (`type`), jamais un état. « Déposé publiquement » ne dit rien d'une évaluation par une revue.",
   "ordre": [
-    "publie",
-    "prepublication",
-    "evaluation",
+    "depose",
+    "soumis",
+    "accepte",
+    "publie-revue",
     "manuscrit",
     "ancienne-fiche"
   ],
   "etats": {
-    "publie": {
-      "fr": "publié",
-      "en": "published",
-      "def_fr": "déposé sur Zenodo avec un DOI de version, fichiers publics",
-      "def_en": "deposited on Zenodo with a version DOI, public files"
+    "depose": {
+      "fr": "déposé publiquement",
+      "en": "deposited publicly",
+      "def_fr": "déposé sur Zenodo avec un DOI de version, fichiers publics ; cela ne dit rien d'une évaluation par une revue",
+      "def_en": "deposited on Zenodo with a version DOI, public files; this says nothing about review by a journal"
     },
-    "prepublication": {
-      "fr": "prépublication",
-      "en": "preprint",
-      "def_fr": "texte déposé sur Zenodo, non relu par un comité de lecture",
-      "def_en": "text deposited on Zenodo, not peer reviewed"
-    },
-    "evaluation": {
-      "fr": "en évaluation",
-      "en": "under review",
+    "soumis": {
+      "fr": "soumis",
+      "en": "submitted",
       "def_fr": "soumis à une revue, décision attendue ; le manuscrit n'est pas public pendant l'évaluation",
       "def_en": "submitted to a journal, decision pending; the manuscript is not public during review"
+    },
+    "accepte": {
+      "fr": "accepté",
+      "en": "accepted",
+      "def_fr": "accepté par une revue, pas encore paru",
+      "def_en": "accepted by a journal, not yet published"
+    },
+    "publie-revue": {
+      "fr": "publié en revue",
+      "en": "published in a journal",
+      "def_fr": "paru dans une revue, avec ses références de parution",
+      "def_en": "published in a journal, with its publication details"
     },
     "manuscrit": {
       "fr": "manuscrit prêt, non soumis",

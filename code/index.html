@@ -1,5 +1,5 @@
 <!DOCTYPE html><html lang="fr"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Scripts : commande, sortie attendue, SHA-256 — Anibal Amiot</title><meta name="description" content="44 scripts de Anibal Edelberto Amiot : rôle, commande exacte, sortie attendue, durée, SHA-256 et texte brut.">
+<title>Scripts : commande, sortie attendue, SHA-256 — Anibal Amiot</title><meta name="description" content="48 scripts de Anibal Edelberto Amiot : rôle, commande exacte, sortie attendue, durée, SHA-256 et texte brut.">
 <link rel="canonical" href="https://anibal-amiot.com/code/"><meta name="author" content="Anibal Edelberto Amiot"><link rel="stylesheet" href="/style.css"><link rel="stylesheet" href="/assets/resumes.css">
 <!-- @head-icons:start — engendré depuis includes/, ne pas éditer ici (voir scripts/build-header.js) -->
 <link rel="icon" href="../favicon.ico" sizes="32x32">
@@ -22,7 +22,7 @@
 <main id="contenu">
 <div class="profile-body"><div class="profile-section">
 <h1>Scripts : commande exacte, sortie attendue, empreinte</h1>
-<p>44 scripts, relevés le 4 décembre 2026. Chaque page donne le rôle, la commande exacte, la sortie attendue, la durée (dépend de la machine), le SHA-256 et un lien vers le texte brut (AGPL-3.0-only). Code de l'auteur Anibal Edelberto Amiot, <a href="https://orcid.org/0009-0002-6414-9448">ORCID 0009-0002-6414-9448</a>. <span lang="en">44 scripts: role, exact command, expected output, duration, SHA-256 and raw text.</span></p>
+<p>48 scripts, relevés le 4 décembre 2026. Chaque page donne le rôle, la commande exacte, la sortie attendue, la durée (dépend de la machine), le SHA-256 et un lien vers le texte brut (AGPL-3.0-only). Code de l'auteur Anibal Edelberto Amiot, <a href="https://orcid.org/0009-0002-6414-9448">ORCID 0009-0002-6414-9448</a>. <span lang="en">48 scripts: role, exact command, expected output, duration, SHA-256 and raw text.</span></p>
 <ul class="rs-liste">
 <li><a href="https://anibal-amiot.com/code/check_six_levels.html">check_six_levels.py</a> — Construit les 512 grilles de la grammaire à six niveaux (8 paires, 512 mots) et vérifie l&#39;équilibre 48/48/48 et le demi-décalage par transposition. <code>python3 check_six_levels.py</code> — <a href="https://anibal-amiot.com/code/raw/check_six_levels.py">texte brut</a></li>
 <li><a href="https://anibal-amiot.com/code/verify_quotients.html">verify_quotients.py</a> — Compte les classes des 512 grilles sous le demi-décalage σ, sous le renommage des teintes et sous le groupe Γ (8 symétries du carré × σ × S3). <code>python3 verify_quotients.py</code> — <a href="https://anibal-amiot.com/code/raw/verify_quotients.py">texte brut</a></li>
@@ -68,6 +68,10 @@
 <li><a href="https://anibal-amiot.com/code/verify_exact_height.html">verify_exact_height.py</a> — Calcule exactement B_h et N_h = B_h − B_{h−1} sur les entiers : support, récurrence, log-concavité stricte intérieure pour h de 1 à 12, mineurs 2 × 2 de colonnes adjacentes jusqu&#39;à h = 11 et contre-exemple connu de TN₄. <code>python3 verify_exact_height.py</code> — <a href="https://anibal-amiot.com/code/raw/verify_exact_height.py">texte brut</a></li>
 <li><a href="https://anibal-amiot.com/code/symbolic_audit.html">symbolic_audit.py</a> — Contrôle symboliquement (SymPy) les identités fragiles de la preuve : paramètre mobile exact, coefficient cinématique en h⁻² de P₃, coefficients du bord droit, récurrence de Riccati inverse corrigée et observable terminale exacte. <code>python3 symbolic_audit.py</code> — <a href="https://anibal-amiot.com/code/raw/symbolic_audit.py">texte brut</a></li>
 <li><a href="https://anibal-amiot.com/code/verify_h13_16_flint.html">verify_h13_16_flint.py</a> — Vérifie, par une seconde implémentation en arithmétique exacte (FLINT), la log-concavité stricte intérieure de N_h pour tout h de 1 à 16 ; pour h = 16 la colonne compte 131 071 coefficients. <code>python3 verify_h13_16_flint.py</code> — <a href="https://anibal-amiot.com/code/raw/verify_h13_16_flint.py">texte brut</a></li>
+<li><a href="https://anibal-amiot.com/code/rev226_full_order18.html">check_full_order18.py</a> — Énumère les 524 288 figures périodiques d&#39;ordre 18 et contrôle un témoin numérique par figure (valeurs, lignes, colonnes, diagonales, réflexion de couleur, décomptes, appariements) ; compte les figures régulières par lignes, les profils de degrés verticaux et les tailles de fibres complètes. <code>python3 verification/check_full_order18.py</code> — <a href="https://anibal-amiot.com/code/raw/check_full_order18.py">texte brut</a></li>
+<li><a href="https://anibal-amiot.com/code/rev226_constructions.html">check_constructions.py</a> — Contrôle fini des constructions de la révision 226 : classes de miroir des 256 sources, sources à recouvrement uniforme, transports canoniques aux ordres 6 à 66, miroirs synchronisés à l&#39;ordre 18, sources à deux graines. <code>python3 verification/check_constructions.py</code> — <a href="https://anibal-amiot.com/code/raw/check_constructions.py">texte brut</a></li>
+<li><a href="https://anibal-amiot.com/code/rev226_dictionary.html">check_dictionary.py</a> — Reconstruit le dictionnaire des quarts trois par trois des 256 sources (496 tuiles) et contrôle les huit cas locaux de la condition de dictionnaire (supplément S3.2). <code>python3 verification/check_dictionary.py</code> — <a href="https://anibal-amiot.com/code/raw/check_dictionary.py">texte brut</a></li>
+<li><a href="https://anibal-amiot.com/code/rev226_historical.html">check_historical.py</a> — Compare les 256 sources reconstruites aux données historiques de la révision 223 et à l&#39;image de la figure 3 : 9 216 cases et 9 216 centres de cases, et reconstruit chaque source par son octet de construction. <code>python3 verification/check_historical.py</code> — <a href="https://anibal-amiot.com/code/raw/check_historical.py">texte brut</a></li>
 </ul>
 <p><a href="https://anibal-amiot.com/travaux/">Travaux</a> · <a href="https://anibal-amiot.com/travaux/tableau-resultats-scripts.html">Tableau compte → script → sortie attendue → statut</a></p>
 </div></div>
@@ -353,6 +357,30 @@
       "position": 44,
       "url": "https://anibal-amiot.com/code/verify_h13_16_flint.html",
       "name": "verify_h13_16_flint.py"
+    },
+    {
+      "@type": "ListItem",
+      "position": 45,
+      "url": "https://anibal-amiot.com/code/rev226_full_order18.html",
+      "name": "check_full_order18.py"
+    },
+    {
+      "@type": "ListItem",
+      "position": 46,
+      "url": "https://anibal-amiot.com/code/rev226_constructions.html",
+      "name": "check_constructions.py"
+    },
+    {
+      "@type": "ListItem",
+      "position": 47,
+      "url": "https://anibal-amiot.com/code/rev226_dictionary.html",
+      "name": "check_dictionary.py"
+    },
+    {
+      "@type": "ListItem",
+      "position": 48,
+      "url": "https://anibal-amiot.com/code/rev226_historical.html",
+      "name": "check_historical.py"
     }
   ]
 }

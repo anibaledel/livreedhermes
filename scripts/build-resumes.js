@@ -195,6 +195,12 @@ function enTeteHtml(t, l) {
   return `<div class="rs-entete" id="${l === 'fr' ? 'en-tete' : 'en-tete-en'}">\n<h2>${esc(t.en_tete.titre[l])}</h2>\n<ol class="rs-liste">\n${lignes}\n</ol>\n<p>${esc(t.en_tete.avertissement[l])}</p>\n</div>\n`;
 }
 
+// le suivi éditorial en trois champs séparés (vocabulaire du 13 décembre 2026) : version déposée, version soumise, statut éditorial
+function suiviHtml(t, l) {
+  if (!t.suivi) return '';
+  const L = { fr: ['Version déposée', 'Version soumise', 'Statut éditorial'], en: ['Deposited version', 'Submitted version', 'Editorial status'] }[l];
+  return `<dl class="rs-suivi">\n<dt>${L[0]}</dt><dd>${esc(t.suivi.depose[l])}</dd>\n<dt>${L[1]}</dt><dd>${esc(t.suivi.soumis[l])}</dd>\n<dt>${L[2]}</dt><dd>${esc(t.suivi.editorial[l])}</dd>\n</dl>\n`;
+}
 function pageTravail(t, resolus) {
   const url = urlTravail(t.id);
   const statut = t.statut;
@@ -221,8 +227,8 @@ function pageTravail(t, resolus) {
 <main id="contenu">
 <div class="profile-body"><div class="profile-section">
 <h1>${esc(t.titre.fr)}</h1>
-<p><strong>Auteur</strong> : ${esc(AUTEUR.nom)} (<a href="${ORCID_URL}">ORCID ${AUTEUR.orcid}</a>) · <strong>Statut</strong> : ${esc(statut.fr)} (relevé le ${dateTxt(DATE, 'fr')}) · <strong>Dépôt Zenodo (DOI)</strong> : ${doiLigne} · <strong>Type</strong> : ${TYPE_FR[t.type]} · <strong>Licence</strong> : ${t.licence ? esc(t.licence) : 'à compléter par l\'auteur'} · <strong>Version et date de dépôt (Zenodo)</strong> : ${CZ.ligneVersionDate(t.doi_version, 'fr')} · <a href="#citer">citer ce travail</a></p>
-${enTeteHtml(t, 'fr')}<p class="rs-texte" lang="fr">${esc(t.resume.fr)}</p>
+<p><strong>Auteur</strong> : ${esc(AUTEUR.nom)} (<a href="${ORCID_URL}">ORCID ${AUTEUR.orcid}</a>) · <strong>Statut</strong> : ${esc(statut.fr)} (relevé le ${dateTxt(DATE, 'fr')}) · <strong>Dépôt Zenodo (DOI)</strong> : ${doiLigne} · <strong>Nature du document</strong> : ${TYPE_FR[t.type]} · <strong>Licence</strong> : ${t.licence ? esc(t.licence) : 'à compléter par l\'auteur'} · <strong>Version et date de dépôt (Zenodo)</strong> : ${CZ.ligneVersionDate(t.doi_version, 'fr')} · <a href="#citer">citer ce travail</a></p>
+${suiviHtml(t, 'fr')}${enTeteHtml(t, 'fr')}<p class="rs-texte" lang="fr">${esc(t.resume.fr)}</p>
 <h2>Nombres clés, chacun avec son corpus et son statut</h2>
 ${nombresHtml(t, 'fr', resolus)}
 ${CZ.blocCiter(t.doi_version, 'fr')}${CZ.blocAnterieures(t.doi_concept, t.doi_version, 'fr')}<p lang="en"><em>${esc(t.titre.en)}</em></p>
@@ -235,8 +241,8 @@ ${ac ? `<h2>À compléter par l'auteur</h2>\n${ac}` : ''}
 <hr>
 <div lang="en">
 <h2>English</h2>
-<p><strong>Author</strong>: ${esc(AUTEUR.nom)} (<a href="${ORCID_URL}">ORCID ${AUTEUR.orcid}</a>) · <strong>Status</strong>: ${esc(statut.en)} (as of ${dateTxt(DATE, 'en')}) · <strong>Zenodo deposit (DOI)</strong>: ${doiLigneEn} · <strong>Licence</strong>: ${t.licence ? esc(t.licence) : 'to be completed by the author'} · <strong>Version and deposit date (Zenodo)</strong>: ${CZ.ligneVersionDate(t.doi_version, 'en')} · <a href="#citer-en">cite this work</a></p>
-${enTeteHtml(t, 'en')}<h2>Summary</h2>
+<p><strong>Author</strong>: ${esc(AUTEUR.nom)} (<a href="${ORCID_URL}">ORCID ${AUTEUR.orcid}</a>) · <strong>Status</strong>: ${esc(statut.en)} (as of ${dateTxt(DATE, 'en')}) · <strong>Nature of the document</strong>: ${TYPE_EN[t.type]} · <strong>Zenodo deposit (DOI)</strong>: ${doiLigneEn} · <strong>Licence</strong>: ${t.licence ? esc(t.licence) : 'to be completed by the author'} · <strong>Version and deposit date (Zenodo)</strong>: ${CZ.ligneVersionDate(t.doi_version, 'en')} · <a href="#citer-en">cite this work</a></p>
+${suiviHtml(t, 'en')}${enTeteHtml(t, 'en')}<h2>Summary</h2>
 <p class="rs-texte">${esc(t.resume.en)}</p>
 <h2>Key numbers, each with its corpus and status</h2>
 ${nombresHtml(t, 'en', resolus)}
