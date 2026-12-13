@@ -9,3 +9,6 @@
 .rs-suivi dt{ font-weight:600; color:var(--gold); }
 .rs-suivi dd{ margin:0; }
 @media (max-width:600px){ .rs-suivi{ grid-template-columns:1fr; } .rs-suivi dd{ margin-bottom:6px; } }
+
+/* .rs-meta sert aussi de paragraphe de note : en grille il débordait sur téléphone */
+p.rs-meta{ display:block; }
