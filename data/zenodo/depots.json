@@ -5616,7 +5616,7 @@
    "id_version": 25015733,
    "titre": "Gammes bicolore et tricolore UP : 12 + 24 classes issues de l'ordre 6 et 314 classes d'ordre 12, avec règle des triangles, spectres, code et données",
    "publication_date": "2026-12-09",
-   "version": null,
+   "version": "1.0.0",
    "licence": "cc-by-nc-4.0",
    "type": "Dataset",
    "createurs": [
@@ -5704,7 +5704,7 @@
    "id_version": 25018494,
    "titre": "Données des notes sur les UP magiques d'ordre douze : dictionnaires de blocs, solutions, champs tricolores et classes",
    "publication_date": "2026-12-09",
-   "version": null,
+   "version": "1.0.0",
    "licence": "cc-by-nc-4.0",
    "type": "Dataset",
    "createurs": [
@@ -5753,6 +5753,18 @@
      "lien": "https://zenodo.org/api/records/25018494/files/resultats.zip/content"
     },
     {
+     "nom": "extension-v03.zip",
+     "octets": 38003,
+     "checksum": "md5:db6e8dbe14aad179544b57a9dddf0a52",
+     "lien": "https://zenodo.org/api/records/25018494/files/extension-v03.zip/content"
+    },
+    {
+     "nom": "corrections-v09.zip",
+     "octets": 923,
+     "checksum": "md5:dd86ddf04d938094d462db276eec8803",
+     "lien": "https://zenodo.org/api/records/25018494/files/corrections-v09.zip/content"
+    },
+    {
      "nom": "croix.zip",
      "octets": 1296,
      "checksum": "md5:9170cf400852b40c260bb3ad0cad97f9",
@@ -5775,18 +5787,6 @@
      "octets": 3017392,
      "checksum": "md5:ee7a5c8719c525ec4d9bc87bc3c225d4",
      "lien": "https://zenodo.org/api/records/25018494/files/calculs.zip/content"
-    },
-    {
-     "nom": "extension-v03.zip",
-     "octets": 38003,
-     "checksum": "md5:db6e8dbe14aad179544b57a9dddf0a52",
-     "lien": "https://zenodo.org/api/records/25018494/files/extension-v03.zip/content"
-    },
-    {
-     "nom": "corrections-v09.zip",
-     "octets": 923,
-     "checksum": "md5:dd86ddf04d938094d462db276eec8803",
-     "lien": "https://zenodo.org/api/records/25018494/files/corrections-v09.zip/content"
     },
     {
      "nom": "data.zip",
@@ -5841,7 +5841,7 @@
    "id_version": 25018496,
    "titre": "Code des notes sur les UP magiques d'ordre douze : générateurs, vérificateurs et contre-vérifications",
    "publication_date": "2026-12-09",
-   "version": null,
+   "version": "1.0.0",
    "licence": "apgl-v3",
    "type": "Software",
    "createurs": [
@@ -5896,24 +5896,6 @@
      "lien": "https://zenodo.org/api/records/25018496/files/extension-v03.zip/content"
     },
     {
-     "nom": "separation-preuve.zip",
-     "octets": 2559,
-     "checksum": "md5:a8e99e39934db700b2bc81ffe944af15",
-     "lien": "https://zenodo.org/api/records/25018496/files/separation-preuve.zip/content"
-    },
-    {
-     "nom": "verifier-depot.py",
-     "octets": 3533,
-     "checksum": "md5:3cf470aa567795e95399642fba842b1f",
-     "lien": "https://zenodo.org/api/records/25018496/files/verifier-depot.py/content"
-    },
-    {
-     "nom": "parametrisation-v01.zip",
-     "octets": 2794,
-     "checksum": "md5:e6f58a85f72a23c2a1e9a448d28e888f",
-     "lien": "https://zenodo.org/api/records/25018496/files/parametrisation-v01.zip/content"
-    },
-    {
      "nom": "recombinaison-sources.zip",
      "octets": 1028,
      "checksum": "md5:7259df990369462e6595f95caa92be60",
@@ -5932,6 +5914,30 @@
      "lien": "https://zenodo.org/api/records/25018496/files/extension-v02.zip/content"
     },
     {
+     "nom": "verifier_reduction.py",
+     "octets": 2732,
+     "checksum": "md5:c20ecacbff1a76cfc4c75fa8ad1a57a0",
+     "lien": "https://zenodo.org/api/records/25018496/files/verifier_reduction.py/content"
+    },
+    {
+     "nom": "separation-preuve.zip",
+     "octets": 2559,
+     "checksum": "md5:a8e99e39934db700b2bc81ffe944af15",
+     "lien": "https://zenodo.org/api/records/25018496/files/separation-preuve.zip/content"
+    },
+    {
+     "nom": "verifier-depot.py",
+     "octets": 3533,
+     "checksum": "md5:3cf470aa567795e95399642fba842b1f",
+     "lien": "https://zenodo.org/api/records/25018496/files/verifier-depot.py/content"
+    },
+    {
+     "nom": "parametrisation-v01.zip",
+     "octets": 2794,
+     "checksum": "md5:e6f58a85f72a23c2a1e9a448d28e888f",
+     "lien": "https://zenodo.org/api/records/25018496/files/parametrisation-v01.zip/content"
+    },
+    {
      "nom": "extensions.zip",
      "octets": 47098,
      "checksum": "md5:31259f96c174e5c63098056694343c36",
@@ -5948,12 +5954,6 @@
      "octets": 3571,
      "checksum": "md5:125da1c8be2aef6e6f643eadd6676c23",
      "lien": "https://zenodo.org/api/records/25018496/files/verifier_lemmes.py/content"
-    },
-    {
-     "nom": "verifier_reduction.py",
-     "octets": 2732,
-     "checksum": "md5:c20ecacbff1a76cfc4c75fa8ad1a57a0",
-     "lien": "https://zenodo.org/api/records/25018496/files/verifier_reduction.py/content"
     },
     {
      "nom": "LISEZMOI.md",
