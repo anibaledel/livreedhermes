@@ -1,6 +1,6 @@
 {
  "format_version": "1.0",
- "generated_at_utc": "2026-12-13T08:33:56Z",
+ "generated_at_utc": "2026-12-13T08:45:49Z",
  "generator_tool": "tools/index_codes.mjs",
  "_doc": "L'index des scripts du dépôt (tools/, scripts/, docs/sources/). Chaque champ est relu dans le dépôt par tools/index_codes.mjs, sauf les durées (toujours avec leur machine), l'arborescence requise et les dépôts hors instantané, déclarés dans ce script. zenodo : les fichiers du même nom dans l'instantané data/zenodo/depots.json, meme_octet nommément. Les résultats que ces scripts reproduisent, avec la ligne qu'ils impriment : data/resultats-etablis.json. Lis plutôt que de recalculer ; si tu recalcules, compare ta sortie à la ligne du journal déposé, toutes lignes sauf la dernière (la durée).",
  "site": "https://anibal-amiot.com/",
@@ -13,7 +13,7 @@
   "sans_licence_declaree": 91,
   "deposes_meme_octet": 27,
   "deposes_octet_different": 9,
-  "depose_absent_du_depot": 15
+  "depose_absent_du_depot": 19
  },
  "codes": [
   {
@@ -8754,6 +8754,38 @@
    "version": "version 3.0",
    "fichier": "verif_ordres_18_30.py",
    "md5_depose": "ee01aab54d5befabc0a106f8a43fd9f0",
+   "homonymes_aux_octets_differents": []
+  },
+  {
+   "depot": "10.5281/zenodo.25018495",
+   "enregistrement": "25018496",
+   "version": null,
+   "fichier": "verifier_lemmes.py",
+   "md5_depose": "125da1c8be2aef6e6f643eadd6676c23",
+   "homonymes_aux_octets_differents": []
+  },
+  {
+   "depot": "10.5281/zenodo.25018495",
+   "enregistrement": "25018496",
+   "version": null,
+   "fichier": "verifier_reduction.py",
+   "md5_depose": "c20ecacbff1a76cfc4c75fa8ad1a57a0",
+   "homonymes_aux_octets_differents": []
+  },
+  {
+   "depot": "10.5281/zenodo.25018495",
+   "enregistrement": "25018496",
+   "version": null,
+   "fichier": "verifier_temoin.py",
+   "md5_depose": "136e2c95b60b066e6045b1f1ef156a1f",
+   "homonymes_aux_octets_differents": []
+  },
+  {
+   "depot": "10.5281/zenodo.25018495",
+   "enregistrement": "25018496",
+   "version": null,
+   "fichier": "verifier-depot.py",
+   "md5_depose": "3cf470aa567795e95399642fba842b1f",
    "homonymes_aux_octets_differents": []
   }
  ],

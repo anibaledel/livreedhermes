@@ -5034,11 +5034,11 @@
    ]
   },
   {
-   "titre_registre": "The Ansate Cross: Even-Order Realisation and Singly Even Colour Symmetry",
+   "titre_registre": "Even-Order Realisation and Singly Even Colour Symmetry of Magic Squares",
    "conceptDoi": "10.5281/zenodo.23269974",
-   "versionDoi_registre": "10.5281/zenodo.24706412",
+   "versionDoi_registre": "10.5281/zenodo.25062284",
    "versionDoi_reel": "10.5281/zenodo.25062284",
-   "ecart": "versionDoi perime",
+   "ecart": "aucun",
    "id_version": 25062284,
    "titre": "Even-Order Realisation and Singly Even Colour Symmetry of Magic Squares",
    "publication_date": "2026-12-11",
@@ -5231,9 +5231,9 @@
   {
    "titre_registre": "Scripts and data for \"From Ansate Crosses to Unified Patterns\" (v0.30) and Unified Patterns v2.20",
    "conceptDoi": "10.5281/zenodo.24789028",
-   "versionDoi_registre": "10.5281/zenodo.24808801",
+   "versionDoi_registre": "10.5281/zenodo.25096324",
    "versionDoi_reel": "10.5281/zenodo.25096324",
-   "ecart": "versionDoi perime",
+   "ecart": "aucun",
    "id_version": 25096324,
    "titre": "Scripts and data for \"From Ansate Crosses to Unified Patterns\" (v0.30) and Unified Patterns v2.20",
    "publication_date": "2026-12-11",
@@ -5345,9 +5345,9 @@
   {
    "titre_registre": "The Ansate Cross: Even-Order Realisation and Singly Even Colour Symmetry — verification scripts",
    "conceptDoi": "10.5281/zenodo.24706381",
-   "versionDoi_registre": "10.5281/zenodo.24706382",
+   "versionDoi_registre": "10.5281/zenodo.25096337",
    "versionDoi_reel": "10.5281/zenodo.25096337",
-   "ecart": "versionDoi perime",
+   "ecart": "aucun",
    "id_version": 25096337,
    "titre": "The Ansate Cross: Even-Order Realisation and Singly Even Colour Symmetry — verification scripts",
    "publication_date": "2026-12-11",
@@ -5421,9 +5421,9 @@
   {
    "titre_registre": "The Ansate Cross — verification code for a self-constructing method of order-6 magic squares",
    "conceptDoi": "10.5281/zenodo.22866061",
-   "versionDoi_registre": "10.5281/zenodo.23983584",
+   "versionDoi_registre": "10.5281/zenodo.25096350",
    "versionDoi_reel": "10.5281/zenodo.25096350",
-   "ecart": "versionDoi perime",
+   "ecart": "aucun",
    "id_version": 25096350,
    "titre": "The Ansate Cross — verification code for a self-constructing method of order-6 magic squares",
    "publication_date": "2026-12-11",
@@ -5515,9 +5515,9 @@
   {
    "titre_registre": "The Ansate Cross — verification code and data",
    "conceptDoi": "10.5281/zenodo.22029520",
-   "versionDoi_registre": "10.5281/zenodo.23978065",
+   "versionDoi_registre": "10.5281/zenodo.25097414",
    "versionDoi_reel": "10.5281/zenodo.25097414",
-   "ecart": "versionDoi perime",
+   "ecart": "aucun",
    "id_version": 25097414,
    "titre": "The Ansate Cross — verification code and data",
    "publication_date": "2026-12-11",
@@ -5604,6 +5604,368 @@
      "octets": 104034464,
      "checksum": "md5:1f424d7b36c092d671d41c99688fd06e",
      "lien": "https://zenodo.org/api/records/25097414/files/ansate-cross-code-v4.0.1.zip/content"
+    }
+   ]
+  },
+  {
+   "titre_registre": "Gammes bicolore et tricolore UP : 12 + 24 classes issues de l'ordre 6 et 314 classes d'ordre 12, avec règle des triangles, spectres, code et données",
+   "conceptDoi": "10.5281/zenodo.25011337",
+   "versionDoi_registre": "10.5281/zenodo.25015733",
+   "versionDoi_reel": "10.5281/zenodo.25015733",
+   "ecart": "aucun",
+   "id_version": 25015733,
+   "titre": "Gammes bicolore et tricolore UP : 12 + 24 classes issues de l'ordre 6 et 314 classes d'ordre 12, avec règle des triangles, spectres, code et données",
+   "publication_date": "2026-12-09",
+   "version": null,
+   "licence": "cc-by-nc-4.0",
+   "type": "Dataset",
+   "createurs": [
+    {
+     "nom": "Amiot, Anibal Edelberto",
+     "orcid": "0009-0002-6414-9448"
+    }
+   ],
+   "description_html": "<p>Gammes d'images tricolores (champs UP) et bicolores dérivées des motifs unifiés (UP) tricolores 12×12 de La Livrée d'Hermès. Règle (Anibal Edelberto Amiot, décembre 2026) : la case dont la teinte est fixée par le décalage (6,6) est découpée en quatre triangles N, E, S, O ; chaque triangle prend la couleur de la première case non jaune rencontrée dans sa direction (grille torique). Le décalage (6,6) donne alors exactement le négatif. Contenu : en plus, 314 classes UP d'ordre 12 (22 historiques, 292 extérieures à la grammaire de référence) en tricolore et bicolore, avec spectres périodiques ; 12 classes nouvelles aux isométries (24 aux translations), 8 références historiques, 96 motifs bicolores nouveaux distincts (négatifs inclus), PNG 1200 px et SVG, script de génération et de vérification, données JSON (64 champs UP normalisés), sommes SHA-256.</p><p>Déclaration d'usage de l'IA : Claude (Anthropic) et GPT-6.2 Sol (OpenAI) ont été utilisés pour la rédaction, les énumérations, la vérification de preuves et les scripts ; l'auteur est responsable du contenu.</p>",
+   "description_texte": "Gammes d'images tricolores (champs UP) et bicolores dérivées des motifs unifiés (UP) tricolores 12×12 de La Livrée d'Hermès. Règle (Anibal Edelberto Amiot, décembre 2026) : la case dont la teinte est fixée par le décalage (6,6) est découpée en quatre triangles N, E, S, O ; chaque triangle prend la couleur de la première case non jaune rencontrée dans sa direction (grille torique). Le décalage (6,6) donne alors exactement le négatif. Contenu : en plus, 314 classes UP d'ordre 12 (22 historiques, 292 extérieures à la grammaire de référence) en tricolore et bicolore, avec spectres périodiques ; 12 classes nouvelles aux isométries (24 aux translations), 8 références historiques, 96 motifs bicolores nouveaux distincts (négatifs inclus), PNG 1200 px et SVG, script de génération et de vérification, données JSON (64 champs UP normalisés), sommes SHA-256.\n\nDéclaration d'usage de l'IA : Claude (Anthropic) et GPT-6.2 Sol (OpenAI) ont été utilisés pour la rédaction, les énumérations, la vérification de preuves et les scripts ; l'auteur est responsable du contenu.",
+   "descriptions_additionnelles": [],
+   "titres_traduits": [],
+   "mots_cles": [
+    "motifs unifiés",
+    "carrés magiques d'ordre 6",
+    "grille 12×12",
+    "bicolore",
+    "La Livrée d'Hermès"
+   ],
+   "oeuvres_liees": [
+    {
+     "identifier": "10.5281/zenodo.23991050",
+     "relation": "isSupplementTo",
+     "resource_type": "publication-other",
+     "scheme": "doi"
+    },
+    {
+     "identifier": "10.5281/zenodo.24396534",
+     "relation": "references",
+     "resource_type": "dataset",
+     "scheme": "doi"
+    }
+   ],
+   "fichiers": [
+    {
+     "nom": "SHA256SUMS.txt",
+     "octets": 93291,
+     "checksum": "md5:238595ae58a6f3616c430b5de5274325",
+     "lien": "https://zenodo.org/api/records/25015733/files/SHA256SUMS.txt/content"
+    },
+    {
+     "nom": "gamme-bicolore-UP.zip",
+     "octets": 1320083,
+     "checksum": "md5:efa337ae8bdc414e589db31a8dc7febe",
+     "lien": "https://zenodo.org/api/records/25015733/files/gamme-bicolore-UP.zip/content"
+    },
+    {
+     "nom": "code-et-donnees.zip",
+     "octets": 4373,
+     "checksum": "md5:0ed22a3894804700fbad0a85e030ac46",
+     "lien": "https://zenodo.org/api/records/25015733/files/code-et-donnees.zip/content"
+    },
+    {
+     "nom": "gamme-tricolore-UP.zip",
+     "octets": 53806,
+     "checksum": "md5:e2408af491cf0d3541f03786ec99e255",
+     "lien": "https://zenodo.org/api/records/25015733/files/gamme-tricolore-UP.zip/content"
+    },
+    {
+     "nom": "LISEZMOI.md",
+     "octets": 918,
+     "checksum": "md5:9e118621f884f72b3fcf80eefade305e",
+     "lien": "https://zenodo.org/api/records/25015733/files/LISEZMOI.md/content"
+    },
+    {
+     "nom": "gamme-314-classes-UP.zip",
+     "octets": 6666540,
+     "checksum": "md5:6e6e8390d63266e125e1abd878ccde8c",
+     "lien": "https://zenodo.org/api/records/25015733/files/gamme-314-classes-UP.zip/content"
+    },
+    {
+     "nom": "spectres.zip",
+     "octets": 12190,
+     "checksum": "md5:7efe871920c0091568a84424a4a95208",
+     "lien": "https://zenodo.org/api/records/25015733/files/spectres.zip/content"
+    }
+   ]
+  },
+  {
+   "titre_registre": "Données des notes sur les UP magiques d'ordre douze : dictionnaires de blocs, solutions, champs tricolores et classes",
+   "conceptDoi": "10.5281/zenodo.25018493",
+   "versionDoi_registre": "10.5281/zenodo.25018494",
+   "versionDoi_reel": "10.5281/zenodo.25018494",
+   "ecart": "aucun",
+   "id_version": 25018494,
+   "titre": "Données des notes sur les UP magiques d'ordre douze : dictionnaires de blocs, solutions, champs tricolores et classes",
+   "publication_date": "2026-12-09",
+   "version": null,
+   "licence": "cc-by-nc-4.0",
+   "type": "Dataset",
+   "createurs": [
+    {
+     "nom": "Amiot, Anibal Edelberto",
+     "orcid": "0009-0002-6414-9448"
+    }
+   ],
+   "description_html": "<p>Données de calcul associées aux notes « Rigidité des équilibres dans les UP magiques d'ordre douze » et « Dictionnaires de blocs de trois et dénombrement des UP magiques d'ordre douze » (blocs orientés, solutions et champs tricolores des branches A↔G, A↔J, G↔J, signatures, classes de motifs, certificats). Fichiers dédupliqués. Travaux d'Anibal Edelberto Amiot, 9 décembre 2026. Licence CC BY-NC 4.0 ; textes et code déposés séparément.</p><p>Déclaration d'usage de l'IA : Claude (Anthropic) et GPT-6.2 Sol (OpenAI) ont été utilisés pour la rédaction, les énumérations, la vérification de preuves et les scripts ; l'auteur est responsable du contenu.</p>",
+   "description_texte": "Données de calcul associées aux notes « Rigidité des équilibres dans les UP magiques d'ordre douze » et « Dictionnaires de blocs de trois et dénombrement des UP magiques d'ordre douze » (blocs orientés, solutions et champs tricolores des branches A↔G, A↔J, G↔J, signatures, classes de motifs, certificats). Fichiers dédupliqués. Travaux d'Anibal Edelberto Amiot, 9 décembre 2026. Licence CC BY-NC 4.0 ; textes et code déposés séparément.\n\nDéclaration d'usage de l'IA : Claude (Anthropic) et GPT-6.2 Sol (OpenAI) ont été utilisés pour la rédaction, les énumérations, la vérification de preuves et les scripts ; l'auteur est responsable du contenu.",
+   "descriptions_additionnelles": [],
+   "titres_traduits": [],
+   "mots_cles": [
+    "carrés magiques d'ordre douze",
+    "motifs unifiés",
+    "UP",
+    "demi-décalage",
+    "blocs 3×3",
+    "La Livrée d'Hermès"
+   ],
+   "oeuvres_liees": [
+    {
+     "identifier": "10.5281/zenodo.23991050",
+     "relation": "references",
+     "resource_type": "publication-other",
+     "scheme": "doi"
+    },
+    {
+     "identifier": "10.5281/zenodo.24396534",
+     "relation": "references",
+     "resource_type": "dataset",
+     "scheme": "doi"
+    }
+   ],
+   "fichiers": [
+    {
+     "nom": "environnement-verification.json",
+     "octets": 153,
+     "checksum": "md5:5c63be55f519f93df31adf0a65c91dba",
+     "lien": "https://zenodo.org/api/records/25018494/files/environnement-verification.json/content"
+    },
+    {
+     "nom": "resultats.zip",
+     "octets": 26140,
+     "checksum": "md5:b201c6736a1288274e6fedb27cbfd5a1",
+     "lien": "https://zenodo.org/api/records/25018494/files/resultats.zip/content"
+    },
+    {
+     "nom": "croix.zip",
+     "octets": 1296,
+     "checksum": "md5:9170cf400852b40c260bb3ad0cad97f9",
+     "lien": "https://zenodo.org/api/records/25018494/files/croix.zip/content"
+    },
+    {
+     "nom": "extension-v02.zip",
+     "octets": 97395,
+     "checksum": "md5:6a79598f58366d446906069d562bea2a",
+     "lien": "https://zenodo.org/api/records/25018494/files/extension-v02.zip/content"
+    },
+    {
+     "nom": "separation-preuve.zip",
+     "octets": 1869,
+     "checksum": "md5:0a89a229aef119c4066a957bea421e46",
+     "lien": "https://zenodo.org/api/records/25018494/files/separation-preuve.zip/content"
+    },
+    {
+     "nom": "calculs.zip",
+     "octets": 3017392,
+     "checksum": "md5:ee7a5c8719c525ec4d9bc87bc3c225d4",
+     "lien": "https://zenodo.org/api/records/25018494/files/calculs.zip/content"
+    },
+    {
+     "nom": "extension-v03.zip",
+     "octets": 38003,
+     "checksum": "md5:db6e8dbe14aad179544b57a9dddf0a52",
+     "lien": "https://zenodo.org/api/records/25018494/files/extension-v03.zip/content"
+    },
+    {
+     "nom": "corrections-v09.zip",
+     "octets": 923,
+     "checksum": "md5:dd86ddf04d938094d462db276eec8803",
+     "lien": "https://zenodo.org/api/records/25018494/files/corrections-v09.zip/content"
+    },
+    {
+     "nom": "data.zip",
+     "octets": 33755,
+     "checksum": "md5:93b32acba8809aa45d0e7cec0902e56a",
+     "lien": "https://zenodo.org/api/records/25018494/files/data.zip/content"
+    },
+    {
+     "nom": "LISEZMOI.md",
+     "octets": 365,
+     "checksum": "md5:e93c0ef04c7e962de477bcb6c2e2b1d3",
+     "lien": "https://zenodo.org/api/records/25018494/files/LISEZMOI.md/content"
+    },
+    {
+     "nom": "extensions.zip",
+     "octets": 54557566,
+     "checksum": "md5:07dc6393be11aaaba49167a777b7f174",
+     "lien": "https://zenodo.org/api/records/25018494/files/extensions.zip/content"
+    },
+    {
+     "nom": "pagination.json",
+     "octets": 62,
+     "checksum": "md5:cc27d92d4291008f20ea28400cbb07dd",
+     "lien": "https://zenodo.org/api/records/25018494/files/pagination.json/content"
+    },
+    {
+     "nom": "parametrisation-v01.zip",
+     "octets": 15224,
+     "checksum": "md5:db6201459c31dd9e22c45004eb481bb7",
+     "lien": "https://zenodo.org/api/records/25018494/files/parametrisation-v01.zip/content"
+    },
+    {
+     "nom": "recombinaison-sources.zip",
+     "octets": 8571,
+     "checksum": "md5:bc77e395a8fdc812748975ae4c01d4d1",
+     "lien": "https://zenodo.org/api/records/25018494/files/recombinaison-sources.zip/content"
+    },
+    {
+     "nom": "SHA256SUMS.txt",
+     "octets": 14089,
+     "checksum": "md5:25670ce92bb6efe9588121a2c50fcb07",
+     "lien": "https://zenodo.org/api/records/25018494/files/SHA256SUMS.txt/content"
+    }
+   ]
+  },
+  {
+   "titre_registre": "Code des notes sur les UP magiques d'ordre douze : générateurs, vérificateurs et contre-vérifications",
+   "conceptDoi": "10.5281/zenodo.25018495",
+   "versionDoi_registre": "10.5281/zenodo.25018496",
+   "versionDoi_reel": "10.5281/zenodo.25018496",
+   "ecart": "aucun",
+   "id_version": 25018496,
+   "titre": "Code des notes sur les UP magiques d'ordre douze : générateurs, vérificateurs et contre-vérifications",
+   "publication_date": "2026-12-09",
+   "version": null,
+   "licence": "apgl-v3",
+   "type": "Software",
+   "createurs": [
+    {
+     "nom": "Amiot, Anibal Edelberto",
+     "orcid": "0009-0002-6414-9448"
+    }
+   ],
+   "description_html": "<p>Scripts Python (NumPy, SymPy) des notes sur les UP magiques d'ordre douze : génération exacte par signatures, treize sommes, lemmes, témoin, réduction à 24/25 coordonnées, énumérations et contre-vérifications. Les scripts lisent les données du dépôt de données associé (même arborescence). Travaux d'Anibal Edelberto Amiot, 9 décembre 2026. Licence AGPL-3.0-only.</p><p>Déclaration d'usage de l'IA : Claude (Anthropic) et GPT-6.2 Sol (OpenAI) ont été utilisés pour la rédaction, les énumérations, la vérification de preuves et les scripts ; l'auteur est responsable du contenu.</p>",
+   "description_texte": "Scripts Python (NumPy, SymPy) des notes sur les UP magiques d'ordre douze : génération exacte par signatures, treize sommes, lemmes, témoin, réduction à 24/25 coordonnées, énumérations et contre-vérifications. Les scripts lisent les données du dépôt de données associé (même arborescence). Travaux d'Anibal Edelberto Amiot, 9 décembre 2026. Licence AGPL-3.0-only.\n\nDéclaration d'usage de l'IA : Claude (Anthropic) et GPT-6.2 Sol (OpenAI) ont été utilisés pour la rédaction, les énumérations, la vérification de preuves et les scripts ; l'auteur est responsable du contenu.",
+   "descriptions_additionnelles": [],
+   "titres_traduits": [],
+   "mots_cles": [
+    "carrés magiques d'ordre douze",
+    "motifs unifiés",
+    "UP",
+    "demi-décalage",
+    "blocs 3×3",
+    "La Livrée d'Hermès"
+   ],
+   "oeuvres_liees": [
+    {
+     "identifier": "10.5281/zenodo.23991050",
+     "relation": "references",
+     "resource_type": "publication-other",
+     "scheme": "doi"
+    },
+    {
+     "identifier": "10.5281/zenodo.24396534",
+     "relation": "references",
+     "resource_type": "dataset",
+     "scheme": "doi"
+    }
+   ],
+   "fichiers": [
+    {
+     "nom": "code.zip",
+     "octets": 8784,
+     "checksum": "md5:4e64ae2a4a64e7ed0864d499ede71fbc",
+     "lien": "https://zenodo.org/api/records/25018496/files/code.zip/content"
+    },
+    {
+     "nom": "calculs.zip",
+     "octets": 40393,
+     "checksum": "md5:1a8265ed71e03bf06fea7f09256f924b",
+     "lien": "https://zenodo.org/api/records/25018496/files/calculs.zip/content"
+    },
+    {
+     "nom": "extension-v03.zip",
+     "octets": 6479,
+     "checksum": "md5:6c594e8306a6c528bc3e972e1697a0fb",
+     "lien": "https://zenodo.org/api/records/25018496/files/extension-v03.zip/content"
+    },
+    {
+     "nom": "separation-preuve.zip",
+     "octets": 2559,
+     "checksum": "md5:a8e99e39934db700b2bc81ffe944af15",
+     "lien": "https://zenodo.org/api/records/25018496/files/separation-preuve.zip/content"
+    },
+    {
+     "nom": "verifier-depot.py",
+     "octets": 3533,
+     "checksum": "md5:3cf470aa567795e95399642fba842b1f",
+     "lien": "https://zenodo.org/api/records/25018496/files/verifier-depot.py/content"
+    },
+    {
+     "nom": "parametrisation-v01.zip",
+     "octets": 2794,
+     "checksum": "md5:e6f58a85f72a23c2a1e9a448d28e888f",
+     "lien": "https://zenodo.org/api/records/25018496/files/parametrisation-v01.zip/content"
+    },
+    {
+     "nom": "recombinaison-sources.zip",
+     "octets": 1028,
+     "checksum": "md5:7259df990369462e6595f95caa92be60",
+     "lien": "https://zenodo.org/api/records/25018496/files/recombinaison-sources.zip/content"
+    },
+    {
+     "nom": "verifier_temoin.py",
+     "octets": 1572,
+     "checksum": "md5:136e2c95b60b066e6045b1f1ef156a1f",
+     "lien": "https://zenodo.org/api/records/25018496/files/verifier_temoin.py/content"
+    },
+    {
+     "nom": "extension-v02.zip",
+     "octets": 2735,
+     "checksum": "md5:d75fd582211fc840286eaf21f620ccf2",
+     "lien": "https://zenodo.org/api/records/25018496/files/extension-v02.zip/content"
+    },
+    {
+     "nom": "extensions.zip",
+     "octets": 47098,
+     "checksum": "md5:31259f96c174e5c63098056694343c36",
+     "lien": "https://zenodo.org/api/records/25018496/files/extensions.zip/content"
+    },
+    {
+     "nom": "requirements.txt",
+     "octets": 19,
+     "checksum": "md5:0f2d2bda80e8015204f6403fca49d738",
+     "lien": "https://zenodo.org/api/records/25018496/files/requirements.txt/content"
+    },
+    {
+     "nom": "verifier_lemmes.py",
+     "octets": 3571,
+     "checksum": "md5:125da1c8be2aef6e6f643eadd6676c23",
+     "lien": "https://zenodo.org/api/records/25018496/files/verifier_lemmes.py/content"
+    },
+    {
+     "nom": "verifier_reduction.py",
+     "octets": 2732,
+     "checksum": "md5:c20ecacbff1a76cfc4c75fa8ad1a57a0",
+     "lien": "https://zenodo.org/api/records/25018496/files/verifier_reduction.py/content"
+    },
+    {
+     "nom": "LISEZMOI.md",
+     "octets": 499,
+     "checksum": "md5:d5338bee98daac1f4f175935da356d2c",
+     "lien": "https://zenodo.org/api/records/25018496/files/LISEZMOI.md/content"
+    },
+    {
+     "nom": "SHA256SUMS.txt",
+     "octets": 10656,
+     "checksum": "md5:b6e2d819a5eb9a589ea0e706e86439fb",
+     "lien": "https://zenodo.org/api/records/25018496/files/SHA256SUMS.txt/content"
     }
    ]
   }

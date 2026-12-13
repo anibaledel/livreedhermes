@@ -430,6 +430,42 @@
       "en": "The scripts and data that reproduce the counts of the article “From Ansate Crosses to Unified Patterns” (v0.16) and of Unified Patterns v2.19: the 512 grids of the six-level grammar, their classes, the 64 compositions, the 16 selected classes, the counter-example of source 2 and the 256-grid corpus; run_all.sh reruns them."
     },
     {
+      "section": "donnees",
+      "type": "dataset",
+      "titre": "Gammes bicolore et tricolore UP : 12 + 24 classes issues de l'ordre 6 et 314 classes d'ordre 12, avec règle des triangles, spectres, code et données",
+      "research_id": "gammes-bicolore-tricolore-up",
+      "premiere": "2026-12-09",
+      "licence": "CC BY-NC 4.0",
+      "licenceZenodo": "cc-by-nc-4.0",
+      "fr": "Gammes d'images bicolores et tricolores des motifs unifiés : 12 classes d'isométrie et 24 classes de translation issues de l'ordre 6, 314 classes d'ordre 12, avec la règle des triangles, les spectres, le code et les données.",
+      "en": "Bicolour and tricolour image sets of the unified patterns: 12 isometry classes and 24 translation classes from order 6, 314 order-12 classes, with the triangle rule, spectra, code and data.",
+      "langues": ["fr"]
+    },
+    {
+      "section": "donnees",
+      "type": "dataset",
+      "titre": "Données des notes sur les UP magiques d'ordre douze : dictionnaires de blocs, solutions, champs tricolores et classes",
+      "research_id": "notes-up12-donnees",
+      "premiere": "2026-12-09",
+      "licence": "CC BY-NC 4.0",
+      "licenceZenodo": "cc-by-nc-4.0",
+      "fr": "Données de calcul des notes sur les UP magiques d'ordre douze : blocs orientés, solutions et champs tricolores, signatures, classes de motifs, certificats.",
+      "en": "Calculation data of the notes on magic unified patterns of order twelve: oriented blocks, solutions and tricolour fields, signatures, classes, certificates.",
+      "langues": ["fr"]
+    },
+    {
+      "section": "donnees",
+      "type": "software",
+      "titre": "Code des notes sur les UP magiques d'ordre douze : générateurs, vérificateurs et contre-vérifications",
+      "research_id": "notes-up12-code",
+      "premiere": "2026-12-09",
+      "licence": "AGPL v3",
+      "licenceZenodo": "apgl-v3",
+      "fr": "Scripts Python des notes sur les UP magiques d'ordre douze : génération exacte par signatures, treize sommes, lemmes, témoin, réduction à 24/25 coordonnées, énumérations et contre-vérifications.",
+      "en": "Python scripts of the notes on magic unified patterns of order twelve: exact generation by signatures, thirteen sums, lemmas, witness, reduction to 24/25 coordinates, enumerations and cross-checks.",
+      "langues": ["fr"]
+    },
+    {
       "section": "prepublications",
       "type": "article",
       "titre": "A Geometric One-Time Pad on Unified Grids: Passive Secrecy, Key Management and Replay Rejection",
