@@ -27,7 +27,22 @@ function fiche(doiVersion) {
 function ligneVersionDate(doiVersion, l) {
   const f = fiche(doiVersion);
   if (!f) return doiVersion ? (l === 'fr' ? "fiche Zenodo absente de l'instantané : version et date non relevées" : 'Zenodo record absent from the snapshot: version and date not retrieved') : (l === 'fr' ? 'pas de dépôt Zenodo' : 'no Zenodo deposit');
-  return l === 'fr' ? `version ${esc(f.version)}, déposée le ${dateLongue(f.date, 'fr')} (fiche Zenodo relevée le ${dateLongue(RELEVE, 'fr')})` : `version ${esc(f.version)}, deposited on ${dateLongue(f.date, 'en')} (Zenodo record retrieved on ${dateLongue(RELEVE, 'en')})`;
+  return l === 'fr' ? `${f.version ? `version ${esc(f.version)}, ` : 'pas de numéro de version sur la fiche, '}déposée le ${dateLongue(f.date, 'fr')} (fiche Zenodo relevée le ${dateLongue(RELEVE, 'fr')})` : `${f.version ? `version ${esc(f.version)}, ` : 'no version number on the record, '}deposited on ${dateLongue(f.date, 'en')} (Zenodo record retrieved on ${dateLongue(RELEVE, 'en')})`;
+}
+
+
+// BibTeX et RIS de la fiche (mêmes champs que la ligne de citation ; rien n'est ajouté qui ne soit sur la fiche)
+function exportCitation(f, l) {
+  const an = f.date.slice(0, 4), [, m] = f.date.split('-');
+  const cle = `amiot${an}_zenodo${f.doi.replace(/^.*zenodo\./, '')}`;
+  const bib = ['@misc{' + cle + ',', '  author = {Amiot, Anibal Edelberto},', `  title = {{${f.titre}}},`, `  year = {${an}},`, `  month = {${Number(m)}},`]
+    .concat(f.version ? [`  version = {${f.version}},`] : [])
+    .concat(['  publisher = {Zenodo},', `  doi = {${f.doi}},`, `  url = {https://doi.org/${f.doi}}`, '}']).join('\n');
+  const ris = ['TY  - GEN', 'AU  - Amiot, Anibal Edelberto', `TI  - ${f.titre}`, `PY  - ${an}`, `DA  - ${f.date.replace(/-/g, '/')}`]
+    .concat(f.version ? [`ET  - ${f.version}`] : [])
+    .concat(['PB  - Zenodo', `DO  - ${f.doi}`, `UR  - https://doi.org/${f.doi}`, 'ER  - ']).join('\n');
+  const S = { fr: 'Exporter la citation (BibTeX, RIS)', en: 'Export the citation (BibTeX, RIS)', es: 'Exportar la cita (BibTeX, RIS)', th: 'ส่งออกการอ้างอิง (BibTeX, RIS)' }[l];
+  return `<details class="rs-export"><summary>${S}</summary>\n<pre class="rs-bibtex" lang="en">${esc(bib)}</pre>\n<pre class="rs-ris" lang="en">${esc(ris)}</pre>\n</details>\n`;
 }
 
 // le bloc « Citer ce travail » : auteur, titre, DOI de version, licence, date
@@ -44,7 +59,7 @@ function blocCiter(doiVersion, l, opts = {}) {
   if (!doiVersion) return `<h2 id="citer${l === 'fr' ? '' : '-' + l}">${T.h}</h2>\n${note}<p>${T.non}</p>\n`;
   if (!f) return `<h2 id="citer${l === 'fr' ? '' : '-' + l}">${T.h}</h2>\n${note}<p>${T.abs} <a href="https://doi.org/${esc(doiVersion)}">doi:${esc(doiVersion)}</a></p>\n`;
   const an = f.date.slice(0, 4);
-  const ligne = `Amiot, Anibal Edelberto (${an}). ${esc(f.titre)} (${({ fr: 'version', en: 'version', es: 'versión', th: 'เวอร์ชัน' })[l]} ${esc(f.version)}). Zenodo. https://doi.org/${f.doi}`;
-  return `<h2 id="citer${l === 'fr' ? '' : '-' + l}">${T.h}</h2>\n${note}<p class="rs-citation">${ligne}</p>\n<dl class="rs-citer">\n<dt>${T.auteur}</dt><dd>Anibal Edelberto Amiot</dd>\n<dt>${T.titre}</dt><dd>${esc(f.titre)}</dd>\n<dt>${T.version}</dt><dd>${esc(f.version)}</dd>\n<dt>${T.doi}</dt><dd><a href="https://doi.org/${f.doi}">doi:${f.doi}</a></dd>\n<dt>${T.licence}</dt><dd>${f.licence ? esc(f.licence) : '—'}</dd>\n<dt>${T.date}</dt><dd><time datetime="${f.date}">${dateLongue(f.date, l)}</time></dd>\n</dl>\n<p class="rs-meta">${T.rel}</p>\n`;
+  const ligne = `Amiot, Anibal Edelberto (${an}). ${esc(f.titre)} ${f.version ? ` (${({ fr: 'version', en: 'version', es: 'versión', th: 'เวอร์ชัน' })[l]} ${esc(f.version)})` : ''}. Zenodo. https://doi.org/${f.doi}`;
+  return `<h2 id="citer${l === 'fr' ? '' : '-' + l}">${T.h}</h2>\n${note}<p class="rs-citation">${ligne}</p>\n<dl class="rs-citer">\n<dt>${T.auteur}</dt><dd>Anibal Edelberto Amiot</dd>\n<dt>${T.titre}</dt><dd>${esc(f.titre)}</dd>\n<dt>${T.version}</dt><dd>${f.version ? esc(f.version) : '—'}</dd>\n<dt>${T.doi}</dt><dd><a href="https://doi.org/${f.doi}">doi:${f.doi}</a></dd>\n<dt>${T.licence}</dt><dd>${f.licence ? esc(f.licence) : '—'}</dd>\n<dt>${T.date}</dt><dd><time datetime="${f.date}">${dateLongue(f.date, l)}</time></dd>\n</dl>\n${exportCitation(f, l)}<p class="rs-meta">${T.rel}</p>\n`;
 }
 module.exports = { fiche, ligneVersionDate, blocCiter, RELEVE, dateLongue };
