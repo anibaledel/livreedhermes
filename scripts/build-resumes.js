@@ -225,7 +225,7 @@ ${enTeteHtml(t, 'en')}<h2>Summary</h2>
 ${nombresHtml(t, 'en', resolus)}
 ${CZ.blocCiter(t.doi_version, 'en')}${Q.blocTravail(t).en}
 </div>
-<p>Licence du texte de cette page : CC BY 4.0. Source des données : <a href="${SITE}/data/resumes.json">data/resumes.json</a>. <a href="${SITE}/travaux/tableau-resultats-scripts.html">Tableau compte → script → sortie attendue</a> · <a href="${SITE}/llms-full.txt">llms-full.txt</a></p>
+<p>Licence du texte de cette page : CC BY-NC 4.0. Source des données : <a href="${SITE}/data/resumes.json">data/resumes.json</a>. <a href="${SITE}/travaux/tableau-resultats-scripts.html">Tableau compte → script → sortie attendue</a> · <a href="${SITE}/llms-full.txt">llms-full.txt</a></p>
 </div></div>
 </main>
 <!-- @main:end -->

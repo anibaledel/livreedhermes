@@ -1,0 +1,203 @@
+{
+ "created": "2026-12-13T08:29:38.021142+00:00",
+ "modified": "2026-12-13T08:29:38.314962+00:00",
+ "id": 25096324,
+ "conceptrecid": "24789028",
+ "doi": "10.5281/zenodo.25096324",
+ "conceptdoi": "10.5281/zenodo.24789028",
+ "doi_url": "https://doi.org/10.5281/zenodo.25096324",
+ "metadata": {
+  "title": "Scripts and data for \"From Ansate Crosses to Unified Patterns\" (v0.30) and Unified Patterns v2.20",
+  "doi": "10.5281/zenodo.25096324",
+  "publication_date": "2026-12-11",
+  "description": "<p><strong>Version 1.1 (December 2026).</strong> Adds <code>checks/</code> and <code>extensions/</code>: translation classes of the 512 grids, shifted axes, union of the between and centre families, enumeration of the 76,038,144 order-6 fields, exact Burnside counts (N = 6 and N = 12), the fields invariant under the four mirrors, distances, the 256-grid corpus without King Wen numbering, and the independent rebuild of the four-axes candidates (second witness, seed 358), with their data and results. <code>audit_independent.py</code> is renamed <code>check_sources.py</code> and <code>audit_assemblage.py</code> <code>check_assembly.py</code>. The e-mail address is removed from <code>lecture-binaire.js</code>; <code>LICENSE</code> is the official GNU AGPL-3.0 text; each script carries its SPDX line, copyright and date; a single English <code>README.md</code> replaces <code>LISEZMOI.md</code>. <code>run_all.sh</code> reruns everything. The scripts comparing the regional filter and the axes codes (<code>interrelations/</code>) are not in this version. Version 1.0 (10.5281/zenodo.24789029) is unchanged.</p>\n<p><strong>Version 1.1 (décembre 2026).</strong> Ajoute <code>checks/</code> et <code>extensions/</code> : classes de translations des 512 grilles, axes décalés, union des familles entre et centre, énumération des 76 038 144 champs d'ordre 6, dénombrements de Burnside exacts (N = 6 et N = 12), champs invariants par les quatre miroirs, distances, corpus de 256 grilles sans numérotation King Wen, reconstruction indépendante des candidats à quatre axes (second témoin, graine 358), avec leurs données et résultats. <code>audit_independent.py</code> devient <code>check_sources.py</code> et <code>audit_assemblage.py</code> <code>check_assembly.py</code>. L'adresse électronique est retirée de <code>lecture-binaire.js</code> ; <code>LICENSE</code> est le texte officiel de la GNU AGPL-3.0 ; chaque script porte sa ligne SPDX, son copyright et sa date ; un <code>README.md</code> unique en anglais remplace <code>LISEZMOI.md</code>. <code>run_all.sh</code> relance tout. Les scripts de comparaison du filtre régional et des codes d'axes (<code>interrelations/</code>) ne sont pas dans cette version. La version 1.0 (10.5281/zenodo.24789029) est inchangée.</p>\n<p><strong>English.</strong> Scripts and data that reproduce the counts quoted in the article &ldquo;From Ansate Crosses to Unified Patterns: Construction, half-shift criterion and six-level generation&rdquo; (v0.30) and in Unified Patterns v2.20 (companion study, DOI 10.5281/zenodo.23991050): the 512 grids of the six-level grammar, their 256 classes under the half-shift, 128 under renaming of tints and 128 classes of four under the group &Gamma;; the 64 compositions, the 64 sources with monochrome antipodal cover and the 16 selected classes; the correspondence of the sixteen representatives; the counter-example of source 2; the motif types for N = 6 to 30; the 256 reference sources; the 256-grid reference corpus. <code>run_all.sh</code> reruns them and prints OK or the discrepancy.</p>\n<p>The counts that no script reproduces are listed in LISEZMOI_statut.md (the counts of Unified Patterns v2.20 at orders 18 and 30, the certificates, and the PNG figures 1, 2, 3 and 6).</p>\n<p><strong>Provenance.</strong> The definitions, objects and questions are those of Anibal Amiot.</p>\n<p><strong>Use of AI (declaration of the author; the French wording is the reference).</strong> Claude (Anthropic) et GPT-6.2 Sol (OpenAI) ont été utilisés pour la rédaction, les énumérations, la vérification de preuves et les scripts ; l'auteur est responsable du contenu. Aucun outil n'est auteur ni co-auteur.<br>\n<em>English translation:</em> Claude (Anthropic) and GPT-6.2 Sol (OpenAI) were used for drafting, enumerations, verification of proofs and scripts; the author is responsible for the content. No tool is an author or co-author.</p>\n<p><strong>Licences.</strong> Code: AGPL-3.0-only. Data: CC BY-NC 4.0. Texts: CC BY-NC 4.0. Zenodo records one licence per deposit; this one is recorded as AGPL-3.0-only.</p>\n\n\n<p><strong>Français.</strong> Scripts et données qui reproduisent les comptes cités par l'article &laquo; From Ansate Crosses to Unified Patterns &raquo; (v0.30) et par Unified Patterns v2.20 : les 512 grilles de la grammaire à six niveaux, leurs 256 classes sous le demi-décalage, 128 sous renommage des teintes et 128 classes de 4 sous le groupe &Gamma; ; les 64 compositions, les 64 sources à couverture antipodale monochrome et les 16 classes sélectionnées ; la correspondance des seize représentants ; le contre-exemple de la source 2 ; les types de motifs pour N = 6 à 30 ; les 256 sources de référence ; le corpus de référence de 256 grilles. <code>run_all.sh</code> les relance et affiche OK ou l'écart.</p>\n<p>Les comptes non reproduits par un script sont listés dans LISEZMOI_statut.md (les comptes de Unified Patterns v2.20 aux ordres 18 et 30, les certificats, et les figures 1, 2, 3 et 6 en PNG).</p>\n<p><strong>Provenance.</strong> Les définitions, objets et questions sont d'Anibal Amiot.</p>\n<p><strong>Usage de l'IA.</strong> Claude (Anthropic) et GPT-6.2 Sol (OpenAI) ont été utilisés pour la rédaction, les énumérations, la vérification de preuves et les scripts ; l'auteur est responsable du contenu. Aucun outil n'est auteur ni co-auteur.</p>\n<p><strong>Licences.</strong> Code : AGPL-3.0-only. Données : CC BY-NC 4.0. Textes : CC BY-NC 4.0. Zenodo ne retient qu'une licence par dépôt ; celui-ci est enregistré en AGPL-3.0-only.</p>\n<p><strong>Auteur.</strong> Anibal Edelberto Amiot &mdash; ORCID 0009-0002-6414-9448 &mdash; <a href=\"https://anibal-amiot.com/\">anibal-amiot.com</a>.</p>\n<p>Page de présentation sur le site de l'auteur : <a href=\"https://anibal-amiot.com/travaux/scripts-unified.html\">https://anibal-amiot.com/travaux/scripts-unified.html</a></p>\n<p>Presentation page on the author's website: <a href=\"https://anibal-amiot.com/travaux/scripts-unified.html\">https://anibal-amiot.com/travaux/scripts-unified.html</a></p>",
+  "access_right": "open",
+  "creators": [
+   {
+    "name": "Amiot, Anibal Edelberto",
+    "affiliation": "Independent researcher",
+    "orcid": "0009-0002-6414-9448"
+   }
+  ],
+  "keywords": [
+   "unified patterns",
+   "half-shift",
+   "colour symmetry",
+   "ansate cross",
+   "magic squares of order 6",
+   "three-colour 12×12 grids",
+   "level sets",
+   "reproducibility"
+  ],
+  "related_identifiers": [
+   {
+    "identifier": "10.5281/zenodo.22722485",
+    "relation": "references",
+    "scheme": "doi"
+   },
+   {
+    "identifier": "10.5281/zenodo.22862110",
+    "relation": "references",
+    "scheme": "doi"
+   },
+   {
+    "identifier": "10.5281/zenodo.24508469",
+    "relation": "references",
+    "scheme": "doi"
+   },
+   {
+    "identifier": "10.5281/zenodo.24594284",
+    "relation": "references",
+    "scheme": "doi"
+   },
+   {
+    "identifier": "10.5281/zenodo.22866061",
+    "relation": "references",
+    "scheme": "doi"
+   },
+   {
+    "identifier": "10.5281/zenodo.24631961",
+    "relation": "references",
+    "scheme": "doi"
+   },
+   {
+    "identifier": "10.5281/zenodo.23189276",
+    "relation": "references",
+    "scheme": "doi"
+   },
+   {
+    "identifier": "https://anibal-amiot.com/travaux/scripts-unified.html",
+    "relation": "isDocumentedBy",
+    "resource_type": "other",
+    "scheme": "url"
+   },
+   {
+    "identifier": "10.5281/zenodo.24789028",
+    "relation": "isVersionOf",
+    "resource_type": "software",
+    "scheme": "doi"
+   },
+   {
+    "identifier": "10.5281/zenodo.24808801",
+    "relation": "isNewVersionOf",
+    "resource_type": "software",
+    "scheme": "doi"
+   }
+  ],
+  "version": "1.1.1",
+  "language": "eng",
+  "resource_type": {
+   "title": "Software",
+   "type": "software"
+  },
+  "license": {
+   "id": "apgl-v3"
+  },
+  "relations": {
+   "version": [
+    {
+     "index": 2,
+     "is_last": true,
+     "parent": {
+      "pid_type": "recid",
+      "pid_value": "24789028"
+     }
+    }
+   ]
+  },
+  "notes": "Mentions of the licence of texts and articles changed to CC BY-NC 4.0 from this version; the licence of the code (AGPL-3.0-only) is unchanged. Earlier versions remain available under the licence they carried."
+ },
+ "title": "Scripts and data for \"From Ansate Crosses to Unified Patterns\" (v0.30) and Unified Patterns v2.20",
+ "links": {
+  "self": "https://zenodo.org/api/records/25096324",
+  "self_html": "https://zenodo.org/records/25096324",
+  "preview_html": "https://zenodo.org/records/25096324?preview=1",
+  "doi": "https://doi.org/10.5281/zenodo.25096324",
+  "self_doi": "https://doi.org/10.5281/zenodo.25096324",
+  "self_doi_html": "https://zenodo.org/doi/10.5281/zenodo.25096324",
+  "reserve_doi": "https://zenodo.org/api/records/25096324/draft/pids/doi",
+  "parent": "https://zenodo.org/api/records/24789028",
+  "parent_html": "https://zenodo.org/records/24789028",
+  "parent_doi": "https://doi.org/10.5281/zenodo.24789028",
+  "parent_doi_html": "https://zenodo.org/doi/10.5281/zenodo.24789028",
+  "self_iiif_manifest": "https://zenodo.org/api/iiif/record:25096324/manifest",
+  "self_iiif_sequence": "https://zenodo.org/api/iiif/record:25096324/sequence/default",
+  "files": "https://zenodo.org/api/records/25096324/files",
+  "media_files": "https://zenodo.org/api/records/25096324/media-files",
+  "latest": "https://zenodo.org/api/records/25096324/versions/latest",
+  "latest_html": "https://zenodo.org/records/25096324/latest",
+  "versions": "https://zenodo.org/api/records/25096324/versions",
+  "draft": "https://zenodo.org/api/records/25096324/draft",
+  "access_links": "https://zenodo.org/api/records/25096324/access/links",
+  "access_grants": "https://zenodo.org/api/records/25096324/access/grants",
+  "access_users": "https://zenodo.org/api/records/25096324/access/users",
+  "access_request": "https://zenodo.org/api/records/25096324/access/request",
+  "access": "https://zenodo.org/api/records/25096324/access",
+  "communities": "https://zenodo.org/api/records/25096324/communities",
+  "communities-suggestions": "https://zenodo.org/api/records/25096324/communities-suggestions",
+  "request_deletion": "https://zenodo.org/api/records/25096324/request-deletion",
+  "file_modification": "https://zenodo.org/api/records/25096324/file-modification",
+  "quota_increase": "https://zenodo.org/api/records/25096324/quota-increase",
+  "requests": "https://zenodo.org/api/records/25096324/requests"
+ },
+ "updated": "2026-12-13T08:29:38.314962+00:00",
+ "recid": "25096324",
+ "revision": 3,
+ "files": [
+  {
+   "id": "e1323e42-3267-48bb-ad3e-3e3f6ae6a378",
+   "key": "README.md",
+   "size": 11832,
+   "checksum": "md5:75ad6e00ae3dc0dfcaa74c51cb8fa130",
+   "links": {
+    "self": "https://zenodo.org/api/records/25096324/files/README.md/content"
+   }
+  },
+  {
+   "id": "b7f9cf66-be85-4f2a-a338-b4b5f0476ba8",
+   "key": "CITATION.cff",
+   "size": 2491,
+   "checksum": "md5:f385407b9ce427eb98723f9146160f7b",
+   "links": {
+    "self": "https://zenodo.org/api/records/25096324/files/CITATION.cff/content"
+   }
+  },
+  {
+   "id": "68551ebe-3201-48ca-98cf-e4759f14fb4e",
+   "key": "codemeta.json",
+   "size": 2559,
+   "checksum": "md5:dc6d14a86b14a47665dc2f74e543b03c",
+   "links": {
+    "self": "https://zenodo.org/api/records/25096324/files/codemeta.json/content"
+   }
+  },
+  {
+   "id": "185bbd1b-cf3a-4d22-941a-43128e206569",
+   "key": "scripts-unified-v1.1.zip",
+   "size": 1755084,
+   "checksum": "md5:b02b6e31913af0b628a08157f32f2055",
+   "links": {
+    "self": "https://zenodo.org/api/records/25096324/files/scripts-unified-v1.1.zip/content"
+   }
+  }
+ ],
+ "swh": {},
+ "owners": [
+  {
+   "id": "1839585"
+  }
+ ],
+ "status": "published",
+ "stats": {
+  "downloads": 5,
+  "unique_downloads": 5,
+  "views": 6,
+  "unique_views": 6,
+  "version_downloads": 0,
+  "version_unique_downloads": 0,
+  "version_unique_views": 0,
+  "version_views": 0
+ },
+ "state": "done",
+ "submitted": true
+}
