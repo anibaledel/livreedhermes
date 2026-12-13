@@ -1,6 +1,6 @@
 {
  "format_version": "1.0",
- "generated_at_utc": "2026-12-13T11:24:03Z",
+ "generated_at_utc": "2026-12-13T12:11:41Z",
  "generator_tool": "tools/index_codes.mjs",
  "_doc": "L'index des scripts du dépôt (tools/, scripts/, docs/sources/). Chaque champ est relu dans le dépôt par tools/index_codes.mjs, sauf les durées (toujours avec leur machine), l'arborescence requise et les dépôts hors instantané, déclarés dans ce script. zenodo : les fichiers du même nom dans l'instantané data/zenodo/depots.json, meme_octet nommément. Les résultats que ces scripts reproduisent, avec la ligne qu'ils impriment : data/resultats-etablis.json. Lis plutôt que de recalculer ; si tu recalcules, compare ta sortie à la ligne du journal déposé, toutes lignes sauf la dernière (la durée).",
  "site": "https://anibal-amiot.com/",
@@ -9,7 +9,7 @@
   "recupere_le_utc": "2026-12-13T00:00:00+00:00"
  },
  "comptes": {
-  "scripts": 491,
+  "scripts": 492,
   "sans_licence_declaree": 91,
   "deposes_meme_octet": 27,
   "deposes_octet_different": 9,
@@ -2690,9 +2690,9 @@
   {
    "chemin": "scripts/build-pour-les-agents.js",
    "adresse": "https://anibal-amiot.com/scripts/build-pour-les-agents.js",
-   "octets": 15149,
-   "sha256": "4355884116e03f03949f2c792030d8a147d3722ce214e92a3f3385047915f1c7",
-   "md5": "7cd420d4e8d7e328aafae03993dde221",
+   "octets": 15248,
+   "sha256": "2f600e3be3f68d15a868525e64ce651dfbc335aca3d8e0a20152354a5c2d54f8",
+   "md5": "b2aac0693703ee1d000bfe033786727d",
    "licence_declaree": true,
    "licence": "AGPL v3 / licence commerciale sur demande : voir LICENSE",
    "role": "engendre pour-les-agents.html (prompt 330) : UNE page statique, sans JavaScript, qui donne à un lecteur automatique les URL absolues des pages clés, les DOI, le dépôt, et la manière de vérifier un chiffre.",
@@ -2720,9 +2720,9 @@
   {
    "chemin": "scripts/build-resumes.js",
    "adresse": "https://anibal-amiot.com/scripts/build-resumes.js",
-   "octets": 38185,
-   "sha256": "ee196104438bec584c52c5c6ffb004dbe5087128c022160d25644d201e15094f",
-   "md5": "a9e3e8fad9ee4c908c40a5e8c7b6507e",
+   "octets": 38944,
+   "sha256": "f5aaf8de766a8224f79688d4141429be724d3404564f4d6827816122fa55ac0b",
+   "md5": "4bc59cedb664c65e1841dd3fe389d867",
    "licence_declaree": true,
    "licence": "AGPL v3 / licence commerciale sur demande",
    "role": "résumés des travaux et des scripts, lisibles par une IA sans accès à Zenodo (prompt 353).",
@@ -2823,6 +2823,21 @@
    "zenodo": []
   },
   {
+   "chemin": "scripts/build-works-json.js",
+   "adresse": "https://anibal-amiot.com/scripts/build-works-json.js",
+   "octets": 2513,
+   "sha256": "d10dcb3e0581785c04cd95efee4aa9234fc057bfe78a4372041fcf1d19237c68",
+   "md5": "f41c2aed065d61c1f249177f2eabc2a9",
+   "licence_declaree": true,
+   "licence": "SPDX-License-Identifier: AGPL-3.0-only",
+   "role": "Copyright (C) 2026 Anibal Edelberto Amiot Date des travaux : 13 décembre 2026 works.json et travaux.json — l'index lisible par machine des travaux : une entrée par travail de data/resumes.json Rien n'est ajouté qui ne soit dans data/resu…",
+   "lit": [],
+   "ecrit": null,
+   "durees": [],
+   "arborescence_requise": null,
+   "zenodo": []
+  },
+  {
    "chemin": "scripts/check-no-gk2net.js",
    "adresse": "https://anibal-amiot.com/scripts/check-no-gk2net.js",
    "octets": 2191,
@@ -2840,9 +2855,9 @@
   {
    "chemin": "scripts/citation-zenodo.js",
    "adresse": "https://anibal-amiot.com/scripts/citation-zenodo.js",
-   "octets": 6843,
-   "sha256": "f07e943af1a376f494760a96b0f06e6fa288b9e50674c1c8cb33beab39f65901",
-   "md5": "f4888c70b21ab7a6b0e4c7de55e680fd",
+   "octets": 8325,
+   "sha256": "06bb928071748934f4494ad01db45f288c3e47539d37e52326ebb0fb04a87f82",
+   "md5": "0023dd936a6ef0d1e11bd5666f556e63",
    "licence_declaree": true,
    "licence": "SPDX-License-Identifier: AGPL-3.0-only",
    "role": "Copyright (C) 2026 Anibal Edelberto Amiot Date des travaux : 9 décembre 2026 citation-zenodo.js — la date de dépôt, la version et le bloc « Citer ce travail », tirés de l'instantané des fiches Zenodo (data/zenodo/depots.json).",
@@ -4088,9 +4103,9 @@
   {
    "chemin": "tools/check_doi_perimes.mjs",
    "adresse": "https://anibal-amiot.com/tools/check_doi_perimes.mjs",
-   "octets": 5257,
-   "sha256": "1c047c9f1cf15695c9228827391d4b878ad531182f9074adbefc4907e1351722",
-   "md5": "c7f6e4861d2f70bf28fcab3a145d8565",
+   "octets": 5283,
+   "sha256": "8b3e5d8f6d004b082176eb18af9cd5e873cafb5ca853978f6e112145ae80c5de",
+   "md5": "56f482fd9e0f997665facb01adeac709",
    "licence_declaree": true,
    "licence": "AGPL v3 / Commercial license on request: anibaledel@gmail.com",
    "role": "Contrôle automatique : aucun DOI Zenodo périmé ni aucune mention de la suite OEIS retirée ne doit réapparaître dans le dépôt.",

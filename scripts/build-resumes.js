@@ -118,12 +118,20 @@ const doiUrl = (d) => `https://doi.org/${d}`;
 const urlTravail = (id) => `${SITE}/travaux/${id}.html`;
 const urlScript = (id) => `${SITE}/code/${id}.html`;
 
+// les balises citation_* (Google Scholar, Zotero) : celles de la fiche Zenodo de la version, rien d'autre
+function metaCitation(t, url) {
+  const f = CZ.fiche(t.doi_version);
+  if (!f) return '';
+  const m = (n, v) => `<meta name="${n}" content="${esc(v)}">`;
+  return [m('citation_title', f.titre), m('citation_author', 'Amiot, Anibal Edelberto'), m('citation_publication_date', f.date.replace(/-/g, '/')),
+    m('citation_doi', f.doi), m('citation_publisher', 'Zenodo'), m('citation_abstract_html_url', url)].join('');
+}
 // ---- pièces de page ----------------------------------------------------------------------------------------------
 
 const ZONES = (zone) => `<!-- @${zone}:start — engendré depuis includes/, ne pas éditer ici (voir scripts/build-header.js) -->\n<!-- @${zone}:end -->`;
-const DOCTYPE = (titre, desc, url) => `<!DOCTYPE html><html lang="fr"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0">
+const DOCTYPE = (titre, desc, url, extra = '') => `<!DOCTYPE html><html lang="fr"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>${esc(titre)}</title><meta name="description" content="${esc(desc)}">
-<link rel="canonical" href="${url}"><meta name="author" content="${esc(AUTEUR.nom)}"><link rel="stylesheet" href="/style.css"><link rel="stylesheet" href="/assets/resumes.css">
+<link rel="canonical" href="${url}"><meta name="author" content="${esc(AUTEUR.nom)}">${extra}<link rel="stylesheet" href="/style.css"><link rel="stylesheet" href="/assets/resumes.css">
 <!-- @head-icons:start — engendré depuis includes/, ne pas éditer ici (voir scripts/build-header.js) -->
 <!-- @head-icons:end -->
 </head>
@@ -199,7 +207,7 @@ function pageTravail(t, resolus) {
     ...(t.depend_de.length ? { isBasedOn: t.depend_de.map(urlTravail) } : {}),
     ...(t.scripts.length ? { hasPart: t.scripts.map(urlScript) } : {}),
   };
-  return `${DOCTYPE(`${t.titre.fr} — résumé, DOI, nombres — Anibal Amiot`, desc, url)}
+  return `${DOCTYPE(`${t.titre.fr} — résumé, DOI, nombres — Anibal Amiot`, desc, url, metaCitation(t, url))}
 <!-- @main:start -->
 <main id="contenu">
 <div class="profile-body"><div class="profile-section">
@@ -388,6 +396,7 @@ function zoneLlms() {
 - [Travaux : résumés et résultats chiffrés](${SITE}/travaux/) — ${RES.travaux.length} travaux, chacun avec son statut daté, son DOI, ses nombres (corpus et statut) et ses scripts
 - [Scripts : commande, sortie attendue, SHA-256](${SITE}/code/) — ${SCR.scripts.length} scripts, texte brut sous ${SITE}/code/raw/
 - [Tableau compte → script → sortie attendue → statut](${SITE}/travaux/tableau-resultats-scripts.html)
+- [Index des travaux lisible par machine (JSON)](${SITE}/works.json) — une entrée par travail : statut daté, DOI, licence, résumé, page, scripts ; même contenu dans ${SITE}/travaux.json
 - [llms-full.txt](${SITE}/llms-full.txt) — le contenu textuel de tous les résumés et du tableau, en un seul fichier brut
 ${RES.travaux.map((t) => `- [${t.titre.fr}](${urlTravail(t.id)}) — ${t.statut.fr}`).join('\n')}
 <!-- @resumes:end -->`;

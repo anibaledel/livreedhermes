@@ -183,6 +183,7 @@ weaving — by Anibal Edelberto Amiot (2026, DOI 10.5281/zenodo.22722485).
 - [Travaux : résumés et résultats chiffrés](https://anibal-amiot.com/travaux/) — 33 travaux, chacun avec son statut daté, son DOI, ses nombres (corpus et statut) et ses scripts
 - [Scripts : commande, sortie attendue, SHA-256](https://anibal-amiot.com/code/) — 44 scripts, texte brut sous https://anibal-amiot.com/code/raw/
 - [Tableau compte → script → sortie attendue → statut](https://anibal-amiot.com/travaux/tableau-resultats-scripts.html)
+- [Index des travaux lisible par machine (JSON)](https://anibal-amiot.com/works.json) — une entrée par travail : statut daté, DOI, licence, résumé, page, scripts ; même contenu dans https://anibal-amiot.com/travaux.json
 - [llms-full.txt](https://anibal-amiot.com/llms-full.txt) — le contenu textuel de tous les résumés et du tableau, en un seul fichier brut
 - [La Livrée d'Hermès](https://anibal-amiot.com/travaux/livree-hermes.html) — Publié, accès libre (version 3.0, 6 octobre 2026)
 - [Chapitre VIII — Le Jeu : les 360 plaques ajourées de La Livrée d'Hermès](https://anibal-amiot.com/travaux/plaques-360.html) — Publié (version 3.1, 6 octobre 2026)
@@ -227,7 +228,7 @@ Full list, in French: https://anibal-amiot.com/travaux.html · in English:
 https://anibal-amiot.com/en/works/
 
 - La Livrée d'Hermès (book, version 3.0): https://doi.org/10.5281/zenodo.22722485
-  A treatise on arithmogeometry in 111 pages, in four languages: magic squares built by the law of the gnomon, and their transcription into patterns for the Jacquard loom.
+  A treatise on arithmogeometry in 111 pages, in eight languages (French, English, Spanish, Thai, Chinese, Russian, Portuguese, Hindi): magic squares built by the law of the gnomon, and their transcription into patterns for the Jacquard loom.
   Abstract (verbatim from the Zenodo record) and metadata: https://anibal-amiot.com/travaux/la-livree-d-hermes/
 - Chapitre VIII — Le Jeu : Les 360 plaques ajourées de La Livrée d'Hermès (V3.1) (dataset, version 3.1): https://doi.org/10.5281/zenodo.23189275
   Abstract (verbatim from the Zenodo record) and metadata: https://anibal-amiot.com/travaux/chapitre-viii-le-jeu/
@@ -273,7 +274,7 @@ https://anibal-amiot.com/en/works/
 - Geometric one-time pad protocol — verification code (code and data, version 1.0.7): https://doi.org/10.5281/zenodo.24708069
   The verification code of the geometric one-time pad: parity codes, HMAC-SHA-256 tag, protocol tests.
 - Scripts and data for "From Ansate Crosses to Unified Patterns" (v0.30) and Unified Patterns v2.20 (code and data, version 1.1.1): https://doi.org/10.5281/zenodo.24789028
-  The scripts and data that reproduce the counts of the article “From Ansate Crosses to Unified Patterns” (v0.16) and of Unified Patterns v2.19: the 512 grids of the six-level grammar, their classes, the 64 compositions, the 16 selected classes, the counter-example of source 2 and the 256-grid corpus; run_all.sh reruns them.
+  The scripts and data that reproduce the counts of the article “From Ansate Crosses to Unified Patterns” (v0.30) and of Unified Patterns v2.20: the 512 grids of the six-level grammar, their classes, the 64 compositions, the 16 selected classes, the counter-example of source 2 and the 256-grid corpus; run_all.sh reruns them.
 - Gammes bicolore et tricolore UP : 12 + 24 classes issues de l'ordre 6 et 314 classes d'ordre 12, avec règle des triangles, spectres, code et données (dataset): https://doi.org/10.5281/zenodo.25011337
   Bicolour and tricolour image sets of the unified patterns: 12 isometry classes and 24 translation classes from order 6, 314 order-12 classes, with the triangle rule, spectra, code and data.
 - Données des notes sur les UP magiques d'ordre douze : dictionnaires de blocs, solutions, champs tricolores et classes (dataset): https://doi.org/10.5281/zenodo.25018493
