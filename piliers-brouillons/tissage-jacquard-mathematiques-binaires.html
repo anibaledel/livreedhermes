@@ -1,11 +1,203 @@
 <!DOCTYPE html>
-<html lang="fr"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Tissage Jacquard et mathématiques binaires : de la grille 12 × 12 au motif | Anibal Amiot</title>
+<html lang="fr">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Tissage Jacquard et mathématiques binaires : de la grille 12 × 12 au motif — La Livrée d&#x27;Hermès</title>
 <meta name="description" content="Du carré magique au motif textile : lecture binaire d&#x27;une grille de 12 × 12, six niveaux, deux teintes, et ce que le mot Jacquard désigne (et ne désigne pas) dans La Livrée d&#x27;Hermès.">
 <meta name="robots" content="noindex, nofollow">
+<meta property="og:title" content="Tissage Jacquard et mathématiques binaires : de la grille 12 × 12 au motif">
+<meta property="og:description" content="Du carré magique au motif textile : lecture binaire d&#x27;une grille de 12 × 12, six niveaux, deux teintes, et ce que le mot Jacquard désigne (et ne désigne pas) dans La Livrée d&#x27;Hermès.">
+<meta property="og:url" content="https://anibal-amiot.com/piliers-brouillons/tissage-jacquard-mathematiques-binaires.html">
+<meta property="og:type" content="article">
 <link rel="canonical" href="https://anibal-amiot.com/piliers-brouillons/tissage-jacquard-mathematiques-binaires.html">
-<meta name="author" content="Anibal Edelberto Amiot">
-<link rel="stylesheet" href="/style.css">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Tissage Jacquard et mathématiques binaires : de la grille 12 × 12 au motif">
+<meta name="twitter:description" content="Du carré magique au motif textile : lecture binaire d&#x27;une grille de 12 × 12, six niveaux, deux teintes, et ce que le mot Jacquard désigne (et ne désigne pas) dans La Livrée d&#x27;Hermès.">
+<script type="application/ld+json">
+{ "@context": "https://schema.org", "@graph": [ { "@type": "Person", "@id": "https://anibal-amiot.com/a-propos.html#anibal-amiot", "name": "Anibal Edelberto Amiot", "sameAs": ["https://www.wikidata.org/wiki/Q141191562", "https://orcid.org/0009-0002-6414-9448"] }, { "@type": "Book", "@id": "https://anibal-amiot.com/a-propos.html#la-livree-dhermes", "name": "La Livrée d'Hermès", "author": { "@id": "https://anibal-amiot.com/a-propos.html#anibal-amiot" }, "identifier": { "@type": "PropertyValue", "propertyID": "DOI", "value": "10.5281/zenodo.22722485" }, "sameAs": "https://zenodo.org/records/22722485", "license": "https://creativecommons.org/licenses/by-nc/4.0/" } ] }
+</script>
+<script type="application/ld+json">
+{ "@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [ { "@type": "ListItem", "position": 1, "name": "Accueil", "item": "https://anibal-amiot.com/" }, { "@type": "ListItem", "position": 2, "name": "Tissage Jacquard et mathématiques binaires : de la grille 12 × 12 au motif", "item": "https://anibal-amiot.com/piliers-brouillons/tissage-jacquard-mathematiques-binaires.html" } ] }
+</script>
+<style>
+  *{box-sizing:border-box;}
+  html{ overflow-x:hidden; }
+  body{
+    margin:0; background:var(--bg); color:var(--white);
+    min-height:100vh;
+    overflow-x:hidden;
+  }
+  img, canvas, svg{ max-width:100%; }
+  .wrap{ max-width:1120px; margin:0 auto; padding:32px 24px 64px; }
+  header{ text-align:center; margin-bottom:28px; border-bottom:1px solid var(--line); padding-bottom:20px; }
+  header h1{ font-weight:400; font-size:calc(28px + var(--fs-bump)); letter-spacing:.05em; margin:8px 0 4px; }
+  header p{ color:var(--dim); font-size:calc(12px + var(--fs-bump)); margin:0 0 20px; }
+
+  .breadcrumb{ max-width:64ch; margin:0 auto 20px; text-align:center; font-size:calc(11px + var(--fs-bump)); letter-spacing:.03em; color:var(--dim); }
+  .breadcrumb a{ color:var(--dim); text-decoration:none; }
+  .breadcrumb a:hover{ color:var(--gold); }
+  .breadcrumb .sep{ margin:0 6px; opacity:.5; }
+  .breadcrumb [aria-current]{ color:var(--gold); }
+
+  /* ---------- article ---------- */
+  .article-body{ padding:24px 0 8px; }
+  .article-title{ max-width:64ch; margin:0 auto 8px; font-size:calc(26px + var(--fs-bump)); font-weight:400; line-height:1.35; text-align:center; }
+  .article-date{ max-width:64ch; margin:0 auto 14px; color:var(--dim); font-size:calc(11.5px + var(--fs-bump)); font-style:italic; text-align:center; }
+  .article-date a{ color:var(--dim); }
+  .article-date a:hover{ color:var(--gold); }
+  .article-badges{ display:flex; flex-wrap:wrap; gap:6px; justify-content:center; max-width:64ch; margin:0 auto 22px; }
+  .article-badge{ border:1px solid var(--line); color:var(--gold); font-size:calc(9.5px + var(--fs-bump)); letter-spacing:.06em; text-transform:uppercase; padding:2px 7px; }
+  .article-content{ max-width:64ch; margin:0 auto; text-align:center; color:var(--dim); font-size:calc(15px + var(--fs-bump)); line-height:1.8; }
+  .article-content h2{
+    color:var(--gold); font-size:calc(15px + var(--fs-bump)); font-weight:400; letter-spacing:.02em;
+    margin:34px 0 14px; text-align:center;
+  }
+  .article-content h3{
+    color:var(--dim); font-size:calc(13px + var(--fs-bump)); font-weight:400; font-style:italic;
+    margin:26px 0 12px; text-align:center;
+  }
+  .article-content p{ margin:0 0 18px; }
+  .article-content p:last-child{ margin-bottom:0; }
+  .article-content b{ color:var(--white); font-weight:400; }
+  .article-content i{ color:var(--white); font-style:italic; }
+  .article-content hr{ border:none; border-top:1px solid var(--line); margin:30px 0; }
+  .article-content table{
+    width:100%; margin:0 0 22px; border-collapse:collapse; text-align:left;
+    font-size:calc(12.5px + var(--fs-bump));
+  }
+  .article-content th, .article-content td{ padding:7px 10px; border-bottom:1px solid var(--line); }
+  .article-content th{ color:var(--gold); font-weight:400; letter-spacing:.02em; }
+  .article-content figure{ margin:0 0 22px; }
+  .article-content figure img{ width:100%; height:auto; display:block; border:1px solid var(--line); background:#000; }
+  .article-content figcaption{ font-size:calc(11.5px + var(--fs-bump)); color:var(--dim); margin-top:8px; font-style:italic; line-height:1.5; }
+  .article-content figcaption a{ color:var(--gold); text-decoration:underline; text-decoration-color:rgba(201,161,90,.45); text-underline-offset:3px; }
+  .article-content figcaption a:hover{ text-decoration-color:currentColor; }
+  .article-epigraph{ font-size:calc(14.5px + var(--fs-bump)); font-style:italic; color:var(--gold); margin:0 0 22px; }
+  .article-content ul{ text-align:left; margin:0 0 18px; padding-left:1.4em; }
+  .article-content li{ margin:0 0 6px; }
+  .article-content ul.article-sources a{ color:var(--gold); text-decoration:underline; text-decoration-color:rgba(201,161,90,.45); text-underline-offset:3px; }
+  /* La figure est un SVG EN LIGNE (tools/figure_en_ligne.mjs) : vectorielle,
+     son texte prend la police du site (font-family:inherit) et se lit à toute
+     taille. En entier sur un écran large ; sous 640 px, ses trois grilles
+     passent l'une sous l'autre plutôt que de rétrécir : chaque vue est un
+     petit <svg viewBox="cadrage"> qui réutilise la même figure par <use>. */
+  .article-content figure.figure-svg svg{ display:block; width:100%; height:auto; }
+  .figure-etroite{ display:none; }
+  @media (max-width:640px){
+    .article-content figure.figure-svg .figure-large{ display:none; }
+    .figure-etroite{ display:flex; flex-direction:column; align-items:center; background:#efeae0; border:1px solid var(--line); padding:8px 0; }
+    .article-content figure.figure-svg .figure-etroite .vue-grille{ width:min(100%, 300px); }
+    .article-content figure.figure-svg .figure-etroite .vue-operation{ width:72px; }
+    .article-content figure.figure-svg .figure-etroite .vue-formule{ width:100%; }
+  }
+  /* le code garde la police du site : une police à chasse fixe du système
+     n'aurait ni la même allure ni, partout, le ā */
+  .article-content code{ font-family:inherit; }
+  .article-sources{ font-size:calc(12.5px + var(--fs-bump)); opacity:.85; }
+
+  .article-back-bottom{ display:block; max-width:64ch; margin:40px auto 0; color:var(--dim); font-size:calc(11.5px + var(--fs-bump)); letter-spacing:.06em; text-transform:uppercase; text-decoration:none; text-align:center; }
+  .article-back-bottom:hover{ color:var(--gold); }
+  .article-nav-links{ display:flex; justify-content:space-between; gap:16px; max-width:64ch; margin:24px auto 0; flex-wrap:wrap; }
+  .article-nav-links a{ color:var(--dim); font-size:calc(11.5px + var(--fs-bump)); line-height:1.5; text-decoration:none; max-width:48%; }
+  .article-nav-links a:hover{ color:var(--gold); }
+  .article-nav-links .nav-label{ display:block; font-size:calc(9.5px + var(--fs-bump)); text-transform:uppercase; letter-spacing:.08em; color:var(--gold); margin-bottom:4px; }
+  .article-nav-links .nav-next{ text-align:right; margin-left:auto; }
+  @media (max-width:480px){ .article-nav-links a{ max-width:100%; } .article-nav-links .nav-next{ text-align:left; margin-left:0; } }
+
+  /* ---------- pied de page (identique aux autres pages) ---------- */
+  .note{
+    margin-top:60px; padding-top:24px; border-top:1px solid var(--line); text-align:center;
+    display:flex; flex-direction:column; align-items:center;
+  }
+  .credit-line{
+    display:flex; align-items:center; justify-content:center; gap:10px; flex-wrap:wrap;
+    font-size:calc(10px + var(--fs-bump)); color:var(--dim); margin-top:10px;
+  }
+  .credit-line .credit-sep{ opacity:.5; }
+  .credit-line-secondary{
+    margin-top:6px; display:flex; align-items:center; justify-content:center;
+    font-size:calc(10px + var(--fs-bump)); color:var(--dim);
+  }
+  .credit-line-secondary a{ color:var(--dim); text-decoration:underline; }
+  .credit-line-secondary a:hover{ color:var(--gold); }
+  .site-nav-row{
+    display:flex; align-items:center; justify-content:center; gap:10px; flex-wrap:wrap;
+    margin-top:6px; }
+  .site-nav-btn{
+    border:1px solid var(--line-strong); background:transparent; color:var(--dim);
+    font-size:calc(10.5px + var(--fs-bump)); letter-spacing:.08em; text-transform:uppercase; padding:9px 16px;
+    cursor:pointer; text-decoration:none; transition:border-color .12s ease, color .12s ease;
+  }
+  .site-nav-btn:not(.disabled):hover{ border-color:var(--gold); color:var(--gold); }
+  .site-nav-btn.disabled{ opacity:.35; cursor:default; }
+  .nav-tiles{
+    display:grid; grid-template-columns:repeat(2, 1fr); gap:12px;
+    max-width:840px; margin:18px auto 0;
+  }
+  .nav-tiles > .nav-tile:last-child:nth-child(odd){
+    grid-column:1 / -1; max-width:calc(50% - 6px); justify-self:center;
+  }
+  .nav-tile{
+    display:flex; flex-direction:row; align-items:center; gap:10px;
+    padding:6px 10px; border:1px solid var(--line-strong); text-decoration:none; color:var(--dim);
+    transition:border-color .12s ease, color .12s ease;
+  }
+  .nav-tile:hover{ border-color:var(--gold); }
+  .nav-tile-icon{
+    width:72px; height:72px; flex-shrink:0; display:block;
+    background-repeat:repeat; background-size:36px 36px;
+    background-image:var(--rest-icon);
+    image-rendering:pixelated;
+  }
+  .nav-tile:hover .nav-tile-icon{ background-image:var(--hover-icon); }
+  @media (prefers-reduced-motion: reduce){
+    .nav-tile:hover .nav-tile-icon{ background-image:var(--rest-icon); }
+  }
+  .nav-tile-body{ display:flex; flex-direction:column; justify-content:center; min-width:0; }
+  .nav-tile-label{ font-size:calc(13px + var(--fs-bump)); letter-spacing:.04em; text-transform:uppercase; line-height:1.3; margin:0 0 3px; color:var(--white); }
+  .nav-tile:hover .nav-tile-label{ color:var(--gold); }
+  .nav-tile-excerpt{
+    font-size:calc(11.5px + var(--fs-bump)); line-height:1.4; color:var(--dim); margin:0; min-height:calc((11.5px + var(--fs-bump)) * 2.8);
+    display:-webkit-box; -webkit-line-clamp:2; -webkit-box-orient:vertical; overflow:hidden;
+  }
+  .note > .center-logo-slot{ order:1; }
+  .note > .nav-tiles{ order:2; }
+  .note > .footer-caduceus{ order:3; }
+  .note > .site-nav-btn{ order:4; }
+  .note > .nav-tiles.nav-tiles-group-2{ order:5; }
+  .note > .center-logo-slot.center-logo-slot-bottom{ order:6; }
+  .note > .share-buttons{ order:7; }
+  .note > .credit-line{ order:8; }
+  .note > .footer-title-logo{ order:9; }
+  .center-logo-slot{ display:flex; justify-content:center; margin:26px 0; }
+  .center-logo-slot img{ width:60px; height:60px; opacity:.9; }
+  .footer-title-logo{ display:flex; justify-content:center; margin:22px 0 4px; }
+  .footer-title-logo img{ width:220px; max-width:70%; height:auto; opacity:.85; }
+  .footer-caduceus{ display:flex; justify-content:center; margin:24px 0; }
+  .footer-caduceus img{ height:clamp(240px, 21vw + 78px, 355.56px); width:auto; opacity:.9; }
+  @media (max-width:768px){ .footer-caduceus img{ height:170px; } }
+
+  /* ---------- mobile : mise en page ---------- */
+  @media (max-width:768px){
+    .wrap{ padding:20px 16px 48px; }
+    header{ margin-bottom:20px; padding-bottom:16px; }
+    header h1{ font-size:calc(22px + var(--fs-bump)); }
+    .site-nav-btn{ padding:11px 16px; }
+  }
+  @media (max-width:480px){
+    header h1{ font-size:calc(19px + var(--fs-bump)); letter-spacing:.02em; }
+    header p{ font-size:calc(14px + var(--fs-bump)); }
+    .article-title{ font-size:calc(21px + var(--fs-bump)); }
+    .article-content{ font-size:calc(14.5px + var(--fs-bump)); }
+  }
+  .article-content a{ color:var(--gold); text-decoration:underline; text-decoration-color:rgba(201,161,90,.45); text-underline-offset:3px; }
+  .article-content a:hover{ text-decoration-color:currentColor; }
+</style>
+<link rel="stylesheet" href="../assets/fonts/barlow-semi-condensed/barlow-semi-condensed.css">
+<link rel="stylesheet" href="../style.css">
+<link rel="stylesheet" href="../assets/fonts.css">
+<link rel="stylesheet" href="../assets/atalanta-bg.css">
 <!-- @head-icons:start — engendré depuis includes/, ne pas éditer ici (voir scripts/build-header.js) -->
 <link rel="icon" href="../favicon.ico" sizes="32x32">
 <link rel="icon" type="image/png" href="../assets/favicon-32.png" sizes="32x32">
@@ -13,18 +205,47 @@
 <link rel="preload" href="../assets/fonts/barlow-semi-condensed/barlow-semi-condensed-latin-300-normal.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="preload" href="../assets/fonts/barlow-semi-condensed/barlow-semi-condensed-latin-400-normal.woff2" as="font" type="font/woff2" crossorigin>
 <!-- @head-icons:end -->
+<!-- @hreflang:start — engendré depuis scripts/langues.js, ne pas éditer ici (voir scripts/build-header.js) -->
+<link rel="alternate" hreflang="fr" href="https://anibal-amiot.com/piliers-brouillons/tissage-jacquard-mathematiques-binaires.html">
+<link rel="alternate" hreflang="en" href="https://anibal-amiot.com/piliers-brouillons/tissage-jacquard-mathematiques-binaires-en.html">
+<link rel="alternate" hreflang="x-default" href="https://anibal-amiot.com/piliers-brouillons/tissage-jacquard-mathematiques-binaires-en.html">
+<!-- @hreflang:end -->
 </head>
 <body>
-<div class="wrap"><!-- @header:start — engendré depuis includes/, ne pas éditer ici (voir scripts/build-header.js) -->
+<div class="wrap">
+<!-- @header:start — engendré depuis includes/, ne pas éditer ici (voir scripts/build-header.js) -->
 <a class="skip-link" href="#contenu" style="position:absolute;left:-9999px;">Aller au contenu</a>
 <header class="site-header">
   <img src="../assets/title-logo-footer.png" alt="La Livrée d'Hermès" width="264" height="65" style="width:264px;max-width:80%;height:auto;display:block;margin:0 auto 10px;">
 </header>
 <p class="site-libre"><a href="../licences.html">Accès libre et complet — rien n'est vendu sur ce site — licence CC BY-NC 4.0</a></p>
 <!-- @header:end -->
-<main id="contenu"><div class="profile-body"><div class="profile-section">
-<p class="lex-decision"><b>BROUILLON — non publié, non lié depuis le site, en attente de relecture d'Anibal Amiot.</b></p>
-<h1>Tissage Jacquard et mathématiques binaires : de la grille 12 × 12 au motif</h1>
+<!-- @main:start -->
+<main id="contenu">
+
+  <div class="article-body">
+    <div class="atalanta-block" style="padding:28px 24px;">
+      <span class="corner tl"></span><span class="corner tr"></span><span class="corner bl"></span><span class="corner br"></span>
+      <span class="corner2 tl2"></span><span class="corner2 tr2"></span><span class="corner2 bl2"></span><span class="corner2 br2"></span>
+      <nav class="breadcrumb" aria-label="Fil d'Ariane">
+        <a href="https://anibal-amiot.com/">Accueil</a><span class="sep">/</span><span aria-current="page">Tissage Jacquard et mathématiques binaires : de la grille 12 × 12 au motif</span>
+      </nav>
+<!-- @langues:start — engendré depuis scripts/langues.js, ne pas éditer ici (voir scripts/build-header.js) -->
+<link rel="preload" href="../assets/fonts/libelles/libelles-zh.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="../assets/fonts/libelles/libelles-ja.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="../assets/fonts/libelles/libelles-th.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="../assets/fonts/libelles/libelles-ru.woff2" as="font" type="font/woff2" crossorigin>
+<p class="other-langs">Autres langues : <a href="https://anibal-amiot.com/piliers-brouillons/tissage-jacquard-mathematiques-binaires-en.html" lang="en">English</a></p>
+<!-- @langues:end -->
+
+      <h1 class="article-title">Tissage Jacquard et mathématiques binaires : de la grille 12 × 12 au motif</h1>
+      <p class="article-date">Par <a href="https://anibal-amiot.com/a-propos.html">Anibal Edelberto Amiot</a> — Brouillon du 14 décembre 2026</p>
+      <div class="article-badges"><span class="article-badge">Jacquard</span><span class="article-badge">Mathématiques</span></div>
+    </div>
+
+    <div class="article-content">
+      <p class="article-epigraph">Brouillon non publié, non lié depuis le site, en attente de relecture d'Anibal Amiot.</p>
+      <hr>
 
 <p><i>La Livrée d'Hermès</i> est centré sur la construction des carrés magiques et sur leur transcription en motifs destinés au tissage Jacquard. Cette page explique ce que « transcription » veut dire ici, mot à mot, et elle dit aussi ce qui n'est pas affirmé.</p>
 <h2>Ce que « Jacquard » désigne</h2>
@@ -45,9 +266,20 @@
 <p>Les calques se téléchargent en SVG, en PDF, en PNG et en JSON. Un pavage se compose par translation, en répétant la cellule 2 × 2 sans jamais la retourner en miroir ; les teintes se règlent librement. Les images produites sont libres de téléchargement pour un usage non commercial (CC BY-NC 4.0) ; l'usage commercial se demande à l'auteur. Le dépôt du jeu unifié contient les plaques en SVG, STL et 3MF, avec leur protocole de tirage.</p>
 <h2>Sources déposées et manière de citer</h2>
 <p>Le livre, <i>La Livrée d'Hermès</i>, est déposé sous <a href="https://doi.org/10.5281/zenodo.22722485">doi:10.5281/zenodo.22722485</a>, avec ses éditions linguistiques. Le jeu unifié de 96 plaques, qui compose 512 grilles, est déposé sous <a href="https://doi.org/10.5281/zenodo.24508470">doi:10.5281/zenodo.24508470</a> ; les gammes bicolore et tricolore sous <a href="https://doi.org/10.5281/zenodo.25015733">doi:10.5281/zenodo.25015733</a> ; le corpus de 256 grilles unifiées, tricolore et en lecture binaire, sous <a href="https://doi.org/10.5281/zenodo.24396535">doi:10.5281/zenodo.24396535</a>. Chaque dépôt précise sa licence : textes, figures et données en CC BY-NC 4.0, code en AGPL-3.0-only. Citez l'auteur, Anibal Edelberto Amiot, le titre et le DOI de version.</p>
-<p class="lex-note">Claude (Anthropic) et GPT-6.2 Sol (OpenAI) ont été utilisés pour la rédaction, les énumérations, la vérification de preuves et les scripts ; l'auteur est responsable du contenu.</p>
-<p>Texte : CC BY-NC 4.0. Code : AGPL-3.0-only. Termes définis par Anibal Amiot : voir le lexique.</p>
-</div></div></main><!-- @navtiles:start — engendré depuis scripts/nav-tiles.js, ne pas éditer ici (voir scripts/build-header.js) -->
+      <hr>
+      <p class="article-epigraph">Claude (Anthropic) et GPT-6.2 Sol (OpenAI) ont été utilisés pour la rédaction, les énumérations, la vérification de preuves et les scripts ; l'auteur est responsable du contenu.</p>
+      <p>Texte : CC BY-NC 4.0. Code : AGPL-3.0-only. Termes définis par Anibal Amiot : voir le lexique.</p>
+    </div>
+  </div>
+
+  </main>
+<!-- @main:end -->
+</div>
+
+<script src="../assets/share-widget.js" data-label="Partager cette page"></script>
+<script src="../assets/soutien-gate.js"></script>
+
+<!-- @navtiles:start — engendré depuis scripts/nav-tiles.js, ne pas éditer ici (voir scripts/build-header.js) -->
 <div class="note">
     <div class="nav-tiles nav-tiles-accueil nav-fixes">
       <a class="nav-tile" href="../index.html"><img class="nav-tile-icon" src="../assets/nav-icons/accueil.png" alt="" width="72" height="72" loading="lazy"><span class="nav-tile-body"><span class="nav-tile-label">Accueil</span><span class="nav-tile-excerpt">Le livre, ses planches et l'ensemble des outils.</span></span></a>
@@ -164,5 +396,5 @@
   </p>
 </footer>
 <!-- @footer:end -->
-</div>
-</body></html>
+</body>
+</html>

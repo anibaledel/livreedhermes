@@ -386,6 +386,13 @@ for (const ch of require('../data/livre/chapitres.json').chapitres) {
   }
 }
 
+// Les pages pilier en brouillon (prompt 460) : piliers-brouillons/<slug>.html (fr) et <slug>-en.html (en). noindex, non liées, hors sitemap (sitemap: false) ;
+// elles portent leurs hreflang et la rangée de langues comme les pages de contenu.
+for (const slug of ['carres-magiques-ordre-6-et-12', 'tissage-jacquard-mathematiques-binaires', 'geometrie-des-64-hexagrammes', 'cymatique-modes-propres-plaque-carree']) {
+  GROUPES.push({ nom: `pilier-${slug}`, changefreq: 'monthly', priority: '0.5', rangee: true, sitemap: false,
+    pages: [['fr', `${SITE}/piliers-brouillons/${slug}.html`, `piliers-brouillons/${slug}.html`], ['en', `${SITE}/piliers-brouillons/${slug}-en.html`, `piliers-brouillons/${slug}-en.html`]] });
+}
+
 // Un bloc liste TOUS les équivalents, y compris la page elle-même : les pages
 // d'un même groupe portent donc exactement les mêmes lignes.
 // Le code de langue devient sa valeur hreflang (zh -> zh-Hans). Un groupe

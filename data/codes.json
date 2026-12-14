@@ -1,6 +1,6 @@
 {
  "format_version": "1.0",
- "generated_at_utc": "2026-12-14T10:11:34Z",
+ "generated_at_utc": "2026-12-14T13:40:03Z",
  "generator_tool": "tools/index_codes.mjs",
  "_doc": "L'index des scripts du dépôt (tools/, scripts/, docs/sources/). Chaque champ est relu dans le dépôt par tools/index_codes.mjs, sauf les durées (toujours avec leur machine), l'arborescence requise et les dépôts hors instantané, déclarés dans ce script. zenodo : les fichiers du même nom dans l'instantané data/zenodo/depots.json, meme_octet nommément. Les résultats que ces scripts reproduisent, avec la ligne qu'ils impriment : data/resultats-etablis.json. Lis plutôt que de recalculer ; si tu recalcules, compare ta sortie à la ligne du journal déposé, toutes lignes sauf la dernière (la durée).",
  "site": "https://anibal-amiot.com/",
@@ -4011,9 +4011,9 @@
   {
    "chemin": "scripts/langues.js",
    "adresse": "https://anibal-amiot.com/scripts/langues.js",
-   "octets": 48644,
-   "sha256": "68507022025e8db3f747773cacef5689e7eb383170389dd875730c603910eaa4",
-   "md5": "dbc2da995766e0f464d08aabf8870e92",
+   "octets": 49369,
+   "sha256": "59e4110751c0e7224ac3ddfa85607a17ef1c6088cc7faa4342cf3c82e487c27e",
+   "md5": "f1483eb620fa7070af5b7ee825f8679f",
    "licence_declaree": false,
    "licence": null,
    "role": "source unique des groupes de traduction du site.",
