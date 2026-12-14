@@ -1,0 +1,168 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Geometry of the 64 Yi King hexagrams: 60 images, mutations and 256 patterns | Anibal Amiot</title>
+<meta name="description" content="A combinatorial and spatial reading of the 64 hexagrams: six-line words, 60 images, mutations, a binary board from 00 to 63 and the associated 12 × 12 patterns.">
+<meta name="robots" content="noindex, nofollow">
+<link rel="canonical" href="https://anibal-amiot.com/piliers-brouillons/geometrie-des-64-hexagrammes-en.html">
+<meta name="author" content="Anibal Edelberto Amiot">
+<link rel="stylesheet" href="/style.css">
+<!-- @head-icons:start — engendré depuis includes/, ne pas éditer ici (voir scripts/build-header.js) -->
+<link rel="icon" href="../favicon.ico" sizes="32x32">
+<link rel="icon" type="image/png" href="../assets/favicon-32.png" sizes="32x32">
+<link rel="apple-touch-icon" href="../assets/apple-touch-icon.png">
+<link rel="preload" href="../assets/fonts/barlow-semi-condensed/barlow-semi-condensed-latin-300-normal.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="../assets/fonts/barlow-semi-condensed/barlow-semi-condensed-latin-400-normal.woff2" as="font" type="font/woff2" crossorigin>
+<!-- @head-icons:end -->
+</head>
+<body>
+<div class="wrap"><!-- @header:start — engendré depuis includes/, ne pas éditer ici (voir scripts/build-header.js) -->
+<a class="skip-link" href="#contenu" style="position:absolute;left:-9999px;">Skip to content</a>
+<header class="site-header">
+  <img src="../assets/title-logo-footer.png" alt="La Livrée d'Hermès" width="264" height="65" style="width:264px;max-width:80%;height:auto;display:block;margin:0 auto 10px;">
+</header>
+<p class="site-libre"><a href="../licences.html" hreflang="fr">Free and complete access — nothing is sold on this site — CC BY-NC 4.0 licence (French)</a></p>
+<!-- @header:end -->
+<main id="contenu"><div class="profile-body"><div class="profile-section">
+<p class="lex-decision"><b>DRAFT — not published, not linked from the site, awaiting Anibal Amiot's review.</b></p>
+<h1>Geometry of the 64 Yi King hexagrams: 60 images, mutations and 256 patterns</h1>
+
+<p>A Yi King hexagram is a word of six lines, each solid or broken: there are 2⁶ = 64 of them. The site arranges them in binary order, from 00 to 63, on an 8 × 8 board, and gives both a combinatorial and a spatial reading of them. You can cast a hexagram with the <a href="https://anibal-amiot.com/en/yi-king-draw/">Yi King draw</a> or browse all of them on the <a href="https://anibal-amiot.com/en/hexagrams/">64 hexagrams</a> page.</p>
+<h2>The word, the complement, the mutation</h2>
+<p>The number of a hexagram in the site's order, from 0 to 63, is the binary number of its six lines. Changing all six lines gives the complement: hexagram n becomes 63 − n. A moving line (6 or 9 in a casting) is a line that changes; with the other lines unchanged it gives a second hexagram. Mutation is thus an operation on the word, which the casting shows as it is.</p>
+<h2>The 60 images</h2>
+<p>To the system of hexagrams the author attaches 60 three-tint images: 15 families of axes combined with 4 bases. Each level of a hexagram (one line) receives one of the images, and the six superimposed levels compose a 12 × 12 cell. A solid line takes the plate of the fixed layer, a broken line that of the mutant layer; the weight of level i is 2^(i−1), which makes the hexagram's number readable in the pattern. The 360 layers (15 families × 4 bases × 6 levels) are the corresponding plates; the <a href="https://anibal-amiot.com/en/360-layers/">360 layers</a> page makes them available.</p>
+<h2>A board of patterns</h2>
+<p>Choosing two of the 60 images is enough to generate the board of the 64 hexagrams as textile patterns: this is what the <a href="https://anibal-amiot.com/en/create-a-pattern/">pattern creation tool</a> does. Depending on the family and the pair of tints, 1,024 constructions give 512 distinct grids and 256 tilings; the 256 individual pattern pages are gathered on <a href="https://anibal-amiot.com/motifs/">the patterns page</a>, each showing the 12 × 12 cell and its tiling.</p>
+<h2>The half-shift criterion</h2>
+<p>On these patterns, a single criterion decides what is “unified”: shifting the pattern by half a period (six cells in both directions) amounts to exchanging two tints, the third staying fixed. This criterion retains exactly 8 families out of 15, those containing exactly one diagonal axis, and produces 512 distinct grids, that is 256 tilings and 128 symmetry orbits. Exactly half of these grids also close on the six faces of a cube. The definitions are in the <a href="https://anibal-amiot.com/en/lexicon/">lexicon</a> and the results on the <a href="https://anibal-amiot.com/en/unified-patterns/">Unified Patterns</a> page.</p>
+<h2>What this reading does not say</h2>
+<p>These constructions are results about grids and patterns; they say nothing about the traditional meaning of the hexagrams. The names, judgments and images of the draw are those of the Yi King translation offered with the book.</p>
+<h2>How the board reads a hexagram</h2>
+<p>On the 8 × 8 board, the number n of a hexagram is read in two halves: the first three lines (n modulo 8) give the column, the last three (n divided by 8) the row. The 12 × 12 pattern of a hexagram is composed by taking, at each of the six levels, the fixed plate if the corresponding line is solid (bit 1) and the mutant plate if it is broken (bit 0). Choosing a family and a pair of tints amounts to choosing the two grids whose six-line word selects the cells.</p>
+<h2>Fifteen families, four categories</h2>
+<p>The 15 families of axes fall into four categories: 4 “Bases” (YANG, YANG-MUT, YIN, YIN-MUT), 6 “Par 2”, 4 “Par 3” and 1 “Par 4”. The site's slideshow shows them in two colours, with respectively 136, 272, 136 and 272 patterns in the binary reading; the “Par 4” category gathers all the grids, each counted once, and the other categories overlap. The Yi King draw itself gives only the number, name, judgment, image and square of the hexagram drawn.</p>
+<h2>Deposited sources and how to cite</h2>
+<p>The 360 openwork plates of chapter VIII of the book are deposited as <a href="https://doi.org/10.5281/zenodo.23189276">doi:10.5281/zenodo.23189276</a> (version 3.1); the unified set, a subset of them, as <a href="https://doi.org/10.5281/zenodo.24508470">doi:10.5281/zenodo.24508470</a>; the corpus of 256 unified grids as <a href="https://doi.org/10.5281/zenodo.24396535">doi:10.5281/zenodo.24396535</a>. The text “One Object, Three Descriptions” (<a href="https://doi.org/10.5281/zenodo.22966839">doi:10.5281/zenodo.22966839</a>) links the families of axes, the 60 images and the 512 grids. Cite the author, Anibal Edelberto Amiot, the year, the title and the version DOI of the deposit you use.</p>
+<h2>Going further</h2>
+<p>To see these rules at work, cast a hexagram with the <a href="https://anibal-amiot.com/en/yi-king-draw/">Yi King draw</a>, then open the page of the corresponding pattern; to compose your own, use the <a href="https://anibal-amiot.com/en/create-a-pattern/">pattern creation tool</a>. The counts (1,024 constructions, 512 grids, 256 tilings, 128 orbits) are each tied to a script and a printed line on the <a href="https://anibal-amiot.com/en/figures-and-sources/">Figures and sources</a> page; those whose count no script of the repository reproduces are flagged there as the author's counts. The <a href="https://anibal-amiot.com/en/lexicon/">lexicon</a> gives the dated definition of each term used here.</p>
+<p class="lex-note">Claude (Anthropic) and GPT-6.2 Sol (OpenAI) were used for drafting, enumerations, proof checking and scripts; the author is responsible for the content.</p>
+<p>Text: CC BY-NC 4.0. Code: AGPL-3.0-only. Terms defined by Anibal Amiot: see the lexicon.</p>
+</div></div></main><!-- @navtiles:start — engendré depuis scripts/nav-tiles.js, ne pas éditer ici (voir scripts/build-header.js) -->
+<div class="note">
+    <div class="nav-tiles nav-tiles-accueil nav-fixes">
+      <a class="nav-tile" href="../en/"><img class="nav-tile-icon" src="../assets/nav-icons/accueil.png" alt="" width="72" height="72" loading="lazy"><span class="nav-tile-body"><span class="nav-tile-label">Home</span><span class="nav-tile-excerpt">The book, its plates and the full set of tools.</span></span></a>
+      <a class="nav-tile" href="../en/articles/"><img class="nav-tile-icon" src="../assets/nav-icons/articles.png" alt="" width="72" height="72" loading="lazy"><span class="nav-tile-body"><span class="nav-tile-label">Articles</span><span class="nav-tile-excerpt">Reflections and research around La Livrée d'Hermès.</span></span></a>
+    </div>
+
+    <div class="footer-caduceus">
+      <picture><source srcset="../assets/logo-caducee-fixe.png" media="(prefers-reduced-motion: reduce)"><img src="../assets/logo-caducee.gif" alt="La Livrée d'Hermès" width="420" height="594" loading="lazy"></picture>
+    </div>
+    <a class="site-nav-btn" href="https://anibal-amiot.com/en/support/" style="display:inline-block; margin:14px 0;" title="Support La Livrée d'Hermès at a price you choose: everything stays free under CC BY-NC 4.0; your support funds the project's future.">Become a Supporter</a>
+
+    <nav class="nav-categories" aria-label="Site pages">
+      <details class="nav-cat">
+        <summary><span class="nav-cat-titre">Galleries</span><span class="nav-cat-nombre">4</span></summary>
+        <ul>
+          <li><a href="../en/animations/"><span class="nav-cat-label">Animation gallery</span><span class="nav-cat-texte">The animations of the ground collections, in six groups: to watch, preview and download as MP4.</span></a></li>
+          <li><a href="../en/two-colour-gallery/"><span class="nav-cat-label">Two-colour gallery</span><span class="nav-cat-texte">142 two-colour patterns generated by the axes and closed on the cube — grain, tiling, export.</span></a></li>
+          <li><a href="../en/three-colour-gallery/"><span class="nav-cat-label">Three-colour gallery</span><span class="nav-cat-texte">Unified patterns, generated by tint mixing — select a motif to see its tiling.</span></a></li>
+          <li><a href="../en/wallpapers/"><span class="nav-cat-label">Parade</span><span class="nav-cat-texte">The Parade chains the patterns full screen, to the rhythm of the sound or an adjustable timer: pick a category, then start.</span></a></li>
+        </ul>
+      </details>
+      <details class="nav-cat">
+        <summary><span class="nav-cat-titre">Animations</span><span class="nav-cat-nombre">3</span></summary>
+        <ul>
+          <li><a href="../en/animations/"><span class="nav-cat-label">Animation gallery</span><span class="nav-cat-texte">The animations of the ground collections, in six groups: to watch, preview and download as MP4.</span></a></li>
+          <li><a href="../en/wallpapers/"><span class="nav-cat-label">Wallpapers</span><span class="nav-cat-texte">Full-screen textile wallpapers, sound-reactive or at an adjustable meditative pace.</span></a></li>
+          <li><a href="../en/see-your-music/"><span class="nav-cat-label">See your music</span><span class="nav-cat-texte">Pick a track, a file or the microphone: the page finds the La Livrée d’Hermès pattern whose spectrum is closest to the sound.</span></a></li>
+        </ul>
+      </details>
+      <details class="nav-cat">
+        <summary><span class="nav-cat-titre">Draws &amp; prints</span><span class="nav-cat-nombre">4</span></summary>
+        <ul>
+          <li><a href="../en/yi-king-draw/"><span class="nav-cat-label">Yi King draw</span><span class="nav-cat-texte">Draw a hexagram at random and discover its square, or browse the chessboard of the 64 changes.</span></a></li>
+          <li><a href="../en/360-layers/"><span class="nav-cat-label">360 layers</span><span class="nav-cat-texte">Draw and download print-ready layers.</span></a></li>
+          <li><a href="../en/downloads/"><span class="nav-cat-label">SVG patterns</span><span class="nav-cat-texte">Download the print layers in 4 categories of trait combinations, as SVG.</span></a></li>
+          <li><a href="../en/hexagrams/"><span class="nav-cat-label">Hexagrams</span><span class="nav-cat-texte">The 64 hexagrams of the Yi King: judgment, trigrams and magic square for each.</span></a></li>
+        </ul>
+      </details>
+      <details class="nav-cat">
+        <summary><span class="nav-cat-titre">Creative tools</span><span class="nav-cat-nombre">8</span></summary>
+        <ul>
+          <li><a href="../en/create-a-pattern/"><span class="nav-cat-label">Create a pattern</span><span class="nav-cat-texte">Compose your own textile patterns from the 60 images of the Yi King.</span></a></li>
+          <li><a href="../en/two-colour-patterns/"><span class="nav-cat-label">Two-colour patterns</span><span class="nav-cat-texte">Compose a 12×12 cell, six levels, each with its own family and tint.</span></a></li>
+          <li><a href="../creation-bicolore-v2.html" hreflang="fr"><span class="nav-cat-label">Two-colour patterns v2 <span class="lien-langue">(French)</span></span><span class="nav-cat-texte">The second diagonal split (YA/AY), vocabulary and half-shift statuses — alongside the v1 tool.</span></a></li>
+          <li><a href="../en/encoder/"><span class="nav-cat-label">Encoder</span><span class="nav-cat-texte">Geometric steganographic encoding by double referent, ansate cross and Jacquard.</span></a></li>
+          <li><a href="../carter-demo.html" hreflang="fr"><span class="nav-cat-label">Carter Random <span class="lien-langue">(French)</span></span><span class="nav-cat-texte">Interactive demo: the grid and the referents derived from the key.</span></a></li>
+          <li><a href="../en/unified-patterns/"><span class="nav-cat-label">Magic quadricolore</span><span class="nav-cat-texte">The 64 hexagram patterns, customisable and downloadable in high resolution.</span></a></li>
+          <li><a href="../en/chladni/"><span class="nav-cat-label">Cymatics</span><span class="nav-cat-texte">The tiling whose spatial frequency comes closest to the sound you make.</span></a></li>
+          <li><a href="../en/tools/"><span class="nav-cat-label">Tools</span><span class="nav-cat-texte">All the site's interactive tools, gathered in one place.</span></a></li>
+        </ul>
+      </details>
+      <details class="nav-cat">
+        <summary><span class="nav-cat-titre">About the project</span><span class="nav-cat-nombre">8</span></summary>
+        <ul>
+          <li><a href="../en/book/"><span class="nav-cat-label">The treatise</span><span class="nav-cat-texte">The treatise and its translated editions, the hexagrams and the lexicon.</span></a></li>
+          <li><a href="../en/about/"><span class="nav-cat-label">About</span><span class="nav-cat-texte">The author and his book, at the crossing of philosophy, mathematics and applied science.</span></a></li>
+          <li><a href="../en/lexicon/"><span class="nav-cat-label">Lexicon</span><span class="nav-cat-texte">Ten key notions for understanding La Livrée d'Hermès.</span></a></li>
+          <li><a href="../en/documentary-profile/"><span class="nav-cat-label">Documentary profile</span><span class="nav-cat-texte">Patents and 63 designs registered with the INPI, covering the order-12 squares.</span></a></li>
+          <li><a href="../en/contact/"><span class="nav-cat-label">Contact</span><span class="nav-cat-texte">Contact the author for a project or a commission of patterns and textile prints.</span></a></li>
+          <li><a href="../en/support/"><span class="nav-cat-label">Support</span><span class="nav-cat-texte">Support La Livrée d'Hermès at a price you choose: the site and its content stay free.</span></a></li>
+          <li><a href="../en/figures-and-sources/"><span class="nav-cat-label">Figures and sources</span><span class="nav-cat-texte">Every figure on the site, the script that reproduces it and the line it prints.</span></a></li>
+          <li><a href="../en/works/"><span class="nav-cat-label">Works</span><span class="nav-cat-texte">Deposits, code and submitted papers, each one timestamped and open.</span></a></li>
+        </ul>
+      </details>
+    </nav>
+
+    <div class="center-logo-slot center-logo-slot-bottom">
+      <picture><source srcset="../assets/logo-static-fixe.png" media="(prefers-reduced-motion: reduce)"><img src="../assets/logo-static.gif" alt="La Livrée d'Hermès" width="176" height="176" loading="lazy"></picture>
+    </div>
+
+    <div class="credit-line">
+      <span>© <span id="credit-year">2026</span> Anibal Edelberto Amiot — CC BY-NC 4.0</span>
+      <span class="credit-sep">·</span>
+      <span>Created in collaboration with Claude</span>
+    </div>
+
+    <div class="footer-title-logo">
+      <img src="../assets/title-logo-footer.png" alt="La Livrée d'Hermès" width="264" height="65" loading="lazy">
+    </div>
+  </div>
+<!-- @navtiles:end -->
+<!-- @footer:start — engendré depuis includes/, ne pas éditer ici (voir scripts/build-header.js) -->
+<footer class="site-footer">
+  <nav class="site-footer-nav" aria-label="Footer">
+    <a href="../en/">Home</a>
+    <a href="../en/book/">The book</a>
+    <a href="../en/hexagrams/">Hexagrams</a>
+    <a href="../motifs/">Patterns</a>
+    <a href="../en/lexicon/">Lexicon</a>
+    <a href="../en/articles/">Articles</a>
+    <a href="../en/tools/">Tools</a>
+    <a href="../en/about/">About</a>
+    <a href="../en/documentary-profile/">Author profile</a>
+    <a href="../en/works/">Research deposits</a>
+    <a href="../research/">Research state</a>
+    <a href="../en/contact/">Contact</a>
+    <a href="../en/support/">Support</a>
+    <a href="../en/search/">Search</a>
+  </nav>
+  <p class="site-footer-agents">
+    <a href="https://anibal-amiot.com/llms.txt">llms.txt</a>
+    · <a href="https://anibal-amiot.com/sitemap.xml">sitemap.xml</a>
+    · <a href="https://anibal-amiot.com/robots.txt">robots.txt</a>
+    · <a href="https://anibal-amiot.com/en/figures-and-sources/">en/figures-and-sources/</a>
+    · <a href="https://anibal-amiot.com/en/works/">en/works/</a>
+    · <a href="https://anibal-amiot.com/en/lexicon/">en/lexicon/</a>
+    · <a href="https://anibal-amiot.com/pour-les-agents.html" hreflang="fr">pour-les-agents.html</a> (FR)
+  </p>
+  <p class="site-footer-licence">
+    Content under <a href="https://creativecommons.org/licenses/by-nc/4.0/" rel="license noopener" target="_blank">CC BY-NC 4.0</a>
+    · code under AGPL v3, commercial licence on request
+    · <a href="https://doi.org/10.5281/zenodo.22722485" rel="noopener" target="_blank">DOI 10.5281/zenodo.22722485</a>
+    · <a href="../licences.html" hreflang="fr">Licences (French)</a>
+  </p>
+</footer>
+<!-- @footer:end -->
+</div>
+</body></html>
