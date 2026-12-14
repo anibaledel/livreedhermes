@@ -267,7 +267,7 @@ for(let chrono = 0; chrono < 64; chrono++){
   "@context": "https://schema.org",
   "@type": "ImageObject",
   "name": ${JSON.stringify("Carré magique / pavage associé à l'hexagramme " + chrono + " (n° King Wen " + kwNum + ", " + nameFr + ")")},
-  "description": ${JSON.stringify("Carré magique / pavage associé à l'hexagramme " + chrono + " (n° King Wen " + kwNum + ", " + nameFr + ") — ${SYN.termesAlt('fr', 'hex' + chrono)}")},
+  "description": ${JSON.stringify("Carré magique / pavage associé à l'hexagramme " + chrono + " (n° King Wen " + kwNum + ", " + nameFr + ") — " + SYN.termesAlt('fr', 'hex' + chrono))},
   "keywords": ${JSON.stringify(SYN.termesJsonLd('fr', 'hex' + chrono))},
   "contentUrl": "https://anibal-amiot.com/assets/hexagrammes/${chrono}.png",
   "creator": { "@type": "Person", "name": "Anibal Edelberto Amiot", "url": "https://anibal-amiot.com/a-propos.html" },
