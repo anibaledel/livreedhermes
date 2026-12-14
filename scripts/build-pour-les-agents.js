@@ -73,7 +73,7 @@ const jsonld = {
     { '@type': 'WebPage', '@id': `${SITE}/pour-les-agents.html#page`, name: 'Pour les lecteurs automatiques', url: `${SITE}/pour-les-agents.html`, inLanguage: 'fr',
       description: 'Les URL absolues des pages clés, les DOI, le dépôt et la manière de vérifier un chiffre du site, en HTML simple sans JavaScript.', isPartOf: { '@id': `${SITE}/#website` }, about: { '@id': `${SITE}/a-propos.html#anibal-amiot` } },
     { '@type': 'Dataset', '@id': `${SITE}/data/resultats-etablis.json#dataset`, name: 'Résultats établis de La Livrée d\'Hermès', url: `${SITE}/data/resultats-etablis.json`,
-      description: `Les ${resultats.length} résultats établis du projet : l'énoncé, la valeur, le script qui le reproduit, la ligne qu'il imprime et le statut de la preuve.`, creator: { '@type': 'Person', name: 'Anibal Edelberto Amiot', sameAs: ['https://orcid.org/0009-0002-6414-9448', 'https://www.wikidata.org/wiki/Q141191562'] },
+      description: `Les ${resultats.length} résultats établis du projet : l'énoncé, la valeur, le script qui le reproduit, la ligne qu'il imprime et le statut de la preuve.`, creator: { '@type': 'Person', '@id': `${SITE}/a-propos.html#anibal-amiot`, name: 'Anibal Edelberto Amiot', url: `${SITE}/a-propos.html`, sameAs: ['https://orcid.org/0009-0002-6414-9448', 'https://www.wikidata.org/wiki/Q141191562'] },
       license: 'https://creativecommons.org/licenses/by-nc/4.0/', inLanguage: 'fr', isBasedOn: DEPOT },
   ],
 };

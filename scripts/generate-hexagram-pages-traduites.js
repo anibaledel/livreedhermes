@@ -455,6 +455,9 @@ const SYN = require('./synonymes.js');
   "contentUrl": "${SITE}/assets/hexagrammes/${chrono}.png",
   "creator": { "@type": "Person", "name": "Anibal Edelberto Amiot", "url": "${SITE}/a-propos.html" },
   "license": "https://creativecommons.org/licenses/by-nc/4.0/",
+  "acquireLicensePage": "${SITE}/licence-commerciale.html",
+  "creditText": "Anibal Edelberto Amiot — La Livrée d'Hermès",
+  "copyrightNotice": "© ${l.datePublished.slice(0, 4)} Anibal Edelberto Amiot.",
   "representativeOfPage": true,
   "inLanguage": "${lang}"
 }

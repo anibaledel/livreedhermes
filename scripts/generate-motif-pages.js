@@ -465,6 +465,9 @@ ${ICONES[lang]}
   "contentUrl": "${ogImage}",
   "creator": { "@type": "Person", "name": "Anibal Edelberto Amiot", "url": "${BASE_URL}/a-propos.html" },
   "license": "https://creativecommons.org/licenses/by-nc/4.0/",
+  "acquireLicensePage": "${BASE_URL}/licence-commerciale.html",
+  "creditText": "Anibal Edelberto Amiot — La Livrée d'Hermès",
+  "copyrightNotice": "© 2026 Anibal Edelberto Amiot.",
   "representativeOfPage": true,
   "inLanguage": "${s.htmlLang}"
 }
