@@ -354,7 +354,7 @@ def provenance():
 def html_lexique():
     prop = charger_proposition()
     lex = (RACINE / 'lexique.html').read_text(encoding='utf-8')
-    dc = {x['terme']: date_fichier(x['entrees'][0]['source']) if x['entrees'] and x['entrees'][0]['nature'] not in ('message', 'externe', 'reference', 'travail') else '2026-12-03' for x in prop}
+    dc = {x['terme']: x['date'] if x.get('date') else date_fichier(x['entrees'][0]['source']) if x['entrees'] and x['entrees'][0]['nature'] not in ('message', 'externe', 'reference', 'travail') else '2026-12-03' for x in prop}
     noeuds, sections = [], []
     for x in prop:
         a = ancre(x['terme'])
@@ -370,7 +370,7 @@ def html_lexique():
             en = bool(adr) and adr.startswith(f'{SITE}/research/')  # page en anglais : le lien l'annonce
             src = (f'<a href="{html.escape(adr)}"' + (' hreflang="en"' if en else '') + f'>{html.escape(adr)}</a>' + (' (en)' if en else '')) if adr else html.escape(nom)
             nat = {'message': ' · message de l\'auteur', 'externe': ' · source externe (citation fournie par l\'auteur, non relue sur le site cité)', 'reference': ' · référence indiquée par l\'auteur (non relue sur le site cité)', 'calcul': ' · recompté à chaque vérification par tools/lexique_depuis_depot.py --verifie', 'travail': ' · texte de l\'auteur déposé sur Zenodo (version 2.19 conservée dans la 2.20), non reproduit dans ce dépôt', 'page': ' · page vérifiée le 9 décembre 2026 dans le PDF du livre du dépôt'}.get(e['nature'], '')
-            d = '2026-12-03' if e['nature'] in ('message', 'externe', 'reference', 'travail') else date_fichier(e['source'])
+            d = e['date'] if e.get('date') else ('2026-12-03' if e['nature'] in ('message', 'externe', 'reference', 'travail') else date_fichier(e['source']))
             cit = html.escape(e['citation'], quote=False)
             cit = cit if e['nature'] in ('reference', 'page') else f'« {cit} »'
             doi = ''.join(f' · <a href="https://doi.org/{a_}">doi:{a_}</a> ({html.escape(b_, quote=False)})' for a_, b_ in e.get('doi', []))
@@ -385,12 +385,15 @@ def html_lexique():
         voir = ''
         if x.get('voir'):
             voir = f'\n      <p class="profile-text lex-voir">{html.escape(x.get("voir_label", "Voir aussi (autres sens du mot « tiers ») :"), quote=False)} ' + ' · '.join(f'<a href="{SITE}/lexique.html#{ancre(v)}">{html.escape(v, quote=False)}</a>' for v in x['voir']) + '</p>'
+        trad = ''
+        for lg, tr in (x.get('traductions') or {}).items():
+            trad += f"\n      <p class=\"profile-text lex-trad\" lang=\"{lg}\"><b>{html.escape(tr['terme'], quote=False)}</b> : {html.escape(tr['texte'], quote=False)} <span class=\"lex-note\" lang=\"fr\">({html.escape(x.get('traduction_mention', 'traduction automatique, relecture en cours'), quote=False)})</span></p>"
         dec = f"\n      <p class=\"profile-text lex-decision\"><b>{html.escape(x['decision'], quote=False)}</b></p>" if x.get('decision') else ''
         if x['terme'] == 'famille de 32 formes' and False:
             pass
         if x.get('fusionne'):
             continue
-        sections.append(f"    <section class=\"profile-section lex-terme\" id=\"{a}\">\n      <h2>{html.escape(nom_aff, quote=False)}</h2>\n      <p class=\"lex-statut\">Statut : {html.escape(x['statut'], quote=False)}</p>\n" + '\n'.join(items) + extra + dec + note + voir + '\n    </section>')
+        sections.append(f"    <section class=\"profile-section lex-terme\" id=\"{a}\">\n      <h2>{html.escape(nom_aff, quote=False)}</h2>\n      <p class=\"lex-statut\">Statut : {html.escape(x['statut'], quote=False)}</p>\n" + '\n'.join(items) + extra + trad + dec + note + voir + '\n    </section>')
     # la section qui lève la confusion entre deux notions (texte de l'auteur, 3 décembre 2026)
     k = next(i for i, sct in enumerate(sections) if 'id="arithmogeometrie"' in sct)
     sections.insert(k + 1, f'    <section class="profile-section" id="geometrie-arithmetique">\n      <h2>géométrie arithmétique ≠ arithmogéométrie</h2>\n      <p class="profile-text">L\'arithmogéométrie n\'est pas la géométrie arithmétique de la théorie des nombres (indication de l\'auteur, Anibal Amiot, 3 décembre 2026). Voir <a href="{SITE}/lexique.html#arithmogeometrie">{SITE}/lexique.html#arithmogeometrie</a>.</p>\n    </section>')
