@@ -1961,6 +1961,29 @@
           "scripts": [],
           "lexique": [],
           "source": "fiche Zenodo 24631961 (version 2.16) et son README"
+        },
+        {
+          "id": "q-014",
+          "theme": {
+            "fr": "Limites et questions ouvertes",
+            "en": "Limits and open questions",
+            "code": "C"
+          },
+          "q": {
+            "fr": "Le mode propre dont ces figures sont les lignes de niveau est-il exact, et où est-ce démontré ?",
+            "en": "Is the eigenmode whose level sets these figures are exact, and where is it proved?"
+          },
+          "r": {
+            "fr": "D'après la fiche Zenodo de la version V.3 du même dépôt (10.5281/zenodo.23101285, 2 octobre 2026), note [P] « A Generative Construction of the Level-Set Family of a Square-Plate Eigenmode » : la fonction cos(πx/3) est une fonction propre exacte de la plaque de Kirchhoff à quatre bords guidés, et les combinaisons dégénérées cos(4πx/a) ± cos(4πy/a) sont des modes guidés exacts dont les ensembles nodaux sont deux des familles diagonales. La démonstration est dans la note [P] ; son texte n'est pas dans ce dépôt, et rien n'est recalculé ici. Le résultat vaut pour la plaque idéale à bords guidés : aucune mesure physique n'a été faite (la fiche le dit). La fiche de la version 2.16 ne reprend pas cette phrase.",
+            "en": "According to the Zenodo record of version V.3 of the same deposit (10.5281/zenodo.23101285, 2 October 2026), note [P] 'A Generative Construction of the Level-Set Family of a Square-Plate Eigenmode': the function cos(πx/3) is an exact eigenfunction of the Kirchhoff plate with all four edges guided, and the degenerate combinations cos(4πx/a) ± cos(4πy/a) are exact guided modes whose nodal sets are two of the diagonal families. The proof is in note [P]; its text is not in this repository and nothing is recomputed here. The result holds for the ideal plate with guided edges: no physical measurement was made (the record says so). The record of version 2.16 does not repeat this sentence."
+          },
+          "statut": {
+            "code": "rapporte",
+            "brut": "[rapporte]"
+          },
+          "scripts": [],
+          "lexique": [],
+          "source": "fiche Zenodo 23101285 (version V.3), résumé de la note [P]"
         }
       ],
       "mots_cles": [
@@ -3468,7 +3491,7 @@
         "premiere": null,
         "version": "2026-11-05"
       },
-      "licence": "texte CC BY 4.0 ; code AGPL-3.0 ; données et fichiers engendrés CC BY-NC 4.0 (fiche Zenodo) — version historique : ces licences sont celles affichées par la fiche Zenodo de la version 2.20 (5 novembre 2026), conservée telle que publiée ; les textes publiés depuis le site sont sous CC BY-NC 4.0 (voir la page des licences)",
+      "licence": "CC BY-NC 4.0 (la fiche Zenodo de cette version indique AGPL par erreur)",
       "resume": {
         "fr": "Article compagnon sur les unified patterns, version 2.20 déposée sur Zenodo le 5 novembre 2026 (versions 2.18 et 2.19 conservées dans le dépôt). Un motif de 12 × 12 est dit unifié si le translaté d'une demi-période (six cases dans les deux directions) revient à échanger ses deux images génératrices ; la définition de l'auteur est « pattern équilibré avec demi-décalage ». La règle s'étend aux ordres 18 et 30 par les tiers sectoriels : l'octant est partagé par des rayons issus du centre, et dans chaque secteur les trois teintes occupent trois aires égales. La version 2.20 étend la section 24 (stabilisateur par translation XOR du corpus directionnel de 379 920 motifs à l'ordre 30, équilibre du losange entier aux ordres source 18, 30 et 42, partition du corpus équilibré d'ordre 18 en 858 familles de 256 motifs) et ajoute une expérience d'écoute, sonification calculée et non mesure physique. Les comptes finis valent dans les domaines énoncés ; ils ne classent ni tous les motifs ni tous les carrés magiques. Les comptes des ordres 18 et 30 sont des comptes de l'auteur : aucun script du dépôt ne les reproduit à la date du 9 décembre 2026. Le manuscrit v0.30, distinct, n'est pas public.",
         "en": "Companion article on unified patterns, version 2.20 deposited on Zenodo on 5 November 2026 (versions 2.18 and 2.19 kept in the deposit). A 12 × 12 pattern is called unified if translating by half a period (six cells in both directions) amounts to exchanging its two generating images; the author's definition is 'a balanced pattern with half-shift'. The rule extends to orders 18 and 30 through sector thirds: the octant is divided by rays from the centre, and in each sector the three tints occupy three equal areas. Version 2.20 extends Section 24 (the XOR-translation stabiliser of the directional corpus of 379,920 patterns at order 30, whole-diamond balance at source orders 18, 30 and 42, the partition of the order-18 balanced corpus into 858 families of 256 patterns) and adds a listening experiment, a computed sonification and not a physical measurement. The finite counts hold within the stated domains; they classify neither all patterns nor all magic squares. The counts at orders 18 and 30 are the author's counts: no script of the repository reproduces them as of 9 December 2026. Manuscript v0.30, which is distinct, is not public."
@@ -3546,7 +3569,15 @@
         "script qui reproduit les comptes des ordres 18 et 30 : aucun à ce jour"
       ],
       "doi_derniere_version": "10.5281/zenodo.24594128",
-      "etat": "depose"
+      "etat": "depose",
+      "licence_citation": {
+        "fr": "CC BY-NC 4.0 (la fiche Zenodo de cette version indique AGPL par erreur)",
+        "en": "CC BY-NC 4.0 (the Zenodo record of this version states AGPL by mistake)"
+      },
+      "note_citation": {
+        "fr": "Le texte de l'article compagnon est dans la version 2.20 (fiche Zenodo du 5 novembre 2026). La version 4.0 du même concept (10.5281/zenodo.24594128) contient les données et les scripts du critère du demi-décalage : sa fiche précise que l'article n'en fait pas partie et qu'il reste dans la version 2.20.",
+        "en": "The companion article text is in version 2.20 (Zenodo record of 5 November 2026). Version 4.0 of the same concept (10.5281/zenodo.24594128) holds the data and scripts of the half-shift criterion: its record states that the article is not part of it and remains in version 2.20."
+      }
     },
     {
       "id": "article-v017",

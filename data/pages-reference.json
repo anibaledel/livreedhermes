@@ -157,7 +157,17 @@
         "demi-decalage-demi-periode",
         "loi-du-tiers",
         "tiers-sectoriels"
-      ]
+      ],
+      "definitions_termes": {
+        "unifie-pattern-unifie": {
+          "fr": "Champ périodique à trois teintes et trois aires égales dont la translation σ d'une demi-période (six cases dans les deux directions) revient à échanger deux teintes, la troisième restant fixe : g ∘ σ = π ∘ g. Formulation de l'article compagnon et de l'entrée « grille parfaite » du lexique (niveau 1 de la grammaire à trois niveaux : unifié, admissible, parfaite).",
+          "en": "Periodic three-tint field with three equal areas whose translation σ by half a period (six cells in both directions) amounts to exchanging two tints, the third staying fixed: g ∘ σ = π ∘ g."
+        },
+        "loi-du-tiers": {
+          "fr": "Dans un carré magique d'ordre 6, les couleurs se répartissent 6 / 6 / 12 / 12 ; après réunion des deux petites classes, elles se répartissent 12 / 12 / 12. Les 256 carrés du référent ont cette répartition (vérifiée à chaque exécution de la vérification du lexique). À ne pas confondre avec les tiers sectoriels et les tiers régionaux.",
+          "en": "In an order-6 magic square the colours split 6 / 6 / 12 / 12; after merging the two small classes they split 12 / 12 / 12. All 256 squares of the reference set have this split. Not to be confused with sector thirds and regional thirds."
+        }
+      }
     },
     {
       "slug": "chladni",
@@ -225,6 +235,9 @@
           "ouvert"
         ],
         "q-013": [
+          "rapporte"
+        ],
+        "q-014": [
           "rapporte"
         ]
       }

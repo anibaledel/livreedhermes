@@ -57,6 +57,7 @@ const BRUT = (() => {
     const c = String(r.conceptrecid || '');
     if (!c || !r.metadata || String(r.id) === c) continue; // la fiche portant l'identifiant du concept est un alias de la dernière version, pas une version
     if (!parConcept.has(c)) parConcept.set(c, []);
+    if (parConcept.get(c).some((x) => x.id === String(r.id))) continue; // une même fiche ne compte qu'une fois
     parConcept.get(c).push({ id: String(r.id), version: r.metadata.version || null, date: r.metadata.publication_date, licence: (r.metadata.license && r.metadata.license.id) || null });
   }
   return parConcept;
@@ -99,6 +100,6 @@ function blocCiter(doiVersion, l, opts = {}) {
   if (!f) return `<h2 id="citer${l === 'fr' ? '' : '-' + l}">${T.h}</h2>\n${note}<p>${T.abs} <a href="https://doi.org/${esc(doiVersion)}">doi:${esc(doiVersion)}</a></p>\n`;
   const an = f.date.slice(0, 4);
   const ligne = `Amiot, Anibal Edelberto (${an}). ${esc(f.titre)} ${f.version ? ` (${({ fr: 'version', en: 'version', es: 'versión', th: 'เวอร์ชัน' })[l]} ${esc(f.version)})` : ''}. Zenodo. https://doi.org/${f.doi}`;
-  return `<h2 id="citer${l === 'fr' ? '' : '-' + l}">${T.h}</h2>\n${note}<p class="rs-citation">${ligne}</p>\n<dl class="rs-citer">\n<dt>${T.auteur}</dt><dd>Anibal Edelberto Amiot</dd>\n<dt>${T.titre}</dt><dd>${esc(f.titre)}</dd>\n<dt>${T.version}</dt><dd>${f.version ? esc(f.version) : '—'}</dd>\n<dt>${T.doi}</dt><dd><a href="https://doi.org/${f.doi}">doi:${f.doi}</a></dd>\n<dt>${T.licence}</dt><dd>${f.licence ? esc(f.licence) : '—'}</dd>\n<dt>${T.date}</dt><dd><time datetime="${f.date}">${dateLongue(f.date, l)}</time></dd>\n</dl>\n${exportCitation(f, l)}<p class="rs-meta">${T.rel}</p>\n`;
+  return `<h2 id="citer${l === 'fr' ? '' : '-' + l}">${T.h}</h2>\n${note}<p class="rs-citation">${ligne}</p>\n<dl class="rs-citer">\n<dt>${T.auteur}</dt><dd>Anibal Edelberto Amiot</dd>\n<dt>${T.titre}</dt><dd>${esc(f.titre)}</dd>\n<dt>${T.version}</dt><dd>${f.version ? esc(f.version) : '—'}</dd>\n<dt>${T.doi}</dt><dd><a href="https://doi.org/${f.doi}">doi:${f.doi}</a></dd>\n<dt>${T.licence}</dt><dd>${opts.licence ? esc(opts.licence[l] || opts.licence.fr) : f.licence ? esc(f.licence) : '—'}</dd>\n<dt>${T.date}</dt><dd><time datetime="${f.date}">${dateLongue(f.date, l)}</time></dd>\n</dl>\n${exportCitation(f, l)}<p class="rs-meta">${T.rel}</p>\n`;
 }
 module.exports = { fiche, ligneVersionDate, blocCiter, blocAnterieures, RELEVE, dateLongue };

@@ -231,7 +231,7 @@ function pageTravail(t, resolus) {
 ${suiviHtml(t, 'fr')}${enTeteHtml(t, 'fr')}<p class="rs-texte" lang="fr">${esc(t.resume.fr)}</p>
 <h2>Nombres clés, chacun avec son corpus et son statut</h2>
 ${nombresHtml(t, 'fr', resolus)}
-${CZ.blocCiter(t.doi_version, 'fr')}${CZ.blocAnterieures(t.doi_concept, t.doi_version, 'fr')}<p lang="en"><em>${esc(t.titre.en)}</em></p>
+${CZ.blocCiter(t.doi_version, 'fr', optsCiter(t, 'fr'))}${CZ.blocAnterieures(t.doi_concept, t.doi_version, 'fr')}<p lang="en"><em>${esc(t.titre.en)}</em></p>
 ${Q.blocTravail(t).fr}
 <h2>Termes de l'auteur</h2>
 ${termesHtml(t, 'fr')}
@@ -246,7 +246,7 @@ ${suiviHtml(t, 'en')}${enTeteHtml(t, 'en')}<h2>Summary</h2>
 <p class="rs-texte">${esc(t.resume.en)}</p>
 <h2>Key numbers, each with its corpus and status</h2>
 ${nombresHtml(t, 'en', resolus)}
-${CZ.blocCiter(t.doi_version, 'en')}${CZ.blocAnterieures(t.doi_concept, t.doi_version, 'en')}${Q.blocTravail(t).en}
+${CZ.blocCiter(t.doi_version, 'en', optsCiter(t, 'en'))}${CZ.blocAnterieures(t.doi_concept, t.doi_version, 'en')}${Q.blocTravail(t).en}
 ${termesHtmlEn(t)}
 </div>
 <p>Licence du texte de cette page : CC BY-NC 4.0. Source des données : <a href="${SITE}/data/resumes.json">data/resumes.json</a>. <a href="${SITE}/travaux/tableau-resultats-scripts.html">Tableau compte → script → sortie attendue</a> · <a href="${SITE}/llms-full.txt">llms-full.txt</a></p>
@@ -262,6 +262,8 @@ ${FIN}`;
 const PREF = json('data/pages-reference.json');
 const STATUT_Q = { script: ['vérifié par script', 'checked by script'], article: ['énoncé ou démontré dans le texte', 'stated or proved in the text'], rapporte: ['rapporté du dépôt, non recalculé', 'reported from the record, not recomputed'], ouvert: ['ouvert, non démontré', 'open, not proved'] };
 const NOMBRE_STATUT = { auteur: "compte de l'auteur, non reproduit par un script du dépôt" };
+// licence et note de citation propres à un travail (data/resumes.json : licence_citation, note_citation), quand la fiche Zenodo est en défaut
+const optsCiter = (t, l) => { const o = {}; if (t.licence_citation) o.licence = t.licence_citation; if (t.note_citation) o.note = t.note_citation; return o; };
 function pageReference(def) {
   const url = `${SITE}/reference/${def.slug}.html`;
   const t = travParId.get(def.principal);
@@ -275,7 +277,7 @@ function pageReference(def) {
   const etabli = qs.filter((q) => q.statut.code !== 'ouvert' && !q.r.fr.startsWith('Révision 223')).map((q) => `<li><strong>${esc(q.q.fr)}</strong> ${esc(q.r.fr)} <span class="rs-statut">[${esc(lab(q))}]</span></li>`);
   const nomb = (t.nombres || []).map((n0) => nombre(t, n0)).filter(Boolean).map((n) => { const x = n.texte ? n.texte.fr : (n.script ? `${(scrParId.get(n.script) || { nom: n.script }).nom} (reproduit le ${n.date})` : n.resultat); const st = n.statut && n.statut.fr ? n.statut.fr : (n.script ? 'vérifié par script' : ''); return `<li>${esc(x)} <span class="rs-corpus">[${esc(n.corpus.fr)}]</span>${st ? ` <span class="rs-statut">[${esc(st)}]</span>` : ''}</li>`; });
   const ouverts = qs.filter((q) => q.statut.code === 'ouvert').map((q) => `<li><strong>${esc(q.q.fr)}</strong> ${esc(q.r.fr)} <span class="rs-statut">[${esc(lab(q))}]</span></li>`).concat((t.a_completer || []).map((x) => `<li>${esc(x)}</li>`));
-  const termes = def.termes.map((a) => { const x = lexParAncre.get(a); if (!x) { echec(`reference/${def.slug} : terme « ${a} » absent du lexique`); return ''; } return `<li><a href="${SITE}/lexique.html#${a}">${esc(x.name)}</a> : ${esc(x.description)}</li>`; }).join('\n');
+  const termes = def.termes.map((a) => { const x = lexParAncre.get(a); if (!x) { echec(`reference/${def.slug} : terme « ${a} » absent du lexique`); return ''; } const o = (def.definitions_termes || {})[a]; return `<li><a href="${SITE}/lexique.html#${a}">${esc(x.name)}</a> : ${esc(o ? o.fr : x.description)}${o ? ' <span class="rs-statut">[définition reformulée pour cette page ; entrée du lexique inchangée]</span>' : ''}</li>`; }).join('\n');
   const aussi = def.voir_aussi.map((id) => { const d = travParId.get(id); return d ? `<li><a href="${urlTravail(id)}">${esc(d.titre.fr)}</a></li>` : ''; }).join('\n');
   const desc = `${def.titre.fr} : définition, ce qui est établi avec son statut, ce qui reste ouvert, dépôts Zenodo et façon de citer — ${AUTEUR.nom}.`;
   const ldObj = { '@context': 'https://schema.org', '@type': 'WebPage', '@id': url, url, name: def.titre.fr, alternateName: def.titre.en, inLanguage: ['fr', 'en'], author: auteurLd, about: { '@id': urlTravail(t.id) }, description: desc };
@@ -303,7 +305,7 @@ ${etabli.length && nomb.length ? `<h2>Nombres clés</h2>\n<ul class="rs-liste">\
 <ul class="rs-liste">
 ${ouverts.join('\n') || '<li>Rien de listé comme ouvert dans les enregistrements.</li>'}
 </ul>
-${suiviMs}${CZ.blocCiter(t.doi_version, 'fr')}${CZ.blocAnterieures(t.doi_concept, t.doi_version, 'fr', { sansLicence: true })}
+${suiviMs}${CZ.blocCiter(t.doi_version, 'fr', optsCiter(t, 'fr'))}${CZ.blocAnterieures(t.doi_concept, t.doi_version, 'fr', { sansLicence: true })}
 <h2>Termes du lexique</h2>
 <ul class="rs-liste">
 ${termes}
