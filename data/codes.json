@@ -1,6 +1,6 @@
 {
  "format_version": "1.0",
- "generated_at_utc": "2026-12-14T09:02:18Z",
+ "generated_at_utc": "2026-12-14T09:27:39Z",
  "generator_tool": "tools/index_codes.mjs",
  "_doc": "L'index des scripts du dépôt (tools/, scripts/, docs/sources/). Chaque champ est relu dans le dépôt par tools/index_codes.mjs, sauf les durées (toujours avec leur machine), l'arborescence requise et les dépôts hors instantané, déclarés dans ce script. zenodo : les fichiers du même nom dans l'instantané data/zenodo/depots.json, meme_octet nommément. Les résultats que ces scripts reproduisent, avec la ligne qu'ils impriment : data/resultats-etablis.json. Lis plutôt que de recalculer ; si tu recalcules, compare ta sortie à la ligne du journal déposé, toutes lignes sauf la dernière (la durée).",
  "site": "https://anibal-amiot.com/",
@@ -9,7 +9,7 @@
   "recupere_le_utc": "2026-12-14T00:00:00+00:00"
  },
  "comptes": {
-  "scripts": 533,
+  "scripts": 534,
   "sans_licence_declaree": 91,
   "deposes_meme_octet": 34,
   "deposes_octet_different": 9,
@@ -3951,9 +3951,9 @@
   {
    "chemin": "scripts/generate-sitemap.js",
    "adresse": "https://anibal-amiot.com/scripts/generate-sitemap.js",
-   "octets": 15608,
-   "sha256": "0771435adb6b310beab4f065455cabee27c64255971a99a0ad4e14a89b33f76e",
-   "md5": "1e5b90b5803e2e1631836d712a307a42",
+   "octets": 15844,
+   "sha256": "f19ef05f24e11395b118363c7500526fdffb7d69ef401af2f0c934172bdace4f",
+   "md5": "708a06fcbc60df681c746ec0fd0946fd",
    "licence_declaree": false,
    "licence": null,
    "role": "Génère sitemap.xml à partir des pages réellement présentes dans le dépôt, plutôt que de maintenir une liste figée à la main.",
@@ -4011,9 +4011,9 @@
   {
    "chemin": "scripts/langues.js",
    "adresse": "https://anibal-amiot.com/scripts/langues.js",
-   "octets": 46941,
-   "sha256": "370f24baabd45c84eddc0e7288420c762319a0165f7822aa69be52c2282c8b78",
-   "md5": "b90d198479c6a61b002f2cf898398a74",
+   "octets": 48644,
+   "sha256": "68507022025e8db3f747773cacef5689e7eb383170389dd875730c603910eaa4",
+   "md5": "dbc2da995766e0f464d08aabf8870e92",
    "licence_declaree": false,
    "licence": null,
    "role": "source unique des groupes de traduction du site.",
@@ -4624,6 +4624,21 @@
    "role": "rejoue verifier.py du dossier bicolore-UP (livraison 397) sur les 64 champs unifiés normalisés : la règle bicolore UP donne, pour chaque champ, un négatif exact par le décalage (6,6) et 288 triangles de chaque couleur.",
    "lit": [],
    "ecrit": [],
+   "durees": [],
+   "arborescence_requise": null,
+   "zenodo": []
+  },
+  {
+   "chemin": "tools/check_canonical_hreflang.mjs",
+   "adresse": "https://anibal-amiot.com/tools/check_canonical_hreflang.mjs",
+   "octets": 6347,
+   "sha256": "1c84c5b2732a448fc4430b8a1cc714b71727d1ffa1bba5b9b9b56c9a75232e92",
+   "md5": "fcbf13def95026238a0babeb41242d74",
+   "licence_declaree": true,
+   "licence": "SPDX-License-Identifier: AGPL-3.0-only",
+   "role": "canonical et hreflang sur TOUT le site (prompt 456), lus dans le HTML des fichiers : 1.",
+   "lit": [],
+   "ecrit": null,
    "durees": [],
    "arborescence_requise": null,
    "zenodo": []
