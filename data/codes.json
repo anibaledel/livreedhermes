@@ -1,6 +1,6 @@
 {
  "format_version": "1.0",
- "generated_at_utc": "2026-12-14T05:24:04Z",
+ "generated_at_utc": "2026-12-14T06:08:21Z",
  "generator_tool": "tools/index_codes.mjs",
  "_doc": "L'index des scripts du dépôt (tools/, scripts/, docs/sources/). Chaque champ est relu dans le dépôt par tools/index_codes.mjs, sauf les durées (toujours avec leur machine), l'arborescence requise et les dépôts hors instantané, déclarés dans ce script. zenodo : les fichiers du même nom dans l'instantané data/zenodo/depots.json, meme_octet nommément. Les résultats que ces scripts reproduisent, avec la ligne qu'ils impriment : data/resultats-etablis.json. Lis plutôt que de recalculer ; si tu recalcules, compare ta sortie à la ligne du journal déposé, toutes lignes sauf la dernière (la durée).",
  "site": "https://anibal-amiot.com/",
@@ -3062,9 +3062,9 @@
   {
    "chemin": "scripts/build-galerie-animations.js",
    "adresse": "https://anibal-amiot.com/scripts/build-galerie-animations.js",
-   "octets": 19988,
-   "sha256": "4fd6e64123e83335ccfdd7c68a059b338ffb88e0bfc05756f2b77b1fd66ac249",
-   "md5": "4433400acb0b2036911e0edd9e465674",
+   "octets": 19942,
+   "sha256": "07a8494736aa50462a408496cf875464cd2e7b11555b52374147a8728d380d47",
+   "md5": "fc2eb063c54b15792a128db69dba0c5f",
    "licence_declaree": false,
    "licence": null,
    "role": "La galerie d'animations en sept pages — l'entrée et six groupes — dans les huit langues du site : 56 pages, écrites depuis une seule source.",
