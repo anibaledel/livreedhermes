@@ -20,7 +20,11 @@ function fiche(doiVersion) {
   if (!doiVersion) return null;
   const d = PAR_ID.get(String(doiVersion).replace(/^.*zenodo\./, ''));
   if (!d) return null;
-  return { doi: `10.5281/zenodo.${d.id_version}`, titre: d.titre, version: d.version, date: d.publication_date, licence: LICENCES[d.licence] || d.licence || null };
+  // un PDF direct de la fiche, seulement s'il est unique ou s'il s'appelle manuscript*.pdf : jamais un PDF choisi au hasard parmi plusieurs
+  const pdfs = (d.fichiers || []).filter((f) => /\.pdf$/i.test(f.nom));
+  const pdf = pdfs.length === 1 ? pdfs[0] : (pdfs.find((f) => /^manuscript.*\.pdf$/i.test(f.nom)) || null);
+  return { doi: `10.5281/zenodo.${d.id_version}`, titre: d.titre, version: d.version, date: d.publication_date, licence: LICENCES[d.licence] || d.licence || null,
+    pdf: pdf ? `https://zenodo.org/records/${d.id_version}/files/${encodeURIComponent(pdf.nom)}` : null };
 }
 
 // la ligne « version et date de dépôt » des pages de travail

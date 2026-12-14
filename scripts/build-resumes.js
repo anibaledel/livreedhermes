@@ -124,7 +124,7 @@ function metaCitation(t, url) {
   if (!f) return '';
   const m = (n, v) => `<meta name="${n}" content="${esc(v)}">`;
   return [m('citation_title', f.titre), m('citation_author', 'Amiot, Anibal Edelberto'), m('citation_publication_date', f.date.replace(/-/g, '/')),
-    m('citation_doi', f.doi), m('citation_publisher', 'Zenodo'), m('citation_abstract_html_url', url)].join('');
+    m('citation_doi', f.doi), m('citation_publisher', 'Zenodo'), ...(f.pdf ? [m('citation_pdf_url', f.pdf)] : []), m('citation_abstract_html_url', url)].join('');
 }
 // ---- pièces de page ----------------------------------------------------------------------------------------------
 
@@ -149,7 +149,7 @@ ${ZONES('footer')}
 </html>
 `;
 const ld = (o) => `<script type="application/ld+json">\n${JSON.stringify(o, null, 2)}\n</script>`;
-const auteurLd = { '@type': 'Person', name: AUTEUR.nom, identifier: ORCID_URL, url: ORCID_URL, sameAs: [ORCID_URL, `${SITE}/a-propos.html#anibal-amiot`] };
+const auteurLd = { '@type': 'Person', '@id': `${SITE}/a-propos.html#anibal-amiot`, name: AUTEUR.nom, identifier: ORCID_URL, url: ORCID_URL, sameAs: [ORCID_URL, `${SITE}/a-propos.html#anibal-amiot`] };
 
 function termesHtml(t, l) {
   const items = (t.termes || []).map((a) => {
@@ -282,7 +282,7 @@ function pageReference(def) {
   const aussi = def.voir_aussi.map((id) => { const d = travParId.get(id); return d ? `<li><a href="${urlTravail(id)}">${esc(d.titre.fr)}</a></li>` : ''; }).join('\n');
   const desc = `${def.titre.fr} : définition, ce qui est établi avec son statut, ce qui reste ouvert, dépôts Zenodo et façon de citer — ${AUTEUR.nom}.`;
   const ldObj = { '@context': 'https://schema.org', '@type': 'WebPage', '@id': url, url, name: def.titre.fr, alternateName: def.titre.en, inLanguage: ['fr', 'en'], author: auteurLd, about: { '@id': urlTravail(t.id) }, description: desc };
-  return `${DOCTYPE(`${def.titre.fr} — Anibal Amiot`, desc, url)}
+  return `${DOCTYPE(`${def.titre.fr} — Anibal Amiot`, desc, url, metaCitation(t, url))}
 <body>
 <div class="wrap">
 ${ZONES('header')}

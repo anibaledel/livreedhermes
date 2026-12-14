@@ -29,7 +29,7 @@ const LICENCES = {
 
 // Le créateur : les valeurs du `Person` de a-propos.html (nom, adresse de la page, ORCID) ; ni adresse, ni téléphone, ni e-mail.
 function createur() {
-  return { '@type': 'Person', name: 'Anibal Edelberto Amiot', url: `${SITE}/a-propos.html`, sameAs: ['https://orcid.org/0009-0002-6414-9448'] };
+  return { '@type': 'Person', '@id': `${SITE}/a-propos.html#anibal-amiot`, name: 'Anibal Edelberto Amiot', url: `${SITE}/a-propos.html`, sameAs: ['https://orcid.org/0009-0002-6414-9448'] };
 }
 
 // Licence d'un dépôt, en URL. « CC BY 4.0 (data), AGPL-3.0 (code) » : les données, à défaut les textes, à défaut la première (même règle que tools/build_research.py avant ce module).
