@@ -1451,3 +1451,15 @@ Le protocole A4 (`assets/jeu-unifie/Protocole-jeu-unifie-A4.pdf`) est celui du z
 ## Prompt 277 — Voir sa musique, nouvelle interface : départ sur le micro et musique d'essai
 
 `assets/pavane-rendu.js` : 5 libellés de plus en français et en anglais, de la main de CC (`srcEssai`, `essaiProposer`, `microRefuse`, `microAbsent`, `microIndispo`) : « Musique d'essai », « Essayer avec la musique d'essai », et les trois messages d'une ligne qui disent pourquoi le micro ne marche pas. **Les neuf autres langues retombent sur le français** : à traduire puis à relire (thaï et japonais d'abord). Le message `microRepli` (« un morceau d'exemple joue à la place ») n'est plus affiché : le repli automatique est retiré.
+
+## 14 décembre 2026 : champ de recherche de l'accueil, couverture, chiffres-et-sources
+
+Textes nouveaux, traduction automatique, **à relire par un lecteur natif** :
+
+- **Thaï, « ฉักลักษณ์ »** : le terme du glossaire pour « hexagramme » (`docs/terminologie-fr-en-es-th.md`) est employé dans le libellé du champ de recherche de `th/index.html` (« ค้นหาในเว็บไซต์ (ตำราหลัก ฉักลักษณ์ ลวดลาย อภิธานศัพท์ บทความ) »). À relire par un lecteur natif, y compris le reste de la phrase.
+- **Accueils en, es, th** : lien « Travaux » et champ de recherche (libellé, texte d'invite, bouton).
+- **Phrase de couverture** (`scripts/build-couverture.js`) : « déposé publiquement » dans es, th, zh, ru, pt, hi, de, it, ja (le dépôt Zenodo ne se dit pas « publié » ; « publié en revue » est réservé à un article accepté et paru).
+- **`chiffres-et-sources`** (es, th) : « huit PDF déposés (111 pages) ».
+- **Rapport de septembre** (`data/travaux.json`, zh, ru, pt, hi) : phrase datée « en septembre 2026 … à cette date ».
+
+Tâche suivante (décision du 14 décembre 2026) : le champ de recherche de l'accueil n'est pas encore posé sur les accueils zh, ru, pt, hi, de, it et ja.

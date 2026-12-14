@@ -304,7 +304,49 @@
     <h1>Desfile y fondos de pantalla</h1>
     <nav class="trois-portes" data-page="fonds" aria-label="Les trois pages sonores"></nav>
     <p style="color:var(--dim);font-size:calc(12px + var(--fs-bump));font-family:Helvetica,Arial,sans-serif;margin:0;">El Desfile encadena los motivos, al ritmo regulable de un temporizador (modo meditativo) o al ritmo del sonido. Elija una categoría de motivos unificados y lánzela a pantalla completa.</p>
-    <p class="book-intro">La Livrée d'Hermès es un libro de filosofía y matemáticas, disponible en acceso libre en el enlace siguiente. Está centrado en la construcción de cuadrados mágicos y su transcripción en tejido Jacquard.</p>
+  </header>
+  </div>
+
+
+
+  <p class="fondecran-intro">Ver tu música: <a href="../../es/ver-tu-musica/" style="color:var(--gold);">la página «Voir sa musique»</a> (en francés).</p>
+  <p class="fondecran-intro pv-lien"><a href="../../es/ver-tu-musica/?mode=defile#nouvelle-interface" style="color:var(--gold);">Probar la nueva interfaz</a></p>
+
+  <p class="fondecran-intro">Dos herramientas, una debajo de la otra: la tricolor y luego la bicolor. Elija una categoría de motivos unificados; una vez lanzado, el teselado ocupa toda la pantalla y cambia al ritmo del sonido — el suyo (micrófono) o un archivo que usted proponga.</p>
+
+  <p class="fondecran-intro fondecran-securite">Animación lenta, pensada para la fotosensibilidad: dos cambios de motivo están siempre separados por al menos 0,8 s, sea cual sea el ajuste del ritmo; si su dispositivo pide menos movimiento, por al menos 3 s y sin fundido. Puede detenerla en cualquier momento: botón «Pausa» o «Salir», o tecla Esc.</p>
+
+  <!-- Un seul moteur, monté deux fois : assets/outil-fond-ecran.js. Chaque
+       section reçoit ses cartes, son aide et son écran plein ; leurs états sont
+       séparés. -->
+  <section class="outil" id="outilTricolore" aria-labelledby="titreTricolore">
+    <h2 id="titreTricolore">Tricolor</h2>
+    <p class="outil-intro">Tres colores, derivados de un tono. La animación fija de cada colección está en <a href="../../es/animaciones/" style="color:var(--gold);">la galería de animaciones</a>.</p>
+  </section>
+
+  <section class="outil" id="outilBicolore" aria-labelledby="titreBicolore">
+    <h2 id="titreBicolore">Bicolor</h2>
+    <p class="outil-intro">Dos colores, tinta y crema por defecto: la figura y el fondo de cada motivo, leído en binario, con la colección elegida aquí.</p>
+    <!-- le sélecteur de collection et de couleurs : seul écrivain de l'état
+         partagé (assets/vue-fond-ecran.js, assets/etat-fond-ecran.js) -->
+    <div class="fond-fixe" id="fondFixe" role="group" aria-labelledby="ffTitre">
+      <h3 id="ffTitre">Colección y colores</h3>
+      <div class="ff-choix">
+        <label>Figura <input type="color" id="ffCouleur1"></label>
+        <label>Fondo <input type="color" id="ffCouleur2"></label>
+        <button type="button" class="ff-preset" data-palette="creme">Crema / tinta</button>
+        <button type="button" class="ff-preset" data-palette="bicolore">Rojo / blanco</button>
+        <button type="button" class="ff-preset" data-palette="monochrome">Monocromo</button>
+      </div>
+      <div class="ff-selecteur"><div class="ff-libelle">Fondo</div><div id="ffSelecteur"></div></div>
+      <p class="ff-erreur" id="ffErreur" hidden></p>
+    </div>
+    <div id="outilBicolorePlace"></div>
+    <p class="lien-fixe"><a id="lienFondFixe" href="../../es/galeria-bicolor/#fondFixe">Fondo de pantalla fijo, en vectorial — galería bicolor</a></p>
+  </section>
+<section class="livre-fond" id="livre" aria-labelledby="titreLivre">
+  <h2 id="titreLivre">Le livre et ses téléchargements</h2>
+    <p class="book-intro">La Livrée d'Hermès est un livre de philosophie et de mathématiques, disponible en accès libre ci-dessous. Il est centré sur la construction des carrés magiques et leur transcription en tissage Jacquard.</p>
 
     <div class="book-bar">
       <span class="dl-group">
@@ -362,46 +404,7 @@
         </span>
       </span>
     </div>
-  </header>
-  </div>
-
-
-
-  <p class="fondecran-intro">Ver tu música: <a href="../../es/ver-tu-musica/" style="color:var(--gold);">la página «Voir sa musique»</a> (en francés).</p>
-  <p class="fondecran-intro pv-lien"><a href="../../es/ver-tu-musica/?mode=defile#nouvelle-interface" style="color:var(--gold);">Probar la nueva interfaz</a></p>
-
-  <p class="fondecran-intro">Dos herramientas, una debajo de la otra: la tricolor y luego la bicolor. Elija una categoría de motivos unificados; una vez lanzado, el teselado ocupa toda la pantalla y cambia al ritmo del sonido — el suyo (micrófono) o un archivo que usted proponga.</p>
-
-  <p class="fondecran-intro fondecran-securite">Animación lenta, pensada para la fotosensibilidad: dos cambios de motivo están siempre separados por al menos 0,8 s, sea cual sea el ajuste del ritmo; si su dispositivo pide menos movimiento, por al menos 3 s y sin fundido. Puede detenerla en cualquier momento: botón «Pausa» o «Salir», o tecla Esc.</p>
-
-  <!-- Un seul moteur, monté deux fois : assets/outil-fond-ecran.js. Chaque
-       section reçoit ses cartes, son aide et son écran plein ; leurs états sont
-       séparés. -->
-  <section class="outil" id="outilTricolore" aria-labelledby="titreTricolore">
-    <h2 id="titreTricolore">Tricolor</h2>
-    <p class="outil-intro">Tres colores, derivados de un tono. La animación fija de cada colección está en <a href="../../es/animaciones/" style="color:var(--gold);">la galería de animaciones</a>.</p>
-  </section>
-
-  <section class="outil" id="outilBicolore" aria-labelledby="titreBicolore">
-    <h2 id="titreBicolore">Bicolor</h2>
-    <p class="outil-intro">Dos colores, tinta y crema por defecto: la figura y el fondo de cada motivo, leído en binario, con la colección elegida aquí.</p>
-    <!-- le sélecteur de collection et de couleurs : seul écrivain de l'état
-         partagé (assets/vue-fond-ecran.js, assets/etat-fond-ecran.js) -->
-    <div class="fond-fixe" id="fondFixe" role="group" aria-labelledby="ffTitre">
-      <h3 id="ffTitre">Colección y colores</h3>
-      <div class="ff-choix">
-        <label>Figura <input type="color" id="ffCouleur1"></label>
-        <label>Fondo <input type="color" id="ffCouleur2"></label>
-        <button type="button" class="ff-preset" data-palette="creme">Crema / tinta</button>
-        <button type="button" class="ff-preset" data-palette="bicolore">Rojo / blanco</button>
-        <button type="button" class="ff-preset" data-palette="monochrome">Monocromo</button>
-      </div>
-      <div class="ff-selecteur"><div class="ff-libelle">Fondo</div><div id="ffSelecteur"></div></div>
-      <p class="ff-erreur" id="ffErreur" hidden></p>
-    </div>
-    <div id="outilBicolorePlace"></div>
-    <p class="lien-fixe"><a id="lienFondFixe" href="../../es/galeria-bicolor/#fondFixe">Fondo de pantalla fijo, en vectorial — galería bicolor</a></p>
-  </section>
+</section>
 
   </main>
 <!-- @main:end -->

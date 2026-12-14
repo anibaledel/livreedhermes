@@ -487,9 +487,7 @@ function pageTraduite(p, lang, cfg, src) {
     return `<a class="app-lang-btn${courant}" href="${cible}" hreflang="${hreflangDeCode(l)}" lang="${hreflangDeCode(l)}">${txt}</a>`;
   });
 
-  // 5 bis — la queue des alt, dans la langue de la page (data/synonymes.json : carre, secret_liste)
-  { const SYN = require(path.join(ROOT, 'data/synonymes.json')).concepts; const queue = [SYN.carre[lang][0], ...SYN.secret_liste[lang]].join(', '); let k = 0;
-    s = s.replace(/<img\b[^>]*>/g, (tag) => (rangsQueue[k++] ? tag.replace(/\balt="([^"]*)"/, (m, alt) => `alt="${alt} — ${queue}"`) : tag)); }
+  // 5 bis — (retiré le 14 décembre 2026, décision de l'auteur) : l'alt décrit l'image et rien d'autre ; la queue de mots-clés n'est plus reposée
 
   // 6. les chemins
   s = prefixer(s, prefixe, lang);

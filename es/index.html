@@ -50,6 +50,14 @@
   .home-cta a{ border:1px solid var(--red); color:var(--red); text-decoration:none; font-size:calc(12px + var(--fs-bump)); letter-spacing:.08em; text-transform:uppercase; padding:12px 22px; }
   .home-cta a.secondaire{ border-color:var(--gold); color:var(--gold); }
   .home-cta a:hover{ border-color:var(--gold); color:var(--gold); }
+  .home-acces{ display:flex; justify-content:center; align-items:center; gap:12px; flex-wrap:wrap; margin:14px 0 4px; }
+  .home-acces a.travaux{ border:1px solid var(--gold); color:var(--gold); text-decoration:none; font-size:calc(14px + var(--fs-bump)); letter-spacing:.08em; text-transform:uppercase; padding:12px 26px; font-weight:bold; }
+  .home-acces a.travaux:hover{ background:var(--gold); color:#000; }
+  .home-recherche{ display:flex; gap:6px; }
+  .home-recherche input[type=search]{ min-width:0; width:min(280px,60vw); padding:11px 12px; background:transparent; border:1px solid var(--dim); color:inherit; font:inherit; font-size:calc(13px + var(--fs-bump)); }
+  .home-recherche button{ padding:11px 16px; background:transparent; border:1px solid var(--gold); color:var(--gold); font:inherit; font-size:calc(12px + var(--fs-bump)); letter-spacing:.08em; text-transform:uppercase; cursor:pointer; }
+  .home-recherche button:hover,.home-acces a.travaux:focus-visible{ background:var(--gold); color:#000; }
+  .sr-only{ position:absolute; width:1px; height:1px; overflow:hidden; clip:rect(0 0 0 0); white-space:nowrap; }
   .en-section{ max-width:840px; margin:40px auto 0; }
   .en-section h2{ font-weight:400; font-size:calc(14px + var(--fs-bump)); letter-spacing:.14em; text-transform:uppercase; color:var(--gold); text-align:center; margin:0 0 18px; }
   .en-cards{ display:grid; grid-template-columns:repeat(auto-fill, minmax(240px, 1fr)); gap:12px; }
@@ -128,6 +136,14 @@
       <a href="https://anibal-amiot.com/es/libro/">Leer en línea</a>
       <a href="https://anibal-amiot.com/book-viewer/la-livree-d-hermes-anibal-amiot-es.pdf" download class="secondaire">Descargar el PDF (ES, 16 MB)</a>
     </div>
+    <div class="home-acces">
+      <a class="travaux" href="trabajos/">Trabajos: depósitos, scripts, datos</a>
+      <form class="home-recherche" role="search" action="buscar/" method="get">
+        <label for="home-q" class="sr-only">Buscar en el sitio (tratado, hexagramas, motivos, léxico, artículos)</label>
+        <input id="home-q" type="search" name="q" placeholder="Buscar en el sitio" autocomplete="off">
+        <button type="submit">Buscar</button>
+      </form>
+    </div>
   </div>
   </div>
 
@@ -150,7 +166,7 @@
     <p>La aritmogeometría es la construcción de cuadrados mágicos por un método geométrico y no aritmético: cada número se dispone como una figura, derivada de la cruz ansada, y el conjunto se transcribe directamente en tejido Jacquard. El término lo propone Anibal Edelberto Amiot en <i>La Livrée d'Hermès</i> (2026), citado por su DOI <a href="https://doi.org/10.5281/zenodo.22722485">10.5281/zenodo.22722485</a>; el autor está identificado en <a href="https://www.wikidata.org/wiki/Q141191562">Wikidata</a> y <a href="https://orcid.org/0009-0002-6414-9448">ORCID</a>.</p>
     <p>Los artículos, las herramientas y las páginas sobre el autor están en francés: <a href="https://anibal-amiot.com/articles.html" hreflang="fr">artículos</a>, <a href="https://anibal-amiot.com/es/herramientas/">herramientas</a>, <a href="https://anibal-amiot.com/a-propos.html" hreflang="fr">sobre el autor</a>. Los artículos también están disponibles <a href="https://anibal-amiot.com/en/articles/" hreflang="en">en inglés</a>.</p>
     <p class="accueil-projet"><a href="https://anibal-amiot.com/es/apoyar/">Hágase Colaborador/a</a> · <a href="https://anibal-amiot.com/es/contacto/">Contacto</a> — Contacte con el autor para un proyecto o un encargo de motivos e impresiones textiles.</p>
-    <p class="couverture-langues"><!-- @couverture:start — engendré par scripts/build-couverture.js, ne pas éditer ici -->El tratado está publicado en francés, inglés, español y tailandés; también puede leerse aquí en chino simplificado, ruso, portugués y hindi; sus ediciones en alemán, italiano y japonés están en preparación. En este sitio, la portada, la página del tratado, el léxico, la página de herramientas y la página de apoyo existen en francés, inglés, español, tailandés, chino simplificado, ruso, portugués, hindi, alemán, italiano y japonés; la lista de trabajos en francés, inglés, chino simplificado, ruso, portugués, hindi, alemán, italiano y japonés; los 64 hexagramas en francés, inglés, español, tailandés, alemán, italiano y japonés; los artículos y las 256 páginas de motivos en francés y inglés.<!-- @couverture:end --></p>
+    <p class="couverture-langues"><!-- @couverture:start — engendré par scripts/build-couverture.js, ne pas éditer ici -->El tratado está depositado públicamente en francés, inglés, español, tailandés, chino simplificado, ruso, portugués y hindi; sus ediciones en alemán, italiano y japonés están en preparación. En este sitio, la portada, la página del tratado, el léxico, la lista de trabajos, la página de herramientas y la página de apoyo existen en francés, inglés, español, tailandés, chino simplificado, ruso, portugués, hindi, alemán, italiano y japonés; los 64 hexagramas en francés, inglés, español, tailandés, alemán, italiano y japonés; los artículos y las 256 páginas de motivos en francés y inglés.<!-- @couverture:end --></p>
     <p class="i18n-review-note">Traducción en revisión — si detectas un error, indícalo.</p>
   </section>
 </main>

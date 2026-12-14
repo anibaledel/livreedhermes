@@ -50,6 +50,14 @@
   .home-cta a{ border:1px solid var(--red); color:var(--red); text-decoration:none; font-size:calc(12px + var(--fs-bump)); letter-spacing:.08em; text-transform:uppercase; padding:12px 22px; }
   .home-cta a.secondaire{ border-color:var(--gold); color:var(--gold); }
   .home-cta a:hover{ border-color:var(--gold); color:var(--gold); }
+  .home-acces{ display:flex; justify-content:center; align-items:center; gap:12px; flex-wrap:wrap; margin:14px 0 4px; }
+  .home-acces a.travaux{ border:1px solid var(--gold); color:var(--gold); text-decoration:none; font-size:calc(14px + var(--fs-bump)); letter-spacing:.08em; text-transform:uppercase; padding:12px 26px; font-weight:bold; }
+  .home-acces a.travaux:hover{ background:var(--gold); color:#000; }
+  .home-recherche{ display:flex; gap:6px; }
+  .home-recherche input[type=search]{ min-width:0; width:min(280px,60vw); padding:11px 12px; background:transparent; border:1px solid var(--dim); color:inherit; font:inherit; font-size:calc(13px + var(--fs-bump)); }
+  .home-recherche button{ padding:11px 16px; background:transparent; border:1px solid var(--gold); color:var(--gold); font:inherit; font-size:calc(12px + var(--fs-bump)); letter-spacing:.08em; text-transform:uppercase; cursor:pointer; }
+  .home-recherche button:hover,.home-acces a.travaux:focus-visible{ background:var(--gold); color:#000; }
+  .sr-only{ position:absolute; width:1px; height:1px; overflow:hidden; clip:rect(0 0 0 0); white-space:nowrap; }
   .en-section{ max-width:840px; margin:40px auto 0; }
   .en-section h2{ font-weight:400; font-size:calc(14px + var(--fs-bump)); letter-spacing:.14em; text-transform:uppercase; color:var(--gold); text-align:center; margin:0 0 18px; }
   .en-cards{ display:grid; grid-template-columns:repeat(auto-fill, minmax(240px, 1fr)); gap:12px; }
@@ -128,6 +136,14 @@
       <a href="https://anibal-amiot.com/th/book/">อ่านหนังสือออนไลน์</a>
       <a href="https://anibal-amiot.com/book-viewer/la-livree-d-hermes-anibal-amiot-th.pdf" download class="secondaire">ดาวน์โหลด PDF (TH, 13 MB)</a>
     </div>
+    <div class="home-acces">
+      <a class="travaux" href="works/">ผลงาน: คลังเอกสาร สคริปต์ ข้อมูล</a>
+      <form class="home-recherche" role="search" action="search/" method="get">
+        <label for="home-q" class="sr-only">ค้นหาในเว็บไซต์ (ตำราหลัก ฉักลักษณ์ ลวดลาย อภิธานศัพท์ บทความ)</label>
+        <input id="home-q" type="search" name="q" placeholder="ค้นหาในเว็บไซต์" autocomplete="off">
+        <button type="submit">ค้นหา</button>
+      </form>
+    </div>
   </div>
   </div>
 
@@ -149,7 +165,7 @@
     <p>หนังสือ <i>La Livrée d'Hermès</i> (2026) โดย Anibal Edelberto Amiot อ้างอิงได้ด้วย DOI <a href="https://doi.org/10.5281/zenodo.22722485">10.5281/zenodo.22722485</a> ข้อมูลผู้แต่งอยู่ใน <a href="https://www.wikidata.org/wiki/Q141191562">Wikidata</a> และ <a href="https://orcid.org/0009-0002-6414-9448">ORCID</a></p>
     <p>บทความ เครื่องมือ และหน้าเกี่ยวกับผู้แต่งมีเป็นภาษาฝรั่งเศส: <a href="https://anibal-amiot.com/articles.html" hreflang="fr">บทความ</a> · <a href="https://anibal-amiot.com/th/tools/">เครื่องมือ</a> · <a href="https://anibal-amiot.com/a-propos.html" hreflang="fr">เกี่ยวกับผู้แต่ง</a> บทความทั้งหมดมีฉบับ<a href="https://anibal-amiot.com/en/articles/" hreflang="en">ภาษาอังกฤษ</a>ด้วย</p>
     <p class="accueil-projet"><a href="https://anibal-amiot.com/th/support/">มาเป็นผู้สนับสนุน</a> · <a href="https://anibal-amiot.com/th/contact/">ติดต่อ</a> — ติดต่อผู้แต่งสำหรับโครงการ หรือการสั่งทำลวดลายและงานพิมพ์บนผ้า</p>
-    <p class="couverture-langues"><!-- @couverture:start — engendré par scripts/build-couverture.js, ne pas éditer ici -->ตำรานี้ตีพิมพ์เป็นภาษาฝรั่งเศส อังกฤษ สเปน และไทย และอ่านได้บนเว็บไซต์นี้เป็นภาษาจีนตัวย่อ รัสเซีย โปรตุเกส และฮินดี ส่วนฉบับภาษาเยอรมัน อิตาลี และญี่ปุ่น อยู่ระหว่างการจัดทำ ในเว็บไซต์นี้ หน้าแรก หน้าตำรา อภิธานศัพท์ หน้าเครื่องมือ และหน้าสนับสนุน มีเป็นภาษาฝรั่งเศส อังกฤษ สเปน ไทย จีนตัวย่อ รัสเซีย โปรตุเกส ฮินดี เยอรมัน อิตาลี และญี่ปุ่น รายการผลงาน มีเป็นภาษาฝรั่งเศส อังกฤษ จีนตัวย่อ รัสเซีย โปรตุเกส ฮินดี เยอรมัน อิตาลี และญี่ปุ่น ฉักลักษณ์ทั้ง 64 มีเป็นภาษาฝรั่งเศส อังกฤษ สเปน ไทย เยอรมัน อิตาลี และญี่ปุ่น บทความ และหน้าลวดลาย 256 หน้า มีเป็นภาษาฝรั่งเศส และอังกฤษ<!-- @couverture:end --></p>
+    <p class="couverture-langues"><!-- @couverture:start — engendré par scripts/build-couverture.js, ne pas éditer ici -->ตำรานี้ฝากไว้อย่างเปิดเผยเป็นภาษาฝรั่งเศส อังกฤษ สเปน ไทย จีนตัวย่อ รัสเซีย โปรตุเกส และฮินดี ส่วนฉบับภาษาเยอรมัน อิตาลี และญี่ปุ่น อยู่ระหว่างการจัดทำ ในเว็บไซต์นี้ หน้าแรก หน้าตำรา อภิธานศัพท์ รายการผลงาน หน้าเครื่องมือ และหน้าสนับสนุน มีเป็นภาษาฝรั่งเศส อังกฤษ สเปน ไทย จีนตัวย่อ รัสเซีย โปรตุเกส ฮินดี เยอรมัน อิตาลี และญี่ปุ่น ฉักลักษณ์ทั้ง 64 มีเป็นภาษาฝรั่งเศส อังกฤษ สเปน ไทย เยอรมัน อิตาลี และญี่ปุ่น บทความ และหน้าลวดลาย 256 หน้า มีเป็นภาษาฝรั่งเศส และอังกฤษ<!-- @couverture:end --></p>
     <p class="i18n-review-note">การแปลอยู่ระหว่างการตรวจทาน — หากพบข้อผิดพลาด กรุณาแจ้งให้ทราบ</p>
   </section>
 </main>

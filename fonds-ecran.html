@@ -306,7 +306,49 @@
     <!-- @reponse:end -->
     <nav class="trois-portes" data-page="fonds" aria-label="Les trois pages sonores"></nav>
     <p style="color:var(--dim);font-size:calc(12px + var(--fs-bump));font-family:Helvetica,Arial,sans-serif;margin:0;">Le Défilé enchaîne les motifs, au rythme réglable d'un minuteur (mode méditatif) ou au rythme du son. Choisissez une catégorie de motifs unifiés, puis lancez-la en plein écran.</p>
-    <p class="book-intro">La Livrée d'Hermès est un livre de philosophie et de mathématiques, disponible en accès libre au lien ci-dessous. Il est centré sur la construction des carrés magiques et leur transcription en tissage Jacquard.</p>
+  </header>
+  </div>
+
+
+
+  <p class="fondecran-intro">Voir sa musique : <a href="musique-chladni.html" style="color:var(--gold);">la page « Voir sa musique »</a> (en français).</p>
+  <p class="fondecran-intro pv-lien"><a href="musique-chladni.html?mode=defile#nouvelle-interface" style="color:var(--gold);">Essayer la nouvelle interface</a></p>
+
+  <p class="fondecran-intro">Deux outils, l'un sous l'autre : le tricolore, puis le bicolore. Choisissez une catégorie de motifs unifiés ; une fois lancé, le pavage occupe l'écran entier et change au rythme du son — le vôtre (micro) ou un fichier que vous proposez.</p>
+
+  <p class="fondecran-intro fondecran-securite">Animation lente, pensée pour la photosensibilité : deux changements de motif sont toujours séparés d'au moins 0,8 s, quel que soit le réglage du rythme ; si votre appareil demande moins de mouvement, d'au moins 3 s et sans fondu. Vous pouvez l'arrêter à tout moment : bouton « Pause » ou « Quitter », ou touche Échap.</p>
+
+  <!-- Un seul moteur, monté deux fois : assets/outil-fond-ecran.js. Chaque
+       section reçoit ses cartes, son aide et son écran plein ; leurs états sont
+       séparés. -->
+  <section class="outil" id="outilTricolore" aria-labelledby="titreTricolore">
+    <h2 id="titreTricolore">Tricolore</h2>
+    <p class="outil-intro">Trois couleurs, dérivées d'une teinte. L'animation fixe de chaque collection est dans <a href="galerie-animations.html" style="color:var(--gold);">la galerie d'animations</a>.</p>
+  </section>
+
+  <section class="outil" id="outilBicolore" aria-labelledby="titreBicolore">
+    <h2 id="titreBicolore">Bicolore</h2>
+    <p class="outil-intro">Deux couleurs, encre et crème par défaut : la figure et le fond de chaque motif, lu en binaire, avec la collection choisie ici.</p>
+    <!-- le sélecteur de collection et de couleurs : seul écrivain de l'état
+         partagé (assets/vue-fond-ecran.js, assets/etat-fond-ecran.js) -->
+    <div class="fond-fixe" id="fondFixe" role="group" aria-labelledby="ffTitre">
+      <h3 id="ffTitre">Collection et couleurs</h3>
+      <div class="ff-choix">
+        <label>Figure <input type="color" id="ffCouleur1"></label>
+        <label>Fond <input type="color" id="ffCouleur2"></label>
+        <button type="button" class="ff-preset" data-palette="creme">Crème / encre</button>
+        <button type="button" class="ff-preset" data-palette="bicolore">Rouge / blanc</button>
+        <button type="button" class="ff-preset" data-palette="monochrome">Monochrome</button>
+      </div>
+      <div class="ff-selecteur"><div class="ff-libelle">Fond</div><div id="ffSelecteur"></div></div>
+      <p class="ff-erreur" id="ffErreur" hidden></p>
+    </div>
+    <div id="outilBicolorePlace"></div>
+    <p class="lien-fixe"><a id="lienFondFixe" href="galerie-bicolore.html#fondFixe">Fond d'écran fixe, en vecteur — galerie bicolore</a></p>
+  </section>
+<section class="livre-fond" id="livre" aria-labelledby="titreLivre">
+  <h2 id="titreLivre">Le livre et ses téléchargements</h2>
+    <p class="book-intro">La Livrée d'Hermès est un livre de philosophie et de mathématiques, disponible en accès libre ci-dessous. Il est centré sur la construction des carrés magiques et leur transcription en tissage Jacquard.</p>
 
     <div class="book-bar">
       <span class="dl-group">
@@ -364,46 +406,7 @@
         </span>
       </span>
     </div>
-  </header>
-  </div>
-
-
-
-  <p class="fondecran-intro">Voir sa musique : <a href="musique-chladni.html" style="color:var(--gold);">la page « Voir sa musique »</a> (en français).</p>
-  <p class="fondecran-intro pv-lien"><a href="musique-chladni.html?mode=defile#nouvelle-interface" style="color:var(--gold);">Essayer la nouvelle interface</a></p>
-
-  <p class="fondecran-intro">Deux outils, l'un sous l'autre : le tricolore, puis le bicolore. Choisissez une catégorie de motifs unifiés ; une fois lancé, le pavage occupe l'écran entier et change au rythme du son — le vôtre (micro) ou un fichier que vous proposez.</p>
-
-  <p class="fondecran-intro fondecran-securite">Animation lente, pensée pour la photosensibilité : deux changements de motif sont toujours séparés d'au moins 0,8 s, quel que soit le réglage du rythme ; si votre appareil demande moins de mouvement, d'au moins 3 s et sans fondu. Vous pouvez l'arrêter à tout moment : bouton « Pause » ou « Quitter », ou touche Échap.</p>
-
-  <!-- Un seul moteur, monté deux fois : assets/outil-fond-ecran.js. Chaque
-       section reçoit ses cartes, son aide et son écran plein ; leurs états sont
-       séparés. -->
-  <section class="outil" id="outilTricolore" aria-labelledby="titreTricolore">
-    <h2 id="titreTricolore">Tricolore</h2>
-    <p class="outil-intro">Trois couleurs, dérivées d'une teinte. L'animation fixe de chaque collection est dans <a href="galerie-animations.html" style="color:var(--gold);">la galerie d'animations</a>.</p>
-  </section>
-
-  <section class="outil" id="outilBicolore" aria-labelledby="titreBicolore">
-    <h2 id="titreBicolore">Bicolore</h2>
-    <p class="outil-intro">Deux couleurs, encre et crème par défaut : la figure et le fond de chaque motif, lu en binaire, avec la collection choisie ici.</p>
-    <!-- le sélecteur de collection et de couleurs : seul écrivain de l'état
-         partagé (assets/vue-fond-ecran.js, assets/etat-fond-ecran.js) -->
-    <div class="fond-fixe" id="fondFixe" role="group" aria-labelledby="ffTitre">
-      <h3 id="ffTitre">Collection et couleurs</h3>
-      <div class="ff-choix">
-        <label>Figure <input type="color" id="ffCouleur1"></label>
-        <label>Fond <input type="color" id="ffCouleur2"></label>
-        <button type="button" class="ff-preset" data-palette="creme">Crème / encre</button>
-        <button type="button" class="ff-preset" data-palette="bicolore">Rouge / blanc</button>
-        <button type="button" class="ff-preset" data-palette="monochrome">Monochrome</button>
-      </div>
-      <div class="ff-selecteur"><div class="ff-libelle">Fond</div><div id="ffSelecteur"></div></div>
-      <p class="ff-erreur" id="ffErreur" hidden></p>
-    </div>
-    <div id="outilBicolorePlace"></div>
-    <p class="lien-fixe"><a id="lienFondFixe" href="galerie-bicolore.html#fondFixe">Fond d'écran fixe, en vecteur — galerie bicolore</a></p>
-  </section>
+</section>
 <!-- @faq:start — engendré par tools/appliquer_pages_questions.py -->
 <section class="faq-questions" id="faq">
     <h2>Questions fréquentes</h2>
@@ -415,7 +418,7 @@
     <h3>Peut-on changer les couleurs des motifs ?</h3>
     <p>Oui : le Défilé propose la personnalisation de couleur.</p>
     <h3>D'où viennent ces motifs ?</h3>
-    <p>Ce sont les 64 motifs textiles associés aux 64 hexagrammes du Yi King, des motifs unifiés ; le traité La Livrée d'Hermès, d'où ils viennent, est centré sur la construction des carrés magiques et leur transcription en tissage Jacquard.</p>
+    <p>Ce sont des grilles de 12 × 12 cases du corpus des motifs unifiés, rangées en quatre catégories : Bases, Par 2, Par 3 et Par 4. En tricolore, elles comptent 128, 256, 128 et 256 motifs ; en bicolore, 136, 272, 136 et 272, car la lecture binaire retient d'autres motifs. Par 4 réunit toutes les grilles, chacune comptée une fois ; les trois autres catégories se recoupent. Les 64 motifs associés aux 64 hexagrammes du Yi King sont présentés sur la page Unified Patterns ; le traité La Livrée d'Hermès, d'où ils viennent, est centré sur la construction des carrés magiques et leur transcription en tissage Jacquard.</p>
     <ul class="preuve"><li><a href="https://anibal-amiot.com/unified-patterns.html">Unified Patterns : les 64 motifs</a></li></ul>
 </section>
 <script type="application/ld+json">
@@ -452,7 +455,7 @@
       "name": "D'où viennent ces motifs ?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Ce sont les 64 motifs textiles associés aux 64 hexagrammes du Yi King, des motifs unifiés ; le traité La Livrée d'Hermès, d'où ils viennent, est centré sur la construction des carrés magiques et leur transcription en tissage Jacquard."
+        "text": "Ce sont des grilles de 12 × 12 cases du corpus des motifs unifiés, rangées en quatre catégories : Bases, Par 2, Par 3 et Par 4. En tricolore, elles comptent 128, 256, 128 et 256 motifs ; en bicolore, 136, 272, 136 et 272, car la lecture binaire retient d'autres motifs. Par 4 réunit toutes les grilles, chacune comptée une fois ; les trois autres catégories se recoupent. Les 64 motifs associés aux 64 hexagrammes du Yi King sont présentés sur la page Unified Patterns ; le traité La Livrée d'Hermès, d'où ils viennent, est centré sur la construction des carrés magiques et leur transcription en tissage Jacquard."
       }
     }
   ]

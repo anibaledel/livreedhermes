@@ -1,0 +1,273 @@
+{
+  "_doc": "Les trois pages de référence (prompt du 13 décembre 2026) : une page par sujet qui réunit, depuis les enregistrements de data/resumes.json et research/status.json, ce qui est établi, avec son statut, ce qui reste ouvert, les dépôts et la façon de citer. Rien n'y est écrit à la main hors la définition et la phrase de portée ci-dessous ; engendrées par scripts/build-resumes.js dans reference/.",
+  "pages": [
+    {
+      "slug": "croix-ansee",
+      "titre": {
+        "fr": "La croix ansée — page de référence",
+        "en": "The ansate cross — reference page"
+      },
+      "principal": "croix-ansee-article",
+      "voir_aussi": [
+        "croix-ansee-mm",
+        "croix-ansee-code",
+        "croix-ansee-scripts"
+      ],
+      "manuscrits": [
+        "realisation-rev226-rmm",
+        "croix-ansee-mm-v35"
+      ],
+      "definition": {
+        "fr": "La croix ansée est une figure de traits à symétrie centrale sur la grille 6 × 6 qui relie deux à deux les cases complémentaires d'un carré magique d'ordre 6 ; sous les critères du livre il en existe exactement deux.",
+        "en": "The ansate cross is a figure of strokes with central symmetry on the 6 × 6 grid that pairs the complementary cells of an order-6 magic square; under the criteria of the book exactly two exist."
+      },
+      "portee": {
+        "fr": "Portée établie : l'ordre 6 complet (deux croix, 256 colorations), les ordres 6t avec t impair (support périodique, dénombrement exact) et des vérifications finies aux ordres 12, 18 et 30. La méthode n'est pas démontrée pour tous les ordres.",
+        "en": "Established scope: complete order 6 (two crosses, 256 colourings), orders 6t with t odd (periodic support, exact count) and finite checks at orders 12, 18 and 30. The method is not proved for all orders."
+      },
+      "termes": [
+        "croix-ansee",
+        "carre-magique",
+        "carre-solaire",
+        "loi-du-tiers"
+      ],
+      "statuts": {
+        "q-001": [
+          "demontre"
+        ],
+        "q-002": [
+          "demontre"
+        ],
+        "q-003": [
+          "defini"
+        ],
+        "q-004": [
+          "demontre"
+        ],
+        "q-005": [
+          "demontre"
+        ],
+        "q-006": [
+          "defini"
+        ],
+        "q-007": [
+          "demontre"
+        ],
+        "q-008": [
+          "demontre"
+        ],
+        "q-009": [
+          "demontre"
+        ],
+        "q-010": [
+          "defini"
+        ],
+        "q-011": [
+          "demontre"
+        ],
+        "q-012": [
+          "demontre"
+        ],
+        "q-013": [
+          "demontre"
+        ],
+        "q-014": [
+          "defini"
+        ],
+        "q-015": [
+          "demontre",
+          "script"
+        ],
+        "q-016": [
+          "demontre",
+          "script"
+        ],
+        "q-017": [
+          "defini"
+        ],
+        "q-018": [
+          "script"
+        ],
+        "q-019": [
+          "defini",
+          "script"
+        ],
+        "q-020": [
+          "script"
+        ],
+        "q-021": [
+          "script"
+        ],
+        "q-022": [
+          "demontre"
+        ],
+        "q-023": [
+          "script"
+        ],
+        "q-024": [
+          "demontre"
+        ],
+        "q-025": [
+          "script"
+        ],
+        "q-026": [
+          "demontre"
+        ],
+        "q-027": [
+          "portee"
+        ],
+        "q-030": [
+          "defini"
+        ],
+        "q-031": [
+          "demontre"
+        ],
+        "q-032": [
+          "script"
+        ]
+      }
+    },
+    {
+      "slug": "unified-patterns",
+      "titre": {
+        "fr": "Les Unified Patterns — page de référence",
+        "en": "Unified Patterns — reference page"
+      },
+      "principal": "unified-patterns-v219",
+      "voir_aussi": [
+        "scripts-unified",
+        "jeu-unifie-96",
+        "corpus-256-grilles"
+      ],
+      "manuscrits": [
+        "article-up-v030",
+        "note-jma-demi-decalage",
+        "note-jnms-rigidite"
+      ],
+      "definition": {
+        "fr": "Un motif unifié est un champ périodique tricolore à trois aires égales dont la translation d'une demi-période dans les deux coordonnées revient à échanger deux teintes, la troisième restant fixe.",
+        "en": "A unified pattern is a periodic three-tint field with three equal areas whose translation by half a period in both coordinates amounts to exchanging two tints, the third staying fixed."
+      },
+      "portee": {
+        "fr": "Les comptes finis valent dans les domaines énoncés ; ils ne classent ni tous les motifs ni tous les carrés magiques. Les comptes des ordres 18 et 30 de la version 2.20 sont des comptes de l'auteur.",
+        "en": "The finite counts hold within the stated domains; they classify neither all patterns nor all magic squares. The order-18 and order-30 counts of version 2.20 are the author's counts."
+      },
+      "termes": [
+        "unifie-pattern-unifie",
+        "demi-decalage-demi-periode",
+        "loi-du-tiers",
+        "tiers-sectoriels"
+      ],
+      "definitions_termes": {
+        "unifie-pattern-unifie": {
+          "fr": "Champ périodique à trois teintes et trois aires égales dont la translation σ d'une demi-période (six cases dans les deux directions) revient à échanger deux teintes, la troisième restant fixe : g ∘ σ = π ∘ g. Formulation de l'article compagnon et de l'entrée « grille parfaite » du lexique (niveau 1 de la grammaire à trois niveaux : unifié, admissible, parfaite).",
+          "en": "Periodic three-tint field with three equal areas whose translation σ by half a period (six cells in both directions) amounts to exchanging two tints, the third staying fixed: g ∘ σ = π ∘ g."
+        },
+        "loi-du-tiers": {
+          "fr": "Dans un carré magique d'ordre 6, les couleurs se répartissent 6 / 6 / 12 / 12 ; après réunion des deux petites classes, elles se répartissent 12 / 12 / 12. Les 256 carrés du référent ont cette répartition (vérifiée à chaque exécution de la vérification du lexique). À ne pas confondre avec les tiers sectoriels et les tiers régionaux.",
+          "en": "In an order-6 magic square the colours split 6 / 6 / 12 / 12; after merging the two small classes they split 12 / 12 / 12. All 256 squares of the reference set have this split. Not to be confused with sector thirds and regional thirds."
+        }
+      }
+    },
+    {
+      "slug": "chladni",
+      "titre": {
+        "fr": "Les figures de Chladni du système de motifs — page de référence",
+        "en": "The Chladni figures of the pattern system — reference page"
+      },
+      "principal": "axes-chladni-v216",
+      "voir_aussi": [
+        "axes-parite",
+        "axes-lignes-nodales",
+        "formes-288",
+        "formes-3200"
+      ],
+      "manuscrits": [],
+      "definition": {
+        "fr": "Une figure de Chladni est le dessin que prend le sable sur une plaque qui vibre, le long des lignes qui ne bougent pas ; ici, les seize familles d'axes sont les lignes de niveau d'un mode propre exact de plaque carrée à bords guidés.",
+        "en": "A Chladni figure is the pattern sand takes on a vibrating plate, along the lines that do not move; here the sixteen families of axes are the level lines of an exact eigenmode of a square plate with guided edges."
+      },
+      "portee": {
+        "fr": "Les spectres décrivent des grilles périodiques ; les résultats nodaux continus concernent les fonctions propres du carré. Aucune mesure sur une plaque n'a été faite.",
+        "en": "The spectra describe periodic grids; the continuous nodal results concern the eigenfunctions of the square. No measurement on a plate has been made."
+      },
+      "termes": [
+        "figures-de-chladni",
+        "quatre-miroirs",
+        "code-a-six-traits",
+        "grille-parfaite"
+      ],
+      "statuts": {
+        "q-001": [
+          "rapporte"
+        ],
+        "q-002": [
+          "rapporte"
+        ],
+        "q-003": [
+          "rapporte"
+        ],
+        "q-004": [
+          "rapporte"
+        ],
+        "q-005": [
+          "rapporte"
+        ],
+        "q-006": [
+          "rapporte"
+        ],
+        "q-007": [
+          "rapporte"
+        ],
+        "q-008": [
+          "rapporte"
+        ],
+        "q-009": [
+          "rapporte"
+        ],
+        "q-010": [
+          "rapporte"
+        ],
+        "q-011": [
+          "portee"
+        ],
+        "q-012": [
+          "ouvert"
+        ],
+        "q-013": [
+          "rapporte"
+        ],
+        "q-014": [
+          "rapporte"
+        ]
+      }
+    }
+  ],
+  "date_etat": "2026-12-13",
+  "etiquettes": {
+    "demontre": {
+      "fr": "démontré dans l’article (preuve non refaite ici)",
+      "en": "proved in the article (proof not redone here)"
+    },
+    "script": {
+      "fr": "vérifié par script",
+      "en": "checked by script"
+    },
+    "defini": {
+      "fr": "défini (définition ou convention)",
+      "en": "defined (definition or convention)"
+    },
+    "rapporte": {
+      "fr": "rapporté du dépôt, non recalculé",
+      "en": "reported from the record, not recomputed"
+    },
+    "portee": {
+      "fr": "précision de portée",
+      "en": "scope statement"
+    },
+    "ouvert": {
+      "fr": "non démontré (ouvert)",
+      "en": "not proved (open)"
+    }
+  }
+}

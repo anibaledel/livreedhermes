@@ -370,7 +370,7 @@ function gabarit(rendu) {
       </div>
       <button data-r="btnExit">${L.quitter}</button>
     </div>
-    <input type="file" class="fe-file" data-r="fileInput" accept="audio/*">
+    <input type="file" class="fe-file" data-r="fileInput" accept="audio/*" aria-label="${L.fichier}" tabindex="-1">
     <audio data-r="audioEl" loop></audio>
     <div class="fe-notice" data-r="stageNotice"></div>
   </div>`;

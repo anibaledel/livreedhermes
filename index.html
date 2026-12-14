@@ -5,13 +5,13 @@
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <meta name="p:domain_verify" content="803f8554fb1d7e3851520c4341f06dc5">
 <title>La Livrée d'Hermès — livre gratuit, texte complet</title>
-<meta name="description" content="Livre gratuit sur l'arithmogéométrie et les carrés magiques : texte complet, sans inscription. Tirage du Yi Jing gratuit, motifs, galeries et outils.">
+<meta name="description" content="Livre gratuit : carrés magiques, motifs unifiés, croix ansée et codage. Texte complet sans inscription, tirage du Yi Jing, galeries et outils.">
 <meta name="author" content="Anibal Edelberto Amiot">
 <link rel="canonical" href="https://anibal-amiot.com/">
 <link rel="alternate" type="application/json" href="/research/status.json" title="Research state">
 <link rel="related" href="/llms.txt">
 <meta property="og:title" content="La Livrée d'Hermès — livre gratuit, texte complet">
-<meta property="og:description" content="Livre gratuit sur l'arithmogéométrie et les carrés magiques : texte complet, sans inscription. Tirage du Yi Jing gratuit, motifs, galeries et outils.">
+<meta property="og:description" content="Livre gratuit : carrés magiques, motifs unifiés, croix ansée et codage. Texte complet sans inscription, tirage du Yi Jing, galeries et outils.">
 <meta property="og:image" content="https://anibal-amiot.com/assets/og_image_anibal_amiot.png">
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
@@ -21,7 +21,7 @@
 <meta property="og:locale" content="fr_FR">
 <meta name="twitter:card" content="summary_large_image">
 <meta name="twitter:title" content="La Livrée d'Hermès — livre gratuit, texte complet">
-<meta name="twitter:description" content="Livre gratuit sur l'arithmogéométrie et les carrés magiques : texte complet, sans inscription. Tirage du Yi Jing gratuit, motifs, galeries et outils.">
+<meta name="twitter:description" content="Livre gratuit : carrés magiques, motifs unifiés, croix ansée et codage. Texte complet sans inscription, tirage du Yi Jing, galeries et outils.">
 <meta name="twitter:image" content="https://anibal-amiot.com/assets/og_image_anibal_amiot.png">
 <script type="application/ld+json">
 {
@@ -48,6 +48,7 @@
     },
     {
       "@type": "Book",
+      "isAccessibleForFree": true,
       "@id": "https://anibal-amiot.com/a-propos.html#la-livree-dhermes",
       "name": "La Livrée d'Hermès",
       "subtitle": "Traité d'arithmogéométrie",
@@ -68,6 +69,7 @@
       "name": "La Livrée d'Hermès",
       "url": "https://anibal-amiot.com/",
       "inLanguage": "fr",
+      "potentialAction": { "@type": "SearchAction", "target": { "@type": "EntryPoint", "urlTemplate": "https://anibal-amiot.com/recherche.html?q={search_term_string}" }, "query-input": "required name=search_term_string" },
       "keywords": "mathématiques, hermétisme, maïeutique, art géométrique, art génératif, Anibal Amiot, Anibal Edelberto Amiot, La Livrée d'Hermès, arithmogéométrie, des carrés magiques au tissage, carré magique, carré magique 6×6, carré magique d'ordre 6, construction géométrique de carrés magiques, somme magique 111, carré magique d'ordre pair, carré simplement pair, croix ansée, carré solaire, symétrie des carrés magiques, motif géométrique, motifs géométriques répétitifs, motif périodique, motif symétrique, motif bicolore, motif tricolore, motif unifié, patterns unifiés, Unified Patterns, pavage du plan, cellule de répétition, répétition sans raccord, motifs textiles géométriques, géométrie du tissage, création de motifs textiles, dessin textile, design textile génératif, symétrie axiale, symétrie centrale, symétrie de couleur, demi-décalage, translation de demi-période, équilibre des couleurs, classification des motifs, familles d'axes, raccordement sur le cube, motifs sur les faces d'un cube, figures de Chladni, cymatique, géométrie du son, visualisation sonore, visualisation musicale, visualiseur musical, motifs réactifs au son, animation audio réactive, analyse spectrale, fréquences et géométrie, lignes nodales, animation géométrique, animation générative, fond d'écran géométrique animé, fond d'écran réactif au son, animation contemplative, générateur de motifs géométriques, personnaliser un motif, motif SVG, pavage SVG, Yi King, Yi King et géométrie, motifs des hexagrammes, 64 hexagrammes, classement binaire des hexagrammes, combinatoire du Yi King, art et mathématiques, philosophie et géométrie, symbolisme du tissage, Hermès et géométrie, arts divinatoires, codage binaire en six niveaux, design de motifs, stéganographie, cryptologie",
       "about": [
         { "@type": "Thing", "name": "mathématiques" },
@@ -101,6 +103,14 @@
   .home-cta{ display:flex; justify-content:center; gap:12px; flex-wrap:wrap; margin:8px 0 4px; }
   .home-cta a{ border:1px solid var(--red); color:var(--red); text-decoration:none; font-size:calc(12px + var(--fs-bump)); letter-spacing:.08em; text-transform:uppercase; padding:12px 22px; }
   .home-cta a.secondaire{ border-color:var(--gold); color:var(--gold); }
+  .home-acces{ display:flex; justify-content:center; align-items:center; gap:12px; flex-wrap:wrap; margin:14px 0 4px; }
+  .home-acces a.travaux{ border:1px solid var(--gold); color:var(--gold); text-decoration:none; font-size:calc(14px + var(--fs-bump)); letter-spacing:.08em; text-transform:uppercase; padding:12px 26px; font-weight:bold; }
+  .home-acces a.travaux:hover{ background:var(--gold); color:#000; }
+  .home-recherche{ display:flex; gap:6px; }
+  .home-recherche input[type=search]{ min-width:0; width:min(280px,60vw); padding:11px 12px; background:transparent; border:1px solid var(--dim); color:inherit; font:inherit; font-size:calc(13px + var(--fs-bump)); }
+  .home-recherche button{ padding:11px 16px; background:transparent; border:1px solid var(--gold); color:var(--gold); font:inherit; font-size:calc(12px + var(--fs-bump)); letter-spacing:.08em; text-transform:uppercase; cursor:pointer; }
+  .home-recherche button:hover,.home-acces a.travaux:focus-visible{ background:var(--gold); color:#000; }
+  .sr-only{ position:absolute; width:1px; height:1px; overflow:hidden; clip:rect(0 0 0 0); white-space:nowrap; }
   .home-cta a:hover{ border-color:var(--gold); color:var(--gold); }
   .en-section{ max-width:840px; margin:40px auto 0; }
   .en-section h2{ font-weight:400; font-size:calc(14px + var(--fs-bump)); letter-spacing:.14em; text-transform:uppercase; color:var(--gold); text-align:center; margin:0 0 18px; }
@@ -180,13 +190,21 @@
 <p class="other-langs">Autres langues : <a href="https://anibal-amiot.com/en/" lang="en">English</a> · <a href="https://anibal-amiot.com/es/" lang="es">Español</a> · <a href="https://anibal-amiot.com/th/" lang="th">ไทย</a> · <a href="https://anibal-amiot.com/zh/" lang="zh-Hans">简体中文</a> · <a href="https://anibal-amiot.com/ru/" lang="ru">Русский</a> · <a href="https://anibal-amiot.com/pt/" lang="pt-PT">Português</a> · <a href="https://anibal-amiot.com/hi/" lang="hi">हिन्दी</a> · <a href="https://anibal-amiot.com/de/" lang="de">Deutsch</a> · <a href="https://anibal-amiot.com/it/" lang="it">Italiano</a> · <a href="https://anibal-amiot.com/ja/" lang="ja">日本語</a></p>
 <!-- @langues:end -->
     <h1 class="page-title">La Livrée d'Hermès — traité en 111 pages</h1>
-    <p class="page-sub">La Livrée d'Hermès est un livre de philosophie et de mathématiques, disponible en accès libre au lien ci-dessous. Il est centré sur la construction des carrés magiques et leur transcription en tissage Jacquard.</p>
+    <p class="page-sub">La Livrée d'Hermès est un livre de philosophie et de mathématiques, disponible en accès libre au lien ci-dessous. Il construit les carrés magiques, leurs motifs unifiés et la croix ansée, en donne le codage, puis les transcrit en tissage Jacquard.</p>
     <!-- @accueil-livre:start — engendré par scripts/build-langues.js, ne pas éditer ici -->
     <div class="home-cta">
       <a href="https://anibal-amiot.com/fr/livre/">Lire en ligne</a>
       <a href="https://anibaledel.github.io/livre-medias/la-livree-d-hermes-anibal-amiot-fr.pdf" class="secondaire">Télécharger le PDF (FR, 24 Mo)</a>
     </div>
     <!-- @accueil-livre:end -->
+    <div class="home-acces">
+      <a class="travaux" href="travaux.html">Travaux : dépôts, scripts, données</a>
+      <form class="home-recherche" role="search" action="recherche.html" method="get">
+        <label for="home-q" class="sr-only">Rechercher sur le site (traité, hexagrammes, motifs, lexique, articles)</label>
+        <input id="home-q" type="search" name="q" placeholder="Rechercher sur le site" autocomplete="off">
+        <button type="submit">Rechercher</button>
+      </form>
+    </div>
   </div>
   </div>
 
@@ -214,36 +232,36 @@
     <p><a href="https://anibal-amiot.com/arithmogeometrie.html">Qu'est-ce que l'arithmogéométrie ?</a> La définition, un exemple d'ordre 12 et les résultats clés, avec leur statut, en une page.</p>
     <p><a href="https://anibal-amiot.com/travaux/article-v017.html#en-tete">Unified Patterns en quatre lignes</a> : la construction, le critère du demi-décalage, la grammaire à six niveaux et la distance minimale 16, chaque ligne avec sa question et son statut. Le manuscrit v0.30 n'est pas public ; sa page le dit.</p>
     <p>Le livre <i>La Livrée d'Hermès</i> (2026), d'Anibal Edelberto Amiot, se cite par son DOI <a href="https://doi.org/10.5281/zenodo.22722485">10.5281/zenodo.22722485</a>. L'auteur est décrit sur <a href="https://www.wikidata.org/wiki/Q141191562">Wikidata</a> et <a href="https://orcid.org/0009-0002-6414-9448">ORCID</a>, et sur la page <a href="https://anibal-amiot.com/a-propos.html">À propos</a>. Tout reste libre sous CC BY-NC 4.0 ; on peut <a href="https://anibal-amiot.com/soutenir.html">soutenir le projet</a> à prix libre, ou <a href="https://anibal-amiot.com/contact.html">écrire à l'auteur</a>.</p>
-    <p class="couverture-langues"><!-- @couverture:start — engendré par scripts/build-couverture.js, ne pas éditer ici -->Le traité est publié en français, anglais, espagnol et thaï ; il se lit aussi sur ce site en chinois simplifié, russe, portugais et hindi ; ses éditions en allemand, italien et japonais sont en préparation. Sur ce site, l'accueil, la présentation du traité, le lexique, la page des outils et la page de soutien existent en français, anglais, espagnol, thaï, chinois simplifié, russe, portugais, hindi, allemand, italien et japonais ; la liste des travaux en français, anglais, chinois simplifié, russe, portugais, hindi, allemand, italien et japonais ; les 64 hexagrammes en français, anglais, espagnol, thaï, allemand, italien et japonais ; les articles et les 256 pages de motifs en français et anglais.<!-- @couverture:end --></p>
+    <p class="couverture-langues"><!-- @couverture:start — engendré par scripts/build-couverture.js, ne pas éditer ici -->Le traité est déposé publiquement en français, anglais, espagnol, thaï, chinois simplifié, russe, portugais et hindi ; ses éditions en allemand, italien et japonais sont en préparation. Sur ce site, l'accueil, la présentation du traité, le lexique, la liste des travaux, la page des outils et la page de soutien existent en français, anglais, espagnol, thaï, chinois simplifié, russe, portugais, hindi, allemand, italien et japonais ; les 64 hexagrammes en français, anglais, espagnol, thaï, allemand, italien et japonais ; les articles et les 256 pages de motifs en français et anglais.<!-- @couverture:end --></p>
     <h3 id="parcours-court">Quatre pas pour entrer dans les travaux</h3>
     <p>Une image et une phrase par étape, avec la page du travail, son DOI et son état (légende des états sur la page <a href="https://anibal-amiot.com/research/" hreflang="en">Travaux — état actuel (en anglais)</a>).</p>
     <ol class="parcours-court">
       <li>
-        <img src="https://anibal-amiot.com/assets/articles/ego-alter-crosses-squares.jpg" width="1600" height="1733" loading="lazy" alt="Les deux croix ansées admissibles pour l'ordre 6, et les carrés magiques qu'elles engendrent — carré magique, stéganographie, cryptologie">
+        <img src="https://anibal-amiot.com/assets/articles/ego-alter-crosses-squares.jpg" width="1600" height="1733" loading="lazy" alt="Les deux croix ansées admissibles pour l'ordre 6, et les carrés magiques qu'elles engendrent">
         <b>1. La croix ansée (ordre 6)</b>
         Deux croix ansées d'ordre 6 engendrent 256 carrés magiques, 128 par croix.
-        <span class="etat">en évaluation</span>
-        <a href="https://anibal-amiot.com/travaux/croix-ansee-mm.html">la page du travail</a> · pas de DOI (manuscrit en évaluation) ; code de vérification : <a href="https://doi.org/10.5281/zenodo.22866061">10.5281/zenodo.22866061</a>
+        <span class="etat">soumis, en évaluation</span>
+        <a href="https://anibal-amiot.com/travaux/croix-ansee-mm.html">la page du travail</a> · pas de DOI (manuscrit soumis, en évaluation) ; code de vérification : <a href="https://doi.org/10.5281/zenodo.22866061">10.5281/zenodo.22866061</a>
       </li>
       <li>
-        <img src="https://anibal-amiot.com/assets/figures/demi-decalage-patterns-unifies.svg" width="624" height="200" loading="lazy" alt="Trois grilles de 12 × 12 cases, violettes, magenta et orange, d'une construction réelle retenue par le critère (famille BASE-YANG, teintes yang et yang_mut, hexagramme n° 0). À gauche, la grille g. Au milieu, la même grille décalée de six cases en ligne et en colonne : les cases violettes et magenta y sont échangées. À droite, la grille du même hexagramme dont les deux teintes de construction sont échangées : elle est identique à celle du milieu, case par case. — carré magique, stéganographie, cryptologie">
+        <img src="https://anibal-amiot.com/assets/figures/demi-decalage-patterns-unifies.svg" width="624" height="200" loading="lazy" alt="Trois grilles de 12 × 12 cases, violettes, magenta et orange, d'une construction réelle retenue par le critère (famille BASE-YANG, teintes yang et yang_mut, hexagramme n° 0). À gauche, la grille g. Au milieu, la même grille décalée de six cases en ligne et en colonne : les cases violettes et magenta y sont échangées. À droite, la grille du même hexagramme dont les deux teintes de construction sont échangées : elle est identique à celle du milieu, case par case.">
         <b>2. Les motifs unifiés</b>
         Le critère du demi-décalage retient les grilles 12 × 12 à trois teintes que le décalage de six cases laisse inchangées à l'échange de deux teintes près ; le corpus compte 512 grilles unifiées.
-        <span class="etat">manuscrit prêt, non soumis</span>
+        <span class="etat">soumis (Journal of Mathematics and the Arts)</span>
         <a href="https://anibal-amiot.com/travaux/article-v017.html#en-tete">l'article en quatre lignes</a> · scripts et données : <a href="https://doi.org/10.5281/zenodo.24789028">10.5281/zenodo.24789028</a>
       </li>
       <li>
-        <img src="https://anibal-amiot.com/assets/articles/axes-lignes-nodales-cover.jpg" width="1200" height="630" loading="lazy" alt="Trois damiers 12×12 en or et noir : les motifs nodaux des modes (2,2) et (4,4) d'une plaque carrée, bords fixes et bords libres — carré magique, stéganographie, cryptologie">
+        <img src="https://anibal-amiot.com/assets/articles/axes-lignes-nodales-cover.jpg" width="1200" height="630" loading="lazy" alt="Trois damiers 12×12 en or et noir : les motifs nodaux des modes (2,2) et (4,4) d'une plaque carrée, bords fixes et bords libres">
         <b>3. Les axes et la lecture bicolore</b>
         Une case est sombre si le nombre d'axes franchis depuis un coin est impair : seize familles d'axes, une règle de parité et une lecture bicolore décrivent un seul objet fini.
-        <span class="etat">prépublication</span>
+        <span class="etat">déposé publiquement</span> <span class="nature">(prépublication)</span>
         <a href="https://anibal-amiot.com/travaux/one-object.html">la page du travail</a> · <a href="https://doi.org/10.5281/zenodo.22986529">10.5281/zenodo.22986529</a>
       </li>
       <li>
-        <img src="https://anibal-amiot.com/assets/articles/cymatique-quinze-gammes-analyse-spectrale.jpg" width="1600" height="382" loading="lazy" alt="Les quinze gammes ordonnées par fréquence croissante : pour chacune, le motif noir et blanc, son spectre spatial 2D, et la courbe d'énergie par fréquence avec son pic dominant marqué — carré magique, stéganographie, cryptologie">
+        <img src="https://anibal-amiot.com/assets/articles/cymatique-quinze-gammes-analyse-spectrale.jpg" width="1600" height="382" loading="lazy" alt="Les quinze gammes ordonnées par fréquence croissante : pour chacune, le motif noir et blanc, son spectre spatial 2D, et la courbe d'énergie par fréquence avec son pic dominant marqué">
         <b>4. Les comparaisons spectrales (Chladni)</b>
         Le spectre de Fourier d'une grille se compare aux modes propres d'une plaque carrée ; les comptes spectraux sont des résultats finis, non des mesures sur une plaque.
-        <span class="etat">prépublication</span>
+        <span class="etat">déposé publiquement</span> <span class="nature">(prépublication)</span>
         <a href="https://anibal-amiot.com/travaux/axes-chladni-v216.html">la page du travail</a> · <a href="https://doi.org/10.5281/zenodo.22965031">10.5281/zenodo.22965031</a>
       </li>
     </ol>

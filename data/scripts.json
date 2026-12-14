@@ -2324,6 +2324,229 @@
       "sha256": "acac49d8e7e6ed993e52725a4d63ffbdd82baa6cb848a8175082ffb6982b9713",
       "octets": 1300,
       "raw": "code/raw/verify_h13_16_flint.py"
+    },
+    {
+      "id": "rev226_full_order18",
+      "nom": "check_full_order18.py",
+      "source": "docs/sources/2026-12-13/croix-ansee-rev226-verification/verification/check_full_order18.py",
+      "role": {
+        "fr": "Énumère les 524 288 figures périodiques d'ordre 18 et contrôle un témoin numérique par figure (valeurs, lignes, colonnes, diagonales, réflexion de couleur, décomptes, appariements) ; compte les figures régulières par lignes, les profils de degrés verticaux et les tailles de fibres complètes.",
+        "en": "Enumerates the 524,288 periodic order-18 figures and checks one numerical witness per figure (values, rows, columns, diagonals, colour reflection, counts, pairings); counts the row-regular figures, the vertical-degree profiles and the complete-fibre sizes."
+      },
+      "entrees": {
+        "fr": "data/order18-witnesses.json est réécrit.",
+        "en": "data/order18-witnesses.json is rewritten."
+      },
+      "repertoire": "docs/sources/2026-12-13/croix-ansee-rev226-verification",
+      "commande": "python3 verification/check_full_order18.py",
+      "sortie_attendue": [
+        "Z 1 2",
+        "Z 3 992",
+        "Z 5 980967552",
+        "fibre18 131022203612299264",
+        "figures 524288 regular 17984 ordered_profiles 2653",
+        "distinct fibre sizes 23",
+        "\"numerical_witnesses_checked\": 524288",
+        "\"regular_figures\": 17984"
+      ],
+      "reproduit": [
+        {
+          "corpus": "figures périodiques d'ordre 18",
+          "fr": "524 288 figures, 524 288 témoins numériques, 17 984 figures régulières par lignes, 2 653 profils de degrés verticaux, 23 tailles de fibres complètes ; fibre d'une figure régulière à l'ordre 18 : 131 022 203 612 299 264 par réflexion",
+          "en": "524,288 figures, 524,288 numerical witnesses, 17,984 row-regular figures, 2,653 vertical-degree profiles, 23 complete-fibre sizes; fibre of a regular figure at order 18: 131,022,203,612,299,264 per reflection"
+        }
+      ],
+      "duree": {
+        "valeur_s": 6.8,
+        "machine": {
+          "fr": "conteneur de session, 13 déc. 2026",
+          "en": "session container, 13 Dec 2026"
+        }
+      },
+      "dependances": [
+        "Python 3",
+        "NumPy"
+      ],
+      "statut": {
+        "fr": "script du dépôt Zenodo 25062284 (révision 226), copie octet pour octet ; relancé le 13 déc. 2026 depuis ce dossier, code de sortie 0 ; il réécrit des fichiers de données et des journaux dans le dossier (contenus identiques à ceux du dépôt)",
+        "en": "script of Zenodo record 25062284 (revision 226), byte-for-byte copy; rerun on 13 Dec 2026 from this folder, exit code 0; it rewrites data files and logs in the folder (contents identical to the record's)"
+      },
+      "travaux": [
+        "croix-ansee-article"
+      ],
+      "licence": "AGPL-3.0-only",
+      "notes": {
+        "fr": "Les décomptes de la révision 226 que ce script imprime sont ceux du texte ; ils ne sont pas une démonstration (contrôles finis aux ordres indiqués).",
+        "en": "The revision 226 counts this script prints are those of the text; they are not a proof (finite checks at the stated orders)."
+      },
+      "sha256": "e7f582dc2c8bfb52f2be3bef8efbf9331b8c605d678a9dc3b553266cdf617b7e",
+      "octets": 3681,
+      "raw": "code/raw/check_full_order18.py"
+    },
+    {
+      "id": "rev226_constructions",
+      "nom": "check_constructions.py",
+      "source": "docs/sources/2026-12-13/croix-ansee-rev226-verification/verification/check_constructions.py",
+      "role": {
+        "fr": "Contrôle fini des constructions de la révision 226 : classes de miroir des 256 sources, sources à recouvrement uniforme, transports canoniques aux ordres 6 à 66, miroirs synchronisés à l'ordre 18, sources à deux graines.",
+        "en": "Finite check of the revision 226 constructions: mirror classes of the 256 sources, uniform-covering sources, canonical transports at orders 6 to 66, synchronised mirrors at order 18, two-seed sources."
+      },
+      "entrees": {
+        "fr": "data/reconstructed-order6-sources.json et data/dictionary-496.json.",
+        "en": "data/reconstructed-order6-sources.json and data/dictionary-496.json."
+      },
+      "repertoire": "docs/sources/2026-12-13/croix-ansee-rev226-verification",
+      "commande": "python3 verification/check_constructions.py",
+      "sortie_attendue": [
+        "seeds 256 D 496",
+        "\"seed_mirror_classes\": 64",
+        "\"seed_mirror_complement_classes\": 32",
+        "\"uniform_covering_seeds\": 64",
+        "\"synchronised_mirror_sources_order18\": 2048",
+        "\"two_seed_sources_order18\": 65536",
+        "\"two_seed_common_reflection\": 32768",
+        "\"two_seed_common_reflection_and_uniform_covering\": 1024"
+      ],
+      "reproduit": [
+        {
+          "corpus": "256 sources d'ordre 6 et constructions d'ordre 18",
+          "fr": "64 classes de miroir (32 avec la complémentation), 64 sources à recouvrement uniforme (16 et 8 classes), 256 transports canoniques aux ordres 6, 18, 30, 42, 54 et 66, 2 048 sources à miroirs synchronisés à l'ordre 18, 65 536 sources à deux graines (32 768 à réflexion commune, 1 024 avec recouvrement uniforme)",
+          "en": "64 mirror classes (32 with complementation), 64 uniform-covering sources (16 and 8 classes), 256 canonical transports at orders 6, 18, 30, 42, 54 and 66, 2,048 synchronised-mirror sources at order 18, 65,536 two-seed sources (32,768 with common reflection, 1,024 with uniform covering)"
+        }
+      ],
+      "duree": {
+        "valeur_s": 0.9,
+        "machine": {
+          "fr": "conteneur de session, 13 déc. 2026",
+          "en": "session container, 13 Dec 2026"
+        }
+      },
+      "dependances": [
+        "Python 3",
+        "NumPy"
+      ],
+      "statut": {
+        "fr": "script du dépôt Zenodo 25062284 (révision 226), copie octet pour octet ; relancé le 13 déc. 2026 depuis ce dossier, code de sortie 0 ; il réécrit des fichiers de données et des journaux dans le dossier (contenus identiques à ceux du dépôt)",
+        "en": "script of Zenodo record 25062284 (revision 226), byte-for-byte copy; rerun on 13 Dec 2026 from this folder, exit code 0; it rewrites data files and logs in the folder (contents identical to the record's)"
+      },
+      "travaux": [
+        "croix-ansee-article"
+      ],
+      "licence": "AGPL-3.0-only",
+      "notes": {
+        "fr": "Les décomptes de la révision 226 que ce script imprime sont ceux du texte ; ils ne sont pas une démonstration (contrôles finis aux ordres indiqués).",
+        "en": "The revision 226 counts this script prints are those of the text; they are not a proof (finite checks at the stated orders)."
+      },
+      "sha256": "81d61a4c34661773ad6ad5112c0c93dc07b03e5159c250e99cda15dc6a175269",
+      "octets": 4109,
+      "raw": "code/raw/check_constructions.py"
+    },
+    {
+      "id": "rev226_dictionary",
+      "nom": "check_dictionary.py",
+      "source": "docs/sources/2026-12-13/croix-ansee-rev226-verification/verification/check_dictionary.py",
+      "role": {
+        "fr": "Reconstruit le dictionnaire des quarts trois par trois des 256 sources (496 tuiles) et contrôle les huit cas locaux de la condition de dictionnaire (supplément S3.2).",
+        "en": "Rebuilds the dictionary of the 3 × 3 quarters of the 256 sources (496 tiles) and checks the eight local cases of the dictionary condition (Supplement S3.2)."
+      },
+      "entrees": {
+        "fr": "data/reconstructed-order6-sources.json.",
+        "en": "data/reconstructed-order6-sources.json."
+      },
+      "repertoire": "docs/sources/2026-12-13/croix-ansee-rev226-verification",
+      "commande": "python3 verification/check_dictionary.py",
+      "sortie_attendue": [
+        "seeds 256 D 496",
+        "all8cases [(0, [0, 0], 16), (0, [0, 1], 16), (0, [1, 0], 16), (0, [1, 1], 16), (1, [0, 0], 16), (1, [0, 1], 16), (1, [1, 0], 16), (1, [1, 1], 16)]"
+      ],
+      "reproduit": [
+        {
+          "corpus": "quarts 3 × 3 des 256 sources",
+          "fr": "496 tuiles distinctes ; 16 paires admissibles sur 64 dans chacun des huit cas locaux",
+          "en": "496 distinct tiles; 16 admissible pairs out of 64 in each of the eight local cases"
+        }
+      ],
+      "duree": {
+        "valeur_s": 0.2,
+        "machine": {
+          "fr": "conteneur de session, 13 déc. 2026",
+          "en": "session container, 13 Dec 2026"
+        }
+      },
+      "dependances": [
+        "Python 3",
+        "NumPy"
+      ],
+      "statut": {
+        "fr": "script du dépôt Zenodo 25062284 (révision 226), copie octet pour octet ; relancé le 13 déc. 2026 depuis ce dossier, code de sortie 0 ; il réécrit des fichiers de données et des journaux dans le dossier (contenus identiques à ceux du dépôt)",
+        "en": "script of Zenodo record 25062284 (revision 226), byte-for-byte copy; rerun on 13 Dec 2026 from this folder, exit code 0; it rewrites data files and logs in the folder (contents identical to the record's)"
+      },
+      "travaux": [
+        "croix-ansee-article"
+      ],
+      "licence": "AGPL-3.0-only",
+      "notes": {
+        "fr": "Les décomptes de la révision 226 que ce script imprime sont ceux du texte ; ils ne sont pas une démonstration (contrôles finis aux ordres indiqués).",
+        "en": "The revision 226 counts this script prints are those of the text; they are not a proof (finite checks at the stated orders)."
+      },
+      "sha256": "780797ac19cee9ffd296b258bf9800680f4cf1ff478076f912c24b55570a7210",
+      "octets": 3832,
+      "raw": "code/raw/check_dictionary.py"
+    },
+    {
+      "id": "rev226_historical",
+      "nom": "check_historical.py",
+      "source": "docs/sources/2026-12-13/croix-ansee-rev226-verification/verification/check_historical.py",
+      "role": {
+        "fr": "Compare les 256 sources reconstruites aux données historiques de la révision 223 et à l'image de la figure 3 : 9 216 cases et 9 216 centres de cases, et reconstruit chaque source par son octet de construction.",
+        "en": "Compares the 256 reconstructed sources with the historical data of revision 223 and with the image of Figure 3: 9,216 cells and 9,216 cell centres, and rebuilds each source from its construction octet."
+      },
+      "entrees": {
+        "fr": "original-rev223/data/referent_256_v3.json et figures/figure-3.png.",
+        "en": "original-rev223/data/referent_256_v3.json and figures/figure-3.png."
+      },
+      "repertoire": "docs/sources/2026-12-13/croix-ansee-rev226-verification",
+      "commande": "python3 verification/check_historical.py",
+      "sortie_attendue": [
+        "\"historical_sources_matched\": 256",
+        "\"pointwise_label_comparisons\": 9216",
+        "\"atlas_cell_centres_matched\": 9216",
+        "\"octets_reconstructing_exact_sources\": 256"
+      ],
+      "reproduit": [
+        {
+          "corpus": "figure 3 et référence historique",
+          "fr": "256 sources identiques à la référence historique (9 216 comparaisons) et à l'image de la figure 3 (9 216 centres de cases) ; 256 octets de construction reconstruisent chacun leur source",
+          "en": "256 sources identical to the historical reference (9,216 comparisons) and to the Figure 3 image (9,216 cell centres); 256 construction octets each rebuild their source"
+        }
+      ],
+      "duree": {
+        "valeur_s": 0.5,
+        "machine": {
+          "fr": "conteneur de session, 13 déc. 2026",
+          "en": "session container, 13 Dec 2026"
+        }
+      },
+      "dependances": [
+        "Python 3",
+        "NumPy",
+        "Pillow"
+      ],
+      "statut": {
+        "fr": "script du dépôt Zenodo 25062284 (révision 226), copie octet pour octet ; relancé le 13 déc. 2026 depuis ce dossier, code de sortie 0 ; il réécrit des fichiers de données et des journaux dans le dossier (contenus identiques à ceux du dépôt)",
+        "en": "script of Zenodo record 25062284 (revision 226), byte-for-byte copy; rerun on 13 Dec 2026 from this folder, exit code 0; it rewrites data files and logs in the folder (contents identical to the record's)"
+      },
+      "travaux": [
+        "croix-ansee-article"
+      ],
+      "licence": "AGPL-3.0-only",
+      "notes": {
+        "fr": "Les décomptes de la révision 226 que ce script imprime sont ceux du texte ; ils ne sont pas une démonstration (contrôles finis aux ordres indiqués).",
+        "en": "The revision 226 counts this script prints are those of the text; they are not a proof (finite checks at the stated orders)."
+      },
+      "sha256": "6260aa0bdc18d3d6a4c736c3fc820ceee415f90d96d02c36e739142871337a69",
+      "octets": 3719,
+      "raw": "code/raw/check_historical.py"
     }
   ]
 }
