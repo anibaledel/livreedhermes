@@ -1,6 +1,6 @@
 {
  "format_version": "1.0",
- "generated_at_utc": "2026-12-14T14:52:10Z",
+ "generated_at_utc": "2026-12-14T15:31:32Z",
  "generator_tool": "tools/index_codes.mjs",
  "_doc": "L'index des scripts du dépôt (tools/, scripts/, docs/sources/). Chaque champ est relu dans le dépôt par tools/index_codes.mjs, sauf les durées (toujours avec leur machine), l'arborescence requise et les dépôts hors instantané, déclarés dans ce script. zenodo : les fichiers du même nom dans l'instantané data/zenodo/depots.json, meme_octet nommément. Les résultats que ces scripts reproduisent, avec la ligne qu'ils impriment : data/resultats-etablis.json. Lis plutôt que de recalculer ; si tu recalcules, compare ta sortie à la ligne du journal déposé, toutes lignes sauf la dernière (la durée).",
  "site": "https://anibal-amiot.com/",
@@ -3871,8 +3871,8 @@
    "chemin": "scripts/generate-hexagram-pages.js",
    "adresse": "https://anibal-amiot.com/scripts/generate-hexagram-pages.js",
    "octets": 51153,
-   "sha256": "00b097a93cd9aa317fffcc33b568c48955ebaf9821da0113a2a840e29092c41e",
-   "md5": "70d42a64ef663dd14c9136937b4fcbd4",
+   "sha256": "ae12ba3f4c8038a0e6f862d53af9feb33040d27910eca4698ca827ba10443467",
+   "md5": "3545b4c451e47f7dcaaaf1cc732aa0d3",
    "licence_declaree": false,
    "licence": null,
    "role": "Génère les 64 pages statiques /hexagrammes/<chrono>-<pinyin>-<nom>.html à partir des données extraites de index.html (extract-hexagram-data.js) et des PNG déjà générés dans assets/hexagrammes/ (generate-hexagram-assets.js).",
