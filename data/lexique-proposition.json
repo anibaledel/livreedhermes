@@ -310,7 +310,93 @@
       ],
       "note": "Quatre usages à ne pas confondre : (1) la parité d'une figure, définie à une région de référence près (archive des axes) ; (2) la parité d'une case ou d'une ligne dans la lecture des colonnes et des lignes (article « Formes et figures, transcription ») ; (3) la règle de parité des axes, où une case est sombre si le nombre d'axes franchis depuis un coin est impair (article « Les axes sont des lignes nodales ») ; (4) la parité paire d'un mot de code, dans le protocole du masque à usage unique (Geo Pad, dossier de la révision 10). L'auteur note lui-même n'avoir pas de terme attesté pour « la parité comme fonction d'une case ».",
       "decision": "",
-      "voir": []
+      "voir": [
+        "grammaire de droites jacquard",
+        "accord (chord)"
+      ],
+      "voir_label": "Voir aussi (deux termes de la note Chladni v1.3, 14 décembre 2026) :"
+    },
+    {
+      "terme": "grammaire de droites jacquard",
+      "affichage": "grammaire de droites jacquard (Jacquard line grammar)",
+      "statut": "défini par l'auteur, Anibal Amiot, 14 déc. 2026",
+      "couvre": [
+        "grammaire de droites jacquard",
+        "Jacquard line grammar"
+      ],
+      "date": "2026-12-14",
+      "entrees": [
+        {
+          "citation": "Famille de droites complètes obtenues en prenant des niveaux complets d'une porteuse cosinus en coordonnées orthogonales et diagonales, et en combinant leurs frontières de signe par parité (produit de signes).",
+          "source": "message de l'auteur (prompt 452, 14 décembre 2026)",
+          "locator": "",
+          "nature": "message",
+          "date": "2026-12-14"
+        }
+      ],
+      "note": "Définie précisément au §2 de la note « Complete-line sign patterns in square Laplace eigenspaces: a periodic Jacquard grammar » (version 1.3, 14 décembre 2026 ; note non encore déposée sur Zenodo à cette date). Terme de l'auteur. À ne pas confondre avec la « grammaire à six niveaux » de la note Chladni v2.16 : autre construction.",
+      "decision": "",
+      "voir": [
+        "accord (chord)",
+        "parité"
+      ],
+      "voir_label": "Voir aussi :",
+      "traductions": {
+        "en": {
+          "terme": "Jacquard line grammar",
+          "texte": "Family of complete lines obtained by taking complete levels of a cosine carrier in orthogonal and diagonal coordinates and combining their sign boundaries by parity (product of signs). Defined precisely in §2 of the note; the author's term."
+        },
+        "es": {
+          "terme": "gramática de rectas jacquard",
+          "texte": "Familia de rectas completas obtenidas al tomar niveles completos de una portadora coseno en coordenadas ortogonales y diagonales, y al combinar sus fronteras de signo por paridad (producto de signos). Definida con precisión en el §2 de la nota; término del autor."
+        },
+        "th": {
+          "terme": "ไวยากรณ์เส้นตรงแจ็กการ์ด",
+          "texte": "ครอบครัวของเส้นตรงเต็มเส้นที่ได้จากการนำระดับเต็มของตัวพาโคไซน์ในพิกัดฉากและพิกัดทแยงมุม แล้วรวมขอบเขตเครื่องหมายด้วยพาริตี (ผลคูณของเครื่องหมาย) นิยามอย่างแม่นยำในหัวข้อ 2 ของบันทึก เป็นคำศัพท์ของผู้เขียน"
+        }
+      },
+      "traduction_mention": "traduction automatique, relecture en cours"
+    },
+    {
+      "terme": "accord (chord)",
+      "affichage": "accord (chord)",
+      "statut": "défini par l'auteur, Anibal Amiot, 14 déc. 2026",
+      "couvre": [
+        "accord (chord)",
+        "chord"
+      ],
+      "date": "2026-12-14",
+      "entrees": [
+        {
+          "citation": "Choix d'un sous-ensemble non vide de générateurs de cette grammaire ; la figure de signes est le signe du produit des facteurs choisis, modulo l'inversion globale.",
+          "source": "message de l'auteur (prompt 452, 14 décembre 2026)",
+          "locator": "",
+          "nature": "message",
+          "date": "2026-12-14"
+        }
+      ],
+      "note": "Terme de l'auteur, dans le sens de la note « Complete-line sign patterns in square Laplace eigenspaces: a periodic Jacquard grammar » (version 1.3, 14 décembre 2026), §2. Le mot ne désigne ici ni un accord musical ni une corde au sens géométrique.",
+      "decision": "",
+      "voir": [
+        "grammaire de droites jacquard",
+        "parité"
+      ],
+      "voir_label": "Voir aussi :",
+      "traductions": {
+        "en": {
+          "terme": "chord",
+          "texte": "Choice of a non-empty subset of generators of this grammar; the sign pattern is the sign of the product of the chosen factors, up to global inversion. The author's term, in the sense of the note."
+        },
+        "es": {
+          "terme": "acorde (chord)",
+          "texte": "Elección de un subconjunto no vacío de generadores de esta gramática; la figura de signos es el signo del producto de los factores elegidos, salvo inversión global. Término del autor, en el sentido de la nota."
+        },
+        "th": {
+          "terme": "คอร์ด (chord)",
+          "texte": "การเลือกเซตย่อยที่ไม่ว่างของตัวก่อกำเนิดของไวยากรณ์นี้ ลวดลายเครื่องหมายคือเครื่องหมายของผลคูณของตัวประกอบที่เลือก ขึ้นกับการกลับเครื่องหมายทั้งหมด เป็นคำศัพท์ของผู้เขียนในความหมายของบันทึกนี้"
+        }
+      },
+      "traduction_mention": "traduction automatique, relecture en cours"
     },
     {
       "terme": "bloc de 3 × 3",

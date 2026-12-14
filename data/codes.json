@@ -1,6 +1,6 @@
 {
  "format_version": "1.0",
- "generated_at_utc": "2026-12-14T06:30:13Z",
+ "generated_at_utc": "2026-12-14T07:30:52Z",
  "generator_tool": "tools/index_codes.mjs",
  "_doc": "L'index des scripts du dépôt (tools/, scripts/, docs/sources/). Chaque champ est relu dans le dépôt par tools/index_codes.mjs, sauf les durées (toujours avec leur machine), l'arborescence requise et les dépôts hors instantané, déclarés dans ce script. zenodo : les fichiers du même nom dans l'instantané data/zenodo/depots.json, meme_octet nommément. Les résultats que ces scripts reproduisent, avec la ligne qu'ils impriment : data/resultats-etablis.json. Lis plutôt que de recalculer ; si tu recalcules, compare ta sortie à la ligne du journal déposé, toutes lignes sauf la dernière (la durée).",
  "site": "https://anibal-amiot.com/",
@@ -7264,9 +7264,9 @@
   {
    "chemin": "tools/lexique_depuis_depot.py",
    "adresse": "https://anibal-amiot.com/tools/lexique_depuis_depot.py",
-   "octets": 37024,
-   "sha256": "6c6ebf407b2fd8212edabff65601f501873bf0b07a3c0757b1615b1ca6bcc8da",
-   "md5": "0c1c3bccb36870e3ce2a12ae6a714ff1",
+   "octets": 37496,
+   "sha256": "35cfc14b6ca1bec3415a204c968ccd5041590b1d09a0fb59ebf61d45063e803f",
+   "md5": "4bafd632692c80d21739e6f8d294f7ab",
    "licence_declaree": true,
    "licence": "SPDX-License-Identifier: AGPL-3.0-only",
    "role": "le lexique du site construit depuis ce que le dépôt contient vraiment (prompt 335).",

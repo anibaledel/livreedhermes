@@ -218,6 +218,40 @@
     },
     {
       "@type": "DefinedTerm",
+      "@id": "https://anibal-amiot.com/lexique.html#grammaire-de-droites-jacquard",
+      "name": "grammaire de droites jacquard (Jacquard line grammar)",
+      "description": "Famille de droites complètes obtenues en prenant des niveaux complets d'une porteuse cosinus en coordonnées orthogonales et diagonales, et en combinant leurs frontières de signe par parité (produit de signes).",
+      "inDefinedTermSet": "https://anibal-amiot.com/lexique.html#lexique-du-depot",
+      "url": "https://anibal-amiot.com/lexique.html#grammaire-de-droites-jacquard",
+      "author": {
+        "@type": "Person",
+        "name": "Anibal Amiot",
+        "url": "https://orcid.org/0009-0002-6414-9448",
+        "identifier": "https://orcid.org/0009-0002-6414-9448"
+      },
+      "dateCreated": "2026-12-14",
+      "inLanguage": "fr",
+      "termCode": "défini par l'auteur, Anibal Amiot, 14 déc. 2026"
+    },
+    {
+      "@type": "DefinedTerm",
+      "@id": "https://anibal-amiot.com/lexique.html#accord-chord",
+      "name": "accord (chord)",
+      "description": "Choix d'un sous-ensemble non vide de générateurs de cette grammaire ; la figure de signes est le signe du produit des facteurs choisis, modulo l'inversion globale.",
+      "inDefinedTermSet": "https://anibal-amiot.com/lexique.html#lexique-du-depot",
+      "url": "https://anibal-amiot.com/lexique.html#accord-chord",
+      "author": {
+        "@type": "Person",
+        "name": "Anibal Amiot",
+        "url": "https://orcid.org/0009-0002-6414-9448",
+        "identifier": "https://orcid.org/0009-0002-6414-9448"
+      },
+      "dateCreated": "2026-12-14",
+      "inLanguage": "fr",
+      "termCode": "défini par l'auteur, Anibal Amiot, 14 déc. 2026"
+    },
+    {
+      "@type": "DefinedTerm",
       "@id": "https://anibal-amiot.com/lexique.html#bloc-de-3-3",
       "name": "bloc de 3 × 3",
       "description": "L'unité du pavage n'est d'ailleurs pas le carré d'ordre 6 mais le bloc de 3 × 3 — les quatre sous-ensembles de la page 034.",
