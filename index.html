@@ -120,6 +120,19 @@
   .home-cta a:hover{ border-color:var(--gold); color:var(--gold); }
   .en-section{ max-width:840px; margin:40px auto 0; }
   .en-section h2{ font-weight:400; font-size:calc(14px + var(--fs-bump)); letter-spacing:.14em; text-transform:uppercase; color:var(--gold); text-align:center; margin:0 0 18px; }
+  .apps-bloc{ margin:0 0 28px; }
+  .apps-bloc h3{ font-size:calc(15px + var(--fs-bump)); font-weight:400; color:var(--gold); letter-spacing:.12em; text-transform:uppercase; text-align:center; margin:0 0 14px; }
+  .apps-cartes{ display:grid; grid-template-columns:repeat(3, 1fr); gap:16px; }
+  .app-carte{ display:flex; flex-direction:column; border:1px solid var(--line-strong); color:var(--dim); text-decoration:none; transition:border-color .12s ease, color .12s ease; }
+  .app-carte img{ width:100%; height:150px; object-fit:contain; background:var(--panel); padding:12px; display:block; border-bottom:1px solid var(--line); box-sizing:border-box; }
+  .app-carte b{ display:block; color:var(--white); font-weight:400; font-size:calc(16px + var(--fs-bump)); margin:14px 18px 6px; }
+  .app-carte span{ font-size:calc(13px + var(--fs-bump)); line-height:1.6; margin:0 18px 16px; }
+  .app-carte:hover, .app-carte:focus-visible{ border-color:var(--gold); }
+  .app-carte:hover b, .app-carte:focus-visible b{ color:var(--gold); }
+  .apps-toutes{ margin:14px 0 0; text-align:center; }
+  .apps-toutes a{ display:inline-block; padding:12px 18px; color:var(--gold); }
+  @media (max-width:699px){ .apps-cartes{ grid-template-columns:1fr; } .app-carte{ flex-direction:row; align-items:center; } .app-carte img{ width:96px; height:96px; flex-shrink:0; border-bottom:0; border-right:1px solid var(--line); } .app-carte b{ margin:10px 14px 4px; } .app-carte span{ margin:0 14px 10px; } }
+  .app-texte{ display:flex; flex-direction:column; }
   .en-cards{ display:grid; grid-template-columns:repeat(auto-fill, minmax(240px, 1fr)); gap:12px; }
   .en-card{ display:block; border:1px solid var(--line-strong); padding:16px 18px; color:var(--dim); text-decoration:none; transition:border-color .12s ease, color .12s ease; }
   .en-card b{ display:block; color:var(--white); font-weight:400; font-size:calc(15px + var(--fs-bump)); margin-bottom:6px; }
@@ -204,6 +217,7 @@
     </div>
     <!-- @accueil-livre:end -->
     <div class="home-acces">
+      <a class="travaux" href="#applications">Lancer les applications</a>
       <a class="travaux" href="travaux.html">Travaux : dépôts, scripts, données</a>
       <form class="home-recherche" role="search" action="recherche.html" method="get">
         <label for="home-q" class="sr-only">Rechercher sur le site (traité, hexagrammes, motifs, lexique, articles)</label>
@@ -216,6 +230,16 @@
 
   <section class="en-section">
     <h2>Explorer</h2>
+  <div class="apps-bloc" id="applications">
+      <h3>Lancer les applications</h3>
+      <div class="apps-cartes">
+        <a class="app-carte" href="https://anibal-amiot.com/musique-chladni.html"><img src="assets/figure-chladni-exemple-j3-re.webp" alt="" width="360" height="360" loading="lazy"><div class="app-texte"><b>Voir sa musique</b><span>Choisissez un morceau, un fichier ou le micro : la page cherche le motif dont le spectre ressemble le plus à celui du son.</span></div></a>
+        <a class="app-carte" href="https://anibal-amiot.com/fonds-ecran.html"><img src="assets/nav-icons/fond-ecran.png" alt="" width="128" height="128" loading="lazy"><div class="app-texte"><b>Animer les motifs</b><span>Le Défilé enchaîne les motifs en plein écran, au rythme du son ou d’un minuteur réglable.</span></div></a>
+        <a class="app-carte" href="https://anibal-amiot.com/creation-motifs-yi-king.html"><img src="assets/nav-icons/creation-motifs.png" alt="" width="128" height="128" loading="lazy"><div class="app-texte"><b>Créer un motif</b><span>Composez vos propres motifs textiles à partir des 60 images du Yi King.</span></div></a>
+      </div>
+      <p class="apps-toutes"><a href="outils.html">Toutes les applications : la page Outils</a></p>
+    </div>
+
     <div class="en-cards">
       <!-- @carte-livre:start — engendré par scripts/build-langues.js, ne pas éditer ici -->
       <a class="en-card" href="https://anibal-amiot.com/fr/livre/"><b>Le livre</b><span>Lisez La Livrée d'Hermès en ligne, page par page, chapitre par chapitre, avec le PDF gratuit ; les sept autres éditions aussi.</span></a>
@@ -325,19 +349,18 @@
 
     <nav class="nav-categories" aria-label="Pages du site">
       <details class="nav-cat">
-        <summary><span class="nav-cat-titre">Galeries</span><span class="nav-cat-nombre">4</span></summary>
+        <summary><span class="nav-cat-titre">Galeries</span><span class="nav-cat-nombre">3</span></summary>
         <ul>
-          <li><a href="galerie-animations.html"><span class="nav-cat-label">Galerie d'animations</span><span class="nav-cat-texte">Les animations des collections de fonds, en six groupes : à regarder, à prévisualiser, à télécharger en MP4.</span></a></li>
+          <li><a href="galerie-animations.html"><span class="nav-cat-label">Animations des collections</span><span class="nav-cat-texte">Les animations des collections de fonds, en six groupes : à regarder, à prévisualiser, à télécharger en MP4.</span></a></li>
           <li><a href="galerie-bicolore.html"><span class="nav-cat-label">Galerie bicolore</span><span class="nav-cat-texte">142 motifs bicolores engendrés par les axes et fermés sur le cube — maille, pavage, export.</span></a></li>
           <li><a href="galerie-patterns-unifies.html"><span class="nav-cat-label">Galerie tricolore</span><span class="nav-cat-texte">Patterns unifiés, engendrés par mélange de teintes — sélectionnez un motif pour voir son pavage.</span></a></li>
-          <li><a href="fonds-ecran.html"><span class="nav-cat-label">Défilé</span><span class="nav-cat-texte">Le Défilé enchaîne les motifs en plein écran, au rythme du son ou d’un minuteur réglable : choisissez une catégorie, puis lancez.</span></a></li>
         </ul>
       </details>
       <details class="nav-cat">
         <summary><span class="nav-cat-titre">Animations</span><span class="nav-cat-nombre">3</span></summary>
         <ul>
-          <li><a href="galerie-animations.html"><span class="nav-cat-label">Galerie d'animations</span><span class="nav-cat-texte">Les animations des collections de fonds, en six groupes : à regarder, à prévisualiser, à télécharger en MP4.</span></a></li>
-          <li><a href="fonds-ecran.html"><span class="nav-cat-label">Fond d'écran</span><span class="nav-cat-texte">Fonds d'écran textiles plein écran, réactifs au son ou en mode méditatif à rythme réglable.</span></a></li>
+          <li><a href="galerie-animations.html"><span class="nav-cat-label">Animations des collections</span><span class="nav-cat-texte">Les animations des collections de fonds, en six groupes : à regarder, à prévisualiser, à télécharger en MP4.</span></a></li>
+          <li><a href="fonds-ecran.html"><span class="nav-cat-label">Défilé</span><span class="nav-cat-texte">Le Défilé enchaîne les motifs en plein écran, au rythme du son ou d’un minuteur réglable : choisissez une catégorie, puis lancez.</span></a></li>
           <li><a href="musique-chladni.html"><span class="nav-cat-label">Voir sa musique</span><span class="nav-cat-texte">Choisissez un morceau, un fichier ou le micro : la page cherche le motif de La Livrée d’Hermès dont le spectre ressemble le plus à celui du son.</span></a></li>
         </ul>
       </details>
@@ -358,7 +381,7 @@
           <li><a href="creation-bicolore-v2.html"><span class="nav-cat-label">Motifs bicolores v2</span><span class="nav-cat-texte">La seconde découpe des diagonales (YA/AY), vocabulaire et statuts du demi-décalage — à côté de l’outil v1.</span></a></li>
           <li><a href="encodeur.html"><span class="nav-cat-label">Encodeur</span><span class="nav-cat-texte">Encodage stéganographique géométrique par double référent, croix ansée et Jacquard.</span></a></li>
           <li><a href="carter-demo.html"><span class="nav-cat-label">Carter Random</span><span class="nav-cat-texte">Démo interactive : la grille et les référents dérivés de la clé.</span></a></li>
-          <li><a href="unified-patterns.html"><span class="nav-cat-label">Magic quadricolore</span><span class="nav-cat-texte">Les 64 motifs des hexagrammes, personnalisables et téléchargeables en haute résolution.</span></a></li>
+          <li><a href="unified-patterns.html"><span class="nav-cat-label">Unified Patterns</span><span class="nav-cat-texte">Les 64 motifs des hexagrammes, personnalisables et téléchargeables en haute résolution.</span></a></li>
           <li><a href="chladni.html"><span class="nav-cat-label">Cymatique</span><span class="nav-cat-texte">Le pavage dont la fréquence spatiale se rapproche le plus du son que vous émettez.</span></a></li>
           <li><a href="outils.html"><span class="nav-cat-label">Outils</span><span class="nav-cat-texte">Tous les outils interactifs du site, réunis en un seul endroit.</span></a></li>
         </ul>

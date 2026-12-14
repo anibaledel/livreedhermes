@@ -55,7 +55,7 @@
     {
       "@type": "WebApplication",
       "@id": "https://anibal-amiot.com/chladni.html#app",
-      "name": "Chladni",
+      "name": "Cymatique",
       "url": "https://anibal-amiot.com/chladni.html",
       "description": "Le pavage dont la fréquence spatiale se rapproche le plus du son que vous émettez. Trois de ces motifs coïncident, vérifié triangle par triangle, avec des modes propres d'une plaque carrée — f = 128 × k² en est la loi, pas une convention.",
       "applicationCategory": "MultimediaApplication",
@@ -74,7 +74,7 @@
   "itemListElement": [
     { "@type": "ListItem", "position": 1, "name": "Accueil", "item": "https://anibal-amiot.com/" },
     { "@type": "ListItem", "position": 2, "name": "Outils", "item": "https://anibal-amiot.com/outils.html" },
-    { "@type": "ListItem", "position": 3, "name": "Chladni", "item": "https://anibal-amiot.com/chladni.html" }
+    { "@type": "ListItem", "position": 3, "name": "Cymatique", "item": "https://anibal-amiot.com/chladni.html" }
   ]
 }
 </script>
@@ -121,7 +121,7 @@
   .lang-row{ display:flex; justify-content:center; gap:8px; margin-top:16px; flex-wrap:wrap; }
   .app-lang-btn{
     border:1px solid var(--line-strong); background:transparent; color:var(--dim);
-    font-size:12px; letter-spacing:.08em; text-transform:uppercase; padding:5px 11px;
+    font-size:12px; letter-spacing:.08em; text-transform:uppercase; padding:5px 11px; min-height:44px; min-width:44px;
     cursor:pointer; transition:border-color .12s ease, color .12s ease;
   }
   .app-lang-btn:hover{ border-color:var(--gold); color:var(--gold); }
@@ -232,41 +232,11 @@
     <span class="corner tl"></span><span class="corner tr"></span><span class="corner bl"></span><span class="corner br"></span>
     <span class="corner2 tl2"></span><span class="corner2 tr2"></span><span class="corner2 bl2"></span><span class="corner2 br2"></span>
     <nav class="breadcrumb" aria-label="Fil d'Ariane">
-      <a href="https://anibal-amiot.com/">Accueil</a><span class="sep">/</span><a href="https://anibal-amiot.com/outils.html">Outils</a><span class="sep">/</span><span aria-current="page">Chladni</span>
+      <a href="https://anibal-amiot.com/">Accueil</a><span class="sep">/</span><a href="https://anibal-amiot.com/outils.html">Outils</a><span class="sep">/</span><span aria-current="page">Cymatique</span>
     </nav>
     <div class="kicker">La Livrée d'Hermès</div>
-    <h1 data-i18n="pageTitle">Chladni — figures, gammes et fréquences</h1>
+    <h1 data-i18n="pageTitle">Cymatique — figures de Chladni, gammes et fréquences</h1>
     <nav class="trois-portes" data-page="chladni" aria-label="Les trois pages sonores"></nav>
-    <p class="framing" data-i18n-html="framing1">
-      Le vocabulaire n'est pas choisi, il est <strong>engendré</strong>. Une seule opération
-      suffit — doubler l'écart d'une droite par rapport au centre du carré — et l'origine
-      n'est pas libre non plus : un niveau que le doublement laisse en place n'a pas
-      d'antécédent ailleurs qu'en lui-même, donc il ne peut pas être engendré et doit être
-      posé. Il y en a exactement deux, 0° et 120°, le second existant parce que 3 divise 12.
-      En partant de ces deux-là et en remontant le doublement, les écarts orthogonaux se
-      referment en deux étapes sur les 24 possibles, et les diagonaux en trois — losange
-      inscrit compris, qui appartient au vocabulaire sans être tracé.
-    </p>
-    <p class="framing" data-i18n="framing2">
-      Et ce vocabulaire engendré coïncide, droite par droite, avec les lignes de niveau
-      d'une seule fonction : cos(πx/3), coupée à sept hauteurs. Cette fonction est une
-      fonction propre exacte — pas une approximation — de deux systèmes physiques
-      différents. La correspondance n'est donc plus une ressemblance mesurée par
-      transformée de Fourier.
-    </p>
-    <p class="framing" data-i18n="framing3">
-      Ce qui reste hors de portée est dit plus bas, et il faut le lire : aucune mesure n'a
-      été faite, et sur les sept niveaux un seul est une ligne nodale.
-    </p>
-    <p class="framing"><a href="https://doi.org/10.5281/zenodo.22965031" data-i18n="framingLink">Le détail, avec la vérification →</a></p>
-    <p class="framing" data-i18n-html="musiqueLien">Voir sa musique : <a href="musique-chladni.html">la page « Voir sa musique »</a> (en français).</p>
-    <p class="framing pv-lien" data-i18n-html="interfaceLien"><a href="musique-chladni.html?mode=defile#nouvelle-interface">Essayer la nouvelle interface</a></p>
-    <div class="encadre-gamme-modes" data-i18n-html="encadreGammeModes">
-      Une gamme est une combinaison de quatre bases. Pour onze des quinze, la fréquence
-      affichée est celle d'un mode de plaque qui dessine exactement la même figure ; pour
-      les quatre autres, c'est seulement la fréquence dominante de la figure. Le passage
-      d'un son entendu à une gamme reste une convention de la page.
-    </div>
     <div class="echelle-row" id="echelleRow">
       <span class="echelle-label" data-i18n="echelleLabel">Échelle</span>
       <button type="button" class="echelle-btn" data-echelle="proportionnelle" data-i18n="echelleProportionnelle">Proportionnelle</button>
@@ -360,6 +330,40 @@
         </div>
       </div>
     </div>
+  </div>
+
+  <div class="cym-note" id="cadrage">
+    <h2 data-i18n="cadrageHeading">Le cadre : un vocabulaire engendré, pas choisi</h2>
+      <p class="framing" data-i18n-html="framing1">
+        Le vocabulaire n'est pas choisi, il est <strong>engendré</strong>. Une seule opération
+        suffit — doubler l'écart d'une droite par rapport au centre du carré — et l'origine
+        n'est pas libre non plus : un niveau que le doublement laisse en place n'a pas
+        d'antécédent ailleurs qu'en lui-même, donc il ne peut pas être engendré et doit être
+        posé. Il y en a exactement deux, 0° et 120°, le second existant parce que 3 divise 12.
+        En partant de ces deux-là et en remontant le doublement, les écarts orthogonaux se
+        referment en deux étapes sur les 24 possibles, et les diagonaux en trois — losange
+        inscrit compris, qui appartient au vocabulaire sans être tracé.
+      </p>
+      <p class="framing" data-i18n="framing2">
+        Et ce vocabulaire engendré coïncide, droite par droite, avec les lignes de niveau
+        d'une seule fonction : cos(πx/3), coupée à sept hauteurs. Cette fonction est une
+        fonction propre exacte — pas une approximation — de deux systèmes physiques
+        différents. La correspondance n'est donc plus une ressemblance mesurée par
+        transformée de Fourier.
+      </p>
+      <p class="framing" data-i18n="framing3">
+        Ce qui reste hors de portée est dit plus bas, et il faut le lire : aucune mesure n'a
+        été faite, et sur les sept niveaux un seul est une ligne nodale.
+      </p>
+      <p class="framing"><a href="https://doi.org/10.5281/zenodo.22965031" data-i18n="framingLink">Le détail, avec la vérification →</a></p>
+      <p class="framing" data-i18n-html="musiqueLien">Voir sa musique : <a href="musique-chladni.html">la page « Voir sa musique »</a> (en français).</p>
+      <p class="framing pv-lien" data-i18n-html="interfaceLien"><a href="musique-chladni.html?mode=defile#nouvelle-interface">Essayer la nouvelle interface</a></p>
+      <div class="encadre-gamme-modes" data-i18n-html="encadreGammeModes">
+        Une gamme est une combinaison de quatre bases. Pour onze des quinze, la fréquence
+        affichée est celle d'un mode de plaque qui dessine exactement la même figure ; pour
+        les quatre autres, c'est seulement la fréquence dominante de la figure. Le passage
+        d'un son entendu à une gamme reste une convention de la page.
+      </div>
   </div>
 
   <div class="cym-note" id="sectionOnde">
@@ -500,10 +504,11 @@ const UI = {
     musiqueLien: "Voir sa musique : <a href=\"musique-chladni.html\">la page « Voir sa musique »</a> (en français).",
     interfaceLien: "<a href=\"musique-chladni.html?mode=defile#nouvelle-interface\">Essayer la nouvelle interface</a>",
     obsHeading: "Ce qu'on observe",
+    cadrageHeading: "Le cadre : un vocabulaire engendré, pas choisi",
     obs1: "Jouez un son pur ou activez le micro : la page cherche, parmi les quinze gammes, celle dont la fréquence est la plus proche du son entendu.",
     obs2: "La gamme retenue détermine le pavage affiché.",
     obs3: "Rien n'est mesuré sur une plaque réelle : la figure est un calcul. Voir « Ce qui n'est pas établi » plus bas.",
-    pageTitle: "Chladni — figures, gammes et fréquences",
+    pageTitle: "Cymatique — figures de Chladni, gammes et fréquences",
     framingLink: "Le détail, avec la vérification →",
     framing1: "Le vocabulaire n'est pas choisi, il est <strong>engendré</strong>. Une seule opération suffit — doubler l'écart d'une droite par rapport au centre du carré — et l'origine n'est pas libre non plus : un niveau que le doublement laisse en place n'a pas d'antécédent ailleurs qu'en lui-même, donc il ne peut pas être engendré et doit être posé. Il y en a exactement deux, 0° et 120°, le second existant parce que 3 divise 12. En partant de ces deux-là et en remontant le doublement, les écarts orthogonaux se referment en deux étapes sur les 24 possibles, et les diagonaux en trois — losange inscrit compris, qui appartient au vocabulaire sans être tracé.",
     framing2: "Et ce vocabulaire engendré coïncide, droite par droite, avec les lignes de niveau d'une seule fonction : cos(πx/3), coupée à sept hauteurs. Cette fonction est une fonction propre exacte — pas une approximation — d'une plaque carrée à bords guidés : exacte telle quelle pour les familles orthogonales, et par paire dégénérée (somme ou différence des modes (m, n) et (n, m), au sens de Colwell) pour les familles diagonales. La correspondance n'est donc plus une ressemblance mesurée par transformée de Fourier.",
@@ -578,10 +583,11 @@ const UI = {
     musiqueLien: "See your music: <a href=\"musique-chladni.html\">the page “Voir sa musique”</a> (in French).",
     interfaceLien: "<a href=\"en/see-your-music/?mode=defile#nouvelle-interface\">Try the new interface</a>",
     obsHeading: "What you observe",
+    cadrageHeading: "The frame: a generated vocabulary, not a chosen one",
     obs1: "Play a pure tone or enable the microphone: the page looks for the closest of the fifteen scales to the sound heard.",
     obs2: "The scale it retains determines the tiling shown.",
     obs3: "Nothing is measured on a real plate: the figure is a calculation. See “What is not established” below.",
-    pageTitle: "Chladni — figures, scales and frequencies",
+    pageTitle: "Cymatics — Chladni figures, scales and frequencies",
     framingLink: "The detail, with the verification →",
     framing1: "The vocabulary is not chosen, it is <strong>generated</strong>. One operation suffices — doubling a line's offset about the centre of the square — and the origin is not free either: a level the doubling leaves in place has no preimage outside itself, so it cannot be generated and must be posited. There are exactly two, 0° and 120°, the second existing because 3 divides 12. Starting from those two and running the doubling backwards, the orthogonal offsets close in two steps on all 24, and the diagonal ones in three — including the inscribed diamond, which belongs to the vocabulary without being drawn.",
     framing2: "And this generated vocabulary coincides, line for line, with the level curves of a single function: cos(πx/3), cut at seven heights. That function is an exact eigenfunction — not an approximation — of a square plate with guided edges: exact as such for the orthogonal families, and by degenerate pair (sum or difference of modes (m, n) and (n, m), in Colwell's sense) for the diagonal families. The correspondence is therefore no longer a resemblance measured by Fourier transform.",
@@ -656,10 +662,11 @@ const UI = {
     musiqueLien: "Ver tu música: <a href=\"musique-chladni.html\">la página «Voir sa musique»</a> (en francés).",
     interfaceLien: "<a href=\"es/ver-tu-musica/?mode=defile#nouvelle-interface\">Probar la nueva interfaz</a>",
     obsHeading: "Lo que se observa",
+    cadrageHeading: "El marco: un vocabulario engendrado, no elegido",
     obs1: "Reproduzca un tono puro o active el micrófono: la página busca, entre las quince escalas, la más cercana al sonido oído.",
     obs2: "La escala elegida determina el teselado mostrado.",
     obs3: "No se mide nada en una placa real: la figura es un cálculo. Véase «Lo que no está establecido» más abajo.",
-    pageTitle: "Chladni — escalas y frecuencias",
+    pageTitle: "Cimática — escalas y frecuencias de Chladni",
     framing: "La correspondencia que sigue es construida, no física: se basa en la frecuencia espacial dominante de cada escala, medida por transformada de Fourier — no en una ley que predijera lo que mostraría una placa o un agua en vibración. Una figura de Chladni depende de la geometría del recipiente, de su profundidad, de la tensión superficial; nada de lo que aparece aquí la sustituye. Si surge un parecido en ciertas frecuencias, es una observación digna de anotarse, no una prueba.",
     framingLink: "El detalle, con la verificación →",
     listeningHeading: "Escucha",
@@ -733,10 +740,11 @@ const UI = {
     musiqueLien: "ดูดนตรีของคุณ: <a href=\"musique-chladni.html\">หน้า «Voir sa musique»</a> (ภาษาฝรั่งเศส)",
     interfaceLien: "<a href=\"th/see-your-music/?mode=defile#nouvelle-interface\">ลองใช้อินเทอร์เฟซใหม่</a>",
     obsHeading: "สิ่งที่สังเกตได้",
+    cadrageHeading: "กรอบ: คำศัพท์ที่ถูกสร้างขึ้น ไม่ได้ถูกเลือก",
     obs1: "เล่นเสียงบริสุทธิ์หรือเปิดไมโครโฟน: หน้านี้จะหาสเกลที่ใกล้เคียงเสียงที่ได้ยินที่สุดในสิบห้าสเกล",
     obs2: "สเกลที่เลือกกำหนดลายปูที่แสดง",
     obs3: "ไม่มีการวัดบนแผ่นจริง: ภาพนี้เป็นผลจากการคำนวณ ดู «สิ่งที่ยังไม่ได้รับการพิสูจน์» ด้านล่าง",
-    pageTitle: "Chladni — บันไดเสียงและความถี่",
+    pageTitle: "ไซมาติกส์ — บันไดเสียงและความถี่ของ Chladni",
     framing: "ความสอดคล้องที่แสดงด้านล่างนี้เป็นสิ่งที่สร้างขึ้น ไม่ใช่ปรากฏการณ์ทางกายภาพ โดยอาศัยความถี่เชิงพื้นที่ที่เด่นของแต่ละบันไดเสียง วัดด้วยการแปลงฟูริเยร์ มิใช่กฎที่ทำนายว่าแผ่นสั่นหรือน้ำที่สั่นจะแสดงรูปใด ภาพคลาดนีขึ้นอยู่กับรูปทรงของภาชนะ ความลึก และแรงตึงผิว สิ่งที่แสดงที่นี่ไม่ได้แทนที่สิ่งเหล่านั้น หากพบความคล้ายคลึงที่ความถี่บางค่า ถือเป็นข้อสังเกตที่ควรบันทึกไว้ ไม่ใช่ข้อพิสูจน์",
     framingLink: "รายละเอียด พร้อมการตรวจสอบ →",
     listeningHeading: "การฟัง",
@@ -1352,19 +1360,18 @@ fetch('data/referent_bandes_v1.json')
 
     <nav class="nav-categories" aria-label="Pages du site">
       <details class="nav-cat">
-        <summary><span class="nav-cat-titre">Galeries</span><span class="nav-cat-nombre">4</span></summary>
+        <summary><span class="nav-cat-titre">Galeries</span><span class="nav-cat-nombre">3</span></summary>
         <ul>
-          <li><a href="galerie-animations.html"><span class="nav-cat-label">Galerie d'animations</span><span class="nav-cat-texte">Les animations des collections de fonds, en six groupes : à regarder, à prévisualiser, à télécharger en MP4.</span></a></li>
+          <li><a href="galerie-animations.html"><span class="nav-cat-label">Animations des collections</span><span class="nav-cat-texte">Les animations des collections de fonds, en six groupes : à regarder, à prévisualiser, à télécharger en MP4.</span></a></li>
           <li><a href="galerie-bicolore.html"><span class="nav-cat-label">Galerie bicolore</span><span class="nav-cat-texte">142 motifs bicolores engendrés par les axes et fermés sur le cube — maille, pavage, export.</span></a></li>
           <li><a href="galerie-patterns-unifies.html"><span class="nav-cat-label">Galerie tricolore</span><span class="nav-cat-texte">Patterns unifiés, engendrés par mélange de teintes — sélectionnez un motif pour voir son pavage.</span></a></li>
-          <li><a href="fonds-ecran.html"><span class="nav-cat-label">Défilé</span><span class="nav-cat-texte">Le Défilé enchaîne les motifs en plein écran, au rythme du son ou d’un minuteur réglable : choisissez une catégorie, puis lancez.</span></a></li>
         </ul>
       </details>
       <details class="nav-cat">
         <summary><span class="nav-cat-titre">Animations</span><span class="nav-cat-nombre">3</span></summary>
         <ul>
-          <li><a href="galerie-animations.html"><span class="nav-cat-label">Galerie d'animations</span><span class="nav-cat-texte">Les animations des collections de fonds, en six groupes : à regarder, à prévisualiser, à télécharger en MP4.</span></a></li>
-          <li><a href="fonds-ecran.html"><span class="nav-cat-label">Fond d'écran</span><span class="nav-cat-texte">Fonds d'écran textiles plein écran, réactifs au son ou en mode méditatif à rythme réglable.</span></a></li>
+          <li><a href="galerie-animations.html"><span class="nav-cat-label">Animations des collections</span><span class="nav-cat-texte">Les animations des collections de fonds, en six groupes : à regarder, à prévisualiser, à télécharger en MP4.</span></a></li>
+          <li><a href="fonds-ecran.html"><span class="nav-cat-label">Défilé</span><span class="nav-cat-texte">Le Défilé enchaîne les motifs en plein écran, au rythme du son ou d’un minuteur réglable : choisissez une catégorie, puis lancez.</span></a></li>
           <li><a href="musique-chladni.html"><span class="nav-cat-label">Voir sa musique</span><span class="nav-cat-texte">Choisissez un morceau, un fichier ou le micro : la page cherche le motif de La Livrée d’Hermès dont le spectre ressemble le plus à celui du son.</span></a></li>
         </ul>
       </details>
@@ -1385,7 +1392,7 @@ fetch('data/referent_bandes_v1.json')
           <li><a href="creation-bicolore-v2.html"><span class="nav-cat-label">Motifs bicolores v2</span><span class="nav-cat-texte">La seconde découpe des diagonales (YA/AY), vocabulaire et statuts du demi-décalage — à côté de l’outil v1.</span></a></li>
           <li><a href="encodeur.html"><span class="nav-cat-label">Encodeur</span><span class="nav-cat-texte">Encodage stéganographique géométrique par double référent, croix ansée et Jacquard.</span></a></li>
           <li><a href="carter-demo.html"><span class="nav-cat-label">Carter Random</span><span class="nav-cat-texte">Démo interactive : la grille et les référents dérivés de la clé.</span></a></li>
-          <li><a href="unified-patterns.html"><span class="nav-cat-label">Magic quadricolore</span><span class="nav-cat-texte">Les 64 motifs des hexagrammes, personnalisables et téléchargeables en haute résolution.</span></a></li>
+          <li><a href="unified-patterns.html"><span class="nav-cat-label">Unified Patterns</span><span class="nav-cat-texte">Les 64 motifs des hexagrammes, personnalisables et téléchargeables en haute résolution.</span></a></li>
           <li><a href="chladni.html" aria-current="page"><span class="nav-cat-label">Cymatique</span><span class="nav-cat-texte">Le pavage dont la fréquence spatiale se rapproche le plus du son que vous émettez.</span></a></li>
           <li><a href="outils.html"><span class="nav-cat-label">Outils</span><span class="nav-cat-texte">Tous les outils interactifs du site, réunis en un seul endroit.</span></a></li>
         </ul>

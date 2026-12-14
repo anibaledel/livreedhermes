@@ -38,9 +38,12 @@ for (const f of ['sitemap.xml', 'llms.txt', 'llms-full.txt']) if (existsSync(pat
 const LIENS = [['fonds-ecran.html', 'fr', 'musique-chladni.html'], ['en/wallpapers/index.html', 'en', 'en/see-your-music/'], ['es/fondos-de-pantalla/index.html', 'es', 'es/ver-tu-musica/'], ['th/wallpapers/index.html', 'th', 'th/see-your-music/'],
   ['chladni.html', 'fr', 'musique-chladni.html'], ['en/chladni/index.html', 'en', 'en/see-your-music/'], ['es/chladni/index.html', 'es', 'es/ver-tu-musica/'], ['th/chladni/index.html', 'th', 'th/see-your-music/']];
 const TEXTES = { fr: 'Essayer la nouvelle interface', en: 'Try the new interface', es: 'Probar la nueva interfaz', th: 'ลองใช้อินเทอร์เฟซใหม่' };
+// pages du Défilé : le lien se nomme (prompt 459, 14 déc. 2026), il ne dit plus « Essayer la nouvelle interface »
+const TEXTES_DEFILE = { fr: 'Autre interface : le Défilé dans « Voir sa musique »', en: 'Other interface: the Parade in “See your music”', es: 'Otra interfaz: el Desfile en «Ver tu música»', th: 'อินเทอร์เฟซอื่น: ขบวนใน «มองเห็นดนตรีของคุณ»' };
 for (const [f, l, cible] of LIENS) {
   const m = /<p class="[^"]*pv-lien[^"]*"[^>]*><a href="([^"]+)"[^>]*>([^<]+)<\/a><\/p>/.exec(lire(f));
-  ok(m && m[2] === TEXTES[l], `${f} : le lien « ${TEXTES[l]} » est là (${m && m[2]})`);
+  const attendu = /(^|\/)(fonds-ecran\.html|wallpapers|fondos-de-pantalla)/.test(f) ? TEXTES_DEFILE[l] : TEXTES[l];
+  ok(m && m[2] === attendu, `${f} : le lien « ${attendu} » est là (${m && m[2]})`);
   ok(m && m[1].replace(/^(\.\.\/)+/, '').startsWith(cible) && m[1].endsWith('?mode=defile#nouvelle-interface'), `${f} : le lien va à la page « Voir sa musique » de sa langue (${m && m[1]})`);
 }
 
