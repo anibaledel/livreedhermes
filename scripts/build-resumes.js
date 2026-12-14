@@ -129,12 +129,13 @@ function metaCitation(t, url) {
 // ---- pièces de page ----------------------------------------------------------------------------------------------
 
 const ZONES = (zone) => `<!-- @${zone}:start — engendré depuis includes/, ne pas éditer ici (voir scripts/build-header.js) -->\n<!-- @${zone}:end -->`;
-const DOCTYPE = (titre, desc, url, extra = '') => `<!DOCTYPE html><html lang="fr"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0">
+const ZONE_HREFLANG = '<!-- @hreflang:start — engendré depuis scripts/langues.js, ne pas éditer ici (voir scripts/build-header.js) -->\n<!-- @hreflang:end -->\n';
+const DOCTYPE = (titre, desc, url, extra = '', zoneHreflang = false) => `<!DOCTYPE html><html lang="fr"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>${esc(titre)}</title><meta name="description" content="${esc(desc)}">
 <link rel="canonical" href="${url}"><meta name="author" content="${esc(AUTEUR.nom)}">${extra}<link rel="stylesheet" href="/style.css"><link rel="stylesheet" href="/assets/resumes.css">
 <!-- @head-icons:start — engendré depuis includes/, ne pas éditer ici (voir scripts/build-header.js) -->
 <!-- @head-icons:end -->
-</head>
+${zoneHreflang ? ZONE_HREFLANG : ''}</head>
 <body>
 <div class="wrap">
 ${ZONES('header')}`;
