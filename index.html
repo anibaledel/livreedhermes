@@ -120,6 +120,8 @@
   .home-cta a:hover{ border-color:var(--gold); color:var(--gold); }
   .en-section{ max-width:840px; margin:40px auto 0; }
   .en-section h2{ font-weight:400; font-size:calc(14px + var(--fs-bump)); letter-spacing:.14em; text-transform:uppercase; color:var(--gold); text-align:center; margin:0 0 18px; }
+  .apps-bloc{ margin:0 0 28px; }
+  .apps-bloc h3{ font-size:calc(15px + var(--fs-bump)); font-weight:400; color:var(--gold); letter-spacing:.12em; text-transform:uppercase; text-align:center; margin:0 0 14px; }
   .apps-cartes{ display:grid; grid-template-columns:repeat(3, 1fr); gap:16px; }
   .app-carte{ display:flex; flex-direction:column; border:1px solid var(--line-strong); color:var(--dim); text-decoration:none; transition:border-color .12s ease, color .12s ease; }
   .app-carte img{ width:100%; height:150px; object-fit:contain; background:var(--panel); padding:12px; display:block; border-bottom:1px solid var(--line); box-sizing:border-box; }
@@ -226,18 +228,18 @@
   </div>
   </div>
 
-  <section class="en-section" id="applications">
-    <h2>Lancer les applications</h2>
-    <div class="apps-cartes">
-      <a class="app-carte" href="https://anibal-amiot.com/musique-chladni.html"><img src="assets/figure-chladni-exemple-j3-re.webp" alt="" width="360" height="360" loading="lazy"><div class="app-texte"><b>Voir sa musique</b><span>Choisissez un morceau, un fichier ou le micro : la page cherche le motif dont le spectre ressemble le plus à celui du son.</span></div></a>
-      <a class="app-carte" href="https://anibal-amiot.com/fonds-ecran.html"><img src="assets/nav-icons/fond-ecran.png" alt="" width="128" height="128" loading="lazy"><div class="app-texte"><b>Animer les motifs</b><span>Le Défilé enchaîne les motifs en plein écran, au rythme du son ou d’un minuteur réglable.</span></div></a>
-      <a class="app-carte" href="https://anibal-amiot.com/creation-motifs-yi-king.html"><img src="assets/nav-icons/creation-motifs.png" alt="" width="128" height="128" loading="lazy"><div class="app-texte"><b>Créer un motif</b><span>Composez vos propres motifs textiles à partir des 60 images du Yi King.</span></div></a>
-    </div>
-    <p class="apps-toutes"><a href="outils.html">Toutes les applications : la page Outils</a></p>
-  </section>
-
   <section class="en-section">
     <h2>Explorer</h2>
+  <div class="apps-bloc" id="applications">
+      <h3>Lancer les applications</h3>
+      <div class="apps-cartes">
+        <a class="app-carte" href="https://anibal-amiot.com/musique-chladni.html"><img src="assets/figure-chladni-exemple-j3-re.webp" alt="" width="360" height="360" loading="lazy"><div class="app-texte"><b>Voir sa musique</b><span>Choisissez un morceau, un fichier ou le micro : la page cherche le motif dont le spectre ressemble le plus à celui du son.</span></div></a>
+        <a class="app-carte" href="https://anibal-amiot.com/fonds-ecran.html"><img src="assets/nav-icons/fond-ecran.png" alt="" width="128" height="128" loading="lazy"><div class="app-texte"><b>Animer les motifs</b><span>Le Défilé enchaîne les motifs en plein écran, au rythme du son ou d’un minuteur réglable.</span></div></a>
+        <a class="app-carte" href="https://anibal-amiot.com/creation-motifs-yi-king.html"><img src="assets/nav-icons/creation-motifs.png" alt="" width="128" height="128" loading="lazy"><div class="app-texte"><b>Créer un motif</b><span>Composez vos propres motifs textiles à partir des 60 images du Yi King.</span></div></a>
+      </div>
+      <p class="apps-toutes"><a href="outils.html">Toutes les applications : la page Outils</a></p>
+    </div>
+
     <div class="en-cards">
       <!-- @carte-livre:start — engendré par scripts/build-langues.js, ne pas éditer ici -->
       <a class="en-card" href="https://anibal-amiot.com/fr/livre/"><b>Le livre</b><span>Lisez La Livrée d'Hermès en ligne, page par page, chapitre par chapitre, avec le PDF gratuit ; les sept autres éditions aussi.</span></a>
