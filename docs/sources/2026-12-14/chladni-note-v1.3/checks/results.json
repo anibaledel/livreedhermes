@@ -1,0 +1,207 @@
+{
+  "scope": "exact identities and finite coset/crossing checks; analytic lemma is not computationally proved",
+  "identities": {
+    "first_depth_exact_identities": 11,
+    "excluded_multishell_products": 4,
+    "mixed_exact_identities": 12
+  },
+  "crossing_configurations": [
+    {
+      "horizontal": false,
+      "other_diagonal": false,
+      "directions_in_pi_over_4": [
+        1,
+        2
+      ],
+      "gaps_in_pi_over_4": [
+        1,
+        3
+      ],
+      "compatible": false
+    },
+    {
+      "horizontal": true,
+      "other_diagonal": false,
+      "directions_in_pi_over_4": [
+        0,
+        1,
+        2
+      ],
+      "gaps_in_pi_over_4": [
+        1,
+        1,
+        2
+      ],
+      "compatible": false
+    },
+    {
+      "horizontal": false,
+      "other_diagonal": true,
+      "directions_in_pi_over_4": [
+        1,
+        2,
+        3
+      ],
+      "gaps_in_pi_over_4": [
+        1,
+        1,
+        2
+      ],
+      "compatible": false
+    },
+    {
+      "horizontal": true,
+      "other_diagonal": true,
+      "directions_in_pi_over_4": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "gaps_in_pi_over_4": [
+        1,
+        1,
+        1,
+        1
+      ],
+      "compatible": true
+    }
+  ],
+  "periods": [
+    {
+      "N": 2,
+      "generators": 4,
+      "orthogonal": 3,
+      "diagonal": 3,
+      "mixed": 5,
+      "total": 11,
+      "representatives_certified": 11
+    },
+    {
+      "N": 4,
+      "generators": 6,
+      "orthogonal": 5,
+      "diagonal": 5,
+      "mixed": 9,
+      "total": 19,
+      "representatives_certified": 19
+    },
+    {
+      "N": 6,
+      "generators": 8,
+      "orthogonal": 6,
+      "diagonal": 6,
+      "mixed": 10,
+      "total": 22,
+      "representatives_certified": 22
+    },
+    {
+      "N": 8,
+      "generators": 10,
+      "orthogonal": 7,
+      "diagonal": 7,
+      "mixed": 13,
+      "total": 27,
+      "representatives_certified": 27
+    },
+    {
+      "N": 10,
+      "generators": 12,
+      "orthogonal": 6,
+      "diagonal": 6,
+      "mixed": 10,
+      "total": 22,
+      "representatives_certified": 22
+    },
+    {
+      "N": 12,
+      "generators": 14,
+      "orthogonal": 10,
+      "diagonal": 10,
+      "mixed": 18,
+      "total": 38,
+      "representatives_certified": 38
+    },
+    {
+      "N": 14,
+      "generators": 16,
+      "orthogonal": 6,
+      "diagonal": 6,
+      "mixed": 10,
+      "total": 22,
+      "representatives_certified": 22
+    },
+    {
+      "N": 16,
+      "generators": 18,
+      "orthogonal": 9,
+      "diagonal": 9,
+      "mixed": 17,
+      "total": 35,
+      "representatives_certified": 35
+    },
+    {
+      "N": 18,
+      "generators": 20,
+      "orthogonal": 9,
+      "diagonal": 9,
+      "mixed": 15,
+      "total": 33,
+      "representatives_certified": 33
+    },
+    {
+      "N": 20,
+      "generators": 22,
+      "orthogonal": 10,
+      "diagonal": 10,
+      "mixed": 18,
+      "total": 38,
+      "representatives_certified": 38
+    },
+    {
+      "N": 22,
+      "generators": 24,
+      "orthogonal": 6,
+      "diagonal": 6,
+      "mixed": 10,
+      "total": 22,
+      "representatives_certified": 22
+    },
+    {
+      "N": 24,
+      "generators": 26,
+      "orthogonal": 14,
+      "diagonal": 14,
+      "mixed": 26,
+      "total": 54,
+      "representatives_certified": 54
+    },
+    {
+      "N": 26,
+      "generators": 28,
+      "orthogonal": 6,
+      "diagonal": 6,
+      "mixed": 10,
+      "total": 22,
+      "representatives_certified": 22
+    },
+    {
+      "N": 28,
+      "generators": 30,
+      "orthogonal": 10,
+      "diagonal": 10,
+      "mixed": 18,
+      "total": 38,
+      "representatives_certified": 38
+    },
+    {
+      "N": 30,
+      "generators": 32,
+      "orthogonal": 12,
+      "diagonal": 12,
+      "mixed": 20,
+      "total": 44,
+      "representatives_certified": 44
+    }
+  ]
+}

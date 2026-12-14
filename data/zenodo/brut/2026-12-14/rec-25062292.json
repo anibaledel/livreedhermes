@@ -1,0 +1,146 @@
+{
+ "created": "2026-12-11T17:27:14.297307+00:00",
+ "modified": "2026-12-11T17:40:47.640888+00:00",
+ "id": 25062292,
+ "conceptrecid": "24708406",
+ "doi": "10.5281/zenodo.25062292",
+ "conceptdoi": "10.5281/zenodo.24708406",
+ "doi_url": "https://doi.org/10.5281/zenodo.25062292",
+ "metadata": {
+  "title": "A Geometric One-Time Pad on Unified Grids: Passive Secrecy, Key Management and Replay Rejection",
+  "doi": "10.5281/zenodo.25062292",
+  "publication_date": "2026-12-10",
+  "description": "<p>A short note on a geometric one-time pad built on the unified three-colour 12 &times; 12 grids with four mirror axes. The parity code of Section 6 of the companion work carries six to eight bits per grid before half-shift pairs are identified; the protocol keeps one representative per pair and carries five to seven bits per grid. Adding a uniform secret mask word from the same code gives a one-time pad: for every message, the transmitted word is uniform over the code. The note states the model, proves passive secrecy for fresh, single-use masks, and specifies key management and replay rejection. Authentication uses HMAC-SHA-256 over canonical grids; it rejects substitution, reordering and changes of metadata, and it accepts the corrections that the code tolerates. The note does not claim computational security beyond the assumptions it lists.</p><p><strong>Author.</strong> Anibal Edelberto Amiot &mdash; ORCID 0009-0002-6414-9448 &mdash; <a href=\"https://anibal-amiot.com/\">anibal-amiot.com</a>.</p>\n<p>Page de présentation sur le site de l'auteur : <a href=\"https://anibal-amiot.com/travaux/geo-pad-note.html\">https://anibal-amiot.com/travaux/geo-pad-note.html</a></p>\n<p>Presentation page on the author's website: <a href=\"https://anibal-amiot.com/travaux/geo-pad-note.html\">https://anibal-amiot.com/travaux/geo-pad-note.html</a></p>",
+  "access_right": "open",
+  "creators": [
+   {
+    "name": "Amiot, Anibal Edelberto",
+    "affiliation": "Independent researcher",
+    "orcid": "0009-0002-6414-9448"
+   }
+  ],
+  "keywords": [
+   "one-time pad",
+   "GF(2)",
+   "parity codes",
+   "HMAC-SHA-256",
+   "three-colour grids",
+   "mirror symmetry"
+  ],
+  "related_identifiers": [
+   {
+    "identifier": "10.5281/zenodo.24708069",
+    "relation": "isSupplementTo",
+    "resource_type": "software",
+    "scheme": "doi"
+   },
+   {
+    "identifier": "https://anibal-amiot.com/travaux/geo-pad-note.html",
+    "relation": "isDocumentedBy",
+    "resource_type": "other",
+    "scheme": "url"
+   },
+   {
+    "identifier": "10.5281/zenodo.24708406",
+    "relation": "isVersionOf",
+    "resource_type": "publication-other",
+    "scheme": "doi"
+   },
+   {
+    "identifier": "10.5281/zenodo.24710144",
+    "relation": "isNewVersionOf",
+    "resource_type": "publication-other",
+    "scheme": "doi"
+   }
+  ],
+  "version": "4.1",
+  "language": "eng",
+  "resource_type": {
+   "title": "Other",
+   "type": "publication",
+   "subtype": "other"
+  },
+  "license": {
+   "id": "cc-by-nc-4.0"
+  },
+  "relations": {
+   "version": [
+    {
+     "index": 2,
+     "is_last": true,
+     "parent": {
+      "pid_type": "recid",
+      "pid_value": "24708406"
+     }
+    }
+   ]
+  },
+  "notes": "Licence changed to CC BY-NC 4.0 from this version. Earlier versions remain available under the licence they carried."
+ },
+ "title": "A Geometric One-Time Pad on Unified Grids: Passive Secrecy, Key Management and Replay Rejection",
+ "links": {
+  "self": "https://zenodo.org/api/records/25062292",
+  "self_html": "https://zenodo.org/records/25062292",
+  "preview_html": "https://zenodo.org/records/25062292?preview=1",
+  "doi": "https://doi.org/10.5281/zenodo.25062292",
+  "self_doi": "https://doi.org/10.5281/zenodo.25062292",
+  "self_doi_html": "https://zenodo.org/doi/10.5281/zenodo.25062292",
+  "reserve_doi": "https://zenodo.org/api/records/25062292/draft/pids/doi",
+  "parent": "https://zenodo.org/api/records/24708406",
+  "parent_html": "https://zenodo.org/records/24708406",
+  "parent_doi": "https://doi.org/10.5281/zenodo.24708406",
+  "parent_doi_html": "https://zenodo.org/doi/10.5281/zenodo.24708406",
+  "self_iiif_manifest": "https://zenodo.org/api/iiif/record:25062292/manifest",
+  "self_iiif_sequence": "https://zenodo.org/api/iiif/record:25062292/sequence/default",
+  "files": "https://zenodo.org/api/records/25062292/files",
+  "media_files": "https://zenodo.org/api/records/25062292/media-files",
+  "latest": "https://zenodo.org/api/records/25062292/versions/latest",
+  "latest_html": "https://zenodo.org/records/25062292/latest",
+  "versions": "https://zenodo.org/api/records/25062292/versions",
+  "draft": "https://zenodo.org/api/records/25062292/draft",
+  "access_links": "https://zenodo.org/api/records/25062292/access/links",
+  "access_grants": "https://zenodo.org/api/records/25062292/access/grants",
+  "access_users": "https://zenodo.org/api/records/25062292/access/users",
+  "access_request": "https://zenodo.org/api/records/25062292/access/request",
+  "access": "https://zenodo.org/api/records/25062292/access",
+  "communities": "https://zenodo.org/api/records/25062292/communities",
+  "communities-suggestions": "https://zenodo.org/api/records/25062292/communities-suggestions",
+  "request_deletion": "https://zenodo.org/api/records/25062292/request-deletion",
+  "file_modification": "https://zenodo.org/api/records/25062292/file-modification",
+  "quota_increase": "https://zenodo.org/api/records/25062292/quota-increase",
+  "requests": "https://zenodo.org/api/records/25062292/requests"
+ },
+ "updated": "2026-12-11T17:40:47.640888+00:00",
+ "recid": "25062292",
+ "revision": 4,
+ "files": [
+  {
+   "id": "db793941-81ed-4e05-90fe-f35fb5c6a8fc",
+   "key": "one-time-pad-note-v4-meta.docx",
+   "size": 129800,
+   "checksum": "md5:97ad25f900678c61665118984b0a19db",
+   "links": {
+    "self": "https://zenodo.org/api/records/25062292/files/one-time-pad-note-v4-meta.docx/content"
+   }
+  }
+ ],
+ "swh": {},
+ "owners": [
+  {
+   "id": "1839585"
+  }
+ ],
+ "status": "published",
+ "stats": {
+  "downloads": 15,
+  "unique_downloads": 15,
+  "views": 6,
+  "unique_views": 6,
+  "version_downloads": 0,
+  "version_unique_downloads": 0,
+  "version_unique_views": 0,
+  "version_views": 0
+ },
+ "state": "done",
+ "submitted": true
+}

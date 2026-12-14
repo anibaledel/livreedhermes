@@ -1,0 +1,145 @@
+{
+  "scope": "exact finite supporting-line and crossing checks, not a numerical search over eigenfunctions",
+  "witness_identities": {
+    "C_alternative_Neumann_K": 2,
+    "A_alternative_Dirichlet_K": 10,
+    "proof_of_positive_prefactors": "sin X sin Y > 0 on (0,pi)^2"
+  },
+  "periods": [
+    {
+      "N": 2,
+      "nonempty_masks_per_reading": 3,
+      "pure_interval_test_matches_coset": true,
+      "local_mixed": 5,
+      "periodic_mixed": 5,
+      "total_square": 11,
+      "extra": []
+    },
+    {
+      "N": 4,
+      "nonempty_masks_per_reading": 7,
+      "pure_interval_test_matches_coset": true,
+      "local_mixed": 9,
+      "periodic_mixed": 9,
+      "total_square": 19,
+      "extra": []
+    },
+    {
+      "N": 6,
+      "nonempty_masks_per_reading": 15,
+      "pure_interval_test_matches_coset": true,
+      "local_mixed": 10,
+      "periodic_mixed": 10,
+      "total_square": 22,
+      "extra": []
+    },
+    {
+      "N": 8,
+      "nonempty_masks_per_reading": 31,
+      "pure_interval_test_matches_coset": true,
+      "local_mixed": 13,
+      "periodic_mixed": 13,
+      "total_square": 27,
+      "extra": []
+    },
+    {
+      "N": 10,
+      "nonempty_masks_per_reading": 63,
+      "pure_interval_test_matches_coset": true,
+      "local_mixed": 10,
+      "periodic_mixed": 10,
+      "total_square": 22,
+      "extra": []
+    },
+    {
+      "N": 12,
+      "nonempty_masks_per_reading": 127,
+      "pure_interval_test_matches_coset": true,
+      "local_mixed": 18,
+      "periodic_mixed": 18,
+      "total_square": 38,
+      "extra": []
+    },
+    {
+      "N": 14,
+      "nonempty_masks_per_reading": 255,
+      "pure_interval_test_matches_coset": true,
+      "local_mixed": 10,
+      "periodic_mixed": 10,
+      "total_square": 22,
+      "extra": []
+    },
+    {
+      "N": 16,
+      "nonempty_masks_per_reading": 511,
+      "pure_interval_test_matches_coset": true,
+      "local_mixed": 17,
+      "periodic_mixed": 17,
+      "total_square": 35,
+      "extra": []
+    },
+    {
+      "N": 18,
+      "nonempty_masks_per_reading": 1023,
+      "pure_interval_test_matches_coset": true,
+      "local_mixed": 15,
+      "periodic_mixed": 15,
+      "total_square": 33,
+      "extra": []
+    },
+    {
+      "N": 20,
+      "nonempty_masks_per_reading": 2047,
+      "pure_interval_test_matches_coset": true,
+      "local_mixed": 18,
+      "periodic_mixed": 18,
+      "total_square": 38,
+      "extra": []
+    },
+    {
+      "N": 22,
+      "nonempty_masks_per_reading": 4095,
+      "pure_interval_test_matches_coset": true,
+      "local_mixed": 10,
+      "periodic_mixed": 10,
+      "total_square": 22,
+      "extra": []
+    },
+    {
+      "N": 24,
+      "nonempty_masks_per_reading": 8191,
+      "pure_interval_test_matches_coset": true,
+      "local_mixed": 26,
+      "periodic_mixed": 26,
+      "total_square": 54,
+      "extra": []
+    },
+    {
+      "N": 26,
+      "nonempty_masks_per_reading": 16383,
+      "pure_interval_test_matches_coset": true,
+      "local_mixed": 10,
+      "periodic_mixed": 10,
+      "total_square": 22,
+      "extra": []
+    },
+    {
+      "N": 28,
+      "nonempty_masks_per_reading": 32767,
+      "pure_interval_test_matches_coset": true,
+      "local_mixed": 18,
+      "periodic_mixed": 18,
+      "total_square": 38,
+      "extra": []
+    },
+    {
+      "N": 30,
+      "nonempty_masks_per_reading": 65535,
+      "pure_interval_test_matches_coset": true,
+      "local_mixed": 20,
+      "periodic_mixed": 20,
+      "total_square": 44,
+      "extra": []
+    }
+  ]
+}

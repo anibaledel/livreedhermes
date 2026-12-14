@@ -1,6 +1,6 @@
 {
  "format_version": "zenodo-miroir-v1",
- "recupere_le_utc": "2026-12-13T00:00:00+00:00",
+ "recupere_le_utc": "2026-12-14T00:00:00+00:00",
  "source": "https://zenodo.org/api/records/<id>",
  "_doc": "Reponses brutes de l'API Zenodo (zenodo-brut/) et vue normalisee. Recupere depuis le conteneur d'Anibal, zenodo.org etant refuse a l'environnement Claude Code. Les descriptions sont le texte d'Anibal : recopiees, non reformulees.",
  "depots": [
@@ -5966,6 +5966,115 @@
      "octets": 10656,
      "checksum": "md5:b6e2d819a5eb9a589ea0e706e86439fb",
      "lien": "https://zenodo.org/api/records/25018496/files/SHA256SUMS.txt/content"
+    }
+   ]
+  },
+  {
+   "titre_registre": "Complete-line sign patterns in square Laplace eigenspaces: a periodic Jacquard grammar",
+   "conceptDoi": "10.5281/zenodo.25181429",
+   "versionDoi_registre": "10.5281/zenodo.25181430",
+   "versionDoi_reel": "10.5281/zenodo.25181430",
+   "ecart": "aucun",
+   "id_version": 25181430,
+   "titre": "Complete-line sign patterns in square Laplace eigenspaces: a periodic Jacquard grammar",
+   "publication_date": "2026-12-14",
+   "version": "1.3",
+   "licence": "cc-by-nc-4.0",
+   "type": "Preprint",
+   "createurs": [
+    {
+     "nom": "Amiot, Anibal Edelberto",
+     "orcid": "0009-0002-6414-9448"
+    }
+   ],
+   "description_html": "<p>A line grammar originating in Jacquard pattern design selects complete levels of a cosine carrier in orthogonal and diagonal coordinates and combines their sign boundaries by parity. We classify those sign figures that agree inside the square with a real eigenfunction in one Dirichlet or Neumann eigenspace. Agreement inside the square is equivalent to the existence of a representative matching the prescribed periodic signs on the whole plane, although a given interior representative need not have that continuation. Complete-line rigidity, two periods of observed line positions and a half-period transport of crossings give a constructive criterion. The first four generators yield eleven realizable chords out of fifteen; for all complete levels of an even period N, the count is 3\\tau(N)+5\\tau(N/2). At inverse-doubling depth q, it is 8q+3. For the 38 realizable chords at N=12, we determine the admissible eigenvalue for each boundary condition and hence the minimum K: eighteen admit only Dirichlet data, seventeen only Neumann data and three admit both. Green's identity on nodal cells excludes the other boundary condition in the remaining cases. Exact Fourier and rational-geometry checks accompany the proofs. Physical models are discussed separately; no experiment is reported.</p><p>Claude (Anthropic) and GPT-6.2 Sol (OpenAI) were used for drafting, enumerations, proof checking and scripts; the author is responsible for the content. No tool is an author or co-author.</p><p>Reproduction: <code>python checks/verify.py --max-period 30 --output checks/results.json</code> (Python 3.10+, standard library only). Text, figures and data: CC BY-NC 4.0. Code: AGPL-3.0-only. This is a preprint; it has not been submitted to a journal.</p><p>Files: the manuscript and supplement (PDF, DOCX), the editable sources (manuscript-en.md, manuscript-en.tex), <code>figures.zip</code> and <code>checks.zip</code> (the folders figures/ and checks/ of the package, with their layout), README.md and SHA256SUMS.txt.</p>",
+   "description_texte": "A line grammar originating in Jacquard pattern design selects complete levels of a cosine carrier in orthogonal and diagonal coordinates and combines their sign boundaries by parity. We classify those sign figures that agree inside the square with a real eigenfunction in one Dirichlet or Neumann eigenspace. Agreement inside the square is equivalent to the existence of a representative matching the prescribed periodic signs on the whole plane, although a given interior representative need not have that continuation. Complete-line rigidity, two periods of observed line positions and a half-period transport of crossings give a constructive criterion. The first four generators yield eleven realizable chords out of fifteen; for all complete levels of an even period N, the count is 3\\tau(N)+5\\tau(N/2). At inverse-doubling depth q, it is 8q+3. For the 38 realizable chords at N=12, we determine the admissible eigenvalue for each boundary condition and hence the minimum K: eighteen admit only Dirichlet data, seventeen only Neumann data and three admit both. Green's identity on nodal cells excludes the other boundary condition in the remaining cases. Exact Fourier and rational-geometry checks accompany the proofs. Physical models are discussed separately; no experiment is reported.\n\nClaude (Anthropic) and GPT-6.2 Sol (OpenAI) were used for drafting, enumerations, proof checking and scripts; the author is responsible for the content. No tool is an author or co-author.\n\nReproduction: python checks/verify.py --max-period 30 --output checks/results.json (Python 3.10+, standard library only). Text, figures and data: CC BY-NC 4.0. Code: AGPL-3.0-only. This is a preprint; it has not been submitted to a journal.\n\nFiles: the manuscript and supplement (PDF, DOCX), the editable sources (manuscript-en.md, manuscript-en.tex), figures.zip and checks.zip (the folders figures/ and checks/ of the package, with their layout), README.md and SHA256SUMS.txt.",
+   "descriptions_additionnelles": [],
+   "titres_traduits": [],
+   "mots_cles": [
+    "nodal sets",
+    "square eigenfunctions",
+    "parity patterns",
+    "Chebyshev polynomials",
+    "Jacquard",
+    "Chladni figures",
+    "nodal domains",
+    "boundary conditions"
+   ],
+   "oeuvres_liees": [
+    {
+     "identifier": "10.5281/zenodo.22965031",
+     "relation": "isDerivedFrom",
+     "resource_type": "publication-other",
+     "scheme": "doi"
+    },
+    {
+     "identifier": "10.5281/zenodo.22722485",
+     "relation": "references",
+     "resource_type": "publication-book",
+     "scheme": "doi"
+    }
+   ],
+   "fichiers": [
+    {
+     "nom": "manuscript-en.pdf",
+     "octets": 681271,
+     "checksum": "md5:689f5e253ee463a190fc4cdade52238f",
+     "lien": "https://zenodo.org/api/records/25181430/files/manuscript-en.pdf/content"
+    },
+    {
+     "nom": "supplement-en.pdf",
+     "octets": 318416,
+     "checksum": "md5:015ee445f5f2210b66a9eaf8e64f70ed",
+     "lien": "https://zenodo.org/api/records/25181430/files/supplement-en.pdf/content"
+    },
+    {
+     "nom": "checks.zip",
+     "octets": 22656,
+     "checksum": "md5:6973f52f39180cf7e76fe50c8456bd59",
+     "lien": "https://zenodo.org/api/records/25181430/files/checks.zip/content"
+    },
+    {
+     "nom": "supplement-en.docx",
+     "octets": 21384,
+     "checksum": "md5:7dcd6a003ca7bcbe4411412c3d32e02d",
+     "lien": "https://zenodo.org/api/records/25181430/files/supplement-en.docx/content"
+    },
+    {
+     "nom": "SHA256SUMS.txt",
+     "octets": 2489,
+     "checksum": "md5:9c9de52757e7f163d512a4ef5dd35798",
+     "lien": "https://zenodo.org/api/records/25181430/files/SHA256SUMS.txt/content"
+    },
+    {
+     "nom": "manuscript-en.md",
+     "octets": 38268,
+     "checksum": "md5:50378a405b8bc62c0b75862ef9c75c31",
+     "lien": "https://zenodo.org/api/records/25181430/files/manuscript-en.md/content"
+    },
+    {
+     "nom": "figures.zip",
+     "octets": 177036,
+     "checksum": "md5:37db4d56536765c0340d0de9c479d215",
+     "lien": "https://zenodo.org/api/records/25181430/files/figures.zip/content"
+    },
+    {
+     "nom": "manuscript-en.tex",
+     "octets": 45785,
+     "checksum": "md5:4d3bcff5034a503ca02f49553bc66dea",
+     "lien": "https://zenodo.org/api/records/25181430/files/manuscript-en.tex/content"
+    },
+    {
+     "nom": "manuscript-en.docx",
+     "octets": 178830,
+     "checksum": "md5:5fde2a19dc017761573f0f14118eae6d",
+     "lien": "https://zenodo.org/api/records/25181430/files/manuscript-en.docx/content"
+    },
+    {
+     "nom": "README.md",
+     "octets": 3362,
+     "checksum": "md5:37058b266c8b856a67de483a47135fe1",
+     "lien": "https://zenodo.org/api/records/25181430/files/README.md/content"
     }
    ]
   }
