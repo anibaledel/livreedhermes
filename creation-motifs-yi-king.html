@@ -513,12 +513,23 @@
     <nav class="breadcrumb" aria-label="Fil d'Ariane">
       <a href="https://anibal-amiot.com/">Accueil</a><span class="sep">/</span><a href="https://anibal-amiot.com/outils.html">Outils</a><span class="sep">/</span><span aria-current="page">Créer un motif</span>
     </nav>
-    <h1>Création de motifs</h1>
+    <h1>Créer un motif</h1>
     <!-- @reponse:start — engendré par tools/appliquer_pages_questions.py -->
     <p class="reponse-directe">Pour transcrire les 64 hexagrammes du Yi King en motifs, on choisit deux des 60 images du Yi King : la page génère l'échiquier des 64 hexagrammes en motif textile (60 images, 6 niveaux, 360 calques).</p>
     <!-- @reponse:end -->
     <p id="txt-headerCounts">60 images, 6 niveaux, 360 calques</p>
     <p style="color:var(--dim);font-size:calc(12px + var(--fs-bump));font-family:Helvetica,Arial,sans-serif;margin:8px 0 0;"><a href="fr/motifs/" style="color:var(--gold);">Parcourir les 256 pages individuelles de motifs →</a></p>
+  </header>
+  </div>
+
+
+  <div class="cat-row" id="catRow"></div>
+  <div class="cat-intro" id="catIntro"></div>
+
+  <div id="pickArea"></div>
+  <div id="resultArea"></div>
+  <div id="detailArea"></div>
+<div class="livre-bas" id="le-livre">
     <div class="book-bar">
       <span class="dl-group">
         <a class="dl-label" href="fr/livre/" target="_blank" rel="noopener">Lire le livre</a>
@@ -577,16 +588,7 @@
       </span>
       <span class="dl-btn disabled" title="Bientôt disponible">Télécharger les 32 paires</span>
     </div>
-  </header>
-  </div>
-
-
-  <div class="cat-row" id="catRow"></div>
-  <div class="cat-intro" id="catIntro"></div>
-
-  <div id="pickArea"></div>
-  <div id="resultArea"></div>
-  <div id="detailArea"></div>
+</div>
 <!-- @editorial:start — bloc éditorial de l'outil (prompt 457), écrit à la main -->
 <section class="profile-section editorial-outil" id="a-propos-de-l-outil">
 <h2>Comment créer son motif du Yi King</h2>
@@ -686,19 +688,18 @@
 
     <nav class="nav-categories" aria-label="Pages du site">
       <details class="nav-cat">
-        <summary><span class="nav-cat-titre">Galeries</span><span class="nav-cat-nombre">4</span></summary>
+        <summary><span class="nav-cat-titre">Galeries</span><span class="nav-cat-nombre">3</span></summary>
         <ul>
-          <li><a href="galerie-animations.html"><span class="nav-cat-label">Galerie d'animations</span><span class="nav-cat-texte">Les animations des collections de fonds, en six groupes : à regarder, à prévisualiser, à télécharger en MP4.</span></a></li>
+          <li><a href="galerie-animations.html"><span class="nav-cat-label">Animations des collections</span><span class="nav-cat-texte">Les animations des collections de fonds, en six groupes : à regarder, à prévisualiser, à télécharger en MP4.</span></a></li>
           <li><a href="galerie-bicolore.html"><span class="nav-cat-label">Galerie bicolore</span><span class="nav-cat-texte">142 motifs bicolores engendrés par les axes et fermés sur le cube — maille, pavage, export.</span></a></li>
           <li><a href="galerie-patterns-unifies.html"><span class="nav-cat-label">Galerie tricolore</span><span class="nav-cat-texte">Patterns unifiés, engendrés par mélange de teintes — sélectionnez un motif pour voir son pavage.</span></a></li>
-          <li><a href="fonds-ecran.html"><span class="nav-cat-label">Défilé</span><span class="nav-cat-texte">Le Défilé enchaîne les motifs en plein écran, au rythme du son ou d’un minuteur réglable : choisissez une catégorie, puis lancez.</span></a></li>
         </ul>
       </details>
       <details class="nav-cat">
         <summary><span class="nav-cat-titre">Animations</span><span class="nav-cat-nombre">3</span></summary>
         <ul>
-          <li><a href="galerie-animations.html"><span class="nav-cat-label">Galerie d'animations</span><span class="nav-cat-texte">Les animations des collections de fonds, en six groupes : à regarder, à prévisualiser, à télécharger en MP4.</span></a></li>
-          <li><a href="fonds-ecran.html"><span class="nav-cat-label">Fond d'écran</span><span class="nav-cat-texte">Fonds d'écran textiles plein écran, réactifs au son ou en mode méditatif à rythme réglable.</span></a></li>
+          <li><a href="galerie-animations.html"><span class="nav-cat-label">Animations des collections</span><span class="nav-cat-texte">Les animations des collections de fonds, en six groupes : à regarder, à prévisualiser, à télécharger en MP4.</span></a></li>
+          <li><a href="fonds-ecran.html"><span class="nav-cat-label">Défilé</span><span class="nav-cat-texte">Le Défilé enchaîne les motifs en plein écran, au rythme du son ou d’un minuteur réglable : choisissez une catégorie, puis lancez.</span></a></li>
           <li><a href="musique-chladni.html"><span class="nav-cat-label">Voir sa musique</span><span class="nav-cat-texte">Choisissez un morceau, un fichier ou le micro : la page cherche le motif de La Livrée d’Hermès dont le spectre ressemble le plus à celui du son.</span></a></li>
         </ul>
       </details>
@@ -719,7 +720,7 @@
           <li><a href="creation-bicolore-v2.html"><span class="nav-cat-label">Motifs bicolores v2</span><span class="nav-cat-texte">La seconde découpe des diagonales (YA/AY), vocabulaire et statuts du demi-décalage — à côté de l’outil v1.</span></a></li>
           <li><a href="encodeur.html"><span class="nav-cat-label">Encodeur</span><span class="nav-cat-texte">Encodage stéganographique géométrique par double référent, croix ansée et Jacquard.</span></a></li>
           <li><a href="carter-demo.html"><span class="nav-cat-label">Carter Random</span><span class="nav-cat-texte">Démo interactive : la grille et les référents dérivés de la clé.</span></a></li>
-          <li><a href="unified-patterns.html"><span class="nav-cat-label">Magic quadricolore</span><span class="nav-cat-texte">Les 64 motifs des hexagrammes, personnalisables et téléchargeables en haute résolution.</span></a></li>
+          <li><a href="unified-patterns.html"><span class="nav-cat-label">Unified Patterns</span><span class="nav-cat-texte">Les 64 motifs des hexagrammes, personnalisables et téléchargeables en haute résolution.</span></a></li>
           <li><a href="chladni.html"><span class="nav-cat-label">Cymatique</span><span class="nav-cat-texte">Le pavage dont la fréquence spatiale se rapproche le plus du son que vous émettez.</span></a></li>
           <li><a href="outils.html"><span class="nav-cat-label">Outils</span><span class="nav-cat-texte">Tous les outils interactifs du site, réunis en un seul endroit.</span></a></li>
         </ul>

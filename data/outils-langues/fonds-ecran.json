@@ -37,31 +37,24 @@
    "source": "SANS SOURCE"
   },
   {
-   "fr": "\"name\": \"Fond d'écran\"",
-   "en": "\"name\": \"Wallpaper\"",
-   "es": "\"name\": \"Fondo de pantalla\"",
-   "th": "\"name\": \"วอลเปเปอร์\"",
-   "source": "nav-tiles (fonds-ecran, label) pour es et th ; SANS SOURCE pour en"
+   "fr": "\"name\": \"Défilé\"",
+   "en": "\"name\": \"Parade\"",
+   "es": "\"name\": \"Desfile\"",
+   "th": "\"name\": \"ขบวน\"",
+   "source": "nav-tiles (defile, label) ; décision du 14 déc. 2026 (Défilé)"
   },
   {
-   "fr": "<span aria-current=\"page\">Fond d'écran</span>",
-   "en": "<span aria-current=\"page\">Wallpaper</span>",
-   "es": "<span aria-current=\"page\">Fondo de pantalla</span>",
-   "th": "<span aria-current=\"page\">วอลเปเปอร์</span>",
-   "source": "nav-tiles (fonds-ecran, label) pour es et th ; SANS SOURCE pour en"
+   "fr": "<span aria-current=\"page\">Défilé</span>",
+   "en": "<span aria-current=\"page\">Parade</span>",
+   "es": "<span aria-current=\"page\">Desfile</span>",
+   "th": "<span aria-current=\"page\">ขบวน</span>",
+   "source": "nav-tiles (defile, label) ; décision du 14 déc. 2026 (Défilé)"
   },
   {
-   "fr": "<h1>Défilé et fonds d'écran</h1>",
-   "en": "<h1>Parade and wallpapers</h1>",
-   "es": "<h1>Desfile y fondos de pantalla</h1>",
-   "th": "<h1>ขบวนและวอลเปเปอร์</h1>",
-   "source": "SANS SOURCE (prompt 259 : le Défilé ; à relire)"
-  },
-  {
-   "fr": "Le Défilé enchaîne les motifs, au rythme réglable d'un minuteur (mode méditatif) ou au rythme du son. Choisissez une catégorie de motifs unifiés, puis lancez-la en plein écran.",
-   "en": "The Parade chains the patterns, at the adjustable pace of a timer (meditative mode) or to the rhythm of the sound. Choose a category of unified patterns, then start it full screen.",
-   "es": "El Desfile encadena los motivos, al ritmo regulable de un temporizador (modo meditativo) o al ritmo del sonido. Elija una categoría de motivos unificados y lánzela a pantalla completa.",
-   "th": "ขบวนจะต่อลวดลายไปเรื่อย ๆ ตามจังหวะที่ปรับได้ของตัวจับเวลา (โหมดสมาธิ) หรือตามจังหวะเสียง เลือกหมวดลวดลายรวม แล้วเริ่มแบบเต็มจอ",
+   "fr": "<h1>Défilé</h1>",
+   "en": "<h1>Parade</h1>",
+   "es": "<h1>Desfile</h1>",
+   "th": "<h1>ขบวน</h1>",
    "source": "SANS SOURCE (prompt 259 : le Défilé ; à relire)"
   },
   {
@@ -170,11 +163,11 @@
    "source": "chladni.html (clé musiqueLien) : même phrase, mêmes traductions"
   },
   {
-   "fr": "<a href=\"musique-chladni.html?mode=defile#nouvelle-interface\" style=\"color:var(--gold);\">Essayer la nouvelle interface</a>",
-   "en": "<a href=\"en/see-your-music/?mode=defile#nouvelle-interface\" style=\"color:var(--gold);\">Try the new interface</a>",
-   "es": "<a href=\"es/ver-tu-musica/?mode=defile#nouvelle-interface\" style=\"color:var(--gold);\">Probar la nueva interfaz</a>",
-   "th": "<a href=\"th/see-your-music/?mode=defile#nouvelle-interface\" style=\"color:var(--gold);\">ลองใช้อินเทอร์เฟซใหม่</a>",
-   "source": "prompt 211 (bloc 3) : un lien discret vers la nouvelle interface de « Voir sa musique » ; EN/ES de CC, TH à relire"
+   "fr": "<a href=\"musique-chladni.html?mode=defile#nouvelle-interface\" style=\"color:var(--gold);\">Autre interface : le Défilé dans « Voir sa musique »</a>",
+   "en": "<a href=\"en/see-your-music/?mode=defile#nouvelle-interface\" style=\"color:var(--gold);\">Other interface: the Parade in “See your music”</a>",
+   "es": "<a href=\"es/ver-tu-musica/?mode=defile#nouvelle-interface\" style=\"color:var(--gold);\">Otra interfaz: el Desfile en «Ver tu música»</a>",
+   "th": "<a href=\"th/see-your-music/?mode=defile#nouvelle-interface\" style=\"color:var(--gold);\">อินเทอร์เฟซอื่น: ขบวนใน «มองเห็นดนตรีของคุณ»</a>",
+   "source": "prompt 459 (14 déc. 2026) : le lien se nomme, il ne s'excuse plus d'être « nouveau » ; EN/ES/TH SANS SOURCE (à relire)"
   },
   {
    "fr": "Animation lente, pensée pour la photosensibilité : deux changements de motif sont toujours séparés d'au moins 0,8 s, quel que soit le réglage du rythme ; si votre appareil demande moins de mouvement, d'au moins 3 s et sans fondu. Vous pouvez l'arrêter à tout moment : bouton « Pause » ou « Quitter », ou touche Échap.",
@@ -182,6 +175,30 @@
    "es": "Animación lenta, pensada para la fotosensibilidad: dos cambios de motivo están siempre separados por al menos 0,8 s, sea cual sea el ajuste del ritmo; si su dispositivo pide menos movimiento, por al menos 3 s y sin fundido. Puede detenerla en cualquier momento: botón «Pausa» o «Salir», o tecla Esc.",
    "th": "แอนิเมชันช้า คำนึงถึงผู้ไวต่อแสง: การเปลี่ยนลวดลายสองครั้งห่างกันอย่างน้อย 0.8 วินาทีเสมอ ไม่ว่าจะตั้งจังหวะไว้เท่าใด หากอุปกรณ์ของคุณขอให้ลดการเคลื่อนไหว จะห่างอย่างน้อย 3 วินาทีและไม่มีการเฟด หยุดได้ทุกเมื่อ: ปุ่ม «หยุดชั่วคราว» หรือ «ออก» หรือปุ่ม Esc",
    "source": "SANS SOURCE (prompt 259 ; à relire)"
+  },
+  {
+   "fr": "Deux outils : <a href=\"#outilTricolore\">Tricolore</a> · <a href=\"#outilBicolore\">Bicolore</a>",
+   "en": "Two tools: <a href=\"#outilTricolore\">Three-colour</a> · <a href=\"#outilBicolore\">Two-colour</a>",
+   "es": "Dos herramientas: <a href=\"#outilTricolore\">Tricolor</a> · <a href=\"#outilBicolore\">Bicolor</a>",
+   "th": "สองเครื่องมือ: <a href=\"#outilTricolore\">สามสี</a> · <a href=\"#outilBicolore\">สองสี</a>",
+   "source": "prompt 459 : titres des deux outils (titreTricolore, titreBicolore) repris ; phrase SANS SOURCE"
+  },
+  {
+   "fr": "<h2 id=\"titreAutres\">Autres chemins et précisions</h2>",
+   "en": "<h2 id=\"titreAutres\">Other paths and details</h2>",
+   "es": "<h2 id=\"titreAutres\">Otros caminos y precisiones</h2>",
+   "th": "<h2 id=\"titreAutres\">เส้นทางอื่นและรายละเอียด</h2>",
+   "source": "SANS SOURCE (prompt 459 ; à relire)"
+  }
+ ],
+ "textes_retires": [
+  {
+   "fr": "Le Défilé enchaîne les motifs, au rythme réglable d'un minuteur (mode méditatif) ou au rythme du son. Choisissez une catégorie de motifs unifiés, puis lancez-la en plein écran.",
+   "en": "The Parade chains the patterns, at the adjustable pace of a timer (meditative mode) or to the rhythm of the sound. Choose a category of unified patterns, then start it full screen.",
+   "es": "El Desfile encadena los motivos, al ritmo regulable de un temporizador (modo meditativo) o al ritmo del sonido. Elija una categoría de motivos unificados y lánzela a pantalla completa.",
+   "th": "ขบวนจะต่อลวดลายไปเรื่อย ๆ ตามจังหวะที่ปรับได้ของตัวจับเวลา (โหมดสมาธิ) หรือตามจังหวะเสียง เลือกหมวดลวดลายรวม แล้วเริ่มแบบเต็มจอ",
+   "source": "SANS SOURCE (prompt 259 : le Défilé ; à relire)",
+   "motif": "doublon de la réponse directe (@reponse), retiré de fonds-ecran.html le 14 déc. 2026 (prompt 459)"
   }
  ]
 }

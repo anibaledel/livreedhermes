@@ -4,7 +4,7 @@
 // La barre « Trois portes » : un bouton par page sonore, avec sa ligne de rôle.
 //   Cymatique ........ « Explorer les figures »    (chladni.html)
 //   Voir sa musique .. « Visualiser une musique »  (musique-chladni.html)
-//   Fond d'écran ..... « Animer un pavage »        (fonds-ecran.html)   (sous-titres du 14 décembre 2026, prompt 459)
+//   Défilé ........... « Animer un pavage »        (fonds-ecran.html)   (sous-titres du 14 décembre 2026, prompt 459)
 // Elle vit dans ces trois pages seulement (ce n'est PAS un élément de la navigation engendrée par nav-tiles.js) :
 // chaque page porte <nav class="trois-portes" data-page="chladni|musique|fonds"></nav> sous son titre, et ce module la remplit.
 // La langue est celle de <html lang> et suit ses changements (chladni.html la change sans recharger). Une langue sans texte, ou un texte
@@ -25,17 +25,17 @@ const ADRESSES = {
   ja: { musique: '/ja/see-your-music/' },
 };
 export const TEXTES = {
-  fr: { titre: 'Les trois pages sonores', chladni: ['Cymatique', 'Explorer les figures'], musique: ['Voir sa musique', 'Visualiser une musique'], fonds: ['Fond d\'écran', 'Animer un pavage'] },
-  en: { titre: 'The three sound pages', chladni: ['Cymatics', 'Explore the figures'], musique: ['See your music', 'Visualise a piece of music'], fonds: ['Wallpaper', 'Animate a tiling'] },
-  es: { titre: 'Las tres páginas sonoras', chladni: ['Cimática', 'Explorar las figuras'], musique: ['Ver tu música', 'Visualizar una música'], fonds: ['Fondo de pantalla', 'Animar un teselado'] },
-  th: { titre: 'สามหน้าแห่งเสียง', chladni: ['ไซมาติกส์', 'สำรวจรูปทรง'], musique: ['มองเห็นดนตรีของคุณ', 'มองเห็นดนตรีเป็นภาพ'], fonds: ['วอลเปเปอร์', 'ทำให้ลายปูต่อเนื่องเคลื่อนไหว'] },
-  zh: { titre: '三个声音页面', chladni: ['音流学', '探索图形'], musique: ['看见你的音乐', '将音乐可视化'], fonds: ['壁纸', '让拼贴动起来'] },
-  ru: { titre: 'Три страницы о звуке', chladni: ['Киматика', 'Исследовать фигуры'], musique: ['Увидеть свою музыку', 'Визуализировать музыку'], fonds: ['Обои', 'Оживить мозаику'] },
-  pt: { titre: 'As três páginas sonoras', chladni: ['Cimática', 'Explorar as figuras'], musique: ['Ver a sua música', 'Visualizar uma música'], fonds: ['Fundos de ecrã', 'Animar um ladrilhamento'] },
-  de: { titre: 'Die drei Klangseiten', chladni: ['Kymatik', 'Die Figuren erkunden'], musique: ['Die eigene Musik sehen', 'Musik sichtbar machen'], fonds: ['Hintergrundbild', 'Ein Parkett animieren'] },
-  it: { titre: 'Le tre pagine sonore', chladni: ['Cimatica', 'Esplorare le figure'], musique: ['Vedere la propria musica', 'Visualizzare una musica'], fonds: ['Sfondo', 'Animare una pavimentazione'] },
-  ja: { titre: '音の3つのページ', chladni: ['キマティクス', '図形を探る'], musique: ['自分の音楽を見る', '音楽を可視化する'], fonds: ['壁紙', '敷き詰めを動かす'] },
-  hi: { titre: 'ध्वनि के तीन पृष्ठ', chladni: ['साइमैटिक्स', 'आकृतियाँ देखें'], musique: ['अपने संगीत को देखें', 'संगीत को दृश्य बनाएँ'], fonds: ['वॉलपेपर', 'टाइलिंग को चलायमान करें'] },
+  fr: { titre: 'Les trois pages sonores', chladni: ['Cymatique', 'Explorer les figures'], musique: ['Voir sa musique', 'Visualiser une musique'], fonds: ['Défilé', 'Animer un pavage'] },
+  en: { titre: 'The three sound pages', chladni: ['Cymatics', 'Explore the figures'], musique: ['See your music', 'Visualise a piece of music'], fonds: ['Parade', 'Animate a tiling'] },
+  es: { titre: 'Las tres páginas sonoras', chladni: ['Cimática', 'Explorar las figuras'], musique: ['Ver tu música', 'Visualizar una música'], fonds: ['Desfile', 'Animar un teselado'] },
+  th: { titre: 'สามหน้าแห่งเสียง', chladni: ['ไซมาติกส์', 'สำรวจรูปทรง'], musique: ['มองเห็นดนตรีของคุณ', 'มองเห็นดนตรีเป็นภาพ'], fonds: ['ขบวน', 'ทำให้ลายปูต่อเนื่องเคลื่อนไหว'] },
+  zh: { titre: '三个声音页面', chladni: ['音流学', '探索图形'], musique: ['看见你的音乐', '将音乐可视化'], fonds: ['游行', '让拼贴动起来'] },
+  ru: { titre: 'Три страницы о звуке', chladni: ['Киматика', 'Исследовать фигуры'], musique: ['Увидеть свою музыку', 'Визуализировать музыку'], fonds: ['Шествие', 'Оживить мозаику'] },
+  pt: { titre: 'As três páginas sonoras', chladni: ['Cimática', 'Explorar as figuras'], musique: ['Ver a sua música', 'Visualizar uma música'], fonds: ['Desfile', 'Animar um ladrilhamento'] },
+  de: { titre: 'Die drei Klangseiten', chladni: ['Kymatik', 'Die Figuren erkunden'], musique: ['Die eigene Musik sehen', 'Musik sichtbar machen'], fonds: ['Umzug', 'Ein Parkett animieren'] },
+  it: { titre: 'Le tre pagine sonore', chladni: ['Cimatica', 'Esplorare le figure'], musique: ['Vedere la propria musica', 'Visualizzare una musica'], fonds: ['Sfilata', 'Animare una pavimentazione'] },
+  ja: { titre: '音の3つのページ', chladni: ['キマティクス', '図形を探る'], musique: ['自分の音楽を見る', '音楽を可視化する'], fonds: ['パレード', '敷き詰めを動かす'] },
+  hi: { titre: 'ध्वनि के तीन पृष्ठ', chladni: ['साइमैटिक्स', 'आकृतियाँ देखें'], musique: ['अपने संगीत को देखें', 'संगीत को दृश्य बनाएँ'], fonds: ['जुलूस', 'टाइलिंग को चलायमान करें'] },
 };
 export const texte = (cle, langue) => (TEXTES[langue] && TEXTES[langue][cle]) || TEXTES.fr[cle];
 export const adresse = (porte, langue) => (ADRESSES[langue] && ADRESSES[langue][porte]) || ADRESSES.fr[porte];

@@ -47,7 +47,7 @@
   "itemListElement": [
     { "@type": "ListItem", "position": 1, "name": "Inicio", "item": "https://anibal-amiot.com/es/" },
     { "@type": "ListItem", "position": 2, "name": "Herramientas", "item": "https://anibal-amiot.com/es/herramientas/" },
-    { "@type": "ListItem", "position": 3, "name": "Fondo de pantalla", "item": "https://anibal-amiot.com/es/fondos-de-pantalla/" }
+    { "@type": "ListItem", "position": 3, "name": "Desfile", "item": "https://anibal-amiot.com/es/fondos-de-pantalla/" }
   ]
 }
 </script>
@@ -92,6 +92,12 @@
   .book-bar .dl-group a.dl-label:hover{ color:var(--gold); }
 
   /* --- écran de sélection (intégré au flux normal de la page, header/pied compris) --- */
+  .fondecran-securite{ font-size:calc(12px + var(--fs-bump)) !important; line-height:1.5 !important; margin-bottom:16px !important; text-align:left !important; }
+  .fondecran-saut a{ display:inline-block; padding:12px 10px; color:var(--gold); }
+  .fondecran-autres{ max-width:56ch; margin:40px auto 0; padding:0 16px; }
+  .fondecran-autres h2{ font-size:calc(18px + var(--fs-bump)); font-weight:400; color:var(--gold); margin:0 0 14px; }
+  .fondecran-autres p.fondecran-intro{ font-family:Helvetica,Arial,sans-serif; font-size:calc(12px + var(--fs-bump)); color:var(--dim); text-align:left; margin:0 0 14px; line-height:1.6; }
+  .fondecran-autres .pv-lien a, .fondecran-saut{ }
   #selectScreen p.fondecran-intro{font-family:Helvetica,Arial,sans-serif; font-size:calc(12px + var(--fs-bump)); color:var(--dim); max-width:56ch; text-align:center; margin:0 auto 28px; line-height:1.7;}
   .mod-options{
     max-width:560px; margin:32px auto 0; font-family:Helvetica,Arial,sans-serif; font-size:calc(12px + var(--fs-bump));
@@ -298,21 +304,17 @@
     <span class="corner tl"></span><span class="corner tr"></span><span class="corner bl"></span><span class="corner br"></span>
     <span class="corner2 tl2"></span><span class="corner2 tr2"></span><span class="corner2 bl2"></span><span class="corner2 br2"></span>
     <nav class="breadcrumb" aria-label="Ruta de navegación">
-      <a href="https://anibal-amiot.com/es/">Inicio</a><span class="sep">/</span><a href="https://anibal-amiot.com/es/herramientas/">Herramientas</a><span class="sep">/</span><span aria-current="page">Fondo de pantalla</span>
+      <a href="https://anibal-amiot.com/es/">Inicio</a><span class="sep">/</span><a href="https://anibal-amiot.com/es/herramientas/">Herramientas</a><span class="sep">/</span><span aria-current="page">Desfile</span>
     </nav>
     <div class="eyebrow" style="display:none;">La Livrée d'Hermès</div>
-    <h1>Desfile y fondos de pantalla</h1>
+    <h1>Desfile</h1>
     <nav class="trois-portes" data-page="fonds" aria-label="Les trois pages sonores"></nav>
-    <p style="color:var(--dim);font-size:calc(12px + var(--fs-bump));font-family:Helvetica,Arial,sans-serif;margin:0;">El Desfile encadena los motivos, al ritmo regulable de un temporizador (modo meditativo) o al ritmo del sonido. Elija una categoría de motivos unificados y lánzela a pantalla completa.</p>
   </header>
   </div>
 
 
 
-  <p class="fondecran-intro">Ver tu música: <a href="../../es/ver-tu-musica/" style="color:var(--gold);">la página «Voir sa musique»</a> (en francés).</p>
-  <p class="fondecran-intro pv-lien"><a href="../../es/ver-tu-musica/?mode=defile#nouvelle-interface" style="color:var(--gold);">Probar la nueva interfaz</a></p>
-
-  <p class="fondecran-intro">Dos herramientas, una debajo de la otra: la tricolor y luego la bicolor. Elija una categoría de motivos unificados; una vez lanzado, el teselado ocupa toda la pantalla y cambia al ritmo del sonido — el suyo (micrófono) o un archivo que usted proponga.</p>
+  <p class="fondecran-intro fondecran-saut">Dos herramientas: <a href="#outilTricolore">Tricolor</a> · <a href="#outilBicolore">Bicolor</a></p>
 
   <p class="fondecran-intro fondecran-securite">Animación lenta, pensada para la fotosensibilidad: dos cambios de motivo están siempre separados por al menos 0,8 s, sea cual sea el ajuste del ritmo; si su dispositivo pide menos movimiento, por al menos 3 s y sin fundido. Puede detenerla en cualquier momento: botón «Pausa» o «Salir», o tecla Esc.</p>
 
@@ -343,6 +345,12 @@
     </div>
     <div id="outilBicolorePlace"></div>
     <p class="lien-fixe"><a id="lienFondFixe" href="../../es/galeria-bicolor/#fondFixe">Fondo de pantalla fijo, en vectorial — galería bicolor</a></p>
+  </section>
+  <section class="fondecran-autres" id="autres-chemins" aria-labelledby="titreAutres">
+    <h2 id="titreAutres">Otros caminos y precisiones</h2>
+  <p class="fondecran-intro">Dos herramientas, una debajo de la otra: la tricolor y luego la bicolor. Elija una categoría de motivos unificados; una vez lanzado, el teselado ocupa toda la pantalla y cambia al ritmo del sonido — el suyo (micrófono) o un archivo que usted proponga.</p>
+  <p class="fondecran-intro">Ver tu música: <a href="../../es/ver-tu-musica/" style="color:var(--gold);">la página «Voir sa musique»</a> (en francés).</p>
+  <p class="fondecran-intro pv-lien"><a href="../../es/ver-tu-musica/?mode=defile#nouvelle-interface" style="color:var(--gold);">Otra interfaz: el Desfile en «Ver tu música»</a></p>
   </section>
 <section class="livre-fond" id="livre" aria-labelledby="titreLivre">
   <h2 id="titreLivre">Le livre et ses téléchargements</h2>
@@ -422,19 +430,18 @@
 
     <nav class="nav-categories" aria-label="Páginas del sitio">
       <details class="nav-cat">
-        <summary><span class="nav-cat-titre">Galerías</span><span class="nav-cat-nombre">4</span></summary>
+        <summary><span class="nav-cat-titre">Galerías</span><span class="nav-cat-nombre">3</span></summary>
         <ul>
           <li><a href="../../es/animaciones/"><span class="nav-cat-label">Galería de animaciones</span><span class="nav-cat-texte">Las animaciones de las colecciones de fondos, en seis grupos: para ver, previsualizar y descargar en MP4.</span></a></li>
           <li><a href="../../es/galeria-bicolor/"><span class="nav-cat-label">Galería bicolor</span><span class="nav-cat-texte">142 motivos bicolores generados por los ejes y cerrados sobre el cubo — grano de lectura, teselado, exportación.</span></a></li>
           <li><a href="../../es/galeria-tricolor/"><span class="nav-cat-label">Galería tricolor</span><span class="nav-cat-texte">Motivos unificados, generados por mezcla de matices — seleccione un motivo para ver su teselado.</span></a></li>
-          <li><a href="../../es/fondos-de-pantalla/"><span class="nav-cat-label">Desfile</span><span class="nav-cat-texte">El Desfile encadena los motivos a pantalla completa, al ritmo del sonido o de un temporizador regulable: elige una categoría y lánzalo.</span></a></li>
         </ul>
       </details>
       <details class="nav-cat" open>
         <summary><span class="nav-cat-titre">Animaciones</span><span class="nav-cat-nombre">3</span></summary>
         <ul>
           <li><a href="../../es/animaciones/"><span class="nav-cat-label">Galería de animaciones</span><span class="nav-cat-texte">Las animaciones de las colecciones de fondos, en seis grupos: para ver, previsualizar y descargar en MP4.</span></a></li>
-          <li><a href="../../es/fondos-de-pantalla/" aria-current="page"><span class="nav-cat-label">Fondo de pantalla</span><span class="nav-cat-texte">Fondos de pantalla textiles a pantalla completa, reactivos al sonido o en modo meditativo a ritmo regulable.</span></a></li>
+          <li><a href="../../es/fondos-de-pantalla/" aria-current="page"><span class="nav-cat-label">Desfile</span><span class="nav-cat-texte">El Desfile encadena los motivos a pantalla completa, al ritmo del sonido o de un temporizador regulable: elige una categoría y lánzalo.</span></a></li>
           <li><a href="../../es/ver-tu-musica/"><span class="nav-cat-label">Ver tu música</span><span class="nav-cat-texte">Elige una pieza, un archivo o el micrófono: la página busca el motivo de La Livrée d’Hermès cuyo espectro más se parece al del sonido.</span></a></li>
         </ul>
       </details>
@@ -455,7 +462,7 @@
           <li><a href="../../creation-bicolore-v2.html" hreflang="fr"><span class="nav-cat-label">Motivos bicolores v2 <span class="lien-langue">(francés)</span></span><span class="nav-cat-texte">El segundo corte de las diagonales (YA/AY), vocabulario y estados del semidesplazamiento — junto a la herramienta v1.</span></a></li>
           <li><a href="../../es/codificador/"><span class="nav-cat-label">Codificador</span><span class="nav-cat-texte">Codificación esteganográfica geométrica por doble referente, cruz ansada y Jacquard.</span></a></li>
           <li><a href="../../carter-demo.html" hreflang="fr"><span class="nav-cat-label">Carter Random <span class="lien-langue">(francés)</span></span><span class="nav-cat-texte">Demostración interactiva: la cuadrícula y los referentes derivados de la clave.</span></a></li>
-          <li><a href="../../es/motivos-unificados/"><span class="nav-cat-label">Magic quadricolore</span><span class="nav-cat-texte">Los 64 motivos de los hexagramas, personalizables y descargables en alta resolución.</span></a></li>
+          <li><a href="../../es/motivos-unificados/"><span class="nav-cat-label">Unified Patterns</span><span class="nav-cat-texte">Los 64 motivos de los hexagramas, personalizables y descargables en alta resolución.</span></a></li>
           <li><a href="../../es/chladni/"><span class="nav-cat-label">Cimática</span><span class="nav-cat-texte">El teselado cuya frecuencia espacial se acerca más al sonido que usted emite.</span></a></li>
           <li><a href="../../es/herramientas/"><span class="nav-cat-label">Herramientas</span><span class="nav-cat-texte">Todas las herramientas interactivas del sitio, reunidas en un solo lugar.</span></a></li>
         </ul>

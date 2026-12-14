@@ -45,14 +45,14 @@
         { "@type": "WebApplication", "name": "Motifs bicolores", "url": "https://anibal-amiot.com/bicolore.html" },
         { "@type": "WebApplication", "name": "Motifs bicolores v2", "url": "https://anibal-amiot.com/creation-bicolore-v2.html" },
         { "@type": "WebApplication", "name": "Unified Patterns", "url": "https://anibal-amiot.com/unified-patterns.html" },
-        { "@type": "WebApplication", "name": "Galerie", "url": "https://anibal-amiot.com/galerie-patterns-unifies.html" },
+        { "@type": "WebApplication", "name": "Galerie tricolore", "url": "https://anibal-amiot.com/galerie-patterns-unifies.html" },
         { "@type": "WebApplication", "name": "Galerie bicolore", "url": "https://anibal-amiot.com/galerie-bicolore.html" },
         { "@type": "WebApplication", "name": "Motifs SVG", "url": "https://anibal-amiot.com/telechargements.html" },
         { "@type": "WebApplication", "name": "Cymatique", "url": "https://anibal-amiot.com/chladni.html" },
-        { "@type": "WebApplication", "name": "Fond d'écran", "url": "https://anibal-amiot.com/fonds-ecran.html" },
+        { "@type": "WebApplication", "name": "Défilé", "url": "https://anibal-amiot.com/fonds-ecran.html" },
         { "@type": "WebApplication", "name": "Voir sa musique", "url": "https://anibal-amiot.com/musique-chladni.html" },
         { "@type": "WebApplication", "name": "Animations des collections", "url": "https://anibal-amiot.com/galerie-animations.html" },
-        { "@type": "WebApplication", "name": "Impression", "url": "https://anibal-amiot.com/360-calques.html" },
+        { "@type": "WebApplication", "name": "360 calques", "url": "https://anibal-amiot.com/360-calques.html" },
         { "@type": "WebApplication", "name": "Encodeur", "url": "https://anibal-amiot.com/encodeur.html" }
       ]
     }
@@ -94,6 +94,10 @@
   .article-card:hover h2{ color:var(--gold); }
   .article-cover{ width:100%; height:100px; object-fit:contain; background:var(--panel); padding:14px; display:block; border-bottom:1px solid var(--line); flex-shrink:0; }
   .article-card-body{ padding:12px 16px; display:flex; flex-direction:column; flex:1; min-height:0; }
+  .tools-cat{ max-width:1120px; margin:0 auto 36px; }
+  .tools-cat-titre{ font-size:calc(19px + var(--fs-bump)); font-weight:400; color:var(--gold); margin:0 0 14px; padding-bottom:8px; border-bottom:1px solid var(--line); }
+  .article-card h3{ font-size:calc(15.5px + var(--fs-bump)); font-weight:400; margin:0 0 8px; line-height:1.25; color:var(--white); }
+  .article-card:hover h3{ color:var(--gold); }
   .article-card h2{ font-size:calc(15.5px + var(--fs-bump)); font-weight:400; margin:0 0 8px; line-height:1.25; color:var(--white); }
   .article-excerpt{ color:var(--dim); font-size:calc(12.5px + var(--fs-bump)); line-height:1.55; margin:0; flex:1; min-height:0; }
 
@@ -229,99 +233,117 @@
   </div>
 
   <div class="tools-body">
-    <div class="article-grid">
-      <a class="article-card" href="creation-motifs-yi-king.html">
-        <img class="article-cover" src="assets/nav-icons/creation-motifs.png" alt="" width="128" height="128">
+    <section class="tools-cat" aria-labelledby="cat-son-animations">
+      <h2 class="tools-cat-titre" id="cat-son-animations">Son et animations</h2>
+      <div class="article-grid">
+      <a class="article-card" href="musique-chladni.html">
+        <img class="article-cover" src="assets/nav-icons/cymatique.png" alt="" width="128" height="128" loading="lazy">
         <div class="article-card-body">
-          <h2>Créer un motif</h2>
-          <p class="article-excerpt">Composez vos propres motifs textiles à partir des 60 images du Yi King.</p>
-        </div>
-      </a>
-      <a class="article-card" href="unified-patterns.html">
-        <img class="article-cover" src="assets/nav-icons/unified-patterns.png" alt="" width="128" height="128">
-        <div class="article-card-body">
-          <h2>Unified Patterns</h2>
-          <p class="article-excerpt">Les 64 motifs des hexagrammes, personnalisables et téléchargeables en haute résolution.</p>
-        </div>
-      </a>
-      <a class="article-card" href="galerie-patterns-unifies.html">
-        <img class="article-cover" src="assets/nav-icons/galerie.png" alt="" width="128" height="128">
-        <div class="article-card-body">
-          <h2>Galerie</h2>
-          <p class="article-excerpt">Patterns unifiés, engendrés par mélange de teintes — sélectionnez un motif pour voir son pavage.</p>
-        </div>
-      </a>
-      <a class="article-card" href="galerie-bicolore.html">
-        <img class="article-cover" src="assets/nav-icons/bicolore.png" alt="" width="128" height="128">
-        <div class="article-card-body">
-          <h2>Galerie bicolore</h2>
-          <p class="article-excerpt">Les 142 motifs bicolores qui ferment sur le cube, engendrés par les axes — sélectionnez un motif pour voir son pavage.</p>
-        </div>
-      </a>
-      <a class="article-card" href="telechargements.html">
-        <img class="article-cover" src="assets/nav-icons/motifs-svg.png" alt="" width="128" height="128">
-        <div class="article-card-body">
-          <h2>Motifs SVG</h2>
-          <p class="article-excerpt">Téléchargez les calques d'impression en 4 catégories de combinaisons de traits, au format SVG.</p>
-        </div>
-      </a>
-      <a class="article-card" href="bicolore.html">
-        <img class="article-cover" src="assets/nav-icons/bicolore.png" alt="" width="128" height="128">
-        <div class="article-card-body">
-          <h2>Motifs bicolores</h2>
-          <p class="article-excerpt">Composez une cellule 12×12 trait par trait, à partir des 15 familles bicolores.</p>
-        </div>
-      </a>
-      <a class="article-card" href="creation-bicolore-v2.html">
-        <img class="article-cover" src="assets/nav-icons/bicolore.png" alt="" width="128" height="128">
-        <div class="article-card-body">
-          <h2>Motifs bicolores v2</h2>
-          <p class="article-excerpt">La seconde découpe des diagonales (YA/AY) : angles, éléments, statuts du demi-décalage — à côté de l'outil v1.</p>
+          <h3>Voir sa musique</h3>
+          <p class="article-excerpt">Choisissez un morceau, un fichier ou le micro : la page cherche le motif de La Livrée d'Hermès qui lui ressemble et montre sa figure de Chladni.</p>
         </div>
       </a>
       <a class="article-card" href="chladni.html">
         <img class="article-cover" src="assets/nav-icons/cymatique.png" alt="" width="128" height="128">
         <div class="article-card-body">
-          <h2>Cymatique</h2>
+          <h3>Cymatique</h3>
           <p class="article-excerpt">Le pavage dont la fréquence spatiale se rapproche le plus du son que vous émettez.</p>
         </div>
       </a>
       <a class="article-card" href="fonds-ecran.html">
         <img class="article-cover" src="assets/nav-icons/fond-ecran.png" alt="" width="128" height="128" loading="lazy">
         <div class="article-card-body">
-          <h2>Fond d'écran</h2>
-          <p class="article-excerpt">Fonds d'écran textiles plein écran, réactifs au son ou en mode méditatif à rythme réglable.</p>
-        </div>
-      </a>
-      <a class="article-card" href="musique-chladni.html">
-        <img class="article-cover" src="assets/nav-icons/cymatique.png" alt="" width="128" height="128" loading="lazy">
-        <div class="article-card-body">
-          <h2>Voir sa musique</h2>
-          <p class="article-excerpt">Choisissez un morceau, un fichier ou le micro : la page cherche le motif de La Livrée d'Hermès qui lui ressemble et montre sa figure de Chladni.</p>
+          <h3>Défilé</h3>
+          <p class="article-excerpt">Le Défilé enchaîne les motifs en plein écran, au rythme du son ou d’un minuteur réglable : choisissez une catégorie, puis lancez.</p>
         </div>
       </a>
       <a class="article-card" href="galerie-animations.html">
         <img class="article-cover" src="assets/nav-icons/fond-ecran.png" alt="" width="128" height="128" loading="lazy">
         <div class="article-card-body">
-          <h2>Animations des collections</h2>
+          <h3>Animations des collections</h3>
           <p class="article-excerpt">Une animation fixe par collection de fonds : à regarder, à prévisualiser à une autre vitesse ou dans d'autres couleurs, à télécharger en MP4.</p>
+        </div>
+      </a>
+      </div>
+    </section>
+    <section class="tools-cat" aria-labelledby="cat-creation">
+      <h2 class="tools-cat-titre" id="cat-creation">Création</h2>
+      <div class="article-grid">
+      <a class="article-card" href="creation-motifs-yi-king.html">
+        <img class="article-cover" src="assets/nav-icons/creation-motifs.png" alt="" width="128" height="128">
+        <div class="article-card-body">
+          <h3>Créer un motif</h3>
+          <p class="article-excerpt">Composez vos propres motifs textiles à partir des 60 images du Yi King.</p>
+        </div>
+      </a>
+      <a class="article-card" href="bicolore.html">
+        <img class="article-cover" src="assets/nav-icons/bicolore.png" alt="" width="128" height="128">
+        <div class="article-card-body">
+          <h3>Motifs bicolores</h3>
+          <p class="article-excerpt">Composez une cellule 12×12 trait par trait, à partir des 15 familles bicolores.</p>
+        </div>
+      </a>
+      <a class="article-card" href="creation-bicolore-v2.html">
+        <img class="article-cover" src="assets/nav-icons/bicolore.png" alt="" width="128" height="128">
+        <div class="article-card-body">
+          <h3>Motifs bicolores v2</h3>
+          <p class="article-excerpt">La seconde découpe des diagonales (YA/AY) : angles, éléments, statuts du demi-décalage — à côté de l'outil v1.</p>
         </div>
       </a>
       <a class="article-card" href="360-calques.html">
         <img class="article-cover" src="assets/nav-icons/impression.png" alt="" width="128" height="128" loading="lazy">
         <div class="article-card-body">
-          <h2>Impression</h2>
+          <h3>360 calques</h3>
           <p class="article-excerpt">Tirez et téléchargez les calques d'impression, prêts à imprimer.</p>
         </div>
       </a>
+      </div>
+    </section>
+    <section class="tools-cat" aria-labelledby="cat-galeries">
+      <h2 class="tools-cat-titre" id="cat-galeries">Galeries et téléchargements</h2>
+      <div class="article-grid">
+      <a class="article-card" href="unified-patterns.html">
+        <img class="article-cover" src="assets/nav-icons/unified-patterns.png" alt="" width="128" height="128">
+        <div class="article-card-body">
+          <h3>Unified Patterns</h3>
+          <p class="article-excerpt">Les 64 motifs des hexagrammes, personnalisables et téléchargeables en haute résolution.</p>
+        </div>
+      </a>
+      <a class="article-card" href="galerie-patterns-unifies.html">
+        <img class="article-cover" src="assets/nav-icons/galerie.png" alt="" width="128" height="128">
+        <div class="article-card-body">
+          <h3>Galerie tricolore</h3>
+          <p class="article-excerpt">Patterns unifiés, engendrés par mélange de teintes — sélectionnez un motif pour voir son pavage.</p>
+        </div>
+      </a>
+      <a class="article-card" href="galerie-bicolore.html">
+        <img class="article-cover" src="assets/nav-icons/bicolore.png" alt="" width="128" height="128">
+        <div class="article-card-body">
+          <h3>Galerie bicolore</h3>
+          <p class="article-excerpt">Les 142 motifs bicolores qui ferment sur le cube, engendrés par les axes — sélectionnez un motif pour voir son pavage.</p>
+        </div>
+      </a>
+      <a class="article-card" href="telechargements.html">
+        <img class="article-cover" src="assets/nav-icons/motifs-svg.png" alt="" width="128" height="128">
+        <div class="article-card-body">
+          <h3>Motifs SVG</h3>
+          <p class="article-excerpt">Téléchargez les calques d'impression en 4 catégories de combinaisons de traits, au format SVG.</p>
+        </div>
+      </a>
+      </div>
+    </section>
+    <section class="tools-cat" aria-labelledby="cat-encodage">
+      <h2 class="tools-cat-titre" id="cat-encodage">Encodage</h2>
+      <div class="article-grid">
       <a class="article-card" href="encodeur.html">
         <img class="article-cover" src="assets/nav-icons/encodeur.png" alt="" width="128" height="128" loading="lazy">
         <div class="article-card-body">
-          <h2>Encodeur</h2>
+          <h3>Encodeur</h3>
           <p class="article-excerpt">Encodage stéganographique géométrique par double référent, croix ansée et Jacquard.</p>
         </div>
       </a>
-    </div>
+      </div>
+    </section>
   </div>
 
   </main>
@@ -340,19 +362,18 @@
 
     <nav class="nav-categories" aria-label="Pages du site">
       <details class="nav-cat">
-        <summary><span class="nav-cat-titre">Galeries</span><span class="nav-cat-nombre">4</span></summary>
+        <summary><span class="nav-cat-titre">Galeries</span><span class="nav-cat-nombre">3</span></summary>
         <ul>
-          <li><a href="galerie-animations.html"><span class="nav-cat-label">Galerie d'animations</span><span class="nav-cat-texte">Les animations des collections de fonds, en six groupes : à regarder, à prévisualiser, à télécharger en MP4.</span></a></li>
+          <li><a href="galerie-animations.html"><span class="nav-cat-label">Animations des collections</span><span class="nav-cat-texte">Les animations des collections de fonds, en six groupes : à regarder, à prévisualiser, à télécharger en MP4.</span></a></li>
           <li><a href="galerie-bicolore.html"><span class="nav-cat-label">Galerie bicolore</span><span class="nav-cat-texte">142 motifs bicolores engendrés par les axes et fermés sur le cube — maille, pavage, export.</span></a></li>
           <li><a href="galerie-patterns-unifies.html"><span class="nav-cat-label">Galerie tricolore</span><span class="nav-cat-texte">Patterns unifiés, engendrés par mélange de teintes — sélectionnez un motif pour voir son pavage.</span></a></li>
-          <li><a href="fonds-ecran.html"><span class="nav-cat-label">Défilé</span><span class="nav-cat-texte">Le Défilé enchaîne les motifs en plein écran, au rythme du son ou d’un minuteur réglable : choisissez une catégorie, puis lancez.</span></a></li>
         </ul>
       </details>
       <details class="nav-cat">
         <summary><span class="nav-cat-titre">Animations</span><span class="nav-cat-nombre">3</span></summary>
         <ul>
-          <li><a href="galerie-animations.html"><span class="nav-cat-label">Galerie d'animations</span><span class="nav-cat-texte">Les animations des collections de fonds, en six groupes : à regarder, à prévisualiser, à télécharger en MP4.</span></a></li>
-          <li><a href="fonds-ecran.html"><span class="nav-cat-label">Fond d'écran</span><span class="nav-cat-texte">Fonds d'écran textiles plein écran, réactifs au son ou en mode méditatif à rythme réglable.</span></a></li>
+          <li><a href="galerie-animations.html"><span class="nav-cat-label">Animations des collections</span><span class="nav-cat-texte">Les animations des collections de fonds, en six groupes : à regarder, à prévisualiser, à télécharger en MP4.</span></a></li>
+          <li><a href="fonds-ecran.html"><span class="nav-cat-label">Défilé</span><span class="nav-cat-texte">Le Défilé enchaîne les motifs en plein écran, au rythme du son ou d’un minuteur réglable : choisissez une catégorie, puis lancez.</span></a></li>
           <li><a href="musique-chladni.html"><span class="nav-cat-label">Voir sa musique</span><span class="nav-cat-texte">Choisissez un morceau, un fichier ou le micro : la page cherche le motif de La Livrée d’Hermès dont le spectre ressemble le plus à celui du son.</span></a></li>
         </ul>
       </details>
@@ -373,7 +394,7 @@
           <li><a href="creation-bicolore-v2.html"><span class="nav-cat-label">Motifs bicolores v2</span><span class="nav-cat-texte">La seconde découpe des diagonales (YA/AY), vocabulaire et statuts du demi-décalage — à côté de l’outil v1.</span></a></li>
           <li><a href="encodeur.html"><span class="nav-cat-label">Encodeur</span><span class="nav-cat-texte">Encodage stéganographique géométrique par double référent, croix ansée et Jacquard.</span></a></li>
           <li><a href="carter-demo.html"><span class="nav-cat-label">Carter Random</span><span class="nav-cat-texte">Démo interactive : la grille et les référents dérivés de la clé.</span></a></li>
-          <li><a href="unified-patterns.html"><span class="nav-cat-label">Magic quadricolore</span><span class="nav-cat-texte">Les 64 motifs des hexagrammes, personnalisables et téléchargeables en haute résolution.</span></a></li>
+          <li><a href="unified-patterns.html"><span class="nav-cat-label">Unified Patterns</span><span class="nav-cat-texte">Les 64 motifs des hexagrammes, personnalisables et téléchargeables en haute résolution.</span></a></li>
           <li><a href="chladni.html"><span class="nav-cat-label">Cymatique</span><span class="nav-cat-texte">Le pavage dont la fréquence spatiale se rapproche le plus du son que vous émettez.</span></a></li>
           <li><a href="outils.html" aria-current="page"><span class="nav-cat-label">Outils</span><span class="nav-cat-texte">Tous les outils interactifs du site, réunis en un seul endroit.</span></a></li>
         </ul>

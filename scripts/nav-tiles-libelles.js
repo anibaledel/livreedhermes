@@ -466,32 +466,32 @@ const TUILES_I18N = {
   },
   'quadricolore': {
     es: {
-      label: "Magic quadricolore", // nom propre gardé tel quel, comme en EN (scripts/nav-tiles.js:66) ; le site traduit dit encore « Unified Patterns »
+      label: "Unified Patterns", // nom propre gardé tel quel, comme en EN ; décision du 14 déc. 2026 : la page est tricolore, « Magic quadricolore » était une erreur
       excerpt: "Los 64 motivos de los hexagramas, personalizables y descargables en alta resolución.", // SANS SOURCE
     },
     th: {
-      label: "Magic quadricolore", // nom propre gardé tel quel, comme en EN (scripts/nav-tiles.js:66) ; le site traduit dit encore « Unified Patterns »
+      label: "Unified Patterns", // nom propre gardé tel quel, comme en EN ; décision du 14 déc. 2026 : la page est tricolore, « Magic quadricolore » était une erreur
       excerpt: "ลวดลาย 64 แบบของฉักลักษณ์ ปรับแต่งได้และดาวน์โหลดได้ในความละเอียดสูง", // SANS SOURCE
     },
     zh: {
-      label: "Magic quadricolore", // nom propre gardé tel quel, comme en EN (scripts/nav-tiles.js:66) ; le site traduit dit encore « Unified Patterns »
+      label: "Unified Patterns", // nom propre gardé tel quel, comme en EN ; décision du 14 déc. 2026 : la page est tricolore, « Magic quadricolore » était une erreur
       excerpt: "64 卦对应的 64 种图案，可自定义，并可下载高分辨率文件。", // zh/tools/index.html:230 (sans « （法文页面） »)
     },
     ru: {
-      label: "Magic quadricolore", // nom propre gardé tel quel, comme en EN (scripts/nav-tiles.js:66) ; le site traduit dit encore « Unified Patterns »
+      label: "Unified Patterns", // nom propre gardé tel quel, comme en EN ; décision du 14 déc. 2026 : la page est tricolore, « Magic quadricolore » était une erreur
       excerpt: "64 узора гексаграмм: их можно настроить и скачать в высоком разрешении.", // ru/tools/index.html:175
     },
     pt: {
-      label: "Magic quadricolore", // nom propre gardé tel quel, comme en EN (scripts/nav-tiles.js:66) ; le site traduit dit encore « Unified Patterns »
+      label: "Unified Patterns", // nom propre gardé tel quel, comme en EN ; décision du 14 déc. 2026 : la page est tricolore, « Magic quadricolore » était une erreur
       excerpt: "Os 64 padrões dos hexagramas, personalizáveis e descarregáveis em alta resolução.", // pt/tools/index.html:175
     },
     hi: {
-      label: "Magic quadricolore", // nom propre gardé tel quel, comme en EN (scripts/nav-tiles.js:66) ; le site traduit dit encore « Unified Patterns »
+      label: "Unified Patterns", // nom propre gardé tel quel, comme en EN ; décision du 14 déc. 2026 : la page est tricolore, « Magic quadricolore » était une erreur
       excerpt: "हेक्साग्रामों के 64 पैटर्न, अनुकूलन योग्य और उच्च रिज़ॉल्यूशन में डाउनलोड योग्य।", // hi/tools/index.html:175
     },
-    de: { label: "Magic quadricolore", excerpt: "Die 64 Hexagramm-Muster, anpassbar und in hoher Auflösung herunterladbar." }, // SANS SOURCE (IA, à relire : docs/relecture-langues/)
-    it: { label: "Magic quadricolore", excerpt: "I 64 motivi degli esagrammi, personalizzabili e scaricabili in alta risoluzione." }, // SANS SOURCE (IA, à relire : docs/relecture-langues/)
-    ja: { label: "Magic quadricolore", excerpt: "64卦の紋様。カスタマイズでき、高解像度でダウンロードできます。" }, // SANS SOURCE (IA, à relire : docs/relecture-langues/)
+    de: { label: "Unified Patterns", excerpt: "Die 64 Hexagramm-Muster, anpassbar und in hoher Auflösung herunterladbar." }, // SANS SOURCE (IA, à relire : docs/relecture-langues/)
+    it: { label: "Unified Patterns", excerpt: "I 64 motivi degli esagrammi, personalizzabili e scaricabili in alta risoluzione." }, // SANS SOURCE (IA, à relire : docs/relecture-langues/)
+    ja: { label: "Unified Patterns", excerpt: "64卦の紋様。カスタマイズでき、高解像度でダウンロードできます。" }, // SANS SOURCE (IA, à relire : docs/relecture-langues/)
   },
   'galerie-tricolore': {
     es: {
