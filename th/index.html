@@ -50,6 +50,14 @@
   .home-cta a{ border:1px solid var(--red); color:var(--red); text-decoration:none; font-size:calc(12px + var(--fs-bump)); letter-spacing:.08em; text-transform:uppercase; padding:12px 22px; }
   .home-cta a.secondaire{ border-color:var(--gold); color:var(--gold); }
   .home-cta a:hover{ border-color:var(--gold); color:var(--gold); }
+  .home-acces{ display:flex; justify-content:center; align-items:center; gap:12px; flex-wrap:wrap; margin:14px 0 4px; }
+  .home-acces a.travaux{ border:1px solid var(--gold); color:var(--gold); text-decoration:none; font-size:calc(14px + var(--fs-bump)); letter-spacing:.08em; text-transform:uppercase; padding:12px 26px; font-weight:bold; }
+  .home-acces a.travaux:hover{ background:var(--gold); color:#000; }
+  .home-recherche{ display:flex; gap:6px; }
+  .home-recherche input[type=search]{ min-width:0; width:min(280px,60vw); padding:11px 12px; background:transparent; border:1px solid var(--dim); color:inherit; font:inherit; font-size:calc(13px + var(--fs-bump)); }
+  .home-recherche button{ padding:11px 16px; background:transparent; border:1px solid var(--gold); color:var(--gold); font:inherit; font-size:calc(12px + var(--fs-bump)); letter-spacing:.08em; text-transform:uppercase; cursor:pointer; }
+  .home-recherche button:hover,.home-acces a.travaux:focus-visible{ background:var(--gold); color:#000; }
+  .sr-only{ position:absolute; width:1px; height:1px; overflow:hidden; clip:rect(0 0 0 0); white-space:nowrap; }
   .en-section{ max-width:840px; margin:40px auto 0; }
   .en-section h2{ font-weight:400; font-size:calc(14px + var(--fs-bump)); letter-spacing:.14em; text-transform:uppercase; color:var(--gold); text-align:center; margin:0 0 18px; }
   .en-cards{ display:grid; grid-template-columns:repeat(auto-fill, minmax(240px, 1fr)); gap:12px; }
@@ -127,6 +135,14 @@
     <div class="home-cta">
       <a href="https://anibal-amiot.com/th/book/">อ่านหนังสือออนไลน์</a>
       <a href="https://anibal-amiot.com/book-viewer/la-livree-d-hermes-anibal-amiot-th.pdf" download class="secondaire">ดาวน์โหลด PDF (TH, 13 MB)</a>
+    </div>
+    <div class="home-acces">
+      <a class="travaux" href="works/">ผลงาน: คลังเอกสาร สคริปต์ ข้อมูล</a>
+      <form class="home-recherche" role="search" action="search/" method="get">
+        <label for="home-q" class="sr-only">ค้นหาในเว็บไซต์ (ตำราหลัก เฮกซะแกรม ลวดลาย อภิธานศัพท์ บทความ)</label>
+        <input id="home-q" type="search" name="q" placeholder="ค้นหาในเว็บไซต์" autocomplete="off">
+        <button type="submit">ค้นหา</button>
+      </form>
     </div>
   </div>
   </div>

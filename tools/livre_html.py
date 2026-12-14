@@ -210,7 +210,8 @@ QUEUE_ALT = {'fr': 'carré magique, stéganographie, cryptologie', 'en': 'magic 
 
 
 def alt_image(langue, leg):
-    return f"{leg} — {QUEUE_ALT[langue]}" if leg and langue in QUEUE_ALT else leg
+    # décision de l'auteur, 14 décembre 2026 : l'alt décrit l'image et rien d'autre (QUEUE_ALT n'est plus posée)
+    return leg
 
 
 def page(langue, ch, chapitres, codes, legendes, textes, n_pdf):
