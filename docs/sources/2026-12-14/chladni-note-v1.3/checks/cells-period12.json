@@ -1,0 +1,803 @@
+{
+  "scope": "exact polygon cells, exterior edges distinguished from point contacts",
+  "exceptions": [
+    1,
+    11,
+    21
+  ],
+  "cells": [
+    {
+      "id": 1,
+      "cell_count": 4,
+      "cells_without_exterior_edge": 0,
+      "cells_with_exterior_edge": 4,
+      "interior_witness": null
+    },
+    {
+      "id": 2,
+      "cell_count": 25,
+      "cells_without_exterior_edge": 9,
+      "cells_with_exterior_edge": 16,
+      "interior_witness": [
+        [
+          "7/8",
+          "7/8"
+        ],
+        [
+          "5/8",
+          "7/8"
+        ],
+        [
+          "5/8",
+          "5/8"
+        ],
+        [
+          "7/8",
+          "5/8"
+        ]
+      ]
+    },
+    {
+      "id": 3,
+      "cell_count": 36,
+      "cells_without_exterior_edge": 16,
+      "cells_with_exterior_edge": 20,
+      "interior_witness": [
+        [
+          "5/6",
+          "5/6"
+        ],
+        [
+          "2/3",
+          "5/6"
+        ],
+        [
+          "2/3",
+          "2/3"
+        ],
+        [
+          "5/6",
+          "2/3"
+        ]
+      ]
+    },
+    {
+      "id": 4,
+      "cell_count": 169,
+      "cells_without_exterior_edge": 121,
+      "cells_with_exterior_edge": 48,
+      "interior_witness": [
+        [
+          "23/24",
+          "23/24"
+        ],
+        [
+          "7/8",
+          "23/24"
+        ],
+        [
+          "7/8",
+          "7/8"
+        ],
+        [
+          "23/24",
+          "7/8"
+        ]
+      ]
+    },
+    {
+      "id": 5,
+      "cell_count": 9,
+      "cells_without_exterior_edge": 1,
+      "cells_with_exterior_edge": 8,
+      "interior_witness": [
+        [
+          "3/4",
+          "3/4"
+        ],
+        [
+          "1/4",
+          "3/4"
+        ],
+        [
+          "1/4",
+          "1/4"
+        ],
+        [
+          "3/4",
+          "1/4"
+        ]
+      ]
+    },
+    {
+      "id": 6,
+      "cell_count": 16,
+      "cells_without_exterior_edge": 4,
+      "cells_with_exterior_edge": 12,
+      "interior_witness": [
+        [
+          "3/4",
+          "3/4"
+        ],
+        [
+          "1/2",
+          "3/4"
+        ],
+        [
+          "1/2",
+          "1/2"
+        ],
+        [
+          "3/4",
+          "1/2"
+        ]
+      ]
+    },
+    {
+      "id": 7,
+      "cell_count": 49,
+      "cells_without_exterior_edge": 25,
+      "cells_with_exterior_edge": 24,
+      "interior_witness": [
+        [
+          "11/12",
+          "11/12"
+        ],
+        [
+          "3/4",
+          "11/12"
+        ],
+        [
+          "3/4",
+          "3/4"
+        ],
+        [
+          "11/12",
+          "3/4"
+        ]
+      ]
+    },
+    {
+      "id": 8,
+      "cell_count": 64,
+      "cells_without_exterior_edge": 36,
+      "cells_with_exterior_edge": 28,
+      "interior_witness": [
+        [
+          "7/8",
+          "7/8"
+        ],
+        [
+          "3/4",
+          "7/8"
+        ],
+        [
+          "3/4",
+          "3/4"
+        ],
+        [
+          "7/8",
+          "3/4"
+        ]
+      ]
+    },
+    {
+      "id": 9,
+      "cell_count": 144,
+      "cells_without_exterior_edge": 100,
+      "cells_with_exterior_edge": 44,
+      "interior_witness": [
+        [
+          "11/12",
+          "11/12"
+        ],
+        [
+          "5/6",
+          "11/12"
+        ],
+        [
+          "5/6",
+          "5/6"
+        ],
+        [
+          "11/12",
+          "5/6"
+        ]
+      ]
+    },
+    {
+      "id": 10,
+      "cell_count": 576,
+      "cells_without_exterior_edge": 484,
+      "cells_with_exterior_edge": 92,
+      "interior_witness": [
+        [
+          "23/24",
+          "23/24"
+        ],
+        [
+          "11/12",
+          "23/24"
+        ],
+        [
+          "11/12",
+          "11/12"
+        ],
+        [
+          "23/24",
+          "11/12"
+        ]
+      ]
+    },
+    {
+      "id": 11,
+      "cell_count": 4,
+      "cells_without_exterior_edge": 0,
+      "cells_with_exterior_edge": 4,
+      "interior_witness": null
+    },
+    {
+      "id": 12,
+      "cell_count": 13,
+      "cells_without_exterior_edge": 5,
+      "cells_with_exterior_edge": 8,
+      "interior_witness": [
+        [
+          "1/4",
+          "1"
+        ],
+        [
+          "0",
+          "3/4"
+        ],
+        [
+          "1/4",
+          "1/2"
+        ],
+        [
+          "1/2",
+          "3/4"
+        ]
+      ]
+    },
+    {
+      "id": 13,
+      "cell_count": 24,
+      "cells_without_exterior_edge": 12,
+      "cells_with_exterior_edge": 12,
+      "interior_witness": [
+        [
+          "1/3",
+          "1"
+        ],
+        [
+          "1/6",
+          "5/6"
+        ],
+        [
+          "1/3",
+          "2/3"
+        ],
+        [
+          "1/2",
+          "5/6"
+        ]
+      ]
+    },
+    {
+      "id": 14,
+      "cell_count": 85,
+      "cells_without_exterior_edge": 61,
+      "cells_with_exterior_edge": 24,
+      "interior_witness": [
+        [
+          "1/12",
+          "1"
+        ],
+        [
+          "0",
+          "11/12"
+        ],
+        [
+          "1/12",
+          "5/6"
+        ],
+        [
+          "1/6",
+          "11/12"
+        ]
+      ]
+    },
+    {
+      "id": 15,
+      "cell_count": 5,
+      "cells_without_exterior_edge": 1,
+      "cells_with_exterior_edge": 4,
+      "interior_witness": [
+        [
+          "1/2",
+          "0"
+        ],
+        [
+          "1",
+          "1/2"
+        ],
+        [
+          "1/2",
+          "1"
+        ],
+        [
+          "0",
+          "1/2"
+        ]
+      ]
+    },
+    {
+      "id": 16,
+      "cell_count": 12,
+      "cells_without_exterior_edge": 4,
+      "cells_with_exterior_edge": 8,
+      "interior_witness": [
+        [
+          "1/2",
+          "1/2"
+        ],
+        [
+          "3/4",
+          "3/4"
+        ],
+        [
+          "1/2",
+          "1"
+        ],
+        [
+          "1/4",
+          "3/4"
+        ]
+      ]
+    },
+    {
+      "id": 17,
+      "cell_count": 25,
+      "cells_without_exterior_edge": 13,
+      "cells_with_exterior_edge": 12,
+      "interior_witness": [
+        [
+          "1/6",
+          "1"
+        ],
+        [
+          "0",
+          "5/6"
+        ],
+        [
+          "1/6",
+          "2/3"
+        ],
+        [
+          "1/3",
+          "5/6"
+        ]
+      ]
+    },
+    {
+      "id": 18,
+      "cell_count": 40,
+      "cells_without_exterior_edge": 24,
+      "cells_with_exterior_edge": 16,
+      "interior_witness": [
+        [
+          "1/4",
+          "1"
+        ],
+        [
+          "1/8",
+          "7/8"
+        ],
+        [
+          "1/4",
+          "3/4"
+        ],
+        [
+          "3/8",
+          "7/8"
+        ]
+      ]
+    },
+    {
+      "id": 19,
+      "cell_count": 84,
+      "cells_without_exterior_edge": 60,
+      "cells_with_exterior_edge": 24,
+      "interior_witness": [
+        [
+          "1/6",
+          "1"
+        ],
+        [
+          "1/12",
+          "11/12"
+        ],
+        [
+          "1/6",
+          "5/6"
+        ],
+        [
+          "1/4",
+          "11/12"
+        ]
+      ]
+    },
+    {
+      "id": 20,
+      "cell_count": 312,
+      "cells_without_exterior_edge": 264,
+      "cells_with_exterior_edge": 48,
+      "interior_witness": [
+        [
+          "1/12",
+          "1"
+        ],
+        [
+          "1/24",
+          "23/24"
+        ],
+        [
+          "1/12",
+          "11/12"
+        ],
+        [
+          "1/8",
+          "23/24"
+        ]
+      ]
+    },
+    {
+      "id": 21,
+      "cell_count": 8,
+      "cells_without_exterior_edge": 0,
+      "cells_with_exterior_edge": 8,
+      "interior_witness": null
+    },
+    {
+      "id": 22,
+      "cell_count": 8,
+      "cells_without_exterior_edge": 4,
+      "cells_with_exterior_edge": 4,
+      "interior_witness": [
+        [
+          "1",
+          "1/2"
+        ],
+        [
+          "1/2",
+          "1"
+        ],
+        [
+          "1/2",
+          "1/2"
+        ]
+      ]
+    },
+    {
+      "id": 23,
+      "cell_count": 16,
+      "cells_without_exterior_edge": 8,
+      "cells_with_exterior_edge": 8,
+      "interior_witness": [
+        [
+          "1/2",
+          "1/2"
+        ],
+        [
+          "3/4",
+          "3/4"
+        ],
+        [
+          "1/2",
+          "1"
+        ]
+      ]
+    },
+    {
+      "id": 24,
+      "cell_count": 80,
+      "cells_without_exterior_edge": 48,
+      "cells_with_exterior_edge": 32,
+      "interior_witness": [
+        [
+          "1/4",
+          "1"
+        ],
+        [
+          "1/8",
+          "7/8"
+        ],
+        [
+          "3/8",
+          "7/8"
+        ]
+      ]
+    },
+    {
+      "id": 25,
+      "cell_count": 72,
+      "cells_without_exterior_edge": 48,
+      "cells_with_exterior_edge": 24,
+      "interior_witness": [
+        [
+          "1/3",
+          "1"
+        ],
+        [
+          "1/3",
+          "5/6"
+        ],
+        [
+          "1/2",
+          "5/6"
+        ]
+      ]
+    },
+    {
+      "id": 26,
+      "cell_count": 72,
+      "cells_without_exterior_edge": 52,
+      "cells_with_exterior_edge": 20,
+      "interior_witness": [
+        [
+          "1/6",
+          "1"
+        ],
+        [
+          "1/6",
+          "5/6"
+        ],
+        [
+          "1/3",
+          "5/6"
+        ]
+      ]
+    },
+    {
+      "id": 27,
+      "cell_count": 144,
+      "cells_without_exterior_edge": 120,
+      "cells_with_exterior_edge": 24,
+      "interior_witness": [
+        [
+          "1/6",
+          "1"
+        ],
+        [
+          "1/6",
+          "5/6"
+        ],
+        [
+          "1/4",
+          "11/12"
+        ]
+      ]
+    },
+    {
+      "id": 28,
+      "cell_count": 624,
+      "cells_without_exterior_edge": 528,
+      "cells_with_exterior_edge": 96,
+      "interior_witness": [
+        [
+          "1/12",
+          "1"
+        ],
+        [
+          "1/24",
+          "23/24"
+        ],
+        [
+          "1/8",
+          "23/24"
+        ]
+      ]
+    },
+    {
+      "id": 29,
+      "cell_count": 24,
+      "cells_without_exterior_edge": 8,
+      "cells_with_exterior_edge": 16,
+      "interior_witness": [
+        [
+          "3/4",
+          "3/4"
+        ],
+        [
+          "1/2",
+          "1"
+        ],
+        [
+          "1/4",
+          "3/4"
+        ]
+      ]
+    },
+    {
+      "id": 30,
+      "cell_count": 32,
+      "cells_without_exterior_edge": 20,
+      "cells_with_exterior_edge": 12,
+      "interior_witness": [
+        [
+          "1/4",
+          "1"
+        ],
+        [
+          "1/4",
+          "3/4"
+        ],
+        [
+          "1/2",
+          "3/4"
+        ]
+      ]
+    },
+    {
+      "id": 31,
+      "cell_count": 32,
+      "cells_without_exterior_edge": 16,
+      "cells_with_exterior_edge": 16,
+      "interior_witness": [
+        [
+          "3/4",
+          "3/4"
+        ],
+        [
+          "1/2",
+          "1"
+        ],
+        [
+          "1/2",
+          "3/4"
+        ]
+      ]
+    },
+    {
+      "id": 32,
+      "cell_count": 64,
+      "cells_without_exterior_edge": 48,
+      "cells_with_exterior_edge": 16,
+      "interior_witness": [
+        [
+          "1/4",
+          "1"
+        ],
+        [
+          "1/4",
+          "3/4"
+        ],
+        [
+          "3/8",
+          "7/8"
+        ]
+      ]
+    },
+    {
+      "id": 33,
+      "cell_count": 168,
+      "cells_without_exterior_edge": 120,
+      "cells_with_exterior_edge": 48,
+      "interior_witness": [
+        [
+          "1/6",
+          "1"
+        ],
+        [
+          "1/12",
+          "11/12"
+        ],
+        [
+          "1/4",
+          "11/12"
+        ]
+      ]
+    },
+    {
+      "id": 34,
+      "cell_count": 128,
+      "cells_without_exterior_edge": 96,
+      "cells_with_exterior_edge": 32,
+      "interior_witness": [
+        [
+          "1/4",
+          "1"
+        ],
+        [
+          "1/4",
+          "7/8"
+        ],
+        [
+          "3/8",
+          "7/8"
+        ]
+      ]
+    },
+    {
+      "id": 35,
+      "cell_count": 288,
+      "cells_without_exterior_edge": 244,
+      "cells_with_exterior_edge": 44,
+      "interior_witness": [
+        [
+          "1/12",
+          "1"
+        ],
+        [
+          "1/12",
+          "11/12"
+        ],
+        [
+          "1/6",
+          "11/12"
+        ]
+      ]
+    },
+    {
+      "id": 36,
+      "cell_count": 288,
+      "cells_without_exterior_edge": 240,
+      "cells_with_exterior_edge": 48,
+      "interior_witness": [
+        [
+          "1/6",
+          "1"
+        ],
+        [
+          "1/6",
+          "11/12"
+        ],
+        [
+          "1/4",
+          "11/12"
+        ]
+      ]
+    },
+    {
+      "id": 37,
+      "cell_count": 576,
+      "cells_without_exterior_edge": 528,
+      "cells_with_exterior_edge": 48,
+      "interior_witness": [
+        [
+          "1/12",
+          "1"
+        ],
+        [
+          "1/12",
+          "11/12"
+        ],
+        [
+          "1/8",
+          "23/24"
+        ]
+      ]
+    },
+    {
+      "id": 38,
+      "cell_count": 1152,
+      "cells_without_exterior_edge": 1056,
+      "cells_with_exterior_edge": 96,
+      "interior_witness": [
+        [
+          "1/12",
+          "1"
+        ],
+        [
+          "1/12",
+          "23/24"
+        ],
+        [
+          "1/8",
+          "23/24"
+        ]
+      ]
+    }
+  ]
+}

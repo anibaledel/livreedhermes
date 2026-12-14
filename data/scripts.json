@@ -2547,6 +2547,242 @@
       "sha256": "6260aa0bdc18d3d6a4c736c3fc820ceee415f90d96d02c36e739142871337a69",
       "octets": 3719,
       "raw": "code/raw/check_historical.py"
+    },
+    {
+      "id": "chladni_verify",
+      "nom": "verify.py",
+      "source": "docs/sources/2026-12-14/chladni-note-v1.3/checks/verify.py",
+      "role": {
+        "fr": "Identités exactes, masques de réseau et fermetures de croisements jusqu'à la période 30 (note v1.3).",
+        "en": "Exact identities, lattice masks and crossing closures up to period 30 (note v1.3)."
+      },
+      "entrees": {
+        "fr": "aucune (calcul exact en bibliothèque standard).",
+        "en": "none (exact standard-library computation)."
+      },
+      "repertoire": "docs/sources/2026-12-14/chladni-note-v1.3",
+      "commande": "python3 checks/verify.py --max-period 30 --output checks/results.json --certificates-output checks/certificates-period12.json",
+      "sortie_attendue": [
+        "{",
+        "  \"scope\": \"exact identities and finite coset/crossing checks; analytic lemma is not computationally proved\",",
+        "  \"identities\": {",
+        "    \"first_depth_exact_identities\": 11,",
+        "…",
+        "      \"orthogonal\": 12,",
+        "      \"diagonal\": 12,",
+        "      \"mixed\": 20,",
+        "      \"total\": 44,",
+        "      \"representatives_certified\": 44",
+        "    }",
+        "  ]",
+        "}"
+      ],
+      "reproduit": [
+        {
+          "corpus": "périodes 2 à 30",
+          "fr": "identités exactes et fermetures de croisements ; 44 représentants certifiés à N = 12 (checks/results.json inchangé)",
+          "en": "exact identities and crossing closures; 44 representatives certified at N = 12 (checks/results.json unchanged)"
+        }
+      ],
+      "duree": {
+        "valeur_s": 1.1,
+        "machine": {
+          "fr": "conteneur de session, 14 déc. 2026",
+          "en": "session container, 14 Dec 2026"
+        }
+      },
+      "dependances": [
+        "Python 3.10+ (bibliothèque standard)"
+      ],
+      "statut": {
+        "fr": "script du paquet de la note v1.3, destiné au brouillon Zenodo 25181430 (DOI réservé 10.5281/zenodo.25181430), non publié à la date de cette fiche ; relancé le 14 déc. 2026 depuis ce dossier, code de sortie 0 ; les sorties sont identiques octet pour octet à celles du paquet",
+        "en": "script of the note v1.3 package, meant for Zenodo draft 25181430 (reserved DOI 10.5281/zenodo.25181430), not published at the date of this record; rerun on 14 Dec 2026 from this folder, exit code 0; outputs are byte-identical to the package's"
+      },
+      "travaux": [
+        "note-chladni-sign-patterns"
+      ],
+      "licence": "AGPL-3.0-only",
+      "notes": {
+        "fr": "Le lemme de rigidité analytique n'est pas démontré par ce calcul (le script le dit dans son champ « scope »).",
+        "en": "The analytic rigidity lemma is not proved by this computation (the script says so in its scope field)."
+      },
+      "sha256": "8852ceae72cb3c833bb688bff4f5b12801a1854aecde6006ec961ab8f631420c",
+      "octets": 8582,
+      "raw": "code/raw/verify.py"
+    },
+    {
+      "id": "chladni_check_square",
+      "nom": "check_square.py",
+      "source": "docs/sources/2026-12-14/chladni-note-v1.3/checks/check_square.py",
+      "role": {
+        "fr": "Contrôles finis de positions intérieures et de transport de croisements (accord carré seul / périodique).",
+        "en": "Finite checks of interior positions and crossing transport (square-only versus periodic sign agreement)."
+      },
+      "entrees": {
+        "fr": "checks/verify.py (même dossier) ; aucune donnée externe.",
+        "en": "checks/verify.py (same folder); no external data."
+      },
+      "repertoire": "docs/sources/2026-12-14/chladni-note-v1.3",
+      "commande": "python3 checks/check_square.py",
+      "sortie_attendue": [
+        "{",
+        "  \"scope\": \"exact finite supporting-line and crossing checks, not a numerical search over eigenfunctions\",",
+        "  \"witness_identities\": {",
+        "    \"C_alternative_Neumann_K\": 2,",
+        "    \"A_alternative_Dirichlet_K\": 10,",
+        "    \"proof_of_positive_prefactors\": \"sin X sin Y > 0 on (0,pi)^2\"",
+        "…",
+        "      \"pure_interval_test_matches_coset\": true,",
+        "      \"local_mixed\": 20,",
+        "      \"periodic_mixed\": 20,",
+        "      \"total_square\": 44,",
+        "      \"extra\": []",
+        "    }",
+        "  ]",
+        "}"
+      ],
+      "reproduit": [
+        {
+          "corpus": "périodes de la note",
+          "fr": "accord carré seul et accord périodique comparés (aucun écart « extra »)",
+          "en": "square-only and periodic agreement compared (no « extra » discrepancy)"
+        }
+      ],
+      "duree": {
+        "valeur_s": 2.6,
+        "machine": {
+          "fr": "conteneur de session, 14 déc. 2026",
+          "en": "session container, 14 Dec 2026"
+        }
+      },
+      "dependances": [
+        "Python 3.10+ (bibliothèque standard)"
+      ],
+      "statut": {
+        "fr": "script du paquet de la note v1.3, destiné au brouillon Zenodo 25181430 (DOI réservé 10.5281/zenodo.25181430), non publié à la date de cette fiche ; relancé le 14 déc. 2026 depuis ce dossier, code de sortie 0 ; les sorties sont identiques octet pour octet à celles du paquet",
+        "en": "script of the note v1.3 package, meant for Zenodo draft 25181430 (reserved DOI 10.5281/zenodo.25181430), not published at the date of this record; rerun on 14 Dec 2026 from this folder, exit code 0; outputs are byte-identical to the package's"
+      },
+      "travaux": [
+        "note-chladni-sign-patterns"
+      ],
+      "licence": "AGPL-3.0-only",
+      "notes": {
+        "fr": "Ce n'est pas une recherche numérique de fonctions propres (le script le dit dans son champ « scope »).",
+        "en": "This is not a numerical search for eigenfunctions (the script says so in its scope field)."
+      },
+      "sha256": "691f51db9112bd9d93c8a5bff16c5381f7987b1b59e7ad390c93e4e9697bc296",
+      "octets": 3372,
+      "raw": "code/raw/check_square.py"
+    },
+    {
+      "id": "chladni_check_cells",
+      "nom": "check_cells.py",
+      "source": "docs/sources/2026-12-14/chladni-note-v1.3/checks/check_cells.py",
+      "role": {
+        "fr": "Partitions polygonales rationnelles exactes des 38 accords de période 12.",
+        "en": "Exact rational polygon partitions of the 38 period-12 chords."
+      },
+      "entrees": {
+        "fr": "checks/certificates-period12.json.",
+        "en": "checks/certificates-period12.json."
+      },
+      "repertoire": "docs/sources/2026-12-14/chladni-note-v1.3",
+      "commande": "python3 checks/check_cells.py",
+      "sortie_attendue": [
+        "38 partitions checked; only IDs [1, 11, 21] have no closed cell away from exterior edges"
+      ],
+      "reproduit": [
+        {
+          "corpus": "38 accords de période 12",
+          "fr": "38 partitions contrôlées ; seuls les accords 1, 11 et 21 n'ont aucune cellule fermée loin des bords extérieurs",
+          "en": "38 partitions checked; only chords 1, 11 and 21 have no closed cell away from the exterior edges"
+        }
+      ],
+      "duree": {
+        "valeur_s": 1.3,
+        "machine": {
+          "fr": "conteneur de session, 14 déc. 2026",
+          "en": "session container, 14 Dec 2026"
+        }
+      },
+      "dependances": [
+        "Python 3.10+ (bibliothèque standard)"
+      ],
+      "statut": {
+        "fr": "script du paquet de la note v1.3, destiné au brouillon Zenodo 25181430 (DOI réservé 10.5281/zenodo.25181430), non publié à la date de cette fiche ; relancé le 14 déc. 2026 depuis ce dossier, code de sortie 0 ; les sorties sont identiques octet pour octet à celles du paquet",
+        "en": "script of the note v1.3 package, meant for Zenodo draft 25181430 (reserved DOI 10.5281/zenodo.25181430), not published at the date of this record; rerun on 14 Dec 2026 from this folder, exit code 0; outputs are byte-identical to the package's"
+      },
+      "travaux": [
+        "note-chladni-sign-patterns"
+      ],
+      "licence": "AGPL-3.0-only",
+      "notes": {
+        "fr": "",
+        "en": ""
+      },
+      "sha256": "de01168fe3dfb45d7de2b2d4cb4e5228dd10bf4ae10ebe16c7711de8702ee514",
+      "octets": 2387,
+      "raw": "code/raw/check_cells.py"
+    },
+    {
+      "id": "chladni_compute_minima",
+      "nom": "compute_minima.py",
+      "source": "docs/sources/2026-12-14/chladni-note-v1.3/checks/compute_minima.py",
+      "role": {
+        "fr": "Identités de témoins, table des conditions aux limites et matrices de restriction exactes (supplément S8).",
+        "en": "Witness identities, boundary-condition table and exact restriction matrices (Supplement S8)."
+      },
+      "entrees": {
+        "fr": "checks/cells-period12.json et checks/square-results.json.",
+        "en": "checks/cells-period12.json and checks/square-results.json."
+      },
+      "repertoire": "docs/sources/2026-12-14/chladni-note-v1.3",
+      "commande": "python3 checks/compute_minima.py",
+      "sortie_attendue": [
+        "{",
+        "  \"count\": 38,",
+        "  \"changed\": [",
+        "…",
+        "  ],",
+        "  \"boundary_partition\": {",
+        "    \"D_only\": 18,",
+        "    \"N_only\": 17,",
+        "    \"both\": 3",
+        "  },",
+        "  \"low_shells\": ["
+      ],
+      "reproduit": [
+        {
+          "corpus": "38 accords réalisables à N = 12",
+          "fr": "18 accords n'admettent que Dirichlet, 17 que Neumann, 3 les deux",
+          "en": "18 chords admit only Dirichlet, 17 only Neumann, 3 both"
+        }
+      ],
+      "duree": {
+        "valeur_s": 0.04,
+        "machine": {
+          "fr": "conteneur de session, 14 déc. 2026",
+          "en": "session container, 14 Dec 2026"
+        }
+      },
+      "dependances": [
+        "Python 3.10+ (bibliothèque standard)"
+      ],
+      "statut": {
+        "fr": "script du paquet de la note v1.3, destiné au brouillon Zenodo 25181430 (DOI réservé 10.5281/zenodo.25181430), non publié à la date de cette fiche ; relancé le 14 déc. 2026 depuis ce dossier, code de sortie 0 ; les sorties sont identiques octet pour octet à celles du paquet",
+        "en": "script of the note v1.3 package, meant for Zenodo draft 25181430 (reserved DOI 10.5281/zenodo.25181430), not published at the date of this record; rerun on 14 Dec 2026 from this folder, exit code 0; outputs are byte-identical to the package's"
+      },
+      "travaux": [
+        "note-chladni-sign-patterns"
+      ],
+      "licence": "AGPL-3.0-only",
+      "notes": {
+        "fr": "Le compte 18 / 17 / 3 est celui du champ boundary_partition de checks/minima12.json.",
+        "en": "The 18 / 17 / 3 count is the boundary_partition field of checks/minima12.json."
+      },
+      "sha256": "3f6c36115ed41efa45298d706b270cf38b8bad5ffc21526bb412d4b0b17bffbb",
+      "octets": 5234,
+      "raw": "code/raw/compute_minima.py"
     }
   ]
 }

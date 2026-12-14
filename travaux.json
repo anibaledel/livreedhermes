@@ -1095,6 +1095,42 @@
         "https://anibal-amiot.com/travaux/jeu-unifie-96.html",
         "https://anibal-amiot.com/travaux/notes-up12-donnees.html"
       ]
+    },
+    {
+      "id": "note-chladni-sign-patterns",
+      "url": "https://anibal-amiot.com/travaux/note-chladni-sign-patterns.html",
+      "type": "article",
+      "title": {
+        "fr": "Motifs de signes de lignes complètes dans les espaces propres du carré : une grammaire jacquard périodique (Complete-line sign patterns in square Laplace eigenspaces: a periodic Jacquard grammar)",
+        "en": "Complete-line sign patterns in square Laplace eigenspaces: a periodic Jacquard grammar"
+      },
+      "status": {
+        "fr": "Déposé publiquement, non soumis (version 1.3, 14 décembre 2026) — fiche préparée avant publication : à fusionner seulement après que l'auteur a publié le brouillon Zenodo 25181430",
+        "en": "Deposited publicly, not submitted (version 1.3, 14 December 2026) — record prepared before publication: to be merged only after the author has published Zenodo draft 25181430",
+        "date": "2026-12-14"
+      },
+      "state": "depose",
+      "doi_version": "https://doi.org/10.5281/zenodo.25181430",
+      "doi_concept": "https://doi.org/10.5281/zenodo.25181429",
+      "licence": "CC BY-NC 4.0",
+      "dates": {
+        "premiere": "2026-12-14",
+        "version": "2026-12-14"
+      },
+      "abstract": {
+        "fr": "On classe les figures de signes d'une grammaire de droites jacquard (niveaux complets d'une porteuse cosinus, coordonnées orthogonales et diagonales, frontières de signe combinées par parité) qui s'accordent à l'intérieur du carré avec une fonction propre réelle d'un espace propre de Dirichlet ou de Neumann. L'accord intérieur équivaut à l'existence d'un représentant aux signes périodiques prescrits sur tout le plan. La rigidité des lignes complètes, deux périodes de positions observées et un transport de croisements d'une demi-période donnent un critère constructif. Les quatre premiers générateurs donnent onze accords réalisables sur quinze ; pour une période paire N le compte est 3τ(N) + 5τ(N/2), et 8q + 3 à la profondeur de doublement inverse q. À N = 12, parmi les 38 accords réalisables, dix-huit n'admettent que Dirichlet, dix-sept que Neumann, trois les deux. Des contrôles exacts (Fourier, géométrie rationnelle) accompagnent les preuves ; aucune expérience n'est rapportée.",
+        "en": "We classify the sign figures of a Jacquard line grammar (complete levels of a cosine carrier in orthogonal and diagonal coordinates, sign boundaries combined by parity) that agree inside the square with a real eigenfunction in one Dirichlet or Neumann eigenspace. Agreement inside the square is equivalent to the existence of a representative matching the prescribed periodic signs on the whole plane. Complete-line rigidity, two periods of observed line positions and a half-period transport of crossings give a constructive criterion. The first four generators yield eleven realizable chords out of fifteen; for an even period N the count is 3τ(N) + 5τ(N/2), and 8q + 3 at inverse-doubling depth q. At N = 12, of the 38 realizable chords, eighteen admit only Dirichlet data, seventeen only Neumann data and three both. Exact Fourier and rational-geometry checks accompany the proofs; no experiment is reported."
+      },
+      "scripts": [
+        "https://anibal-amiot.com/code/chladni_verify.html",
+        "https://anibal-amiot.com/code/chladni_check_square.html",
+        "https://anibal-amiot.com/code/chladni_check_cells.html",
+        "https://anibal-amiot.com/code/chladni_compute_minima.html"
+      ],
+      "depends_on": [
+        "https://anibal-amiot.com/travaux/livree-hermes.html",
+        "https://anibal-amiot.com/travaux/axes-chladni-v216.html"
+      ]
     }
   ]
 }
