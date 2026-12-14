@@ -30,7 +30,102 @@
         "carre-magique",
         "carre-solaire",
         "loi-du-tiers"
-      ]
+      ],
+      "statuts": {
+        "q-001": [
+          "demontre"
+        ],
+        "q-002": [
+          "demontre"
+        ],
+        "q-003": [
+          "defini"
+        ],
+        "q-004": [
+          "demontre"
+        ],
+        "q-005": [
+          "demontre"
+        ],
+        "q-006": [
+          "defini"
+        ],
+        "q-007": [
+          "demontre"
+        ],
+        "q-008": [
+          "demontre"
+        ],
+        "q-009": [
+          "demontre"
+        ],
+        "q-010": [
+          "defini"
+        ],
+        "q-011": [
+          "demontre"
+        ],
+        "q-012": [
+          "demontre"
+        ],
+        "q-013": [
+          "demontre"
+        ],
+        "q-014": [
+          "defini"
+        ],
+        "q-015": [
+          "demontre",
+          "script"
+        ],
+        "q-016": [
+          "demontre",
+          "script"
+        ],
+        "q-017": [
+          "defini"
+        ],
+        "q-018": [
+          "script"
+        ],
+        "q-019": [
+          "defini",
+          "script"
+        ],
+        "q-020": [
+          "script"
+        ],
+        "q-021": [
+          "script"
+        ],
+        "q-022": [
+          "demontre"
+        ],
+        "q-023": [
+          "script"
+        ],
+        "q-024": [
+          "demontre"
+        ],
+        "q-025": [
+          "script"
+        ],
+        "q-026": [
+          "demontre"
+        ],
+        "q-027": [
+          "portee"
+        ],
+        "q-030": [
+          "defini"
+        ],
+        "q-031": [
+          "demontre"
+        ],
+        "q-032": [
+          "script"
+        ]
+      }
     },
     {
       "slug": "unified-patterns",
@@ -91,8 +186,75 @@
         "quatre-miroirs",
         "code-a-six-traits",
         "grille-parfaite"
-      ]
+      ],
+      "statuts": {
+        "q-001": [
+          "rapporte"
+        ],
+        "q-002": [
+          "rapporte"
+        ],
+        "q-003": [
+          "rapporte"
+        ],
+        "q-004": [
+          "rapporte"
+        ],
+        "q-005": [
+          "rapporte"
+        ],
+        "q-006": [
+          "rapporte"
+        ],
+        "q-007": [
+          "rapporte"
+        ],
+        "q-008": [
+          "rapporte"
+        ],
+        "q-009": [
+          "rapporte"
+        ],
+        "q-010": [
+          "rapporte"
+        ],
+        "q-011": [
+          "portee"
+        ],
+        "q-012": [
+          "ouvert"
+        ],
+        "q-013": [
+          "rapporte"
+        ]
+      }
     }
   ],
-  "date_etat": "2026-12-13"
+  "date_etat": "2026-12-13",
+  "etiquettes": {
+    "demontre": {
+      "fr": "démontré dans l’article (preuve non refaite ici)",
+      "en": "proved in the article (proof not redone here)"
+    },
+    "script": {
+      "fr": "vérifié par script",
+      "en": "checked by script"
+    },
+    "defini": {
+      "fr": "défini (définition ou convention)",
+      "en": "defined (definition or convention)"
+    },
+    "rapporte": {
+      "fr": "rapporté du dépôt, non recalculé",
+      "en": "reported from the record, not recomputed"
+    },
+    "portee": {
+      "fr": "précision de portée",
+      "en": "scope statement"
+    },
+    "ouvert": {
+      "fr": "non démontré (ouvert)",
+      "en": "not proved (open)"
+    }
+  }
 }

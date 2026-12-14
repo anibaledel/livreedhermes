@@ -98,13 +98,13 @@ const T = {
     noms: { fr: 'français', en: 'anglais', es: 'espagnol', th: 'thaï', zh: 'chinois simplifié', ru: 'russe', pt: 'portugais', hi: 'hindi', de: 'allemand', it: 'italien', ja: 'japonais' },
     objets: { accueil: "l'accueil", livre: 'la présentation du traité', lexique: 'le lexique', travaux: 'la liste des travaux', outils: 'la page des outils', soutien: 'la page de soutien', hexagrammes: `les ${N.hexagrammes} hexagrammes`, articles: 'les articles', motifs: `les ${N.motifs} pages de motifs` },
     liste: et('et'),
-    phrase: (pub, site, prep, cl) => `Le traité est publié en ${pub}${site.t ? ` ; il se lit aussi sur ce site en ${site.t}` : ''}${prep.t ? ` ; ${prep.n > 1 ? 'ses éditions' : 'son édition'} en ${prep.t} ${prep.n > 1 ? 'sont' : 'est'} en préparation` : ''}. Sur ce site, ${cl.map((c, i) => `${c.objets}${i === 0 ? ' existent' : ''} en ${c.langues}`).join(' ; ')}.`,
+    phrase: (pub, site, prep, cl) => `Le traité est déposé publiquement en ${pub}${site.t ? ` ; il se lit aussi sur ce site en ${site.t}` : ''}${prep.t ? ` ; ${prep.n > 1 ? 'ses éditions' : 'son édition'} en ${prep.t} ${prep.n > 1 ? 'sont' : 'est'} en préparation` : ''}. Sur ce site, ${cl.map((c, i) => `${c.objets}${i === 0 ? ' existent' : ''} en ${c.langues}`).join(' ; ')}.`,
   },
   en: {
     noms: { fr: 'French', en: 'English', es: 'Spanish', th: 'Thai', zh: 'Simplified Chinese', ru: 'Russian', pt: 'Portuguese', hi: 'Hindi', de: 'German', it: 'Italian', ja: 'Japanese' },
     objets: { accueil: 'the home page', livre: 'the treatise page', lexique: 'the lexicon', travaux: 'the list of works', outils: 'the tools page', soutien: 'the support page', hexagrammes: `the ${N.hexagrammes} hexagrams`, articles: 'the articles', motifs: `the ${N.motifs} pattern pages` },
     liste: et('and'),
-    phrase: (pub, site, prep, cl) => `The treatise is published in ${pub}${site.t ? `; it can also be read on this site in ${site.t}` : ''}${prep.t ? `; its ${prep.t} edition${prep.n > 1 ? 's are' : ' is'} in preparation` : ''}. On this site, ${cl.map((c, i) => `${c.objets}${i === 0 ? ' exist' : ''} in ${c.langues}`).join('; ')}.`,
+    phrase: (pub, site, prep, cl) => `The treatise is deposited publicly in ${pub}${site.t ? `; it can also be read on this site in ${site.t}` : ''}${prep.t ? `; its ${prep.t} edition${prep.n > 1 ? 's are' : ' is'} in preparation` : ''}. On this site, ${cl.map((c, i) => `${c.objets}${i === 0 ? ' exist' : ''} in ${c.langues}`).join('; ')}.`,
   },
   es: {
     noms: { fr: 'francés', en: 'inglés', es: 'español', th: 'tailandés', zh: 'chino simplificado', ru: 'ruso', pt: 'portugués', hi: 'hindi', de: 'alemán', it: 'italiano', ja: 'japonés' },

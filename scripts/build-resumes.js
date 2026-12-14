@@ -261,6 +261,7 @@ ${FIN}`;
 // ---- les pages de référence (reference/<slug>.html) : engendrées depuis les enregistrements, rien d'inventé ---------------
 const PREF = json('data/pages-reference.json');
 const STATUT_Q = { script: ['vérifié par script', 'checked by script'], article: ['énoncé ou démontré dans le texte', 'stated or proved in the text'], rapporte: ['rapporté du dépôt, non recalculé', 'reported from the record, not recomputed'], ouvert: ['ouvert, non démontré', 'open, not proved'] };
+const NOMBRE_STATUT = { auteur: "compte de l'auteur, non reproduit par un script du dépôt" };
 function pageReference(def) {
   const url = `${SITE}/reference/${def.slug}.html`;
   const t = travParId.get(def.principal);
@@ -269,9 +270,11 @@ function pageReference(def) {
   const ms = def.manuscrits.map((id) => manus.find((m) => m.id === id)).filter(Boolean);
   const suiviMs = ms.length ? `<h2>Suivi éditorial des manuscrits</h2>\n<ul class="rs-liste">\n${ms.map((m) => `<li><strong lang="en">${esc(m.title)}</strong><dl class="rs-suivi">\n<dt>Version déposée</dt><dd>${esc(m.public.fr)}</dd>\n<dt>Version soumise</dt><dd>${esc(m.soumise.fr)}</dd>\n<dt>Version de travail</dt><dd>${esc(m.travail.fr)}</dd>\n</dl></li>`).join('\n')}\n</ul>\n` : '';
   const qs = t.questions || [];
-  const etabli = qs.filter((q) => q.statut.code !== 'ouvert' && !q.r.fr.startsWith('Révision 223')).map((q) => `<li><strong>${esc(q.q.fr)}</strong> ${esc(q.r.fr)} <span class="rs-statut">[${esc((STATUT_Q[q.statut.code] || [q.statut.brut])[0])}]</span></li>`);
-  const nomb = (t.nombres || []).map((n) => { const x = n.texte ? n.texte.fr : (n.script ? `${(scrParId.get(n.script) || { nom: n.script }).nom} (reproduit le ${n.date})` : n.resultat); return `<li>${esc(x)} <span class="rs-corpus">[${esc(n.corpus.fr)}]</span></li>`; });
-  const ouverts = qs.filter((q) => q.statut.code === 'ouvert').map((q) => `<li><strong>${esc(q.q.fr)}</strong> ${esc(q.r.fr)}</li>`).concat((t.a_completer || []).map((x) => `<li>${esc(x)}</li>`));
+  const etiq = PREF.etiquettes || {};
+  const lab = (q) => { const tags = (def.statuts || {})[q.id]; if (!tags) { echec(`reference/${def.slug} : pas de statut exact pour ${q.id}`); return (STATUT_Q[q.statut.code] || [q.statut.brut])[0]; } return tags.map((k) => (etiq[k] || { fr: k }).fr).join(' ; '); };
+  const etabli = qs.filter((q) => q.statut.code !== 'ouvert' && !q.r.fr.startsWith('Révision 223')).map((q) => `<li><strong>${esc(q.q.fr)}</strong> ${esc(q.r.fr)} <span class="rs-statut">[${esc(lab(q))}]</span></li>`);
+  const nomb = (t.nombres || []).map((n0) => nombre(t, n0)).filter(Boolean).map((n) => { const x = n.texte ? n.texte.fr : (n.script ? `${(scrParId.get(n.script) || { nom: n.script }).nom} (reproduit le ${n.date})` : n.resultat); const st = n.statut && n.statut.fr ? n.statut.fr : (n.script ? 'vérifié par script' : ''); return `<li>${esc(x)} <span class="rs-corpus">[${esc(n.corpus.fr)}]</span>${st ? ` <span class="rs-statut">[${esc(st)}]</span>` : ''}</li>`; });
+  const ouverts = qs.filter((q) => q.statut.code === 'ouvert').map((q) => `<li><strong>${esc(q.q.fr)}</strong> ${esc(q.r.fr)} <span class="rs-statut">[${esc(lab(q))}]</span></li>`).concat((t.a_completer || []).map((x) => `<li>${esc(x)}</li>`));
   const termes = def.termes.map((a) => { const x = lexParAncre.get(a); if (!x) { echec(`reference/${def.slug} : terme « ${a} » absent du lexique`); return ''; } return `<li><a href="${SITE}/lexique.html#${a}">${esc(x.name)}</a> : ${esc(x.description)}</li>`; }).join('\n');
   const aussi = def.voir_aussi.map((id) => { const d = travParId.get(id); return d ? `<li><a href="${urlTravail(id)}">${esc(d.titre.fr)}</a></li>` : ''; }).join('\n');
   const desc = `${def.titre.fr} : définition, ce qui est établi avec son statut, ce qui reste ouvert, dépôts Zenodo et façon de citer — ${AUTEUR.nom}.`;
