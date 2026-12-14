@@ -170,9 +170,9 @@ const TRAVAUX_PAGES = (fs.existsSync(travauxDir) ? fs.readdirSync(travauxDir) : 
 
 // Résumés et scripts (scripts/build-resumes.js) : pages plates travaux/<id>.html, code/<id>.html.
 const plates = (dir, base) => (fs.existsSync(path.join(ROOT, dir)) ? fs.readdirSync(path.join(ROOT, dir)) : [])
-  .filter((f) => f.endsWith('.html')).sort()
+  .filter((f) => f.endsWith('.html') && !FICHIERS_TRADUITS.has(`${dir}/${f}`)).sort() // les pages d'un groupe hreflang sont déjà dans BOOK_PAGES, avec leurs alternates
   .map((f) => ({ loc: f === 'index.html' ? `${SITE}/${dir}/` : `${SITE}/${dir}/${f}`, file: `${dir}/${f}`, changefreq: 'monthly', priority: base }));
-const RESUMES_PAGES = [...plates('travaux', '0.6'), ...plates('code', '0.5')];
+const RESUMES_PAGES = [...plates('travaux', '0.6'), ...plates('code', '0.5'), ...plates('reference', '0.6')]; // reference/ : pages de référence (croix ansée, Unified Patterns, Chladni)
 
 // Motifs : les 512 pages engendrées par scripts/generate-motif-pages.js
 // (motifs/*.html en, fr/motifs/*.html fr), découvertes automatiquement —

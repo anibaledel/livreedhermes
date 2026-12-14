@@ -86,7 +86,7 @@ function pageQuestionsL(t, l) {
     ...(doi ? { identifier: C.doiUrl(doi) } : {}), isAccessibleForFree: true,
     mainEntity: t.questions.map((q) => ({ '@type': 'Question', name: x[q.id].q, answerCount: 1, acceptedAnswer: { '@type': 'Answer', text: x[q.id].r } })),
   };
-  const head = C.DOCTYPE(`${L.h1(titre)} — Anibal Amiot`, L.desc(t.questions.length, titre, C.AUTEUR.nom, C.AUTEUR.orcid), url).replace('<html lang="fr">', `<html lang="${l}">`);
+  const head = C.DOCTYPE(`${L.h1(titre)} — Anibal Amiot`, L.desc(t.questions.length, titre, C.AUTEUR.nom, C.AUTEUR.orcid), url, '', true).replace('<html lang="fr">', `<html lang="${l}">`);
   return `${head}
 <!-- @main:start -->
 <main id="contenu">

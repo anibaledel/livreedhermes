@@ -142,7 +142,7 @@ function pageQuestions(t) {
     ...(doi ? { identifier: C.doiUrl(doi) } : {}), license: 'https://creativecommons.org/licenses/by/4.0/', isAccessibleForFree: true,
     mainEntity: t.questions.map((q) => ({ '@type': 'Question', name: q.q.fr, answerCount: 1, acceptedAnswer: { '@type': 'Answer', text: q.r.fr } })),
   };
-  return `${C.DOCTYPE(`Questions : ${t.titre.fr} — Anibal Amiot`, desc, url)}
+  return `${C.DOCTYPE(`Questions : ${t.titre.fr} — Anibal Amiot`, desc, url, '', require('./langues.js').GROUPES.some((g) => g.pages.some(([, , f]) => f === `travaux/${t.id}-questions.html`)))}
 <!-- @main:start -->
 <main id="contenu">
 <div class="profile-body"><div class="profile-section">

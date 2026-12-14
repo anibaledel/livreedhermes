@@ -364,12 +364,34 @@ for (const ch of require('../data/livre/chapitres.json').chapitres) {
   GROUPES.push({ nom, changefreq: 'yearly', priority: '0.7', rangee: false, pages });
 }
 
+// Les pages de questions des travaux : travaux/<id>-questions.html (français) et ses traductions RÉELLES, es/preguntas/<id>.html et th/questions/<id>.html
+// (engendrées par scripts/questions-langues.js seulement si TOUTES les questions du travail sont traduites). Un groupe par travail qui a au moins une
+// traduction, avec les seules langues dont la page existe dans le dépôt. Pas de page anglaise : x-default → la page française (xDefaut, prompt 456).
+{
+  const fsq = require('fs');
+  const pathq = require('path');
+  const racineq = pathq.join(__dirname, '..');
+  const ex = (rel) => fsq.existsSync(pathq.join(racineq, rel));
+  const dirs = { es: 'es/preguntas', th: 'th/questions' };
+  const ids = new Set();
+  for (const d of Object.values(dirs)) {
+    const abs = pathq.join(racineq, d);
+    if (fsq.existsSync(abs)) for (const f of fsq.readdirSync(abs)) if (f.endsWith('.html') && f !== 'index.html') ids.add(f.slice(0, -5));
+  }
+  for (const id of [...ids].sort()) {
+    if (!ex(`travaux/${id}-questions.html`)) continue;
+    const pages = [['fr', `${SITE}/travaux/${id}-questions.html`, `travaux/${id}-questions.html`]];
+    for (const l of ['es', 'th']) if (ex(`${dirs[l]}/${id}.html`)) pages.push([l, `${SITE}/${dirs[l]}/${id}.html`, `${dirs[l]}/${id}.html`]);
+    if (pages.length > 1) GROUPES.push({ nom: `questions-${id}`, changefreq: 'monthly', priority: '0.5', rangee: false, xDefaut: 'fr', pages });
+  }
+}
+
 // Un bloc liste TOUS les équivalents, y compris la page elle-même : les pages
 // d'un même groupe portent donc exactement les mêmes lignes.
 // Le code de langue devient sa valeur hreflang (zh -> zh-Hans). Un groupe
 // sans page anglaise n'a pas de x-default plutôt qu'un autre défaut.
 function hreflangDe(groupe) {
-  const defaut = groupe.pages.find(([lang]) => lang === LANGUE_PAR_DEFAUT);
+  const defaut = groupe.pages.find(([lang]) => lang === LANGUE_PAR_DEFAUT) || (groupe.xDefaut ? groupe.pages.find(([lang]) => lang === groupe.xDefaut) : undefined);
   return groupe.pages
     .map(([lang, href]) => [hreflangDeCode(lang), href])
     .concat(defaut ? [['x-default', defaut[1]]] : []);
@@ -395,7 +417,8 @@ for (const g of GROUPES) {
 
   // Seuls les groupes déclarés SANS_X_DEFAUT peuvent manquer d'anglais : un
   // oubli ailleurs retirerait le x-default sans que rien ne le signale.
-  if (!langues.includes(LANGUE_PAR_DEFAUT) && !SANS_X_DEFAUT.has(g.nom) && !CHAPITRES_SANS_ANGLAIS.has(g.nom)) {
+  if (g.xDefaut && !langues.includes(g.xDefaut)) throw new Error(`langues.js : le groupe « ${g.nom} » déclare xDefaut « ${g.xDefaut} », absent de ses pages.`);
+  if (!langues.includes(LANGUE_PAR_DEFAUT) && !g.xDefaut && !SANS_X_DEFAUT.has(g.nom) && !CHAPITRES_SANS_ANGLAIS.has(g.nom)) {
     throw new Error(
       `langues.js : le groupe « ${g.nom} » n'a pas d'entrée « ${LANGUE_PAR_DEFAUT} », ` +
       `la langue par défaut. Son x-default pointerait vers une page inexistante.`);
