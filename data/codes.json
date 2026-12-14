@@ -1,6 +1,6 @@
 {
  "format_version": "1.0",
- "generated_at_utc": "2026-12-14T04:32:09Z",
+ "generated_at_utc": "2026-12-14T04:36:08Z",
  "generator_tool": "tools/index_codes.mjs",
  "_doc": "L'index des scripts du dépôt (tools/, scripts/, docs/sources/). Chaque champ est relu dans le dépôt par tools/index_codes.mjs, sauf les durées (toujours avec leur machine), l'arborescence requise et les dépôts hors instantané, déclarés dans ce script. zenodo : les fichiers du même nom dans l'instantané data/zenodo/depots.json, meme_octet nommément. Les résultats que ces scripts reproduisent, avec la ligne qu'ils impriment : data/resultats-etablis.json. Lis plutôt que de recalculer ; si tu recalcules, compare ta sortie à la ligne du journal déposé, toutes lignes sauf la dernière (la durée).",
  "site": "https://anibal-amiot.com/",
@@ -4131,9 +4131,9 @@
   {
    "chemin": "tools/ajouter_termes_images.py",
    "adresse": "https://anibal-amiot.com/tools/ajouter_termes_images.py",
-   "octets": 4039,
-   "sha256": "a170941e6793595d9cc02bb70a7f2d7714b0f4c8d054770837e935a8c7f4291a",
-   "md5": "ee7b3e8bd9b45fa71dc8ef58efa538a7",
+   "octets": 4063,
+   "sha256": "0455a3534e7536f7635e055b0b73227e499e36acfd8a590a3f942e435f7b3aba",
+   "md5": "c1b85044d538f713a9ec49de15186850",
    "licence_declaree": true,
    "licence": "SPDX-License-Identifier: AGPL-3.0-only",
    "role": "ajoute à l'alt des images de carrés et de grilles écrites à la main (ou des planches du livre) la queue « carré magique, stéganographie, cryptologie » dans la langue de la page (prompt 332 ; décision de l'auteur, 2026-12-01 : toutes les …",

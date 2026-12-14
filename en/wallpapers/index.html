@@ -303,7 +303,49 @@
     <h1>Parade and wallpapers</h1>
     <nav class="trois-portes" data-page="fonds" aria-label="Les trois pages sonores"></nav>
     <p style="color:var(--dim);font-size:calc(12px + var(--fs-bump));font-family:Helvetica,Arial,sans-serif;margin:0;">The Parade chains the patterns, at the adjustable pace of a timer (meditative mode) or to the rhythm of the sound. Choose a category of unified patterns, then start it full screen.</p>
-    <p class="book-intro">La Livrée d'Hermès is a book of philosophy and mathematics, freely available at the link below. It is centered on the construction of magic squares and their transcription into Jacquard weaving.</p>
+  </header>
+  </div>
+
+
+
+  <p class="fondecran-intro">See your music: <a href="../../en/see-your-music/" style="color:var(--gold);">the page “Voir sa musique”</a> (in French).</p>
+  <p class="fondecran-intro pv-lien"><a href="../../en/see-your-music/?mode=defile#nouvelle-interface" style="color:var(--gold);">Try the new interface</a></p>
+
+  <p class="fondecran-intro">Two tools, one below the other: the three-colour, then the two-colour. Choose a category of unified patterns; once started, the tiling fills the whole screen and changes with the rhythm of sound — yours (microphone) or a file you provide.</p>
+
+  <p class="fondecran-intro fondecran-securite">A slow animation, designed with photosensitivity in mind: two pattern changes are always at least 0.8 s apart, whatever the pace setting; if your device asks for less motion, at least 3 s and no fade. You can stop it at any time: the “Pause” or “Exit” button, or the Esc key.</p>
+
+  <!-- Un seul moteur, monté deux fois : assets/outil-fond-ecran.js. Chaque
+       section reçoit ses cartes, son aide et son écran plein ; leurs états sont
+       séparés. -->
+  <section class="outil" id="outilTricolore" aria-labelledby="titreTricolore">
+    <h2 id="titreTricolore">Three-colour</h2>
+    <p class="outil-intro">Three colours, derived from one hue. Each collection's fixed animation is in <a href="../../en/animations/" style="color:var(--gold);">the animation gallery</a>.</p>
+  </section>
+
+  <section class="outil" id="outilBicolore" aria-labelledby="titreBicolore">
+    <h2 id="titreBicolore">Two-colour</h2>
+    <p class="outil-intro">Two colours, ink and cream by default: the figure and the ground of each pattern, read in binary, with the collection chosen here.</p>
+    <!-- le sélecteur de collection et de couleurs : seul écrivain de l'état
+         partagé (assets/vue-fond-ecran.js, assets/etat-fond-ecran.js) -->
+    <div class="fond-fixe" id="fondFixe" role="group" aria-labelledby="ffTitre">
+      <h3 id="ffTitre">Collection and colours</h3>
+      <div class="ff-choix">
+        <label>Figure <input type="color" id="ffCouleur1"></label>
+        <label>Ground <input type="color" id="ffCouleur2"></label>
+        <button type="button" class="ff-preset" data-palette="creme">Cream / ink</button>
+        <button type="button" class="ff-preset" data-palette="bicolore">Red / white</button>
+        <button type="button" class="ff-preset" data-palette="monochrome">Monochrome</button>
+      </div>
+      <div class="ff-selecteur"><div class="ff-libelle">Ground</div><div id="ffSelecteur"></div></div>
+      <p class="ff-erreur" id="ffErreur" hidden></p>
+    </div>
+    <div id="outilBicolorePlace"></div>
+    <p class="lien-fixe"><a id="lienFondFixe" href="../../en/two-colour-gallery/#fondFixe">Fixed wallpaper, as vectors — two-colour gallery</a></p>
+  </section>
+<section class="livre-fond" id="livre" aria-labelledby="titreLivre">
+  <h2 id="titreLivre">Le livre et ses téléchargements</h2>
+    <p class="book-intro">La Livrée d'Hermès est un livre de philosophie et de mathématiques, disponible en accès libre ci-dessous. Il est centré sur la construction des carrés magiques et leur transcription en tissage Jacquard.</p>
 
     <div class="book-bar">
       <span class="dl-group">
@@ -361,46 +403,7 @@
         </span>
       </span>
     </div>
-  </header>
-  </div>
-
-
-
-  <p class="fondecran-intro">See your music: <a href="../../en/see-your-music/" style="color:var(--gold);">the page “Voir sa musique”</a> (in French).</p>
-  <p class="fondecran-intro pv-lien"><a href="../../en/see-your-music/?mode=defile#nouvelle-interface" style="color:var(--gold);">Try the new interface</a></p>
-
-  <p class="fondecran-intro">Two tools, one below the other: the three-colour, then the two-colour. Choose a category of unified patterns; once started, the tiling fills the whole screen and changes with the rhythm of sound — yours (microphone) or a file you provide.</p>
-
-  <p class="fondecran-intro fondecran-securite">A slow animation, designed with photosensitivity in mind: two pattern changes are always at least 0.8 s apart, whatever the pace setting; if your device asks for less motion, at least 3 s and no fade. You can stop it at any time: the “Pause” or “Exit” button, or the Esc key.</p>
-
-  <!-- Un seul moteur, monté deux fois : assets/outil-fond-ecran.js. Chaque
-       section reçoit ses cartes, son aide et son écran plein ; leurs états sont
-       séparés. -->
-  <section class="outil" id="outilTricolore" aria-labelledby="titreTricolore">
-    <h2 id="titreTricolore">Three-colour</h2>
-    <p class="outil-intro">Three colours, derived from one hue. Each collection's fixed animation is in <a href="../../en/animations/" style="color:var(--gold);">the animation gallery</a>.</p>
-  </section>
-
-  <section class="outil" id="outilBicolore" aria-labelledby="titreBicolore">
-    <h2 id="titreBicolore">Two-colour</h2>
-    <p class="outil-intro">Two colours, ink and cream by default: the figure and the ground of each pattern, read in binary, with the collection chosen here.</p>
-    <!-- le sélecteur de collection et de couleurs : seul écrivain de l'état
-         partagé (assets/vue-fond-ecran.js, assets/etat-fond-ecran.js) -->
-    <div class="fond-fixe" id="fondFixe" role="group" aria-labelledby="ffTitre">
-      <h3 id="ffTitre">Collection and colours</h3>
-      <div class="ff-choix">
-        <label>Figure <input type="color" id="ffCouleur1"></label>
-        <label>Ground <input type="color" id="ffCouleur2"></label>
-        <button type="button" class="ff-preset" data-palette="creme">Cream / ink</button>
-        <button type="button" class="ff-preset" data-palette="bicolore">Red / white</button>
-        <button type="button" class="ff-preset" data-palette="monochrome">Monochrome</button>
-      </div>
-      <div class="ff-selecteur"><div class="ff-libelle">Ground</div><div id="ffSelecteur"></div></div>
-      <p class="ff-erreur" id="ffErreur" hidden></p>
-    </div>
-    <div id="outilBicolorePlace"></div>
-    <p class="lien-fixe"><a id="lienFondFixe" href="../../en/two-colour-gallery/#fondFixe">Fixed wallpaper, as vectors — two-colour gallery</a></p>
-  </section>
+</section>
 
   </main>
 <!-- @main:end -->

@@ -22,7 +22,7 @@ RACINE = Path(__file__).resolve().parent.parent
 S = json.loads((RACINE / 'data/synonymes.json').read_text(encoding='utf-8'))['concepts']
 LANGUES = ('fr', 'en', 'es', 'th', 'zh', 'ru', 'pt', 'hi', 'de', 'it', 'ja')
 RX = re.compile(r'carr[ée]|grille|cases|damier|square|grid|cells|motif|pattern|pavage|tiling|hexagram|plaque|calque|quadrat|cuadrado|cuadrícula|patrón', re.I)
-EXCLUS = re.compile(r'^(node_modules|pagefind|includes)/|^(en/)?articles(\.html|/index\.html)$|^gammes\.html$|^(fr/)?motifs/|^(forms|fr/formes)/|^hexagrammes/|/(hexagrams|hexagramas|esagrammi|hexagramme)/|(^|/)(animations|animaciones)/|^galerie-animations\.html$')
+EXCLUS = re.compile(r'^musique-chladni\.html$|^(node_modules|pagefind|includes)/|^(en/)?articles(\.html|/index\.html)$|^gammes\.html$|^(fr/)?motifs/|^(forms|fr/formes)/|^hexagrammes/|/(hexagrams|hexagramas|esagrammi|hexagramme)/|(^|/)(animations|animaciones)/|^galerie-animations\.html$')
 
 
 def queue(lang):

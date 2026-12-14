@@ -5,13 +5,13 @@
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <meta name="p:domain_verify" content="803f8554fb1d7e3851520c4341f06dc5">
 <title>La Livrée d'Hermès — livre gratuit, texte complet</title>
-<meta name="description" content="Livre gratuit sur l'arithmogéométrie et les carrés magiques : texte complet, sans inscription. Tirage du Yi Jing gratuit, motifs, galeries et outils.">
+<meta name="description" content="Livre gratuit : carrés magiques, motifs unifiés, croix ansée et codage. Texte complet sans inscription, tirage du Yi Jing, galeries et outils.">
 <meta name="author" content="Anibal Edelberto Amiot">
 <link rel="canonical" href="https://anibal-amiot.com/">
 <link rel="alternate" type="application/json" href="/research/status.json" title="Research state">
 <link rel="related" href="/llms.txt">
 <meta property="og:title" content="La Livrée d'Hermès — livre gratuit, texte complet">
-<meta property="og:description" content="Livre gratuit sur l'arithmogéométrie et les carrés magiques : texte complet, sans inscription. Tirage du Yi Jing gratuit, motifs, galeries et outils.">
+<meta property="og:description" content="Livre gratuit : carrés magiques, motifs unifiés, croix ansée et codage. Texte complet sans inscription, tirage du Yi Jing, galeries et outils.">
 <meta property="og:image" content="https://anibal-amiot.com/assets/og_image_anibal_amiot.png">
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
@@ -21,7 +21,7 @@
 <meta property="og:locale" content="fr_FR">
 <meta name="twitter:card" content="summary_large_image">
 <meta name="twitter:title" content="La Livrée d'Hermès — livre gratuit, texte complet">
-<meta name="twitter:description" content="Livre gratuit sur l'arithmogéométrie et les carrés magiques : texte complet, sans inscription. Tirage du Yi Jing gratuit, motifs, galeries et outils.">
+<meta name="twitter:description" content="Livre gratuit : carrés magiques, motifs unifiés, croix ansée et codage. Texte complet sans inscription, tirage du Yi Jing, galeries et outils.">
 <meta name="twitter:image" content="https://anibal-amiot.com/assets/og_image_anibal_amiot.png">
 <script type="application/ld+json">
 {
@@ -48,6 +48,7 @@
     },
     {
       "@type": "Book",
+      "isAccessibleForFree": true,
       "@id": "https://anibal-amiot.com/a-propos.html#la-livree-dhermes",
       "name": "La Livrée d'Hermès",
       "subtitle": "Traité d'arithmogéométrie",
@@ -68,6 +69,7 @@
       "name": "La Livrée d'Hermès",
       "url": "https://anibal-amiot.com/",
       "inLanguage": "fr",
+      "potentialAction": { "@type": "SearchAction", "target": { "@type": "EntryPoint", "urlTemplate": "https://anibal-amiot.com/recherche.html?q={search_term_string}" }, "query-input": "required name=search_term_string" },
       "keywords": "mathématiques, hermétisme, maïeutique, art géométrique, art génératif, Anibal Amiot, Anibal Edelberto Amiot, La Livrée d'Hermès, arithmogéométrie, des carrés magiques au tissage, carré magique, carré magique 6×6, carré magique d'ordre 6, construction géométrique de carrés magiques, somme magique 111, carré magique d'ordre pair, carré simplement pair, croix ansée, carré solaire, symétrie des carrés magiques, motif géométrique, motifs géométriques répétitifs, motif périodique, motif symétrique, motif bicolore, motif tricolore, motif unifié, patterns unifiés, Unified Patterns, pavage du plan, cellule de répétition, répétition sans raccord, motifs textiles géométriques, géométrie du tissage, création de motifs textiles, dessin textile, design textile génératif, symétrie axiale, symétrie centrale, symétrie de couleur, demi-décalage, translation de demi-période, équilibre des couleurs, classification des motifs, familles d'axes, raccordement sur le cube, motifs sur les faces d'un cube, figures de Chladni, cymatique, géométrie du son, visualisation sonore, visualisation musicale, visualiseur musical, motifs réactifs au son, animation audio réactive, analyse spectrale, fréquences et géométrie, lignes nodales, animation géométrique, animation générative, fond d'écran géométrique animé, fond d'écran réactif au son, animation contemplative, générateur de motifs géométriques, personnaliser un motif, motif SVG, pavage SVG, Yi King, Yi King et géométrie, motifs des hexagrammes, 64 hexagrammes, classement binaire des hexagrammes, combinatoire du Yi King, art et mathématiques, philosophie et géométrie, symbolisme du tissage, Hermès et géométrie, arts divinatoires, codage binaire en six niveaux, design de motifs, stéganographie, cryptologie",
       "about": [
         { "@type": "Thing", "name": "mathématiques" },
@@ -101,6 +103,14 @@
   .home-cta{ display:flex; justify-content:center; gap:12px; flex-wrap:wrap; margin:8px 0 4px; }
   .home-cta a{ border:1px solid var(--red); color:var(--red); text-decoration:none; font-size:calc(12px + var(--fs-bump)); letter-spacing:.08em; text-transform:uppercase; padding:12px 22px; }
   .home-cta a.secondaire{ border-color:var(--gold); color:var(--gold); }
+  .home-acces{ display:flex; justify-content:center; align-items:center; gap:12px; flex-wrap:wrap; margin:14px 0 4px; }
+  .home-acces a.travaux{ border:1px solid var(--gold); color:var(--gold); text-decoration:none; font-size:calc(14px + var(--fs-bump)); letter-spacing:.08em; text-transform:uppercase; padding:12px 26px; font-weight:bold; }
+  .home-acces a.travaux:hover{ background:var(--gold); color:#000; }
+  .home-recherche{ display:flex; gap:6px; }
+  .home-recherche input[type=search]{ min-width:0; width:min(280px,60vw); padding:11px 12px; background:transparent; border:1px solid var(--dim); color:inherit; font:inherit; font-size:calc(13px + var(--fs-bump)); }
+  .home-recherche button{ padding:11px 16px; background:transparent; border:1px solid var(--gold); color:var(--gold); font:inherit; font-size:calc(12px + var(--fs-bump)); letter-spacing:.08em; text-transform:uppercase; cursor:pointer; }
+  .home-recherche button:hover,.home-acces a.travaux:focus-visible{ background:var(--gold); color:#000; }
+  .sr-only{ position:absolute; width:1px; height:1px; overflow:hidden; clip:rect(0 0 0 0); white-space:nowrap; }
   .home-cta a:hover{ border-color:var(--gold); color:var(--gold); }
   .en-section{ max-width:840px; margin:40px auto 0; }
   .en-section h2{ font-weight:400; font-size:calc(14px + var(--fs-bump)); letter-spacing:.14em; text-transform:uppercase; color:var(--gold); text-align:center; margin:0 0 18px; }
@@ -180,13 +190,21 @@
 <p class="other-langs">Autres langues : <a href="https://anibal-amiot.com/en/" lang="en">English</a> · <a href="https://anibal-amiot.com/es/" lang="es">Español</a> · <a href="https://anibal-amiot.com/th/" lang="th">ไทย</a> · <a href="https://anibal-amiot.com/zh/" lang="zh-Hans">简体中文</a> · <a href="https://anibal-amiot.com/ru/" lang="ru">Русский</a> · <a href="https://anibal-amiot.com/pt/" lang="pt-PT">Português</a> · <a href="https://anibal-amiot.com/hi/" lang="hi">हिन्दी</a> · <a href="https://anibal-amiot.com/de/" lang="de">Deutsch</a> · <a href="https://anibal-amiot.com/it/" lang="it">Italiano</a> · <a href="https://anibal-amiot.com/ja/" lang="ja">日本語</a></p>
 <!-- @langues:end -->
     <h1 class="page-title">La Livrée d'Hermès — traité en 111 pages</h1>
-    <p class="page-sub">La Livrée d'Hermès est un livre de philosophie et de mathématiques, disponible en accès libre au lien ci-dessous. Il est centré sur la construction des carrés magiques et leur transcription en tissage Jacquard.</p>
+    <p class="page-sub">La Livrée d'Hermès est un livre de philosophie et de mathématiques, disponible en accès libre au lien ci-dessous. Il construit les carrés magiques, leurs motifs unifiés et la croix ansée, en donne le codage, puis les transcrit en tissage Jacquard.</p>
     <!-- @accueil-livre:start — engendré par scripts/build-langues.js, ne pas éditer ici -->
     <div class="home-cta">
       <a href="https://anibal-amiot.com/fr/livre/">Lire en ligne</a>
       <a href="https://anibaledel.github.io/livre-medias/la-livree-d-hermes-anibal-amiot-fr.pdf" class="secondaire">Télécharger le PDF (FR, 24 Mo)</a>
     </div>
     <!-- @accueil-livre:end -->
+    <div class="home-acces">
+      <a class="travaux" href="travaux.html">Travaux : dépôts, scripts, données</a>
+      <form class="home-recherche" role="search" action="recherche.html" method="get">
+        <label for="home-q" class="sr-only">Rechercher sur le site (traité, hexagrammes, motifs, lexique, articles)</label>
+        <input id="home-q" type="search" name="q" placeholder="Rechercher sur le site" autocomplete="off">
+        <button type="submit">Rechercher</button>
+      </form>
+    </div>
   </div>
   </div>
 
