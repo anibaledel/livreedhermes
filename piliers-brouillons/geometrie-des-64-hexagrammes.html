@@ -1,0 +1,168 @@
+<!DOCTYPE html>
+<html lang="fr"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Géométrie des 64 hexagrammes du Yi King : 60 images, mutations et 256 motifs | Anibal Amiot</title>
+<meta name="description" content="Lecture combinatoire et spatiale des 64 hexagrammes : mots de six traits, 60 images, mutations, échiquier binaire de 00 à 63 et motifs de 12 × 12 associés.">
+<meta name="robots" content="noindex, nofollow">
+<link rel="canonical" href="https://anibal-amiot.com/piliers-brouillons/geometrie-des-64-hexagrammes.html">
+<meta name="author" content="Anibal Edelberto Amiot">
+<link rel="stylesheet" href="/style.css">
+<!-- @head-icons:start — engendré depuis includes/, ne pas éditer ici (voir scripts/build-header.js) -->
+<link rel="icon" href="../favicon.ico" sizes="32x32">
+<link rel="icon" type="image/png" href="../assets/favicon-32.png" sizes="32x32">
+<link rel="apple-touch-icon" href="../assets/apple-touch-icon.png">
+<link rel="preload" href="../assets/fonts/barlow-semi-condensed/barlow-semi-condensed-latin-300-normal.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="../assets/fonts/barlow-semi-condensed/barlow-semi-condensed-latin-400-normal.woff2" as="font" type="font/woff2" crossorigin>
+<!-- @head-icons:end -->
+</head>
+<body>
+<div class="wrap"><!-- @header:start — engendré depuis includes/, ne pas éditer ici (voir scripts/build-header.js) -->
+<a class="skip-link" href="#contenu" style="position:absolute;left:-9999px;">Aller au contenu</a>
+<header class="site-header">
+  <img src="../assets/title-logo-footer.png" alt="La Livrée d'Hermès" width="264" height="65" style="width:264px;max-width:80%;height:auto;display:block;margin:0 auto 10px;">
+</header>
+<p class="site-libre"><a href="../licences.html">Accès libre et complet — rien n'est vendu sur ce site — licence CC BY-NC 4.0</a></p>
+<!-- @header:end -->
+<main id="contenu"><div class="profile-body"><div class="profile-section">
+<p class="lex-decision"><b>BROUILLON — non publié, non lié depuis le site, en attente de relecture d'Anibal Amiot.</b></p>
+<h1>Géométrie des 64 hexagrammes du Yi King : 60 images, mutations et 256 motifs</h1>
+
+<p>Un hexagramme du Yi King est un mot de six traits, chacun plein ou brisé : il y en a 2⁶ = 64. Le site les range en ordre binaire, de 00 à 63, sur un échiquier de 8 × 8, et en donne une lecture à la fois combinatoire et spatiale. Vous pouvez tirer un hexagramme avec le <a href="https://anibal-amiot.com/tirage-livree-hermes.html">tirage du Yi King</a> ou les parcourir tous sur la page des <a href="https://anibal-amiot.com/hexagrammes/">64 hexagrammes</a>.</p>
+<h2>Le mot, le complément, la mutation</h2>
+<p>Le numéro d'un hexagramme dans l'ordre du site, de 0 à 63, est le nombre binaire de ses six traits. Changer les six traits donne le complément : l'hexagramme n devient 63 − n. Un trait mobile (6 ou 9 au tirage) est un trait qui change ; il donne, avec les autres traits inchangés, un second hexagramme. La mutation est donc une opération sur le mot, que le tirage montre telle quelle.</p>
+<h2>Les 60 images</h2>
+<p>Au système des hexagrammes, l'auteur associe 60 images à trois teintes : 15 familles d'axes combinées à 4 bases. Chaque niveau d'un hexagramme (un trait) reçoit l'une des images, et les six niveaux superposés composent une cellule de 12 × 12. Un trait plein prend la plaque de la couche fixe, un trait brisé celle de la couche mutante ; le poids du niveau i est 2^(i−1), ce qui rend le numéro de l'hexagramme lisible dans le motif. Les 360 calques (15 familles × 4 bases × 6 niveaux) sont les plaques correspondantes ; la page <a href="https://anibal-amiot.com/360-calques.html">360 calques</a> les met à disposition.</p>
+<h2>Un échiquier de motifs</h2>
+<p>Choisir deux des 60 images suffit à engendrer l'échiquier des 64 hexagrammes en motifs textiles : c'est ce que fait l'<a href="https://anibal-amiot.com/creation-motifs-yi-king.html">outil de création de motifs</a>. Selon la famille et le couple de teintes, 1 024 constructions donnent 512 grilles distinctes et 256 pavages ; les 256 pages individuelles de motifs sont rassemblées sur <a href="https://anibal-amiot.com/fr/motifs/">la page des motifs</a>, et chacune montre la cellule de 12 × 12 et son pavage.</p>
+<h2>Le critère du demi-décalage</h2>
+<p>Sur ces motifs, un critère unique décide de ce qui est « unifié » : décaler le motif d'une demi-période (six cases dans les deux directions) revient à échanger deux teintes, la troisième restant fixe. Ce critère retient exactement 8 familles sur 15, celles qui contiennent exactement un axe diagonal, et produit 512 grilles distinctes, soit 256 pavages et 128 orbites de symétrie. La moitié exacte de ces grilles se referme aussi sur les six faces d'un cube. Les définitions sont au <a href="https://anibal-amiot.com/lexique.html#unifie-pattern-unifie">lexique</a> et les résultats sur la page <a href="https://anibal-amiot.com/unified-patterns.html">Unified Patterns</a>.</p>
+<h2>Ce que cette lecture ne dit pas</h2>
+<p>Ces constructions sont des résultats sur des grilles et des motifs ; elles ne disent rien du sens traditionnel des hexagrammes. Les noms, jugements et images du tirage sont ceux de la traduction du Yi King proposée avec le livre.</p>
+<h2>Comment l'échiquier lit un hexagramme</h2>
+<p>Sur l'échiquier de 8 × 8, le numéro n d'un hexagramme se lit en deux moitiés : les trois premiers traits (n modulo 8) donnent la colonne, les trois derniers (n divisé par 8) la ligne. Le motif de 12 × 12 d'un hexagramme se compose en prenant, à chacun des six niveaux, la plaque fixe si le trait correspondant est plein (bit 1), la plaque mutante s'il est brisé (bit 0). Choisir une famille et un couple de teintes revient à choisir les deux grilles dont le mot de six traits sélectionne les cases.</p>
+<h2>Quinze familles, quatre catégories</h2>
+<p>Les 15 familles d'axes se rangent en quatre catégories : 4 « Bases » (YANG, YANG-MUT, YIN, YIN-MUT), 6 « Par 2 », 4 « Par 3 » et 1 « Par 4 ». Le Défilé du site les montre en bicolore, avec respectivement 136, 272, 136 et 272 motifs dans la lecture binaire ; la catégorie « Par 4 » réunit toutes les grilles, chacune comptée une fois, et les autres catégories se recoupent. Le tirage du Yi King, lui, ne donne que le numéro, le nom, le jugement, l'image et le carré de l'hexagramme tiré.</p>
+<h2>Sources déposées et manière de citer</h2>
+<p>Les 360 plaques ajourées du chapitre VIII du livre sont déposées sous <a href="https://doi.org/10.5281/zenodo.23189276">doi:10.5281/zenodo.23189276</a> (version 3.1) ; le jeu unifié, qui en est un sous-ensemble, sous <a href="https://doi.org/10.5281/zenodo.24508470">doi:10.5281/zenodo.24508470</a> ; le corpus de 256 grilles unifiées sous <a href="https://doi.org/10.5281/zenodo.24396535">doi:10.5281/zenodo.24396535</a>. Le texte « One Object, Three Descriptions » (<a href="https://doi.org/10.5281/zenodo.22986529">doi:10.5281/zenodo.22986529</a>) relie les familles d'axes, les 60 images et les 512 grilles. Citez l'auteur, Anibal Edelberto Amiot, l'année, le titre et le DOI de version du dépôt que vous utilisez.</p>
+<h2>Pour aller plus loin</h2>
+<p>Pour voir ces règles à l'œuvre, tirez un hexagramme avec le <a href="https://anibal-amiot.com/tirage-livree-hermes.html">tirage du Yi King</a>, puis ouvrez la page du motif correspondant ; pour composer le vôtre, utilisez l'<a href="https://anibal-amiot.com/creation-motifs-yi-king.html">outil de création de motifs</a>. Les comptes (1 024 constructions, 512 grilles, 256 pavages, 128 orbites) sont tous rattachés à un script et à une ligne imprimée sur la page <a href="https://anibal-amiot.com/chiffres-et-sources.html">Chiffres et sources</a> ; ceux dont aucun script du dépôt ne reproduit le compte y sont signalés comme comptes de l'auteur. Le <a href="https://anibal-amiot.com/lexique.html">lexique</a> donne la définition datée de chaque terme employé ici.</p>
+<p class="lex-note">Claude (Anthropic) et GPT-6.2 Sol (OpenAI) ont été utilisés pour la rédaction, les énumérations, la vérification de preuves et les scripts ; l'auteur est responsable du contenu.</p>
+<p>Texte : CC BY-NC 4.0. Code : AGPL-3.0-only. Termes définis par Anibal Amiot : voir le lexique.</p>
+</div></div></main><!-- @navtiles:start — engendré depuis scripts/nav-tiles.js, ne pas éditer ici (voir scripts/build-header.js) -->
+<div class="note">
+    <div class="nav-tiles nav-tiles-accueil nav-fixes">
+      <a class="nav-tile" href="../index.html"><img class="nav-tile-icon" src="../assets/nav-icons/accueil.png" alt="" width="72" height="72" loading="lazy"><span class="nav-tile-body"><span class="nav-tile-label">Accueil</span><span class="nav-tile-excerpt">Le livre, ses planches et l'ensemble des outils.</span></span></a>
+      <a class="nav-tile" href="../articles.html"><img class="nav-tile-icon" src="../assets/nav-icons/articles.png" alt="" width="72" height="72" loading="lazy"><span class="nav-tile-body"><span class="nav-tile-label">Articles</span><span class="nav-tile-excerpt">Réflexions et recherches autour de La Livrée d'Hermès.</span></span></a>
+    </div>
+
+    <div class="footer-caduceus">
+      <picture><source srcset="../assets/logo-caducee-fixe.png" media="(prefers-reduced-motion: reduce)"><img src="../assets/logo-caducee.gif" alt="La Livrée d'Hermès" width="420" height="594" loading="lazy"></picture>
+    </div>
+    <a class="site-nav-btn" href="https://anibal-amiot.com/soutenir.html" style="display:inline-block; margin:14px 0;" title="Soutenez la Livrée d'Hermès à prix libre : tout reste libre sous CC BY-NC 4.0, votre soutien finance la suite du projet.">Devenir Soutien</a>
+
+    <nav class="nav-categories" aria-label="Pages du site">
+      <details class="nav-cat">
+        <summary><span class="nav-cat-titre">Galeries</span><span class="nav-cat-nombre">4</span></summary>
+        <ul>
+          <li><a href="../galerie-animations.html"><span class="nav-cat-label">Galerie d'animations</span><span class="nav-cat-texte">Les animations des collections de fonds, en six groupes : à regarder, à prévisualiser, à télécharger en MP4.</span></a></li>
+          <li><a href="../galerie-bicolore.html"><span class="nav-cat-label">Galerie bicolore</span><span class="nav-cat-texte">142 motifs bicolores engendrés par les axes et fermés sur le cube — maille, pavage, export.</span></a></li>
+          <li><a href="../galerie-patterns-unifies.html"><span class="nav-cat-label">Galerie tricolore</span><span class="nav-cat-texte">Patterns unifiés, engendrés par mélange de teintes — sélectionnez un motif pour voir son pavage.</span></a></li>
+          <li><a href="../fonds-ecran.html"><span class="nav-cat-label">Défilé</span><span class="nav-cat-texte">Le Défilé enchaîne les motifs en plein écran, au rythme du son ou d’un minuteur réglable : choisissez une catégorie, puis lancez.</span></a></li>
+        </ul>
+      </details>
+      <details class="nav-cat">
+        <summary><span class="nav-cat-titre">Animations</span><span class="nav-cat-nombre">3</span></summary>
+        <ul>
+          <li><a href="../galerie-animations.html"><span class="nav-cat-label">Galerie d'animations</span><span class="nav-cat-texte">Les animations des collections de fonds, en six groupes : à regarder, à prévisualiser, à télécharger en MP4.</span></a></li>
+          <li><a href="../fonds-ecran.html"><span class="nav-cat-label">Fond d'écran</span><span class="nav-cat-texte">Fonds d'écran textiles plein écran, réactifs au son ou en mode méditatif à rythme réglable.</span></a></li>
+          <li><a href="../musique-chladni.html"><span class="nav-cat-label">Voir sa musique</span><span class="nav-cat-texte">Choisissez un morceau, un fichier ou le micro : la page cherche le motif de La Livrée d’Hermès dont le spectre ressemble le plus à celui du son.</span></a></li>
+        </ul>
+      </details>
+      <details class="nav-cat">
+        <summary><span class="nav-cat-titre">Tirages</span><span class="nav-cat-nombre">4</span></summary>
+        <ul>
+          <li><a href="../tirage-livree-hermes.html"><span class="nav-cat-label">Tirage du Yi King</span><span class="nav-cat-texte">Tirez un hexagramme au hasard et découvrez son carré, ou parcourez l'échiquier des 64 mutations.</span></a></li>
+          <li><a href="../360-calques.html"><span class="nav-cat-label">360 calques</span><span class="nav-cat-texte">Tirez et téléchargez les calques d'impression, prêts à imprimer.</span></a></li>
+          <li><a href="../telechargements.html"><span class="nav-cat-label">Motifs SVG</span><span class="nav-cat-texte">Téléchargez les calques d'impression en 4 catégories de combinaisons de traits, au format SVG.</span></a></li>
+          <li><a href="../hexagrammes/"><span class="nav-cat-label">Hexagrammes</span><span class="nav-cat-texte">Les 64 hexagrammes du Yi-King : jugement, trigrammes et carré magique pour chacun.</span></a></li>
+        </ul>
+      </details>
+      <details class="nav-cat">
+        <summary><span class="nav-cat-titre">Outils créatifs</span><span class="nav-cat-nombre">8</span></summary>
+        <ul>
+          <li><a href="../creation-motifs-yi-king.html"><span class="nav-cat-label">Créer un motif</span><span class="nav-cat-texte">Composez vos propres motifs textiles à partir des 60 images du Yi King.</span></a></li>
+          <li><a href="../bicolore.html"><span class="nav-cat-label">Motifs bicolores</span><span class="nav-cat-texte">Composez une cellule 12×12, six niveaux, chacun sa famille et sa teinte.</span></a></li>
+          <li><a href="../creation-bicolore-v2.html"><span class="nav-cat-label">Motifs bicolores v2</span><span class="nav-cat-texte">La seconde découpe des diagonales (YA/AY), vocabulaire et statuts du demi-décalage — à côté de l’outil v1.</span></a></li>
+          <li><a href="../encodeur.html"><span class="nav-cat-label">Encodeur</span><span class="nav-cat-texte">Encodage stéganographique géométrique par double référent, croix ansée et Jacquard.</span></a></li>
+          <li><a href="../carter-demo.html"><span class="nav-cat-label">Carter Random</span><span class="nav-cat-texte">Démo interactive : la grille et les référents dérivés de la clé.</span></a></li>
+          <li><a href="../unified-patterns.html"><span class="nav-cat-label">Magic quadricolore</span><span class="nav-cat-texte">Les 64 motifs des hexagrammes, personnalisables et téléchargeables en haute résolution.</span></a></li>
+          <li><a href="../chladni.html"><span class="nav-cat-label">Cymatique</span><span class="nav-cat-texte">Le pavage dont la fréquence spatiale se rapproche le plus du son que vous émettez.</span></a></li>
+          <li><a href="../outils.html"><span class="nav-cat-label">Outils</span><span class="nav-cat-texte">Tous les outils interactifs du site, réunis en un seul endroit.</span></a></li>
+        </ul>
+      </details>
+      <details class="nav-cat">
+        <summary><span class="nav-cat-titre">À propos du projet</span><span class="nav-cat-nombre">8</span></summary>
+        <ul>
+          <li><a href="../la-livree-d-hermes.html"><span class="nav-cat-label">Le traité</span><span class="nav-cat-texte">Le traité et ses éditions traduites, les hexagrammes et le lexique.</span></a></li>
+          <li><a href="../a-propos.html"><span class="nav-cat-label">À propos</span><span class="nav-cat-texte">L'auteur et son livre, au croisement de la philosophie, des mathématiques et des sciences appliquées.</span></a></li>
+          <li><a href="../lexique.html"><span class="nav-cat-label">Lexique</span><span class="nav-cat-texte">Dix notions clés pour comprendre La Livrée d'Hermès.</span></a></li>
+          <li><a href="../profil.html"><span class="nav-cat-label">Profil documentaire</span><span class="nav-cat-texte">Brevets et 63 dessins et modèles déposés à l'INPI, couvrant les carrés d'ordre 12.</span></a></li>
+          <li><a href="../contact.html"><span class="nav-cat-label">Contact</span><span class="nav-cat-texte">Contactez l'auteur pour un projet ou une commande de motifs et tirages textiles.</span></a></li>
+          <li><a href="../soutenir.html"><span class="nav-cat-label">Soutenir</span><span class="nav-cat-texte">Soutenir La Livrée d'Hermès à prix libre : le site et son contenu restent gratuits.</span></a></li>
+          <li><a href="../chiffres-et-sources.html"><span class="nav-cat-label">Chiffres et sources</span><span class="nav-cat-texte">Chaque chiffre du site, le script qui le reproduit et la ligne qu'il imprime.</span></a></li>
+          <li><a href="../travaux.html"><span class="nav-cat-label">Travaux</span><span class="nav-cat-texte">Les dépôts, le code et les articles soumis, chacun horodaté et ouvert.</span></a></li>
+        </ul>
+      </details>
+    </nav>
+
+    <div class="center-logo-slot center-logo-slot-bottom">
+      <picture><source srcset="../assets/logo-static-fixe.png" media="(prefers-reduced-motion: reduce)"><img src="../assets/logo-static.gif" alt="La Livrée d'Hermès" width="176" height="176" loading="lazy"></picture>
+    </div>
+
+    <div class="credit-line">
+      <span>© <span id="credit-year">2026</span> Anibal Edelberto Amiot — CC BY-NC 4.0</span>
+      <span class="credit-sep">·</span>
+      <span>Créé en collaboration avec Claude</span>
+    </div>
+
+    <div class="footer-title-logo">
+      <img src="../assets/title-logo-footer.png" alt="La Livrée d'Hermès" width="264" height="65" loading="lazy">
+    </div>
+  </div>
+<!-- @navtiles:end -->
+<!-- @footer:start — engendré depuis includes/, ne pas éditer ici (voir scripts/build-header.js) -->
+<footer class="site-footer">
+  <nav class="site-footer-nav" aria-label="Pied de page">
+    <a href="../">Accueil</a>
+    <a href="../la-livree-d-hermes.html">Le traité</a>
+    <a href="../hexagrammes/">Hexagrammes</a>
+    <a href="../fr/motifs/">Motifs</a>
+    <a href="../lexique.html">Lexique</a>
+    <a href="../articles.html">Articles</a>
+    <a href="../outils.html">Outils</a>
+    <a href="../a-propos.html">À propos</a>
+    <a href="../profil.html">Profil documentaire</a>
+    <a href="../travaux.html">Travaux</a>
+    <a href="../research/" hreflang="en">État des travaux (en anglais)</a>
+    <a href="../contact.html">Contact</a>
+    <a href="../soutenir.html">Soutenir</a>
+    <a href="../recherche.html">Rechercher</a>
+  </nav>
+  <p class="site-footer-agents">
+    <a href="https://anibal-amiot.com/llms.txt">llms.txt</a>
+    · <a href="https://anibal-amiot.com/sitemap.xml">sitemap.xml</a>
+    · <a href="https://anibal-amiot.com/robots.txt">robots.txt</a>
+    · <a href="https://anibal-amiot.com/chiffres-et-sources.html">chiffres-et-sources.html</a>
+    · <a href="https://anibal-amiot.com/travaux.html">travaux.html</a>
+    · <a href="https://anibal-amiot.com/lexique.html">lexique.html</a>
+    · <a href="https://anibal-amiot.com/pour-les-agents.html" hreflang="fr">pour-les-agents.html</a> (fr)
+  </p>
+  <p class="site-footer-licence">
+    Contenus sous <a href="https://creativecommons.org/licenses/by-nc/4.0/" rel="license noopener" target="_blank">CC BY-NC 4.0</a>
+    · code sous AGPL v3, licence commerciale sur demande
+    · <a href="https://doi.org/10.5281/zenodo.22722485" rel="noopener" target="_blank">DOI 10.5281/zenodo.22722485</a>
+    · <a href="../licences.html">Licences</a>
+  </p>
+</footer>
+<!-- @footer:end -->
+</div>
+</body></html>
