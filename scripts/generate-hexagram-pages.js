@@ -533,8 +533,8 @@ ecrire(path.join(__dirname, 'hexagram-pages-manifest.json'), JSON.stringify(page
 // chaque page hexagramme, et point d'entrée pour parcourir les 64 figures.
 // ============================================================
 const listingUrl = 'https://anibal-amiot.com/hexagrammes/';
-const listingTitle = 'Les 64 hexagrammes du Yi King : noms et numéros | La Livrée d\'Hermès';
-const listingDescription = 'Les 64 hexagrammes du Yi King avec leur nom, leur numéro (chronologique et King Wen) et leurs trigrammes ; pour chacun, jugement, image et carré magique.';
+const listingTitle = 'Les 64 hexagrammes du Yi King, gratuits : noms et numéros | La Livrée d\'Hermès';
+const listingDescription = 'Les 64 hexagrammes du Yi King, gratuits : nom, numéro (chronologique et King Wen) et trigrammes ; pour chaque hexagramme, jugement, image et carré magique.';
 
 const gridItems = allInfo.map(info =>
   `        <tr><th scope="row">${info.chrono}</th><td>${info.kwNum}</td><td><a href="https://anibal-amiot.com/hexagrammes/${info.slug}">${escapeHtml(info.pinyin)}, ${escapeHtml(info.nameFr)}</a></td><td>${DATA.TRIGRAMS[info.lowerVal].symbol} ${escapeHtml(DATA.TRIGRAMS[info.lowerVal].name)}</td><td>${DATA.TRIGRAMS[info.upperVal].symbol} ${escapeHtml(DATA.TRIGRAMS[info.upperVal].name)}</td></tr>`
