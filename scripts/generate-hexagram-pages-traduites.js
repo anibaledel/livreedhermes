@@ -137,8 +137,8 @@ const L = {
     neighbours: 'Neighbouring hexagrams', sharing: 'Hexagrams sharing a trigram',
     sameUpper: (s, n) => `Same upper trigram (${s} ${n}): `, sameLower: (s, n) => `Same lower trigram (${s} ${n}): `,
     back: '← All 64 hexagrams',
-    indexTitle: "The 64 Yi Jing hexagrams: names, numbers and trigrams | La Livrée d'Hermès",
-    indexDescription: "The 64 Yi Jing hexagrams with name, number (chronological and King Wen) and trigrams; for each, the judgement, image and magic square.",
+    indexTitle: "The 64 I Ching (Yi Jing) hexagrams: names and numbers | La Livrée d'Hermès",
+    indexDescription: "The 64 I Ching (Yi Jing) hexagrams, free, with name, number (chronological and King Wen) and trigrams; for each, the judgement, image and magic square.",
     indexH1: 'The 64 hexagrams',
     indexSub: 'Each hexagram of the Yi Jing, in the chronological (binary-weight) order used on this site, with its judgement, image, trigrams and associated magic square.',
     indexH2: "What is a hexagram?",
@@ -511,6 +511,7 @@ ${EN_TETE}
 
       <h1 class="article-title">${escapeHtml(title)}</h1>
       <p class="article-sub">${l.sub(chrono, kw, escapeHtml(hanzi))}</p>
+      ${(() => { const cible = info.find((i) => i.kw === chrono); return cible && cible.chrono !== chrono ? HT.renvoiKingWen(lang, chrono, hexLink(cible)) : ''; })()}
       <p class="article-date">${l.by('@@DATE_TEXTE@@')}</p>${revue}
     </div>
     </div>
@@ -685,6 +686,7 @@ ${items}
     </table>
   </div>
 
+${HT.tableKingWen(lang, [...info].sort((a, b) => a.kw - b.kw).map((i) => ({ kw: i.kw, href: A.url(i.chrono, lang), label: `${escapeHtml(i.pinyin)}, ${escapeHtml(i.name)}`, chrono: i.chrono })))}
 </main>
 <!-- @main:end -->
 ${tuiles(A.fichier(null, lang))}

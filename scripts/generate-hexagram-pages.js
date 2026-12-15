@@ -329,6 +329,7 @@ for(let chrono = 0; chrono < 64; chrono++){
   .article-title{ max-width:64ch; margin:0 auto 4px; font-size:calc(26px + var(--fs-bump)); font-weight:400; line-height:1.35; text-align:center; }
   .article-sub{ max-width:64ch; margin:0 auto 12px; color:var(--dim); font-size:calc(12.5px + var(--fs-bump)); text-align:center; }
   .article-sub b{ color:var(--gold); font-weight:400; }
+  .kw-renvoi a{ color:var(--gold); text-decoration:underline; text-underline-offset:3px; }
   .article-terms{ max-width:64ch; margin:14px auto; color:var(--dim); font-size:calc(12px + var(--fs-bump)); line-height:1.7; text-align:center; }
   .fig-keys{ display:block; margin-top:4px; color:var(--dim); font-size:calc(10px + var(--fs-bump)); line-height:1.4; }
   .article-date{ max-width:64ch; margin:0 auto 26px; color:var(--dim); font-size:calc(11.5px + var(--fs-bump)); font-style:italic; text-align:center; }
@@ -418,6 +419,7 @@ ${EN_TETE}
 
       <h1 class="article-title">${escapeHtml(title)}</h1>
       <p class="article-sub">Index binaire <b>${chrono}</b> (0 à 63 ; « n° chronologique » du site, ordre par poids binaires) · n° traditionnel King Wen <b>${kwNum}</b> · ${escapeHtml(hanzi || '')}</p>
+      ${(() => { const cible = allInfo.find((i) => i.kwNum === chrono); return cible && cible.chrono !== chrono ? HT.renvoiKingWen('fr', chrono, hexLinkHtml(cible)) : ''; })()}
       <p class="article-date">Par <a href="https://anibal-amiot.com/a-propos.html">Anibal Edelberto Amiot</a> — Mis à jour le ${DATE_FR_PLACEHOLDER}</p>
     </div>
     </div>
@@ -720,6 +722,7 @@ ${gridItems}
     </table>
   </div>
 
+${HT.tableKingWen('fr', [...allInfo].sort((a, b) => a.kwNum - b.kwNum).map((i) => ({ kw: i.kwNum, href: `https://anibal-amiot.com/hexagrammes/${i.slug}`, label: `${escapeHtml(i.pinyin)}, ${escapeHtml(i.nameFr)}`, chrono: i.chrono })))}
 </main>
 <!-- @main:end -->
   <div class="note">
