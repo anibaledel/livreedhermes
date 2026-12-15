@@ -4,13 +4,13 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <!-- @galerie-dh-tete:start — engendré par scripts/build-galerie-bicolore-demi-decalage.js, ne pas éditer ici -->
-<title>Galerie bicolore à demi-décalage : 256 motifs lus en triangles — La Livrée d'Hermès</title>
-<meta name="description" content="256 grilles 12 × 12 à demi-décalage vérifié, lues en deux couleurs par la règle des triangles : quatre familles de 64 motifs, d'après le corpus de référence.">
+<title>Galerie bicolore à demi-décalage : 111 classes tricolores, 253 bicolores — La Livrée d'Hermès</title>
+<meta name="description" content="Le catalogue des motifs unifiés à demi-décalage vérifié : 111 classes tricolores (noyau, 884, 409) et 253 classes bicolores en trois lectures séparées.">
 <meta name="author" content="Anibal Edelberto Amiot">
 <meta name="robots" content="noindex, nofollow">
 <link rel="canonical" href="https://anibal-amiot.com/galerie-bicolore-demi-decalage.html">
-<meta property="og:title" content="Galerie bicolore à demi-décalage : 256 motifs lus en triangles — La Livrée d'Hermès">
-<meta property="og:description" content="256 grilles 12 × 12 à demi-décalage vérifié, lues en deux couleurs par la règle des triangles : quatre familles de 64 motifs, d'après le corpus de référence.">
+<meta property="og:title" content="Galerie bicolore à demi-décalage : 111 classes tricolores, 253 bicolores — La Livrée d'Hermès">
+<meta property="og:description" content="Le catalogue des motifs unifiés à demi-décalage vérifié : 111 classes tricolores (noyau, 884, 409) et 253 classes bicolores en trois lectures séparées.">
 <meta property="og:url" content="https://anibal-amiot.com/galerie-bicolore-demi-decalage.html">
 <meta property="og:type" content="website">
 <script type="application/ld+json">
@@ -19,8 +19,8 @@
   "@type": "CollectionPage",
   "@id": "https://anibal-amiot.com/galerie-bicolore-demi-decalage.html#page",
   "url": "https://anibal-amiot.com/galerie-bicolore-demi-decalage.html",
-  "name": "Galerie bicolore à demi-décalage : 256 motifs lus en triangles — La Livrée d'Hermès",
-  "description": "256 grilles 12 × 12 à demi-décalage vérifié, lues en deux couleurs par la règle des triangles : quatre familles de 64 motifs, d'après le corpus de référence.",
+  "name": "Galerie bicolore à demi-décalage : 111 classes tricolores, 253 bicolores — La Livrée d'Hermès",
+  "description": "Le catalogue des motifs unifiés à demi-décalage vérifié : 111 classes tricolores (noyau, 884, 409) et 253 classes bicolores en trois lectures séparées.",
   "inLanguage": "fr",
   "author": {
     "@id": "https://anibal-amiot.com/a-propos.html#anibal-amiot"
@@ -95,20 +95,589 @@
     <a href="https://anibal-amiot.com/">Accueil</a><span class="sep">/</span><span aria-current="page">Galerie bicolore à demi-décalage</span>
   </nav>
   <h1>Galerie bicolore à demi-décalage</h1>
-  <p class="gb-intro">Les 256 grilles du corpus de référence, quatre familles de 64, lues en deux couleurs : seul le demi-décalage strictement vérifié compte. Brouillon, non lié.</p>
+  <p class="gb-intro">Le catalogue des motifs unifiés à demi-décalage vérifié : 111 classes tricolores et 253 classes bicolores, présentées par origine et par lecture, sans les mélanger. Brouillon, non lié.</p>
 </header>
 </div>
 <div class="gb-page" id="gb-page">
-<div class="gb-barre" role="group" aria-label="Style" id="gb-style">
-  <span class="gb-lbl">Style</span>
-  <button type="button" data-style="tri" aria-pressed="true">Triangles</button>
-  <button type="button" data-style="aplat" aria-pressed="false">Aplat</button>
-</div>
 <section class="gb-regle" aria-labelledby="gb-regle-t">
   <h2 id="gb-regle-t">Ce que montre cette galerie</h2>
-  <p>Chaque motif est une grille unifiée de 12 × 12 cases en trois classes (V, M, jaune) dont le décalage de (6, 6) échange V et M. La lecture binaire (règle d'Anibal Edelberto Amiot du 3 octobre 2026) coupe chaque case jaune en triangles et rend le motif en deux couleurs : c'est le style « triangles ». Le style « aplat » donne une seule couleur par case : une case jaune prend le bit de la case non jaune la plus proche (distance de Manhattan sur le tore) parmi celles du même niveau de construction, à distance égale la plus proche dans l'ordre des décalages (règle <code>layer_nearest_offset_order</code>, assets/bicolore-aplat.js).</p>
+  <p>Chaque motif est une grille unifiée de 12 × 12 cases en trois classes (V, M, jaune) dont le décalage de (6, 6) échange V et M ; le <a href="lexique.html#demi-decalage-demi-periode">demi-décalage</a> ne laisse en place que la teinte jaune. Les motifs <a href="lexique.html#tricolore">tricolores</a> sont lus en deux couleurs (<a href="lexique.html#bicolore">bicolore</a>) par trois lectures distinctes, qu'il ne faut jamais prendre pour des variantes l'une de l'autre :</p>
+  <ul>
+    <li><b>Triangles locaux</b> : la règle de lecture binaire du 3 octobre 2026 (assets/lecture-binaire.js) coupe chaque case jaune en triangles selon ses voisins immédiats.</li>
+    <li><b>Aplat</b> : un seul bit par case, déduit du corpus tricolore par la règle <code>layer_nearest_offset_order</code> (assets/bicolore-aplat.js) : une case jaune prend le bit de la case non jaune la plus proche du même niveau de construction, à distance égale la plus proche dans l'ordre des décalages. Le lexique n'a pas encore d'entrée « aplat ».</li>
+    <li><b>Triangles directionnels du 409</b> : la lecture du paquet Zenodo 25015733 (bicolore_up.py), où chaque triangle prend la couleur de la première case non jaune rencontrée dans sa direction. Elle diffère de la lecture locale sur 16 cases par grille du noyau.</li>
+  </ul>
   <p>Ce n'est ni la <a href="galerie-bicolore.html">Galerie bicolore</a> (142 motifs fermés sur le cube, un autre système), ni la <a href="galerie-bicolore-up.html">Galerie bicolore UP</a> (gammes de classes), ni la <a href="galerie-patterns-unifies.html">Galerie tricolore</a> (les grilles en trois classes).</p>
-  <p class="gb-auteur">Rendu : assets/lecture-binaire.js et assets/bicolore-fonds.js, les mêmes que sur le reste du site.</p>
+  <p class="gb-auteur">Une classe tricolore : translations entières du tore, rotations et réflexions, échange V/M (jaune fixe) ; une classe bicolore : translations entières, rotations et réflexions, complément. « Nouveau » veut dire extérieur au catalogue sous ces conventions, pas inédit dans toute la littérature.</p>
+</section>
+<section class="gb-encadre" aria-labelledby="gb-comptes">
+  <h2 id="gb-comptes">Les comptes</h2>
+  <table class="cat-comptes">
+    <caption>Classes du catalogue</caption>
+    <thead><tr><th scope="col">Origine</th><th scope="col">Classes tricolores</th><th scope="col">Statut</th></tr></thead>
+    <tbody>
+      <tr><th scope="row"><a href="#origine-noyau">Noyau</a> (corpus de 256 grilles)</th><td>64</td><td>demi-décalage strict vérifié sur les 256 grilles</td></tr>
+      <tr><th scope="row"><a href="#origine-884">884</a> (corpus historique)</th><td>35</td><td>classes absentes du noyau ; 62 sources, critère (6,6) réappliqué : 62 sur 62</td></tr>
+      <tr><th scope="row"><a href="#origine-409">409</a> (paquet Zenodo)</th><td>12</td><td>classes absentes du noyau ; 64 champs, critère (6,6) : 64 sur 64</td></tr>
+      <tr><th scope="row">Total</th><td>111</td><td>64 + 35 + 12</td></tr>
+    </tbody>
+  </table>
+  <table class="cat-comptes">
+    <caption>Classes bicolores, par lecture</caption>
+    <thead><tr><th scope="col">Lecture</th><th scope="col">Classes</th></tr></thead>
+    <tbody>
+      <tr><th scope="row">Triangles locaux</th><td>111</td></tr>
+      <tr><th scope="row">Aplat</th><td>123</td></tr>
+      <tr><th scope="row">Triangles directionnels du 409</th><td>20</td></tr>
+      <tr><th scope="row">Intersection connue (N01 : triangles locaux et aplat)</th><td>− 1</td></tr>
+      <tr><th scope="row">Réunion</th><td>253</td></tr>
+    </tbody>
+  </table>
+  <p>111 + 123 + 20 − 1 = 253. Le total porte sur les lectures effectivement calculées : il ne dit pas que chaque classe a toutes les lectures possibles.</p>
+</section>
+<section class="gb-sous cat-origine" id="origine-noyau" aria-labelledby="t-noyau">
+  <h3 id="t-noyau">Origine 1 — le noyau : 64 classes (256 grilles)</h3>
+  <p class="gb-note">Corpus de référence de 256 grilles, quatre paires de familles de 64, <a href="https://doi.org/10.5281/zenodo.24396534">doi:10.5281/zenodo.24396534</a>. Demi-décalage strict vérifié sur les 256 grilles (script de vérification du corpus). Un représentant par classe ; le détail des 256 grilles est plus bas.</p>
+  <div class="cat-lignes">
+<div class="cat-ligne"><div class="cat-nom"><b>Classe 01</b><span>représentant bases-yang-h0 · 4 grilles de la classe</span></div>
+  <figure><img src="assets/galerie-bicolore-demi-decalage/noyau/bases-yang-h0-tricolore.svg" width="200" height="200" loading="lazy" decoding="async" alt="Classe 01 : grille tricolore"><figcaption>tricolore</figcaption></figure>
+  <figure><img src="assets/galerie-bicolore-demi-decalage/noyau/bases-yang-h0-triangles.svg" width="200" height="200" loading="lazy" decoding="async" alt="Classe 01 : triangles locaux"><figcaption>triangles locaux</figcaption></figure>
+  <figure><img src="assets/galerie-bicolore-demi-decalage/noyau/bases-yang-h0-aplat.svg" width="200" height="200" loading="lazy" decoding="async" alt="Classe 01 : aplat"><figcaption>aplat</figcaption></figure></div>
+<div class="cat-ligne"><div class="cat-nom"><b>Classe 02</b><span>représentant bases-yang-h1 · 4 grilles de la classe</span></div>
+  <figure><img src="assets/galerie-bicolore-demi-decalage/noyau/bases-yang-h1-tricolore.svg" width="200" height="200" loading="lazy" decoding="async" alt="Classe 02 : grille tricolore"><figcaption>tricolore</figcaption></figure>
+  <figure><img src="assets/galerie-bicolore-demi-decalage/noyau/bases-yang-h1-triangles.svg" width="200" height="200" loading="lazy" decoding="async" alt="Classe 02 : triangles locaux"><figcaption>triangles locaux</figcaption></figure>
+  <figure><img src="assets/galerie-bicolore-demi-decalage/noyau/bases-yang-h1-aplat.svg" width="200" height="200" loading="lazy" decoding="async" alt="Classe 02 : aplat"><figcaption>aplat</figcaption></figure></div>
+<div class="cat-ligne"><div class="cat-nom"><b>Classe 03</b><span>représentant bases-yang-h2 · 4 grilles de la classe</span></div>
+  <figure><img src="assets/galerie-bicolore-demi-decalage/noyau/bases-yang-h2-tricolore.svg" width="200" height="200" loading="lazy" decoding="async" alt="Classe 03 : grille tricolore"><figcaption>tricolore</figcaption></figure>
+  <figure><img src="assets/galerie-bicolore-demi-decalage/noyau/bases-yang-h2-triangles.svg" width="200" height="200" loading="lazy" decoding="async" alt="Classe 03 : triangles locaux"><figcaption>triangles locaux</figcaption></figure>
+  <figure><img src="assets/galerie-bicolore-demi-decalage/noyau/bases-yang-h2-aplat.svg" width="200" height="200" loading="lazy" decoding="async" alt="Classe 03 : aplat"><figcaption>aplat</figcaption></figure></div>
+<div class="cat-ligne"><div class="cat-nom"><b>Classe 04</b><span>représentant bases-yang-h3 · 4 grilles de la classe</span></div>
+  <figure><img src="assets/galerie-bicolore-demi-decalage/noyau/bases-yang-h3-tricolore.svg" width="200" height="200" loading="lazy" decoding="async" alt="Classe 04 : grille tricolore"><figcaption>tricolore</figcaption></figure>
+  <figure><img src="assets/galerie-bicolore-demi-decalage/noyau/bases-yang-h3-triangles.svg" width="200" height="200" loading="lazy" decoding="async" alt="Classe 04 : triangles locaux"><figcaption>triangles locaux</figcaption></figure>
+  <figure><img src="assets/galerie-bicolore-demi-decalage/noyau/bases-yang-h3-aplat.svg" width="200" height="200" loading="lazy" decoding="async" alt="Classe 04 : aplat"><figcaption>aplat</figcaption></figure></div>
+<div class="cat-ligne"><div class="cat-nom"><b>Classe 05</b><span>représentant bases-yang-h4 · 4 grilles de la classe</span></div>
+  <figure><img src="assets/galerie-bicolore-demi-decalage/noyau/bases-yang-h4-tricolore.svg" width="200" height="200" loading="lazy" decoding="async" alt="Classe 05 : grille tricolore"><figcaption>tricolore</figcaption></figure>
+  <figure><img src="assets/galerie-bicolore-demi-decalage/noyau/bases-yang-h4-triangles.svg" width="200" height="200" loading="lazy" decoding="async" alt="Classe 05 : triangles locaux"><figcaption>triangles locaux</figcaption></figure>
+  <figure><img src="assets/galerie-bicolore-demi-decalage/noyau/bases-yang-h4-aplat.svg" width="200" height="200" loading="lazy" decoding="async" alt="Classe 05 : aplat"><figcaption>aplat</figcaption></figure></div>
+<div class="cat-ligne"><div class="cat-nom"><b>Classe 06</b><span>représentant bases-yang-h5 · 4 grilles de la classe</span></div>
+  <figure><img src="assets/galerie-bicolore-demi-decalage/noyau/bases-yang-h5-tricolore.svg" width="200" height="200" loading="lazy" decoding="async" alt="Classe 06 : grille tricolore"><figcaption>tricolore</figcaption></figure>
+  <figure><img src="assets/galerie-bicolore-demi-decalage/noyau/bases-yang-h5-triangles.svg" width="200" height="200" loading="lazy" decoding="async" alt="Classe 06 : triangles locaux"><figcaption>triangles locaux</figcaption></figure>
+  <figure><img src="assets/galerie-bicolore-demi-decalage/noyau/bases-yang-h5-aplat.svg" width="200" height="200" loading="lazy" decoding="async" alt="Classe 06 : aplat"><figcaption>aplat</figcaption></figure></div>
+<div class="cat-ligne"><div class="cat-nom"><b>Classe 07</b><span>représentant bases-yang-h6 · 4 grilles de la classe</span></div>
+  <figure><img src="assets/galerie-bicolore-demi-decalage/noyau/bases-yang-h6-tricolore.svg" width="200" height="200" loading="lazy" decoding="async" alt="Classe 07 : grille tricolore"><figcaption>tricolore</figcaption></figure>
+  <figure><img src="assets/galerie-bicolore-demi-decalage/noyau/bases-yang-h6-triangles.svg" width="200" height="200" loading="lazy" decoding="async" alt="Classe 07 : triangles locaux"><figcaption>triangles locaux</figcaption></figure>
+  <figure><img src="assets/galerie-bicolore-demi-decalage/noyau/bases-yang-h6-aplat.svg" width="200" height="200" loading="lazy" decoding="async" alt="Classe 07 : aplat"><figcaption>aplat</figcaption></figure></div>
+<div class="cat-ligne"><div class="cat-nom"><b>Classe 08</b><span>représentant bases-yang-h7 · 4 grilles de la classe</span></div>
+  <figure><img src="assets/galerie-bicolore-demi-decalage/noyau/bases-yang-h7-tricolore.svg" width="200" height="200" loading="lazy" decoding="async" alt="Classe 08 : grille tricolore"><figcaption>tricolore</figcaption></figure>
+  <figure><img src="assets/galerie-bicolore-demi-decalage/noyau/bases-yang-h7-triangles.svg" width="200" height="200" loading="lazy" decoding="async" alt="Classe 08 : triangles locaux"><figcaption>triangles locaux</figcaption></figure>
+  <figure><img src="assets/galerie-bicolore-demi-decalage/noyau/bases-yang-h7-aplat.svg" width="200" height="200" loading="lazy" decoding="async" alt="Classe 08 : aplat"><figcaption>aplat</figcaption></figure></div>
+<div class="cat-ligne"><div class="cat-nom"><b>Classe 09</b><span>représentant bases-yang-h8 · 4 grilles de la classe</span></div>
+  <figure><img src="assets/galerie-bicolore-demi-decalage/noyau/bases-yang-h8-tricolore.svg" width="200" height="200" loading="lazy" decoding="async" alt="Classe 09 : grille tricolore"><figcaption>tricolore</figcaption></figure>
+  <figure><img src="assets/galerie-bicolore-demi-decalage/noyau/bases-yang-h8-triangles.svg" width="200" height="200" loading="lazy" decoding="async" alt="Classe 09 : triangles locaux"><figcaption>triangles locaux</figcaption></figure>
+  <figure><img src="assets/galerie-bicolore-demi-decalage/noyau/bases-yang-h8-aplat.svg" width="200" height="200" loading="lazy" decoding="async" alt="Classe 09 : aplat"><figcaption>aplat</figcaption></figure></div>
+<div class="cat-ligne"><div class="cat-nom"><b>Classe 10</b><span>représentant bases-yang-h9 · 4 grilles de la classe</span></div>
+  <figure><img src="assets/galerie-bicolore-demi-decalage/noyau/bases-yang-h9-tricolore.svg" width="200" height="200" loading="lazy" decoding="async" alt="Classe 10 : grille tricolore"><figcaption>tricolore</figcaption></figure>
+  <figure><img src="assets/galerie-bicolore-demi-decalage/noyau/bases-yang-h9-triangles.svg" width="200" height="200" loading="lazy" decoding="async" alt="Classe 10 : triangles locaux"><figcaption>triangles locaux</figcaption></figure>
+  <figure><img src="assets/galerie-bicolore-demi-decalage/noyau/bases-yang-h9-aplat.svg" width="200" height="200" loading="lazy" decoding="async" alt="Classe 10 : aplat"><figcaption>aplat</figcaption></figure></div>
+<div class="cat-ligne"><div class="cat-nom"><b>Classe 11</b><span>représentant bases-yang-h10 · 4 grilles de la classe</span></div>
+  <figure><img src="assets/galerie-bicolore-demi-decalage/noyau/bases-yang-h10-tricolore.svg" width="200" height="200" loading="lazy" decoding="async" alt="Classe 11 : grille tricolore"><figcaption>tricolore</figcaption></figure>
+  <figure><img src="assets/galerie-bicolore-demi-decalage/noyau/bases-yang-h10-triangles.svg" width="200" height="200" loading="lazy" decoding="async" alt="Classe 11 : triangles locaux"><figcaption>triangles locaux</figcaption></figure>
+  <figure><img src="assets/galerie-bicolore-demi-decalage/noyau/bases-yang-h10-aplat.svg" width="200" height="200" loading="lazy" decoding="async" alt="Classe 11 : aplat"><figcaption>aplat</figcaption></figure></div>
+<div class="cat-ligne"><div class="cat-nom"><b>Classe 12</b><span>représentant bases-yang-h11 · 4 grilles de la classe</span></div>
+  <figure><img src="assets/galerie-bicolore-demi-decalage/noyau/bases-yang-h11-tricolore.svg" width="200" height="200" loading="lazy" decoding="async" alt="Classe 12 : grille tricolore"><figcaption>tricolore</figcaption></figure>
+  <figure><img src="assets/galerie-bicolore-demi-decalage/noyau/bases-yang-h11-triangles.svg" width="200" height="200" loading="lazy" decoding="async" alt="Classe 12 : triangles locaux"><figcaption>triangles locaux</figcaption></figure>
+  <figure><img src="assets/galerie-bicolore-demi-decalage/noyau/bases-yang-h11-aplat.svg" width="200" height="200" loading="lazy" decoding="async" alt="Classe 12 : aplat"><figcaption>aplat</figcaption></figure></div>
+<div class="cat-ligne"><div class="cat-nom"><b>Classe 13</b><span>représentant bases-yang-h12 · 4 grilles de la classe</span></div>
+  <figure><img src="assets/galerie-bicolore-demi-decalage/noyau/bases-yang-h12-tricolore.svg" width="200" height="200" loading="lazy" decoding="async" alt="Classe 13 : grille tricolore"><figcaption>tricolore</figcaption></figure>
+  <figure><img src="assets/galerie-bicolore-demi-decalage/noyau/bases-yang-h12-triangles.svg" width="200" height="200" loading="lazy" decoding="async" alt="Classe 13 : triangles locaux"><figcaption>triangles locaux</figcaption></figure>
+  <figure><img src="assets/galerie-bicolore-demi-decalage/noyau/bases-yang-h12-aplat.svg" width="200" height="200" loading="lazy" decoding="async" alt="Classe 13 : aplat"><figcaption>aplat</figcaption></figure></div>
+<div class="cat-ligne"><div class="cat-nom"><b>Classe 14</b><span>représentant bases-yang-h13 · 4 grilles de la classe</span></div>
+  <figure><img src="assets/galerie-bicolore-demi-decalage/noyau/bases-yang-h13-tricolore.svg" width="200" height="200" loading="lazy" decoding="async" alt="Classe 14 : grille tricolore"><figcaption>tricolore</figcaption></figure>
+  <figure><img src="assets/galerie-bicolore-demi-decalage/noyau/bases-yang-h13-triangles.svg" width="200" height="200" loading="lazy" decoding="async" alt="Classe 14 : triangles locaux"><figcaption>triangles locaux</figcaption></figure>
+  <figure><img src="assets/galerie-bicolore-demi-decalage/noyau/bases-yang-h13-aplat.svg" width="200" height="200" loading="lazy" decoding="async" alt="Classe 14 : aplat"><figcaption>aplat</figcaption></figure></div>
+<div class="cat-ligne"><div class="cat-nom"><b>Classe 15</b><span>représentant bases-yang-h14 · 4 grilles de la classe</span></div>
+  <figure><img src="assets/galerie-bicolore-demi-decalage/noyau/bases-yang-h14-tricolore.svg" width="200" height="200" loading="lazy" decoding="async" alt="Classe 15 : grille tricolore"><figcaption>tricolore</figcaption></figure>
+  <figure><img src="assets/galerie-bicolore-demi-decalage/noyau/bases-yang-h14-triangles.svg" width="200" height="200" loading="lazy" decoding="async" alt="Classe 15 : triangles locaux"><figcaption>triangles locaux</figcaption></figure>
+  <figure><img src="assets/galerie-bicolore-demi-decalage/noyau/bases-yang-h14-aplat.svg" width="200" height="200" loading="lazy" decoding="async" alt="Classe 15 : aplat"><figcaption>aplat</figcaption></figure></div>
+<div class="cat-ligne"><div class="cat-nom"><b>Classe 16</b><span>représentant bases-yang-h15 · 4 grilles de la classe</span></div>
+  <figure><img src="assets/galerie-bicolore-demi-decalage/noyau/bases-yang-h15-tricolore.svg" width="200" height="200" loading="lazy" decoding="async" alt="Classe 16 : grille tricolore"><figcaption>tricolore</figcaption></figure>
+  <figure><img src="assets/galerie-bicolore-demi-decalage/noyau/bases-yang-h15-triangles.svg" width="200" height="200" loading="lazy" decoding="async" alt="Classe 16 : triangles locaux"><figcaption>triangles locaux</figcaption></figure>
+  <figure><img src="assets/galerie-bicolore-demi-decalage/noyau/bases-yang-h15-aplat.svg" width="200" height="200" loading="lazy" decoding="async" alt="Classe 16 : aplat"><figcaption>aplat</figcaption></figure></div>
+<div class="cat-ligne"><div class="cat-nom"><b>Classe 17</b><span>représentant bases-yang-h16 · 4 grilles de la classe</span></div>
+  <figure><img src="assets/galerie-bicolore-demi-decalage/noyau/bases-yang-h16-tricolore.svg" width="200" height="200" loading="lazy" decoding="async" alt="Classe 17 : grille tricolore"><figcaption>tricolore</figcaption></figure>
+  <figure><img src="assets/galerie-bicolore-demi-decalage/noyau/bases-yang-h16-triangles.svg" width="200" height="200" loading="lazy" decoding="async" alt="Classe 17 : triangles locaux"><figcaption>triangles locaux</figcaption></figure>
+  <figure><img src="assets/galerie-bicolore-demi-decalage/noyau/bases-yang-h16-aplat.svg" width="200" height="200" loading="lazy" decoding="async" alt="Classe 17 : aplat"><figcaption>aplat</figcaption></figure></div>
+<div class="cat-ligne"><div class="cat-nom"><b>Classe 18</b><span>représentant bases-yang-h17 · 4 grilles de la classe</span></div>
+  <figure><img src="assets/galerie-bicolore-demi-decalage/noyau/bases-yang-h17-tricolore.svg" width="200" height="200" loading="lazy" decoding="async" alt="Classe 18 : grille tricolore"><figcaption>tricolore</figcaption></figure>
+  <figure><img src="assets/galerie-bicolore-demi-decalage/noyau/bases-yang-h17-triangles.svg" width="200" height="200" loading="lazy" decoding="async" alt="Classe 18 : triangles locaux"><figcaption>triangles locaux</figcaption></figure>
+  <figure><img src="assets/galerie-bicolore-demi-decalage/noyau/bases-yang-h17-aplat.svg" width="200" height="200" loading="lazy" decoding="async" alt="Classe 18 : aplat"><figcaption>aplat</figcaption></figure></div>
+<div class="cat-ligne"><div class="cat-nom"><b>Classe 19</b><span>représentant bases-yang-h18 · 4 grilles de la classe</span></div>
+  <figure><img src="assets/galerie-bicolore-demi-decalage/noyau/bases-yang-h18-tricolore.svg" width="200" height="200" loading="lazy" decoding="async" alt="Classe 19 : grille tricolore"><figcaption>tricolore</figcaption></figure>
+  <figure><img src="assets/galerie-bicolore-demi-decalage/noyau/bases-yang-h18-triangles.svg" width="200" height="200" loading="lazy" decoding="async" alt="Classe 19 : triangles locaux"><figcaption>triangles locaux</figcaption></figure>
+  <figure><img src="assets/galerie-bicolore-demi-decalage/noyau/bases-yang-h18-aplat.svg" width="200" height="200" loading="lazy" decoding="async" alt="Classe 19 : aplat"><figcaption>aplat</figcaption></figure></div>
+<div class="cat-ligne"><div class="cat-nom"><b>Classe 20</b><span>représentant bases-yang-h19 · 4 grilles de la classe</span></div>
+  <figure><img src="assets/galerie-bicolore-demi-decalage/noyau/bases-yang-h19-tricolore.svg" width="200" height="200" loading="lazy" decoding="async" alt="Classe 20 : grille tricolore"><figcaption>tricolore</figcaption></figure>
+  <figure><img src="assets/galerie-bicolore-demi-decalage/noyau/bases-yang-h19-triangles.svg" width="200" height="200" loading="lazy" decoding="async" alt="Classe 20 : triangles locaux"><figcaption>triangles locaux</figcaption></figure>
+  <figure><img src="assets/galerie-bicolore-demi-decalage/noyau/bases-yang-h19-aplat.svg" width="200" height="200" loading="lazy" decoding="async" alt="Classe 20 : aplat"><figcaption>aplat</figcaption></figure></div>
+<div class="cat-ligne"><div class="cat-nom"><b>Classe 21</b><span>représentant bases-yang-h20 · 4 grilles de la classe</span></div>
+  <figure><img src="assets/galerie-bicolore-demi-decalage/noyau/bases-yang-h20-tricolore.svg" width="200" height="200" loading="lazy" decoding="async" alt="Classe 21 : grille tricolore"><figcaption>tricolore</figcaption></figure>
+  <figure><img src="assets/galerie-bicolore-demi-decalage/noyau/bases-yang-h20-triangles.svg" width="200" height="200" loading="lazy" decoding="async" alt="Classe 21 : triangles locaux"><figcaption>triangles locaux</figcaption></figure>
+  <figure><img src="assets/galerie-bicolore-demi-decalage/noyau/bases-yang-h20-aplat.svg" width="200" height="200" loading="lazy" decoding="async" alt="Classe 21 : aplat"><figcaption>aplat</figcaption></figure></div>
+<div class="cat-ligne"><div class="cat-nom"><b>Classe 22</b><span>représentant bases-yang-h21 · 4 grilles de la classe</span></div>
+  <figure><img src="assets/galerie-bicolore-demi-decalage/noyau/bases-yang-h21-tricolore.svg" width="200" height="200" loading="lazy" decoding="async" alt="Classe 22 : grille tricolore"><figcaption>tricolore</figcaption></figure>
+  <figure><img src="assets/galerie-bicolore-demi-decalage/noyau/bases-yang-h21-triangles.svg" width="200" height="200" loading="lazy" decoding="async" alt="Classe 22 : triangles locaux"><figcaption>triangles locaux</figcaption></figure>
+  <figure><img src="assets/galerie-bicolore-demi-decalage/noyau/bases-yang-h21-aplat.svg" width="200" height="200" loading="lazy" decoding="async" alt="Classe 22 : aplat"><figcaption>aplat</figcaption></figure></div>
+<div class="cat-ligne"><div class="cat-nom"><b>Classe 23</b><span>représentant bases-yang-h22 · 4 grilles de la classe</span></div>
+  <figure><img src="assets/galerie-bicolore-demi-decalage/noyau/bases-yang-h22-tricolore.svg" width="200" height="200" loading="lazy" decoding="async" alt="Classe 23 : grille tricolore"><figcaption>tricolore</figcaption></figure>
+  <figure><img src="assets/galerie-bicolore-demi-decalage/noyau/bases-yang-h22-triangles.svg" width="200" height="200" loading="lazy" decoding="async" alt="Classe 23 : triangles locaux"><figcaption>triangles locaux</figcaption></figure>
+  <figure><img src="assets/galerie-bicolore-demi-decalage/noyau/bases-yang-h22-aplat.svg" width="200" height="200" loading="lazy" decoding="async" alt="Classe 23 : aplat"><figcaption>aplat</figcaption></figure></div>
+<div class="cat-ligne"><div class="cat-nom"><b>Classe 24</b><span>représentant bases-yang-h23 · 4 grilles de la classe</span></div>
+  <figure><img src="assets/galerie-bicolore-demi-decalage/noyau/bases-yang-h23-tricolore.svg" width="200" height="200" loading="lazy" decoding="async" alt="Classe 24 : grille tricolore"><figcaption>tricolore</figcaption></figure>
+  <figure><img src="assets/galerie-bicolore-demi-decalage/noyau/bases-yang-h23-triangles.svg" width="200" height="200" loading="lazy" decoding="async" alt="Classe 24 : triangles locaux"><figcaption>triangles locaux</figcaption></figure>
+  <figure><img src="assets/galerie-bicolore-demi-decalage/noyau/bases-yang-h23-aplat.svg" width="200" height="200" loading="lazy" decoding="async" alt="Classe 24 : aplat"><figcaption>aplat</figcaption></figure></div>
+<div class="cat-ligne"><div class="cat-nom"><b>Classe 25</b><span>représentant bases-yang-h24 · 4 grilles de la classe</span></div>
+  <figure><img src="assets/galerie-bicolore-demi-decalage/noyau/bases-yang-h24-tricolore.svg" width="200" height="200" loading="lazy" decoding="async" alt="Classe 25 : grille tricolore"><figcaption>tricolore</figcaption></figure>
+  <figure><img src="assets/galerie-bicolore-demi-decalage/noyau/bases-yang-h24-triangles.svg" width="200" height="200" loading="lazy" decoding="async" alt="Classe 25 : triangles locaux"><figcaption>triangles locaux</figcaption></figure>
+  <figure><img src="assets/galerie-bicolore-demi-decalage/noyau/bases-yang-h24-aplat.svg" width="200" height="200" loading="lazy" decoding="async" alt="Classe 25 : aplat"><figcaption>aplat</figcaption></figure></div>
+<div class="cat-ligne"><div class="cat-nom"><b>Classe 26</b><span>représentant bases-yang-h25 · 4 grilles de la classe</span></div>
+  <figure><img src="assets/galerie-bicolore-demi-decalage/noyau/bases-yang-h25-tricolore.svg" width="200" height="200" loading="lazy" decoding="async" alt="Classe 26 : grille tricolore"><figcaption>tricolore</figcaption></figure>
+  <figure><img src="assets/galerie-bicolore-demi-decalage/noyau/bases-yang-h25-triangles.svg" width="200" height="200" loading="lazy" decoding="async" alt="Classe 26 : triangles locaux"><figcaption>triangles locaux</figcaption></figure>
+  <figure><img src="assets/galerie-bicolore-demi-decalage/noyau/bases-yang-h25-aplat.svg" width="200" height="200" loading="lazy" decoding="async" alt="Classe 26 : aplat"><figcaption>aplat</figcaption></figure></div>
+<div class="cat-ligne"><div class="cat-nom"><b>Classe 27</b><span>représentant bases-yang-h26 · 4 grilles de la classe</span></div>
+  <figure><img src="assets/galerie-bicolore-demi-decalage/noyau/bases-yang-h26-tricolore.svg" width="200" height="200" loading="lazy" decoding="async" alt="Classe 27 : grille tricolore"><figcaption>tricolore</figcaption></figure>
+  <figure><img src="assets/galerie-bicolore-demi-decalage/noyau/bases-yang-h26-triangles.svg" width="200" height="200" loading="lazy" decoding="async" alt="Classe 27 : triangles locaux"><figcaption>triangles locaux</figcaption></figure>
+  <figure><img src="assets/galerie-bicolore-demi-decalage/noyau/bases-yang-h26-aplat.svg" width="200" height="200" loading="lazy" decoding="async" alt="Classe 27 : aplat"><figcaption>aplat</figcaption></figure></div>
+<div class="cat-ligne"><div class="cat-nom"><b>Classe 28</b><span>représentant bases-yang-h27 · 4 grilles de la classe</span></div>
+  <figure><img src="assets/galerie-bicolore-demi-decalage/noyau/bases-yang-h27-tricolore.svg" width="200" height="200" loading="lazy" decoding="async" alt="Classe 28 : grille tricolore"><figcaption>tricolore</figcaption></figure>
+  <figure><img src="assets/galerie-bicolore-demi-decalage/noyau/bases-yang-h27-triangles.svg" width="200" height="200" loading="lazy" decoding="async" alt="Classe 28 : triangles locaux"><figcaption>triangles locaux</figcaption></figure>
+  <figure><img src="assets/galerie-bicolore-demi-decalage/noyau/bases-yang-h27-aplat.svg" width="200" height="200" loading="lazy" decoding="async" alt="Classe 28 : aplat"><figcaption>aplat</figcaption></figure></div>
+<div class="cat-ligne"><div class="cat-nom"><b>Classe 29</b><span>représentant bases-yang-h28 · 4 grilles de la classe</span></div>
+  <figure><img src="assets/galerie-bicolore-demi-decalage/noyau/bases-yang-h28-tricolore.svg" width="200" height="200" loading="lazy" decoding="async" alt="Classe 29 : grille tricolore"><figcaption>tricolore</figcaption></figure>
+  <figure><img src="assets/galerie-bicolore-demi-decalage/noyau/bases-yang-h28-triangles.svg" width="200" height="200" loading="lazy" decoding="async" alt="Classe 29 : triangles locaux"><figcaption>triangles locaux</figcaption></figure>
+  <figure><img src="assets/galerie-bicolore-demi-decalage/noyau/bases-yang-h28-aplat.svg" width="200" height="200" loading="lazy" decoding="async" alt="Classe 29 : aplat"><figcaption>aplat</figcaption></figure></div>
+<div class="cat-ligne"><div class="cat-nom"><b>Classe 30</b><span>représentant bases-yang-h29 · 4 grilles de la classe</span></div>
+  <figure><img src="assets/galerie-bicolore-demi-decalage/noyau/bases-yang-h29-tricolore.svg" width="200" height="200" loading="lazy" decoding="async" alt="Classe 30 : grille tricolore"><figcaption>tricolore</figcaption></figure>
+  <figure><img src="assets/galerie-bicolore-demi-decalage/noyau/bases-yang-h29-triangles.svg" width="200" height="200" loading="lazy" decoding="async" alt="Classe 30 : triangles locaux"><figcaption>triangles locaux</figcaption></figure>
+  <figure><img src="assets/galerie-bicolore-demi-decalage/noyau/bases-yang-h29-aplat.svg" width="200" height="200" loading="lazy" decoding="async" alt="Classe 30 : aplat"><figcaption>aplat</figcaption></figure></div>
+<div class="cat-ligne"><div class="cat-nom"><b>Classe 31</b><span>représentant bases-yang-h30 · 4 grilles de la classe</span></div>
+  <figure><img src="assets/galerie-bicolore-demi-decalage/noyau/bases-yang-h30-tricolore.svg" width="200" height="200" loading="lazy" decoding="async" alt="Classe 31 : grille tricolore"><figcaption>tricolore</figcaption></figure>
+  <figure><img src="assets/galerie-bicolore-demi-decalage/noyau/bases-yang-h30-triangles.svg" width="200" height="200" loading="lazy" decoding="async" alt="Classe 31 : triangles locaux"><figcaption>triangles locaux</figcaption></figure>
+  <figure><img src="assets/galerie-bicolore-demi-decalage/noyau/bases-yang-h30-aplat.svg" width="200" height="200" loading="lazy" decoding="async" alt="Classe 31 : aplat"><figcaption>aplat</figcaption></figure></div>
+<div class="cat-ligne"><div class="cat-nom"><b>Classe 32</b><span>représentant bases-yang-h31 · 4 grilles de la classe</span></div>
+  <figure><img src="assets/galerie-bicolore-demi-decalage/noyau/bases-yang-h31-tricolore.svg" width="200" height="200" loading="lazy" decoding="async" alt="Classe 32 : grille tricolore"><figcaption>tricolore</figcaption></figure>
+  <figure><img src="assets/galerie-bicolore-demi-decalage/noyau/bases-yang-h31-triangles.svg" width="200" height="200" loading="lazy" decoding="async" alt="Classe 32 : triangles locaux"><figcaption>triangles locaux</figcaption></figure>
+  <figure><img src="assets/galerie-bicolore-demi-decalage/noyau/bases-yang-h31-aplat.svg" width="200" height="200" loading="lazy" decoding="async" alt="Classe 32 : aplat"><figcaption>aplat</figcaption></figure></div>
+<div class="cat-ligne"><div class="cat-nom"><b>Classe 33</b><span>représentant par2-yin-yang-h0 · 4 grilles de la classe</span></div>
+  <figure><img src="assets/galerie-bicolore-demi-decalage/noyau/par2-yin-yang-h0-tricolore.svg" width="200" height="200" loading="lazy" decoding="async" alt="Classe 33 : grille tricolore"><figcaption>tricolore</figcaption></figure>
+  <figure><img src="assets/galerie-bicolore-demi-decalage/noyau/par2-yin-yang-h0-triangles.svg" width="200" height="200" loading="lazy" decoding="async" alt="Classe 33 : triangles locaux"><figcaption>triangles locaux</figcaption></figure>
+  <figure><img src="assets/galerie-bicolore-demi-decalage/noyau/par2-yin-yang-h0-aplat.svg" width="200" height="200" loading="lazy" decoding="async" alt="Classe 33 : aplat"><figcaption>aplat</figcaption></figure></div>
+<div class="cat-ligne"><div class="cat-nom"><b>Classe 34</b><span>représentant par2-yin-yang-h1 · 4 grilles de la classe</span></div>
+  <figure><img src="assets/galerie-bicolore-demi-decalage/noyau/par2-yin-yang-h1-tricolore.svg" width="200" height="200" loading="lazy" decoding="async" alt="Classe 34 : grille tricolore"><figcaption>tricolore</figcaption></figure>
+  <figure><img src="assets/galerie-bicolore-demi-decalage/noyau/par2-yin-yang-h1-triangles.svg" width="200" height="200" loading="lazy" decoding="async" alt="Classe 34 : triangles locaux"><figcaption>triangles locaux</figcaption></figure>
+  <figure><img src="assets/galerie-bicolore-demi-decalage/noyau/par2-yin-yang-h1-aplat.svg" width="200" height="200" loading="lazy" decoding="async" alt="Classe 34 : aplat"><figcaption>aplat</figcaption></figure></div>
+<div class="cat-ligne"><div class="cat-nom"><b>Classe 35</b><span>représentant par2-yin-yang-h2 · 4 grilles de la classe</span></div>
+  <figure><img src="assets/galerie-bicolore-demi-decalage/noyau/par2-yin-yang-h2-tricolore.svg" width="200" height="200" loading="lazy" decoding="async" alt="Classe 35 : grille tricolore"><figcaption>tricolore</figcaption></figure>
+  <figure><img src="assets/galerie-bicolore-demi-decalage/noyau/par2-yin-yang-h2-triangles.svg" width="200" height="200" loading="lazy" decoding="async" alt="Classe 35 : triangles locaux"><figcaption>triangles locaux</figcaption></figure>
+  <figure><img src="assets/galerie-bicolore-demi-decalage/noyau/par2-yin-yang-h2-aplat.svg" width="200" height="200" loading="lazy" decoding="async" alt="Classe 35 : aplat"><figcaption>aplat</figcaption></figure></div>
+<div class="cat-ligne"><div class="cat-nom"><b>Classe 36</b><span>représentant par2-yin-yang-h3 · 4 grilles de la classe</span></div>
+  <figure><img src="assets/galerie-bicolore-demi-decalage/noyau/par2-yin-yang-h3-tricolore.svg" width="200" height="200" loading="lazy" decoding="async" alt="Classe 36 : grille tricolore"><figcaption>tricolore</figcaption></figure>
+  <figure><img src="assets/galerie-bicolore-demi-decalage/noyau/par2-yin-yang-h3-triangles.svg" width="200" height="200" loading="lazy" decoding="async" alt="Classe 36 : triangles locaux"><figcaption>triangles locaux</figcaption></figure>
+  <figure><img src="assets/galerie-bicolore-demi-decalage/noyau/par2-yin-yang-h3-aplat.svg" width="200" height="200" loading="lazy" decoding="async" alt="Classe 36 : aplat"><figcaption>aplat</figcaption></figure></div>
+<div class="cat-ligne"><div class="cat-nom"><b>Classe 37</b><span>représentant par2-yin-yang-h4 · 4 grilles de la classe</span></div>
+  <figure><img src="assets/galerie-bicolore-demi-decalage/noyau/par2-yin-yang-h4-tricolore.svg" width="200" height="200" loading="lazy" decoding="async" alt="Classe 37 : grille tricolore"><figcaption>tricolore</figcaption></figure>
+  <figure><img src="assets/galerie-bicolore-demi-decalage/noyau/par2-yin-yang-h4-triangles.svg" width="200" height="200" loading="lazy" decoding="async" alt="Classe 37 : triangles locaux"><figcaption>triangles locaux</figcaption></figure>
+  <figure><img src="assets/galerie-bicolore-demi-decalage/noyau/par2-yin-yang-h4-aplat.svg" width="200" height="200" loading="lazy" decoding="async" alt="Classe 37 : aplat"><figcaption>aplat</figcaption></figure></div>
+<div class="cat-ligne"><div class="cat-nom"><b>Classe 38</b><span>représentant par2-yin-yang-h5 · 4 grilles de la classe</span></div>
+  <figure><img src="assets/galerie-bicolore-demi-decalage/noyau/par2-yin-yang-h5-tricolore.svg" width="200" height="200" loading="lazy" decoding="async" alt="Classe 38 : grille tricolore"><figcaption>tricolore</figcaption></figure>
+  <figure><img src="assets/galerie-bicolore-demi-decalage/noyau/par2-yin-yang-h5-triangles.svg" width="200" height="200" loading="lazy" decoding="async" alt="Classe 38 : triangles locaux"><figcaption>triangles locaux</figcaption></figure>
+  <figure><img src="assets/galerie-bicolore-demi-decalage/noyau/par2-yin-yang-h5-aplat.svg" width="200" height="200" loading="lazy" decoding="async" alt="Classe 38 : aplat"><figcaption>aplat</figcaption></figure></div>
+<div class="cat-ligne"><div class="cat-nom"><b>Classe 39</b><span>représentant par2-yin-yang-h6 · 4 grilles de la classe</span></div>
+  <figure><img src="assets/galerie-bicolore-demi-decalage/noyau/par2-yin-yang-h6-tricolore.svg" width="200" height="200" loading="lazy" decoding="async" alt="Classe 39 : grille tricolore"><figcaption>tricolore</figcaption></figure>
+  <figure><img src="assets/galerie-bicolore-demi-decalage/noyau/par2-yin-yang-h6-triangles.svg" width="200" height="200" loading="lazy" decoding="async" alt="Classe 39 : triangles locaux"><figcaption>triangles locaux</figcaption></figure>
+  <figure><img src="assets/galerie-bicolore-demi-decalage/noyau/par2-yin-yang-h6-aplat.svg" width="200" height="200" loading="lazy" decoding="async" alt="Classe 39 : aplat"><figcaption>aplat</figcaption></figure></div>
+<div class="cat-ligne"><div class="cat-nom"><b>Classe 40</b><span>représentant par2-yin-yang-h7 · 4 grilles de la classe</span></div>
+  <figure><img src="assets/galerie-bicolore-demi-decalage/noyau/par2-yin-yang-h7-tricolore.svg" width="200" height="200" loading="lazy" decoding="async" alt="Classe 40 : grille tricolore"><figcaption>tricolore</figcaption></figure>
+  <figure><img src="assets/galerie-bicolore-demi-decalage/noyau/par2-yin-yang-h7-triangles.svg" width="200" height="200" loading="lazy" decoding="async" alt="Classe 40 : triangles locaux"><figcaption>triangles locaux</figcaption></figure>
+  <figure><img src="assets/galerie-bicolore-demi-decalage/noyau/par2-yin-yang-h7-aplat.svg" width="200" height="200" loading="lazy" decoding="async" alt="Classe 40 : aplat"><figcaption>aplat</figcaption></figure></div>
+<div class="cat-ligne"><div class="cat-nom"><b>Classe 41</b><span>représentant par2-yin-yang-h8 · 4 grilles de la classe</span></div>
+  <figure><img src="assets/galerie-bicolore-demi-decalage/noyau/par2-yin-yang-h8-tricolore.svg" width="200" height="200" loading="lazy" decoding="async" alt="Classe 41 : grille tricolore"><figcaption>tricolore</figcaption></figure>
+  <figure><img src="assets/galerie-bicolore-demi-decalage/noyau/par2-yin-yang-h8-triangles.svg" width="200" height="200" loading="lazy" decoding="async" alt="Classe 41 : triangles locaux"><figcaption>triangles locaux</figcaption></figure>
+  <figure><img src="assets/galerie-bicolore-demi-decalage/noyau/par2-yin-yang-h8-aplat.svg" width="200" height="200" loading="lazy" decoding="async" alt="Classe 41 : aplat"><figcaption>aplat</figcaption></figure></div>
+<div class="cat-ligne"><div class="cat-nom"><b>Classe 42</b><span>représentant par2-yin-yang-h9 · 4 grilles de la classe</span></div>
+  <figure><img src="assets/galerie-bicolore-demi-decalage/noyau/par2-yin-yang-h9-tricolore.svg" width="200" height="200" loading="lazy" decoding="async" alt="Classe 42 : grille tricolore"><figcaption>tricolore</figcaption></figure>
+  <figure><img src="assets/galerie-bicolore-demi-decalage/noyau/par2-yin-yang-h9-triangles.svg" width="200" height="200" loading="lazy" decoding="async" alt="Classe 42 : triangles locaux"><figcaption>triangles locaux</figcaption></figure>
+  <figure><img src="assets/galerie-bicolore-demi-decalage/noyau/par2-yin-yang-h9-aplat.svg" width="200" height="200" loading="lazy" decoding="async" alt="Classe 42 : aplat"><figcaption>aplat</figcaption></figure></div>
+<div class="cat-ligne"><div class="cat-nom"><b>Classe 43</b><span>représentant par2-yin-yang-h10 · 4 grilles de la classe</span></div>
+  <figure><img src="assets/galerie-bicolore-demi-decalage/noyau/par2-yin-yang-h10-tricolore.svg" width="200" height="200" loading="lazy" decoding="async" alt="Classe 43 : grille tricolore"><figcaption>tricolore</figcaption></figure>
+  <figure><img src="assets/galerie-bicolore-demi-decalage/noyau/par2-yin-yang-h10-triangles.svg" width="200" height="200" loading="lazy" decoding="async" alt="Classe 43 : triangles locaux"><figcaption>triangles locaux</figcaption></figure>
+  <figure><img src="assets/galerie-bicolore-demi-decalage/noyau/par2-yin-yang-h10-aplat.svg" width="200" height="200" loading="lazy" decoding="async" alt="Classe 43 : aplat"><figcaption>aplat</figcaption></figure></div>
+<div class="cat-ligne"><div class="cat-nom"><b>Classe 44</b><span>représentant par2-yin-yang-h11 · 4 grilles de la classe</span></div>
+  <figure><img src="assets/galerie-bicolore-demi-decalage/noyau/par2-yin-yang-h11-tricolore.svg" width="200" height="200" loading="lazy" decoding="async" alt="Classe 44 : grille tricolore"><figcaption>tricolore</figcaption></figure>
+  <figure><img src="assets/galerie-bicolore-demi-decalage/noyau/par2-yin-yang-h11-triangles.svg" width="200" height="200" loading="lazy" decoding="async" alt="Classe 44 : triangles locaux"><figcaption>triangles locaux</figcaption></figure>
+  <figure><img src="assets/galerie-bicolore-demi-decalage/noyau/par2-yin-yang-h11-aplat.svg" width="200" height="200" loading="lazy" decoding="async" alt="Classe 44 : aplat"><figcaption>aplat</figcaption></figure></div>
+<div class="cat-ligne"><div class="cat-nom"><b>Classe 45</b><span>représentant par2-yin-yang-h12 · 4 grilles de la classe</span></div>
+  <figure><img src="assets/galerie-bicolore-demi-decalage/noyau/par2-yin-yang-h12-tricolore.svg" width="200" height="200" loading="lazy" decoding="async" alt="Classe 45 : grille tricolore"><figcaption>tricolore</figcaption></figure>
+  <figure><img src="assets/galerie-bicolore-demi-decalage/noyau/par2-yin-yang-h12-triangles.svg" width="200" height="200" loading="lazy" decoding="async" alt="Classe 45 : triangles locaux"><figcaption>triangles locaux</figcaption></figure>
+  <figure><img src="assets/galerie-bicolore-demi-decalage/noyau/par2-yin-yang-h12-aplat.svg" width="200" height="200" loading="lazy" decoding="async" alt="Classe 45 : aplat"><figcaption>aplat</figcaption></figure></div>
+<div class="cat-ligne"><div class="cat-nom"><b>Classe 46</b><span>représentant par2-yin-yang-h13 · 4 grilles de la classe</span></div>
+  <figure><img src="assets/galerie-bicolore-demi-decalage/noyau/par2-yin-yang-h13-tricolore.svg" width="200" height="200" loading="lazy" decoding="async" alt="Classe 46 : grille tricolore"><figcaption>tricolore</figcaption></figure>
+  <figure><img src="assets/galerie-bicolore-demi-decalage/noyau/par2-yin-yang-h13-triangles.svg" width="200" height="200" loading="lazy" decoding="async" alt="Classe 46 : triangles locaux"><figcaption>triangles locaux</figcaption></figure>
+  <figure><img src="assets/galerie-bicolore-demi-decalage/noyau/par2-yin-yang-h13-aplat.svg" width="200" height="200" loading="lazy" decoding="async" alt="Classe 46 : aplat"><figcaption>aplat</figcaption></figure></div>
+<div class="cat-ligne"><div class="cat-nom"><b>Classe 47</b><span>représentant par2-yin-yang-h14 · 4 grilles de la classe</span></div>
+  <figure><img src="assets/galerie-bicolore-demi-decalage/noyau/par2-yin-yang-h14-tricolore.svg" width="200" height="200" loading="lazy" decoding="async" alt="Classe 47 : grille tricolore"><figcaption>tricolore</figcaption></figure>
+  <figure><img src="assets/galerie-bicolore-demi-decalage/noyau/par2-yin-yang-h14-triangles.svg" width="200" height="200" loading="lazy" decoding="async" alt="Classe 47 : triangles locaux"><figcaption>triangles locaux</figcaption></figure>
+  <figure><img src="assets/galerie-bicolore-demi-decalage/noyau/par2-yin-yang-h14-aplat.svg" width="200" height="200" loading="lazy" decoding="async" alt="Classe 47 : aplat"><figcaption>aplat</figcaption></figure></div>
+<div class="cat-ligne"><div class="cat-nom"><b>Classe 48</b><span>représentant par2-yin-yang-h15 · 4 grilles de la classe</span></div>
+  <figure><img src="assets/galerie-bicolore-demi-decalage/noyau/par2-yin-yang-h15-tricolore.svg" width="200" height="200" loading="lazy" decoding="async" alt="Classe 48 : grille tricolore"><figcaption>tricolore</figcaption></figure>
+  <figure><img src="assets/galerie-bicolore-demi-decalage/noyau/par2-yin-yang-h15-triangles.svg" width="200" height="200" loading="lazy" decoding="async" alt="Classe 48 : triangles locaux"><figcaption>triangles locaux</figcaption></figure>
+  <figure><img src="assets/galerie-bicolore-demi-decalage/noyau/par2-yin-yang-h15-aplat.svg" width="200" height="200" loading="lazy" decoding="async" alt="Classe 48 : aplat"><figcaption>aplat</figcaption></figure></div>
+<div class="cat-ligne"><div class="cat-nom"><b>Classe 49</b><span>représentant par2-yin-yang-h16 · 4 grilles de la classe</span></div>
+  <figure><img src="assets/galerie-bicolore-demi-decalage/noyau/par2-yin-yang-h16-tricolore.svg" width="200" height="200" loading="lazy" decoding="async" alt="Classe 49 : grille tricolore"><figcaption>tricolore</figcaption></figure>
+  <figure><img src="assets/galerie-bicolore-demi-decalage/noyau/par2-yin-yang-h16-triangles.svg" width="200" height="200" loading="lazy" decoding="async" alt="Classe 49 : triangles locaux"><figcaption>triangles locaux</figcaption></figure>
+  <figure><img src="assets/galerie-bicolore-demi-decalage/noyau/par2-yin-yang-h16-aplat.svg" width="200" height="200" loading="lazy" decoding="async" alt="Classe 49 : aplat"><figcaption>aplat</figcaption></figure></div>
+<div class="cat-ligne"><div class="cat-nom"><b>Classe 50</b><span>représentant par2-yin-yang-h17 · 4 grilles de la classe</span></div>
+  <figure><img src="assets/galerie-bicolore-demi-decalage/noyau/par2-yin-yang-h17-tricolore.svg" width="200" height="200" loading="lazy" decoding="async" alt="Classe 50 : grille tricolore"><figcaption>tricolore</figcaption></figure>
+  <figure><img src="assets/galerie-bicolore-demi-decalage/noyau/par2-yin-yang-h17-triangles.svg" width="200" height="200" loading="lazy" decoding="async" alt="Classe 50 : triangles locaux"><figcaption>triangles locaux</figcaption></figure>
+  <figure><img src="assets/galerie-bicolore-demi-decalage/noyau/par2-yin-yang-h17-aplat.svg" width="200" height="200" loading="lazy" decoding="async" alt="Classe 50 : aplat"><figcaption>aplat</figcaption></figure></div>
+<div class="cat-ligne"><div class="cat-nom"><b>Classe 51</b><span>représentant par2-yin-yang-h18 · 4 grilles de la classe</span></div>
+  <figure><img src="assets/galerie-bicolore-demi-decalage/noyau/par2-yin-yang-h18-tricolore.svg" width="200" height="200" loading="lazy" decoding="async" alt="Classe 51 : grille tricolore"><figcaption>tricolore</figcaption></figure>
+  <figure><img src="assets/galerie-bicolore-demi-decalage/noyau/par2-yin-yang-h18-triangles.svg" width="200" height="200" loading="lazy" decoding="async" alt="Classe 51 : triangles locaux"><figcaption>triangles locaux</figcaption></figure>
+  <figure><img src="assets/galerie-bicolore-demi-decalage/noyau/par2-yin-yang-h18-aplat.svg" width="200" height="200" loading="lazy" decoding="async" alt="Classe 51 : aplat"><figcaption>aplat</figcaption></figure></div>
+<div class="cat-ligne"><div class="cat-nom"><b>Classe 52</b><span>représentant par2-yin-yang-h19 · 4 grilles de la classe</span></div>
+  <figure><img src="assets/galerie-bicolore-demi-decalage/noyau/par2-yin-yang-h19-tricolore.svg" width="200" height="200" loading="lazy" decoding="async" alt="Classe 52 : grille tricolore"><figcaption>tricolore</figcaption></figure>
+  <figure><img src="assets/galerie-bicolore-demi-decalage/noyau/par2-yin-yang-h19-triangles.svg" width="200" height="200" loading="lazy" decoding="async" alt="Classe 52 : triangles locaux"><figcaption>triangles locaux</figcaption></figure>
+  <figure><img src="assets/galerie-bicolore-demi-decalage/noyau/par2-yin-yang-h19-aplat.svg" width="200" height="200" loading="lazy" decoding="async" alt="Classe 52 : aplat"><figcaption>aplat</figcaption></figure></div>
+<div class="cat-ligne"><div class="cat-nom"><b>Classe 53</b><span>représentant par2-yin-yang-h20 · 4 grilles de la classe</span></div>
+  <figure><img src="assets/galerie-bicolore-demi-decalage/noyau/par2-yin-yang-h20-tricolore.svg" width="200" height="200" loading="lazy" decoding="async" alt="Classe 53 : grille tricolore"><figcaption>tricolore</figcaption></figure>
+  <figure><img src="assets/galerie-bicolore-demi-decalage/noyau/par2-yin-yang-h20-triangles.svg" width="200" height="200" loading="lazy" decoding="async" alt="Classe 53 : triangles locaux"><figcaption>triangles locaux</figcaption></figure>
+  <figure><img src="assets/galerie-bicolore-demi-decalage/noyau/par2-yin-yang-h20-aplat.svg" width="200" height="200" loading="lazy" decoding="async" alt="Classe 53 : aplat"><figcaption>aplat</figcaption></figure></div>
+<div class="cat-ligne"><div class="cat-nom"><b>Classe 54</b><span>représentant par2-yin-yang-h21 · 4 grilles de la classe</span></div>
+  <figure><img src="assets/galerie-bicolore-demi-decalage/noyau/par2-yin-yang-h21-tricolore.svg" width="200" height="200" loading="lazy" decoding="async" alt="Classe 54 : grille tricolore"><figcaption>tricolore</figcaption></figure>
+  <figure><img src="assets/galerie-bicolore-demi-decalage/noyau/par2-yin-yang-h21-triangles.svg" width="200" height="200" loading="lazy" decoding="async" alt="Classe 54 : triangles locaux"><figcaption>triangles locaux</figcaption></figure>
+  <figure><img src="assets/galerie-bicolore-demi-decalage/noyau/par2-yin-yang-h21-aplat.svg" width="200" height="200" loading="lazy" decoding="async" alt="Classe 54 : aplat"><figcaption>aplat</figcaption></figure></div>
+<div class="cat-ligne"><div class="cat-nom"><b>Classe 55</b><span>représentant par2-yin-yang-h22 · 4 grilles de la classe</span></div>
+  <figure><img src="assets/galerie-bicolore-demi-decalage/noyau/par2-yin-yang-h22-tricolore.svg" width="200" height="200" loading="lazy" decoding="async" alt="Classe 55 : grille tricolore"><figcaption>tricolore</figcaption></figure>
+  <figure><img src="assets/galerie-bicolore-demi-decalage/noyau/par2-yin-yang-h22-triangles.svg" width="200" height="200" loading="lazy" decoding="async" alt="Classe 55 : triangles locaux"><figcaption>triangles locaux</figcaption></figure>
+  <figure><img src="assets/galerie-bicolore-demi-decalage/noyau/par2-yin-yang-h22-aplat.svg" width="200" height="200" loading="lazy" decoding="async" alt="Classe 55 : aplat"><figcaption>aplat</figcaption></figure></div>
+<div class="cat-ligne"><div class="cat-nom"><b>Classe 56</b><span>représentant par2-yin-yang-h23 · 4 grilles de la classe</span></div>
+  <figure><img src="assets/galerie-bicolore-demi-decalage/noyau/par2-yin-yang-h23-tricolore.svg" width="200" height="200" loading="lazy" decoding="async" alt="Classe 56 : grille tricolore"><figcaption>tricolore</figcaption></figure>
+  <figure><img src="assets/galerie-bicolore-demi-decalage/noyau/par2-yin-yang-h23-triangles.svg" width="200" height="200" loading="lazy" decoding="async" alt="Classe 56 : triangles locaux"><figcaption>triangles locaux</figcaption></figure>
+  <figure><img src="assets/galerie-bicolore-demi-decalage/noyau/par2-yin-yang-h23-aplat.svg" width="200" height="200" loading="lazy" decoding="async" alt="Classe 56 : aplat"><figcaption>aplat</figcaption></figure></div>
+<div class="cat-ligne"><div class="cat-nom"><b>Classe 57</b><span>représentant par2-yin-yang-h24 · 4 grilles de la classe</span></div>
+  <figure><img src="assets/galerie-bicolore-demi-decalage/noyau/par2-yin-yang-h24-tricolore.svg" width="200" height="200" loading="lazy" decoding="async" alt="Classe 57 : grille tricolore"><figcaption>tricolore</figcaption></figure>
+  <figure><img src="assets/galerie-bicolore-demi-decalage/noyau/par2-yin-yang-h24-triangles.svg" width="200" height="200" loading="lazy" decoding="async" alt="Classe 57 : triangles locaux"><figcaption>triangles locaux</figcaption></figure>
+  <figure><img src="assets/galerie-bicolore-demi-decalage/noyau/par2-yin-yang-h24-aplat.svg" width="200" height="200" loading="lazy" decoding="async" alt="Classe 57 : aplat"><figcaption>aplat</figcaption></figure></div>
+<div class="cat-ligne"><div class="cat-nom"><b>Classe 58</b><span>représentant par2-yin-yang-h25 · 4 grilles de la classe</span></div>
+  <figure><img src="assets/galerie-bicolore-demi-decalage/noyau/par2-yin-yang-h25-tricolore.svg" width="200" height="200" loading="lazy" decoding="async" alt="Classe 58 : grille tricolore"><figcaption>tricolore</figcaption></figure>
+  <figure><img src="assets/galerie-bicolore-demi-decalage/noyau/par2-yin-yang-h25-triangles.svg" width="200" height="200" loading="lazy" decoding="async" alt="Classe 58 : triangles locaux"><figcaption>triangles locaux</figcaption></figure>
+  <figure><img src="assets/galerie-bicolore-demi-decalage/noyau/par2-yin-yang-h25-aplat.svg" width="200" height="200" loading="lazy" decoding="async" alt="Classe 58 : aplat"><figcaption>aplat</figcaption></figure></div>
+<div class="cat-ligne"><div class="cat-nom"><b>Classe 59</b><span>représentant par2-yin-yang-h26 · 4 grilles de la classe</span></div>
+  <figure><img src="assets/galerie-bicolore-demi-decalage/noyau/par2-yin-yang-h26-tricolore.svg" width="200" height="200" loading="lazy" decoding="async" alt="Classe 59 : grille tricolore"><figcaption>tricolore</figcaption></figure>
+  <figure><img src="assets/galerie-bicolore-demi-decalage/noyau/par2-yin-yang-h26-triangles.svg" width="200" height="200" loading="lazy" decoding="async" alt="Classe 59 : triangles locaux"><figcaption>triangles locaux</figcaption></figure>
+  <figure><img src="assets/galerie-bicolore-demi-decalage/noyau/par2-yin-yang-h26-aplat.svg" width="200" height="200" loading="lazy" decoding="async" alt="Classe 59 : aplat"><figcaption>aplat</figcaption></figure></div>
+<div class="cat-ligne"><div class="cat-nom"><b>Classe 60</b><span>représentant par2-yin-yang-h27 · 4 grilles de la classe</span></div>
+  <figure><img src="assets/galerie-bicolore-demi-decalage/noyau/par2-yin-yang-h27-tricolore.svg" width="200" height="200" loading="lazy" decoding="async" alt="Classe 60 : grille tricolore"><figcaption>tricolore</figcaption></figure>
+  <figure><img src="assets/galerie-bicolore-demi-decalage/noyau/par2-yin-yang-h27-triangles.svg" width="200" height="200" loading="lazy" decoding="async" alt="Classe 60 : triangles locaux"><figcaption>triangles locaux</figcaption></figure>
+  <figure><img src="assets/galerie-bicolore-demi-decalage/noyau/par2-yin-yang-h27-aplat.svg" width="200" height="200" loading="lazy" decoding="async" alt="Classe 60 : aplat"><figcaption>aplat</figcaption></figure></div>
+<div class="cat-ligne"><div class="cat-nom"><b>Classe 61</b><span>représentant par2-yin-yang-h28 · 4 grilles de la classe</span></div>
+  <figure><img src="assets/galerie-bicolore-demi-decalage/noyau/par2-yin-yang-h28-tricolore.svg" width="200" height="200" loading="lazy" decoding="async" alt="Classe 61 : grille tricolore"><figcaption>tricolore</figcaption></figure>
+  <figure><img src="assets/galerie-bicolore-demi-decalage/noyau/par2-yin-yang-h28-triangles.svg" width="200" height="200" loading="lazy" decoding="async" alt="Classe 61 : triangles locaux"><figcaption>triangles locaux</figcaption></figure>
+  <figure><img src="assets/galerie-bicolore-demi-decalage/noyau/par2-yin-yang-h28-aplat.svg" width="200" height="200" loading="lazy" decoding="async" alt="Classe 61 : aplat"><figcaption>aplat</figcaption></figure></div>
+<div class="cat-ligne"><div class="cat-nom"><b>Classe 62</b><span>représentant par2-yin-yang-h29 · 4 grilles de la classe</span></div>
+  <figure><img src="assets/galerie-bicolore-demi-decalage/noyau/par2-yin-yang-h29-tricolore.svg" width="200" height="200" loading="lazy" decoding="async" alt="Classe 62 : grille tricolore"><figcaption>tricolore</figcaption></figure>
+  <figure><img src="assets/galerie-bicolore-demi-decalage/noyau/par2-yin-yang-h29-triangles.svg" width="200" height="200" loading="lazy" decoding="async" alt="Classe 62 : triangles locaux"><figcaption>triangles locaux</figcaption></figure>
+  <figure><img src="assets/galerie-bicolore-demi-decalage/noyau/par2-yin-yang-h29-aplat.svg" width="200" height="200" loading="lazy" decoding="async" alt="Classe 62 : aplat"><figcaption>aplat</figcaption></figure></div>
+<div class="cat-ligne"><div class="cat-nom"><b>Classe 63</b><span>représentant par2-yin-yang-h30 · 4 grilles de la classe</span></div>
+  <figure><img src="assets/galerie-bicolore-demi-decalage/noyau/par2-yin-yang-h30-tricolore.svg" width="200" height="200" loading="lazy" decoding="async" alt="Classe 63 : grille tricolore"><figcaption>tricolore</figcaption></figure>
+  <figure><img src="assets/galerie-bicolore-demi-decalage/noyau/par2-yin-yang-h30-triangles.svg" width="200" height="200" loading="lazy" decoding="async" alt="Classe 63 : triangles locaux"><figcaption>triangles locaux</figcaption></figure>
+  <figure><img src="assets/galerie-bicolore-demi-decalage/noyau/par2-yin-yang-h30-aplat.svg" width="200" height="200" loading="lazy" decoding="async" alt="Classe 63 : aplat"><figcaption>aplat</figcaption></figure></div>
+<div class="cat-ligne"><div class="cat-nom"><b>Classe 64</b><span>représentant par2-yin-yang-h31 · 4 grilles de la classe</span></div>
+  <figure><img src="assets/galerie-bicolore-demi-decalage/noyau/par2-yin-yang-h31-tricolore.svg" width="200" height="200" loading="lazy" decoding="async" alt="Classe 64 : grille tricolore"><figcaption>tricolore</figcaption></figure>
+  <figure><img src="assets/galerie-bicolore-demi-decalage/noyau/par2-yin-yang-h31-triangles.svg" width="200" height="200" loading="lazy" decoding="async" alt="Classe 64 : triangles locaux"><figcaption>triangles locaux</figcaption></figure>
+  <figure><img src="assets/galerie-bicolore-demi-decalage/noyau/par2-yin-yang-h31-aplat.svg" width="200" height="200" loading="lazy" decoding="async" alt="Classe 64 : aplat"><figcaption>aplat</figcaption></figure></div>
+  </div>
+</section>
+<section class="gb-sous cat-origine" id="origine-884" aria-labelledby="t-884">
+  <h3 id="t-884">Origine 2 — le corpus historique 884 : 35 classes propres</h3>
+  <p class="gb-note">Le « 884 » est une version historique du catalogue (12 septembre 2026, reconstruite depuis l'historique du dépôt), remplacée par le corpus de 512 grilles de la <a href="galerie-patterns-unifies.html">Galerie tricolore</a> : ce n'est pas le corpus actuel. Ses 62 grilles extérieures au noyau forment 35 classes, chacune avec une seule classe d'aplat. Un représentant par classe.</p>
+  <div class="cat-lignes">
+<div class="cat-ligne"><div class="cat-nom"><b>N01</b><span>source 884-056-bases-yang-yang_mut-h56 · 1 source du 884</span></div>
+  <figure><img src="assets/galerie-bicolore-demi-decalage/884/N01-tricolore.svg" width="200" height="200" loading="lazy" decoding="async" alt="N01 : grille tricolore"><figcaption>tricolore</figcaption></figure>
+  <figure><img src="assets/galerie-bicolore-demi-decalage/884/N01-triangles.svg" width="200" height="200" loading="lazy" decoding="async" alt="N01 : triangles locaux"><figcaption>triangles locaux</figcaption></figure>
+  <figure><img src="assets/galerie-bicolore-demi-decalage/884/N01-aplat.svg" width="200" height="200" loading="lazy" decoding="async" alt="N01 : aplat"><figcaption>aplat</figcaption></figure></div>
+<div class="cat-ligne"><div class="cat-nom"><b>N02</b><span>source 884-048-bases-yang-yang_mut-h48 · 2 sources du 884</span></div>
+  <figure><img src="assets/galerie-bicolore-demi-decalage/884/N02-tricolore.svg" width="200" height="200" loading="lazy" decoding="async" alt="N02 : grille tricolore"><figcaption>tricolore</figcaption></figure>
+  <figure><img src="assets/galerie-bicolore-demi-decalage/884/N02-triangles.svg" width="200" height="200" loading="lazy" decoding="async" alt="N02 : triangles locaux"><figcaption>triangles locaux</figcaption></figure>
+  <figure><img src="assets/galerie-bicolore-demi-decalage/884/N02-aplat.svg" width="200" height="200" loading="lazy" decoding="async" alt="N02 : aplat"><figcaption>aplat</figcaption></figure></div>
+<div class="cat-ligne"><div class="cat-nom"><b>N03</b><span>source 884-052-bases-yang-yang_mut-h52 · 1 source du 884</span></div>
+  <figure><img src="assets/galerie-bicolore-demi-decalage/884/N03-tricolore.svg" width="200" height="200" loading="lazy" decoding="async" alt="N03 : grille tricolore"><figcaption>tricolore</figcaption></figure>
+  <figure><img src="assets/galerie-bicolore-demi-decalage/884/N03-triangles.svg" width="200" height="200" loading="lazy" decoding="async" alt="N03 : triangles locaux"><figcaption>triangles locaux</figcaption></figure>
+  <figure><img src="assets/galerie-bicolore-demi-decalage/884/N03-aplat.svg" width="200" height="200" loading="lazy" decoding="async" alt="N03 : aplat"><figcaption>aplat</figcaption></figure></div>
+<div class="cat-ligne"><div class="cat-nom"><b>N04</b><span>source 884-040-bases-yang-yang_mut-h40 · 2 sources du 884</span></div>
+  <figure><img src="assets/galerie-bicolore-demi-decalage/884/N04-tricolore.svg" width="200" height="200" loading="lazy" decoding="async" alt="N04 : grille tricolore"><figcaption>tricolore</figcaption></figure>
+  <figure><img src="assets/galerie-bicolore-demi-decalage/884/N04-triangles.svg" width="200" height="200" loading="lazy" decoding="async" alt="N04 : triangles locaux"><figcaption>triangles locaux</figcaption></figure>
+  <figure><img src="assets/galerie-bicolore-demi-decalage/884/N04-aplat.svg" width="200" height="200" loading="lazy" decoding="async" alt="N04 : aplat"><figcaption>aplat</figcaption></figure></div>
+<div class="cat-ligne"><div class="cat-nom"><b>N05</b><span>source 884-032-bases-yang-yang_mut-h32 · 2 sources du 884</span></div>
+  <figure><img src="assets/galerie-bicolore-demi-decalage/884/N05-tricolore.svg" width="200" height="200" loading="lazy" decoding="async" alt="N05 : grille tricolore"><figcaption>tricolore</figcaption></figure>
+  <figure><img src="assets/galerie-bicolore-demi-decalage/884/N05-triangles.svg" width="200" height="200" loading="lazy" decoding="async" alt="N05 : triangles locaux"><figcaption>triangles locaux</figcaption></figure>
+  <figure><img src="assets/galerie-bicolore-demi-decalage/884/N05-aplat.svg" width="200" height="200" loading="lazy" decoding="async" alt="N05 : aplat"><figcaption>aplat</figcaption></figure></div>
+<div class="cat-ligne"><div class="cat-nom"><b>N06</b><span>source 884-044-bases-yang-yang_mut-h44 · 2 sources du 884</span></div>
+  <figure><img src="assets/galerie-bicolore-demi-decalage/884/N06-tricolore.svg" width="200" height="200" loading="lazy" decoding="async" alt="N06 : grille tricolore"><figcaption>tricolore</figcaption></figure>
+  <figure><img src="assets/galerie-bicolore-demi-decalage/884/N06-triangles.svg" width="200" height="200" loading="lazy" decoding="async" alt="N06 : triangles locaux"><figcaption>triangles locaux</figcaption></figure>
+  <figure><img src="assets/galerie-bicolore-demi-decalage/884/N06-aplat.svg" width="200" height="200" loading="lazy" decoding="async" alt="N06 : aplat"><figcaption>aplat</figcaption></figure></div>
+<div class="cat-ligne"><div class="cat-nom"><b>N07</b><span>source 884-036-bases-yang-yang_mut-h36 · 2 sources du 884</span></div>
+  <figure><img src="assets/galerie-bicolore-demi-decalage/884/N07-tricolore.svg" width="200" height="200" loading="lazy" decoding="async" alt="N07 : grille tricolore"><figcaption>tricolore</figcaption></figure>
+  <figure><img src="assets/galerie-bicolore-demi-decalage/884/N07-triangles.svg" width="200" height="200" loading="lazy" decoding="async" alt="N07 : triangles locaux"><figcaption>triangles locaux</figcaption></figure>
+  <figure><img src="assets/galerie-bicolore-demi-decalage/884/N07-aplat.svg" width="200" height="200" loading="lazy" decoding="async" alt="N07 : aplat"><figcaption>aplat</figcaption></figure></div>
+<div class="cat-ligne"><div class="cat-nom"><b>N08</b><span>source 884-042-bases-yang-yang_mut-h42 · 1 source du 884</span></div>
+  <figure><img src="assets/galerie-bicolore-demi-decalage/884/N08-tricolore.svg" width="200" height="200" loading="lazy" decoding="async" alt="N08 : grille tricolore"><figcaption>tricolore</figcaption></figure>
+  <figure><img src="assets/galerie-bicolore-demi-decalage/884/N08-triangles.svg" width="200" height="200" loading="lazy" decoding="async" alt="N08 : triangles locaux"><figcaption>triangles locaux</figcaption></figure>
+  <figure><img src="assets/galerie-bicolore-demi-decalage/884/N08-aplat.svg" width="200" height="200" loading="lazy" decoding="async" alt="N08 : aplat"><figcaption>aplat</figcaption></figure></div>
+<div class="cat-ligne"><div class="cat-nom"><b>N09</b><span>source 884-034-bases-yang-yang_mut-h34 · 2 sources du 884</span></div>
+  <figure><img src="assets/galerie-bicolore-demi-decalage/884/N09-tricolore.svg" width="200" height="200" loading="lazy" decoding="async" alt="N09 : grille tricolore"><figcaption>tricolore</figcaption></figure>
+  <figure><img src="assets/galerie-bicolore-demi-decalage/884/N09-triangles.svg" width="200" height="200" loading="lazy" decoding="async" alt="N09 : triangles locaux"><figcaption>triangles locaux</figcaption></figure>
+  <figure><img src="assets/galerie-bicolore-demi-decalage/884/N09-aplat.svg" width="200" height="200" loading="lazy" decoding="async" alt="N09 : aplat"><figcaption>aplat</figcaption></figure></div>
+<div class="cat-ligne"><div class="cat-nom"><b>N10</b><span>source 884-038-bases-yang-yang_mut-h38 · 1 source du 884</span></div>
+  <figure><img src="assets/galerie-bicolore-demi-decalage/884/N10-tricolore.svg" width="200" height="200" loading="lazy" decoding="async" alt="N10 : grille tricolore"><figcaption>tricolore</figcaption></figure>
+  <figure><img src="assets/galerie-bicolore-demi-decalage/884/N10-triangles.svg" width="200" height="200" loading="lazy" decoding="async" alt="N10 : triangles locaux"><figcaption>triangles locaux</figcaption></figure>
+  <figure><img src="assets/galerie-bicolore-demi-decalage/884/N10-aplat.svg" width="200" height="200" loading="lazy" decoding="async" alt="N10 : aplat"><figcaption>aplat</figcaption></figure></div>
+<div class="cat-ligne"><div class="cat-nom"><b>N11</b><span>source 884-024-bases-yang-yang_mut-h24 · 2 sources du 884</span></div>
+  <figure><img src="assets/galerie-bicolore-demi-decalage/884/N11-tricolore.svg" width="200" height="200" loading="lazy" decoding="async" alt="N11 : grille tricolore"><figcaption>tricolore</figcaption></figure>
+  <figure><img src="assets/galerie-bicolore-demi-decalage/884/N11-triangles.svg" width="200" height="200" loading="lazy" decoding="async" alt="N11 : triangles locaux"><figcaption>triangles locaux</figcaption></figure>
+  <figure><img src="assets/galerie-bicolore-demi-decalage/884/N11-aplat.svg" width="200" height="200" loading="lazy" decoding="async" alt="N11 : aplat"><figcaption>aplat</figcaption></figure></div>
+<div class="cat-ligne"><div class="cat-nom"><b>N12</b><span>source 884-025-bases-yang-yang_mut-h25 · 1 source du 884</span></div>
+  <figure><img src="assets/galerie-bicolore-demi-decalage/884/N12-tricolore.svg" width="200" height="200" loading="lazy" decoding="async" alt="N12 : grille tricolore"><figcaption>tricolore</figcaption></figure>
+  <figure><img src="assets/galerie-bicolore-demi-decalage/884/N12-triangles.svg" width="200" height="200" loading="lazy" decoding="async" alt="N12 : triangles locaux"><figcaption>triangles locaux</figcaption></figure>
+  <figure><img src="assets/galerie-bicolore-demi-decalage/884/N12-aplat.svg" width="200" height="200" loading="lazy" decoding="async" alt="N12 : aplat"><figcaption>aplat</figcaption></figure></div>
+<div class="cat-ligne"><div class="cat-nom"><b>N13</b><span>source 884-016-bases-yang-yang_mut-h16 · 2 sources du 884</span></div>
+  <figure><img src="assets/galerie-bicolore-demi-decalage/884/N13-tricolore.svg" width="200" height="200" loading="lazy" decoding="async" alt="N13 : grille tricolore"><figcaption>tricolore</figcaption></figure>
+  <figure><img src="assets/galerie-bicolore-demi-decalage/884/N13-triangles.svg" width="200" height="200" loading="lazy" decoding="async" alt="N13 : triangles locaux"><figcaption>triangles locaux</figcaption></figure>
+  <figure><img src="assets/galerie-bicolore-demi-decalage/884/N13-aplat.svg" width="200" height="200" loading="lazy" decoding="async" alt="N13 : aplat"><figcaption>aplat</figcaption></figure></div>
+<div class="cat-ligne"><div class="cat-nom"><b>N14</b><span>source 884-028-bases-yang-yang_mut-h28 · 2 sources du 884</span></div>
+  <figure><img src="assets/galerie-bicolore-demi-decalage/884/N14-tricolore.svg" width="200" height="200" loading="lazy" decoding="async" alt="N14 : grille tricolore"><figcaption>tricolore</figcaption></figure>
+  <figure><img src="assets/galerie-bicolore-demi-decalage/884/N14-triangles.svg" width="200" height="200" loading="lazy" decoding="async" alt="N14 : triangles locaux"><figcaption>triangles locaux</figcaption></figure>
+  <figure><img src="assets/galerie-bicolore-demi-decalage/884/N14-aplat.svg" width="200" height="200" loading="lazy" decoding="async" alt="N14 : aplat"><figcaption>aplat</figcaption></figure></div>
+<div class="cat-ligne"><div class="cat-nom"><b>N15</b><span>source 884-020-bases-yang-yang_mut-h20 · 2 sources du 884</span></div>
+  <figure><img src="assets/galerie-bicolore-demi-decalage/884/N15-tricolore.svg" width="200" height="200" loading="lazy" decoding="async" alt="N15 : grille tricolore"><figcaption>tricolore</figcaption></figure>
+  <figure><img src="assets/galerie-bicolore-demi-decalage/884/N15-triangles.svg" width="200" height="200" loading="lazy" decoding="async" alt="N15 : triangles locaux"><figcaption>triangles locaux</figcaption></figure>
+  <figure><img src="assets/galerie-bicolore-demi-decalage/884/N15-aplat.svg" width="200" height="200" loading="lazy" decoding="async" alt="N15 : aplat"><figcaption>aplat</figcaption></figure></div>
+<div class="cat-ligne"><div class="cat-nom"><b>N16</b><span>source 884-026-bases-yang-yang_mut-h26 · 2 sources du 884</span></div>
+  <figure><img src="assets/galerie-bicolore-demi-decalage/884/N16-tricolore.svg" width="200" height="200" loading="lazy" decoding="async" alt="N16 : grille tricolore"><figcaption>tricolore</figcaption></figure>
+  <figure><img src="assets/galerie-bicolore-demi-decalage/884/N16-triangles.svg" width="200" height="200" loading="lazy" decoding="async" alt="N16 : triangles locaux"><figcaption>triangles locaux</figcaption></figure>
+  <figure><img src="assets/galerie-bicolore-demi-decalage/884/N16-aplat.svg" width="200" height="200" loading="lazy" decoding="async" alt="N16 : aplat"><figcaption>aplat</figcaption></figure></div>
+<div class="cat-ligne"><div class="cat-nom"><b>N17</b><span>source 884-018-bases-yang-yang_mut-h18 · 2 sources du 884</span></div>
+  <figure><img src="assets/galerie-bicolore-demi-decalage/884/N17-tricolore.svg" width="200" height="200" loading="lazy" decoding="async" alt="N17 : grille tricolore"><figcaption>tricolore</figcaption></figure>
+  <figure><img src="assets/galerie-bicolore-demi-decalage/884/N17-triangles.svg" width="200" height="200" loading="lazy" decoding="async" alt="N17 : triangles locaux"><figcaption>triangles locaux</figcaption></figure>
+  <figure><img src="assets/galerie-bicolore-demi-decalage/884/N17-aplat.svg" width="200" height="200" loading="lazy" decoding="async" alt="N17 : aplat"><figcaption>aplat</figcaption></figure></div>
+<div class="cat-ligne"><div class="cat-nom"><b>N18</b><span>source 884-030-bases-yang-yang_mut-h30 · 2 sources du 884</span></div>
+  <figure><img src="assets/galerie-bicolore-demi-decalage/884/N18-tricolore.svg" width="200" height="200" loading="lazy" decoding="async" alt="N18 : grille tricolore"><figcaption>tricolore</figcaption></figure>
+  <figure><img src="assets/galerie-bicolore-demi-decalage/884/N18-triangles.svg" width="200" height="200" loading="lazy" decoding="async" alt="N18 : triangles locaux"><figcaption>triangles locaux</figcaption></figure>
+  <figure><img src="assets/galerie-bicolore-demi-decalage/884/N18-aplat.svg" width="200" height="200" loading="lazy" decoding="async" alt="N18 : aplat"><figcaption>aplat</figcaption></figure></div>
+<div class="cat-ligne"><div class="cat-nom"><b>N19</b><span>source 884-022-bases-yang-yang_mut-h22 · 2 sources du 884</span></div>
+  <figure><img src="assets/galerie-bicolore-demi-decalage/884/N19-tricolore.svg" width="200" height="200" loading="lazy" decoding="async" alt="N19 : grille tricolore"><figcaption>tricolore</figcaption></figure>
+  <figure><img src="assets/galerie-bicolore-demi-decalage/884/N19-triangles.svg" width="200" height="200" loading="lazy" decoding="async" alt="N19 : triangles locaux"><figcaption>triangles locaux</figcaption></figure>
+  <figure><img src="assets/galerie-bicolore-demi-decalage/884/N19-aplat.svg" width="200" height="200" loading="lazy" decoding="async" alt="N19 : aplat"><figcaption>aplat</figcaption></figure></div>
+<div class="cat-ligne"><div class="cat-nom"><b>N20</b><span>source 884-008-bases-yang-yang_mut-h8 · 2 sources du 884</span></div>
+  <figure><img src="assets/galerie-bicolore-demi-decalage/884/N20-tricolore.svg" width="200" height="200" loading="lazy" decoding="async" alt="N20 : grille tricolore"><figcaption>tricolore</figcaption></figure>
+  <figure><img src="assets/galerie-bicolore-demi-decalage/884/N20-triangles.svg" width="200" height="200" loading="lazy" decoding="async" alt="N20 : triangles locaux"><figcaption>triangles locaux</figcaption></figure>
+  <figure><img src="assets/galerie-bicolore-demi-decalage/884/N20-aplat.svg" width="200" height="200" loading="lazy" decoding="async" alt="N20 : aplat"><figcaption>aplat</figcaption></figure></div>
+<div class="cat-ligne"><div class="cat-nom"><b>N21</b><span>source 884-012-bases-yang-yang_mut-h12 · 2 sources du 884</span></div>
+  <figure><img src="assets/galerie-bicolore-demi-decalage/884/N21-tricolore.svg" width="200" height="200" loading="lazy" decoding="async" alt="N21 : grille tricolore"><figcaption>tricolore</figcaption></figure>
+  <figure><img src="assets/galerie-bicolore-demi-decalage/884/N21-triangles.svg" width="200" height="200" loading="lazy" decoding="async" alt="N21 : triangles locaux"><figcaption>triangles locaux</figcaption></figure>
+  <figure><img src="assets/galerie-bicolore-demi-decalage/884/N21-aplat.svg" width="200" height="200" loading="lazy" decoding="async" alt="N21 : aplat"><figcaption>aplat</figcaption></figure></div>
+<div class="cat-ligne"><div class="cat-nom"><b>N22</b><span>source 884-004-bases-yang-yang_mut-h4 · 2 sources du 884</span></div>
+  <figure><img src="assets/galerie-bicolore-demi-decalage/884/N22-tricolore.svg" width="200" height="200" loading="lazy" decoding="async" alt="N22 : grille tricolore"><figcaption>tricolore</figcaption></figure>
+  <figure><img src="assets/galerie-bicolore-demi-decalage/884/N22-triangles.svg" width="200" height="200" loading="lazy" decoding="async" alt="N22 : triangles locaux"><figcaption>triangles locaux</figcaption></figure>
+  <figure><img src="assets/galerie-bicolore-demi-decalage/884/N22-aplat.svg" width="200" height="200" loading="lazy" decoding="async" alt="N22 : aplat"><figcaption>aplat</figcaption></figure></div>
+<div class="cat-ligne"><div class="cat-nom"><b>N23</b><span>source 884-010-bases-yang-yang_mut-h10 · 2 sources du 884</span></div>
+  <figure><img src="assets/galerie-bicolore-demi-decalage/884/N23-tricolore.svg" width="200" height="200" loading="lazy" decoding="async" alt="N23 : grille tricolore"><figcaption>tricolore</figcaption></figure>
+  <figure><img src="assets/galerie-bicolore-demi-decalage/884/N23-triangles.svg" width="200" height="200" loading="lazy" decoding="async" alt="N23 : triangles locaux"><figcaption>triangles locaux</figcaption></figure>
+  <figure><img src="assets/galerie-bicolore-demi-decalage/884/N23-aplat.svg" width="200" height="200" loading="lazy" decoding="async" alt="N23 : aplat"><figcaption>aplat</figcaption></figure></div>
+<div class="cat-ligne"><div class="cat-nom"><b>N24</b><span>source 884-002-bases-yang-yang_mut-h2 · 2 sources du 884</span></div>
+  <figure><img src="assets/galerie-bicolore-demi-decalage/884/N24-tricolore.svg" width="200" height="200" loading="lazy" decoding="async" alt="N24 : grille tricolore"><figcaption>tricolore</figcaption></figure>
+  <figure><img src="assets/galerie-bicolore-demi-decalage/884/N24-triangles.svg" width="200" height="200" loading="lazy" decoding="async" alt="N24 : triangles locaux"><figcaption>triangles locaux</figcaption></figure>
+  <figure><img src="assets/galerie-bicolore-demi-decalage/884/N24-aplat.svg" width="200" height="200" loading="lazy" decoding="async" alt="N24 : aplat"><figcaption>aplat</figcaption></figure></div>
+<div class="cat-ligne"><div class="cat-nom"><b>N25</b><span>source 884-014-bases-yang-yang_mut-h14 · 2 sources du 884</span></div>
+  <figure><img src="assets/galerie-bicolore-demi-decalage/884/N25-tricolore.svg" width="200" height="200" loading="lazy" decoding="async" alt="N25 : grille tricolore"><figcaption>tricolore</figcaption></figure>
+  <figure><img src="assets/galerie-bicolore-demi-decalage/884/N25-triangles.svg" width="200" height="200" loading="lazy" decoding="async" alt="N25 : triangles locaux"><figcaption>triangles locaux</figcaption></figure>
+  <figure><img src="assets/galerie-bicolore-demi-decalage/884/N25-aplat.svg" width="200" height="200" loading="lazy" decoding="async" alt="N25 : aplat"><figcaption>aplat</figcaption></figure></div>
+<div class="cat-ligne"><div class="cat-nom"><b>N26</b><span>source 884-006-bases-yang-yang_mut-h6 · 2 sources du 884</span></div>
+  <figure><img src="assets/galerie-bicolore-demi-decalage/884/N26-tricolore.svg" width="200" height="200" loading="lazy" decoding="async" alt="N26 : grille tricolore"><figcaption>tricolore</figcaption></figure>
+  <figure><img src="assets/galerie-bicolore-demi-decalage/884/N26-triangles.svg" width="200" height="200" loading="lazy" decoding="async" alt="N26 : triangles locaux"><figcaption>triangles locaux</figcaption></figure>
+  <figure><img src="assets/galerie-bicolore-demi-decalage/884/N26-aplat.svg" width="200" height="200" loading="lazy" decoding="async" alt="N26 : aplat"><figcaption>aplat</figcaption></figure></div>
+<div class="cat-ligne"><div class="cat-nom"><b>N27</b><span>source 884-017-bases-yang-yang_mut-h17 · 2 sources du 884</span></div>
+  <figure><img src="assets/galerie-bicolore-demi-decalage/884/N27-tricolore.svg" width="200" height="200" loading="lazy" decoding="async" alt="N27 : grille tricolore"><figcaption>tricolore</figcaption></figure>
+  <figure><img src="assets/galerie-bicolore-demi-decalage/884/N27-triangles.svg" width="200" height="200" loading="lazy" decoding="async" alt="N27 : triangles locaux"><figcaption>triangles locaux</figcaption></figure>
+  <figure><img src="assets/galerie-bicolore-demi-decalage/884/N27-aplat.svg" width="200" height="200" loading="lazy" decoding="async" alt="N27 : aplat"><figcaption>aplat</figcaption></figure></div>
+<div class="cat-ligne"><div class="cat-nom"><b>N28</b><span>source 884-009-bases-yang-yang_mut-h9 · 2 sources du 884</span></div>
+  <figure><img src="assets/galerie-bicolore-demi-decalage/884/N28-tricolore.svg" width="200" height="200" loading="lazy" decoding="async" alt="N28 : grille tricolore"><figcaption>tricolore</figcaption></figure>
+  <figure><img src="assets/galerie-bicolore-demi-decalage/884/N28-triangles.svg" width="200" height="200" loading="lazy" decoding="async" alt="N28 : triangles locaux"><figcaption>triangles locaux</figcaption></figure>
+  <figure><img src="assets/galerie-bicolore-demi-decalage/884/N28-aplat.svg" width="200" height="200" loading="lazy" decoding="async" alt="N28 : aplat"><figcaption>aplat</figcaption></figure></div>
+<div class="cat-ligne"><div class="cat-nom"><b>N29</b><span>source 884-001-bases-yang-yang_mut-h1 · 2 sources du 884</span></div>
+  <figure><img src="assets/galerie-bicolore-demi-decalage/884/N29-tricolore.svg" width="200" height="200" loading="lazy" decoding="async" alt="N29 : grille tricolore"><figcaption>tricolore</figcaption></figure>
+  <figure><img src="assets/galerie-bicolore-demi-decalage/884/N29-triangles.svg" width="200" height="200" loading="lazy" decoding="async" alt="N29 : triangles locaux"><figcaption>triangles locaux</figcaption></figure>
+  <figure><img src="assets/galerie-bicolore-demi-decalage/884/N29-aplat.svg" width="200" height="200" loading="lazy" decoding="async" alt="N29 : aplat"><figcaption>aplat</figcaption></figure></div>
+<div class="cat-ligne"><div class="cat-nom"><b>N30</b><span>source 884-013-bases-yang-yang_mut-h13 · 2 sources du 884</span></div>
+  <figure><img src="assets/galerie-bicolore-demi-decalage/884/N30-tricolore.svg" width="200" height="200" loading="lazy" decoding="async" alt="N30 : grille tricolore"><figcaption>tricolore</figcaption></figure>
+  <figure><img src="assets/galerie-bicolore-demi-decalage/884/N30-triangles.svg" width="200" height="200" loading="lazy" decoding="async" alt="N30 : triangles locaux"><figcaption>triangles locaux</figcaption></figure>
+  <figure><img src="assets/galerie-bicolore-demi-decalage/884/N30-aplat.svg" width="200" height="200" loading="lazy" decoding="async" alt="N30 : aplat"><figcaption>aplat</figcaption></figure></div>
+<div class="cat-ligne"><div class="cat-nom"><b>N31</b><span>source 884-005-bases-yang-yang_mut-h5 · 2 sources du 884</span></div>
+  <figure><img src="assets/galerie-bicolore-demi-decalage/884/N31-tricolore.svg" width="200" height="200" loading="lazy" decoding="async" alt="N31 : grille tricolore"><figcaption>tricolore</figcaption></figure>
+  <figure><img src="assets/galerie-bicolore-demi-decalage/884/N31-triangles.svg" width="200" height="200" loading="lazy" decoding="async" alt="N31 : triangles locaux"><figcaption>triangles locaux</figcaption></figure>
+  <figure><img src="assets/galerie-bicolore-demi-decalage/884/N31-aplat.svg" width="200" height="200" loading="lazy" decoding="async" alt="N31 : aplat"><figcaption>aplat</figcaption></figure></div>
+<div class="cat-ligne"><div class="cat-nom"><b>N32</b><span>source 884-021-bases-yang-yang_mut-h21 · 1 source du 884</span></div>
+  <figure><img src="assets/galerie-bicolore-demi-decalage/884/N32-tricolore.svg" width="200" height="200" loading="lazy" decoding="async" alt="N32 : grille tricolore"><figcaption>tricolore</figcaption></figure>
+  <figure><img src="assets/galerie-bicolore-demi-decalage/884/N32-triangles.svg" width="200" height="200" loading="lazy" decoding="async" alt="N32 : triangles locaux"><figcaption>triangles locaux</figcaption></figure>
+  <figure><img src="assets/galerie-bicolore-demi-decalage/884/N32-aplat.svg" width="200" height="200" loading="lazy" decoding="async" alt="N32 : aplat"><figcaption>aplat</figcaption></figure></div>
+<div class="cat-ligne"><div class="cat-nom"><b>N33</b><span>source 884-011-bases-yang-yang_mut-h11 · 1 source du 884</span></div>
+  <figure><img src="assets/galerie-bicolore-demi-decalage/884/N33-tricolore.svg" width="200" height="200" loading="lazy" decoding="async" alt="N33 : grille tricolore"><figcaption>tricolore</figcaption></figure>
+  <figure><img src="assets/galerie-bicolore-demi-decalage/884/N33-triangles.svg" width="200" height="200" loading="lazy" decoding="async" alt="N33 : triangles locaux"><figcaption>triangles locaux</figcaption></figure>
+  <figure><img src="assets/galerie-bicolore-demi-decalage/884/N33-aplat.svg" width="200" height="200" loading="lazy" decoding="async" alt="N33 : aplat"><figcaption>aplat</figcaption></figure></div>
+<div class="cat-ligne"><div class="cat-nom"><b>N34</b><span>source 884-003-bases-yang-yang_mut-h3 · 2 sources du 884</span></div>
+  <figure><img src="assets/galerie-bicolore-demi-decalage/884/N34-tricolore.svg" width="200" height="200" loading="lazy" decoding="async" alt="N34 : grille tricolore"><figcaption>tricolore</figcaption></figure>
+  <figure><img src="assets/galerie-bicolore-demi-decalage/884/N34-triangles.svg" width="200" height="200" loading="lazy" decoding="async" alt="N34 : triangles locaux"><figcaption>triangles locaux</figcaption></figure>
+  <figure><img src="assets/galerie-bicolore-demi-decalage/884/N34-aplat.svg" width="200" height="200" loading="lazy" decoding="async" alt="N34 : aplat"><figcaption>aplat</figcaption></figure></div>
+<div class="cat-ligne"><div class="cat-nom"><b>N35</b><span>source 884-007-bases-yang-yang_mut-h7 · 1 source du 884</span></div>
+  <figure><img src="assets/galerie-bicolore-demi-decalage/884/N35-tricolore.svg" width="200" height="200" loading="lazy" decoding="async" alt="N35 : grille tricolore"><figcaption>tricolore</figcaption></figure>
+  <figure><img src="assets/galerie-bicolore-demi-decalage/884/N35-triangles.svg" width="200" height="200" loading="lazy" decoding="async" alt="N35 : triangles locaux"><figcaption>triangles locaux</figcaption></figure>
+  <figure><img src="assets/galerie-bicolore-demi-decalage/884/N35-aplat.svg" width="200" height="200" loading="lazy" decoding="async" alt="N35 : aplat"><figcaption>aplat</figcaption></figure></div>
+  </div>
+</section>
+<section class="gb-sous cat-origine" id="origine-409" aria-labelledby="t-409">
+  <h3 id="t-409">Origine 3 — le paquet Zenodo 409 : 12 classes propres</h3>
+  <p class="gb-note">Les 48 champs « nouveaux » du paquet <a href="https://doi.org/10.5281/zenodo.25015733">doi:10.5281/zenodo.25015733</a> forment 12 classes tricolores. Triangles locaux : 12 classes ; aplat : 24, car la règle d'aplat est orientée et la source de chaque classe donne deux classes d'aplat : deux représentants (A et B) par classe, 24 lignes. Les 8 champs historiques du paquet sont des grilles du noyau.</p>
+  <div class="cat-lignes">
+<div class="cat-ligne"><div class="cat-nom"><b>D01-A</b><span>classe source NI1 · champ 16 du 409 (représentant A de deux classes d'aplat)</span></div>
+  <figure><img src="assets/galerie-bicolore-demi-decalage/409/D01-A-tricolore.svg" width="200" height="200" loading="lazy" decoding="async" alt="D01-A : grille tricolore"><figcaption>tricolore</figcaption></figure>
+  <figure><img src="assets/galerie-bicolore-demi-decalage/409/D01-A-triangles.svg" width="200" height="200" loading="lazy" decoding="async" alt="D01-A : triangles locaux"><figcaption>triangles locaux</figcaption></figure>
+  <figure><img src="assets/galerie-bicolore-demi-decalage/409/D01-A-aplat.svg" width="200" height="200" loading="lazy" decoding="async" alt="D01-A : aplat"><figcaption>aplat</figcaption></figure></div>
+<div class="cat-ligne"><div class="cat-nom"><b>D01-B</b><span>classe source NI1 · champ 19 du 409 (représentant B de deux classes d'aplat)</span></div>
+  <figure><img src="assets/galerie-bicolore-demi-decalage/409/D01-B-tricolore.svg" width="200" height="200" loading="lazy" decoding="async" alt="D01-B : grille tricolore"><figcaption>tricolore</figcaption></figure>
+  <figure><img src="assets/galerie-bicolore-demi-decalage/409/D01-B-triangles.svg" width="200" height="200" loading="lazy" decoding="async" alt="D01-B : triangles locaux"><figcaption>triangles locaux</figcaption></figure>
+  <figure><img src="assets/galerie-bicolore-demi-decalage/409/D01-B-aplat.svg" width="200" height="200" loading="lazy" decoding="async" alt="D01-B : aplat"><figcaption>aplat</figcaption></figure></div>
+<div class="cat-ligne"><div class="cat-nom"><b>D02-A</b><span>classe source NI2 · champ 17 du 409 (représentant A de deux classes d'aplat)</span></div>
+  <figure><img src="assets/galerie-bicolore-demi-decalage/409/D02-A-tricolore.svg" width="200" height="200" loading="lazy" decoding="async" alt="D02-A : grille tricolore"><figcaption>tricolore</figcaption></figure>
+  <figure><img src="assets/galerie-bicolore-demi-decalage/409/D02-A-triangles.svg" width="200" height="200" loading="lazy" decoding="async" alt="D02-A : triangles locaux"><figcaption>triangles locaux</figcaption></figure>
+  <figure><img src="assets/galerie-bicolore-demi-decalage/409/D02-A-aplat.svg" width="200" height="200" loading="lazy" decoding="async" alt="D02-A : aplat"><figcaption>aplat</figcaption></figure></div>
+<div class="cat-ligne"><div class="cat-nom"><b>D02-B</b><span>classe source NI2 · champ 23 du 409 (représentant B de deux classes d'aplat)</span></div>
+  <figure><img src="assets/galerie-bicolore-demi-decalage/409/D02-B-tricolore.svg" width="200" height="200" loading="lazy" decoding="async" alt="D02-B : grille tricolore"><figcaption>tricolore</figcaption></figure>
+  <figure><img src="assets/galerie-bicolore-demi-decalage/409/D02-B-triangles.svg" width="200" height="200" loading="lazy" decoding="async" alt="D02-B : triangles locaux"><figcaption>triangles locaux</figcaption></figure>
+  <figure><img src="assets/galerie-bicolore-demi-decalage/409/D02-B-aplat.svg" width="200" height="200" loading="lazy" decoding="async" alt="D02-B : aplat"><figcaption>aplat</figcaption></figure></div>
+<div class="cat-ligne"><div class="cat-nom"><b>D03-A</b><span>classe source NI3 · champ 18 du 409 (représentant A de deux classes d'aplat)</span></div>
+  <figure><img src="assets/galerie-bicolore-demi-decalage/409/D03-A-tricolore.svg" width="200" height="200" loading="lazy" decoding="async" alt="D03-A : grille tricolore"><figcaption>tricolore</figcaption></figure>
+  <figure><img src="assets/galerie-bicolore-demi-decalage/409/D03-A-triangles.svg" width="200" height="200" loading="lazy" decoding="async" alt="D03-A : triangles locaux"><figcaption>triangles locaux</figcaption></figure>
+  <figure><img src="assets/galerie-bicolore-demi-decalage/409/D03-A-aplat.svg" width="200" height="200" loading="lazy" decoding="async" alt="D03-A : aplat"><figcaption>aplat</figcaption></figure></div>
+<div class="cat-ligne"><div class="cat-nom"><b>D03-B</b><span>classe source NI3 · champ 26 du 409 (représentant B de deux classes d'aplat)</span></div>
+  <figure><img src="assets/galerie-bicolore-demi-decalage/409/D03-B-tricolore.svg" width="200" height="200" loading="lazy" decoding="async" alt="D03-B : grille tricolore"><figcaption>tricolore</figcaption></figure>
+  <figure><img src="assets/galerie-bicolore-demi-decalage/409/D03-B-triangles.svg" width="200" height="200" loading="lazy" decoding="async" alt="D03-B : triangles locaux"><figcaption>triangles locaux</figcaption></figure>
+  <figure><img src="assets/galerie-bicolore-demi-decalage/409/D03-B-aplat.svg" width="200" height="200" loading="lazy" decoding="async" alt="D03-B : aplat"><figcaption>aplat</figcaption></figure></div>
+<div class="cat-ligne"><div class="cat-nom"><b>D04-A</b><span>classe source NI4 · champ 20 du 409 (représentant A de deux classes d'aplat)</span></div>
+  <figure><img src="assets/galerie-bicolore-demi-decalage/409/D04-A-tricolore.svg" width="200" height="200" loading="lazy" decoding="async" alt="D04-A : grille tricolore"><figcaption>tricolore</figcaption></figure>
+  <figure><img src="assets/galerie-bicolore-demi-decalage/409/D04-A-triangles.svg" width="200" height="200" loading="lazy" decoding="async" alt="D04-A : triangles locaux"><figcaption>triangles locaux</figcaption></figure>
+  <figure><img src="assets/galerie-bicolore-demi-decalage/409/D04-A-aplat.svg" width="200" height="200" loading="lazy" decoding="async" alt="D04-A : aplat"><figcaption>aplat</figcaption></figure></div>
+<div class="cat-ligne"><div class="cat-nom"><b>D04-B</b><span>classe source NI4 · champ 22 du 409 (représentant B de deux classes d'aplat)</span></div>
+  <figure><img src="assets/galerie-bicolore-demi-decalage/409/D04-B-tricolore.svg" width="200" height="200" loading="lazy" decoding="async" alt="D04-B : grille tricolore"><figcaption>tricolore</figcaption></figure>
+  <figure><img src="assets/galerie-bicolore-demi-decalage/409/D04-B-triangles.svg" width="200" height="200" loading="lazy" decoding="async" alt="D04-B : triangles locaux"><figcaption>triangles locaux</figcaption></figure>
+  <figure><img src="assets/galerie-bicolore-demi-decalage/409/D04-B-aplat.svg" width="200" height="200" loading="lazy" decoding="async" alt="D04-B : aplat"><figcaption>aplat</figcaption></figure></div>
+<div class="cat-ligne"><div class="cat-nom"><b>D05-A</b><span>classe source NI5 · champ 21 du 409 (représentant A de deux classes d'aplat)</span></div>
+  <figure><img src="assets/galerie-bicolore-demi-decalage/409/D05-A-tricolore.svg" width="200" height="200" loading="lazy" decoding="async" alt="D05-A : grille tricolore"><figcaption>tricolore</figcaption></figure>
+  <figure><img src="assets/galerie-bicolore-demi-decalage/409/D05-A-triangles.svg" width="200" height="200" loading="lazy" decoding="async" alt="D05-A : triangles locaux"><figcaption>triangles locaux</figcaption></figure>
+  <figure><img src="assets/galerie-bicolore-demi-decalage/409/D05-A-aplat.svg" width="200" height="200" loading="lazy" decoding="async" alt="D05-A : aplat"><figcaption>aplat</figcaption></figure></div>
+<div class="cat-ligne"><div class="cat-nom"><b>D05-B</b><span>classe source NI5 · champ 25 du 409 (représentant B de deux classes d'aplat)</span></div>
+  <figure><img src="assets/galerie-bicolore-demi-decalage/409/D05-B-tricolore.svg" width="200" height="200" loading="lazy" decoding="async" alt="D05-B : grille tricolore"><figcaption>tricolore</figcaption></figure>
+  <figure><img src="assets/galerie-bicolore-demi-decalage/409/D05-B-triangles.svg" width="200" height="200" loading="lazy" decoding="async" alt="D05-B : triangles locaux"><figcaption>triangles locaux</figcaption></figure>
+  <figure><img src="assets/galerie-bicolore-demi-decalage/409/D05-B-aplat.svg" width="200" height="200" loading="lazy" decoding="async" alt="D05-B : aplat"><figcaption>aplat</figcaption></figure></div>
+<div class="cat-ligne"><div class="cat-nom"><b>D06-A</b><span>classe source NI6 · champ 24 du 409 (représentant A de deux classes d'aplat)</span></div>
+  <figure><img src="assets/galerie-bicolore-demi-decalage/409/D06-A-tricolore.svg" width="200" height="200" loading="lazy" decoding="async" alt="D06-A : grille tricolore"><figcaption>tricolore</figcaption></figure>
+  <figure><img src="assets/galerie-bicolore-demi-decalage/409/D06-A-triangles.svg" width="200" height="200" loading="lazy" decoding="async" alt="D06-A : triangles locaux"><figcaption>triangles locaux</figcaption></figure>
+  <figure><img src="assets/galerie-bicolore-demi-decalage/409/D06-A-aplat.svg" width="200" height="200" loading="lazy" decoding="async" alt="D06-A : aplat"><figcaption>aplat</figcaption></figure></div>
+<div class="cat-ligne"><div class="cat-nom"><b>D06-B</b><span>classe source NI6 · champ 27 du 409 (représentant B de deux classes d'aplat)</span></div>
+  <figure><img src="assets/galerie-bicolore-demi-decalage/409/D06-B-tricolore.svg" width="200" height="200" loading="lazy" decoding="async" alt="D06-B : grille tricolore"><figcaption>tricolore</figcaption></figure>
+  <figure><img src="assets/galerie-bicolore-demi-decalage/409/D06-B-triangles.svg" width="200" height="200" loading="lazy" decoding="async" alt="D06-B : triangles locaux"><figcaption>triangles locaux</figcaption></figure>
+  <figure><img src="assets/galerie-bicolore-demi-decalage/409/D06-B-aplat.svg" width="200" height="200" loading="lazy" decoding="async" alt="D06-B : aplat"><figcaption>aplat</figcaption></figure></div>
+<div class="cat-ligne"><div class="cat-nom"><b>D07-A</b><span>classe source NI7 · champ 40 du 409 (représentant A de deux classes d'aplat)</span></div>
+  <figure><img src="assets/galerie-bicolore-demi-decalage/409/D07-A-tricolore.svg" width="200" height="200" loading="lazy" decoding="async" alt="D07-A : grille tricolore"><figcaption>tricolore</figcaption></figure>
+  <figure><img src="assets/galerie-bicolore-demi-decalage/409/D07-A-triangles.svg" width="200" height="200" loading="lazy" decoding="async" alt="D07-A : triangles locaux"><figcaption>triangles locaux</figcaption></figure>
+  <figure><img src="assets/galerie-bicolore-demi-decalage/409/D07-A-aplat.svg" width="200" height="200" loading="lazy" decoding="async" alt="D07-A : aplat"><figcaption>aplat</figcaption></figure></div>
+<div class="cat-ligne"><div class="cat-nom"><b>D07-B</b><span>classe source NI7 · champ 43 du 409 (représentant B de deux classes d'aplat)</span></div>
+  <figure><img src="assets/galerie-bicolore-demi-decalage/409/D07-B-tricolore.svg" width="200" height="200" loading="lazy" decoding="async" alt="D07-B : grille tricolore"><figcaption>tricolore</figcaption></figure>
+  <figure><img src="assets/galerie-bicolore-demi-decalage/409/D07-B-triangles.svg" width="200" height="200" loading="lazy" decoding="async" alt="D07-B : triangles locaux"><figcaption>triangles locaux</figcaption></figure>
+  <figure><img src="assets/galerie-bicolore-demi-decalage/409/D07-B-aplat.svg" width="200" height="200" loading="lazy" decoding="async" alt="D07-B : aplat"><figcaption>aplat</figcaption></figure></div>
+<div class="cat-ligne"><div class="cat-nom"><b>D08-A</b><span>classe source NI8 · champ 41 du 409 (représentant A de deux classes d'aplat)</span></div>
+  <figure><img src="assets/galerie-bicolore-demi-decalage/409/D08-A-tricolore.svg" width="200" height="200" loading="lazy" decoding="async" alt="D08-A : grille tricolore"><figcaption>tricolore</figcaption></figure>
+  <figure><img src="assets/galerie-bicolore-demi-decalage/409/D08-A-triangles.svg" width="200" height="200" loading="lazy" decoding="async" alt="D08-A : triangles locaux"><figcaption>triangles locaux</figcaption></figure>
+  <figure><img src="assets/galerie-bicolore-demi-decalage/409/D08-A-aplat.svg" width="200" height="200" loading="lazy" decoding="async" alt="D08-A : aplat"><figcaption>aplat</figcaption></figure></div>
+<div class="cat-ligne"><div class="cat-nom"><b>D08-B</b><span>classe source NI8 · champ 47 du 409 (représentant B de deux classes d'aplat)</span></div>
+  <figure><img src="assets/galerie-bicolore-demi-decalage/409/D08-B-tricolore.svg" width="200" height="200" loading="lazy" decoding="async" alt="D08-B : grille tricolore"><figcaption>tricolore</figcaption></figure>
+  <figure><img src="assets/galerie-bicolore-demi-decalage/409/D08-B-triangles.svg" width="200" height="200" loading="lazy" decoding="async" alt="D08-B : triangles locaux"><figcaption>triangles locaux</figcaption></figure>
+  <figure><img src="assets/galerie-bicolore-demi-decalage/409/D08-B-aplat.svg" width="200" height="200" loading="lazy" decoding="async" alt="D08-B : aplat"><figcaption>aplat</figcaption></figure></div>
+<div class="cat-ligne"><div class="cat-nom"><b>D09-A</b><span>classe source NI9 · champ 42 du 409 (représentant A de deux classes d'aplat)</span></div>
+  <figure><img src="assets/galerie-bicolore-demi-decalage/409/D09-A-tricolore.svg" width="200" height="200" loading="lazy" decoding="async" alt="D09-A : grille tricolore"><figcaption>tricolore</figcaption></figure>
+  <figure><img src="assets/galerie-bicolore-demi-decalage/409/D09-A-triangles.svg" width="200" height="200" loading="lazy" decoding="async" alt="D09-A : triangles locaux"><figcaption>triangles locaux</figcaption></figure>
+  <figure><img src="assets/galerie-bicolore-demi-decalage/409/D09-A-aplat.svg" width="200" height="200" loading="lazy" decoding="async" alt="D09-A : aplat"><figcaption>aplat</figcaption></figure></div>
+<div class="cat-ligne"><div class="cat-nom"><b>D09-B</b><span>classe source NI9 · champ 50 du 409 (représentant B de deux classes d'aplat)</span></div>
+  <figure><img src="assets/galerie-bicolore-demi-decalage/409/D09-B-tricolore.svg" width="200" height="200" loading="lazy" decoding="async" alt="D09-B : grille tricolore"><figcaption>tricolore</figcaption></figure>
+  <figure><img src="assets/galerie-bicolore-demi-decalage/409/D09-B-triangles.svg" width="200" height="200" loading="lazy" decoding="async" alt="D09-B : triangles locaux"><figcaption>triangles locaux</figcaption></figure>
+  <figure><img src="assets/galerie-bicolore-demi-decalage/409/D09-B-aplat.svg" width="200" height="200" loading="lazy" decoding="async" alt="D09-B : aplat"><figcaption>aplat</figcaption></figure></div>
+<div class="cat-ligne"><div class="cat-nom"><b>D10-A</b><span>classe source NI10 · champ 44 du 409 (représentant A de deux classes d'aplat)</span></div>
+  <figure><img src="assets/galerie-bicolore-demi-decalage/409/D10-A-tricolore.svg" width="200" height="200" loading="lazy" decoding="async" alt="D10-A : grille tricolore"><figcaption>tricolore</figcaption></figure>
+  <figure><img src="assets/galerie-bicolore-demi-decalage/409/D10-A-triangles.svg" width="200" height="200" loading="lazy" decoding="async" alt="D10-A : triangles locaux"><figcaption>triangles locaux</figcaption></figure>
+  <figure><img src="assets/galerie-bicolore-demi-decalage/409/D10-A-aplat.svg" width="200" height="200" loading="lazy" decoding="async" alt="D10-A : aplat"><figcaption>aplat</figcaption></figure></div>
+<div class="cat-ligne"><div class="cat-nom"><b>D10-B</b><span>classe source NI10 · champ 46 du 409 (représentant B de deux classes d'aplat)</span></div>
+  <figure><img src="assets/galerie-bicolore-demi-decalage/409/D10-B-tricolore.svg" width="200" height="200" loading="lazy" decoding="async" alt="D10-B : grille tricolore"><figcaption>tricolore</figcaption></figure>
+  <figure><img src="assets/galerie-bicolore-demi-decalage/409/D10-B-triangles.svg" width="200" height="200" loading="lazy" decoding="async" alt="D10-B : triangles locaux"><figcaption>triangles locaux</figcaption></figure>
+  <figure><img src="assets/galerie-bicolore-demi-decalage/409/D10-B-aplat.svg" width="200" height="200" loading="lazy" decoding="async" alt="D10-B : aplat"><figcaption>aplat</figcaption></figure></div>
+<div class="cat-ligne"><div class="cat-nom"><b>D11-A</b><span>classe source NI11 · champ 45 du 409 (représentant A de deux classes d'aplat)</span></div>
+  <figure><img src="assets/galerie-bicolore-demi-decalage/409/D11-A-tricolore.svg" width="200" height="200" loading="lazy" decoding="async" alt="D11-A : grille tricolore"><figcaption>tricolore</figcaption></figure>
+  <figure><img src="assets/galerie-bicolore-demi-decalage/409/D11-A-triangles.svg" width="200" height="200" loading="lazy" decoding="async" alt="D11-A : triangles locaux"><figcaption>triangles locaux</figcaption></figure>
+  <figure><img src="assets/galerie-bicolore-demi-decalage/409/D11-A-aplat.svg" width="200" height="200" loading="lazy" decoding="async" alt="D11-A : aplat"><figcaption>aplat</figcaption></figure></div>
+<div class="cat-ligne"><div class="cat-nom"><b>D11-B</b><span>classe source NI11 · champ 49 du 409 (représentant B de deux classes d'aplat)</span></div>
+  <figure><img src="assets/galerie-bicolore-demi-decalage/409/D11-B-tricolore.svg" width="200" height="200" loading="lazy" decoding="async" alt="D11-B : grille tricolore"><figcaption>tricolore</figcaption></figure>
+  <figure><img src="assets/galerie-bicolore-demi-decalage/409/D11-B-triangles.svg" width="200" height="200" loading="lazy" decoding="async" alt="D11-B : triangles locaux"><figcaption>triangles locaux</figcaption></figure>
+  <figure><img src="assets/galerie-bicolore-demi-decalage/409/D11-B-aplat.svg" width="200" height="200" loading="lazy" decoding="async" alt="D11-B : aplat"><figcaption>aplat</figcaption></figure></div>
+<div class="cat-ligne"><div class="cat-nom"><b>D12-A</b><span>classe source NI12 · champ 48 du 409 (représentant A de deux classes d'aplat)</span></div>
+  <figure><img src="assets/galerie-bicolore-demi-decalage/409/D12-A-tricolore.svg" width="200" height="200" loading="lazy" decoding="async" alt="D12-A : grille tricolore"><figcaption>tricolore</figcaption></figure>
+  <figure><img src="assets/galerie-bicolore-demi-decalage/409/D12-A-triangles.svg" width="200" height="200" loading="lazy" decoding="async" alt="D12-A : triangles locaux"><figcaption>triangles locaux</figcaption></figure>
+  <figure><img src="assets/galerie-bicolore-demi-decalage/409/D12-A-aplat.svg" width="200" height="200" loading="lazy" decoding="async" alt="D12-A : aplat"><figcaption>aplat</figcaption></figure></div>
+<div class="cat-ligne"><div class="cat-nom"><b>D12-B</b><span>classe source NI12 · champ 51 du 409 (représentant B de deux classes d'aplat)</span></div>
+  <figure><img src="assets/galerie-bicolore-demi-decalage/409/D12-B-tricolore.svg" width="200" height="200" loading="lazy" decoding="async" alt="D12-B : grille tricolore"><figcaption>tricolore</figcaption></figure>
+  <figure><img src="assets/galerie-bicolore-demi-decalage/409/D12-B-triangles.svg" width="200" height="200" loading="lazy" decoding="async" alt="D12-B : triangles locaux"><figcaption>triangles locaux</figcaption></figure>
+  <figure><img src="assets/galerie-bicolore-demi-decalage/409/D12-B-aplat.svg" width="200" height="200" loading="lazy" decoding="async" alt="D12-B : aplat"><figcaption>aplat</figcaption></figure></div>
+  </div>
+</section>
+<section class="gb-sous cat-origine" id="lecture-directionnelle" aria-labelledby="t-dir">
+  <h3 id="t-dir">Lecture à part — les triangles directionnels du 409 : 20 classes</h3>
+  <p class="gb-note">Images déposées dans le paquet <a href="https://doi.org/10.5281/zenodo.25015733">doi:10.5281/zenodo.25015733</a> (lecture bicolore_up.py) : 12 classes nouvelles et 8 classes historiques. Cette lecture n'est pas celle des triangles locaux : elle n'est présentée ici que pour elle-même.</p>
+  <div class="gb-grille">
+<figure class="gb-fig"><a class="gb-zoom" href="assets/galerie-bicolore-demi-decalage/409-directionnel/historique-01.png"><img class="gb-bi" src="assets/galerie-bicolore-demi-decalage/409-directionnel/historique-01.png" width="200" height="200" loading="lazy" decoding="async" alt="Historique 01 : lecture directionnelle du 409"></a><figcaption><b>Historique 01</b></figcaption></figure>
+<figure class="gb-fig"><a class="gb-zoom" href="assets/galerie-bicolore-demi-decalage/409-directionnel/historique-02.png"><img class="gb-bi" src="assets/galerie-bicolore-demi-decalage/409-directionnel/historique-02.png" width="200" height="200" loading="lazy" decoding="async" alt="Historique 02 : lecture directionnelle du 409"></a><figcaption><b>Historique 02</b></figcaption></figure>
+<figure class="gb-fig"><a class="gb-zoom" href="assets/galerie-bicolore-demi-decalage/409-directionnel/historique-03.png"><img class="gb-bi" src="assets/galerie-bicolore-demi-decalage/409-directionnel/historique-03.png" width="200" height="200" loading="lazy" decoding="async" alt="Historique 03 : lecture directionnelle du 409"></a><figcaption><b>Historique 03</b></figcaption></figure>
+<figure class="gb-fig"><a class="gb-zoom" href="assets/galerie-bicolore-demi-decalage/409-directionnel/historique-04.png"><img class="gb-bi" src="assets/galerie-bicolore-demi-decalage/409-directionnel/historique-04.png" width="200" height="200" loading="lazy" decoding="async" alt="Historique 04 : lecture directionnelle du 409"></a><figcaption><b>Historique 04</b></figcaption></figure>
+<figure class="gb-fig"><a class="gb-zoom" href="assets/galerie-bicolore-demi-decalage/409-directionnel/historique-05.png"><img class="gb-bi" src="assets/galerie-bicolore-demi-decalage/409-directionnel/historique-05.png" width="200" height="200" loading="lazy" decoding="async" alt="Historique 05 : lecture directionnelle du 409"></a><figcaption><b>Historique 05</b></figcaption></figure>
+<figure class="gb-fig"><a class="gb-zoom" href="assets/galerie-bicolore-demi-decalage/409-directionnel/historique-06.png"><img class="gb-bi" src="assets/galerie-bicolore-demi-decalage/409-directionnel/historique-06.png" width="200" height="200" loading="lazy" decoding="async" alt="Historique 06 : lecture directionnelle du 409"></a><figcaption><b>Historique 06</b></figcaption></figure>
+<figure class="gb-fig"><a class="gb-zoom" href="assets/galerie-bicolore-demi-decalage/409-directionnel/historique-07.png"><img class="gb-bi" src="assets/galerie-bicolore-demi-decalage/409-directionnel/historique-07.png" width="200" height="200" loading="lazy" decoding="async" alt="Historique 07 : lecture directionnelle du 409"></a><figcaption><b>Historique 07</b></figcaption></figure>
+<figure class="gb-fig"><a class="gb-zoom" href="assets/galerie-bicolore-demi-decalage/409-directionnel/historique-08.png"><img class="gb-bi" src="assets/galerie-bicolore-demi-decalage/409-directionnel/historique-08.png" width="200" height="200" loading="lazy" decoding="async" alt="Historique 08 : lecture directionnelle du 409"></a><figcaption><b>Historique 08</b></figcaption></figure>
+<figure class="gb-fig"><a class="gb-zoom" href="assets/galerie-bicolore-demi-decalage/409-directionnel/nouvelle-01.png"><img class="gb-bi" src="assets/galerie-bicolore-demi-decalage/409-directionnel/nouvelle-01.png" width="200" height="200" loading="lazy" decoding="async" alt="Nouvelle 01 : lecture directionnelle du 409"></a><figcaption><b>Nouvelle 01</b></figcaption></figure>
+<figure class="gb-fig"><a class="gb-zoom" href="assets/galerie-bicolore-demi-decalage/409-directionnel/nouvelle-02.png"><img class="gb-bi" src="assets/galerie-bicolore-demi-decalage/409-directionnel/nouvelle-02.png" width="200" height="200" loading="lazy" decoding="async" alt="Nouvelle 02 : lecture directionnelle du 409"></a><figcaption><b>Nouvelle 02</b></figcaption></figure>
+<figure class="gb-fig"><a class="gb-zoom" href="assets/galerie-bicolore-demi-decalage/409-directionnel/nouvelle-03.png"><img class="gb-bi" src="assets/galerie-bicolore-demi-decalage/409-directionnel/nouvelle-03.png" width="200" height="200" loading="lazy" decoding="async" alt="Nouvelle 03 : lecture directionnelle du 409"></a><figcaption><b>Nouvelle 03</b></figcaption></figure>
+<figure class="gb-fig"><a class="gb-zoom" href="assets/galerie-bicolore-demi-decalage/409-directionnel/nouvelle-04.png"><img class="gb-bi" src="assets/galerie-bicolore-demi-decalage/409-directionnel/nouvelle-04.png" width="200" height="200" loading="lazy" decoding="async" alt="Nouvelle 04 : lecture directionnelle du 409"></a><figcaption><b>Nouvelle 04</b></figcaption></figure>
+<figure class="gb-fig"><a class="gb-zoom" href="assets/galerie-bicolore-demi-decalage/409-directionnel/nouvelle-05.png"><img class="gb-bi" src="assets/galerie-bicolore-demi-decalage/409-directionnel/nouvelle-05.png" width="200" height="200" loading="lazy" decoding="async" alt="Nouvelle 05 : lecture directionnelle du 409"></a><figcaption><b>Nouvelle 05</b></figcaption></figure>
+<figure class="gb-fig"><a class="gb-zoom" href="assets/galerie-bicolore-demi-decalage/409-directionnel/nouvelle-06.png"><img class="gb-bi" src="assets/galerie-bicolore-demi-decalage/409-directionnel/nouvelle-06.png" width="200" height="200" loading="lazy" decoding="async" alt="Nouvelle 06 : lecture directionnelle du 409"></a><figcaption><b>Nouvelle 06</b></figcaption></figure>
+<figure class="gb-fig"><a class="gb-zoom" href="assets/galerie-bicolore-demi-decalage/409-directionnel/nouvelle-07.png"><img class="gb-bi" src="assets/galerie-bicolore-demi-decalage/409-directionnel/nouvelle-07.png" width="200" height="200" loading="lazy" decoding="async" alt="Nouvelle 07 : lecture directionnelle du 409"></a><figcaption><b>Nouvelle 07</b></figcaption></figure>
+<figure class="gb-fig"><a class="gb-zoom" href="assets/galerie-bicolore-demi-decalage/409-directionnel/nouvelle-08.png"><img class="gb-bi" src="assets/galerie-bicolore-demi-decalage/409-directionnel/nouvelle-08.png" width="200" height="200" loading="lazy" decoding="async" alt="Nouvelle 08 : lecture directionnelle du 409"></a><figcaption><b>Nouvelle 08</b></figcaption></figure>
+<figure class="gb-fig"><a class="gb-zoom" href="assets/galerie-bicolore-demi-decalage/409-directionnel/nouvelle-09.png"><img class="gb-bi" src="assets/galerie-bicolore-demi-decalage/409-directionnel/nouvelle-09.png" width="200" height="200" loading="lazy" decoding="async" alt="Nouvelle 09 : lecture directionnelle du 409"></a><figcaption><b>Nouvelle 09</b></figcaption></figure>
+<figure class="gb-fig"><a class="gb-zoom" href="assets/galerie-bicolore-demi-decalage/409-directionnel/nouvelle-10.png"><img class="gb-bi" src="assets/galerie-bicolore-demi-decalage/409-directionnel/nouvelle-10.png" width="200" height="200" loading="lazy" decoding="async" alt="Nouvelle 10 : lecture directionnelle du 409"></a><figcaption><b>Nouvelle 10</b></figcaption></figure>
+<figure class="gb-fig"><a class="gb-zoom" href="assets/galerie-bicolore-demi-decalage/409-directionnel/nouvelle-11.png"><img class="gb-bi" src="assets/galerie-bicolore-demi-decalage/409-directionnel/nouvelle-11.png" width="200" height="200" loading="lazy" decoding="async" alt="Nouvelle 11 : lecture directionnelle du 409"></a><figcaption><b>Nouvelle 11</b></figcaption></figure>
+<figure class="gb-fig"><a class="gb-zoom" href="assets/galerie-bicolore-demi-decalage/409-directionnel/nouvelle-12.png"><img class="gb-bi" src="assets/galerie-bicolore-demi-decalage/409-directionnel/nouvelle-12.png" width="200" height="200" loading="lazy" decoding="async" alt="Nouvelle 12 : lecture directionnelle du 409"></a><figcaption><b>Nouvelle 12</b></figcaption></figure>
+  </div>
+</section>
+<section class="gb-sous" id="detail-noyau" aria-labelledby="t-detail">
+  <h3 id="t-detail">Détail du noyau : les 256 grilles, par famille</h3>
+  <div class="gb-barre" role="group" aria-label="Style" id="gb-style">
+    <span class="gb-lbl">Style</span>
+    <button type="button" data-style="tri" aria-pressed="true">Triangles locaux</button>
+    <button type="button" data-style="aplat" aria-pressed="false">Aplat</button>
+  </div>
 </section>
 <section class="gb-sous" id="famille-base-yang" aria-labelledby="t-base-yang">
   <h3 id="t-base-yang">BASE-YANG = PAR2-YANG-YIN-MUT</h3>
@@ -1416,7 +1985,7 @@
 </section>
 <section class="gb-encadre" aria-labelledby="gb-citer">
   <h2 id="gb-citer">Citer cette galerie</h2>
-  <p>Cette galerie n'a pas de DOI propre : elle cite le corpus de 256 grilles, <a href="https://doi.org/10.5281/zenodo.24396534">doi:10.5281/zenodo.24396534</a> (toutes versions), version 1.0 : <a href="https://doi.org/10.5281/zenodo.24396535">doi:10.5281/zenodo.24396535</a>.</p>
+  <p>Cette galerie n'a pas de DOI propre. Elle s'appuie sur le corpus de 256 grilles, <a href="https://doi.org/10.5281/zenodo.24396534">doi:10.5281/zenodo.24396534</a> (toutes versions), version 1.0 : <a href="https://doi.org/10.5281/zenodo.24396535">doi:10.5281/zenodo.24396535</a>, sur le paquet 409, <a href="https://doi.org/10.5281/zenodo.25015733">doi:10.5281/zenodo.25015733</a>, et sur l'article, <a href="https://doi.org/10.5281/zenodo.23991050">doi:10.5281/zenodo.23991050</a>. Un dépôt Zenodo du catalogue complet est en préparation (non publié).</p>
   <p>Amiot, Anibal Edelberto (2026). Corpus de 256 grilles unifiées 12×12 (tricolore et lecture binaire) — La Livrée d'Hermès (version 1.0). Zenodo. https://doi.org/10.5281/zenodo.24396535</p>
 </section>
 <p class="gb-licence">Images et textes : CC BY-NC 4.0 ; code : AGPL-3.0-only, licence commerciale sur demande (<a href="licences.html">Licences</a>). © 2026 Anibal Edelberto Amiot.</p>
