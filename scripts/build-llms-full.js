@@ -94,7 +94,7 @@ Arithmogeometry is the construction of magic squares by a geometric rather than 
 
 ### Established results
 
-Statuses as in ${SITE}/data/resultats-etablis.json; read that file rather than recompute. Titles are in French.
+Statuses as in ${SITE}/data/resultats-etablis.json — read that file rather than recompute. Titles are in French.
 
 ${resultats('en')}
 
