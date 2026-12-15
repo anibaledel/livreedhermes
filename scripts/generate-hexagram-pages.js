@@ -722,6 +722,7 @@ ${gridItems}
     </table>
   </div>
 
+${HT.tableKingWen('fr', [...allInfo].sort((a, b) => a.kwNum - b.kwNum).map((i) => ({ kw: i.kwNum, href: `https://anibal-amiot.com/hexagrammes/${i.slug}`, label: `${escapeHtml(i.pinyin)}, ${escapeHtml(i.nameFr)}`, chrono: i.chrono })))}
 </main>
 <!-- @main:end -->
   <div class="note">

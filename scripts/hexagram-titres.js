@@ -76,6 +76,35 @@ const RENVOI = {
   th: (c, a) => `กำลังมองหาฉักลักษณ์เลข ${c} (ตามเลขลำดับ King Wen) ใช่หรือไม่ คือ ${a}`,
   ja: (c, a) => `King Wen 番号 ${c} の卦をお探しですか。こちらです：${a}`,
 };
+// Table « par numéro King Wen » des pages d'index (prompt 465, 15 déc. 2026) : les requêtes qui amènent du monde sont des numéros King Wen isolés
+// (« hexagrama 53 »). Les 64 hexagrammes rangés par ce numéro, avec la page et le numéro du site. fr, en, es, de, it de CC ; th et ja par IA (à relire).
+const KWTABLE = {
+  fr: { h2: 'Par numéro King Wen', intro: "Le numéro traditionnel d'un hexagramme (de 1 à 64) est celui de la tradition King Wen ; ce site range les hexagrammes dans un autre ordre (n° du site). Cette table les range par numéro King Wen : la ligne portant le numéro cherché mène à la bonne page.", cap: 'Les 64 hexagrammes par numéro King Wen', cols: ['King Wen', 'Hexagramme', 'N° (site)'] },
+  en: { h2: 'By King Wen number', intro: 'The traditional number of a hexagram (1 to 64) is its King Wen number; this site arranges the hexagrams in another order (site no.). This table lists them by King Wen number: the row with the number you are looking for leads to the right page.', cap: 'The 64 hexagrams by King Wen number', cols: ['King Wen', 'Hexagram', 'Site no.'] },
+  es: { h2: 'Por número King Wen', intro: 'El número tradicional de un hexagrama (de 1 a 64) es el de la tradición King Wen; este sitio ordena los hexagramas de otra manera (n.º del sitio). Esta tabla los ordena por número King Wen: la fila con el número buscado lleva a la página correcta.', cap: 'Los 64 hexagramas por número King Wen', cols: ['King Wen', 'Hexagrama', 'N.º (sitio)'] },
+  de: { h2: 'Nach King-Wen-Nummer', intro: 'Die traditionelle Nummer eines Hexagramms (1 bis 64) ist seine King-Wen-Nummer; diese Website ordnet die Hexagramme anders (Nr. der Website). Diese Tabelle ordnet sie nach King-Wen-Nummer: die Zeile mit der gesuchten Nummer führt zur richtigen Seite.', cap: 'Die 64 Hexagramme nach King-Wen-Nummer', cols: ['King Wen', 'Hexagramm', 'Nr. (Website)'] },
+  it: { h2: 'Per numero King Wen', intro: "Il numero tradizionale di un esagramma (da 1 a 64) è il suo numero King Wen; questo sito dispone gli esagrammi in un altro ordine (n. del sito). Questa tabella li dispone per numero King Wen: la riga con il numero cercato porta alla pagina giusta.", cap: 'I 64 esagrammi per numero King Wen', cols: ['King Wen', 'Esagramma', 'N. (sito)'] },
+  th: { h2: 'ตามเลขลำดับ King Wen', intro: 'เลขดั้งเดิมของฉักลักษณ์ (1 ถึง 64) คือเลขลำดับ King Wen ส่วนเว็บไซต์นี้เรียงฉักลักษณ์ในลำดับอื่น (เลขของเว็บไซต์) ตารางนี้เรียงตามเลข King Wen: แถวที่มีเลขที่ค้นหาจะนำไปสู่หน้าที่ถูกต้อง', cap: 'ฉักลักษณ์ทั้ง 64 เรียงตามเลข King Wen', cols: ['King Wen', 'ฉักลักษณ์', 'เลขของเว็บไซต์'] },
+  ja: { h2: 'King Wen 番号順', intro: '卦の伝統的な番号（1〜64）は King Wen 番号です。このサイトは別の順序（サイトの番号）で卦を並べています。この表は King Wen 番号順です。探している番号の行が、正しいページへの入口です。', cap: '六十四卦（King Wen 番号順）', cols: ['King Wen', '卦', 'サイトの番号'] },
+};
+const tableKingWen = (lang, lignes) => {
+  const t = KWTABLE[lang];
+  return `  <section class="hex-intro" id="par-numero-king-wen">
+    <h2>${t.h2}</h2>
+    <p>${t.intro}</p>
+  </section>
+
+  <div class="hex-table-wrap">
+    <table class="hex-table">
+      <caption>${t.cap}</caption>
+      <thead><tr>${t.cols.map((c) => `<th scope="col">${c}</th>`).join('')}</tr></thead>
+      <tbody>
+${lignes.map((x) => `        <tr><th scope="row">${x.kw}</th><td><a href="${x.href}">${x.label}</a></td><td>${x.chrono}</td></tr>`).join('\n')}
+      </tbody>
+    </table>
+  </div>
+`;
+};
 const renvoiKingWen = (lang, c, lienHtml) => `<p class="article-sub kw-renvoi">${RENVOI[lang](c, lienHtml)}</p>`;
 // pour le contrôle : le libellé du numéro du site, sous forme d'expression régulière à capturer (le numéro du site)
 const motifSite = (lang) => {
@@ -83,4 +112,4 @@ const motifSite = (lang) => {
   return new RegExp(`${marque[0]}(\\d{1,2})${marque[1]}`);
 };
 
-module.exports = { SITE_NOM, MAX, LIBRE, L, titre, nomCourt, titreMeta, enTete, lien, motifSite, renvoiKingWen };
+module.exports = { SITE_NOM, MAX, LIBRE, L, titre, nomCourt, titreMeta, enTete, lien, motifSite, renvoiKingWen, tableKingWen };

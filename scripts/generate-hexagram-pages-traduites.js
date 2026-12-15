@@ -686,6 +686,7 @@ ${items}
     </table>
   </div>
 
+${HT.tableKingWen(lang, [...info].sort((a, b) => a.kw - b.kw).map((i) => ({ kw: i.kw, href: A.url(i.chrono, lang), label: `${escapeHtml(i.pinyin)}, ${escapeHtml(i.name)}`, chrono: i.chrono })))}
 </main>
 <!-- @main:end -->
 ${tuiles(A.fichier(null, lang))}
