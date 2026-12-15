@@ -115,7 +115,9 @@ const licenceUrls = (l) => { if (!l) return []; const u = []; let reste = l; for
 const TYPE_FR = { livre: 'Livre', article: 'Article', note: 'Note', 'jeu de données': 'Jeu de données', code: 'Code' };
 const TYPE_EN = { livre: 'Book', article: 'Article', note: 'Note', 'jeu de données': 'Dataset', code: 'Code' };
 const doiUrl = (d) => `https://doi.org/${d}`;
-const urlTravail = (id) => `${SITE}/travaux/${id}.html`;
+// prompt 465 (Search Console : 404) : une page de travail est « travaux/<id>.html » ou, quand elle vient de build-travaux-pages.js, « travaux/<id>/ » ;
+// l'adresse est celle qui existe (« travaux/ansate-cross-code.html » n'a jamais existé et était liée depuis deux pages de code).
+const urlTravail = (id) => (!fs.existsSync(path.join(ROOT, 'travaux', `${id}.html`)) && fs.existsSync(path.join(ROOT, 'travaux', id, 'index.html'))) ? `${SITE}/travaux/${id}/` : `${SITE}/travaux/${id}.html`;
 const urlScript = (id) => `${SITE}/code/${id}.html`;
 
 // les balises citation_* (Google Scholar, Zotero) : celles de la fiche Zenodo de la version, rien d'autre
@@ -339,7 +341,7 @@ function pageScript(s) {
   const ldObj = {
     '@context': 'https://schema.org', '@type': 'SoftwareSourceCode', '@id': url, url, name: s.nom, description: s.role.en, abstract: s.role.fr,
     programmingLanguage: s.nom.endsWith('.js') || s.nom.endsWith('.mjs') ? 'JavaScript' : 'Python', license: licenceUrls(s.licence)[0] || 'https://spdx.org/licenses/AGPL-3.0-only.html',
-    author: auteurLd, creator: auteurLd, codeRepository: `${SITE}/code/raw/${s.nom}`, dateModified: DATE, inLanguage: ['fr', 'en'],
+    author: auteurLd, creator: auteurLd, codeRepository: `${SITE}/${s.raw}`, dateModified: DATE, inLanguage: ['fr', 'en'],
     identifier: { '@type': 'PropertyValue', propertyID: 'SHA-256', value: s.sha256 }, isPartOf: s.travaux.map(urlTravail),
   };
   return `${DOCTYPE(`${s.nom} — script, commande, sortie — Anibal Amiot`, desc, url)}
@@ -478,7 +480,7 @@ function zoneLlms() {
 ## Travaux et scripts
 
 - [Travaux : résumés et résultats chiffrés](${SITE}/travaux/) — ${RES.travaux.length} travaux, chacun avec son statut daté, son DOI, ses nombres (corpus et statut) et ses scripts
-- [Scripts : commande, sortie attendue, SHA-256](${SITE}/code/) — ${SCR.scripts.length} scripts, texte brut sous ${SITE}/code/raw/
+- [Scripts : commande, sortie attendue, SHA-256](${SITE}/code/) — ${SCR.scripts.length} scripts, texte brut sous code/raw/<nom du script> (voir la page de chaque script)
 - [Tableau compte → script → sortie attendue → statut](${SITE}/travaux/tableau-resultats-scripts.html)
 - [Index des travaux lisible par machine (JSON)](${SITE}/works.json) — une entrée par travail : statut daté, DOI, licence, résumé, page, scripts ; même contenu dans ${SITE}/travaux.json
 - [llms-full.txt](${SITE}/llms-full.txt) — le contenu textuel de tous les résumés et du tableau, en un seul fichier brut
