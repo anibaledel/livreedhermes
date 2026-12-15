@@ -64,10 +64,23 @@ function lien(lang, c, p, n, kw) {
   const l = L[lang];
   return l.cjk ? `${kw} — ${p}、${n}（${l.site(c)}）` : `${kw} — ${p}, ${n} (${l.site(c)})`;
 }
+// « Vous cherchez l'hexagramme n° N ? » (prompt 465, 15 déc. 2026) : le numéro du site (chronologique) et le numéro King Wen ne coïncident presque jamais ;
+// quelqu'un qui cherche « hexagramme 53 » veut le n° 53 de King Wen, pas la page 53 du site. Chaque page dont le numéro du site N n'est pas son numéro King Wen
+// renvoie donc à la page dont le numéro King Wen est N. Textes : fr, en, es, de, it de l'auteur ou de CC ; th et ja par IA (à relire, TODO-RELECTURE.md).
+const RENVOI = {
+  fr: (c, a) => `Vous cherchez l'hexagramme n° ${c} (numérotation King Wen) ? C'est ${a}.`,
+  en: (c, a) => `Looking for hexagram no. ${c} (King Wen numbering)? That is ${a}.`,
+  es: (c, a) => `¿Busca el hexagrama n.º ${c} (numeración King Wen)? Es ${a}.`,
+  de: (c, a) => `Sie suchen Hexagramm Nr. ${c} (King-Wen-Nummerierung)? Das ist ${a}.`,
+  it: (c, a) => `Cerca l'esagramma n. ${c} (numerazione King Wen)? È ${a}.`,
+  th: (c, a) => `กำลังมองหาฉักลักษณ์เลข ${c} (ตามเลขลำดับ King Wen) ใช่หรือไม่ คือ ${a}`,
+  ja: (c, a) => `King Wen 番号 ${c} の卦をお探しですか。こちらです：${a}`,
+};
+const renvoiKingWen = (lang, c, lienHtml) => `<p class="article-sub kw-renvoi">${RENVOI[lang](c, lienHtml)}</p>`;
 // pour le contrôle : le libellé du numéro du site, sous forme d'expression régulière à capturer (le numéro du site)
 const motifSite = (lang) => {
   const marque = L[lang].site('\u0000').split('\u0000').map((s) => s.replace(/[.*+?^${}()|[\]\\]/g, '\\$&'));
   return new RegExp(`${marque[0]}(\\d{1,2})${marque[1]}`);
 };
 
-module.exports = { SITE_NOM, MAX, LIBRE, L, titre, nomCourt, titreMeta, enTete, lien, motifSite };
+module.exports = { SITE_NOM, MAX, LIBRE, L, titre, nomCourt, titreMeta, enTete, lien, motifSite, renvoiKingWen };
