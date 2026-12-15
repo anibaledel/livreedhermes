@@ -72,7 +72,10 @@ ${es.map(figure).join('\n')}
   const ld = {
     '@context': 'https://schema.org', '@type': 'CollectionPage', '@id': `${url}#page`, url, name: titre, description: desc, inLanguage: 'fr',
     author: { '@id': `${SITE}/a-propos.html#anibal-amiot` }, license: 'https://creativecommons.org/licenses/by-nc/4.0/',
-    isBasedOn: { '@type': 'Dataset', '@id': `https://doi.org/${DOI_CONCEPT}`, name: 'Corpus de 256 grilles unifiées 12×12 (tricolore et lecture binaire) — La Livrée d\'Hermès', url: `https://doi.org/${DOI_CONCEPT}` },
+    isBasedOn: { '@type': 'Dataset', '@id': `https://doi.org/${DOI_CONCEPT}`, name: 'Corpus de 256 grilles unifiées 12×12 (tricolore et lecture binaire) — La Livrée d\'Hermès', url: `https://doi.org/${DOI_CONCEPT}`,
+      description: 'Corpus de référence de 256 grilles tricolores 12×12 (teintes V, M, O) du couple yang / yang_mut : 4 paires de familles × 64 hexagrammes, 128 paires {motif, négatif}, 64 classes à translation torique près ; le décalage (6,6) échange les teintes V et M ; lecture binaire en quatre triangles par case.',
+      creator: { '@type': 'Person', '@id': `${SITE}/a-propos.html#anibal-amiot`, name: 'Anibal Edelberto Amiot', url: `${SITE}/a-propos.html`, sameAs: ['https://orcid.org/0009-0002-6414-9448'] },
+      license: 'https://creativecommons.org/licenses/by-nc/4.0/', isAccessibleForFree: true },
     isPartOf: { '@id': `${SITE}/#website` },
   };
   const tete = [

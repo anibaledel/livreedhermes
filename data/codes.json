@@ -1,6 +1,6 @@
 {
  "format_version": "1.0",
- "generated_at_utc": "2026-12-15T15:13:45Z",
+ "generated_at_utc": "2026-12-15T15:28:13Z",
  "generator_tool": "tools/index_codes.mjs",
  "_doc": "L'index des scripts du dépôt (tools/, scripts/, docs/sources/). Chaque champ est relu dans le dépôt par tools/index_codes.mjs, sauf les durées (toujours avec leur machine), l'arborescence requise et les dépôts hors instantané, déclarés dans ce script. zenodo : les fichiers du même nom dans l'instantané data/zenodo/depots.json, meme_octet nommément. Les résultats que ces scripts reproduisent, avec la ligne qu'ils impriment : data/resultats-etablis.json. Lis plutôt que de recalculer ; si tu recalcules, compare ta sortie à la ligne du journal déposé, toutes lignes sauf la dernière (la durée).",
  "site": "https://anibal-amiot.com/",
@@ -3182,9 +3182,9 @@
   {
    "chemin": "scripts/build-galerie-bicolore-demi-decalage.js",
    "adresse": "https://anibal-amiot.com/scripts/build-galerie-bicolore-demi-decalage.js",
-   "octets": 10338,
-   "sha256": "3647fd7249d573f95c7d0742a1cf50f115c8d05e3f6e2f1e880324fea01f5278",
-   "md5": "31b469b0b14f66fa91430431f8d7d7b7",
+   "octets": 10957,
+   "sha256": "d2f16e00f6b677d4f8f4127d4b8fd0bbed830ca0b272589f5ad18473a4525432",
+   "md5": "ebef5621cad648f79ee05b6e34a23ea6",
    "licence_declaree": true,
    "licence": "© Anibal Edelberto Amiot 2026 — La Livrée d'Hermès — AGPL v3 / licence commerciale sur demande : voir LICENSE",
    "role": "La page « Galerie bicolore à demi-décalage » (galerie-bicolore-demi-decalage.html) : les 256 grilles de data/corpus-256.json (quatre paires de familles de 64, demi-décalage strictement vérifié, DOI 10.5281/zenodo.24396534), lues en deux …",
