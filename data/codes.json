@@ -1,6 +1,6 @@
 {
  "format_version": "1.0",
- "generated_at_utc": "2026-12-15T15:28:13Z",
+ "generated_at_utc": "2026-12-15T15:51:14Z",
  "generator_tool": "tools/index_codes.mjs",
  "_doc": "L'index des scripts du dépôt (tools/, scripts/, docs/sources/). Chaque champ est relu dans le dépôt par tools/index_codes.mjs, sauf les durées (toujours avec leur machine), l'arborescence requise et les dépôts hors instantané, déclarés dans ce script. zenodo : les fichiers du même nom dans l'instantané data/zenodo/depots.json, meme_octet nommément. Les résultats que ces scripts reproduisent, avec la ligne qu'ils impriment : data/resultats-etablis.json. Lis plutôt que de recalculer ; si tu recalcules, compare ta sortie à la ligne du journal déposé, toutes lignes sauf la dernière (la durée).",
  "site": "https://anibal-amiot.com/",
@@ -9,7 +9,7 @@
   "recupere_le_utc": "2026-12-14T00:00:00+00:00"
  },
  "comptes": {
-  "scripts": 535,
+  "scripts": 536,
   "sans_licence_declaree": 91,
   "deposes_meme_octet": 34,
   "deposes_octet_different": 9,
@@ -3182,13 +3182,14 @@
   {
    "chemin": "scripts/build-galerie-bicolore-demi-decalage.js",
    "adresse": "https://anibal-amiot.com/scripts/build-galerie-bicolore-demi-decalage.js",
-   "octets": 10957,
-   "sha256": "d2f16e00f6b677d4f8f4127d4b8fd0bbed830ca0b272589f5ad18473a4525432",
-   "md5": "ebef5621cad648f79ee05b6e34a23ea6",
+   "octets": 12565,
+   "sha256": "9455f6c80850777cc2f68a1a42538d879e89a4f1d9fdfeed859f81e994015b6c",
+   "md5": "9023ab1e36e5e40842a8681304c31607",
    "licence_declaree": true,
    "licence": "© Anibal Edelberto Amiot 2026 — La Livrée d'Hermès — AGPL v3 / licence commerciale sur demande : voir LICENSE",
    "role": "La page « Galerie bicolore à demi-décalage » (galerie-bicolore-demi-decalage.html) : les 256 grilles de data/corpus-256.json (quatre paires de familles de 64, demi-décalage strictement vérifié, DOI 10.5281/zenodo.24396534), lues en deux …",
    "lit": [
+    "calques-360",
     "corpus-256"
    ],
    "ecrit": null,
@@ -4596,6 +4597,24 @@
     "corpus-256"
    ],
    "ecrit": [],
+   "durees": [],
+   "arborescence_requise": null,
+   "zenodo": []
+  },
+  {
+   "chemin": "tools/check_aplat_demi_decalage.mjs",
+   "adresse": "https://anibal-amiot.com/tools/check_aplat_demi_decalage.mjs",
+   "octets": 2994,
+   "sha256": "581c8e3b278e142a58738ce8a23569b5b217ee1ea9d9b22de5c1d123fabc7d3f",
+   "md5": "4dd7ef5fd641453ab66506637bbe0bb2",
+   "licence_declaree": true,
+   "licence": "AGPL v3 / licence commerciale sur demande : anibaledel@gmail.com",
+   "role": "la règle d'aplat `layer_nearest_offset_order` (assets/bicolore-aplat.js) sur les 256 grilles de data/corpus-256.json : - les bits sont EXACTEMENT ceux de data/aplat-demi-decalage-reference.json (extrait du rapport indépendant, Python), g…",
+   "lit": [
+    "calques-360",
+    "corpus-256"
+   ],
+   "ecrit": null,
    "durees": [],
    "arborescence_requise": null,
    "zenodo": []

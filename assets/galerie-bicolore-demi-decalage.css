@@ -1,0 +1,7 @@
+/* Galerie bicolore à demi-décalage — scripts/build-galerie-bicolore-demi-decalage.js. © Anibal Edelberto Amiot 2026. */
+/* sans JavaScript, les deux styles sont visibles ; avec lui, un seul à la fois (data-style sur #gb-page) */
+#gb-page[data-style="tri"] .gb-style-aplat,#gb-page[data-style="aplat"] .gb-style-tri{ display:none; }
+#gb-page:not([data-style]) .gb-zoom + .gb-zoom{ margin-top:6px; }
+#gb-style{ display:none; }
+#gb-page[data-style] #gb-style{ display:flex; }
+.gb-regle code{ font-size:13px; color:var(--white); }

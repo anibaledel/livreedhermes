@@ -5,8 +5,9 @@
    La page « Galerie bicolore à demi-décalage » (galerie-bicolore-demi-decalage.html) : les 256 grilles de data/corpus-256.json (quatre paires de
    familles de 64, demi-décalage strictement vérifié, DOI 10.5281/zenodo.24396534), lues en deux couleurs par la règle des triangles
    (assets/lecture-binaire.js) et dessinées par assets/bicolore-fonds.js (motifSvg, fond P pour les cases pleines) dans la palette par défaut du site
-   (assets/couleurs.js). Un SVG par grille : assets/galerie-bicolore-demi-decalage/<id>.svg, engendré ici depuis le corpus — aucune image à la main.
-   Style « triangles » seulement ; le style « aplat » viendra quand sa règle sera tranchée (prompt 473). Page en brouillon : noindex, non liée,
+   (assets/couleurs.js). Deux SVG par grille : assets/galerie-bicolore-demi-decalage/<id>.svg (triangles) et <id>-aplat.svg, engendrés ici depuis le corpus — aucune
+   image à la main. Deux styles : « triangles » (lecture binaire) et « aplat » (un bit par case, règle layer_nearest_offset_order,
+   assets/bicolore-aplat.js, prompt 476). Page en brouillon : noindex, non liée,
    hors sitemap (groupe sitemap:false de scripts/langues.js). Sans JavaScript, sans traceur ; images chargées à la demande.
 
    Usage : node scripts/build-galerie-bicolore-demi-decalage.js            écrit les SVG et la page
@@ -33,6 +34,8 @@ async function main() {
   const { lectureBinaire } = await import(path.join(ROOT, 'assets/lecture-binaire.js'));
   const { motifSvg, APLAT } = await import(path.join(ROOT, 'assets/bicolore-fonds.js'));
   const { PALETTE_DEFAUT } = await import(path.join(ROOT, 'assets/couleurs.js'));
+  const { aplatDemiDecalage } = await import(path.join(ROOT, 'assets/bicolore-aplat.js'));
+  const layerOf = JSON.parse(fs.readFileSync(path.join(ROOT, 'data/referent_360_v3.json'), 'utf8')).layer_of;
   const ecarts = [];
   const ecrire = (rel, texte) => {
     const f = path.join(ROOT, rel), avant = fs.existsSync(f) ? fs.readFileSync(f, 'utf8') : null;
@@ -44,12 +47,15 @@ async function main() {
     const { cases } = lectureBinaire(e.tricolore, e.id);
     const svg = motifSvg(cases, [...PALETTE_DEFAUT], APLAT, { size: 600 }).replace('<svg ', '<svg shape-rendering="crispEdges" ');
     ecrire(`${DIR_SVG}/${e.id}.svg`, svg);
+    const { bits } = aplatDemiDecalage(e.tricolore, layerOf, e.id);
+    ecrire(`${DIR_SVG}/${e.id}-aplat.svg`, motifSvg(Array.from(bits), [...PALETTE_DEFAUT], APLAT, { size: 600 }).replace('<svg ', '<svg shape-rendering="crispEdges" '));
   }
   const figure = (e) => {
     const f0 = e.familles[0], kw = e.kingwen_par_famille[f0], ns = e.n_site_par_famille[f0];
-    const src = `${DIR_SVG}/${e.id}.svg`;
+    const src = `${DIR_SVG}/${e.id}.svg`, srcA = `${DIR_SVG}/${e.id}-aplat.svg`;
     return `<figure class="gb-fig">
-  <a class="gb-zoom" href="${src}" aria-label="Agrandir ${esc(e.id)}"><img class="gb-bi" src="${src}" width="300" height="300" loading="lazy" decoding="async" alt="Motif bicolore ${esc(e.id)} : grille 12 × 12 à demi-décalage vérifié, lue en triangles"></a>
+  <a class="gb-zoom gb-style-tri" href="${src}" aria-label="Agrandir ${esc(e.id)}, triangles"><img class="gb-bi" src="${src}" width="300" height="300" loading="lazy" decoding="async" alt="Motif bicolore ${esc(e.id)} : grille 12 × 12 à demi-décalage vérifié, lue en triangles"></a>
+  <a class="gb-zoom gb-style-aplat" href="${srcA}" aria-label="Agrandir ${esc(e.id)}, aplat"><img class="gb-bi" src="${srcA}" width="300" height="300" loading="lazy" decoding="async" alt="Motif bicolore ${esc(e.id)} : grille 12 × 12 à demi-décalage vérifié, en aplat (une couleur par case)"></a>
   <figcaption><b>${esc(e.id)}</b> · n° ${ns} du site · King Wen ${kw}</figcaption>
 </figure>`;
   };
@@ -59,7 +65,7 @@ async function main() {
     const id = a.toLowerCase();
     return `<section class="gb-sous" id="famille-${id}" aria-labelledby="t-${id}">
   <h3 id="t-${id}">${esc(a)} = ${esc(b)}</h3>
-  <p class="gb-note gb-petit">64 grilles : les deux noms désignent les mêmes grilles (paire de familles du corpus). Chaque image est un SVG, la légende donne l'identifiant du corpus, le numéro du site et le numéro King Wen.</p>
+  <p class="gb-note gb-petit">64 grilles : les deux noms désignent les mêmes grilles (paire de familles du corpus). Chaque image est un SVG (deux styles), la légende donne l'identifiant du corpus, le numéro du site et le numéro King Wen.</p>
   <div class="gb-grille">
 ${es.map(figure).join('\n')}
   </div>
@@ -85,7 +91,7 @@ ${es.map(figure).join('\n')}
     `<script type="application/ld+json">\n${JSON.stringify(ld, null, 2)}\n</script>`,
     '<link rel="stylesheet" href="assets/fonts/barlow-semi-condensed/barlow-semi-condensed.css">', '<link rel="stylesheet" href="style.css">',
     '<link rel="stylesheet" href="assets/fonts.css">', '<link rel="stylesheet" href="assets/breadcrumb.css">', '<link rel="stylesheet" href="assets/atalanta-bg.css">',
-    '<link rel="stylesheet" href="assets/galerie-bicolore-up.css">',
+    '<link rel="stylesheet" href="assets/galerie-bicolore-up.css">', '<link rel="stylesheet" href="assets/galerie-bicolore-demi-decalage.css">',
   ].join('\n');
   const corps = `<div class="atalanta-zone" style="--atalanta-plate:url(/assets/atalanta/plate-23-galerie.avif);">
 <header class="atalanta-block" style="padding:32px 24px;">
@@ -99,9 +105,14 @@ ${es.map(figure).join('\n')}
 </header>
 </div>
 <div class="gb-page" id="gb-page">
+<div class="gb-barre" role="group" aria-label="Style" id="gb-style">
+  <span class="gb-lbl">Style</span>
+  <button type="button" data-style="tri" aria-pressed="true">Triangles</button>
+  <button type="button" data-style="aplat" aria-pressed="false">Aplat</button>
+</div>
 <section class="gb-regle" aria-labelledby="gb-regle-t">
   <h2 id="gb-regle-t">Ce que montre cette galerie</h2>
-  <p>Chaque motif est une grille unifiée de 12 × 12 cases en trois classes (V, M, jaune) dont le décalage de (6, 6) échange V et M. La lecture binaire (règle d'Anibal Edelberto Amiot du 3 octobre 2026) coupe chaque case jaune en triangles et rend le motif en deux couleurs : c'est le style « triangles ». Le style « aplat » n'est pas encore donné ici.</p>
+  <p>Chaque motif est une grille unifiée de 12 × 12 cases en trois classes (V, M, jaune) dont le décalage de (6, 6) échange V et M. La lecture binaire (règle d'Anibal Edelberto Amiot du 3 octobre 2026) coupe chaque case jaune en triangles et rend le motif en deux couleurs : c'est le style « triangles ». Le style « aplat » donne une seule couleur par case : une case jaune prend le bit de la case non jaune la plus proche (distance de Manhattan sur le tore) parmi celles du même niveau de construction, à distance égale la plus proche dans l'ordre des décalages (règle <code>layer_nearest_offset_order</code>, assets/bicolore-aplat.js).</p>
   <p>Ce n'est ni la <a href="galerie-bicolore.html">Galerie bicolore</a> (142 motifs fermés sur le cube, un autre système), ni la <a href="galerie-bicolore-up.html">Galerie bicolore UP</a> (gammes de classes), ni la <a href="galerie-patterns-unifies.html">Galerie tricolore</a> (les grilles en trois classes).</p>
   <p class="gb-auteur">Rendu : assets/lecture-binaire.js et assets/bicolore-fonds.js, les mêmes que sur le reste du site.</p>
 </section>
@@ -112,7 +123,8 @@ ${sections.join('\n')}
   <p>Amiot, Anibal Edelberto (2026). Corpus de 256 grilles unifiées 12×12 (tricolore et lecture binaire) — La Livrée d'Hermès (version 1.0). Zenodo. https://doi.org/${DOI_VERSION}</p>
 </section>
 <p class="gb-licence">Images et textes : CC BY-NC 4.0 ; code : AGPL-3.0-only, licence commerciale sur demande (<a href="licences.html">Licences</a>). © 2026 Anibal Edelberto Amiot.</p>
-</div>`;
+</div>
+<script src="assets/galerie-bicolore-demi-decalage.js" defer></script>`;
   const zone = (nom, c) => `<!-- @${nom}:start — engendré par scripts/build-galerie-bicolore-demi-decalage.js, ne pas éditer ici -->\n${c}\n<!-- @${nom}:end -->`;
   const f = path.join(ROOT, PAGE), avant = fs.existsSync(f) ? fs.readFileSync(f, 'utf8') : null;
   let s;
@@ -124,7 +136,7 @@ ${sections.join('\n')}
   ecrire(PAGE, s);
   if (verifie) {
     if (ecarts.length) { console.error(`${ecarts.length} fichier(s) périmé(s) : ${ecarts.slice(0, 5).join(', ')}…\nRelancer : node scripts/build-galerie-bicolore-demi-decalage.js && node scripts/build-header.js`); process.exit(1); }
-    console.log('La galerie bicolore à demi-décalage est conforme à ses sources (256 SVG et la page).');
-  } else console.log(`${ecarts.length} fichier(s) écrit(s) (256 SVG + la page).`);
+    console.log('La galerie bicolore à demi-décalage est conforme à ses sources (512 SVG et la page).');
+  } else console.log(`${ecarts.length} fichier(s) écrit(s) (512 SVG + la page).`);
 }
 main().catch((e) => { console.error(e); process.exit(1); });
