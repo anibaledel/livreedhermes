@@ -307,6 +307,8 @@ GROUPES.push({
 });
 GROUPES.push({ nom: 'gammes', changefreq: 'monthly', priority: '0.7', rangee: true, pages: pagesDe('gammes') });
 GROUPES.push({ nom: 'galerie-bicolore-up', changefreq: 'monthly', priority: '0.7', rangee: true, pages: pagesDe('galerie-bicolore-up') });
+// La Galerie bicolore à demi-décalage (prompt 473, 15 déc. 2026) : brouillon en français, noindex, non liée, hors sitemap — sitemap: false.
+GROUPES.push({ nom: 'galerie-bicolore-demi-decalage', changefreq: 'monthly', priority: '0.5', rangee: true, sitemap: false, xDefaut: 'fr', pages: [['fr', `${SITE}/galerie-bicolore-demi-decalage.html`, 'galerie-bicolore-demi-decalage.html']] });
 GROUPES.push({ nom: 'confidentialite', changefreq: 'yearly', priority: '0.3', rangee: true, pages: pagesDe('confidentialite') });
 GROUPES.push({ nom: 'galerie-animations', changefreq: 'monthly', priority: '0.7', rangee: true, pages: pagesDe('galerie-animations') });
 for (const g of GALERIE.groupes) {
