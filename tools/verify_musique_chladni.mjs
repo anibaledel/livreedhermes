@@ -36,7 +36,7 @@ const ROOT = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '..');
 const lire = (rel) => JSON.parse(readFileSync(path.join(ROOT, rel), 'utf8'));
 const donnees = lire('data/musique-chladni-12.json'), jb = {}, DIR = 'data/musique-chladni/';
 for (const o of [12, 18, 30]) jb[o] = lire(`${DIR}bloc-${o}-structure.json`);
-const defs = { collections1830: lire(`${DIR}collections-18-30.json`), sym12: lire(`${DIR}sym12-indices.json`), centrale12: lire(`${DIR}centrale12-indices.json`) };
+const defs = { collections1830: lire(`${DIR}collections-18-30.json`), sym12: lire(`${DIR}sym12-indices.json`), centrale12: lire(`${DIR}centrale12-indices.json`), exclus12: lire(`${DIR}exclus-demi-decalage-12.json`) };
 const tri = M.preparerBloc(donnees, 'tri');
 /** Tous les blocs de la page : tricolore 12, puis les collections des trois ordres (voisins et chaîne calculés ici). */
 const blocs = [tri];

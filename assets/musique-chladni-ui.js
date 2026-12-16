@@ -83,14 +83,14 @@ function chargerOrdre(o) { // 18 et 30 : à la demande, au premier choix du form
 }
 async function assurer(c) { if (S.blocs.has(c.col)) return; const o = FMT_DE[c.col]; if (!S.jb[o]) { message(T('chargementOrdre', { n: o })); await chargerOrdre(o); message(''); } if (!S.blocs.has(c.col)) construire(c.col); }
 async function charger() {
-  const [donnees, jColl, jCalc, jb12, c1830, sym12, centrale12, jDemi, jEchange, jQ4, jCorpus] = await Promise.all([lJson('data/musique-chladni-12.json'), lJson('data/fonds/collection-v1.json'), lJson('data/fonds/collection-v1.calculs.json'), lJson(`${DIR}bloc-12-structure.json`), lJson(`${DIR}collections-18-30.json`), lJson(`${DIR}sym12-indices.json`), lJson(`${DIR}centrale12-indices.json`), lJson('data/fonds/demi-periode.json'), lJson('data/fonds/fonds-echange.json'), lJson('data/formes-quatre-axes-288.json'), lJson('data/corpus-256.json')]);
+  const [donnees, jColl, jCalc, jb12, c1830, sym12, centrale12, exclus12, jDemi, jEchange, jQ4, jCorpus] = await Promise.all([lJson('data/musique-chladni-12.json'), lJson('data/fonds/collection-v1.json'), lJson('data/fonds/collection-v1.calculs.json'), lJson(`${DIR}bloc-12-structure.json`), lJson(`${DIR}collections-18-30.json`), lJson(`${DIR}sym12-indices.json`), lJson(`${DIR}centrale12-indices.json`), lJson(`${DIR}exclus-demi-decalage-12.json`), lJson('data/fonds/demi-periode.json'), lJson('data/fonds/fonds-echange.json'), lJson('data/formes-quatre-axes-288.json'), lJson('data/corpus-256.json')]);
   // la table des numéros du Livre des Mutations (King Wen) par mot de six bits n : une fonction de n seul (contrôlé sur les 256 entrées du corpus, aucun conflit)
   S.kw = new Map(); for (const e of jCorpus.entrees) for (const f of e.familles) S.kw.set(e.n_site_par_famille[f], e.kingwen_par_famille[f]);
   // les fonds PROPOSÉS : ceux que lit aussi la nouvelle interface (data/fonds/demi-periode.json, « proposes », puis « hors_critere » : Trois bandes et Bande centrale, marquées) ; les autres codes restent dans le moteur et les tests, jamais offerts
   S.fondsProposes = fondsAffiches(jDemi); S.fondsDef = new Map([['P', APLAT], ...jEchange.fonds.map((f) => [f.id, f])]);
   S.groupes = groupesDe(S.fondsProposes, jEchange.fonds); // Aplat, Triangles, Bandes ; « Bandes » offre plusieurs variantes quand plusieurs sont proposées (prompt 225)
   for (const id of S.fondsProposes) if (!S.fondsDef.has(id)) throw new Error(T('bandeManque', { id: nomFond(id) }));
-  S.donnees = donnees; S.coll = chargerCollection(jColl, { calculs: jCalc }); S.jb[12] = jb12; S.defs = { collections1830: c1830, sym12, centrale12 }; S.charges[12] = Promise.resolve();
+  S.donnees = donnees; S.coll = chargerCollection(jColl, { calculs: jCalc }); S.jb[12] = jb12; S.defs = { collections1830: c1830, sym12, centrale12, exclus12 }; S.charges[12] = Promise.resolve();
   const tri = M.preparerBloc(donnees, 'tri'), e = M.controlerBloc(tri); if (e.length) throw new Error(e.join(' ; '));
   S.blocs.set('tri', tri);
   S.triParGrille = new Map(); for (let j = 0; j < tri.n; j++) { let g = ''; for (let i = 0; i < 144; i++) g += 'MOV'[tri.cls[j * 144 + i]]; S.triParGrille.set(g, j); } // la grille (V, O, M) de chaque ligne tricolore

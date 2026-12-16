@@ -113,7 +113,7 @@ try {
   // aperçu au survol : l'essai change, le validé non
   await ouvrir('col'); await page.hover('#vm-o-col-bi'); await page.waitForTimeout(500);
   ok((await page.$$eval('.vm-o[data-g="col"]:not([hidden])', (o) => o.map((x) => x.dataset.k))).join() === 'tri,bi,ce,q4', 'ordre 12 : quatre collections attendues (tricolore, deux miroirs, symétrie centrale, formes à quatre axes)');
-  ok((await page.$$eval('.vm-o[data-g="col"]:not([hidden]) small', (o) => o.map((x) => x.textContent.match(/\d+/)[0]))).join() === '512,136,136,256', 'ordre 12 : comptes 512, 136, 136, 256 attendus');
+  ok((await page.$$eval('.vm-o[data-g="col"]:not([hidden]) small', (o) => o.map((x) => x.textContent.match(/\d+/)[0]))).join() === '512,128,136,256', 'ordre 12 : comptes 512, 128, 136, 256 attendus (Bicolore : 136 moins les 8 grilles du couple yin, 16 déc. 2026)');
   { // la fiche du motif (complément, code à 9 bits) : pour les 256 grilles du corpus, celle que calcule la nouvelle interface (assets/pavane-ui.js, ficheTexte) ; la valeur attendue est recalculée ici depuis data/corpus-256.json
     const corpus = JSON.parse(readFileSync(path.join(ROOT, 'data/corpus-256.json'), 'utf8')), parId = new Map(corpus.entrees.map((e) => [e.id, e]));
     const tri = JSON.parse(readFileSync(path.join(ROOT, 'data/musique-chladni-12.json'), 'utf8')).collections.find((c) => c.id === 'tri'), cls = Buffer.from(tri.cls, 'base64');

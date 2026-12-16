@@ -1,0 +1,9 @@
+{
+ "description": "Les 8 grilles de data/musique-chladni/sym12-indices.json (collection « Bicolore » de « Voir sa musique », ordre 12) qui ne vérifient pas le demi-décalage strict : le couple yin / yin_mut (le décalage (6,6) n'y échange pas V et M). Seul le demi-décalage strictement vérifié compte (décision de l'auteur, 16 décembre 2026) : la collection « Bicolore » de la page passe de 136 à 128 grilles. Le fichier sym12-indices.json reste celui du paquet n° 158 (136 grilles à deux miroirs, lisibles par la règle du 3 octobre) ; la page retranche ces indices au chargement (assets/musique-chladni-moteur.js, definirCollections). Rien n'est supprimé : retirer ce fichier rend les 136. Les 120 grilles à deux miroirs que la règle du 3 octobre refuse (musique-chladni-12.json, refus_deux_miroirs) sont une autre question, inchangée. La collection « Symétrie centrale » (centrale12-indices.json, 136 grilles) contient 8 grilles du même couple yin, non traitées ici ; la collection tricolore (512) non plus.",
+ "regle": "demi-décalage strict : le décalage (6,6) de la grille tricolore échange V et M et laisse O (tools/musique_chladni_donnees.mjs le contrôle sur les 136)",
+ "auteur": "Anibal Edelberto Amiot",
+ "date": "2026-12-16",
+ "indices": [64, 65, 66, 67, 132, 133, 134, 135],
+ "ids": ["tous12064", "tous12065", "tous12066", "tous12067", "tous12132", "tous12133", "tous12134", "tous12135"],
+ "grilles": [["bases:yang_mut", "yin", "yin_mut", 0], ["bases:yang_mut", "yin", "yin_mut", 21], ["bases:yang_mut", "yin", "yin_mut", 42], ["bases:yang_mut", "yin", "yin_mut", 63], ["bases:yang", "yin", "yin_mut", 0], ["bases:yang", "yin", "yin_mut", 21], ["bases:yang", "yin", "yin_mut", 42], ["bases:yang", "yin", "yin_mut", 63]]
+}

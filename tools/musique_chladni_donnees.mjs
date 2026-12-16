@@ -138,6 +138,16 @@ const DIR = 'data/musique-chladni/';
   ok(cen.ids.every((id, k) => id === jb[12].ids[cen.indices[k]]), 'centrale12-indices : les identifiants ne sont pas ceux du bloc');
   let centrales = 0; for (const i of cen.indices) { const g = ref[i].grid; if (g.split('').every((x, p) => x === g[143 - p]) && !ref[i].sym) centrales++; }
   ok(centrales === 136, `symétrie centrale à 180° : ${centrales}/136 grilles la vérifient sans avoir les deux miroirs`);
+  // « Voir sa musique », collection « Bicolore » : 136 → 128 (16 déc. 2026) — seules comptent les grilles qui vérifient le demi-décalage strict : (6,6) échange V et M, O fixe
+  const exc = lire(`${DIR}exclus-demi-decalage-12.json`), ensE = new Set(exc.indices);
+  const strict = (g) => g.split('').every((x, p) => { const q = ((Math.floor(p / 12) + 6) % 12) * 12 + ((p % 12) + 6) % 12, y = g[q]; return x === 'O' ? y === 'O' : (x === 'V' ? y === 'M' : y === 'V'); });
+  ok(exc.indices.length === 8 && ensE.size === 8 && exc.indices.every((i) => ensS.has(i)), 'exclus-demi-decalage-12 : 8 indices distincts, tous dans sym12-indices');
+  ok(exc.ids.every((id, k) => id === jb[12].ids[exc.indices[k]]), 'exclus-demi-decalage-12 : les identifiants ne sont pas ceux du bloc');
+  const echouent = sym.indices.filter((i) => !strict(ref[i].grid));
+  ok(echouent.length === 8 && echouent.every((i) => ensE.has(i)), `demi-décalage strict : ${echouent.length} grilles à deux miroirs ne le vérifient pas (8 attendues, exactement les exclues)`);
+  const bi128 = M.definirCollections(12, { collections1830: coll, sym12: sym, centrale12: cen, exclus12: exc }).find((d) => d.id === 'bi');
+  ok(bi128.indices.length === 128 && bi128.indices.every((i) => strict(ref[i].grid)), `collection « Bicolore » : ${bi128.indices.length} grilles, toutes à demi-décalage strict (128 attendues)`);
+  console.log(`« Voir sa musique », collection Bicolore : ${sym.indices.length} à deux miroirs − ${exc.indices.length} sans demi-décalage strict (couple yin) = ${bi128.indices.length}.`);
   console.log(`Blocs de structure (paquet n° 158) : ${lignes.join(' ; ')} ; ordre 12 : ${egaux}/272 lb identiques à la sortie de lecture-binaire.js, ${memeGrille}/272 grilles = les lisibles du tricolore, ${sym.indices.length} à deux miroirs + ${cen.indices.length} à symétrie centrale seule = 272 (ensembles disjoints, symétrie centrale vérifiée sur la grille) ; ordres 18 et 30 : collections partitionnant les motifs.`);
 }
 
