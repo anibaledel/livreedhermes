@@ -1,6 +1,6 @@
 {
  "format_version": "1.0",
- "generated_at_utc": "2026-12-15T23:12:06Z",
+ "generated_at_utc": "2026-12-16T10:26:07Z",
  "generator_tool": "tools/index_codes.mjs",
  "_doc": "L'index des scripts du dépôt (tools/, scripts/, docs/sources/). Chaque champ est relu dans le dépôt par tools/index_codes.mjs, sauf les durées (toujours avec leur machine), l'arborescence requise et les dépôts hors instantané, déclarés dans ce script. zenodo : les fichiers du même nom dans l'instantané data/zenodo/depots.json, meme_octet nommément. Les résultats que ces scripts reproduisent, avec la ligne qu'ils impriment : data/resultats-etablis.json. Lis plutôt que de recalculer ; si tu recalcules, compare ta sortie à la ligne du journal déposé, toutes lignes sauf la dernière (la durée).",
  "site": "https://anibal-amiot.com/",
@@ -4102,9 +4102,9 @@
   {
    "chemin": "scripts/nav-tiles.js",
    "adresse": "https://anibal-amiot.com/scripts/nav-tiles.js",
-   "octets": 27799,
-   "sha256": "e28d8e8f2e6493f38e2aad27b27120f96a41b806f2e850e3e307e881e192d509",
-   "md5": "d61191430bc1ab56e4d2ef2e7d64d48b",
+   "octets": 28278,
+   "sha256": "23f2b6396aef6a47bf43863208134f59527a1143954555d4fe73466cc5f5f976",
+   "md5": "aa1ed32d95b4b462bdc1a4efc89bc1db",
    "licence_declaree": false,
    "licence": null,
    "role": "source unique du bloc de navigation en tuiles (GIF rouge et blanc, grille de tuiles groupées, logo de pied), partagé par les 24 pages qui le portaient chacune à la main, par le gabarit des 64 hexagrammes (generate-hexagram-pages.js), et …",
@@ -4572,9 +4572,9 @@
   {
    "chemin": "tools/check_accueils.mjs",
    "adresse": "https://anibal-amiot.com/tools/check_accueils.mjs",
-   "octets": 7149,
-   "sha256": "b5d9003f3feedb1a1014c29d8dc5bb591012bef4297b13b23ef03ade60cb1016",
-   "md5": "a627e94b763ea5d5187a3aea906616ff",
+   "octets": 7474,
+   "sha256": "1f97ee555af1ddc8b462fe210b3d2bb16b4b66021ed84c5470eeeea308f17602",
+   "md5": "572d76c7013c5d2bc837065c22fae320",
    "licence_declaree": true,
    "licence": "AGPL v3 / licence commerciale sur demande : anibaledel@gmail.com",
    "role": "les huit accueils suivent le même modèle (A03).",
