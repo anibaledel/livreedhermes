@@ -51,7 +51,7 @@
         { "@type": "WebApplication", "name": "Zweifarbige Muster", "inLanguage": "fr", "url": "https://anibal-amiot.com/bicolore.html" },
         { "@type": "WebApplication", "name": "Zweifarbige Muster v2", "inLanguage": "fr", "url": "https://anibal-amiot.com/creation-bicolore-v2.html" },
         { "@type": "WebApplication", "name": "Kymatik", "inLanguage": "fr", "url": "https://anibal-amiot.com/chladni.html" },
-        { "@type": "WebApplication", "name": "Hintergrundbild", "inLanguage": "fr", "url": "https://anibal-amiot.com/fonds-ecran.html" },
+        { "@type": "WebApplication", "name": "Umzug", "inLanguage": "fr", "url": "https://anibal-amiot.com/fonds-ecran.html" },
         { "@type": "WebApplication", "name": "Die eigene Musik sehen", "inLanguage": "de", "url": "https://anibal-amiot.com/de/see-your-music/" },
         { "@type": "WebApplication", "name": "Animationsgalerie", "inLanguage": "de", "url": "https://anibal-amiot.com/de/animations/" },
         { "@type": "WebApplication", "name": "360 Schichten", "inLanguage": "fr", "url": "https://anibal-amiot.com/360-calques.html" },
@@ -87,6 +87,12 @@
     display:grid; grid-template-columns:repeat(3, 1fr); gap:24px;
     max-width:1120px; margin:0 auto;
   }
+  /* @outils-categories-css:start — engendré par scripts/build-outils-categories.js, ne pas éditer ici */
+  .tools-cat{ max-width:1120px; margin:0 auto 36px; }
+  .tools-cat-titre{ font-size:calc(19px + var(--fs-bump)); font-weight:400; color:var(--gold); margin:0 0 14px; padding-bottom:8px; border-bottom:1px solid var(--line); }
+  .article-card h3{ font-size:calc(15.5px + var(--fs-bump)); font-weight:400; margin:0 0 8px; line-height:1.25; color:var(--white); }
+  .article-card:hover h3{ color:var(--gold); }
+  /* @outils-categories-css:end */
   .article-card{
     display:flex; flex-direction:column; height:280px;
     border:1px solid var(--line); text-decoration:none; color:inherit;
@@ -231,99 +237,119 @@
   </div>
 
   <div class="tools-body">
-    <div class="article-grid">
-      <a class="article-card" href="https://anibal-amiot.com/creation-motifs-yi-king.html" hreflang="fr">
-        <img class="article-cover" src="../../assets/nav-icons/creation-motifs.png" alt="" width="128" height="128">
+    <!-- @outils-categories:start — engendré par scripts/build-outils-categories.js, ne pas éditer ici -->
+    <section class="tools-cat" aria-labelledby="cat-son-animations">
+      <h2 class="tools-cat-titre" id="cat-son-animations">Klang und Animationen</h2>
+      <div class="article-grid">
+      <a class="article-card" href="https://anibal-amiot.com/de/see-your-music/">
+        <img class="article-cover" src="../../assets/nav-icons/cymatique.png" alt="" width="128" height="128" loading="lazy">
         <div class="article-card-body">
-          <h2>Ein Muster erstellen</h2>
-          <p class="article-excerpt">Setzen Sie Ihre eigenen Textilmuster aus den 60 Bildern des Yijing zusammen. (Seite auf Französisch)</p>
-        </div>
-      </a>
-      <a class="article-card" href="https://anibal-amiot.com/unified-patterns.html" hreflang="fr">
-        <img class="article-cover" src="../../assets/nav-icons/unified-patterns.png" alt="" width="128" height="128">
-        <div class="article-card-body">
-          <h2>Unified Patterns</h2>
-          <p class="article-excerpt">Die 64 Hexagramm-Muster, anpassbar und in hoher Auflösung herunterladbar. (Seite auf Französisch)</p>
-        </div>
-      </a>
-      <a class="article-card" href="https://anibal-amiot.com/galerie-patterns-unifies.html" hreflang="fr">
-        <img class="article-cover" src="../../assets/nav-icons/galerie.png" alt="" width="128" height="128">
-        <div class="article-card-body">
-          <h2>Dreifarbige Galerie</h2>
-          <p class="article-excerpt">Vereinheitlichte Muster, durch Mischen von Tönen erzeugt — wählen Sie ein Motiv, um seine Parkettierung zu sehen. (Seite auf Französisch)</p>
-        </div>
-      </a>
-      <a class="article-card" href="https://anibal-amiot.com/galerie-bicolore.html" hreflang="fr">
-        <img class="article-cover" src="../../assets/nav-icons/bicolore.png" alt="" width="128" height="128">
-        <div class="article-card-body">
-          <h2>Zweifarbige Galerie</h2>
-          <p class="article-excerpt">142 zweifarbige Muster, von den Achsen erzeugt und auf dem Würfel geschlossen — Lesekörnung, Parkettierung, Export. (Seite auf Französisch)</p>
-        </div>
-      </a>
-      <a class="article-card" href="https://anibal-amiot.com/telechargements.html" hreflang="fr">
-        <img class="article-cover" src="../../assets/nav-icons/motifs-svg.png" alt="" width="128" height="128">
-        <div class="article-card-body">
-          <h2>SVG-Muster</h2>
-          <p class="article-excerpt">Laden Sie die Druckschichten in 4 Kategorien von Strichkombinationen als SVG herunter. (Seite auf Französisch)</p>
-        </div>
-      </a>
-      <a class="article-card" href="https://anibal-amiot.com/bicolore.html" hreflang="fr">
-        <img class="article-cover" src="../../assets/nav-icons/bicolore.png" alt="" width="128" height="128">
-        <div class="article-card-body">
-          <h2>Zweifarbige Muster</h2>
-          <p class="article-excerpt">Setzen Sie eine 12×12-Zelle zusammen, sechs Ebenen, jede mit eigener Familie und Tönung. (Seite auf Französisch)</p>
-        </div>
-      </a>
-      <a class="article-card" href="https://anibal-amiot.com/creation-bicolore-v2.html" hreflang="fr">
-        <img class="article-cover" src="../../assets/nav-icons/bicolore.png" alt="" width="128" height="128">
-        <div class="article-card-body">
-          <h2>Zweifarbige Muster v2</h2>
-          <p class="article-excerpt">Die zweite Diagonalteilung (YA/AY), Vokabular und Halbverschiebungsstatus — neben dem Werkzeug v1. (Seite auf Französisch)</p>
+          <h3>Die eigene Musik sehen</h3>
+          <p class="article-excerpt">Wählen Sie ein Stück, eine Datei oder das Mikrofon: Die Seite sucht das Muster von La Livrée d’Hermès, dessen Spektrum dem des Klangs am nächsten kommt.</p>
         </div>
       </a>
       <a class="article-card" href="https://anibal-amiot.com/chladni.html" hreflang="fr">
         <img class="article-cover" src="../../assets/nav-icons/cymatique.png" alt="" width="128" height="128">
         <div class="article-card-body">
-          <h2>Kymatik</h2>
+          <h3>Kymatik</h3>
           <p class="article-excerpt">Die Parkettierung, deren Raumfrequenz dem Klang, den Sie erzeugen, am nächsten kommt. (Seite auf Französisch)</p>
         </div>
       </a>
       <a class="article-card" href="https://anibal-amiot.com/fonds-ecran.html" hreflang="fr">
         <img class="article-cover" src="../../assets/nav-icons/fond-ecran.png" alt="" width="128" height="128" loading="lazy">
         <div class="article-card-body">
-          <h2>Hintergrundbild</h2>
-          <p class="article-excerpt">Textile Hintergrundbilder im Vollbild, klangreaktiv oder im meditativen Modus mit einstellbarem Tempo. (Seite auf Französisch)</p>
-        </div>
-      </a>
-      <a class="article-card" href="https://anibal-amiot.com/de/see-your-music/">
-        <img class="article-cover" src="../../assets/nav-icons/cymatique.png" alt="" width="128" height="128" loading="lazy">
-        <div class="article-card-body">
-          <h2>Die eigene Musik sehen</h2>
-          <p class="article-excerpt">Wählen Sie ein Stück, eine Datei oder das Mikrofon: Die Seite sucht das Muster von La Livrée d’Hermès, dessen Spektrum dem des Klangs am nächsten kommt.</p>
+          <h3>Umzug</h3>
+          <p class="article-excerpt">Der Umzug reiht die Muster im Vollbild aneinander, im Rhythmus des Klangs oder mit einstellbarem Timer: Kategorie wählen, dann starten.</p>
         </div>
       </a>
       <a class="article-card" href="https://anibal-amiot.com/de/animations/">
         <img class="article-cover" src="../../assets/nav-icons/fond-ecran.png" alt="" width="128" height="128" loading="lazy">
         <div class="article-card-body">
-          <h2>Animationsgalerie</h2>
+          <h3>Animationsgalerie</h3>
           <p class="article-excerpt">Die Animationen der Hintergrundkollektionen in sechs Gruppen: ansehen, in der Vorschau prüfen und als MP4 herunterladen.</p>
+        </div>
+      </a>
+      </div>
+    </section>
+    <section class="tools-cat" aria-labelledby="cat-creation">
+      <h2 class="tools-cat-titre" id="cat-creation">Erstellen</h2>
+      <div class="article-grid">
+      <a class="article-card" href="https://anibal-amiot.com/creation-motifs-yi-king.html" hreflang="fr">
+        <img class="article-cover" src="../../assets/nav-icons/creation-motifs.png" alt="" width="128" height="128">
+        <div class="article-card-body">
+          <h3>Ein Muster erstellen</h3>
+          <p class="article-excerpt">Setzen Sie Ihre eigenen Textilmuster aus den 60 Bildern des Yijing zusammen. (Seite auf Französisch)</p>
+        </div>
+      </a>
+      <a class="article-card" href="https://anibal-amiot.com/bicolore.html" hreflang="fr">
+        <img class="article-cover" src="../../assets/nav-icons/bicolore.png" alt="" width="128" height="128">
+        <div class="article-card-body">
+          <h3>Zweifarbige Muster</h3>
+          <p class="article-excerpt">Setzen Sie eine 12×12-Zelle zusammen, sechs Ebenen, jede mit eigener Familie und Tönung. (Seite auf Französisch)</p>
+        </div>
+      </a>
+      <a class="article-card" href="https://anibal-amiot.com/creation-bicolore-v2.html" hreflang="fr">
+        <img class="article-cover" src="../../assets/nav-icons/bicolore.png" alt="" width="128" height="128">
+        <div class="article-card-body">
+          <h3>Zweifarbige Muster v2</h3>
+          <p class="article-excerpt">Die zweite Diagonalteilung (YA/AY), Vokabular und Halbverschiebungsstatus — neben dem Werkzeug v1. (Seite auf Französisch)</p>
         </div>
       </a>
       <a class="article-card" href="https://anibal-amiot.com/360-calques.html" hreflang="fr">
         <img class="article-cover" src="../../assets/nav-icons/impression.png" alt="" width="128" height="128" loading="lazy">
         <div class="article-card-body">
-          <h2>360 Schichten</h2>
+          <h3>360 Schichten</h3>
           <p class="article-excerpt">Ziehen Sie druckfertige Schichten und laden Sie sie herunter. (Seite auf Französisch)</p>
         </div>
       </a>
+      </div>
+    </section>
+    <section class="tools-cat" aria-labelledby="cat-galeries">
+      <h2 class="tools-cat-titre" id="cat-galeries">Galerien und Downloads</h2>
+      <div class="article-grid">
+      <a class="article-card" href="https://anibal-amiot.com/unified-patterns.html" hreflang="fr">
+        <img class="article-cover" src="../../assets/nav-icons/unified-patterns.png" alt="" width="128" height="128">
+        <div class="article-card-body">
+          <h3>Unified Patterns</h3>
+          <p class="article-excerpt">Die 64 Hexagramm-Muster, anpassbar und in hoher Auflösung herunterladbar. (Seite auf Französisch)</p>
+        </div>
+      </a>
+      <a class="article-card" href="https://anibal-amiot.com/galerie-patterns-unifies.html" hreflang="fr">
+        <img class="article-cover" src="../../assets/nav-icons/galerie.png" alt="" width="128" height="128">
+        <div class="article-card-body">
+          <h3>Dreifarbige Galerie</h3>
+          <p class="article-excerpt">Vereinheitlichte Muster, durch Mischen von Tönen erzeugt — wählen Sie ein Motiv, um seine Parkettierung zu sehen. (Seite auf Französisch)</p>
+        </div>
+      </a>
+      <a class="article-card" href="https://anibal-amiot.com/galerie-bicolore.html" hreflang="fr">
+        <img class="article-cover" src="../../assets/nav-icons/bicolore.png" alt="" width="128" height="128">
+        <div class="article-card-body">
+          <h3>Zweifarbige Galerie</h3>
+          <p class="article-excerpt">142 zweifarbige Muster, von den Achsen erzeugt und auf dem Würfel geschlossen — Lesekörnung, Parkettierung, Export. (Seite auf Französisch)</p>
+        </div>
+      </a>
+      <a class="article-card" href="https://anibal-amiot.com/telechargements.html" hreflang="fr">
+        <img class="article-cover" src="../../assets/nav-icons/motifs-svg.png" alt="" width="128" height="128">
+        <div class="article-card-body">
+          <h3>SVG-Muster</h3>
+          <p class="article-excerpt">Laden Sie die Druckschichten in 4 Kategorien von Strichkombinationen als SVG herunter. (Seite auf Französisch)</p>
+        </div>
+      </a>
+      </div>
+    </section>
+    <section class="tools-cat" aria-labelledby="cat-encodage">
+      <h2 class="tools-cat-titre" id="cat-encodage">Kodierung</h2>
+      <div class="article-grid">
       <a class="article-card" href="https://anibal-amiot.com/encodeur.html" hreflang="fr">
         <img class="article-cover" src="../../assets/nav-icons/encodeur.png" alt="" width="128" height="128" loading="lazy">
         <div class="article-card-body">
-          <h2>Kodierer</h2>
+          <h3>Kodierer</h3>
           <p class="article-excerpt">Geometrische steganographische Kodierung mit doppeltem Referenten, Henkelkreuz und Jacquard. (Seite auf Französisch)</p>
         </div>
       </a>
-    </div>
+      </div>
+    </section>
+    <!-- @outils-categories:end -->
   </div>
 </main>
 <!-- @main:end -->

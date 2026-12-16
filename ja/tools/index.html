@@ -51,7 +51,7 @@
         { "@type": "WebApplication", "name": "二色紋様", "inLanguage": "fr", "url": "https://anibal-amiot.com/bicolore.html" },
         { "@type": "WebApplication", "name": "二色紋様 v2", "inLanguage": "fr", "url": "https://anibal-amiot.com/creation-bicolore-v2.html" },
         { "@type": "WebApplication", "name": "キマティクス", "inLanguage": "fr", "url": "https://anibal-amiot.com/chladni.html" },
-        { "@type": "WebApplication", "name": "壁紙", "inLanguage": "fr", "url": "https://anibal-amiot.com/fonds-ecran.html" },
+        { "@type": "WebApplication", "name": "パレード", "inLanguage": "fr", "url": "https://anibal-amiot.com/fonds-ecran.html" },
         { "@type": "WebApplication", "name": "自分の音楽を見る", "inLanguage": "ja", "url": "https://anibal-amiot.com/ja/see-your-music/" },
         { "@type": "WebApplication", "name": "アニメーションギャラリー", "inLanguage": "ja", "url": "https://anibal-amiot.com/ja/animations/" },
         { "@type": "WebApplication", "name": "360層", "inLanguage": "fr", "url": "https://anibal-amiot.com/360-calques.html" },
@@ -87,6 +87,12 @@
     display:grid; grid-template-columns:repeat(3, 1fr); gap:24px;
     max-width:1120px; margin:0 auto;
   }
+  /* @outils-categories-css:start — engendré par scripts/build-outils-categories.js, ne pas éditer ici */
+  .tools-cat{ max-width:1120px; margin:0 auto 36px; }
+  .tools-cat-titre{ font-size:calc(19px + var(--fs-bump)); font-weight:400; color:var(--gold); margin:0 0 14px; padding-bottom:8px; border-bottom:1px solid var(--line); }
+  .article-card h3{ font-size:calc(15.5px + var(--fs-bump)); font-weight:400; margin:0 0 8px; line-height:1.25; color:var(--white); }
+  .article-card:hover h3{ color:var(--gold); }
+  /* @outils-categories-css:end */
   .article-card{
     display:flex; flex-direction:column; height:280px;
     border:1px solid var(--line); text-decoration:none; color:inherit;
@@ -231,99 +237,119 @@
   </div>
 
   <div class="tools-body">
-    <div class="article-grid">
-      <a class="article-card" href="https://anibal-amiot.com/creation-motifs-yi-king.html" hreflang="fr">
-        <img class="article-cover" src="../../assets/nav-icons/creation-motifs.png" alt="" width="128" height="128">
+    <!-- @outils-categories:start — engendré par scripts/build-outils-categories.js, ne pas éditer ici -->
+    <section class="tools-cat" aria-labelledby="cat-son-animations">
+      <h2 class="tools-cat-titre" id="cat-son-animations">音とアニメーション</h2>
+      <div class="article-grid">
+      <a class="article-card" href="https://anibal-amiot.com/ja/see-your-music/">
+        <img class="article-cover" src="../../assets/nav-icons/cymatique.png" alt="" width="128" height="128" loading="lazy">
         <div class="article-card-body">
-          <h2>紋様をつくる</h2>
-          <p class="article-excerpt">易経の60の像から、自分だけの織物紋様を組み立てます。 （フランス語のページ）</p>
-        </div>
-      </a>
-      <a class="article-card" href="https://anibal-amiot.com/unified-patterns.html" hreflang="fr">
-        <img class="article-cover" src="../../assets/nav-icons/unified-patterns.png" alt="" width="128" height="128">
-        <div class="article-card-body">
-          <h2>Unified Patterns</h2>
-          <p class="article-excerpt">64卦の紋様。カスタマイズでき、高解像度でダウンロードできます。 （フランス語のページ）</p>
-        </div>
-      </a>
-      <a class="article-card" href="https://anibal-amiot.com/galerie-patterns-unifies.html" hreflang="fr">
-        <img class="article-cover" src="../../assets/nav-icons/galerie.png" alt="" width="128" height="128">
-        <div class="article-card-body">
-          <h2>三色ギャラリー</h2>
-          <p class="article-excerpt">色合いの混合から生まれた統一紋様。紋様を選ぶと、その敷き詰めを見られます。 （フランス語のページ）</p>
-        </div>
-      </a>
-      <a class="article-card" href="https://anibal-amiot.com/galerie-bicolore.html" hreflang="fr">
-        <img class="article-cover" src="../../assets/nav-icons/bicolore.png" alt="" width="128" height="128">
-        <div class="article-card-body">
-          <h2>二色ギャラリー</h2>
-          <p class="article-excerpt">軸から生まれ、立方体上で閉じる142の二色紋様。読み取り粒度、敷き詰め、書き出し。 （フランス語のページ）</p>
-        </div>
-      </a>
-      <a class="article-card" href="https://anibal-amiot.com/telechargements.html" hreflang="fr">
-        <img class="article-cover" src="../../assets/nav-icons/motifs-svg.png" alt="" width="128" height="128">
-        <div class="article-card-body">
-          <h2>SVG 紋様</h2>
-          <p class="article-excerpt">線の組み合わせ4分類の印刷用レイヤーを SVG でダウンロードします。 （フランス語のページ）</p>
-        </div>
-      </a>
-      <a class="article-card" href="https://anibal-amiot.com/bicolore.html" hreflang="fr">
-        <img class="article-cover" src="../../assets/nav-icons/bicolore.png" alt="" width="128" height="128">
-        <div class="article-card-body">
-          <h2>二色紋様</h2>
-          <p class="article-excerpt">12×12 のセルを組み立てます。6つの階層に、それぞれの族と色合いがあります。 （フランス語のページ）</p>
-        </div>
-      </a>
-      <a class="article-card" href="https://anibal-amiot.com/creation-bicolore-v2.html" hreflang="fr">
-        <img class="article-cover" src="../../assets/nav-icons/bicolore.png" alt="" width="128" height="128">
-        <div class="article-card-body">
-          <h2>二色紋様 v2</h2>
-          <p class="article-excerpt">対角線の第二の分割（YA/AY）、語彙、半周期ずらしの状態。v1 のツールと並びます。 （フランス語のページ）</p>
+          <h3>自分の音楽を見る</h3>
+          <p class="article-excerpt">曲、ファイル、またはマイクを選ぶと、スペクトルが音に最も近い La Livrée d’Hermès の紋様をページが探します。</p>
         </div>
       </a>
       <a class="article-card" href="https://anibal-amiot.com/chladni.html" hreflang="fr">
         <img class="article-cover" src="../../assets/nav-icons/cymatique.png" alt="" width="128" height="128">
         <div class="article-card-body">
-          <h2>キマティクス</h2>
+          <h3>キマティクス</h3>
           <p class="article-excerpt">空間周波数があなたの出す音に最も近い敷き詰め。 （フランス語のページ）</p>
         </div>
       </a>
       <a class="article-card" href="https://anibal-amiot.com/fonds-ecran.html" hreflang="fr">
         <img class="article-cover" src="../../assets/nav-icons/fond-ecran.png" alt="" width="128" height="128" loading="lazy">
         <div class="article-card-body">
-          <h2>壁紙</h2>
-          <p class="article-excerpt">フルスクリーンの織物壁紙。音に反応するモードと、速さを調整できる瞑想モードがあります。 （フランス語のページ）</p>
-        </div>
-      </a>
-      <a class="article-card" href="https://anibal-amiot.com/ja/see-your-music/">
-        <img class="article-cover" src="../../assets/nav-icons/cymatique.png" alt="" width="128" height="128" loading="lazy">
-        <div class="article-card-body">
-          <h2>自分の音楽を見る</h2>
-          <p class="article-excerpt">曲、ファイル、またはマイクを選ぶと、スペクトルが音に最も近い La Livrée d’Hermès の紋様をページが探します。</p>
+          <h3>パレード</h3>
+          <p class="article-excerpt">パレードは紋様を全画面で次々に見せます。音のリズム、または調整できるタイマーで切り替わります。カテゴリーを選んで始めてください。</p>
         </div>
       </a>
       <a class="article-card" href="https://anibal-amiot.com/ja/animations/">
         <img class="article-cover" src="../../assets/nav-icons/fond-ecran.png" alt="" width="128" height="128" loading="lazy">
         <div class="article-card-body">
-          <h2>アニメーションギャラリー</h2>
+          <h3>アニメーションギャラリー</h3>
           <p class="article-excerpt">背景コレクションのアニメーションを6つのグループで：視聴、プレビュー、MP4 でのダウンロードができます。</p>
+        </div>
+      </a>
+      </div>
+    </section>
+    <section class="tools-cat" aria-labelledby="cat-creation">
+      <h2 class="tools-cat-titre" id="cat-creation">つくる</h2>
+      <div class="article-grid">
+      <a class="article-card" href="https://anibal-amiot.com/creation-motifs-yi-king.html" hreflang="fr">
+        <img class="article-cover" src="../../assets/nav-icons/creation-motifs.png" alt="" width="128" height="128">
+        <div class="article-card-body">
+          <h3>紋様をつくる</h3>
+          <p class="article-excerpt">易経の60の像から、自分だけの織物紋様を組み立てます。 （フランス語のページ）</p>
+        </div>
+      </a>
+      <a class="article-card" href="https://anibal-amiot.com/bicolore.html" hreflang="fr">
+        <img class="article-cover" src="../../assets/nav-icons/bicolore.png" alt="" width="128" height="128">
+        <div class="article-card-body">
+          <h3>二色紋様</h3>
+          <p class="article-excerpt">12×12 のセルを組み立てます。6つの階層に、それぞれの族と色合いがあります。 （フランス語のページ）</p>
+        </div>
+      </a>
+      <a class="article-card" href="https://anibal-amiot.com/creation-bicolore-v2.html" hreflang="fr">
+        <img class="article-cover" src="../../assets/nav-icons/bicolore.png" alt="" width="128" height="128">
+        <div class="article-card-body">
+          <h3>二色紋様 v2</h3>
+          <p class="article-excerpt">対角線の第二の分割（YA/AY）、語彙、半周期ずらしの状態。v1 のツールと並びます。 （フランス語のページ）</p>
         </div>
       </a>
       <a class="article-card" href="https://anibal-amiot.com/360-calques.html" hreflang="fr">
         <img class="article-cover" src="../../assets/nav-icons/impression.png" alt="" width="128" height="128" loading="lazy">
         <div class="article-card-body">
-          <h2>360層</h2>
+          <h3>360層</h3>
           <p class="article-excerpt">印刷用のレイヤーを抽出してダウンロードします。 （フランス語のページ）</p>
         </div>
       </a>
+      </div>
+    </section>
+    <section class="tools-cat" aria-labelledby="cat-galeries">
+      <h2 class="tools-cat-titre" id="cat-galeries">ギャラリーとダウンロード</h2>
+      <div class="article-grid">
+      <a class="article-card" href="https://anibal-amiot.com/unified-patterns.html" hreflang="fr">
+        <img class="article-cover" src="../../assets/nav-icons/unified-patterns.png" alt="" width="128" height="128">
+        <div class="article-card-body">
+          <h3>Unified Patterns</h3>
+          <p class="article-excerpt">64卦の紋様。カスタマイズでき、高解像度でダウンロードできます。 （フランス語のページ）</p>
+        </div>
+      </a>
+      <a class="article-card" href="https://anibal-amiot.com/galerie-patterns-unifies.html" hreflang="fr">
+        <img class="article-cover" src="../../assets/nav-icons/galerie.png" alt="" width="128" height="128">
+        <div class="article-card-body">
+          <h3>三色ギャラリー</h3>
+          <p class="article-excerpt">色合いの混合から生まれた統一紋様。紋様を選ぶと、その敷き詰めを見られます。 （フランス語のページ）</p>
+        </div>
+      </a>
+      <a class="article-card" href="https://anibal-amiot.com/galerie-bicolore.html" hreflang="fr">
+        <img class="article-cover" src="../../assets/nav-icons/bicolore.png" alt="" width="128" height="128">
+        <div class="article-card-body">
+          <h3>二色ギャラリー</h3>
+          <p class="article-excerpt">軸から生まれ、立方体上で閉じる142の二色紋様。読み取り粒度、敷き詰め、書き出し。 （フランス語のページ）</p>
+        </div>
+      </a>
+      <a class="article-card" href="https://anibal-amiot.com/telechargements.html" hreflang="fr">
+        <img class="article-cover" src="../../assets/nav-icons/motifs-svg.png" alt="" width="128" height="128">
+        <div class="article-card-body">
+          <h3>SVG 紋様</h3>
+          <p class="article-excerpt">線の組み合わせ4分類の印刷用レイヤーを SVG でダウンロードします。 （フランス語のページ）</p>
+        </div>
+      </a>
+      </div>
+    </section>
+    <section class="tools-cat" aria-labelledby="cat-encodage">
+      <h2 class="tools-cat-titre" id="cat-encodage">エンコード</h2>
+      <div class="article-grid">
       <a class="article-card" href="https://anibal-amiot.com/encodeur.html" hreflang="fr">
         <img class="article-cover" src="../../assets/nav-icons/encodeur.png" alt="" width="128" height="128" loading="lazy">
         <div class="article-card-body">
-          <h2>符号化器</h2>
+          <h3>符号化器</h3>
           <p class="article-excerpt">二重の参照、取っ手付き十字、ジャカードによる幾何学的ステガノグラフィ符号化。 （フランス語のページ）</p>
         </div>
       </a>
-    </div>
+      </div>
+    </section>
+    <!-- @outils-categories:end -->
   </div>
 </main>
 <!-- @main:end -->

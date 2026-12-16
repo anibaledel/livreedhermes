@@ -45,15 +45,15 @@
       "hasPart": [
         { "@type": "WebApplication", "name": "Создать узор", "inLanguage": "fr", "url": "https://anibal-amiot.com/creation-motifs-yi-king.html" },
         { "@type": "WebApplication", "name": "Unified Patterns", "inLanguage": "fr", "url": "https://anibal-amiot.com/unified-patterns.html" },
-        { "@type": "WebApplication", "name": "Галерея", "inLanguage": "fr", "url": "https://anibal-amiot.com/galerie-patterns-unifies.html" },
+        { "@type": "WebApplication", "name": "Трёхцветная галерея", "inLanguage": "fr", "url": "https://anibal-amiot.com/galerie-patterns-unifies.html" },
         { "@type": "WebApplication", "name": "Двухцветная галерея", "inLanguage": "fr", "url": "https://anibal-amiot.com/galerie-bicolore.html" },
         { "@type": "WebApplication", "name": "Узоры SVG", "inLanguage": "fr", "url": "https://anibal-amiot.com/telechargements.html" },
         { "@type": "WebApplication", "name": "Двухцветные узоры", "inLanguage": "fr", "url": "https://anibal-amiot.com/bicolore.html" },
         { "@type": "WebApplication", "name": "Двухцветные узоры v2", "inLanguage": "fr", "url": "https://anibal-amiot.com/creation-bicolore-v2.html" },
         { "@type": "WebApplication", "name": "Киматика", "inLanguage": "fr", "url": "https://anibal-amiot.com/chladni.html" },
-        { "@type": "WebApplication", "name": "Обои", "inLanguage": "fr", "url": "https://anibal-amiot.com/fonds-ecran.html" },
+        { "@type": "WebApplication", "name": "Шествие", "inLanguage": "fr", "url": "https://anibal-amiot.com/fonds-ecran.html" },
         { "@type": "WebApplication", "name": "Увидеть свою музыку", "inLanguage": "ru", "url": "https://anibal-amiot.com/ru/see-your-music/" },
-        { "@type": "WebApplication", "name": "Печать", "inLanguage": "fr", "url": "https://anibal-amiot.com/360-calques.html" },
+        { "@type": "WebApplication", "name": "360 слоёв", "inLanguage": "fr", "url": "https://anibal-amiot.com/360-calques.html" },
         { "@type": "WebApplication", "name": "Кодировщик", "inLanguage": "fr", "url": "https://anibal-amiot.com/encodeur.html" }
       ]
     }
@@ -86,6 +86,12 @@
     display:grid; grid-template-columns:repeat(3, 1fr); gap:24px;
     max-width:1120px; margin:0 auto;
   }
+  /* @outils-categories-css:start — engendré par scripts/build-outils-categories.js, ne pas éditer ici */
+  .tools-cat{ max-width:1120px; margin:0 auto 36px; }
+  .tools-cat-titre{ font-size:calc(19px + var(--fs-bump)); font-weight:400; color:var(--gold); margin:0 0 14px; padding-bottom:8px; border-bottom:1px solid var(--line); }
+  .article-card h3{ font-size:calc(15.5px + var(--fs-bump)); font-weight:400; margin:0 0 8px; line-height:1.25; color:var(--white); }
+  .article-card:hover h3{ color:var(--gold); }
+  /* @outils-categories-css:end */
   .article-card{
     display:flex; flex-direction:column; height:280px;
     border:1px solid var(--line); text-decoration:none; color:inherit;
@@ -175,67 +181,21 @@
   </div>
 
   <div class="tools-body">
-    <div class="article-grid">
-      <a class="article-card" href="https://anibal-amiot.com/creation-motifs-yi-king.html" hreflang="fr">
-        <img class="article-cover" src="../../assets/nav-icons/creation-motifs.png" alt="" width="128" height="128">
+    <!-- @outils-categories:start — engendré par scripts/build-outils-categories.js, ne pas éditer ici -->
+    <section class="tools-cat" aria-labelledby="cat-son-animations">
+      <h2 class="tools-cat-titre" id="cat-son-animations">Звук и анимации</h2>
+      <div class="article-grid">
+      <a class="article-card" href="https://anibal-amiot.com/ru/see-your-music/">
+        <img class="article-cover" src="../../assets/nav-icons/cymatique.png" alt="" width="128" height="128" loading="lazy">
         <div class="article-card-body">
-          <h2>Создать узор</h2>
-          <p class="article-excerpt">Составляйте собственные текстильные узоры из 60 образов И цзин.</p>
-          <span class="tool-lang">Открыть (на французском) →</span>
-        </div>
-      </a>
-      <a class="article-card" href="https://anibal-amiot.com/unified-patterns.html" hreflang="fr">
-        <img class="article-cover" src="../../assets/nav-icons/unified-patterns.png" alt="" width="128" height="128">
-        <div class="article-card-body">
-          <h2>Unified Patterns</h2>
-          <p class="article-excerpt">64 узора гексаграмм: их можно настроить и скачать в высоком разрешении.</p>
-          <span class="tool-lang">Открыть (на французском) →</span>
-        </div>
-      </a>
-      <a class="article-card" href="https://anibal-amiot.com/galerie-patterns-unifies.html" hreflang="fr">
-        <img class="article-cover" src="../../assets/nav-icons/galerie.png" alt="" width="128" height="128">
-        <div class="article-card-body">
-          <h2>Галерея</h2>
-          <p class="article-excerpt">Унифицированные узоры, порождённые смешением оттенков. Выберите узор, чтобы увидеть его замощение.</p>
-          <span class="tool-lang">Открыть (на французском) →</span>
-        </div>
-      </a>
-      <a class="article-card" href="https://anibal-amiot.com/galerie-bicolore.html" hreflang="fr">
-        <img class="article-cover" src="../../assets/nav-icons/bicolore.png" alt="" width="128" height="128">
-        <div class="article-card-body">
-          <h2>Двухцветная галерея</h2>
-          <p class="article-excerpt">142 двухцветных узора, порождённые осями и замыкающиеся на кубе. Выберите узор, чтобы увидеть его замощение.</p>
-          <span class="tool-lang">Открыть (на французском) →</span>
-        </div>
-      </a>
-      <a class="article-card" href="https://anibal-amiot.com/telechargements.html" hreflang="fr">
-        <img class="article-cover" src="../../assets/nav-icons/motifs-svg.png" alt="" width="128" height="128">
-        <div class="article-card-body">
-          <h2>Узоры SVG</h2>
-          <p class="article-excerpt">Скачайте слои для печати в формате SVG, в 4 категориях сочетаний черт.</p>
-          <span class="tool-lang">Открыть (на французском) →</span>
-        </div>
-      </a>
-      <a class="article-card" href="https://anibal-amiot.com/bicolore.html" hreflang="fr">
-        <img class="article-cover" src="../../assets/nav-icons/bicolore.png" alt="" width="128" height="128">
-        <div class="article-card-body">
-          <h2>Двухцветные узоры</h2>
-          <p class="article-excerpt">Составьте ячейку 12×12 черта за чертой из 15 двухцветных семейств.</p>
-          <span class="tool-lang">Открыть (на французском) →</span>
-        </div>
-      </a>
-      <a class="article-card" href="https://anibal-amiot.com/creation-bicolore-v2.html" hreflang="fr">
-        <img class="article-cover" src="../../assets/nav-icons/bicolore.png" alt="" width="128" height="128">
-        <div class="article-card-body">
-          <h2>Двухцветные узоры v2</h2>
-          <p class="article-excerpt">Второе разбиение диагоналей (YA/AY): углы, элементы, статусы полусдвига — рядом с инструментом v1.</p>
-          <span class="tool-lang">Открыть (на французском) →</span>
+          <h3>Увидеть свою музыку</h3>
+          <p class="article-excerpt">Выберите композицию, файл или микрофон: страница найдёт узор La Livrée d’Hermès, спектр которого ближе всего к спектру звука.</p>
         </div>
       </a>
       <a class="article-card" href="https://anibal-amiot.com/chladni.html" hreflang="fr">
         <img class="article-cover" src="../../assets/nav-icons/cymatique.png" alt="" width="128" height="128">
         <div class="article-card-body">
-          <h2>Киматика</h2>
+          <h3>Киматика</h3>
           <p class="article-excerpt">Замощение, пространственная частота которого ближе всего к звуку, который вы издаёте.</p>
           <span class="tool-lang">Открыть (на французском) →</span>
         </div>
@@ -243,35 +203,101 @@
       <a class="article-card" href="https://anibal-amiot.com/fonds-ecran.html" hreflang="fr">
         <img class="article-cover" src="../../assets/nav-icons/fond-ecran.png" alt="" width="128" height="128" loading="lazy">
         <div class="article-card-body">
-          <h2>Обои</h2>
-          <p class="article-excerpt">Полноэкранные текстильные обои: реагируют на звук или работают в медитативном режиме с настраиваемым ритмом.</p>
+          <h3>Шествие</h3>
+          <p class="article-excerpt">Шествие последовательно показывает узоры на весь экран в ритме звука или по настраиваемому таймеру: выберите категорию и запустите.</p>
           <span class="tool-lang">Открыть (на французском) →</span>
         </div>
       </a>
-      <a class="article-card" href="https://anibal-amiot.com/ru/see-your-music/">
-        <img class="article-cover" src="../../assets/nav-icons/cymatique.png" alt="" width="128" height="128" loading="lazy">
+      </div>
+    </section>
+    <section class="tools-cat" aria-labelledby="cat-creation">
+      <h2 class="tools-cat-titre" id="cat-creation">Создание</h2>
+      <div class="article-grid">
+      <a class="article-card" href="https://anibal-amiot.com/creation-motifs-yi-king.html" hreflang="fr">
+        <img class="article-cover" src="../../assets/nav-icons/creation-motifs.png" alt="" width="128" height="128">
         <div class="article-card-body">
-          <h2>Увидеть свою музыку</h2>
-          <p class="article-excerpt">Выберите композицию, файл или микрофон: страница найдёт узор La Livrée d’Hermès, спектр которого ближе всего к спектру звука.</p>
+          <h3>Создать узор</h3>
+          <p class="article-excerpt">Составляйте собственные текстильные узоры из 60 образов И цзин.</p>
+          <span class="tool-lang">Открыть (на французском) →</span>
+        </div>
+      </a>
+      <a class="article-card" href="https://anibal-amiot.com/bicolore.html" hreflang="fr">
+        <img class="article-cover" src="../../assets/nav-icons/bicolore.png" alt="" width="128" height="128">
+        <div class="article-card-body">
+          <h3>Двухцветные узоры</h3>
+          <p class="article-excerpt">Составьте ячейку 12×12 черта за чертой из 15 двухцветных семейств.</p>
+          <span class="tool-lang">Открыть (на французском) →</span>
+        </div>
+      </a>
+      <a class="article-card" href="https://anibal-amiot.com/creation-bicolore-v2.html" hreflang="fr">
+        <img class="article-cover" src="../../assets/nav-icons/bicolore.png" alt="" width="128" height="128">
+        <div class="article-card-body">
+          <h3>Двухцветные узоры v2</h3>
+          <p class="article-excerpt">Второе разбиение диагоналей (YA/AY): углы, элементы, статусы полусдвига — рядом с инструментом v1.</p>
+          <span class="tool-lang">Открыть (на французском) →</span>
         </div>
       </a>
       <a class="article-card" href="https://anibal-amiot.com/360-calques.html" hreflang="fr">
         <img class="article-cover" src="../../assets/nav-icons/impression.png" alt="" width="128" height="128" loading="lazy">
         <div class="article-card-body">
-          <h2>Печать</h2>
+          <h3>360 слоёв</h3>
           <p class="article-excerpt">Создавайте и скачивайте слои для печати, готовые к выводу на принтер.</p>
           <span class="tool-lang">Открыть (на французском) →</span>
         </div>
       </a>
+      </div>
+    </section>
+    <section class="tools-cat" aria-labelledby="cat-galeries">
+      <h2 class="tools-cat-titre" id="cat-galeries">Галереи и загрузки</h2>
+      <div class="article-grid">
+      <a class="article-card" href="https://anibal-amiot.com/unified-patterns.html" hreflang="fr">
+        <img class="article-cover" src="../../assets/nav-icons/unified-patterns.png" alt="" width="128" height="128">
+        <div class="article-card-body">
+          <h3>Unified Patterns</h3>
+          <p class="article-excerpt">64 узора гексаграмм: их можно настроить и скачать в высоком разрешении.</p>
+          <span class="tool-lang">Открыть (на французском) →</span>
+        </div>
+      </a>
+      <a class="article-card" href="https://anibal-amiot.com/galerie-patterns-unifies.html" hreflang="fr">
+        <img class="article-cover" src="../../assets/nav-icons/galerie.png" alt="" width="128" height="128">
+        <div class="article-card-body">
+          <h3>Трёхцветная галерея</h3>
+          <p class="article-excerpt">Унифицированные узоры, порождённые смешением оттенков. Выберите узор, чтобы увидеть его замощение.</p>
+          <span class="tool-lang">Открыть (на французском) →</span>
+        </div>
+      </a>
+      <a class="article-card" href="https://anibal-amiot.com/galerie-bicolore.html" hreflang="fr">
+        <img class="article-cover" src="../../assets/nav-icons/bicolore.png" alt="" width="128" height="128">
+        <div class="article-card-body">
+          <h3>Двухцветная галерея</h3>
+          <p class="article-excerpt">142 двухцветных узора, порождённые осями и замыкающиеся на кубе. Выберите узор, чтобы увидеть его замощение.</p>
+          <span class="tool-lang">Открыть (на французском) →</span>
+        </div>
+      </a>
+      <a class="article-card" href="https://anibal-amiot.com/telechargements.html" hreflang="fr">
+        <img class="article-cover" src="../../assets/nav-icons/motifs-svg.png" alt="" width="128" height="128">
+        <div class="article-card-body">
+          <h3>Узоры SVG</h3>
+          <p class="article-excerpt">Скачайте слои для печати в формате SVG, в 4 категориях сочетаний черт.</p>
+          <span class="tool-lang">Открыть (на французском) →</span>
+        </div>
+      </a>
+      </div>
+    </section>
+    <section class="tools-cat" aria-labelledby="cat-encodage">
+      <h2 class="tools-cat-titre" id="cat-encodage">Кодирование</h2>
+      <div class="article-grid">
       <a class="article-card" href="https://anibal-amiot.com/encodeur.html" hreflang="fr">
         <img class="article-cover" src="../../assets/nav-icons/encodeur.png" alt="" width="128" height="128" loading="lazy">
         <div class="article-card-body">
-          <h2>Кодировщик</h2>
+          <h3>Кодировщик</h3>
           <p class="article-excerpt">Геометрическое стеганографическое кодирование с двойным референтом, крестом с петлёй и жаккардом.</p>
           <span class="tool-lang">Открыть (на французском) →</span>
         </div>
       </a>
-    </div>
+      </div>
+    </section>
+    <!-- @outils-categories:end -->
   </div>
 </main>
 </div>

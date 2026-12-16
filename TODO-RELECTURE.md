@@ -1463,3 +1463,11 @@ Textes nouveaux, traduction automatique, **à relire par un lecteur natif** :
 - **Rapport de septembre** (`data/travaux.json`, zh, ru, pt, hi) : phrase datée « en septembre 2026 … à cette date ».
 
 Tâche suivante (décision du 14 décembre 2026) : le champ de recherche de l'accueil n'est pas encore posé sur les accueils zh, ru, pt, hi, de, it et ja.
+
+## 16 décembre 2026 : accueils des dix langues, pages Outils en quatre catégories
+
+Textes nouveaux, traduction automatique, **à relire par un lecteur natif** (thaï et japonais d'abord) :
+
+- **Accueils en, es, th, zh, ru, pt, hi, de, it, ja** (`scripts/build-accueil-applications.js`, table `TEXTES`) : le bouton « Lancer les applications » et la phrase « Toutes les applications : la page … ».
+- **Pages Outils traduites** (`scripts/build-outils-categories.js`) : les quatre noms de catégories (Son et animations ; Création ; Galeries et téléchargements ; Encodage) dans chaque langue.
+- Les cartes reprennent les libellés des tuiles de navigation (par exemple « Parade » pour le Défilé), déjà traduits ; les cibles non traduites pointent vers la page française, avec `hreflang="fr"`.

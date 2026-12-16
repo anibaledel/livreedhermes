@@ -51,6 +51,24 @@
   .home-cta a:hover{ border-color:var(--gold); color:var(--gold); }
   .en-section{ max-width:840px; margin:40px auto 0; }
   .en-section h2{ font-weight:400; font-size:calc(14px + var(--fs-bump)); letter-spacing:.14em; text-transform:uppercase; color:var(--gold); text-align:center; margin:0 0 18px; }
+  /* @applications-css:start — engendré par scripts/build-accueil-applications.js, ne pas éditer ici */
+  .home-acces{ display:flex; justify-content:center; align-items:center; gap:12px; flex-wrap:wrap; margin:14px 0 4px; }
+  .home-acces a.appli{ border:1px solid var(--gold); color:var(--gold); text-decoration:none; font-size:calc(14px + var(--fs-bump)); letter-spacing:.08em; text-transform:uppercase; padding:12px 26px; font-weight:bold; }
+  .home-acces a.appli:hover,.home-acces a.appli:focus-visible{ background:var(--gold); color:#000; }
+  .apps-bloc{ margin:0 0 28px; }
+  .apps-bloc h3{ font-size:calc(15px + var(--fs-bump)); font-weight:400; color:var(--gold); letter-spacing:.12em; text-transform:uppercase; text-align:center; margin:0 0 14px; }
+  .apps-cartes{ display:grid; grid-template-columns:repeat(3, 1fr); gap:16px; }
+  .app-carte{ display:flex; flex-direction:column; border:1px solid var(--line-strong); color:var(--dim); text-decoration:none; transition:border-color .12s ease, color .12s ease; }
+  .app-carte img{ width:100%; height:150px; object-fit:contain; background:var(--panel); padding:12px; display:block; border-bottom:1px solid var(--line); box-sizing:border-box; }
+  .app-texte{ display:flex; flex-direction:column; }
+  .app-carte b{ display:block; color:var(--white); font-weight:400; font-size:calc(16px + var(--fs-bump)); margin:14px 18px 6px; }
+  .app-carte span{ font-size:calc(13px + var(--fs-bump)); line-height:1.6; margin:0 18px 16px; }
+  .app-carte:hover, .app-carte:focus-visible{ border-color:var(--gold); }
+  .app-carte:hover b, .app-carte:focus-visible b{ color:var(--gold); }
+  .apps-toutes{ margin:14px 0 0; text-align:center; }
+  .apps-toutes a{ display:inline-block; padding:12px 18px; color:var(--gold); }
+  @media (max-width:699px){ .apps-cartes{ grid-template-columns:1fr; } .app-carte{ flex-direction:row; align-items:center; } .app-carte img{ width:96px; height:96px; flex-shrink:0; border-bottom:0; border-right:1px solid var(--line); } .app-carte b{ margin:10px 14px 4px; } .app-carte span{ margin:0 14px 10px; } }
+  /* @applications-css:end */
   .en-cards{ display:grid; grid-template-columns:repeat(auto-fill, minmax(240px, 1fr)); gap:12px; }
   .en-card{ display:block; border:1px solid var(--line-strong); padding:16px 18px; color:var(--dim); text-decoration:none; transition:border-color .12s ease, color .12s ease; }
   .en-card b{ display:block; color:var(--white); font-weight:400; font-size:calc(15px + var(--fs-bump)); margin-bottom:6px; }
@@ -127,11 +145,27 @@
       <a href="https://anibaledel.github.io/livre-medias/la-livree-d-hermes-anibal-amiot-en.pdf" hreflang="en" class="secondaire">PDF auf Englisch (24 MB)</a>
     </div>
     <!-- @accueil-livre:end -->
+    <div class="home-acces">
+      <!-- @applications-bouton:start — engendré par scripts/build-accueil-applications.js, ne pas éditer ici -->
+<a class="appli" href="#applications">Anwendungen starten</a>
+<!-- @applications-bouton:end -->
+    </div>
   </div>
   </div>
 
   <section class="en-section">
     <h2>Überblick</h2>
+      <!-- @applications:start — engendré par scripts/build-accueil-applications.js, ne pas éditer ici -->
+      <div class="apps-bloc" id="applications">
+        <h3>Anwendungen starten</h3>
+        <div class="apps-cartes">
+      <a class="app-carte" href="https://anibal-amiot.com/de/see-your-music/"><img src="../assets/figure-chladni-exemple-j3-re.webp" alt="" width="360" height="360" loading="lazy"><div class="app-texte"><b>Die eigene Musik sehen</b><span>Wählen Sie ein Stück, eine Datei oder das Mikrofon: Die Seite sucht das Muster von La Livrée d’Hermès, dessen Spektrum dem des Klangs am nächsten kommt.</span></div></a>
+      <a class="app-carte" href="https://anibal-amiot.com/fonds-ecran.html" hreflang="fr"><img src="../assets/nav-icons/fond-ecran.png" alt="" width="128" height="128" loading="lazy"><div class="app-texte"><b>Umzug</b><span>Der Umzug reiht die Muster im Vollbild aneinander, im Rhythmus des Klangs oder mit einstellbarem Timer: Kategorie wählen, dann starten.</span></div></a>
+      <a class="app-carte" href="https://anibal-amiot.com/creation-motifs-yi-king.html" hreflang="fr"><img src="../assets/nav-icons/creation-motifs.png" alt="" width="128" height="128" loading="lazy"><div class="app-texte"><b>Ein Muster erstellen</b><span>Setzen Sie Ihre eigenen Textilmuster aus den 60 Bildern des Yijing zusammen.</span></div></a>
+        </div>
+        <p class="apps-toutes"><a href="https://anibal-amiot.com/de/tools/">Alle Anwendungen: die Seite Werkzeuge</a></p>
+      </div>
+<!-- @applications:end -->
     <div class="en-cards">
       <!-- @carte-livre:start — engendré par scripts/build-langues.js, ne pas éditer ici -->
       <a class="en-card" href="https://anibal-amiot.com/de/book/"><b>Die Abhandlung</b><span>Das Buch <i>La Livrée d'Hermès</i>: online Seite für Seite lesen, mit kostenlosem PDF in anderen Sprachen. Die deutsche Ausgabe ist in Vorbereitung.</span></a>

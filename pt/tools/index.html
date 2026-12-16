@@ -45,15 +45,15 @@
       "hasPart": [
         { "@type": "WebApplication", "name": "Criar um padrão", "inLanguage": "fr", "url": "https://anibal-amiot.com/creation-motifs-yi-king.html" },
         { "@type": "WebApplication", "name": "Unified Patterns", "inLanguage": "fr", "url": "https://anibal-amiot.com/unified-patterns.html" },
-        { "@type": "WebApplication", "name": "Galeria", "inLanguage": "fr", "url": "https://anibal-amiot.com/galerie-patterns-unifies.html" },
+        { "@type": "WebApplication", "name": "Galeria tricolor", "inLanguage": "fr", "url": "https://anibal-amiot.com/galerie-patterns-unifies.html" },
         { "@type": "WebApplication", "name": "Galeria bicolor", "inLanguage": "fr", "url": "https://anibal-amiot.com/galerie-bicolore.html" },
         { "@type": "WebApplication", "name": "Padrões SVG", "inLanguage": "fr", "url": "https://anibal-amiot.com/telechargements.html" },
         { "@type": "WebApplication", "name": "Padrões bicolores", "inLanguage": "fr", "url": "https://anibal-amiot.com/bicolore.html" },
         { "@type": "WebApplication", "name": "Padrões bicolores v2", "inLanguage": "fr", "url": "https://anibal-amiot.com/creation-bicolore-v2.html" },
         { "@type": "WebApplication", "name": "Cimática", "inLanguage": "fr", "url": "https://anibal-amiot.com/chladni.html" },
-        { "@type": "WebApplication", "name": "Fundos de ecrã", "inLanguage": "fr", "url": "https://anibal-amiot.com/fonds-ecran.html" },
+        { "@type": "WebApplication", "name": "Desfile", "inLanguage": "fr", "url": "https://anibal-amiot.com/fonds-ecran.html" },
         { "@type": "WebApplication", "name": "Ver a sua música", "inLanguage": "pt-PT", "url": "https://anibal-amiot.com/pt/see-your-music/" },
-        { "@type": "WebApplication", "name": "Impressão", "inLanguage": "fr", "url": "https://anibal-amiot.com/360-calques.html" },
+        { "@type": "WebApplication", "name": "360 camadas", "inLanguage": "fr", "url": "https://anibal-amiot.com/360-calques.html" },
         { "@type": "WebApplication", "name": "Codificador", "inLanguage": "fr", "url": "https://anibal-amiot.com/encodeur.html" }
       ]
     }
@@ -86,6 +86,12 @@
     display:grid; grid-template-columns:repeat(3, 1fr); gap:24px;
     max-width:1120px; margin:0 auto;
   }
+  /* @outils-categories-css:start — engendré par scripts/build-outils-categories.js, ne pas éditer ici */
+  .tools-cat{ max-width:1120px; margin:0 auto 36px; }
+  .tools-cat-titre{ font-size:calc(19px + var(--fs-bump)); font-weight:400; color:var(--gold); margin:0 0 14px; padding-bottom:8px; border-bottom:1px solid var(--line); }
+  .article-card h3{ font-size:calc(15.5px + var(--fs-bump)); font-weight:400; margin:0 0 8px; line-height:1.25; color:var(--white); }
+  .article-card:hover h3{ color:var(--gold); }
+  /* @outils-categories-css:end */
   .article-card{
     display:flex; flex-direction:column; height:280px;
     border:1px solid var(--line); text-decoration:none; color:inherit;
@@ -175,67 +181,21 @@
   </div>
 
   <div class="tools-body">
-    <div class="article-grid">
-      <a class="article-card" href="https://anibal-amiot.com/creation-motifs-yi-king.html" hreflang="fr">
-        <img class="article-cover" src="../../assets/nav-icons/creation-motifs.png" alt="" width="128" height="128">
+    <!-- @outils-categories:start — engendré par scripts/build-outils-categories.js, ne pas éditer ici -->
+    <section class="tools-cat" aria-labelledby="cat-son-animations">
+      <h2 class="tools-cat-titre" id="cat-son-animations">Som e animações</h2>
+      <div class="article-grid">
+      <a class="article-card" href="https://anibal-amiot.com/pt/see-your-music/">
+        <img class="article-cover" src="../../assets/nav-icons/cymatique.png" alt="" width="128" height="128" loading="lazy">
         <div class="article-card-body">
-          <h2>Criar um padrão</h2>
-          <p class="article-excerpt">Componha os seus próprios padrões têxteis a partir das 60 figuras do I Ching.</p>
-          <span class="tool-lang">Abrir (em francês) →</span>
-        </div>
-      </a>
-      <a class="article-card" href="https://anibal-amiot.com/unified-patterns.html" hreflang="fr">
-        <img class="article-cover" src="../../assets/nav-icons/unified-patterns.png" alt="" width="128" height="128">
-        <div class="article-card-body">
-          <h2>Unified Patterns</h2>
-          <p class="article-excerpt">Os 64 padrões dos hexagramas, personalizáveis e descarregáveis em alta resolução.</p>
-          <span class="tool-lang">Abrir (em francês) →</span>
-        </div>
-      </a>
-      <a class="article-card" href="https://anibal-amiot.com/galerie-patterns-unifies.html" hreflang="fr">
-        <img class="article-cover" src="../../assets/nav-icons/galerie.png" alt="" width="128" height="128">
-        <div class="article-card-body">
-          <h2>Galeria</h2>
-          <p class="article-excerpt">Padrões unificados, gerados pela mistura de tons. Escolha um padrão para ver a sua pavimentação.</p>
-          <span class="tool-lang">Abrir (em francês) →</span>
-        </div>
-      </a>
-      <a class="article-card" href="https://anibal-amiot.com/galerie-bicolore.html" hreflang="fr">
-        <img class="article-cover" src="../../assets/nav-icons/bicolore.png" alt="" width="128" height="128">
-        <div class="article-card-body">
-          <h2>Galeria bicolor</h2>
-          <p class="article-excerpt">142 padrões bicolores gerados pelos eixos e fechados sobre o cubo. Escolha um padrão para ver a sua pavimentação.</p>
-          <span class="tool-lang">Abrir (em francês) →</span>
-        </div>
-      </a>
-      <a class="article-card" href="https://anibal-amiot.com/telechargements.html" hreflang="fr">
-        <img class="article-cover" src="../../assets/nav-icons/motifs-svg.png" alt="" width="128" height="128">
-        <div class="article-card-body">
-          <h2>Padrões SVG</h2>
-          <p class="article-excerpt">Descarregue as camadas de impressão em SVG, em 4 categorias de combinações de linhas.</p>
-          <span class="tool-lang">Abrir (em francês) →</span>
-        </div>
-      </a>
-      <a class="article-card" href="https://anibal-amiot.com/bicolore.html" hreflang="fr">
-        <img class="article-cover" src="../../assets/nav-icons/bicolore.png" alt="" width="128" height="128">
-        <div class="article-card-body">
-          <h2>Padrões bicolores</h2>
-          <p class="article-excerpt">Componha uma célula 12×12, linha a linha, a partir de 15 famílias bicolores.</p>
-          <span class="tool-lang">Abrir (em francês) →</span>
-        </div>
-      </a>
-      <a class="article-card" href="https://anibal-amiot.com/creation-bicolore-v2.html" hreflang="fr">
-        <img class="article-cover" src="../../assets/nav-icons/bicolore.png" alt="" width="128" height="128">
-        <div class="article-card-body">
-          <h2>Padrões bicolores v2</h2>
-          <p class="article-excerpt">A segunda divisão das diagonais (YA/AY): ângulos, elementos, estados de meio-deslocamento — ao lado da ferramenta v1.</p>
-          <span class="tool-lang">Abrir (em francês) →</span>
+          <h3>Ver a sua música</h3>
+          <p class="article-excerpt">Escolha uma peça, um ficheiro ou o microfone: a página procura o padrão de La Livrée d’Hermès cujo espetro mais se assemelha ao do som.</p>
         </div>
       </a>
       <a class="article-card" href="https://anibal-amiot.com/chladni.html" hreflang="fr">
         <img class="article-cover" src="../../assets/nav-icons/cymatique.png" alt="" width="128" height="128">
         <div class="article-card-body">
-          <h2>Cimática</h2>
+          <h3>Cimática</h3>
           <p class="article-excerpt">A pavimentação cuja frequência espacial mais se aproxima do som que emite.</p>
           <span class="tool-lang">Abrir (em francês) →</span>
         </div>
@@ -243,35 +203,101 @@
       <a class="article-card" href="https://anibal-amiot.com/fonds-ecran.html" hreflang="fr">
         <img class="article-cover" src="../../assets/nav-icons/fond-ecran.png" alt="" width="128" height="128" loading="lazy">
         <div class="article-card-body">
-          <h2>Fundos de ecrã</h2>
-          <p class="article-excerpt">Fundos de ecrã têxteis em ecrã inteiro: reagem ao som ou funcionam em modo meditativo, com ritmo ajustável.</p>
+          <h3>Desfile</h3>
+          <p class="article-excerpt">O Desfile encadeia os padrões em ecrã inteiro, ao ritmo do som ou de um temporizador regulável: escolha uma categoria e inicie.</p>
           <span class="tool-lang">Abrir (em francês) →</span>
         </div>
       </a>
-      <a class="article-card" href="https://anibal-amiot.com/pt/see-your-music/">
-        <img class="article-cover" src="../../assets/nav-icons/cymatique.png" alt="" width="128" height="128" loading="lazy">
+      </div>
+    </section>
+    <section class="tools-cat" aria-labelledby="cat-creation">
+      <h2 class="tools-cat-titre" id="cat-creation">Criação</h2>
+      <div class="article-grid">
+      <a class="article-card" href="https://anibal-amiot.com/creation-motifs-yi-king.html" hreflang="fr">
+        <img class="article-cover" src="../../assets/nav-icons/creation-motifs.png" alt="" width="128" height="128">
         <div class="article-card-body">
-          <h2>Ver a sua música</h2>
-          <p class="article-excerpt">Escolha uma peça, um ficheiro ou o microfone: a página procura o padrão de La Livrée d’Hermès cujo espetro mais se assemelha ao do som.</p>
+          <h3>Criar um padrão</h3>
+          <p class="article-excerpt">Componha os seus próprios padrões têxteis a partir das 60 figuras do I Ching.</p>
+          <span class="tool-lang">Abrir (em francês) →</span>
+        </div>
+      </a>
+      <a class="article-card" href="https://anibal-amiot.com/bicolore.html" hreflang="fr">
+        <img class="article-cover" src="../../assets/nav-icons/bicolore.png" alt="" width="128" height="128">
+        <div class="article-card-body">
+          <h3>Padrões bicolores</h3>
+          <p class="article-excerpt">Componha uma célula 12×12, linha a linha, a partir de 15 famílias bicolores.</p>
+          <span class="tool-lang">Abrir (em francês) →</span>
+        </div>
+      </a>
+      <a class="article-card" href="https://anibal-amiot.com/creation-bicolore-v2.html" hreflang="fr">
+        <img class="article-cover" src="../../assets/nav-icons/bicolore.png" alt="" width="128" height="128">
+        <div class="article-card-body">
+          <h3>Padrões bicolores v2</h3>
+          <p class="article-excerpt">A segunda divisão das diagonais (YA/AY): ângulos, elementos, estados de meio-deslocamento — ao lado da ferramenta v1.</p>
+          <span class="tool-lang">Abrir (em francês) →</span>
         </div>
       </a>
       <a class="article-card" href="https://anibal-amiot.com/360-calques.html" hreflang="fr">
         <img class="article-cover" src="../../assets/nav-icons/impression.png" alt="" width="128" height="128" loading="lazy">
         <div class="article-card-body">
-          <h2>Impressão</h2>
+          <h3>360 camadas</h3>
           <p class="article-excerpt">Gere e descarregue as camadas de impressão, prontas a imprimir.</p>
           <span class="tool-lang">Abrir (em francês) →</span>
         </div>
       </a>
+      </div>
+    </section>
+    <section class="tools-cat" aria-labelledby="cat-galeries">
+      <h2 class="tools-cat-titre" id="cat-galeries">Galerias e transferências</h2>
+      <div class="article-grid">
+      <a class="article-card" href="https://anibal-amiot.com/unified-patterns.html" hreflang="fr">
+        <img class="article-cover" src="../../assets/nav-icons/unified-patterns.png" alt="" width="128" height="128">
+        <div class="article-card-body">
+          <h3>Unified Patterns</h3>
+          <p class="article-excerpt">Os 64 padrões dos hexagramas, personalizáveis e descarregáveis em alta resolução.</p>
+          <span class="tool-lang">Abrir (em francês) →</span>
+        </div>
+      </a>
+      <a class="article-card" href="https://anibal-amiot.com/galerie-patterns-unifies.html" hreflang="fr">
+        <img class="article-cover" src="../../assets/nav-icons/galerie.png" alt="" width="128" height="128">
+        <div class="article-card-body">
+          <h3>Galeria tricolor</h3>
+          <p class="article-excerpt">Padrões unificados, gerados pela mistura de tons. Escolha um padrão para ver a sua pavimentação.</p>
+          <span class="tool-lang">Abrir (em francês) →</span>
+        </div>
+      </a>
+      <a class="article-card" href="https://anibal-amiot.com/galerie-bicolore.html" hreflang="fr">
+        <img class="article-cover" src="../../assets/nav-icons/bicolore.png" alt="" width="128" height="128">
+        <div class="article-card-body">
+          <h3>Galeria bicolor</h3>
+          <p class="article-excerpt">142 padrões bicolores gerados pelos eixos e fechados sobre o cubo. Escolha um padrão para ver a sua pavimentação.</p>
+          <span class="tool-lang">Abrir (em francês) →</span>
+        </div>
+      </a>
+      <a class="article-card" href="https://anibal-amiot.com/telechargements.html" hreflang="fr">
+        <img class="article-cover" src="../../assets/nav-icons/motifs-svg.png" alt="" width="128" height="128">
+        <div class="article-card-body">
+          <h3>Padrões SVG</h3>
+          <p class="article-excerpt">Descarregue as camadas de impressão em SVG, em 4 categorias de combinações de linhas.</p>
+          <span class="tool-lang">Abrir (em francês) →</span>
+        </div>
+      </a>
+      </div>
+    </section>
+    <section class="tools-cat" aria-labelledby="cat-encodage">
+      <h2 class="tools-cat-titre" id="cat-encodage">Codificação</h2>
+      <div class="article-grid">
       <a class="article-card" href="https://anibal-amiot.com/encodeur.html" hreflang="fr">
         <img class="article-cover" src="../../assets/nav-icons/encodeur.png" alt="" width="128" height="128" loading="lazy">
         <div class="article-card-body">
-          <h2>Codificador</h2>
+          <h3>Codificador</h3>
           <p class="article-excerpt">Codificação esteganográfica geométrica por duplo referente, cruz ansada e Jacquard.</p>
           <span class="tool-lang">Abrir (em francês) →</span>
         </div>
       </a>
-    </div>
+      </div>
+    </section>
+    <!-- @outils-categories:end -->
   </div>
 </main>
 </div>
