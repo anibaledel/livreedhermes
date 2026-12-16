@@ -81,8 +81,11 @@ for (const lang of Object.keys(LANGUES)) {
   if (essai && lang === 'es') s = s.replace(/<a class="en-card" href="[^"]*(?:tirage-livree-hermes|tirada-del-yi-king)[^"]*"[\s\S]*?<\/a>/, '');
   if (essai && lang === 'th') s = s.replace('href="https://anibal-amiot.com/th/lexicon/"', 'href="https://anibal-amiot.com/lexique.html"');
   // le contenu propre : sans les zones engendrées ni le <head>
+  // le bloc « À propos » de l'accueil français vit dans includes/accueil-a-propos.html et se pose dans la zone
+  // engendrée @navtiles (après le petit logo) : il fait partie du contenu propre de la page, on le garde
+  const aPropos = (s.match(/<div class="home-apropos">[\s\S]*?\n    <\/div>/) || [''])[0];
   const corps = s.replace(/<head>[\s\S]*?<\/head>/, '')
-    .replace(/<!-- @(header|footer|navtiles|langues|hreflang|head-icons|analytics):start[\s\S]*?<!-- @\1:end -->/g, '');
+    .replace(/<!-- @(header|footer|navtiles|langues|hreflang|head-icons|analytics):start[\s\S]*?<!-- @\1:end -->/g, '') + aPropos;
   // 1. les sections
   const titres = [...corps.matchAll(/<(h[12])[^>]*>/g)].map((m) => m[1]);
   const cartes = corps.indexOf('class="en-cards"');
