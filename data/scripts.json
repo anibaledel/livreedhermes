@@ -2310,8 +2310,8 @@
         "python-flint (0.9.0 lors de la relance)"
       ],
       "statut": {
-        "fr": "script de l'auteur du dépôt 23102265 (version 1.0.0), copié octet pour octet de l'archive publique et relancé le 9 déc. 2026 ; son journal est identique au journal déposé, aux durées par hauteur près. Le fichier ne porte pas d'en-tête SPDX : la licence AGPL v3 est celle de la fiche Zenodo.",
-        "en": "the author's script from deposit 23102265 (version 1.0.0), copied byte for byte from the public archive and rerun on 9 Dec 2026; its log is identical to the deposited log, apart from the per-height durations. The file carries no SPDX header: the AGPL v3 licence is that of the Zenodo record."
+        "fr": "script de l'auteur du dépôt 23102265 (version 1.0.0), copié octet pour octet de l'archive publique (la copie brute du site y ajoute deux lignes de provenance, voir ci-dessous) et relancé le 9 déc. 2026 ; son journal est identique au journal déposé, aux durées par hauteur près. Le fichier ne porte pas d'en-tête SPDX : la licence AGPL v3 est celle de la fiche Zenodo.",
+        "en": "the author's script from deposit 23102265 (version 1.0.0), copied byte for byte from the public archive (the site's raw copy adds two provenance lines, see below) and rerun on 9 Dec 2026; its log is identical to the deposited log, apart from the per-height durations. The file carries no SPDX header: the AGPL v3 licence is that of the Zenodo record."
       },
       "travaux": [
         "log-concavite-hauteur-exacte"
@@ -2323,7 +2323,8 @@
       },
       "sha256": "acac49d8e7e6ed993e52725a4d63ffbdd82baa6cb848a8175082ffb6982b9713",
       "octets": 1300,
-      "raw": "code/raw/verify_h13_16_flint.py"
+      "raw": "code/raw/verify_h13_16_flint.py",
+      "raw_provenance": "dépôt Zenodo 23102265, version 1.0.0"
     },
     {
       "id": "rev226_full_order18",

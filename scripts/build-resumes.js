@@ -120,6 +120,16 @@ const doiUrl = (d) => `https://doi.org/${d}`;
 const urlTravail = (id) => (!fs.existsSync(path.join(ROOT, 'travaux', `${id}.html`)) && fs.existsSync(path.join(ROOT, 'travaux', id, 'index.html'))) ? `${SITE}/travaux/${id}/` : `${SITE}/travaux/${id}.html`;
 const urlScript = (id) => `${SITE}/code/${id}.html`;
 
+// Une copie brute peut porter un en-tête de PROVENANCE (champ `raw_provenance` de data/scripts.json, prompt 483, 15 déc. 2026) : deux lignes de commentaire Python ajoutées après la
+// première ligne (le shebang, s'il y en a un), qui rendent la copie publique différente de l'archive (même octets, sinon : un fichier identique à deux adresses est un doublon pour
+// les moteurs de recherche, et un fichier non HTML ne peut pas porter de canonique). L'ARCHIVE, elle, reste octet pour octet celle du dépôt Zenodo : son SHA-256 est celui de
+// data/scripts.json. Seuls les scripts qui portent le champ sont touchés.
+function avecProvenance(s, buf) {
+  const texte = buf.toString('utf8'), fin = texte.indexOf('\n') + 1, premiere = texte.slice(0, fin);
+  const entete = `# Copie publique du site. Fichier d'origine : ${s.source} (${s.raw_provenance}), ${s.octets} octets, sha256 ${s.sha256}.\n# Hors ces deux lignes de provenance, ce fichier est identique à l'original.\n`;
+  return Buffer.from(premiere.startsWith('#!') ? premiere + entete + texte.slice(fin) : entete + texte, 'utf8');
+}
+
 // les balises citation_* (Google Scholar, Zotero) : celles de la fiche Zenodo de la version, rien d'autre
 function metaCitation(t, url) {
   const f = CZ.fiche(t.doi_version);
@@ -351,7 +361,7 @@ function pageScript(s) {
 <h1>${esc(s.nom)}</h1>
 <p><strong>Auteur</strong> : ${esc(AUTEUR.nom)} (<a href="${ORCID_URL}">ORCID ${AUTEUR.orcid}</a>) · <strong>Statut</strong> : ${esc(s.statut.fr)} · <strong>Durée</strong> : ${duree} (${esc(s.duree.machine.fr)} ; dépend de la machine) · <strong>Licence</strong> : ${esc(s.licence)}</p>
 <p lang="fr"><strong>Rôle</strong> : ${esc(s.role.fr)}</p>
-<p><strong>Commande exacte</strong> (depuis le dossier <code>${esc(s.repertoire)}</code>) : <code>${esc(s.commande)}</code> · <strong>SHA-256</strong> : <code>${s.sha256}</code> (${s.octets} octets) · <strong>Texte brut</strong> : <a href="${SITE}/${s.raw}">${SITE}/${s.raw}</a></p>
+<p><strong>Commande exacte</strong> (depuis le dossier <code>${esc(s.repertoire)}</code>) : <code>${esc(s.commande)}</code> · <strong>SHA-256</strong> : <code>${s.sha256}</code> (${s.octets} octets) · <strong>Texte brut</strong> : <a href="${SITE}/${s.raw}">${SITE}/${s.raw}</a>${s.raw_provenance ? ` (avec deux lignes de provenance après la première ligne ; le fichier d'origine, dont l'empreinte est donnée ici, est l'<a href="${SITE}/${s.source}">archive</a>)` : ''}</p>
 <h2>Sortie attendue</h2>
 <pre class="sortie rs-sortie">${esc(lignes)}</pre>
 <h2>Comptes du texte qu'il reproduit</h2>
@@ -535,7 +545,7 @@ function main() {
     const buf = fs.readFileSync(src);
     const h = crypto.createHash('sha256').update(buf).digest('hex');
     if (h !== s.sha256) echec(`${s.id} : SHA-256 de ${s.source} = ${h}, data/scripts.json dit ${s.sha256}`);
-    raws.set(s.raw, buf);
+    raws.set(s.raw, s.raw_provenance ? avecProvenance(s, buf) : buf);
   }
   for (const [rel, buf] of raws) {
     const abs = path.join(ROOT, rel);

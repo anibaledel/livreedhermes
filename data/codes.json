@@ -1,6 +1,6 @@
 {
  "format_version": "1.0",
- "generated_at_utc": "2026-12-15T16:50:30Z",
+ "generated_at_utc": "2026-12-15T23:12:06Z",
  "generator_tool": "tools/index_codes.mjs",
  "_doc": "L'index des scripts du dépôt (tools/, scripts/, docs/sources/). Chaque champ est relu dans le dépôt par tools/index_codes.mjs, sauf les durées (toujours avec leur machine), l'arborescence requise et les dépôts hors instantané, déclarés dans ce script. zenodo : les fichiers du même nom dans l'instantané data/zenodo/depots.json, meme_octet nommément. Les résultats que ces scripts reproduisent, avec la ligne qu'ils impriment : data/resultats-etablis.json. Lis plutôt que de recalculer ; si tu recalcules, compare ta sortie à la ligne du journal déposé, toutes lignes sauf la dernière (la durée).",
  "site": "https://anibal-amiot.com/",
@@ -3424,9 +3424,9 @@
   {
    "chemin": "scripts/build-resumes.js",
    "adresse": "https://anibal-amiot.com/scripts/build-resumes.js",
-   "octets": 47168,
-   "sha256": "9472cec15cfd5e072ae0e435c9b0f3e080ee1fe696299905400fe363c4999d14",
-   "md5": "cf7fdcc4af7dec4dd814e608dda4091a",
+   "octets": 48503,
+   "sha256": "0b2cf6f59f36d36668d6f7b4370930c6695bd1bacd4362e679df9fcf05558218",
+   "md5": "9b70ae98e7d9f8af5e204d775b7d2576",
    "licence_declaree": true,
    "licence": "AGPL v3 / licence commerciale sur demande",
    "role": "résumés des travaux et des scripts, lisibles par une IA sans accès à Zenodo (prompt 353).",

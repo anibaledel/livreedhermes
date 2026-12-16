@@ -1,4 +1,6 @@
 #!/usr/bin/env python3
+# Copie publique du site. Fichier d'origine : docs/sources/2026-12-09/log-concavite-zenodo-23102265/verify_h13_16_flint.py (dépôt Zenodo 23102265, version 1.0.0), 1300 octets, sha256 acac49d8e7e6ed993e52725a4d63ffbdd82baa6cb848a8175082ffb6982b9713.
+# Hors ces deux lignes de provenance, ce fichier est identique à l'original.
 """Independent exact check of strict interior log-concavity of N_h = B_h - B_{h-1}.
 
 B_0 = x, B_{h+1} = x (1 + B_h)^2.  For each h in [H_MIN, H_MAX], checks
