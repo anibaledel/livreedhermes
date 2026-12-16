@@ -1,6 +1,6 @@
 {
  "format_version": "1.0",
- "generated_at_utc": "2026-12-15T23:12:06Z",
+ "generated_at_utc": "2026-12-16T08:24:42Z",
  "generator_tool": "tools/index_codes.mjs",
  "_doc": "L'index des scripts du dépôt (tools/, scripts/, docs/sources/). Chaque champ est relu dans le dépôt par tools/index_codes.mjs, sauf les durées (toujours avec leur machine), l'arborescence requise et les dépôts hors instantané, déclarés dans ce script. zenodo : les fichiers du même nom dans l'instantané data/zenodo/depots.json, meme_octet nommément. Les résultats que ces scripts reproduisent, avec la ligne qu'ils impriment : data/resultats-etablis.json. Lis plutôt que de recalculer ; si tu recalcules, compare ta sortie à la ligne du journal déposé, toutes lignes sauf la dernière (la durée).",
  "site": "https://anibal-amiot.com/",
@@ -9,7 +9,7 @@
   "recupere_le_utc": "2026-12-14T00:00:00+00:00"
  },
  "comptes": {
-  "scripts": 536,
+  "scripts": 538,
   "sans_licence_declaree": 91,
   "deposes_meme_octet": 34,
   "deposes_octet_different": 9,
@@ -3105,6 +3105,21 @@
    "zenodo": []
   },
   {
+   "chemin": "scripts/build-accueil-applications.js",
+   "adresse": "https://anibal-amiot.com/scripts/build-accueil-applications.js",
+   "octets": 9332,
+   "sha256": "fc05e5a3b06f551745bfae958a306b72423c36f390b17d39d9220d32260569bb",
+   "md5": "c26b25a1f5c33bb8cba0a2c53da0b1ba",
+   "licence_declaree": true,
+   "licence": "© Anibal Edelberto Amiot 2026 — La Livrée d'Hermès — AGPL v3 / licence commerciale sur demande : voir LICENSE",
+   "role": "Les applications sur l'accueil des dix langues autres que le français (prompt 480 suite, 16 décembre 2026) : le même bandeau que l'accueil français, « Lancer les applications » (un bouton sous les boutons du livre), et les trois cartes (…",
+   "lit": [],
+   "ecrit": null,
+   "durees": [],
+   "arborescence_requise": null,
+   "zenodo": []
+  },
+  {
    "chemin": "scripts/build-articles.js",
    "adresse": "https://anibal-amiot.com/scripts/build-articles.js",
    "octets": 9409,
@@ -3351,6 +3366,21 @@
      "source": "contrôle des 7 langues, écriture de assets/musique-chladni-textes.js et des tableaux de relecture"
     }
    ],
+   "arborescence_requise": null,
+   "zenodo": []
+  },
+  {
+   "chemin": "scripts/build-outils-categories.js",
+   "adresse": "https://anibal-amiot.com/scripts/build-outils-categories.js",
+   "octets": 8491,
+   "sha256": "cdd98efe7ed89b7da9d048afd3855e79615baf22b8518e482277984b10e4dd60",
+   "md5": "1c7c18cb1d4e2e67eaa5b78f7e07ae91",
+   "licence_declaree": true,
+   "licence": "© Anibal Edelberto Amiot 2026 — La Livrée d'Hermès — AGPL v3 / licence commerciale sur demande : voir LICENSE",
+   "role": "Les pages Outils des dix langues autres que le français, rangées en quatre catégories comme outils.html (prompt 459, 14 déc.",
+   "lit": [],
+   "ecrit": null,
+   "durees": [],
    "arborescence_requise": null,
    "zenodo": []
   },

@@ -51,7 +51,7 @@
         { "@type": "WebApplication", "name": "Motivi bicolori", "inLanguage": "fr", "url": "https://anibal-amiot.com/bicolore.html" },
         { "@type": "WebApplication", "name": "Motivi bicolori v2", "inLanguage": "fr", "url": "https://anibal-amiot.com/creation-bicolore-v2.html" },
         { "@type": "WebApplication", "name": "Cimatica", "inLanguage": "fr", "url": "https://anibal-amiot.com/chladni.html" },
-        { "@type": "WebApplication", "name": "Sfondo", "inLanguage": "fr", "url": "https://anibal-amiot.com/fonds-ecran.html" },
+        { "@type": "WebApplication", "name": "Sfilata", "inLanguage": "fr", "url": "https://anibal-amiot.com/fonds-ecran.html" },
         { "@type": "WebApplication", "name": "Vedere la propria musica", "inLanguage": "it", "url": "https://anibal-amiot.com/it/see-your-music/" },
         { "@type": "WebApplication", "name": "Galleria di animazioni", "inLanguage": "it", "url": "https://anibal-amiot.com/it/animations/" },
         { "@type": "WebApplication", "name": "360 strati", "inLanguage": "fr", "url": "https://anibal-amiot.com/360-calques.html" },
@@ -87,6 +87,12 @@
     display:grid; grid-template-columns:repeat(3, 1fr); gap:24px;
     max-width:1120px; margin:0 auto;
   }
+  /* @outils-categories-css:start — engendré par scripts/build-outils-categories.js, ne pas éditer ici */
+  .tools-cat{ max-width:1120px; margin:0 auto 36px; }
+  .tools-cat-titre{ font-size:calc(19px + var(--fs-bump)); font-weight:400; color:var(--gold); margin:0 0 14px; padding-bottom:8px; border-bottom:1px solid var(--line); }
+  .article-card h3{ font-size:calc(15.5px + var(--fs-bump)); font-weight:400; margin:0 0 8px; line-height:1.25; color:var(--white); }
+  .article-card:hover h3{ color:var(--gold); }
+  /* @outils-categories-css:end */
   .article-card{
     display:flex; flex-direction:column; height:280px;
     border:1px solid var(--line); text-decoration:none; color:inherit;
@@ -231,99 +237,119 @@
   </div>
 
   <div class="tools-body">
-    <div class="article-grid">
-      <a class="article-card" href="https://anibal-amiot.com/creation-motifs-yi-king.html" hreflang="fr">
-        <img class="article-cover" src="../../assets/nav-icons/creation-motifs.png" alt="" width="128" height="128">
+    <!-- @outils-categories:start — engendré par scripts/build-outils-categories.js, ne pas éditer ici -->
+    <section class="tools-cat" aria-labelledby="cat-son-animations">
+      <h2 class="tools-cat-titre" id="cat-son-animations">Suono e animazioni</h2>
+      <div class="article-grid">
+      <a class="article-card" href="https://anibal-amiot.com/it/see-your-music/">
+        <img class="article-cover" src="../../assets/nav-icons/cymatique.png" alt="" width="128" height="128" loading="lazy">
         <div class="article-card-body">
-          <h2>Creare un motivo</h2>
-          <p class="article-excerpt">Componi i tuoi motivi tessili a partire dalle 60 immagini dello Yi Jing. (pagina in francese)</p>
-        </div>
-      </a>
-      <a class="article-card" href="https://anibal-amiot.com/unified-patterns.html" hreflang="fr">
-        <img class="article-cover" src="../../assets/nav-icons/unified-patterns.png" alt="" width="128" height="128">
-        <div class="article-card-body">
-          <h2>Unified Patterns</h2>
-          <p class="article-excerpt">I 64 motivi degli esagrammi, personalizzabili e scaricabili in alta risoluzione. (pagina in francese)</p>
-        </div>
-      </a>
-      <a class="article-card" href="https://anibal-amiot.com/galerie-patterns-unifies.html" hreflang="fr">
-        <img class="article-cover" src="../../assets/nav-icons/galerie.png" alt="" width="128" height="128">
-        <div class="article-card-body">
-          <h2>Galleria tricolore</h2>
-          <p class="article-excerpt">Motivi unificati, generati dalla miscela di tinte — seleziona un motivo per vedere la sua pavimentazione. (pagina in francese)</p>
-        </div>
-      </a>
-      <a class="article-card" href="https://anibal-amiot.com/galerie-bicolore.html" hreflang="fr">
-        <img class="article-cover" src="../../assets/nav-icons/bicolore.png" alt="" width="128" height="128">
-        <div class="article-card-body">
-          <h2>Galleria bicolore</h2>
-          <p class="article-excerpt">142 motivi bicolori generati dagli assi e chiusi sul cubo — grana di lettura, pavimentazione, esportazione. (pagina in francese)</p>
-        </div>
-      </a>
-      <a class="article-card" href="https://anibal-amiot.com/telechargements.html" hreflang="fr">
-        <img class="article-cover" src="../../assets/nav-icons/motifs-svg.png" alt="" width="128" height="128">
-        <div class="article-card-body">
-          <h2>Motivi SVG</h2>
-          <p class="article-excerpt">Scarica gli strati di stampa in 4 categorie di combinazioni di tratti, in SVG. (pagina in francese)</p>
-        </div>
-      </a>
-      <a class="article-card" href="https://anibal-amiot.com/bicolore.html" hreflang="fr">
-        <img class="article-cover" src="../../assets/nav-icons/bicolore.png" alt="" width="128" height="128">
-        <div class="article-card-body">
-          <h2>Motivi bicolori</h2>
-          <p class="article-excerpt">Componi una cella 12×12, sei livelli, ciascuno con la propria famiglia e la propria tinta. (pagina in francese)</p>
-        </div>
-      </a>
-      <a class="article-card" href="https://anibal-amiot.com/creation-bicolore-v2.html" hreflang="fr">
-        <img class="article-cover" src="../../assets/nav-icons/bicolore.png" alt="" width="128" height="128">
-        <div class="article-card-body">
-          <h2>Motivi bicolori v2</h2>
-          <p class="article-excerpt">La seconda divisione delle diagonali (YA/AY), vocabolario e stati del semi-spostamento — accanto allo strumento v1. (pagina in francese)</p>
+          <h3>Vedere la propria musica</h3>
+          <p class="article-excerpt">Scegli un brano, un file o il microfono: la pagina cerca il motivo di La Livrée d’Hermès il cui spettro è più vicino a quello del suono.</p>
         </div>
       </a>
       <a class="article-card" href="https://anibal-amiot.com/chladni.html" hreflang="fr">
         <img class="article-cover" src="../../assets/nav-icons/cymatique.png" alt="" width="128" height="128">
         <div class="article-card-body">
-          <h2>Cimatica</h2>
+          <h3>Cimatica</h3>
           <p class="article-excerpt">La pavimentazione la cui frequenza spaziale è più vicina al suono che emetti. (pagina in francese)</p>
         </div>
       </a>
       <a class="article-card" href="https://anibal-amiot.com/fonds-ecran.html" hreflang="fr">
         <img class="article-cover" src="../../assets/nav-icons/fond-ecran.png" alt="" width="128" height="128" loading="lazy">
         <div class="article-card-body">
-          <h2>Sfondo</h2>
-          <p class="article-excerpt">Sfondi tessili a schermo intero, reattivi al suono o in modalità meditativa a ritmo regolabile. (pagina in francese)</p>
-        </div>
-      </a>
-      <a class="article-card" href="https://anibal-amiot.com/it/see-your-music/">
-        <img class="article-cover" src="../../assets/nav-icons/cymatique.png" alt="" width="128" height="128" loading="lazy">
-        <div class="article-card-body">
-          <h2>Vedere la propria musica</h2>
-          <p class="article-excerpt">Scegli un brano, un file o il microfono: la pagina cerca il motivo di La Livrée d’Hermès il cui spettro è più vicino a quello del suono.</p>
+          <h3>Sfilata</h3>
+          <p class="article-excerpt">La Sfilata concatena i motivi a schermo intero, al ritmo del suono o di un timer regolabile: scegli una categoria, poi avvia.</p>
         </div>
       </a>
       <a class="article-card" href="https://anibal-amiot.com/it/animations/">
         <img class="article-cover" src="../../assets/nav-icons/fond-ecran.png" alt="" width="128" height="128" loading="lazy">
         <div class="article-card-body">
-          <h2>Galleria di animazioni</h2>
+          <h3>Galleria di animazioni</h3>
           <p class="article-excerpt">Le animazioni delle collezioni di fondi, in sei gruppi: da guardare, visualizzare in anteprima e scaricare in MP4.</p>
+        </div>
+      </a>
+      </div>
+    </section>
+    <section class="tools-cat" aria-labelledby="cat-creation">
+      <h2 class="tools-cat-titre" id="cat-creation">Creazione</h2>
+      <div class="article-grid">
+      <a class="article-card" href="https://anibal-amiot.com/creation-motifs-yi-king.html" hreflang="fr">
+        <img class="article-cover" src="../../assets/nav-icons/creation-motifs.png" alt="" width="128" height="128">
+        <div class="article-card-body">
+          <h3>Creare un motivo</h3>
+          <p class="article-excerpt">Componi i tuoi motivi tessili a partire dalle 60 immagini dello Yi Jing. (pagina in francese)</p>
+        </div>
+      </a>
+      <a class="article-card" href="https://anibal-amiot.com/bicolore.html" hreflang="fr">
+        <img class="article-cover" src="../../assets/nav-icons/bicolore.png" alt="" width="128" height="128">
+        <div class="article-card-body">
+          <h3>Motivi bicolori</h3>
+          <p class="article-excerpt">Componi una cella 12×12, sei livelli, ciascuno con la propria famiglia e la propria tinta. (pagina in francese)</p>
+        </div>
+      </a>
+      <a class="article-card" href="https://anibal-amiot.com/creation-bicolore-v2.html" hreflang="fr">
+        <img class="article-cover" src="../../assets/nav-icons/bicolore.png" alt="" width="128" height="128">
+        <div class="article-card-body">
+          <h3>Motivi bicolori v2</h3>
+          <p class="article-excerpt">La seconda divisione delle diagonali (YA/AY), vocabolario e stati del semi-spostamento — accanto allo strumento v1. (pagina in francese)</p>
         </div>
       </a>
       <a class="article-card" href="https://anibal-amiot.com/360-calques.html" hreflang="fr">
         <img class="article-cover" src="../../assets/nav-icons/impression.png" alt="" width="128" height="128" loading="lazy">
         <div class="article-card-body">
-          <h2>360 strati</h2>
+          <h3>360 strati</h3>
           <p class="article-excerpt">Estrai e scarica gli strati pronti per la stampa. (pagina in francese)</p>
         </div>
       </a>
+      </div>
+    </section>
+    <section class="tools-cat" aria-labelledby="cat-galeries">
+      <h2 class="tools-cat-titre" id="cat-galeries">Gallerie e download</h2>
+      <div class="article-grid">
+      <a class="article-card" href="https://anibal-amiot.com/unified-patterns.html" hreflang="fr">
+        <img class="article-cover" src="../../assets/nav-icons/unified-patterns.png" alt="" width="128" height="128">
+        <div class="article-card-body">
+          <h3>Unified Patterns</h3>
+          <p class="article-excerpt">I 64 motivi degli esagrammi, personalizzabili e scaricabili in alta risoluzione. (pagina in francese)</p>
+        </div>
+      </a>
+      <a class="article-card" href="https://anibal-amiot.com/galerie-patterns-unifies.html" hreflang="fr">
+        <img class="article-cover" src="../../assets/nav-icons/galerie.png" alt="" width="128" height="128">
+        <div class="article-card-body">
+          <h3>Galleria tricolore</h3>
+          <p class="article-excerpt">Motivi unificati, generati dalla miscela di tinte — seleziona un motivo per vedere la sua pavimentazione. (pagina in francese)</p>
+        </div>
+      </a>
+      <a class="article-card" href="https://anibal-amiot.com/galerie-bicolore.html" hreflang="fr">
+        <img class="article-cover" src="../../assets/nav-icons/bicolore.png" alt="" width="128" height="128">
+        <div class="article-card-body">
+          <h3>Galleria bicolore</h3>
+          <p class="article-excerpt">142 motivi bicolori generati dagli assi e chiusi sul cubo — grana di lettura, pavimentazione, esportazione. (pagina in francese)</p>
+        </div>
+      </a>
+      <a class="article-card" href="https://anibal-amiot.com/telechargements.html" hreflang="fr">
+        <img class="article-cover" src="../../assets/nav-icons/motifs-svg.png" alt="" width="128" height="128">
+        <div class="article-card-body">
+          <h3>Motivi SVG</h3>
+          <p class="article-excerpt">Scarica gli strati di stampa in 4 categorie di combinazioni di tratti, in SVG. (pagina in francese)</p>
+        </div>
+      </a>
+      </div>
+    </section>
+    <section class="tools-cat" aria-labelledby="cat-encodage">
+      <h2 class="tools-cat-titre" id="cat-encodage">Codifica</h2>
+      <div class="article-grid">
       <a class="article-card" href="https://anibal-amiot.com/encodeur.html" hreflang="fr">
         <img class="article-cover" src="../../assets/nav-icons/encodeur.png" alt="" width="128" height="128" loading="lazy">
         <div class="article-card-body">
-          <h2>Codificatore</h2>
+          <h3>Codificatore</h3>
           <p class="article-excerpt">Codifica steganografica geometrica con doppio referente, croce ansata e Jacquard. (pagina in francese)</p>
         </div>
       </a>
-    </div>
+      </div>
+    </section>
+    <!-- @outils-categories:end -->
   </div>
 </main>
 <!-- @main:end -->
