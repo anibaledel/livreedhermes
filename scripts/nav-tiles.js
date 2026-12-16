@@ -350,6 +350,12 @@ function htmlNavTiles(rel, prefixe, lang = 'fr', seulementTuiles = false) {
   const collab = CREDIT_COLLAB[lang] || CREDIT_COLLAB.fr;
   const droits = COPYRIGHT_SUFFIX[lang] || COPYRIGHT_SUFFIX.fr;
 
+  // Accueil français seulement : le bloc de texte « À propos » (includes/accueil-a-propos.html, source unique)
+  // se pose juste après le petit logo, avant le crédit. Le texte ne vit plus dans index.html.
+  const aPropos = (rel === 'index.html' && lang === 'fr')
+    ? `\n    <div class="home-apropos">\n${require('fs').readFileSync(require('path').join(__dirname, '..', 'includes', 'accueil-a-propos.html'), 'utf8').replace(/\n$/, '')}\n    </div>`
+    : '';
+
   return `<div class="note">
     ${blocFixes}
 
@@ -362,7 +368,7 @@ function htmlNavTiles(rel, prefixe, lang = 'fr', seulementTuiles = false) {
 
     <div class="center-logo-slot center-logo-slot-bottom">
       <picture><source srcset="${prefixe}assets/logo-static-fixe.png" media="(prefers-reduced-motion: reduce)"><img src="${prefixe}assets/logo-static.gif" alt="La Livrée d'Hermès" width="176" height="176" loading="lazy"></picture>
-    </div>
+    </div>${aPropos}
 
     <div class="credit-line">
       <span>© <span id="credit-year">2026</span> Anibal Edelberto Amiot — ${droits}</span>
