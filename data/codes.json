@@ -1,6 +1,6 @@
 {
  "format_version": "1.0",
- "generated_at_utc": "2026-12-16T10:26:07Z",
+ "generated_at_utc": "2026-12-16T11:16:12Z",
  "generator_tool": "tools/index_codes.mjs",
  "_doc": "L'index des scripts du dépôt (tools/, scripts/, docs/sources/). Chaque champ est relu dans le dépôt par tools/index_codes.mjs, sauf les durées (toujours avec leur machine), l'arborescence requise et les dépôts hors instantané, déclarés dans ce script. zenodo : les fichiers du même nom dans l'instantané data/zenodo/depots.json, meme_octet nommément. Les résultats que ces scripts reproduisent, avec la ligne qu'ils impriment : data/resultats-etablis.json. Lis plutôt que de recalculer ; si tu recalcules, compare ta sortie à la ligne du journal déposé, toutes lignes sauf la dernière (la durée).",
  "site": "https://anibal-amiot.com/",
@@ -9,7 +9,7 @@
   "recupere_le_utc": "2026-12-14T00:00:00+00:00"
  },
  "comptes": {
-  "scripts": 536,
+  "scripts": 538,
   "sans_licence_declaree": 91,
   "deposes_meme_octet": 34,
   "deposes_octet_different": 9,
@@ -3105,6 +3105,21 @@
    "zenodo": []
   },
   {
+   "chemin": "scripts/build-accueil-applications.js",
+   "adresse": "https://anibal-amiot.com/scripts/build-accueil-applications.js",
+   "octets": 9332,
+   "sha256": "fc05e5a3b06f551745bfae958a306b72423c36f390b17d39d9220d32260569bb",
+   "md5": "c26b25a1f5c33bb8cba0a2c53da0b1ba",
+   "licence_declaree": true,
+   "licence": "© Anibal Edelberto Amiot 2026 — La Livrée d'Hermès — AGPL v3 / licence commerciale sur demande : voir LICENSE",
+   "role": "Les applications sur l'accueil des dix langues autres que le français (prompt 480 suite, 16 décembre 2026) : le même bandeau que l'accueil français, « Lancer les applications » (un bouton sous les boutons du livre), et les trois cartes (…",
+   "lit": [],
+   "ecrit": null,
+   "durees": [],
+   "arborescence_requise": null,
+   "zenodo": []
+  },
+  {
    "chemin": "scripts/build-articles.js",
    "adresse": "https://anibal-amiot.com/scripts/build-articles.js",
    "octets": 9409,
@@ -3182,9 +3197,9 @@
   {
    "chemin": "scripts/build-galerie-bicolore-demi-decalage.js",
    "adresse": "https://anibal-amiot.com/scripts/build-galerie-bicolore-demi-decalage.js",
-   "octets": 22754,
-   "sha256": "1f29b957a58950dbaabcd0d6df2396e96e58639cae4c9c449b31d11e7c81ca97",
-   "md5": "e2d0924a6328ccd9417cf0b8ae656fd3",
+   "octets": 24107,
+   "sha256": "9cb67828c192e73e09566c8745a4b0219ac4127c1b72d95e1f1381d6f09f4e5d",
+   "md5": "44b8d8cdf493afb6b647bbd862c6af8f",
    "licence_declaree": true,
    "licence": "© Anibal Edelberto Amiot 2026 — La Livrée d'Hermès — AGPL v3 / licence commerciale sur demande : voir LICENSE",
    "role": "La page « Galerie bicolore à demi-décalage » (galerie-bicolore-demi-decalage.html) : les 256 grilles de data/corpus-256.json (quatre paires de familles de 64, demi-décalage strictement vérifié, DOI 10.5281/zenodo.24396534), lues en deux …",
@@ -3351,6 +3366,21 @@
      "source": "contrôle des 7 langues, écriture de assets/musique-chladni-textes.js et des tableaux de relecture"
     }
    ],
+   "arborescence_requise": null,
+   "zenodo": []
+  },
+  {
+   "chemin": "scripts/build-outils-categories.js",
+   "adresse": "https://anibal-amiot.com/scripts/build-outils-categories.js",
+   "octets": 8491,
+   "sha256": "cdd98efe7ed89b7da9d048afd3855e79615baf22b8518e482277984b10e4dd60",
+   "md5": "1c7c18cb1d4e2e67eaa5b78f7e07ae91",
+   "licence_declaree": true,
+   "licence": "© Anibal Edelberto Amiot 2026 — La Livrée d'Hermès — AGPL v3 / licence commerciale sur demande : voir LICENSE",
+   "role": "Les pages Outils des dix langues autres que le français, rangées en quatre catégories comme outils.html (prompt 459, 14 déc.",
+   "lit": [],
+   "ecrit": null,
+   "durees": [],
    "arborescence_requise": null,
    "zenodo": []
   },
@@ -5445,9 +5475,9 @@
   {
    "chemin": "tools/check_musique_chladni.mjs",
    "adresse": "https://anibal-amiot.com/tools/check_musique_chladni.mjs",
-   "octets": 65670,
-   "sha256": "bbafed7564b41be8a33ff5a63f093be98f0ac0836a76c76be58dc4cddb3004ec",
-   "md5": "a6ae24db5b4b48fa25fe3cb7e8114525",
+   "octets": 65736,
+   "sha256": "a5a306ce81fd9c36ae6e0ddc566eaae6fe0d24f8b724d13032f39678852e0372",
+   "md5": "22dd9d4fc56d8fae4a15ec55d5e08e5e",
    "licence_declaree": true,
    "licence": "AGPL v3 / licence commerciale sur demande : anibaledel@gmail.com",
    "role": "la page musique-chladni.html, dans Chromium, avec un vrai son (un des 7 morceaux fournis) et un faux micro.",
@@ -7783,9 +7813,9 @@
   {
    "chemin": "tools/musique_chladni_donnees.mjs",
    "adresse": "https://anibal-amiot.com/tools/musique_chladni_donnees.mjs",
-   "octets": 13174,
-   "sha256": "56d947f654c222297474f128cf6485c0dd925f1aa39c96fd73bc49fd469ace0d",
-   "md5": "81c13028decf470ddddda80a686b4b59",
+   "octets": 14756,
+   "sha256": "84ef09c548e98c31155d5592e1c5d7a876e9d5bb929efc6cf775e4272a3859ca",
+   "md5": "ad1c0b49e84d058d74c3d2d122f37bd9",
    "licence_declaree": true,
    "licence": "AGPL v3 / licence commerciale sur demande : anibaledel@gmail.com",
    "role": "les données d'ordre 12 de la page « Voir sa musique » (data/musique-chladni-12.json) sont celles du dépôt.",
@@ -9148,9 +9178,9 @@
   {
    "chemin": "tools/verify_musique_chladni.mjs",
    "adresse": "https://anibal-amiot.com/tools/verify_musique_chladni.mjs",
-   "octets": 40344,
-   "sha256": "e244ee3c4174b92663437e9b65d6481f2a74af731e75c8038b57950e8341ed6c",
-   "md5": "ccba7151a36b3ff53fcdad48bec07e21",
+   "octets": 40398,
+   "sha256": "da2acd62b67bb68919a964c0b762a8a6cd0fce1bf6e1e0a3757641e8aa5b7bac",
+   "md5": "4baeffbdab6b81dc9afaa51766ec1c92",
    "licence_declaree": true,
    "licence": "AGPL v3 / licence commerciale sur demande : anibaledel@gmail.com",
    "role": "le moteur de « Voir sa musique » (assets/musique-chladni-moteur.js) fait ce que dit sa consigne.",
