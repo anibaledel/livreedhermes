@@ -21,6 +21,9 @@ const SITE = 'https://anibal-amiot.com';
 const PAGE = 'galerie-bicolore-demi-decalage.html';
 const DIR_SVG = 'assets/galerie-bicolore-demi-decalage';
 const DOI_CONCEPT = '10.5281/zenodo.24396534', DOI_VERSION = '10.5281/zenodo.24396535';
+// le dépôt du catalogue (version 1.0.0 publiée le 16 décembre 2026) : on cite le DOI de concept dans le texte (il mène toujours à la dernière version) et le DOI de version dans la référence complète
+const CAT_CONCEPT = '10.5281/zenodo.25277284', CAT_VERSION = '10.5281/zenodo.25277286';
+const CAT_TITRE = 'Catalogue UP : 111 classes tricolores et 253 classes bicolores à demi-décalage, en trois lectures séparées, avec code et données';
 const esc = (s) => String(s).replace(/[&<>"]/g, (c) => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' }[c]));
 const verifie = process.argv.includes('--verifie');
 const corpus = JSON.parse(fs.readFileSync(path.join(ROOT, 'data/corpus-256.json'), 'utf8'));
@@ -116,10 +119,13 @@ ${es.map(figure).join('\n')}
   const ld = {
     '@context': 'https://schema.org', '@type': 'CollectionPage', '@id': `${url}#page`, url, name: titre, description: desc, inLanguage: 'fr',
     author: { '@id': `${SITE}/a-propos.html#anibal-amiot` }, license: 'https://creativecommons.org/licenses/by-nc/4.0/',
-    isBasedOn: { '@type': 'Dataset', '@id': `https://doi.org/${DOI_CONCEPT}`, name: 'Corpus de 256 grilles unifiées 12×12 (tricolore et lecture binaire) — La Livrée d\'Hermès', url: `https://doi.org/${DOI_CONCEPT}`,
+    isBasedOn: [{ '@type': 'Dataset', '@id': `https://doi.org/${CAT_CONCEPT}`, name: CAT_TITRE, url: `https://doi.org/${CAT_CONCEPT}`, version: '1.0.0', datePublished: '2026-12-16',
+      creator: { '@type': 'Person', '@id': `${SITE}/a-propos.html#anibal-amiot`, name: 'Anibal Edelberto Amiot', url: `${SITE}/a-propos.html`, sameAs: ['https://orcid.org/0009-0002-6414-9448'] },
+      license: 'https://creativecommons.org/licenses/by-nc/4.0/', isAccessibleForFree: true, description: 'Le catalogue de cette galerie : 111 classes tricolores et 253 classes bicolores à demi-décalage, avec le code et les données.' },
+    { '@type': 'Dataset', '@id': `https://doi.org/${DOI_CONCEPT}`, name: 'Corpus de 256 grilles unifiées 12×12 (tricolore et lecture binaire) — La Livrée d\'Hermès', url: `https://doi.org/${DOI_CONCEPT}`,
       description: 'Corpus de référence de 256 grilles tricolores 12×12 (teintes V, M, O) du couple yang / yang_mut : 4 paires de familles × 64 hexagrammes, 128 paires {motif, négatif}, 64 classes à translation torique près ; le décalage (6,6) échange les teintes V et M ; lecture binaire en quatre triangles par case.',
       creator: { '@type': 'Person', '@id': `${SITE}/a-propos.html#anibal-amiot`, name: 'Anibal Edelberto Amiot', url: `${SITE}/a-propos.html`, sameAs: ['https://orcid.org/0009-0002-6414-9448'] },
-      license: 'https://creativecommons.org/licenses/by-nc/4.0/', isAccessibleForFree: true },
+      license: 'https://creativecommons.org/licenses/by-nc/4.0/', isAccessibleForFree: true }],
     isPartOf: { '@id': `${SITE}/#website` },
   };
   const tete = [
@@ -218,8 +224,9 @@ ${figDir}
 ${sections.join('\n')}
 <section class="gb-encadre" aria-labelledby="gb-citer">
   <h2 id="gb-citer">Citer cette galerie</h2>
-  <p>Cette galerie n'a pas de DOI propre. Elle s'appuie sur le corpus de 256 grilles, <a href="https://doi.org/${DOI_CONCEPT}">doi:${DOI_CONCEPT}</a> (toutes versions), version 1.0 : <a href="https://doi.org/${DOI_VERSION}">doi:${DOI_VERSION}</a>, sur le paquet 409, <a href="https://doi.org/10.5281/zenodo.25015733">doi:10.5281/zenodo.25015733</a>, et sur l'article, <a href="https://doi.org/10.5281/zenodo.23991050">doi:10.5281/zenodo.23991050</a>. Un dépôt Zenodo du catalogue complet est en préparation (non publié).</p>
-  <p>Amiot, Anibal Edelberto (2026). Corpus de 256 grilles unifiées 12×12 (tricolore et lecture binaire) — La Livrée d'Hermès (version 1.0). Zenodo. https://doi.org/${DOI_VERSION}</p>
+  <p>Cette galerie n'a pas de DOI propre. Son catalogue est déposé sur Zenodo : <em>${esc(CAT_TITRE)}</em>, <a href="https://doi.org/${CAT_CONCEPT}">doi:${CAT_CONCEPT}</a> (toutes versions), version 1.0.0 : <a href="https://doi.org/${CAT_VERSION}">doi:${CAT_VERSION}</a>. Il s'appuie sur le corpus de 256 grilles, <a href="https://doi.org/${DOI_CONCEPT}">doi:${DOI_CONCEPT}</a> (toutes versions), version 1.0 : <a href="https://doi.org/${DOI_VERSION}">doi:${DOI_VERSION}</a>, sur le paquet 409, <a href="https://doi.org/10.5281/zenodo.25015733">doi:10.5281/zenodo.25015733</a>, et sur l'article, <a href="https://doi.org/10.5281/zenodo.23991050">doi:10.5281/zenodo.23991050</a>.</p>
+  <p>Amiot, Anibal Edelberto (2026). ${esc(CAT_TITRE)} (version 1.0.0). Zenodo. https://doi.org/${CAT_VERSION}</p>
+  <p>Pour le noyau seul : Amiot, Anibal Edelberto (2026). Corpus de 256 grilles unifiées 12×12 (tricolore et lecture binaire) — La Livrée d'Hermès (version 1.0). Zenodo. https://doi.org/${DOI_VERSION}</p>
 </section>
 <p class="gb-licence">Images et textes : CC BY-NC 4.0 ; code : AGPL-3.0-only, licence commerciale sur demande (<a href="licences.html">Licences</a>). © 2026 Anibal Edelberto Amiot.</p>
 </div>
