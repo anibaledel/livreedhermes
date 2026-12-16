@@ -183,9 +183,10 @@ export function blocDeGrilles(id, label, grilles, { spectre = 'trois-teintes', f
 }
 
 /** Les collections d'un ordre, d'après les fichiers d'indices (aucune grille relue). */
-export function definirCollections(ordre, { collections1830, sym12, centrale12 }) {
+export function definirCollections(ordre, { collections1830, sym12, centrale12, exclus12 }) {
   // ordre 12 : les 272 grilles lisibles se séparent en deux ensembles disjoints de 136 (deux miroirs ; symétrie centrale à 180° seule)
-  if (ordre === 12) return [{ id: 'bi', indices: sym12.indices.slice() }, { id: 'ce', indices: centrale12.indices.slice() }];
+  // « bi » : les deux miroirs, moins les grilles qui ne vérifient pas le demi-décalage strict (data/musique-chladni/exclus-demi-decalage-12.json, 16 déc. 2026) : 136 → 128
+  if (ordre === 12) { const hors = new Set(exclus12 ? exclus12.indices : []); return [{ id: 'bi', indices: sym12.indices.filter((i) => !hors.has(i)) }, { id: 'ce', indices: centrale12.indices.slice() }]; }
   const c = collections1830[String(ordre)], groupes = Object.keys(c), nom = (k) => k.replace(`o${ordre}-`, '');
   const prefixes = groupes.filter((k) => /^p\d+$/.test(nom(k))).sort(), autres = groupes.filter((k) => !/^p\d+$/.test(nom(k)));
   const ordreAutres = ['b1971128', 'b16012838', 'b3016090', 'f613', 'f18', 'fpilote'];
