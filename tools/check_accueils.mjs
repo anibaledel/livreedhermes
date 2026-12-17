@@ -52,9 +52,7 @@ const PARUES = new Set(LIVRES.filter((l) => l.pret).map((l) => l.code));
 const pdfUrlDe = (lang) => { const l = LIVRES.find((x) => x.code === lang); return l.externe ? l.pdfUrl : l.pdf; };
 const MODELE = {
   'le livre': destination('fr/livre/index.html', ['fr/livre/']),
-  // Le PDF de la langue quand son édition est parue ; tant qu'elle est « en préparation » (scripts/livres.js :
-  // PDF et pages déposés ou non), l'accueil offre le PDF anglais, comme le dit son bouton (prompt 198).
-  'le PDF': (lang) => [pdfUrlDe(PARUES.has(lang) ? lang : 'en')],
+  // (la destination « le PDF » est retirée : le téléchargement du PDF du livre n'est plus proposé sur les accueils, 2026-12)
   'le tirage': destination('tirage-livree-hermes.html', ['tirage-livree-hermes.html']),
   'les hexagrammes': destination('hexagrammes/index.html', ['hexagrammes/', 'en/hexagrams/']),
   'le lexique': destination('lexique.html', ['lexique.html']),
