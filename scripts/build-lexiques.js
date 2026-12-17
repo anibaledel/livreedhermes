@@ -43,6 +43,27 @@ const SITE = 'https://anibal-amiot.com';
 
 const ech = (s) => String(s)
   .replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;');
+// La mention « traduit par IA » du pied (même gabarit que includes/footer-<langue>.html), pour les pages du lexique qui ont leur propre pied.
+// en, es, th ont une page de contact traduite ; les autres langues renvoient vers la page française.
+const IA = {
+  en: ['Translation produced by AI — to report corrections, use the ', 'contact page', ''],
+  es: ['Traducción hecha con IA — para señalar correcciones, use la ', 'página de contacto', ''],
+  th: ['แปลโดย AI — แจ้งการแก้ไขได้ที่', 'หน้าติดต่อ', ''],
+  zh: ['翻译由 AI 完成 — 如需反馈更正，请通过', '联系页面', '（法语）'],
+  ru: ['Перевод выполнен ИИ — об исправлениях сообщайте через ', 'страницу контактов', ' (на французском)'],
+  pt: ['Tradução feita com IA — para assinalar correções, use a ', 'página de contacto', ' (em francês)'],
+  hi: ['अनुवाद AI द्वारा किया गया है — सुधार बताने के लिए ', 'संपर्क पृष्ठ', ' (फ़्रेंच में) का उपयोग करें'],
+  de: ['Übersetzung durch KI erstellt — Korrekturen bitte über die ', 'Kontaktseite', ' (auf Französisch) melden'],
+  it: ["traduzione fatta con l'IA — per segnalare correzioni, usare la ", 'pagina di contatto', ' (in francese)'],
+  ja: ['翻訳は AI によるものです — 訂正の連絡は', '連絡先ページ', '（フランス語）から'],
+};
+function mentionIA(code, htmlLang) {
+  const m = IA[code]; if (!m) return '';
+  const href = versLaLangue('https://anibal-amiot.com/contact.html', htmlLang);
+  const fr = /contact\.html$/.test(href) ? ' hreflang="fr"' : '';
+  return `\n    <span class="credit-sep">·</span>\n    <span>${ech(m[0])}<a href="${href}"${fr}>${ech(m[1])}</a>${ech(m[2])}</span>`;
+}
+
 // Le JSON-LD est du JSON dans du HTML : </script> dans une chaîne fermerait
 // la balise. JSON.stringify ne s'en occupe pas, nous si.
 const json = (v) => JSON.stringify(v, null, 2).replace(/<\//g, '<\\/');
@@ -238,7 +259,7 @@ ${L.questions.map((q) => `      <details class="faq-item">
 ${L.nav.map(([nom, href]) => `    <a class="site-nav-btn" href="${versLaLangue(href, L.code)}">${ech(nom)}</a>`).join('\n')}
   </div>
   <div class="credit-line">
-    <span>${ech(L.credit)}</span>
+    <span>${ech(L.credit)}</span>${mentionIA(Object.keys(LANGUES).find((c) => hreflangDeCode(c) === L.code), L.code)}
   </div>
   <div class="footer-title-logo">
     <img src="${prof}assets/title-logo-footer.png" alt="La Livrée d'Hermès" width="264" height="65" loading="lazy">

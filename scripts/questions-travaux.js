@@ -147,6 +147,8 @@ function pageQuestions(t) {
 <main id="contenu">
 <div class="profile-body"><div class="profile-section">
 <h1>Questions sur « ${C.esc(t.titre.fr)} »</h1>
+<!-- @langues:start — engendré depuis scripts/langues.js, ne pas éditer ici (voir scripts/build-header.js) -->
+<!-- @langues:end -->
 <p><strong>Auteur</strong> : ${C.esc(C.AUTEUR.nom)} (<a href="${C.ORCID_URL}">ORCID ${C.AUTEUR.orcid}</a>) · <strong>Travail</strong> : <a href="${C.urlTravail(t.id)}">${C.esc(t.titre.fr)}</a> (${C.esc(t.statut.fr)}) · <strong>Dépôt Zenodo (DOI)</strong> : ${doi ? C.lienDoi(doi) : 'aucun'} · ${t.questions.length} questions, une par énoncé. Chaque réponse porte son statut (prouvé dans l'article, reproduit par un script et la date, rappelé d'un autre travail, rapporté, ouvert). Ce qui manque est signalé « à compléter par l'auteur » sur la page du travail.</p>
 ${fr}
 <hr>
