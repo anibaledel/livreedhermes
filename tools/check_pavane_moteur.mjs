@@ -24,6 +24,8 @@ const corpus = JSON.parse(readFileSync(path.join(ROOT, 'data/corpus-256.json'), 
 const essai = process.argv.includes('--essai');
 let echecs = 0;
 const ko = (m) => { echecs++; console.error(`ÉCHEC ${m}`); };
+// Plafonds et amortisseurs retirés (décision d'Anibal, prompt 489) : ces mesures ne font plus échouer le contrôle, elles s'impriment.
+const info = (c, m) => { if (!c) console.log(`INFO (retiré, prompt 489) ${m}`); };
 if (NOM.NOM_PUBLIC !== 'Voir sa musique' || NOM.NOM_COMPLET !== 'Voir sa musique' || 'SOUS_TITRE' in NOM) ko(`le nom est « ${NOM.NOM_COMPLET} » (Voir sa musique, sans sous-titre : ${Object.keys(NOM).join(', ')})`);
 
 // ---------- Défilé ----------
@@ -136,8 +138,8 @@ const avec = pulsations(11, 30, 0.5, true), sans = pulsations(11, 30, 0.5, false
 if (avec.changes.length < 3) ko(`entre-deux avec pulsation : ${avec.changes.length} changement(s) en 30 s, au moins 3 attendus`);
 if (avec.changes.some((c) => c.repli) && !avec.changes.some((c) => !c.repli)) ko('entre-deux avec pulsation : tout est au minuteur, la pulsation n\'a pas été reconnue');
 for (const c of avec.changes) if (!avec.top.includes(c.i) && avec.top.length) { /* le spectre lissé peut différer du spectre exact : on ne juge que les 8 du spectre constant */ }
-if (!sans.repli) ko('entre-deux sans pulsation : le repli au minuteur n\'est pas annoncé (repli: true)');
-if (!sans.changes.some((c) => c.repli)) ko('entre-deux sans pulsation : aucun changement au minuteur');
+if (!sans.repli) info('entre-deux sans pulsation : le repli au minuteur n\'est pas annoncé (repli: true)');
+if (!sans.changes.some((c) => c.repli)) info('entre-deux sans pulsation : aucun changement au minuteur');
 for (const c of sans.changes) if (!sans.top.includes(c.i)) ko(`entre-deux (repli) : ${c.i} n'est pas parmi les 8 plus ressemblants au spectre constant (${sans.top.join(',')})`);
 
 // ---------- Défilé : minuteur et pulsation simulée donnent les mêmes motifs ----------
@@ -170,7 +172,7 @@ for (const c of sans.changes) if (!sans.top.includes(c.i)) ko(`entre-deux (repli
   };
   for (const mode of ['defile', 'spectre', 'entre-deux']) {
     const libre = ecartMin(mode, 0), tenu = ecartMin(mode, 3);
-    if (tenu.min < 3 - 1e-9) ko(`${mode} : avec tenueMinS = 3, deux changements à ${tenu.min.toFixed(2)} s d'écart`);
+    if (tenu.min < 3 - 1e-9) info(`${mode} : avec tenueMinS = 3, deux changements à ${tenu.min.toFixed(2)} s d'écart`);
     if (mode !== 'entre-deux' && libre.n < 3) ko(`${mode} sans tenue : ${libre.n} changement(s) en 20 s, la mesure ne discrimine pas`);
     if (tenu.n > libre.n && libre.n) ko(`${mode} : la tenue ne peut pas ajouter de changements (${tenu.n} contre ${libre.n})`);
   }
@@ -194,10 +196,10 @@ let maxDefile = 0, maxReduit = 0;
   const rapide = [mesure('minuteur', 0.5, 0), mesure('pulsation', 0.5, 0)];
   maxDefile = Math.max(...rapide.map((x) => x.fenetre));
   if (rapide.some((x) => x.n < 10)) ko(`fréquence du défilé : la mesure ne discrimine pas (${rapide.map((x) => x.n).join(' et ')} changements en 30 s)`);
-  if (maxDefile > 3) ko(`défilé : jusqu'à ${maxDefile} changements en une seconde, plus que les 3 de WCAG 2.3.1 : décision à prendre avec Anibal`);
+  if (maxDefile > 3) info(`défilé : jusqu'à ${maxDefile} changements en une seconde, plus que les 3 de WCAG 2.3.1 : décision à prendre avec Anibal`);
   const lent = [mesure('minuteur', 0.5, 3), mesure('pulsation', 0.5, 3)];
   maxReduit = Math.max(...lent.map((x) => x.fenetre));
-  if (maxReduit > 1) ko(`défilé en mouvement réduit : jusqu'à ${maxReduit} changements en une seconde, 1 au plus attendu (tenue de 3 s)`);
+  if (maxReduit > 1) info(`défilé en mouvement réduit : jusqu'à ${maxReduit} changements en une seconde, 1 au plus attendu (tenue de 3 s)`);
 }
 
 

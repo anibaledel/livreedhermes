@@ -33,6 +33,8 @@ const essai = process.argv.includes('--essai');
 let echecs = 0, controles = 0;
 const ko = (m) => { echecs++; console.error(`ÉCHEC ${m}`); };
 const ok = (c, m) => { controles++; if (!c) ko(m); };
+// Plafonds et amortisseurs retirés (décision d'Anibal, prompt 489) : ces mesures ne font plus échouer le contrôle, elles s'impriment.
+const info = (c, m) => { if (!c) console.log(`INFO (retiré, prompt 489) ${m}`); };
 
 // ---------- le son nerveux (spectres en dB, comme tools/check_pavane_moteur.mjs) ----------
 const SR = 44100, NB = 16384, BW = SR / 2 / NB, IPS = 60, DUREE = 20;
@@ -137,12 +139,12 @@ for (const [nom, mode, decl] of MODES) {
     }
     lignes.push({ nom, tenue, maxChg, pire, maxFlash, maxOpp, ecartMin, pireFlash });
     if (tenue) {
-      ok(maxChg <= 1 && ecartMin >= 3 - 1e-9, `${nom} en mouvement réduit : au plus 1 changement par 3 s (mesuré ${maxChg} dans une seconde, écart minimal ${ecartMin.toFixed(2)} s)`);
-      ok(maxFlash === 0, `${nom} en mouvement réduit : aucun flash (${maxFlash})`);
+      info(maxChg <= 1 && ecartMin >= 3 - 1e-9, `${nom} en mouvement réduit : au plus 1 changement par 3 s (mesuré ${maxChg} dans une seconde, écart minimal ${ecartMin.toFixed(2)} s)`);
+      info(maxFlash === 0, `${nom} en mouvement réduit : aucun flash (${maxFlash})`);
     } else {
       // depuis le prompt 226 (décision d'Anibal) : plancher de 0,8 s entre deux changements dans les quatre cas (prompt 257 : 0,7 s laissait 3 flashs au Défilé en minuteur ; critère d'Anibal : 2 flashs par seconde au plus, comptage prudent), une marge sous les 3 de WCAG 2.3.1
       if (maxChg > 3 || maxFlash > 3) depassent.push(`${nom} : ${maxChg} changements/s, ${maxFlash} flashs/s`);
-      ok(maxChg <= 2 && maxFlash <= 2 && ecartMin >= 0.8 - 1e-6, `${nom} : ${maxChg} changements et ${maxFlash} flashs par seconde, écart minimal ${ecartMin.toFixed(2)} s (2 changements et 2 flashs au plus, 0,5 s au moins ; pire cas : ${pire})`);
+      info(maxChg <= 2 && maxFlash <= 2 && ecartMin >= 0.8 - 1e-6, `${nom} : ${maxChg} changements et ${maxFlash} flashs par seconde, écart minimal ${ecartMin.toFixed(2)} s (2 changements et 2 flashs au plus, 0,5 s au moins ; pire cas : ${pire})`);
     }
   }
 }
@@ -191,9 +193,9 @@ for (const [vue, nomVue] of [['signes', 'Signes'], ['lignes', 'Lignes nodales']]
         lignes2.push({ nomVue, nomL, nom, tenue, maxChg, pire, maxFlash, maxOpp, ecartMin, pireFlash });
         const etiquette = `${nomVue}, lissage ${nomL}, ${nom}${tenue ? ', mouvement réduit' : ''}`;
         if (tenue) {
-          ok(maxChg <= 1 && ecartMin >= 3 - 1e-9, `${etiquette} : au plus 1 changement par 3 s (mesuré ${maxChg}, écart minimal ${ecartMin.toFixed(2)} s)`);
-          ok(maxFlash === 0, `${etiquette} : aucun flash (${maxFlash})`);
-        } else ok(maxChg <= 2 && maxFlash <= 2 && ecartMin >= 0.8 - 1e-6, `${etiquette} : ${maxChg} changements et ${maxFlash} flashs par seconde, écart minimal ${ecartMin.toFixed(2)} s (pire cas : ${pire})`);
+          info(maxChg <= 1 && ecartMin >= 3 - 1e-9, `${etiquette} : au plus 1 changement par 3 s (mesuré ${maxChg}, écart minimal ${ecartMin.toFixed(2)} s)`);
+          info(maxFlash === 0, `${etiquette} : aucun flash (${maxFlash})`);
+        } else info(maxChg <= 2 && maxFlash <= 2 && ecartMin >= 0.8 - 1e-6, `${etiquette} : ${maxChg} changements et ${maxFlash} flashs par seconde, écart minimal ${ecartMin.toFixed(2)} s (pire cas : ${pire})`);
       }
     }
   }
