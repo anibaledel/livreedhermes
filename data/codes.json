@@ -1,6 +1,6 @@
 {
  "format_version": "1.0",
- "generated_at_utc": "2026-12-17T14:09:43Z",
+ "generated_at_utc": "2026-12-17T14:27:00Z",
  "generator_tool": "tools/index_codes.mjs",
  "_doc": "L'index des scripts du dépôt (tools/, scripts/, docs/sources/). Chaque champ est relu dans le dépôt par tools/index_codes.mjs, sauf les durées (toujours avec leur machine), l'arborescence requise et les dépôts hors instantané, déclarés dans ce script. zenodo : les fichiers du même nom dans l'instantané data/zenodo/depots.json, meme_octet nommément. Les résultats que ces scripts reproduisent, avec la ligne qu'ils impriment : data/resultats-etablis.json. Lis plutôt que de recalculer ; si tu recalcules, compare ta sortie à la ligne du journal déposé, toutes lignes sauf la dernière (la durée).",
  "site": "https://anibal-amiot.com/",
@@ -9,7 +9,7 @@
   "recupere_le_utc": "2026-12-14T00:00:00+00:00"
  },
  "comptes": {
-  "scripts": 538,
+  "scripts": 539,
   "sans_licence_declaree": 91,
   "deposes_meme_octet": 34,
   "deposes_octet_different": 9,
@@ -3305,9 +3305,9 @@
   {
    "chemin": "scripts/build-lexiques.js",
    "adresse": "https://anibal-amiot.com/scripts/build-lexiques.js",
-   "octets": 16295,
-   "sha256": "5110876bd62b8bc9a2665ace2503fba04556cb2124738c2c267e17570b89d3df",
-   "md5": "7e30d85bdbdbfbc8cde8862ad885c92c",
+   "octets": 18340,
+   "sha256": "11cbd354ff5b0374c64420d265fc3e08b700b65b4dd10ef48e4a10332f6fdfc6",
+   "md5": "a3f76e278baaa691da3f847788e3b5ce",
    "licence_declaree": false,
    "licence": null,
    "role": "engendre les lexiques traduits depuis data/lexiques_traduits.json.",
@@ -4059,9 +4059,9 @@
   {
    "chemin": "scripts/langues.js",
    "adresse": "https://anibal-amiot.com/scripts/langues.js",
-   "octets": 46468,
-   "sha256": "b6b3b6ecfc9dff45d0ba5fd5c86c23dd1f1a1e50f9a189d40115ce1482c61cb6",
-   "md5": "d53373b781038f1bb30ecf11e6efa291",
+   "octets": 46943,
+   "sha256": "eadf0809da108ee746534e227c0bd87ce78a02ed6c3941e39b5f15c92ad481f6",
+   "md5": "8d9890cd25903872ab1ca2eff28936d7",
    "licence_declaree": false,
    "licence": null,
    "role": "source unique des groupes de traduction du site.",
@@ -4177,9 +4177,9 @@
   {
    "chemin": "scripts/questions-langues.js",
    "adresse": "https://anibal-amiot.com/scripts/questions-langues.js",
-   "octets": 9972,
-   "sha256": "36d11a7352a1b3ce6cc6ea619583b242563391438d281dd9588df3cb417bb1cb",
-   "md5": "e003f25a18dd85b8ae4298160a1e6464",
+   "octets": 10109,
+   "sha256": "ce2172002cf2634c7751ad625febd7f471fffb9de7275ebac479bd8dcfab78a7",
+   "md5": "b6aa36228ef6e3551770b8140947024f",
    "licence_declaree": true,
    "licence": "SPDX-License-Identifier: AGPL-3.0-only",
    "role": "Copyright (C) 2026 Anibal Edelberto Amiot Date des travaux : 9 décembre 2026 questions-langues.js — les pages de questions en espagnol et en thaï : es/preguntas/<id>.html et th/questions/<id>.html.",
@@ -4192,9 +4192,9 @@
   {
    "chemin": "scripts/questions-travaux.js",
    "adresse": "https://anibal-amiot.com/scripts/questions-travaux.js",
-   "octets": 19748,
-   "sha256": "d022b7c6636356cfe26d8c412e141c71cee52083a3a6eda943006b23bdb03727",
-   "md5": "ff7182791404503dbc2544363f7144bd",
+   "octets": 19885,
+   "sha256": "caa0181e41056c02ad774a6706c32b1598c30bad9b4cee60a6ad056a9d14838d",
+   "md5": "06d4a5af52c4a65ada2d74907b27128b",
    "licence_declaree": true,
    "licence": "SPDX-License-Identifier: AGPL-3.0-only",
    "role": "Copyright (C) 2026 Anibal Edelberto Amiot Date des travaux : 4 décembre 2026 questions-travaux.js — questions et mots-clés des travaux (prompts 368 et 370) : pages /travaux/<id>-questions.html, /travaux/questions.html, /travaux/mots-cles…",
@@ -8219,6 +8219,21 @@
     "carres-ordre-6"
    ],
    "ecrit": [],
+   "durees": [],
+   "arborescence_requise": null,
+   "zenodo": []
+  },
+  {
+   "chemin": "tools/poser_rangee_langues.py",
+   "adresse": "https://anibal-amiot.com/tools/poser_rangee_langues.py",
+   "octets": 1828,
+   "sha256": "0c1412b11a72ee5faada0e084eb561d05d906a02de2bc299067ad2cd28f45164",
+   "md5": "a904e5649f8115f39bd1aea1c7699817",
+   "licence_declaree": true,
+   "licence": "© Anibal Edelberto Amiot 2026 — La Livrée d'Hermès. AGPL v3 / licence commerciale sur demande : voir LICENSE",
+   "role": "pose le marqueur @langues (vide) juste après le <h1> des pages qui doivent porter la rangée « Autres langues » (scripts/langues.js : toute page qui a une jumelle) et ne l'ont pas encore.",
+   "lit": [],
+   "ecrit": null,
    "durees": [],
    "arborescence_requise": null,
    "zenodo": []

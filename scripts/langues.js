@@ -446,6 +446,10 @@ for (const g of GROUPES) {
 const BLOC_PAR_FICHIER = new Map(
   GROUPES.flatMap((g) => g.pages.map(([, , fichier]) => [fichier, hreflangDe(g)])));
 
+// Toute page qui a au moins une jumelle porte la rangée « Autres langues » (décision d'Anibal, prompt 492, 17 décembre 2026) : elle liste les jumelles
+// de son groupe, ni plus ni moins. Les pages qui ne portent pas encore le marqueur @langues le reçoivent de tools/poser_rangee_langues.py.
+for (const g of GROUPES) if (g.pages.length > 1) g.rangee = true; // y compris les groupes qui la refusaient (outils, recherche, tirage, Voir sa musique, questions, chapitres)
+
 // Vue pour build-header.js : fichier -> la rangée visible à poser, ou rien.
 // Elle liste les AUTRES langues, comme les pages du livre : une page ne se
 // propose pas elle-même. Le hreflang, lui, liste tout y compris la page —

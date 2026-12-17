@@ -92,6 +92,8 @@ function pageQuestionsL(t, l) {
 <main id="contenu">
 <div class="profile-body"><div class="profile-section">
 <h1>${C.esc(L.h1(titre))}</h1>
+<!-- @langues:start — engendré depuis scripts/langues.js, ne pas éditer ici (voir scripts/build-header.js) -->
+<!-- @langues:end -->
 <p><strong>${L.autor}</strong> : ${C.esc(C.AUTEUR.nom)} (<a href="${C.ORCID_URL}">ORCID ${C.AUTEUR.orcid}</a>) · <strong>${L.trabajo}</strong> : <a href="${C.urlTravail(t.id)}" hreflang="fr">${C.esc(titre)} (fr)</a> · <strong>${L.deposito}</strong> : ${doi ? C.lienDoi(doi) : L.sin}</p>
 <p class="rs-corpus">${L.aviso}</p>
 ${cuerpo}
