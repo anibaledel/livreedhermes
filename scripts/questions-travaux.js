@@ -139,7 +139,7 @@ function pageQuestions(t) {
   const en = parThemes(t).map((g) => `<h2>${C.esc(g.theme.en)}</h2>\n${g.qs.map((q) => blocQuestion(t, q, 'en')).join('\n')}`).join('\n');
   const ldObj = {
     '@context': 'https://schema.org', '@type': 'FAQPage', '@id': url, url, name: `Questions sur ${t.titre.fr}`, inLanguage: ['fr', 'en'], author: C.auteurLd, about: C.urlTravail(t.id),
-    ...(doi ? { identifier: C.doiUrl(doi) } : {}), license: 'https://creativecommons.org/licenses/by/4.0/', isAccessibleForFree: true,
+    ...(doi ? { identifier: C.doiUrl(doi) } : {}), license: 'https://creativecommons.org/licenses/by-nc/4.0/', isAccessibleForFree: true,
     mainEntity: t.questions.map((q) => ({ '@type': 'Question', name: q.q.fr, answerCount: 1, acceptedAnswer: { '@type': 'Answer', text: q.r.fr } })),
   };
   return `${C.DOCTYPE(`Questions : ${t.titre.fr} — Anibal Amiot`, desc, url, '', require('./langues.js').GROUPES.some((g) => g.pages.some(([, , f]) => f === `travaux/${t.id}-questions.html`)))}
