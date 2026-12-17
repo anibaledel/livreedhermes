@@ -499,7 +499,7 @@ export function creerSuiviPulsation({ tolerance = 0.18, minAttaques = 6, bpmMin 
     const moy = (temps[temps.length - 1] - temps[0]) / (temps.length - 1); // robuste à un tremblement symétrique ; la médiane l'est aux attaques manquantes ou en trop
     let meilleur = null;
     for (const p of [med, med / 2, med * 2, moy, moy / 2, moy * 2]) {
-      const bpm = 60 / p; if (bpm < bpmMin || bpm > bpmMax) continue;
+      const bpm = 60 / p; if (!(p > 0) || bpm < bpmMin || bpm > bpmMax) continue;
       const ph = phaseDe(p); let bon = 0; for (const t of temps) if (ecart(t, p, ph) <= tolerance) bon++;
       const score = bon / temps.length;
       if (score >= part && (!meilleur || score > meilleur.score + 1e-9 || (Math.abs(score - meilleur.score) < 1e-9 && p > meilleur.periode))) meilleur = { periode: p, score, phase: ph };
@@ -527,7 +527,7 @@ export function suivreTeinte(db, sampleRate, teinte) {
   for (let i = Math.floor(100 / bw); i < Math.floor(5000 / bw) && i < n; i++) { const m = db[i] > -200 ? Math.pow(10, db[i] / 20) : 0; sw += m; sf += m * i * bw; }
   if (sw <= 1e-6) return teinte;
   const cible = Math.min(1, Math.max(0, Math.log2(sf / sw / 200) / Math.log2(5000 / 200))) * 300;
-  return teinte + Math.max(-3, Math.min(3, (cible - teinte) * 0.04));
+  return teinte + (cible - teinte) * 0.04; // plus de pente limitée à ±3° par image (prompt 489)
 }
 
 // ---------- le pilotage ----------
@@ -561,11 +561,10 @@ export const VUES = Object.freeze(['signes', 'lignes', 'pavage']);
  * « Quand » : à chaque attaque, ou — si une pulsation régulière est détectée — à chaque temps ou toutes les
  * 4 pulsations. `calme` allonge le fondu et la tenue (réduire les changements rapides).
  */
-export function creerPilote(bloc, { mode = MODES.IMAGE, hysteresis = 0.07, tenueMin = 8, fondu = 0.3, calme = false, pulsation = PULSATIONS.ATTAQUE, facteurOctave = 4, fenetreImage = 0, maxChangementsParSeconde = Infinity } = {}) {
+export function creerPilote(bloc, { mode = MODES.IMAGE, hysteresis = 0, tenueMin = 0, fondu = 0, calme = false, pulsation = PULSATIONS.ATTAQUE, facteurOctave = 4, fenetreImage = 0 } = {}) { // hystérésis, tenue minimale et fondu retirés par défaut, et plus de plafond de changements par seconde (prompt 489)
   let courant = 0, ancien = -1, precedent = -1, tenue = 1e9, tChange = -1e9, noteOrbite = -1, etapeOrbite = 0;
   const meilleurs = new Map(); // cercle -> le motif de plus grande amplitude à ce cercle (mode « octaves »)
-  const etat = { mode, hysteresis, tenueMin, fondu, calme, pulsation, facteurOctave, fenetreImage, maxChangementsParSeconde };
-  const changes = []; // les instants des derniers changements : plafond de changements par seconde (mode VJ en plein écran : sécurité photosensible) // fenetreImage : secondes de moyenne du spectre avant l'appariement, mode « image » seulement (0 = aucune)
+  const etat = { mode, hysteresis, tenueMin, fondu, calme, pulsation, facteurOctave, fenetreImage };
   const histo = []; // les vecteurs des `fenetreImage` dernières secondes : { t, v }
   const suivi = creerSuiviPulsation();
   const facteur = () => (etat.calme ? 3 : 1);
@@ -576,7 +575,7 @@ export function creerPilote(bloc, { mode = MODES.IMAGE, hysteresis = 0.07, tenue
     if (suivi.ecartAuTemps(t) > 0.25) return false;
     return etat.pulsation === PULSATIONS.QUATRE ? t - tChange >= 3.5 * e.periode : true;
   };
-  const aller = (j, t) => { if (j === courant || j < 0) return false; while (changes.length && changes[0] <= t - 1) changes.shift(); if (changes.length >= etat.maxChangementsParSeconde) return false; changes.push(t); ancien = courant; precedent = courant; courant = j; tenue = 0; tChange = t; return true; };
+  const aller = (j, t) => { if (j === courant || j < 0) return false; ancien = courant; precedent = courant; courant = j; tenue = 0; tChange = t; return true; };
   return {
     etat,
     pulsation() { return suivi.etat(); },
@@ -654,7 +653,7 @@ export function creerGainAuto(options = {}) {
     gain() { return gain; },
     plancher() { return plancher; },
     /** Le seuil de silence, à comparer à la norme du vecteur lissé (déjà après gain). */
-    seuil() { return plancher === null ? SEUIL_ENERGIE : Math.max(SEUIL_ENERGIE, P.facteurBruit * plancher * gain); },
+    seuil() { return SEUIL_ENERGIE; }, // plus de seuil de silence relatif au bruit appris (retiré, prompt 489) ; reste le plancher absolu SEUIL_ENERGIE
     reinitialiser() { gain = 1; plancher = null; crete = 0; buf.length = 0; },
     observer(brut) {
       const natif = norme(brut) / gain;
@@ -667,7 +666,7 @@ export function creerGainAuto(options = {}) {
       }
       if (buf.length < N) return; // pendant l'apprentissage (2 s), le gain ne bouge pas : un bruit de fond ne doit pas être amplifié avant d'être reconnu
       const audible = plancher === null ? crete > 1e-7 : crete > P.facteurBruit * plancher;
-      if (audible) { const cible = Math.min(gainMax, Math.max(1, P.cible / crete)); gain = cible < gain ? cible : Math.min(cible, gain * P.montee); }
+      if (audible) { const cible = Math.min(gainMax, Math.max(1, P.cible / crete)); gain = cible; } // plus de montée limitée à 5 % par image (prompt 489)
     },
   };
 }
@@ -687,22 +686,17 @@ export const PRESETS_REACTIVITE = Object.freeze({ normal: 0.5, micro: 0.8 });
  * Le mode VJ : des réglages plus vifs, choisis explicitement par l'utilisateur (jamais par défaut, jamais en contournant la préférence système de réduction des
  * mouvements). `maxChangementsParSeconde` : plafond de changements de motif en plein écran et en projection (sécurité photosensible, règle des trois flashs par seconde).
  */
-export const REGLAGES_VJ = Object.freeze({ intervalleMin: 0.12, hysteresis: 0.03, tenueMin: 3, fondu: 0.12, lissage: 0.7, maxChangementsParSeconde: 3, maxFlashsParSeconde: 3 });
+export const REGLAGES_VJ = Object.freeze({ intervalleMin: 0.12, hysteresis: 0.03, tenueMin: 3, fondu: 0.12, lissage: 0.7 }); // plus de plafond de changements ni de flashs par seconde (prompt 489)
 
-/** Un limiteur de N événements par seconde glissante : `essayer(t)` rend vrai (et compte) si l'événement est permis à l'instant t. */
-export function creerLimiteur(maxParSeconde) {
-  const t = [];
-  return { essayer(now) { while (t.length && t[0] <= now - 1) t.shift(); if (t.length >= maxParSeconde) return false; t.push(now); return true; }, reinitialiser() { t.length = 0; } };
-}
 
 /**
  * La couche continue du mode VJ : à chaque image, des grandeurs qui suivent l'énergie des graves et des aigus, pour que l'écran ne reste jamais figé entre
- * deux changements de motif. Rend { echelle, rotation (rad), luminosite (−1 à 1, impulsion des graves, plafonnée à `maxFlashsParSeconde` par seconde), teinte (deg) }.
+ * deux changements de motif. Rend { echelle, rotation (rad), luminosite (−1 à 1, impulsion des graves, sans plafond de flashs (retiré, prompt 489)), teinte (deg) }.
  * `v` : le vecteur lissé des bandes (une coque par entrée) ; les graves sont le tiers inférieur des coques, les aigus le tiers supérieur ; chaque énergie est
  * normalisée par sa propre crête lente (0 à 1). Aucun sens n'est attribué aux motifs : c'est un mouvement d'ensemble de l'image.
  */
-export function creerCoucheContinue({ maxFlashsParSeconde = REGLAGES_VJ.maxFlashsParSeconde } = {}) {
-  let crG = 1e-9, crA = 1e-9, g = 0, a = 0, impulsion = 0, teinte = 0, moyG = 0; const lim = creerLimiteur(maxFlashsParSeconde);
+export function creerCoucheContinue() {
+  let crG = 1e-9, crA = 1e-9, g = 0, a = 0, impulsion = 0, teinte = 0, moyG = 0;
   return {
     pas(v, t) {
       const n = v.length, t3 = Math.max(1, Math.floor(n / 3));
@@ -710,10 +704,10 @@ export function creerCoucheContinue({ maxFlashsParSeconde = REGLAGES_VJ.maxFlash
       crG = Math.max(eg, crG * 0.998); crA = Math.max(ea, crA * 0.998);
       g += ((eg / crG) - g) * 0.35; a += ((ea / crA) - a) * 0.35; // lissage : l'écran ne saute pas
       const hausse = g - moyG; moyG += (g - moyG) * 0.08;
-      if (hausse > 0.12 && lim.essayer(t)) impulsion = Math.min(1, 0.6 + hausse); else impulsion *= 0.9; // une impulsion de luminosité par attaque des graves, trois par seconde au plus
+      if (hausse > 0.12) impulsion = Math.min(1, 0.6 + hausse); else impulsion *= 0.9; // une impulsion de luminosité par attaque des graves, trois par seconde au plus
       teinte = (teinte + 0.4 + 1.6 * a) % 360;
       return { echelle: 1 + 0.06 * g, rotation: (a - 0.5) * 0.12, luminosite: impulsion * 0.2, teinte };
     },
-    reinitialiser() { crG = crA = 1e-9; g = a = impulsion = teinte = moyG = 0; lim.reinitialiser(); },
+    reinitialiser() { crG = crA = 1e-9; g = a = impulsion = teinte = moyG = 0; },
   };
 }

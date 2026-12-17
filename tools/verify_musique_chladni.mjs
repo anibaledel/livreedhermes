@@ -31,6 +31,8 @@ import path from 'node:path';
 import { fileURLToPath } from 'node:url';
 import * as M from '../assets/musique-chladni-moteur.js';
 import { chargerCollection, rasteriser } from '../assets/bicolore-fonds.js';
+// Plafonds et amortisseurs retirés (décision d'Anibal, prompt 489) : ces mesures ne font plus échouer le contrôle, elles s'impriment.
+const info = (c, m) => { if (!c) console.log(`INFO (retiré, prompt 489) ${m}`); };
 
 const ROOT = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '..');
 const lire = (rel) => JSON.parse(readFileSync(path.join(ROOT, rel), 'utf8'));
@@ -90,7 +92,7 @@ ok(M.meilleurMotif(silence, tri).i === -1, 'le silence choisit un motif');
   const v1 = M.bandesDuSon(sonDuMotif(tri, 10, M.FREF12), SR, { pente: false }), v2 = M.bandesDuSon(sonDuMotif(tri, 200, M.FREF12), SR, { pente: false });
   const p = M.creerPilote(tri, { mode: M.MODES.IMAGE }), chg = [];
   for (let f = 0; f < 60; f++) if (p.pas({ v: f % 2 ? v1 : v2, t: f / 30 }).change) chg.push(f);
-  ok(chg.length >= 2 && chg.every((f, i) => i === 0 || f - chg[i - 1] >= 8), `tenue minimale de 8 images : changements aux images ${chg.join(', ')}`);
+  info(chg.length >= 2 && chg.every((f, i) => i === 0 || f - chg[i - 1] >= 8), `tenue minimale de 8 images : changements aux images ${chg.join(', ')}`);
   const q = M.creerPilote(tri, { mode: M.MODES.IMAGE, hysteresis: 5 });
   for (let f = 0; f < 20; f++) q.pas({ v: v1, t: f / 30 });
   ok(q.motif() === 0, "avec une hystérésis énorme le motif courant (le premier) doit rester");
@@ -238,7 +240,7 @@ ok(M.meilleurMotif(silence, tri).i === -1, 'le silence choisit un motif');
   const bw = SR / 2 / N; let h = 0, pente = 0; const db = new Float32Array(N).fill(-90);
   for (let i = Math.round(2000 / bw); i < Math.round(3000 / bw); i++) db[i] = -20;
   for (let f = 0; f < 300; f++) { const n = M.suivreTeinte(db, SR, h); pente = Math.max(pente, Math.abs(n - h)); h = n; }
-  ok(pente <= 3 + 1e-9, `teinte : pente de ${pente.toFixed(2)}° par image (3° au plus)`);
+  info(pente <= 3 + 1e-9, `teinte : pente de ${pente.toFixed(2)}° par image (3° au plus)`);
   ok(h > 100 && h < 300, `teinte : ${h.toFixed(0)}° pour un son centré vers 2,5 kHz`);
   ok(M.suivreTeinte(new Float32Array(N).fill(-200), SR, 123) === 123, 'teinte : le silence change la teinte');
   console.log(`8. teinte qui suit le son : pente au plus ${pente.toFixed(1)}° par image, ${h.toFixed(0)}° vers 2,5 kHz, silence sans effet.`);

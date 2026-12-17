@@ -88,11 +88,7 @@ if (!essai) {
   if (M.SEUIL_ENERGIE !== 1e-4) ko(`SEUIL_ENERGIE = ${M.SEUIL_ENERGIE} : le plancher absolu du seuil de silence doit rester 1e-4`);
   const b = bloc(), v = new Float64Array(b.NS).fill(1e-5); // norme ≈ 1e-5·√NS, sous le plancher
   if (M.vecteurAudio(v, b, 0) !== null) ko('un son sous SEUIL_ENERGIE doit rester un silence même avec un seuil relatif plus bas');
-  const lim = M.creerLimiteur(3); let ok = 0; for (let i = 0; i < 10; i++) if (lim.essayer(i * 0.05)) ok++;
-  if (ok !== 3 || !lim.essayer(1.2)) ko(`le limiteur laisse passer ${ok} événements en une seconde (3 attendus) ou ne se libère pas`);
-  const pil = M.creerPilote(b, { mode: 'image', hysteresis: 0, tenueMin: 1, fondu: 0, maxChangementsParSeconde: 3 }); let ch = 0;
-  for (let i = 0; i < 30; i++) { const w = new Float64Array(b.NS); w[(i * 7) % b.NS] = 1; if (pil.pas({ v: w, t: i * 0.033 }).change) ch++; }
-  if (ch > 3) ko(`le pilote à plafond de 3 changements par seconde en a fait ${ch} en 1 s`);
+  // le limiteur de N événements par seconde et le plafond de changements du pilote sont retirés (décision d'Anibal, prompt 489)
   const cc = M.creerCoucheContinue(); let max = 0, sauts = 0, ant = 0;
   for (let i = 0; i < 600; i++) { const w = new Float64Array(b.NS); for (let k = 0; k < b.NS; k++) w[k] = (1 + Math.sin(i / 5 + k)) * 0.01; const c = cc.pas(w, i * 0.033); max = Math.max(max, c.luminosite); if (c.luminosite > 0.1 && ant <= 0.1) sauts++; ant = c.luminosite; if (!(c.echelle >= 1 && c.echelle <= 1.07) || Math.abs(c.rotation) > 0.07 || c.luminosite < 0 || c.luminosite > 0.2) { ko(`la couche continue sort de ses bornes : ${JSON.stringify(c)}`); break; } }
   if (sauts > Math.ceil(600 * 0.033) * 3) ko(`la couche continue fait ${sauts} impulsions de luminosité en ${(600 * 0.033).toFixed(0)} s (3 par seconde au plus)`);

@@ -58,12 +58,12 @@ export const CONFIG = Object.freeze({
   moteur: Object.freeze({
     fref: 220,            // Hz à l'ordre 12 (110 Hz aux ordres 18 et 30) : f_K = fref · √K / 2
     imagesParSeconde: 30,
-    lissage: 0.45,        // part du nouveau spectre dans le lissage (0 = figé, 1 = brut)
-    seuilAttaques: 0.45,  // en écarts-types au-dessus de la moyenne du flux (plus bas : plus sensible)
-    intervalleMinSecondes: 0.45, // entre deux attaques : réglable (au plus ~133 attaques par minute à 0,45 s)
-    hysteresis: 0.07,
-    tenueMinImages: 8,
-    fonduSecondes: 0.3,
+    lissage: 1,           // part du nouveau spectre dans le lissage (0 = figé, 1 = brut) : 1 = aucun lissage (retiré, prompt 489 ; avant 0,45)
+    seuilAttaques: 0,     // retiré (prompt 489 ; avant 0,45)  // en écarts-types au-dessus de la moyenne du flux (plus bas : plus sensible)
+    intervalleMinSecondes: 0, // retiré (prompt 489 ; avant 0,45) // entre deux attaques : réglable (au plus ~133 attaques par minute à 0,45 s)
+    hysteresis: 0,       // retirée (prompt 489 ; avant 0,07)
+    tenueMinImages: 0,   // retirée (prompt 489 ; avant 8)
+    fonduSecondes: 0,    // retiré (prompt 489 ; avant 0,3 s)
     penteDesGraves: true,
     cPlaque: 31.85,       // Hz par unité de m² + n² (loi « plaque » : aluminium de 3 mm, 48 cm) ; réglable
     fenetreImageSecondes: 0, // mode « image » seulement : moyenne du spectre sur les N dernières secondes avant l'appariement (0 = aucune) ; mesure : docs/mesure-appariement.md

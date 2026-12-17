@@ -56,7 +56,6 @@ const A = { auto: M.creerGainAuto(), couche: M.creerCoucheContinue(), gainAnalys
 // Le mode « réduire les changements rapides » : seul le choix de l'utilisateur (case cochée) le met ; la préférence du système fige la figure jusqu'au clic « Animer »,
 // et après ce clic la figure bouge à vitesse normale. Ni l'un ni l'autre ne coche la case à la place de l'utilisateur.
 const calmeEffectif = () => S.calmeUtil || (MQ_CALME.matches && !S.animer);
-const plafondChangements = () => (S.vj && (enPleinEcran || (projection && !projection.win.closed)) ? M.REGLAGES_VJ.maxChangementsParSeconde : Infinity); // sécurité photosensible du mode VJ
 let detecteur = null, valide = null, essaiF = null, rec = null, projection = null, enPleinEcran = false, minuteurScene = 0, dernierMs = 0, dernierInfo = -1;
 const f8 = new Float32Array(4096), f2 = new Float32Array(1024);
 
@@ -152,7 +151,7 @@ function pavage(ctx, W, H, t, alpha, fmt = 12, s = Math.min(W, H) / tuilesParCot
 // ---------- une fenêtre : sa configuration, son pilote, son rendu ----------
 class Fenetre {
   constructor(cv, cap) { this.cv = cv; this.ctx = cv.getContext('2d'); this.cap = cap; this.cfg = null; this.p = null; this.dernier = { motif: 0, ancien: -1, fondu: 1, score: 0 }; }
-  options() { return { mode: this.cfg.mode, hysteresis: S.hysteresis, tenueMin: S.tenueMin, fondu: S.fondu, calme: calmeEffectif(), maxChangementsParSeconde: plafondChangements(), pulsation: S.pulsation, facteurOctave: S.loi === M.LOIS.PLAQUE ? 2 : 4, fenetreImage: C.fenetreImageSecondes }; }
+  options() { return { mode: this.cfg.mode, hysteresis: S.hysteresis, tenueMin: S.tenueMin, fondu: S.fondu, calme: calmeEffectif(), pulsation: S.pulsation, facteurOctave: S.loi === M.LOIS.PLAQUE ? 2 : 4, fenetreImage: C.fenetreImageSecondes }; }
   setCfg(c) {
     const ancienne = this.cfg; this.cfg = { ...c };
     if (!this.p || !ancienne || ancienne.col !== c.col) { this.p = M.creerPilote(S.blocs.get(c.col), this.options()); this.dernier = { motif: 0, ancien: -1, fondu: 1, score: 0 }; }

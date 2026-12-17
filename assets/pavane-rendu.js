@@ -13,8 +13,8 @@ export const TUILE = 240; // points par côté de la figure d'un motif (une pér
 
 // ---------- les réglages de l'analyse du son (ceux de l'ancien « Plus d'options ») ----------
 // Le lissage de départ est celui de l'ancienne version (prompt 277) : 0,45 de nouveau spectre par image de 33 ms, soit une constante de temps de 0,0557 s (arrondie à 0,06 s) ; l'interface d'avant (prompt 273) partait sur 1,5 s.
-export const OPT_DEFAUTS = Object.freeze({ seuil: 0.45, intervalle: 0.45, lissage: 0.06, pente: true, calme: false, loi: 'racine', c: 31.85 });
-export const OPT_BORNES = Object.freeze({ seuil: [0.15, 1, 0.05], intervalle: [0.2, 1, 0.05], lissage: [0.05, 3, 0.01], c: [10, 100, 0.05] });
+export const OPT_DEFAUTS = Object.freeze({ seuil: 0, intervalle: 0, lissage: 0, pente: true, calme: false, loi: 'racine', c: 31.85 });
+export const OPT_BORNES = Object.freeze({ seuil: [0, 1, 0.05], intervalle: [0, 1, 0.05], lissage: [0, 3, 0.01], c: [10, 100, 0.05] });
 export const LOIS = Object.freeze(['racine', 'plaque']);
 const CLES = Object.freeze({ seuil: 'sensibilite', intervalle: 'intervalle', lissage: 'lissage', pente: 'pente', calme: 'calme', loi: 'loi', c: 'c' });
 

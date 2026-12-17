@@ -19,7 +19,6 @@ import { texte } from './pavane-textes.js';
 import { lireRendu, lireOptions, ecrireRenduEtOptions, reglagesDuChef, svgFigure, creerPanneauOptions, texteRendu, OPT_DEFAUTS } from './pavane-rendu.js'; // prompt 273 : les rendus Signes et Lignes nodales, et « Plus d'options »
 
 const RACINE = new URL('../', import.meta.url);
-const PERIODE_MIN_REDUIT_S = 3; // « réduire les changements rapides » : jamais un motif plus court que 3 s
 const FORMATS_VIDEO = ['video/mp4;codecs="avc1.640028,mp4a.40.2"', 'video/mp4;codecs="avc1.42E01E,mp4a.40.2"', 'video/mp4;codecs="avc1,mp4a.40.2"', 'video/mp4;codecs="h264,aac"', 'video/mp4;codecs="avc1.42E01E,opus"', 'video/mp4;codecs=avc1.640028', 'video/mp4;codecs=avc1.42E01E', 'video/mp4;codecs=avc1', 'video/webm;codecs=vp9,opus', 'video/webm;codecs=vp8,opus', 'video/webm']; // ceux de « Voir sa musique » : l'AAC d'abord
 let compteur = 0;
 
@@ -78,7 +77,7 @@ export async function monterPavane(racine, { langue = 'fr', recherche = location
   // L'avertissement photosensible (prompt 223) : lu une fois, mémorisé dans localStorage (try/catch : sans stockage il revient à chaque ouverture). Tant qu'il n'est pas acquitté,
   // l'animation reste en pause sur le premier motif (prompt 226) : elle repart au clic sur « J'ai compris » ou au geste « Écouter » (jouer, micro, fichier), qui vaut acquittement.
   const CLE_AVERT = 'pv-avertissement-lu';
-  const avertLu = () => { try { return localStorage.getItem(CLE_AVERT) === '1'; } catch { return false; } };
+  const avertLu = () => false; // l'avertissement s'affiche à chaque ouverture de l'application (prompt 489) : plus de mémorisation
   let attenteAck = !avertLu();
   let reduit = reduitMq.matches || etat.reduit, enPause = attenteAck, ids = [], defile = null, chef = null, idCourant = null, minuteur = null, rafId = null, couche = 0, dernierePaireValide = null, svgCourant = null, noteStatut = '', enregistrement = null;
   const cache = new Map();
@@ -122,7 +121,9 @@ export async function monterPavane(racine, { langue = 'fr', recherche = location
   const cReduit = el('input', { type: 'checkbox', id: `${id}-reduit` }), nReduit = el('small', { class: 'pv-doux', hidden: true, text: T('reduitSysteme') });
   // l'avertissement photosensible : au premier lancement (mémorisé dans localStorage, dans un try/catch : sans stockage, il revient à chaque ouverture), puis un lien près des réglages
   const bOk = el('button', { type: 'button', text: T('avertOk') });
-  const avert = el('div', { class: 'pv-avert', role: 'note', id: `${id}-avert`, hidden: avertLu() }, el('p', { text: T('avert') }), bOk);
+  // le modal : bloquant (il faut accepter pour continuer), à chaque ouverture ; l'application reste en pause tant qu'il est ouvert
+  const avert = el('div', { class: 'pv-avert pv-avert-modal', role: 'alertdialog', 'aria-modal': 'true', 'aria-labelledby': `${id}-avert-titre`, 'aria-describedby': `${id}-avert-texte`, id: `${id}-avert`, tabindex: '-1', hidden: avertLu() },
+    el('div', { class: 'pv-avert-boite' }, el('h3', { id: `${id}-avert-titre`, text: T('avertTitre') }), el('p', { id: `${id}-avert-texte`, text: T('avert') }), bOk));
   const bAvert = el('button', { type: 'button', class: 'pv-lien', 'aria-controls': `${id}-avert`, 'aria-expanded': String(!avertLu()), text: T('avertLien') });
   const rRythme = el('input', { type: 'range', min: String(RYTHME_MIN), max: String(RYTHME_MAX), step: '0.5', id: `${id}-rythme` });
   const lRythme = el('label', {}, rRythme), nRythme = el('span');
@@ -134,7 +135,7 @@ export async function monterPavane(racine, { langue = 'fr', recherche = location
   const reglages = el('div', { class: 'pv-reglages', role: 'group', 'aria-label': T('reglages') },
     choixDecl, el('label', {}, el('span', { text: texteRendu(langue, 'renduTitre') }), selFond), selVariante, choixCorpus,
     el('label', {}, el('span', { text: T('palette') }), selPalette), personnalise, erreur,
-    el('label', {}, cTrace, el('span', { text: T('trace') })), el('label', { class: 'pv-etendu' }, cEtendu, el('span', { text: T('etendu') })), el('label', {}, cReduit, el('span', { text: T('reduitCase') }), nReduit), lRythme, lDensite, el('div', { class: 'pv-actions' }, bPause, bPlein, bImage, bVideo), bAvert, panneauOptions.bouton, panneauOptions.panneau);
+    el('label', {}, cTrace, el('span', { text: T('trace') })), el('label', { class: 'pv-etendu' }, cEtendu, el('span', { text: T('etendu') })), lRythme, lDensite, el('div', { class: 'pv-actions' }, bPause, bPlein, bImage, bVideo), bAvert, panneauOptions.bouton, panneauOptions.panneau);
   racine.replaceChildren(el('h2', { class: 'pv-titre' }, T('titreApp')), avert, modes, sources, el('div', { class: 'pv-corps' }, el('div', {}, scene, statut), reglages), el('p', { class: 'pv-flash', text: T('flash') }));
   racine.classList.toggle('pv-reduit', reduit);
 
@@ -188,7 +189,7 @@ export async function monterPavane(racine, { langue = 'fr', recherche = location
     ids = etat.mode === 'defile' ? listeDuNiveau(corpus, etat.corpus) : ids64;
     const distance = etat.mode === 'defile' ? distancesDe(corpus, ids) : distance64;
     defile = creerDefile({ n: ids.length, distance, graine: 1 });
-    chef = creerChef({ mode: etat.mode, declencheur: etat.declencheur, periodeS: etat.rythme, graine: 1, liste: { n: ids.length, distance }, bloc: bloc64, distance: distance64, tenueMinS: reduit ? PERIODE_MIN_REDUIT_S : 0, reglages: reglagesDuChef(opts) });
+    chef = creerChef({ mode: etat.mode, declencheur: etat.declencheur, periodeS: etat.rythme, graine: 1, liste: { n: ids.length, distance }, bloc: bloc64, distance: distance64, reglages: reglagesDuChef(opts) });
     if (etat.mode === 'defile') afficher(ids[defile.suivant().i]); else afficher(ids64[0]);
     armer();
   }
@@ -196,7 +197,7 @@ export async function monterPavane(racine, { langue = 'fr', recherche = location
     clearInterval(minuteur); minuteur = null; cancelAnimationFrame(rafId); rafId = null;
     if (enPause) return;
     if (etat.mode === 'defile' && etat.declencheur === 'minuteur') {
-      const s = Math.max(etat.rythme, reduit ? PERIODE_MIN_REDUIT_S : 0.8);
+      const s = etat.rythme; // plus de plancher du minuteur (retiré, prompt 489 ; avant : 0,8 s, 3 s en mouvement réduit)
       minuteur = setInterval(() => afficher(ids[defile.suivant().i]), s * 1000);
     } else if (besoinSon()) boucle();
   }
@@ -237,8 +238,8 @@ export async function monterPavane(racine, { langue = 'fr', recherche = location
     cTrace.checked = etat.trace;
     cEtendu.checked = etat.etendu;
     const virgule = ['fr', 'es', 'pt', 'de', 'it', 'ru'].includes(langue);
-    const ry = reduit ? Math.max(etat.rythme, PERIODE_MIN_REDUIT_S) : etat.rythme; // aucun rythme plus rapide que la limite quand le mouvement est réduit
-    rRythme.min = String(reduit ? PERIODE_MIN_REDUIT_S : RYTHME_MIN); rRythme.value = String(ry); nRythme.textContent = T('rythme', { s: String(ry).replace('.', virgule ? ',' : '.') });
+    const ry = etat.rythme;
+    rRythme.min = String(RYTHME_MIN); rRythme.value = String(ry); nRythme.textContent = T('rythme', { s: String(ry).replace('.', virgule ? ',' : '.') });
     cReduit.checked = reduit; cReduit.disabled = reduitMq.matches; nReduit.hidden = !reduitMq.matches;
     lRythme.hidden = !(etat.mode === 'entre-deux' || (etat.mode === 'defile' && etat.declencheur === 'minuteur'));
     rDensite.value = String(etat.densite); nDensite.textContent = T('densite', { n: etat.densite });
@@ -294,7 +295,7 @@ export async function monterPavane(racine, { langue = 'fr', recherche = location
   cTrace.addEventListener('change', () => changer({ trace: cTrace.checked }));
   cEtendu.addEventListener('change', async () => { const ok = await activerEtendu(cEtendu.checked); if (!ok) cEtendu.checked = false; changer({ etendu: cEtendu.checked }, { refaire: true }); });
   rRythme.addEventListener('input', () => { etat = { ...etat, rythme: Number(rRythme.value) }; ecrireAdresse(); refleter(); reconstruireChefSeulement(); armer(); });
-  const reconstruireChefSeulement = () => { chef = creerChef({ mode: etat.mode, declencheur: etat.declencheur, periodeS: etat.rythme, graine: 1, liste: { n: ids.length, distance: etat.mode === 'defile' ? distancesDe(corpus, ids) : distance64 }, bloc: bloc64, distance: distance64, tenueMinS: reduit ? PERIODE_MIN_REDUIT_S : 0, reglages: reglagesDuChef(opts) }); };
+  const reconstruireChefSeulement = () => { chef = creerChef({ mode: etat.mode, declencheur: etat.declencheur, periodeS: etat.rythme, graine: 1, liste: { n: ids.length, distance: etat.mode === 'defile' ? distancesDe(corpus, ids) : distance64 }, bloc: bloc64, distance: distance64, reglages: reglagesDuChef(opts) }); };
   rDensite.addEventListener('input', () => changer({ densite: Number(rDensite.value) }));
   const basculerPause = () => { if (attenteAck) return; enPause = !enPause; refleter(); armer(); if (idCourant) afficher(idCourant, noteStatut); };
   bPause.addEventListener('click', basculerPause);
@@ -315,7 +316,11 @@ export async function monterPavane(racine, { langue = 'fr', recherche = location
     if (attenteAck) { attenteAck = false; enPause = false; refleter(); armer(); if (idCourant) afficher(idCourant, noteStatut); } // l'animation repart (le premier motif était déjà affiché, jamais un écran noir)
   }
   bOk.addEventListener('click', () => { acquitter(); bAvert.focus(); });
-  bAvert.addEventListener('click', () => { avert.hidden = !avert.hidden; bAvert.setAttribute('aria-expanded', String(!avert.hidden)); if (!avert.hidden) avert.scrollIntoView({ block: 'nearest' }); });
+  // modal bloquant : le focus reste sur le bouton tant qu'il est ouvert, Échap ne le ferme pas (il faut accepter)
+  avert.addEventListener('keydown', (ev) => { if (ev.key === 'Tab') { ev.preventDefault(); bOk.focus(); } });
+  const montrerAvert = () => { avert.hidden = false; bAvert.setAttribute('aria-expanded', 'true'); bOk.focus(); };
+  if (!avert.hidden) setTimeout(() => { if (!avert.hidden) bOk.focus(); }, 0);
+  bAvert.addEventListener('click', montrerAvert);
   const surReduit = () => { reduit = reduitMq.matches || etat.reduit; refleter(); reconstruireChefSeulement(); armer(); };
   if (reduitMq.addEventListener) reduitMq.addEventListener('change', surReduit);
 
