@@ -101,7 +101,7 @@ T = {
         'edition': 'Édition française', 'ariane': "Fil d'Ariane", 'evitement': 'Aller au contenu',
         'place': 'Pages {du} à {au} du livre · chapitre {n} sur {total}',
         'prec': '← Chapitre précédent', 'suiv': 'Chapitre suivant →',
-        'lire': 'Lire ces pages dans le lecteur →', 'pdf': 'Télécharger le PDF (FR)',
+        'lire': 'Lire ces pages dans le lecteur →',
         'complet': 'Le livre complet', 'ouvrir': 'Ouvrir la page {code} dans le lecteur',
         'texte': 'Texte de la page {code}', 'nav': 'Chapitres', 'nav_bas': 'Chapitres (bas de page)',
         'licence': "© Anibal Edelberto Amiot. CC BY-NC 4.0",
@@ -113,7 +113,7 @@ T = {
         'edition': 'English edition', 'ariane': 'Breadcrumb', 'evitement': 'Skip to content',
         'place': 'Pages {du} to {au} of the book · chapter {n} of {total}',
         'prec': '← Previous chapter', 'suiv': 'Next chapter →',
-        'lire': 'Read these pages in the viewer →', 'pdf': 'Download the PDF (EN)',
+        'lire': 'Read these pages in the viewer →',
         'complet': 'The whole book', 'ouvrir': 'Open page {code} in the viewer',
         'texte': 'Text of page {code}', 'nav': 'Chapters', 'nav_bas': 'Chapters (end of page)',
         'licence': "© Anibal Edelberto Amiot. CC BY-NC 4.0",
@@ -223,16 +223,6 @@ def page(langue, ch, chapitres, codes, legendes, textes, n_pdf):
     titre_doc = f"{titre} — {t['livre']}"
     pages = plage(codes, ch['du'], ch['au'])
     i0 = codes.index(ch['du'])
-    pdf = f"la-livree-d-hermes-anibal-amiot-{langue}.pdf"
-    page_pdf = LT.rang_pdf(langue, i0, n_pdf) + 1
-    if langue in MEDIAS['externes']:
-        # le PDF servi est celui de livre-medias : son numéro de page est celui du code servi
-        page_pdf = codes_servis(langue).index(code_servi(ch['du'], langue)) + 1
-        lien_pdf = f"{MEDIAS['pdf']}/{pdf}#page={page_pdf}"
-        attr_dl = ''
-    else:
-        lien_pdf = f"{SITE}/book-viewer/{pdf}#page={page_pdf}"
-        attr_dl = ' download'
     lecteur = f"{SITE}/book-viewer/index.html?read={langue}&page={code_servi(ch['du'], langue)}"
     publies = [c for c in chapitres if c.get(langue)]
     k = publies.index(ch)
@@ -342,7 +332,6 @@ def page(langue, ch, chapitres, codes, legendes, textes, n_pdf):
 {chr(10).join(sections)}
 <div class="chapitre-acces">
 <a class="primaire" href="{lecteur}">{esc(t['lire'])}</a>
-<a href="{lien_pdf}"{attr_dl}>{esc(t['pdf'])}</a>
 </div>
 <nav class="chapitre-nav" aria-label="{esc(t['nav_bas'])}">{''.join(nav)}</nav>
 <p class="pdf-licence">{esc(t['licence'])} — <a href="https://creativecommons.org/licenses/by-nc/4.0/" rel="license noopener" target="_blank">creativecommons.org/licenses/by-nc/4.0</a> · <a href="https://doi.org/{DOI_LIVRE}" rel="noopener" target="_blank">DOI {DOI_LIVRE}</a></p>

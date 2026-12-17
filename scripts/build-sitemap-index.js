@@ -11,7 +11,7 @@ const path = require('path');
 const { execFileSync } = require('child_process');
 const ROOT = path.resolve(__dirname, '..');
 const SITE = 'https://anibal-amiot.com';
-const FICHIERS = ['sitemap.xml', 'sitemap-pdf.xml', 'sitemap-pages-utiles.xml'];
+const FICHIERS = ['sitemap.xml', 'sitemap-pages-utiles.xml'];
 const date = (f) => { try { return execFileSync('git', ['log', '-1', '--format=%cs', '--', f], { cwd: ROOT, encoding: 'utf8' }).trim() || new Date().toISOString().slice(0, 10); } catch { return new Date().toISOString().slice(0, 10); } };
 const xml = `<?xml version="1.0" encoding="UTF-8"?>
 <sitemapindex xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">

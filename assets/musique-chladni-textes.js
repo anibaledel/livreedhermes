@@ -292,7 +292,7 @@ export const TEXTES = {
       { href: '/fonds-ecran.html', titre: 'Fonds d\'écran', texte: 'Des fonds textiles plein écran, réactifs au son ou en mode méditatif.' },
       { href: '/galerie-animations.html', titre: 'Galerie d\'animations', texte: 'Les animations des collections de fonds, à regarder et à télécharger en MP4.' },
       { href: '/chladni.html', titre: 'Chladni', texte: 'Figures, gammes et fréquences : la page qui relie le vocabulaire des motifs aux modes d\'une plaque.' },
-      { href: '/fr/livre/', titre: 'Le livre', texte: 'La Livrée d\'Hermès en ligne, page par page, avec le PDF gratuit.' },
+      { href: '/fr/livre/', titre: 'Le livre', texte: 'La Livrée d\'Hermès en ligne, page par page.' },
     ],
   },
   // @langues:start — engendré par scripts/build-musique-textes.mjs depuis data/musique-chladni/traductions/<langue>.json, ne pas éditer ici
@@ -732,7 +732,7 @@ export const TEXTES = {
       {
         "href": "/en/book/",
         "titre": "The book",
-        "texte": "La Livrée d'Hermès online, page by page, with the free PDF."
+        "texte": "La Livrée d'Hermès online, page by page."
       }
     ]
   },
@@ -1172,7 +1172,7 @@ export const TEXTES = {
       {
         "href": "/es/libro/",
         "titre": "El libro",
-        "texte": "La Livrée d'Hermès en línea, página por página, con el PDF gratuito."
+        "texte": "La Livrée d'Hermès en línea, página por página."
       }
     ]
   },
@@ -1612,7 +1612,7 @@ export const TEXTES = {
       {
         "href": "/th/book/",
         "titre": "หนังสือ",
-        "texte": "La Livrée d'Hermès ออนไลน์ ทีละหน้า พร้อม PDF ฟรี"
+        "texte": "La Livrée d'Hermès ออนไลน์ ทีละหน้า"
       }
     ]
   },
@@ -2052,7 +2052,7 @@ export const TEXTES = {
       {
         "href": "/zh/book/",
         "titre": "本书",
-        "texte": "La Livrée d'Hermès 在线阅读，逐页呈现，并附免费 PDF。"
+        "texte": "La Livrée d'Hermès 在线阅读，逐页呈现。"
       }
     ]
   },
@@ -2492,7 +2492,7 @@ export const TEXTES = {
       {
         "href": "/ru/book/",
         "titre": "Книга",
-        "texte": "La Livrée d'Hermès онлайн, страница за страницей, с бесплатным PDF."
+        "texte": "La Livrée d'Hermès онлайн, страница за страницей."
       }
     ]
   },
@@ -2932,7 +2932,7 @@ export const TEXTES = {
       {
         "href": "/pt/book/",
         "titre": "O livro",
-        "texte": "La Livrée d'Hermès em linha, página a página, com o PDF gratuito."
+        "texte": "La Livrée d'Hermès em linha, página a página."
       }
     ]
   },
@@ -3347,7 +3347,7 @@ export const TEXTES = {
       {
         "href": "/hi/book/",
         "titre": "पुस्तक",
-        "texte": "La Livrée d'Hermès ऑनलाइन, पृष्ठ-दर-पृष्ठ, मुफ़्त PDF के साथ।"
+        "texte": "La Livrée d'Hermès ऑनलाइन, पृष्ठ-दर-पृष्ठ।"
       }
     ]
   },
@@ -3762,7 +3762,7 @@ export const TEXTES = {
       {
         "href": "/de/book/",
         "titre": "Das Buch",
-        "texte": "La Livrée d'Hermès online, Seite für Seite, mit dem kostenlosen PDF."
+        "texte": "La Livrée d'Hermès online, Seite für Seite."
       }
     ]
   },
@@ -4177,7 +4177,7 @@ export const TEXTES = {
       {
         "href": "/it/book/",
         "titre": "Il libro",
-        "texte": "La Livrée d'Hermès online, pagina per pagina, con il PDF gratuito."
+        "texte": "La Livrée d'Hermès online, pagina per pagina."
       }
     ]
   },
@@ -4592,7 +4592,7 @@ export const TEXTES = {
       {
         "href": "/ja/book/",
         "titre": "本",
-        "texte": "La Livrée d'Hermès をオンラインで1ページずつ読めます。PDF は無料です。"
+        "texte": "La Livrée d'Hermès をオンラインで1ページずつ読めます。"
       }
     ]
   },

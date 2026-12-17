@@ -80,11 +80,9 @@ const LANGUE_PAR_DEFAUT = 'en';
 //   edition  la carte de son édition (la-livree-d-hermes.html), dans sa langue :
 //            « lire » quand le livre se lit sur le site (PDF et pages déposés),
 //            « preparation » sinon. Lequel des deux : calculé
-//            (scripts/livres.js), jamais écrit à la main. boutonLire et
-//            boutonPdf : les deux boutons de sa page du livre ;
+//            (scripts/livres.js), jamais écrit à la main. boutonLire : le bouton de lecture de sa page du livre (le téléchargement du PDF a été retiré, 2026-12) ;
 //   accueil  pour les accueils qui annoncent le livre (zh, ru, pt) : les
-//            boutons « lire » et « PDF » ({mo} : la taille du PDF, mesurée) et
-//            la carte du traité, selon que l'édition est parue ou non ;
+//            le bouton « lire » et la carte du traité, selon que l'édition est parue ou non ;
 //   titreLivre  le titre du livre dans cette langue, s'il n'est pas
 //            « La Livrée d'Hermès » (données structurées de la visionneuse) ;
 //   evitement  le lien d'évitement « Aller au contenu » (scripts/build-header.js) ;
@@ -103,87 +101,87 @@ const LANGUES = {
   fr: {
     nom: 'Français', autres: 'Autres langues :', drapeau: '🇫🇷', hexagrammes: true,
     pages: { livre: 'fr/livre/', accueil: '', lexique: 'lexique.html', 'a-propos': 'a-propos.html', travaux: 'travaux.html', recherche: 'recherche.html', outils: 'outils.html', soutien: 'soutenir.html', articles: 'articles.html' },
-    accueil: { lire: 'Lire en ligne', pdfPropre: 'Télécharger le PDF (FR, {mo} Mo)', pdfAnglais: 'Télécharger le PDF (EN, {mo} Mo)', carte: 'Le livre', pret: "Lisez La Livrée d'Hermès en ligne, page par page, chapitre par chapitre, avec le PDF gratuit ; les sept autres éditions aussi.", preparation: '' },
-    edition: { titre: 'Édition française', lire: "Lisez La Livrée d'Hermès en ligne, page par page, avec téléchargement du PDF gratuit.", boutonLire: 'Lire le livre en ligne →', boutonPdf: 'Télécharger le PDF (FR)' },
+    accueil: { lire: 'Lire en ligne', carte: 'Le livre', pret: "Lisez La Livrée d'Hermès en ligne, page par page, chapitre par chapitre ; les sept autres éditions aussi.", preparation: '' },
+    edition: { titre: 'Édition française', lire: "Lisez La Livrée d'Hermès en ligne, page par page.", boutonLire: 'Lire le livre en ligne →' },
     evitement: "Aller au contenu",
-    lecteur: { titre: "Le Livre — visualiseur", titreDoc: "Le Livre en ligne, page par page — La Livrée d'Hermès", pageLabel: "Page {code} — {i} / {n}", alt: "Page {code}", allerA: "Aller à", exemple: "ex. 042", voir: "Voir", aideClavier: "← → pour naviguer · clic sur la page pour zoomer", aideTactile: "Balayer à gauche/à droite pour naviguer · toucher la page pour zoomer", prec: "Page précédente", suiv: "Page suivante", pdf: "Télécharger le PDF", langues: "Langue du livre", repliPage: "La page {code} n'existe pas dans cette édition : page {proche}, la plus proche." },
+    lecteur: { titre: "Le Livre — visualiseur", titreDoc: "Le Livre en ligne, page par page — La Livrée d'Hermès", pageLabel: "Page {code} — {i} / {n}", alt: "Page {code}", allerA: "Aller à", exemple: "ex. 042", voir: "Voir", aideClavier: "← → pour naviguer · clic sur la page pour zoomer", aideTactile: "Balayer à gauche/à droite pour naviguer · toucher la page pour zoomer", prec: "Page précédente", suiv: "Page suivante", langues: "Langue du livre", repliPage: "La page {code} n'existe pas dans cette édition : page {proche}, la plus proche." },
   },
   en: {
     nom: 'English', autres: 'Other languages:', drapeau: '🇬🇧', hexagrammes: true,
     pages: { livre: 'en/book/', accueil: 'en/', lexique: 'en/lexicon/', 'a-propos': 'en/about/', travaux: 'en/works/', recherche: 'en/search/', articles: 'en/articles/', outils: 'en/tools/', soutien: 'en/support/' },
-    edition: { titre: 'English edition', lire: "Read La Livrée d'Hermès online, page by page, with free PDF download.", boutonLire: 'Read the book online →', boutonPdf: 'Download the PDF (EN)' },
+    edition: { titre: 'English edition', lire: "Read La Livrée d'Hermès online, page by page.", boutonLire: 'Read the book online →' },
     evitement: "Skip to content",
-    lecteur: { titre: "The Book — viewer", titreDoc: "La Livrée d'Hermès — The Book", pageLabel: "Page {code} — {i} / {n}", alt: "Page {code}", allerA: "Go to", exemple: "e.g. 042", voir: "Go", aideClavier: "← → to turn pages · click the page to zoom", aideTactile: "Swipe left/right to turn pages · tap the page to zoom", prec: "Previous page", suiv: "Next page", pdf: "Download the PDF", langues: "Language of the book", repliPage: "Page {code} is not in this edition: showing page {proche}, the nearest." },
+    lecteur: { titre: "The Book — viewer", titreDoc: "La Livrée d'Hermès — The Book", pageLabel: "Page {code} — {i} / {n}", alt: "Page {code}", allerA: "Go to", exemple: "e.g. 042", voir: "Go", aideClavier: "← → to turn pages · click the page to zoom", aideTactile: "Swipe left/right to turn pages · tap the page to zoom", prec: "Previous page", suiv: "Next page", langues: "Language of the book", repliPage: "Page {code} is not in this edition: showing page {proche}, the nearest." },
   },
   es: {
     nom: 'Español', autres: 'Otros idiomas:', drapeau: '🇪🇸', hexagrammes: true,
     pages: { livre: 'es/libro/', accueil: 'es/', lexique: 'es/lexico/', travaux: 'es/trabajos/', recherche: 'es/buscar/', outils: 'es/herramientas/', soutien: 'es/apoyar/' },
-    edition: { titre: 'Edición española', lire: "Lea La Livrée d'Hermès en línea, página por página, con descarga gratuita en PDF.", boutonLire: 'Leer el libro en línea →', boutonPdf: 'Descargar el PDF (ES)' },
+    edition: { titre: 'Edición española', lire: "Lea La Livrée d'Hermès en línea, página por página.", boutonLire: 'Leer el libro en línea →' },
     evitement: "Ir al contenido",
-    lecteur: { titre: "El libro — visor", titreDoc: "La Livrée d'Hermès — El libro", pageLabel: "Página {code} — {i} / {n}", alt: "Página {code}", allerA: "Ir a", exemple: "p. ej. 042", voir: "Ver", aideClavier: "← → para pasar las páginas · clic en la página para ampliar", aideTactile: "Deslice a la izquierda/derecha para pasar las páginas · toque la página para ampliar", prec: "Página anterior", suiv: "Página siguiente", pdf: "Descargar el PDF", langues: "Idioma del libro", repliPage: "La página {code} no existe en esta edición: página {proche}, la más cercana." },
+    lecteur: { titre: "El libro — visor", titreDoc: "La Livrée d'Hermès — El libro", pageLabel: "Página {code} — {i} / {n}", alt: "Página {code}", allerA: "Ir a", exemple: "p. ej. 042", voir: "Ver", aideClavier: "← → para pasar las páginas · clic en la página para ampliar", aideTactile: "Deslice a la izquierda/derecha para pasar las páginas · toque la página para ampliar", prec: "Página anterior", suiv: "Página siguiente", langues: "Idioma del libro", repliPage: "La página {code} no existe en esta edición: página {proche}, la más cercana." },
   },
   th: {
     nom: 'ไทย', autres: 'ภาษาอื่น:', drapeau: '🇹🇭', hexagrammes: true, titreLivre: 'ลิเวรีของเฮอร์มีส',
     pages: { livre: 'th/book/', accueil: 'th/', lexique: 'th/lexicon/', travaux: 'th/works/', recherche: 'th/search/', outils: 'th/tools/', soutien: 'th/support/' },
-    edition: { titre: 'ฉบับภาษาไทย', lire: "อ่าน La Livrée d'Hermès ออนไลน์ ทีละหน้า พร้อมดาวน์โหลด PDF ฟรี", boutonLire: 'อ่านหนังสือออนไลน์ →', boutonPdf: 'ดาวน์โหลด PDF (TH)' },
+    edition: { titre: 'ฉบับภาษาไทย', lire: "อ่าน La Livrée d'Hermès ออนไลน์ ทีละหน้า", boutonLire: 'อ่านหนังสือออนไลน์ →' },
     evitement: "ข้ามไปยังเนื้อหา",
-    lecteur: { titre: "หนังสือ — โปรแกรมอ่าน", titreDoc: "ลิเวรีของเฮอร์มีส — หนังสือ", pageLabel: "หน้า {code} — {i} / {n}", alt: "หน้า {code}", allerA: "ไปที่หน้า", exemple: "เช่น 042", voir: "ดู", aideClavier: "← → เพื่อเปลี่ยนหน้า · คลิกที่หน้าเพื่อขยาย", aideTactile: "ปัดซ้าย/ขวาเพื่อเปลี่ยนหน้า · แตะที่หน้าเพื่อขยาย", prec: "หน้าก่อนหน้า", suiv: "หน้าถัดไป", pdf: "ดาวน์โหลด PDF", langues: "ภาษาของหนังสือ", repliPage: "ฉบับนี้ไม่มีหน้า {code} : แสดงหน้า {proche} ซึ่งใกล้ที่สุด" },
+    lecteur: { titre: "หนังสือ — โปรแกรมอ่าน", titreDoc: "ลิเวรีของเฮอร์มีส — หนังสือ", pageLabel: "หน้า {code} — {i} / {n}", alt: "หน้า {code}", allerA: "ไปที่หน้า", exemple: "เช่น 042", voir: "ดู", aideClavier: "← → เพื่อเปลี่ยนหน้า · คลิกที่หน้าเพื่อขยาย", aideTactile: "ปัดซ้าย/ขวาเพื่อเปลี่ยนหน้า · แตะที่หน้าเพื่อขยาย", prec: "หน้าก่อนหน้า", suiv: "หน้าถัดไป", langues: "ภาษาของหนังสือ", repliPage: "ฉบับนี้ไม่มีหน้า {code} : แสดงหน้า {proche} ซึ่งใกล้ที่สุด" },
   },
   zh: {
     nom: '简体中文', autres: '其他语言：', hreflang: 'zh-Hans', drapeau: '🇨🇳',
     pages: { livre: 'zh/book/', accueil: 'zh/', lexique: 'zh/lexicon/', travaux: 'zh/works/', outils: 'zh/tools/', soutien: 'zh/support/' },
-    accueil: { lire: '在线阅读', pdfPropre: '下载简体中文版 PDF（{mo} MB）', pdfAnglais: '下载英文版 PDF（{mo} MB）', carte: '论著', pret: "在线逐页阅读 La Livrée d'Hermès 简体中文版，并可免费下载 PDF；其他语言版本亦可阅读。", preparation: '在线阅读其他语言版本，并可免费下载 PDF。简体中文版正在准备中。' },
-    edition: { titre: '简体中文版', lire: "在线逐页阅读 La Livrée d'Hermès，并免费下载 PDF。", preparation: '简体中文版正在准备中。可在线阅读其他语言版本，并免费下载 PDF。', boutonLire: '在线阅读本书 →', boutonPdf: '下载 PDF（简体中文）' },
+    accueil: { lire: '在线阅读', carte: '论著', pret: "在线逐页阅读 La Livrée d'Hermès 简体中文版；其他语言版本亦可阅读。", preparation: '在线阅读其他语言版本。简体中文版正在准备中。' },
+    edition: { titre: '简体中文版', lire: "在线逐页阅读 La Livrée d'Hermès。", preparation: '简体中文版正在准备中。可在线阅读其他语言版本。', boutonLire: '在线阅读本书 →' },
     evitement: "跳到正文",
-    lecteur: { titre: "本书 — 阅读器", titreDoc: "La Livrée d'Hermès — 本书", pageLabel: "第 {code} 页 — {i} / {n}", alt: "第 {code} 页", allerA: "跳至", exemple: "例：042", voir: "查看", aideClavier: "← → 翻页 · 点击页面放大", aideTactile: "左右滑动翻页 · 轻触页面放大", prec: "上一页", suiv: "下一页", pdf: "下载 PDF", langues: "本书语言", repliPage: "此版本没有第 {code} 页：显示最接近的第 {proche} 页。" },
+    lecteur: { titre: "本书 — 阅读器", titreDoc: "La Livrée d'Hermès — 本书", pageLabel: "第 {code} 页 — {i} / {n}", alt: "第 {code} 页", allerA: "跳至", exemple: "例：042", voir: "查看", aideClavier: "← → 翻页 · 点击页面放大", aideTactile: "左右滑动翻页 · 轻触页面放大", prec: "上一页", suiv: "下一页", langues: "本书语言", repliPage: "此版本没有第 {code} 页：显示最接近的第 {proche} 页。" },
   },
   ru: {
     nom: 'Русский', autres: 'Другие языки:', drapeau: '🇷🇺',
     pages: { livre: 'ru/book/', accueil: 'ru/', lexique: 'ru/lexicon/', travaux: 'ru/works/', outils: 'ru/tools/', soutien: 'ru/support/' },
-    accueil: { lire: 'Читать онлайн', pdfPropre: 'PDF на русском ({mo} МБ)', pdfAnglais: 'PDF на английском ({mo} МБ)', carte: 'Трактат', pret: "Книга <i>La Livrée d'Hermès</i> на русском: чтение онлайн по страницам и бесплатный PDF. Доступны и другие языки.", preparation: "Книга <i>La Livrée d'Hermès</i>: чтение онлайн по страницам и PDF на других языках. Русское издание готовится." },
-    edition: { titre: 'Русское издание', lire: "Читайте La Livrée d'Hermès онлайн, страница за страницей, с бесплатной загрузкой PDF.", preparation: 'Русское издание готовится. Пока его можно читать онлайн на других языках и бесплатно скачать PDF.', boutonLire: 'Читать книгу онлайн →', boutonPdf: 'Скачать PDF (RU)' },
+    accueil: { lire: 'Читать онлайн', carte: 'Трактат', pret: "Книга <i>La Livrée d'Hermès</i> на русском: чтение онлайн по страницам. Доступны и другие языки.", preparation: "Книга <i>La Livrée d'Hermès</i>: чтение онлайн по страницам на других языках. Русское издание готовится." },
+    edition: { titre: 'Русское издание', lire: "Читайте La Livrée d'Hermès онлайн, страница за страницей.", preparation: 'Русское издание готовится. Пока его можно читать онлайн на других языках.', boutonLire: 'Читать книгу онлайн →' },
     evitement: "Перейти к содержанию",
-    lecteur: { titre: "Книга — просмотр", titreDoc: "La Livrée d'Hermès — Книга", pageLabel: "Страница {code} — {i} / {n}", alt: "Страница {code}", allerA: "Перейти к странице", exemple: "напр. 042", voir: "Открыть", aideClavier: "← → — листать · щелчок по странице — увеличить", aideTactile: "Листайте влево/вправо · коснитесь страницы, чтобы увеличить", prec: "Предыдущая страница", suiv: "Следующая страница", pdf: "Скачать PDF", langues: "Язык книги", repliPage: "Страницы {code} нет в этом издании: открыта ближайшая, {proche}." },
+    lecteur: { titre: "Книга — просмотр", titreDoc: "La Livrée d'Hermès — Книга", pageLabel: "Страница {code} — {i} / {n}", alt: "Страница {code}", allerA: "Перейти к странице", exemple: "напр. 042", voir: "Открыть", aideClavier: "← → — листать · щелчок по странице — увеличить", aideTactile: "Листайте влево/вправо · коснитесь страницы, чтобы увеличить", prec: "Предыдущая страница", suiv: "Следующая страница", langues: "Язык книги", repliPage: "Страницы {code} нет в этом издании: открыта ближайшая, {proche}." },
   },
   pt: {
     nom: 'Português', autres: 'Outras línguas:', hreflang: 'pt-PT', drapeau: '🇵🇹',
     pages: { livre: 'pt/book/', accueil: 'pt/', lexique: 'pt/lexicon/', travaux: 'pt/works/', outils: 'pt/tools/', soutien: 'pt/support/' },
-    accueil: { lire: 'Ler online', pdfPropre: 'PDF em português ({mo} MB)', pdfAnglais: 'PDF em inglês ({mo} MB)', carte: 'O tratado', pret: "O livro <i>La Livrée d'Hermès</i> em português: leitura online, página a página, e PDF gratuito. Também disponível noutras línguas.", preparation: "O livro <i>La Livrée d'Hermès</i>: leitura online, página a página, e PDF gratuito noutras línguas. A edição portuguesa está em preparação." },
-    edition: { titre: 'Edição portuguesa', lire: "Leia La Livrée d'Hermès online, página a página, com descarga gratuita do PDF.", preparation: 'A edição portuguesa está em preparação. Entretanto, o livro pode ser lido online noutras línguas, com descarga gratuita do PDF.', boutonLire: 'Ler o livro online →', boutonPdf: 'Descarregar o PDF (PT)' },
+    accueil: { lire: 'Ler online', carte: 'O tratado', pret: "O livro <i>La Livrée d'Hermès</i> em português: leitura online, página a página. Também disponível noutras línguas.", preparation: "O livro <i>La Livrée d'Hermès</i>: leitura online, página a página, noutras línguas. A edição portuguesa está em preparação." },
+    edition: { titre: 'Edição portuguesa', lire: "Leia La Livrée d'Hermès online, página a página.", preparation: 'A edição portuguesa está em preparação. Entretanto, o livro pode ser lido online noutras línguas.', boutonLire: 'Ler o livro online →' },
     evitement: "Ir para o conteúdo",
-    lecteur: { titre: "O livro — visualizador", titreDoc: "La Livrée d'Hermès — O livro", pageLabel: "Página {code} — {i} / {n}", alt: "Página {code}", allerA: "Ir para a página", exemple: "ex. 042", voir: "Ver", aideClavier: "← → para mudar de página · clique na página para ampliar", aideTactile: "Deslize para a esquerda/direita para mudar de página · toque na página para ampliar", prec: "Página anterior", suiv: "Página seguinte", pdf: "Descarregar o PDF", langues: "Língua do livro", repliPage: "A página {code} não existe nesta edição: página {proche}, a mais próxima." },
+    lecteur: { titre: "O livro — visualizador", titreDoc: "La Livrée d'Hermès — O livro", pageLabel: "Página {code} — {i} / {n}", alt: "Página {code}", allerA: "Ir para a página", exemple: "ex. 042", voir: "Ver", aideClavier: "← → para mudar de página · clique na página para ampliar", aideTactile: "Deslize para a esquerda/direita para mudar de página · toque na página para ampliar", prec: "Página anterior", suiv: "Página seguinte", langues: "Língua do livro", repliPage: "A página {code} não existe nesta edição: página {proche}, a mais próxima." },
   },
   hi: {
     nom: 'हिन्दी', autres: 'अन्य भाषाएँ:', drapeau: '🇮🇳', titreLivre: 'हर्मीस की पोशाक',
     pages: { livre: 'hi/book/', accueil: 'hi/', lexique: 'hi/lexicon/', travaux: 'hi/works/', outils: 'hi/tools/', soutien: 'hi/support/' },
-    accueil: { lire: 'ऑनलाइन पढ़ें', pdfPropre: 'हिन्दी में PDF ({mo} MB)', pdfAnglais: 'अंग्रेज़ी में PDF ({mo} MB)', carte: 'ग्रंथ', pret: "<i>La Livrée d'Hermès</i> हिन्दी में: पृष्ठ-दर-पृष्ठ ऑनलाइन पठन और निःशुल्क PDF। अन्य भाषाओं में भी उपलब्ध।", preparation: "<i>La Livrée d'Hermès</i>: अन्य भाषाओं में पृष्ठ-दर-पृष्ठ ऑनलाइन पठन और निःशुल्क PDF। हिन्दी संस्करण तैयार हो रहा है।" },
-    edition: { titre: 'हिन्दी संस्करण', lire: "La Livrée d'Hermès को ऑनलाइन, पृष्ठ-दर-पृष्ठ पढ़ें, और PDF निःशुल्क डाउनलोड करें।", preparation: 'हिन्दी संस्करण तैयार हो रहा है। तब तक पुस्तक अन्य भाषाओं में ऑनलाइन पढ़ी जा सकती है, और PDF निःशुल्क डाउनलोड किया जा सकता है।', boutonLire: 'पुस्तक ऑनलाइन पढ़ें →', boutonPdf: 'PDF डाउनलोड करें (HI)' },
+    accueil: { lire: 'ऑनलाइन पढ़ें', carte: 'ग्रंथ', pret: "<i>La Livrée d'Hermès</i> हिन्दी में: पृष्ठ-दर-पृष्ठ ऑनलाइन पठन। अन्य भाषाओं में भी उपलब्ध।", preparation: "<i>La Livrée d'Hermès</i>: अन्य भाषाओं में पृष्ठ-दर-पृष्ठ ऑनलाइन पठन। हिन्दी संस्करण तैयार हो रहा है।" },
+    edition: { titre: 'हिन्दी संस्करण', lire: "La Livrée d'Hermès को ऑनलाइन, पृष्ठ-दर-पृष्ठ पढ़ें।", preparation: 'हिन्दी संस्करण तैयार हो रहा है। तब तक पुस्तक अन्य भाषाओं में ऑनलाइन पढ़ी जा सकती है।', boutonLire: 'पुस्तक ऑनलाइन पढ़ें →' },
     evitement: "सामग्री पर जाएँ",
-    lecteur: { titre: "पुस्तक — दर्शक", titreDoc: "La Livrée d'Hermès — पुस्तक", pageLabel: "पृष्ठ {code} — {i} / {n}", alt: "पृष्ठ {code}", allerA: "पृष्ठ पर जाएँ", exemple: "उदा. 042", voir: "देखें", aideClavier: "← → पृष्ठ बदलने के लिए · बड़ा करने के लिए पृष्ठ पर क्लिक करें", aideTactile: "पृष्ठ बदलने के लिए बाएँ/दाएँ स्वाइप करें · बड़ा करने के लिए पृष्ठ को स्पर्श करें", prec: "पिछला पृष्ठ", suiv: "अगला पृष्ठ", pdf: "PDF डाउनलोड करें", langues: "पुस्तक की भाषा", repliPage: "इस संस्करण में पृष्ठ {code} नहीं है: निकटतम पृष्ठ {proche} दिखाया गया है।" },
+    lecteur: { titre: "पुस्तक — दर्शक", titreDoc: "La Livrée d'Hermès — पुस्तक", pageLabel: "पृष्ठ {code} — {i} / {n}", alt: "पृष्ठ {code}", allerA: "पृष्ठ पर जाएँ", exemple: "उदा. 042", voir: "देखें", aideClavier: "← → पृष्ठ बदलने के लिए · बड़ा करने के लिए पृष्ठ पर क्लिक करें", aideTactile: "पृष्ठ बदलने के लिए बाएँ/दाएँ स्वाइप करें · बड़ा करने के लिए पृष्ठ को स्पर्श करें", prec: "पिछला पृष्ठ", suiv: "अगला पृष्ठ", langues: "पुस्तक की भाषा", repliPage: "इस संस्करण में पृष्ठ {code} नहीं है: निकटतम पृष्ठ {proche} दिखाया गया है।" },
   },
   de: {
     nom: 'Deutsch', autres: 'Andere Sprachen:', hexagrammes: true, hreflang: 'de', drapeau: '🇩🇪', titreLivre: 'Die Livree des Hermes',
     pages: { livre: 'de/book/', accueil: 'de/', lexique: 'de/lexicon/', travaux: 'de/works/', outils: 'de/tools/', soutien: 'de/support/' },
-    accueil: { lire: 'Online lesen', pdfPropre: 'PDF auf Deutsch ({mo} MB)', pdfAnglais: 'PDF auf Englisch ({mo} MB)', carte: 'Die Abhandlung', pret: "Das Buch <i>La Livrée d'Hermès</i> auf Deutsch: online Seite für Seite lesen, mit kostenlosem PDF. Auch in anderen Sprachen verfügbar.", preparation: "Das Buch <i>La Livrée d'Hermès</i>: online Seite für Seite lesen, mit kostenlosem PDF in anderen Sprachen. Die deutsche Ausgabe ist in Vorbereitung." },
-    edition: { titre: 'Deutsche Ausgabe', lire: "Lesen Sie La Livrée d'Hermès online, Seite für Seite, mit kostenlosem PDF-Download.", preparation: 'Die deutsche Ausgabe ist in Vorbereitung. Bis dahin kann das Buch online in anderen Sprachen gelesen werden, mit kostenlosem PDF-Download.', boutonLire: 'Das Buch online lesen →', boutonPdf: 'PDF öffnen (DE)' },
+    accueil: { lire: 'Online lesen', carte: 'Die Abhandlung', pret: "Das Buch <i>La Livrée d'Hermès</i> auf Deutsch: online Seite für Seite lesen. Auch in anderen Sprachen verfügbar.", preparation: "Das Buch <i>La Livrée d'Hermès</i>: online Seite für Seite lesen, in anderen Sprachen. Die deutsche Ausgabe ist in Vorbereitung." },
+    edition: { titre: 'Deutsche Ausgabe', lire: "Lesen Sie La Livrée d'Hermès online, Seite für Seite.", preparation: 'Die deutsche Ausgabe ist in Vorbereitung. Bis dahin kann das Buch online in anderen Sprachen gelesen werden.', boutonLire: 'Das Buch online lesen →' },
     evitement: "Zum Inhalt springen",
-    lecteur: { titre: "Das Buch — Leseansicht", titreDoc: "La Livrée d'Hermès — Das Buch", pageLabel: "Seite {code} — {i} / {n}", alt: "Seite {code}", allerA: "Gehe zu", exemple: "z. B. 042", voir: "Anzeigen", aideClavier: "← → zum Blättern · Seite anklicken zum Vergrößern", aideTactile: "Nach links/rechts wischen zum Blättern · Seite antippen zum Vergrößern", prec: "Vorherige Seite", suiv: "Nächste Seite", pdf: "PDF öffnen", langues: "Sprache des Buches", repliPage: "Seite {code} gibt es in dieser Ausgabe nicht: angezeigt wird die nächstliegende Seite {proche}." },
+    lecteur: { titre: "Das Buch — Leseansicht", titreDoc: "La Livrée d'Hermès — Das Buch", pageLabel: "Seite {code} — {i} / {n}", alt: "Seite {code}", allerA: "Gehe zu", exemple: "z. B. 042", voir: "Anzeigen", aideClavier: "← → zum Blättern · Seite anklicken zum Vergrößern", aideTactile: "Nach links/rechts wischen zum Blättern · Seite antippen zum Vergrößern", prec: "Vorherige Seite", suiv: "Nächste Seite", langues: "Sprache des Buches", repliPage: "Seite {code} gibt es in dieser Ausgabe nicht: angezeigt wird die nächstliegende Seite {proche}." },
   },
   it: {
     nom: 'Italiano', autres: 'Altre lingue:', hexagrammes: true, hreflang: 'it', drapeau: '🇮🇹', titreLivre: 'La Livrea di Ermes',
     pages: { livre: 'it/book/', accueil: 'it/', lexique: 'it/lexicon/', travaux: 'it/works/', outils: 'it/tools/', soutien: 'it/support/' },
-    accueil: { lire: 'Leggi online', pdfPropre: 'PDF in italiano ({mo} MB)', pdfAnglais: 'PDF in inglese ({mo} MB)', carte: 'Il trattato', pret: "Il libro <i>La Livrée d'Hermès</i> in italiano: lettura online, pagina per pagina, e PDF gratuito. Disponibile anche in altre lingue.", preparation: "Il libro <i>La Livrée d'Hermès</i>: lettura online, pagina per pagina, e PDF gratuito in altre lingue. L'edizione italiana è in preparazione." },
-    edition: { titre: 'Edizione italiana', lire: "Leggi La Livrée d'Hermès online, pagina per pagina, con download gratuito del PDF.", preparation: "L'edizione italiana è in preparazione. Nel frattempo il libro si può leggere online in altre lingue, con download gratuito del PDF.", boutonLire: 'Leggi il libro online →', boutonPdf: 'Apri il PDF (IT)' },
+    accueil: { lire: 'Leggi online', carte: 'Il trattato', pret: "Il libro <i>La Livrée d'Hermès</i> in italiano: lettura online, pagina per pagina. Disponibile anche in altre lingue.", preparation: "Il libro <i>La Livrée d'Hermès</i>: lettura online, pagina per pagina, in altre lingue. L'edizione italiana è in preparazione." },
+    edition: { titre: 'Edizione italiana', lire: "Leggi La Livrée d'Hermès online, pagina per pagina.", preparation: "L'edizione italiana è in preparazione. Nel frattempo il libro si può leggere online in altre lingue.", boutonLire: 'Leggi il libro online →' },
     evitement: "Vai al contenuto",
-    lecteur: { titre: "Il libro — visualizzatore", titreDoc: "La Livrée d'Hermès — Il libro", pageLabel: "Pagina {code} — {i} / {n}", alt: "Pagina {code}", allerA: "Vai a", exemple: "es. 042", voir: "Vai", aideClavier: "← → per cambiare pagina · clicca sulla pagina per ingrandire", aideTactile: "Scorri a sinistra/destra per cambiare pagina · tocca la pagina per ingrandire", prec: "Pagina precedente", suiv: "Pagina successiva", pdf: "Apri il PDF", langues: "Lingua del libro", repliPage: "La pagina {code} non esiste in questa edizione: mostrata la pagina {proche}, la più vicina." },
+    lecteur: { titre: "Il libro — visualizzatore", titreDoc: "La Livrée d'Hermès — Il libro", pageLabel: "Pagina {code} — {i} / {n}", alt: "Pagina {code}", allerA: "Vai a", exemple: "es. 042", voir: "Vai", aideClavier: "← → per cambiare pagina · clicca sulla pagina per ingrandire", aideTactile: "Scorri a sinistra/destra per cambiare pagina · tocca la pagina per ingrandire", prec: "Pagina precedente", suiv: "Pagina successiva", langues: "Lingua del libro", repliPage: "La pagina {code} non esiste in questa edizione: mostrata la pagina {proche}, la più vicina." },
   },
   ja: {
     nom: '日本語', autres: '他の言語：', hexagrammes: true, hreflang: 'ja', drapeau: '🇯🇵', titreLivre: 'ヘルメスの制服',
     pages: { livre: 'ja/book/', accueil: 'ja/', lexique: 'ja/lexicon/', travaux: 'ja/works/', outils: 'ja/tools/', soutien: 'ja/support/' },
-    accueil: { lire: 'オンラインで読む', pdfPropre: '日本語版 PDF（{mo} MB）', pdfAnglais: '英語版 PDF（{mo} MB）', carte: '論考', pret: "La Livrée d'Hermès 日本語版：オンラインで1ページずつ読めます。無料の PDF もあります。他の言語でもお読みいただけます。", preparation: 'La Livrée d\'Hermès：他の言語版をオンラインで1ページずつ読めます（無料の PDF あり）。日本語版は準備中です。' },
-    edition: { titre: '日本語版', lire: "La Livrée d'Hermès をオンラインで1ページずつ読み、PDF を無料でダウンロードできます。", preparation: '日本語版は準備中です。それまでは、他の言語版をオンラインで読み、PDF を無料でダウンロードできます。', boutonLire: '本をオンラインで読む →', boutonPdf: 'PDF を開く（日本語）' },
+    accueil: { lire: 'オンラインで読む', carte: '論考', pret: "La Livrée d'Hermès 日本語版：オンラインで1ページずつ読めます。他の言語でもお読みいただけます。", preparation: 'La Livrée d\'Hermès：他の言語版をオンラインで1ページずつ読めます（無料の PDF あり）。日本語版は準備中です。' },
+    edition: { titre: '日本語版', lire: "La Livrée d'Hermès をオンラインで1ページずつ読めます。", preparation: '日本語版は準備中です。それまでは、他の言語版をオンラインで読めます。', boutonLire: '本をオンラインで読む →' },
     evitement: "本文へ移動",
-    lecteur: { titre: "本 — ビューア", titreDoc: "La Livrée d'Hermès — 本", pageLabel: "{code} ページ — {i} / {n}", alt: "{code} ページ", allerA: "移動", exemple: "例：042", voir: "表示", aideClavier: "← → でページ送り · ページをクリックで拡大", aideTactile: "左右にスワイプでページ送り · ページをタップで拡大", prec: "前のページ", suiv: "次のページ", pdf: "PDF を開く", langues: "本の言語", repliPage: "この版には {code} ページがありません：最も近い {proche} ページを表示します。" },
+    lecteur: { titre: "本 — ビューア", titreDoc: "La Livrée d'Hermès — 本", pageLabel: "{code} ページ — {i} / {n}", alt: "{code} ページ", allerA: "移動", exemple: "例：042", voir: "表示", aideClavier: "← → でページ送り · ページをクリックで拡大", aideTactile: "左右にスワイプでページ送り · ページをタップで拡大", prec: "前のページ", suiv: "次のページ", langues: "本の言語", repliPage: "この版には {code} ページがありません：最も近い {proche} ページを表示します。" },
   },
 };
 // La galerie d'animations (lot 7, 2026-10-05) : l'entrée et ses six pages de

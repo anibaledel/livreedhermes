@@ -223,7 +223,7 @@ depuis la date du dernier commit Git du fichier.
 - Une page qui n'est ni un article ni un hexagramme doit être ajoutée à
   `STATIC_PAGES` pour apparaître.
 
-`sitemap-pdf.xml` est en revanche maintenu à la main.
+`sitemap-pdf.xml` a été retiré (2026-12) avec le téléchargement des PDF du livre.
 
 ## Backend (`worker/`)
 
