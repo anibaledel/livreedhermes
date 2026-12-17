@@ -111,7 +111,9 @@ const LIENS_CSS = [...travaux.matchAll(/<link rel="stylesheet" href="([^"]+)">/g
 
 function page(d, f) {
   const url = `${SITE}/travaux/${d.page}/`;
-  const r = resume(f.description_texte || '');
+  // la phrase d'historique de licence de la fiche Zenodo n'est pas reprise (2026-12, prompt 494) : la page indique la licence actuelle seulement
+  const sansHistorique = (t) => t.replace(/\s*Earlier versions remain available under the licence they carried\.?/gi, '').replace(/\s*Licence changed to CC BY-NC 4\.0 from this version\.?/gi, '').replace(/\s*Les versions ant[ée]rieures restent disponibles sous la licence qu[’']elles portaient\.?/gi, '');
+  const r = resume(sansHistorique(f.description_texte || ''));
   const lang = langueDe(texteSeul(r.html));
   const desc = texteSeul(r.html);
   // meta : une phrase d'énoncé en mots (data/travaux.json), sans formule — le résumé Zenodo, lui, commence

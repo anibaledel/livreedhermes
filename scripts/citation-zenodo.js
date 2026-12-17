@@ -80,7 +80,7 @@ function blocAnterieures(doiConcept, doiVersion, l, opts = {}) {
     th: { ant: 'เวอร์ชันก่อนหน้า', plus: 'เวอร์ชันที่ใหม่กว่า', sans: 'ไม่มีหมายเลขเวอร์ชัน', v: 'เวอร์ชัน', note: 'เวอร์ชันที่มีอยู่ในสำเนาหน้า Zenodo ที่บันทึกไว้ เวอร์ชันที่ไม่อยู่ในสำเนาจะไม่แสดง (แปลรอการตรวจทาน)' },
   }[l];
   const ordre = (a, b) => (b.date + b.id).localeCompare(a.date + a.id);
-  const ligne = (v) => `<li>${v.version ? `${T.v} ${esc(v.version)}` : T.sans}, <time datetime="${v.date}">${dateLongue(v.date, l)}</time> — <a href="https://doi.org/10.5281/zenodo.${v.id}">doi:10.5281/zenodo.${v.id}</a>${v.licence && !opts.sansLicence ? ` (${esc((LICENCES[v.licence] || v.licence).replace(/ \(la fiche.*$/, ''))})` : ''}</li>`;
+  const ligne = (v) => `<li>${v.version ? `${T.v} ${esc(v.version)}` : T.sans}, <time datetime="${v.date}">${dateLongue(v.date, l)}</time> — <a href="https://doi.org/10.5281/zenodo.${v.id}">doi:10.5281/zenodo.${v.id}</a></li>`; // la licence d'une ancienne version n'est plus affichée (2026-12, prompt 494) : la licence courante est dans la ligne « Licence » de la page
   const avant = toutes.filter((v) => v.id !== courant && (v.date + v.id) < (cur.date + cur.id)).sort(ordre);
   const apres = toutes.filter((v) => v.id !== courant && (v.date + v.id) > (cur.date + cur.id)).sort(ordre);
   let out = '';
