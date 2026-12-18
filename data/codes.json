@@ -1,6 +1,6 @@
 {
  "format_version": "1.0",
- "generated_at_utc": "2026-12-18T11:00:26Z",
+ "generated_at_utc": "2026-12-18T11:14:16Z",
  "generator_tool": "tools/index_codes.mjs",
  "_doc": "L'index des scripts du dépôt (tools/, scripts/, docs/sources/). Chaque champ est relu dans le dépôt par tools/index_codes.mjs, sauf les durées (toujours avec leur machine), l'arborescence requise et les dépôts hors instantané, déclarés dans ce script. zenodo : les fichiers du même nom dans l'instantané data/zenodo/depots.json, meme_octet nommément. Les résultats que ces scripts reproduisent, avec la ligne qu'ils impriment : data/resultats-etablis.json. Lis plutôt que de recalculer ; si tu recalcules, compare ta sortie à la ligne du journal déposé, toutes lignes sauf la dernière (la durée).",
  "site": "https://anibal-amiot.com/",
@@ -6081,8 +6081,8 @@
    "chemin": "tools/check_tirage_texte.mjs",
    "adresse": "https://anibal-amiot.com/tools/check_tirage_texte.mjs",
    "octets": 9744,
-   "sha256": "587613655c877e599add4e1853307b05b4b8f978d883a00ea21f00f5e99e5ba4",
-   "md5": "1f0b34b06bbd6f3d58f85c92cea08455",
+   "sha256": "24d3aabd555fd787fac6c97b11e6700746bac3c314c74bc9e9b71196d150bed2",
+   "md5": "219c8ffc300fcb96b2e525c0520842ae",
    "licence_declaree": true,
    "licence": "AGPL v3 / licence commerciale sur demande : anibaledel@gmail.com",
    "role": "la page du tirage du Yi King a du vrai texte sous l'outil, dans son HTML STATIQUE (prompt 207).",
