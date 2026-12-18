@@ -128,7 +128,7 @@ const LANGUES = {
     lecteur: { titre: "หนังสือ — โปรแกรมอ่าน", titreDoc: "ลิเวรีของเฮอร์มีส — หนังสือ", pageLabel: "หน้า {code} — {i} / {n}", alt: "หน้า {code}", allerA: "ไปที่หน้า", exemple: "เช่น 042", voir: "ดู", aideClavier: "← → เพื่อเปลี่ยนหน้า · คลิกที่หน้าเพื่อขยาย", aideTactile: "ปัดซ้าย/ขวาเพื่อเปลี่ยนหน้า · แตะที่หน้าเพื่อขยาย", prec: "หน้าก่อนหน้า", suiv: "หน้าถัดไป", langues: "ภาษาของหนังสือ", repliPage: "ฉบับนี้ไม่มีหน้า {code} : แสดงหน้า {proche} ซึ่งใกล้ที่สุด" },
   },
   zh: {
-    nom: '简体中文', autres: '其他语言：', hreflang: 'zh-Hans', drapeau: '🇨🇳',
+    nom: '简体中文', hexagrammes: true, autres: '其他语言：', hreflang: 'zh-Hans', drapeau: '🇨🇳',
     pages: { livre: 'zh/book/', accueil: 'zh/', lexique: 'zh/lexicon/', travaux: 'zh/works/', outils: 'zh/tools/', soutien: 'zh/support/' },
     accueil: { lire: '在线阅读', carte: '论著', pret: "在线逐页阅读 La Livrée d'Hermès 简体中文版；其他语言版本亦可阅读。", preparation: '在线阅读其他语言版本。简体中文版正在准备中。' },
     edition: { titre: '简体中文版', lire: "在线逐页阅读 La Livrée d'Hermès。", preparation: '简体中文版正在准备中。可在线阅读其他语言版本。', boutonLire: '在线阅读本书 →' },

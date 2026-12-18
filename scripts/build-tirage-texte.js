@@ -10,7 +10,7 @@
 //   @tirage-lire     : <section id="lire-un-tirage">, après le paragraphe d'explication : ce qu'est un tirage, comment la page le
 //                      fait, ce que contient le résultat, traits mutants, lecture en trois temps, ce qui reste sur l'appareil, liens ;
 //   @tirage-webapp   : un WebApplication (schema.org) avant </head>, à côté du JSON-LD de la page.
-// Source unique des textes : data/tirage-lire-textes.json (huit langues : fr, en, es, th, de, it, ja, pt). Les pages traduites
+// Source unique des textes : data/tirage-lire-textes.json (neuf langues : fr, en, es, th, de, it, ja, pt, zh). Les pages traduites
 // (es, th, de, it, ja) sont écrites avant par build-outils-langues.js, qui ignore ces trois zones : ce script passe APRÈS lui.
 // Le WebApplication ne dit que ce que la page dit : nom = <title>, description = la balise meta, langue, adresse canonique,
 // licence en URL, créateur = le Person complet de dataset-jsonld.js (prompt 204) ; ni note, ni avis, ni prix.
@@ -42,6 +42,7 @@ const CIBLES = {
   it: { hex: 'it/esagrammi/', livre: 'it/book/', lexique: 'it/lexicon/', apropos: 'a-propos.html' },
   ja: { hex: 'ja/hexagrams/', livre: 'ja/book/', lexique: 'ja/lexicon/', apropos: 'a-propos.html' },
   pt: { hex: 'pt/hexagramas/', livre: 'pt/book/', lexique: 'pt/lexicon/', apropos: 'a-propos.html' },
+  zh: { hex: 'zh/hexagrams/', livre: 'zh/book/', lexique: 'zh/lexicon/', apropos: 'a-propos.html' },
 };
 
 const ZONES = ['noscript', 'lire', 'webapp'];

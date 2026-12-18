@@ -71,6 +71,7 @@ const COLONNE = {
   it: (n, kw, tr) => `Esagramma ${n} (n. King Wen ${kw}): sei linee, dal basso verso l'alto: ${tr.map((b) => (b === 1 ? 'intera' : 'spezzata')).join(', ')}`,
   pt: (n, kw, tr) => `Hexagrama ${n} (n.º King Wen ${kw}): seis linhas, de baixo para cima: ${tr.map((b) => (b === 1 ? 'contínua' : 'partida')).join(', ')}`,
   ja: (n, kw, tr) => `卦 ${n}（文王の順序 ${kw}）：下から上へ六爻：${tr.map((b) => (b === 1 ? '陽（実線）' : '陰（破線）')).join('、')}`,
+  zh: (n, kw, tr) => `第 ${n} 卦（King Wen 编号 ${kw}）：六爻，自下而上：${tr.map((b) => (b === 1 ? '阳（实线）' : '阴（断线）')).join('、')}`,
 };
 
 function traitSVG(bit) {
@@ -114,6 +115,7 @@ const MOIS = {
   it: ['gennaio', 'febbraio', 'marzo', 'aprile', 'maggio', 'giugno', 'luglio', 'agosto', 'settembre', 'ottobre', 'novembre', 'dicembre'],
   pt: ['janeiro', 'fevereiro', 'março', 'abril', 'maio', 'junho', 'julho', 'agosto', 'setembro', 'outubro', 'novembro', 'dezembro'],
   ja: ['1月', '2月', '3月', '4月', '5月', '6月', '7月', '8月', '9月', '10月', '11月', '12月'],
+  zh: ['1月', '2月', '3月', '4月', '5月', '6月', '7月', '8月', '9月', '10月', '11月', '12月'],
 };
 const L = {
   en: {
@@ -350,6 +352,39 @@ const L = {
     indexCaption: '六十四卦：番号、名前、八卦',
     indexCols: ['番号（サイト）', '文王の順序', '卦', '下卦', '上卦'],
     revue: 'この翻訳はまだ校閲されていません。誤りを見つけたらお知らせください。',
+  },
+  zh: {
+    locale: 'zh_CN', datePublished: '2026-12-18',
+    date: (y, m, d) => `${y}年${MOIS.zh[m - 1]}${d}日`,
+    home: '首页', homeUrl: `${SITE}/zh/`, book: '论著', bookUrl: `${SITE}/zh/book/`, lexiconUrl: `${SITE}/zh/lexicon/`,
+    hexagrams: '六十四卦', breadcrumb: '导航路径',
+    hexName: (c, n, kw) => HT.nomCourt('zh', c, n, kw),
+    title: (c, p, n, kw) => HT.titre('zh', c, p, n, kw),
+    description: (c, p, n, kw) => [`${HT.enTete('zh', c, p, n, kw)}：卦辞、象、八卦与幻方。`, `${HT.enTete('zh', c, p, n, kw)}：卦辞、象与幻方。`, `${HT.enTete('zh', c, p, n, kw)}：卦辞与幻方。`],
+    sub: (c, kw, hz) => `二进制索引 <b>${c}</b>（0 至 63；本站的“时间序号”，按二进制权重排序）· 传统 King Wen 编号 <b>${kw}</b> · ${hz}`,
+    by: (date) => `<a href="${SITE}/a-propos.html" hreflang="fr">Anibal Edelberto Amiot</a> 著 — ${date}更新`,
+    alt: (c, n, kw) => `与第 ${c} 卦（King Wen 编号 ${kw}，${n}）对应的幻方与铺砌图案`,
+    figcaption: '与此卦对应的幻方铺砌图案，出自 La Livrée d\'Hermès。',
+    upper: '上卦', lower: '下卦', image: '象', judgement: '卦辞', sixLines: '六爻',
+    pos: ['初爻', '二爻', '三爻', '四爻', '五爻', '上爻'],
+    readBook: '阅读书中相应段落（第 7.1 章）→', board: '在交互棋盘上查看 →', create: '为此卦创建图案 →',
+    source: (bookHref, frHref, pp) => `<b>出处</b>：<i>La Livrée d'Hermès</i>，Anibal Amiot — <a href="${bookHref}">第 7.1 章（第 ${pp.du}–${pp.au} 页）</a>。<a href="${frHref}" hreflang="fr">本页的法文版</a>。`,
+    lexicon: (href) => `此处用到的概念——幻方、层与抽取、易经——见<a href="${href}">项目词汇表</a>。`,
+    motifsHeading: '此卦的图案',
+    motifsIntro: '由此卦生成八个 12×12 的提花图案，系统每个允许的家族各一个。每个图案都有自己的页面（英文）：单元、铺砌、变色与数据。',
+    motifsComplement: (link, c, b, kwb) => `此卦是第 ${link} 卦的二进制补数（63 − ${c} = ${b}）：它们的图案形状完全相同，只是颜色互换。以下是第 ${b} 卦（King Wen 编号 ${kwb}）的八个图案，每个允许的家族一个（英文页面）。`,
+    neighbours: '相邻的卦', sharing: '共有一个八卦的卦',
+    sameUpper: (s, n) => `相同的上卦（${s} ${n}）：`, sameLower: (s, n) => `相同的下卦（${s} ${n}）：`,
+    back: '← 六十四卦',
+    indexTitle: '易经六十四卦：名称与编号 | La Livrée d\'Hermès',
+    indexDescription: '易经六十四卦，免费，附名称、编号（时间序与 King Wen 序）和八卦；每卦均有卦辞、象与幻方。',
+    indexH1: '六十四卦',
+    indexSub: '易经的每一卦，按本站使用的时间顺序（二进制权重）排列，附卦辞、象、八卦与对应的幻方。',
+    indexH2: '什么是卦？',
+    indexIntro: '易经的卦是由六爻构成的图形，每爻或为阳（实线）或为阴（断线）：共六十四个，每个由上下两个八卦叠成。本页按本站的时间顺序（二进制权重，0 至 63）列出，并附传统的 King Wen 编号。打开其中一卦，可读到它的卦辞、象、六爻与对应的幻方。想随机抽取一卦，请试试<a href="{TIRAGE}">免费的易经占卜</a>。',
+    indexCaption: '六十四卦：编号、名称与八卦',
+    indexCols: ['编号（本站）', 'King Wen', '卦', '下卦', '上卦'],
+    revue: '本翻译尚在校对中；如发现错误，请告知。',
   },
 };
 
@@ -737,7 +772,7 @@ ${scriptAnnee}<script src="${PREFIXE}assets/share-widget.js"></script>
   if (!VERIFIE) console.log(`Généré 64 pages + index dans ${A.DOSSIER[lang]}/`);
 }
 
-for (const lang of ['en', 'es', 'th', 'de', 'it', 'ja', 'pt']) genererLangue(lang);
+for (const lang of ['en', 'es', 'th', 'de', 'it', 'ja', 'pt', 'zh']) genererLangue(lang);
 if (VERIFIE) {
   if (PERIMEES.length) {
     console.error(`${PERIMEES.length} fichier(s) ne correspondent pas à ce que le générateur produit :`);
@@ -745,5 +780,5 @@ if (VERIFIE) {
     console.error('\nRelancer : node scripts/generate-hexagram-pages.js && node scripts/generate-hexagram-pages-traduites.js && node scripts/build-header.js');
     process.exit(1);
   }
-  console.log('OK    generate-hexagram-pages-traduites : 7 langues × (64 pages + listing) à jour (rien écrit).');
+  console.log('OK    generate-hexagram-pages-traduites : 8 langues × (64 pages + listing) à jour (rien écrit).');
 }
