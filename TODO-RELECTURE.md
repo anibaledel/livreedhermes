@@ -1498,3 +1498,12 @@ Textes nouveaux, traduction automatique du français, **à relire par un lecteur
 - **Variantes de termes** pour les mots-clés et les données structurées (`data/synonymes.json`, clé `ru`).
 - **Tirage du Yi King en russe** (`data/outils-langues/tirage.json` clé `ru` ; `data/outils-langues.json` entrée `ru` du tirage ; `data/tirage-lire-textes.json` clé `ru`) : l'interface (101 libellés), le bloc éditorial et la section « Как читать расклад И цзин ».
 - Glossaire respecté : магический квадрат, И цзин, слой, узор, арифмогеометрия, полусдвиг.
+
+## 18 décembre 2026 : hindi, hexagrammes et tirage
+
+Textes nouveaux, traduction automatique du français, **à relire par un lecteur natif** :
+
+- **Les 64 hexagrammes en hindi** (`data/hexagrammes_traduits.json`, clé `hi` : noms traduits du français, titres, jugements et images, 12 commentaires de traits, 8 trigrammes) et les pages `hi/hexagrams/` (`scripts/generate-hexagram-pages-traduites.js`, bloc `hi`).
+- **Variantes de termes** pour les mots-clés et les données structurées (`data/synonymes.json`, clé `hi`).
+- **Tirage du Yi King en hindi** (`data/outils-langues/tirage.json` clé `hi` ; `data/outils-langues.json` entrée `hi` du tirage ; `data/tirage-lire-textes.json` clé `hi`) : l'interface (101 libellés), le bloc éditorial et la section « ई चिंग की निकासी कैसे पढ़ें ».
+- Glossaire respecté : हेक्साग्राम, त्रिग्राम, जादुई वर्ग, ई चिंग, परत, पैटर्न, अंख क्रॉस, अर्ध-विस्थापन, अंकज्यामिति.

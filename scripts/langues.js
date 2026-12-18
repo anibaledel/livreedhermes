@@ -152,7 +152,7 @@ const LANGUES = {
     lecteur: { titre: "O livro — visualizador", titreDoc: "La Livrée d'Hermès — O livro", pageLabel: "Página {code} — {i} / {n}", alt: "Página {code}", allerA: "Ir para a página", exemple: "ex. 042", voir: "Ver", aideClavier: "← → para mudar de página · clique na página para ampliar", aideTactile: "Deslize para a esquerda/direita para mudar de página · toque na página para ampliar", prec: "Página anterior", suiv: "Página seguinte", langues: "Língua do livro", repliPage: "A página {code} não existe nesta edição: página {proche}, a mais próxima." },
   },
   hi: {
-    nom: 'हिन्दी', autres: 'अन्य भाषाएँ:', drapeau: '🇮🇳', titreLivre: 'हर्मीस की पोशाक',
+    nom: 'हिन्दी', hexagrammes: true, autres: 'अन्य भाषाएँ:', drapeau: '🇮🇳', titreLivre: 'हर्मीस की पोशाक',
     pages: { livre: 'hi/book/', accueil: 'hi/', lexique: 'hi/lexicon/', travaux: 'hi/works/', outils: 'hi/tools/', soutien: 'hi/support/' },
     accueil: { lire: 'ऑनलाइन पढ़ें', carte: 'ग्रंथ', pret: "<i>La Livrée d'Hermès</i> हिन्दी में: पृष्ठ-दर-पृष्ठ ऑनलाइन पठन। अन्य भाषाओं में भी उपलब्ध।", preparation: "<i>La Livrée d'Hermès</i>: अन्य भाषाओं में पृष्ठ-दर-पृष्ठ ऑनलाइन पठन। हिन्दी संस्करण तैयार हो रहा है।" },
     edition: { titre: 'हिन्दी संस्करण', lire: "La Livrée d'Hermès को ऑनलाइन, पृष्ठ-दर-पृष्ठ पढ़ें।", preparation: 'हिन्दी संस्करण तैयार हो रहा है। तब तक पुस्तक अन्य भाषाओं में ऑनलाइन पढ़ी जा सकती है।', boutonLire: 'पुस्तक ऑनलाइन पढ़ें →' },

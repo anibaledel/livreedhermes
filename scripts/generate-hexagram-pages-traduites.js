@@ -73,6 +73,7 @@ const COLONNE = {
   ja: (n, kw, tr) => `卦 ${n}（文王の順序 ${kw}）：下から上へ六爻：${tr.map((b) => (b === 1 ? '陽（実線）' : '陰（破線）')).join('、')}`,
   zh: (n, kw, tr) => `第 ${n} 卦（King Wen 编号 ${kw}）：六爻，自下而上：${tr.map((b) => (b === 1 ? '阳（实线）' : '阴（断线）')).join('、')}`,
   ru: (n, kw, tr) => `Гексаграмма ${n} (номер King Wen ${kw}): шесть черт, снизу вверх: ${tr.map((b) => (b === 1 ? 'сплошная' : 'прерывистая')).join(', ')}`,
+  hi: (n, kw, tr) => `हेक्साग्राम ${n} (King Wen क्रमांक ${kw}): छह रेखाएँ, नीचे से ऊपर: ${tr.map((b) => (b === 1 ? 'ठोस' : 'टूटी')).join(', ')}`,
 };
 
 function traitSVG(bit) {
@@ -118,6 +119,7 @@ const MOIS = {
   ja: ['1月', '2月', '3月', '4月', '5月', '6月', '7月', '8月', '9月', '10月', '11月', '12月'],
   zh: ['1月', '2月', '3月', '4月', '5月', '6月', '7月', '8月', '9月', '10月', '11月', '12月'],
   ru: ['января', 'февраля', 'марта', 'апреля', 'мая', 'июня', 'июля', 'августа', 'сентября', 'октября', 'ноября', 'декабря'],
+  hi: ['जनवरी', 'फ़रवरी', 'मार्च', 'अप्रैल', 'मई', 'जून', 'जुलाई', 'अगस्त', 'सितंबर', 'अक्टूबर', 'नवंबर', 'दिसंबर'],
 };
 const L = {
   en: {
@@ -420,6 +422,39 @@ const L = {
     indexCaption: '64 гексаграммы: номер, название и триграммы',
     indexCols: ['№ (сайт)', 'King Wen', 'Гексаграмма', 'Нижняя триграмма', 'Верхняя триграмма'],
     revue: 'Перевод ещё не вычитан; если вы заметили ошибку, сообщите о ней.',
+  },
+  hi: {
+    locale: 'hi_IN', datePublished: '2026-12-18',
+    date: (y, m, d) => `${d} ${MOIS.hi[m - 1]} ${y}`,
+    home: 'मुखपृष्ठ', homeUrl: `${SITE}/hi/`, book: 'पुस्तक', bookUrl: `${SITE}/hi/book/`, lexiconUrl: `${SITE}/hi/lexicon/`,
+    hexagrams: 'हेक्साग्राम', breadcrumb: 'नेविगेशन पथ',
+    hexName: (c, n, kw) => HT.nomCourt('hi', c, n, kw),
+    title: (c, p, n, kw) => HT.titre('hi', c, p, n, kw),
+    description: (c, p, n, kw) => [`${HT.enTete('hi', c, p, n, kw)}: निर्णय, छवि, त्रिग्राम और जादुई वर्ग।`, `${HT.enTete('hi', c, p, n, kw)}: निर्णय, छवि और जादुई वर्ग।`, `${HT.enTete('hi', c, p, n, kw)}: निर्णय और जादुई वर्ग।`],
+    sub: (c, kw, hz) => `द्विआधारी सूचकांक <b>${c}</b> (0 से 63; साइट का “कालक्रमिक क्रमांक”, द्विआधारी भार के अनुसार क्रम) · परंपरागत King Wen क्रमांक <b>${kw}</b> · ${hz}`,
+    by: (date) => `<a href="${SITE}/a-propos.html" hreflang="fr">Anibal Edelberto Amiot</a> द्वारा — ${date} को अद्यतन`,
+    alt: (c, n, kw) => `हेक्साग्राम ${c} (King Wen क्रमांक ${kw}, ${n}) से जुड़ा जादुई वर्ग और टाइलिंग`,
+    figcaption: 'इस हेक्साग्राम से जुड़े जादुई वर्ग की टाइलिंग, La Livrée d\'Hermès से।',
+    upper: 'ऊपरी त्रिग्राम', lower: 'निचला त्रिग्राम', image: 'छवि', judgement: 'निर्णय', sixLines: 'छह रेखाएँ',
+    pos: ['पहली रेखा', 'दूसरी रेखा', 'तीसरी रेखा', 'चौथी रेखा', 'पाँचवीं रेखा', 'छठी रेखा'],
+    readBook: 'पुस्तक में यह अंश पढ़ें (अध्याय 7.1) →', board: 'संवादात्मक बिसात पर देखें →', create: 'इस हेक्साग्राम का पैटर्न बनाएँ →',
+    source: (bookHref, frHref, pp) => `<b>स्रोत</b>: <i>La Livrée d'Hermès</i>, Anibal Amiot — <a href="${bookHref}">अध्याय 7.1 (पृ. ${pp.du}–${pp.au})</a>। <a href="${frHref}" hreflang="fr">इस पृष्ठ का फ़्रेंच संस्करण</a>।`,
+    lexicon: (href) => `यहाँ प्रयुक्त अवधारणाओं — जादुई वर्ग, परत और निकासी, ई चिंग — के लिए <a href="${href}">परियोजना की शब्दावली</a> देखें।`,
+    motifsHeading: 'इस हेक्साग्राम के पैटर्न',
+    motifsIntro: 'इस हेक्साग्राम से आठ 12×12 जैक्वार्ड पैटर्न बनते हैं, प्रणाली के प्रत्येक स्वीकार्य परिवार के लिए एक। हर एक का अपना पृष्ठ है (अंग्रेज़ी में): कोशिका, टाइलिंग, पुनःरंगाई और डेटा।',
+    motifsComplement: (link, c, b, kwb) => `यह हेक्साग्राम हेक्साग्राम ${link} का द्विआधारी पूरक है (63 − ${c} = ${b}): इनके पैटर्न का आकार ठीक एक-सा है, केवल रंग आपस में बदलते हैं। नीचे हेक्साग्राम ${b} (King Wen क्रमांक ${kwb}) के आठ पैटर्न हैं, हर स्वीकार्य परिवार के लिए एक (अंग्रेज़ी पृष्ठ)।`,
+    neighbours: 'पड़ोसी हेक्साग्राम', sharing: 'एक त्रिग्राम साझा करने वाले हेक्साग्राम',
+    sameUpper: (s, n) => `वही ऊपरी त्रिग्राम (${s} ${n}): `, sameLower: (s, n) => `वही निचला त्रिग्राम (${s} ${n}): `,
+    back: '← सभी 64 हेक्साग्राम',
+    indexTitle: 'ई चिंग के 64 हेक्साग्राम, निःशुल्क: नाम और क्रमांक | La Livrée d\'Hermès',
+    indexDescription: 'ई चिंग के 64 हेक्साग्राम, निःशुल्क: नाम, क्रमांक (कालक्रमिक और King Wen) और त्रिग्राम; प्रत्येक के लिए निर्णय, छवि और जादुई वर्ग।',
+    indexH1: '64 हेक्साग्राम',
+    indexSub: 'ई चिंग का प्रत्येक हेक्साग्राम, इस साइट के कालक्रमिक क्रम (द्विआधारी भार) में, निर्णय, छवि, त्रिग्राम और संबद्ध जादुई वर्ग के साथ।',
+    indexH2: 'हेक्साग्राम क्या है?',
+    indexIntro: 'ई चिंग का हेक्साग्राम छह रेखाओं की आकृति है, ठोस (यांग) या टूटी (यिन): कुल 64 हैं, हर एक दो चढ़े हुए त्रिग्रामों से बना। यह पृष्ठ उन्हें साइट के कालक्रमिक क्रम (द्विआधारी भार, 0 से 63) में परंपरागत King Wen क्रमांक के साथ सूचीबद्ध करता है। किसी को खोलकर उसका निर्णय, छवि, छह रेखाएँ और संबद्ध जादुई वर्ग पढ़ें। यादृच्छिक रूप से एक निकालने के लिए <a href="{TIRAGE}">निःशुल्क ई चिंग से प्रश्न</a> आज़माएँ।',
+    indexCaption: '64 हेक्साग्राम: क्रमांक, नाम और त्रिग्राम',
+    indexCols: ['क्रमांक (साइट)', 'King Wen', 'हेक्साग्राम', 'निचला त्रिग्राम', 'ऊपरी त्रिग्राम'],
+    revue: 'यह अनुवाद अभी समीक्षा में है; कोई त्रुटि दिखे तो कृपया बताएँ।',
   },
 };
 
@@ -807,7 +842,7 @@ ${scriptAnnee}<script src="${PREFIXE}assets/share-widget.js"></script>
   if (!VERIFIE) console.log(`Généré 64 pages + index dans ${A.DOSSIER[lang]}/`);
 }
 
-for (const lang of ['en', 'es', 'th', 'de', 'it', 'ja', 'pt', 'zh', 'ru']) genererLangue(lang);
+for (const lang of ['en', 'es', 'th', 'de', 'it', 'ja', 'pt', 'zh', 'ru', 'hi']) genererLangue(lang);
 if (VERIFIE) {
   if (PERIMEES.length) {
     console.error(`${PERIMEES.length} fichier(s) ne correspondent pas à ce que le générateur produit :`);
@@ -815,5 +850,5 @@ if (VERIFIE) {
     console.error('\nRelancer : node scripts/generate-hexagram-pages.js && node scripts/generate-hexagram-pages-traduites.js && node scripts/build-header.js');
     process.exit(1);
   }
-  console.log('OK    generate-hexagram-pages-traduites : 9 langues × (64 pages + listing) à jour (rien écrit).');
+  console.log('OK    generate-hexagram-pages-traduites : 10 langues × (64 pages + listing) à jour (rien écrit).');
 }
