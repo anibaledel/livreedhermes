@@ -1,0 +1,942 @@
+<!DOCTYPE html>
+<html lang="zh-Hans">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>在 12×12 网格上做出对称图案：64 卦的 64 个统一图案</title>
+<meta name="description" content="如何在 12×12 网格上做出对称图案：半周期平移准则，易经 64 卦的 64 个图案（四色、铺排），可自定义并下载。">
+<meta property="og:title" content="在 12×12 网格上做出对称图案：64 卦的 64 个统一图案">
+<meta property="og:description" content="如何在 12×12 网格上做出对称图案：半周期平移准则，易经 64 卦的 64 个图案（四色、铺排），可自定义并下载。">
+<meta property="og:image" content="https://anibal-amiot.com/assets/title-logo-footer-og.png">
+<meta property="og:url" content="https://anibal-amiot.com/zh/unified-patterns/">
+<meta property="og:type" content="website">
+<link rel="canonical" href="https://anibal-amiot.com/zh/unified-patterns/">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="在 12×12 网格上做出对称图案：64 卦的 64 个统一图案">
+<meta name="twitter:description" content="如何在 12×12 网格上做出对称图案：半周期平移准则，易经 64 卦的 64 个图案（四色、铺排），可自定义并下载。">
+<meta name="twitter:image" content="https://anibal-amiot.com/assets/title-logo-footer-og.png">
+<style>
+  /* ===== Repris tel quel de tirage-livree-hermes.html (charte graphique du site) ===== */
+  *{box-sizing:border-box;}
+  html{ overflow-x:hidden; }
+  body{
+    margin:0;
+    background:var(--bg);
+    color:var(--white);
+    min-height:100vh;
+    overflow-x:hidden;
+  }
+  img, canvas, svg{ max-width:100%; }
+  .wrap{ max-width:1280px; margin:0 auto; padding:32px 24px 64px; }
+  header{
+    text-align:center;
+    margin-bottom:28px;
+    border-bottom:1px solid var(--line);
+    padding-bottom:20px;
+  }
+  header .eyebrow{
+    letter-spacing:.35em;
+    font-size:calc(11px + var(--fs-bump));
+    color:var(--red);
+    text-transform:uppercase;
+    font-family:Helvetica,Arial,sans-serif;
+  }
+  header h1{ font-weight:400; font-size:calc(30px + var(--fs-bump)); letter-spacing:.06em; margin:16px 0 8px; }
+  .book-intro{
+    max-width:56ch; margin:16px auto 0; color:var(--dim);
+    font-family:Helvetica,Arial,sans-serif; font-size:calc(11.5px + var(--fs-bump)); line-height:1.7;
+  }
+
+  .book-bar{
+    display:flex; align-items:center; justify-content:center; gap:14px; flex-wrap:wrap;
+    margin-top:16px; padding-top:16px; border-top:1px solid var(--line);
+    font-family:Helvetica,Arial,sans-serif;
+  }
+  .book-bar .flags{ display:flex; flex-wrap:wrap; justify-content:center; gap:6px; align-items:center; max-width:100%; }
+  .book-bar .flag-btn{
+    border:1px solid var(--line-strong); background:transparent; border-radius:3px;
+    width:30px; height:22px; display:flex; align-items:center; justify-content:center;
+    font-size:calc(14px + var(--fs-bump)); cursor:pointer; text-decoration:none; opacity:.4; filter:grayscale(60%);
+    transition:opacity .12s ease, border-color .12s ease;
+    color:var(--dim); /* sans ceci, un <a> sans couleur explicite hérite du bleu de lien
+                          par défaut du navigateur (#0000EE, 2.23:1 sur --bg) quand
+                          l'emoji drapeau se replie sur son glyphe texte (FR/GB/ES/TH) —
+                          quasi illisible. --dim (8.91:1), comme le .dl-label voisin. */
+  }
+  .book-bar .flag-btn.ready{ opacity:1; filter:none; }
+  .book-bar .flag-btn.ready:hover{ border-color:var(--gold); }
+  .book-bar .flag-btn:not(.ready){ cursor:default; }
+  .book-bar .dl-btn{
+    border:1px solid var(--line-strong); background:transparent; color:var(--dim);
+    font-size:calc(10.5px + var(--fs-bump)); letter-spacing:.08em; text-transform:uppercase; padding:8px 14px;
+    cursor:pointer; text-decoration:none; transition:border-color .12s ease, color .12s ease;
+  }
+  .book-bar .dl-btn:hover{ border-color:var(--gold); color:var(--gold); }
+  .book-bar .dl-group{ flex-wrap:wrap; justify-content:center; max-width:100%; box-sizing:border-box;
+    display:flex; align-items:center; gap:8px; border:1px solid var(--line); padding:7px 12px;
+  }
+  .book-bar .dl-label{ font-size:calc(10.5px + var(--fs-bump)); letter-spacing:.06em; text-transform:uppercase; color:var(--dim); }
+  .book-bar .dl-group a.dl-label{ text-decoration:none; cursor:pointer; transition:color .12s ease; }
+  .book-bar .dl-group a.dl-label:hover{ color:var(--gold); }
+  .dl-btn{
+    border:1px solid var(--line-strong); background:transparent; color:var(--dim);
+    font-size:calc(10.5px + var(--fs-bump)); letter-spacing:.08em; text-transform:uppercase; padding:9px 16px;
+    cursor:pointer; text-decoration:none; transition:border-color .12s ease, color .12s ease; display:inline-block;
+  }
+  .dl-btn:hover{ border-color:var(--gold); color:var(--gold); }
+
+  .layout{ display:grid; grid-template-columns:300px 1fr; gap:28px; align-items:start; }
+  @media (max-width:980px){ .layout{grid-template-columns:1fr;} }
+
+  .grid-panel{ background:var(--panel); border:1px solid var(--line); padding:18px; position:sticky; top:24px; }
+  .grid-head{ display:flex; justify-content:space-between; align-items:center; margin-bottom:12px; }
+  .grid-head .label{ font-size:calc(10px + var(--fs-bump)); letter-spacing:.14em; color:var(--dim); text-transform:uppercase; }
+  .axis-note{ font-size:calc(9.5px + var(--fs-bump)); color:var(--dim); line-height:1.5; margin-bottom:10px; }
+  .axis-note b{ color:var(--red); font-weight:400; }
+
+  .hexgrid{ display:grid; grid-template-columns:repeat(8,1fr); gap:4px; }
+  .cell{
+    aspect-ratio:1; background:#050505; border:1px solid var(--line);
+    cursor:pointer; display:flex; align-items:center; justify-content:center;
+    padding:3px; position:relative; overflow:hidden;
+    transition:border-color .12s ease, transform .12s ease;
+  }
+  .cell:hover{ border-color:var(--red); transform:translateY(-2px); }
+  .cell.active{ border-color:var(--red); box-shadow:0 0 0 1px var(--red); }
+  .cell .num{ position:absolute; top:2px; left:3px; font-size:calc(7px + var(--fs-bump)); color:var(--dim); z-index:1; }
+  .cell img{ width:100%; height:100%; object-fit:cover; display:block; }
+
+  .detail-outer{ background:var(--panel); border:1px solid var(--line); min-height:560px; padding:32px 36px; }
+
+  .empty-state{
+    display:flex; flex-direction:column; align-items:center; justify-content:flex-start;
+    min-height:496px; gap:24px;
+    color:var(--dim); font-size:calc(13px + var(--fs-bump));
+    text-align:center; line-height:1.7;
+  }
+  .empty-state img.empty-caduceus{ width:auto; height:200px; max-width:90%; opacity:.95; margin-top:0; }
+  @media (max-width:600px){ .empty-state img.empty-caduceus{ height:140px; } }
+
+  /* ===== bloc motif : couleur, agrandissement, texte, tessellation ===== */
+  .liseret{ border:1px solid var(--gold); padding:6px; }
+  .motif-color-row{ display:flex; align-items:center; gap:12px; margin-bottom:16px; flex-wrap:wrap; }
+  .motif-color-label{ font-size:calc(10.5px + var(--fs-bump)); letter-spacing:.08em; text-transform:uppercase; color:var(--dim); }
+  #motifColorInput{ width:44px; height:28px; border:1px solid var(--line-strong); background:transparent; cursor:pointer; padding:0; }
+  .motif-swatches{ display:flex; gap:6px; align-items:center; }
+  .motif-swatch{ width:22px; height:22px; border-radius:50%; border:1px solid var(--line); display:inline-block; }
+  .motif-swatch-tag{ font-size:calc(9px + var(--fs-bump)); color:var(--dim); text-transform:uppercase; letter-spacing:.06em; }
+
+  /* même taille que .pavage-sq de la page Tirage (le carré qui montre le tirage) */
+  .motif-box{ width:130px; height:130px; background:#050505; display:flex; align-items:center; justify-content:center; }
+  .motif-box img{ width:100%; height:100%; display:block; }
+  .motif-box-wrap{ margin-bottom:14px; }
+  .motif-box-wrap .liseret{ display:inline-block; } /* se resserre autour du carré 130x130 au lieu de s'étirer en rectangle */
+
+  .num-big{ font-size:calc(12px + var(--fs-bump)); color:var(--red); letter-spacing:.2em; }
+  .motif-detail h2{ font-weight:400; font-size:calc(28px + var(--fs-bump)); margin:6px 0 2px; letter-spacing:.02em; }
+  .pinyin{ color:var(--dim); font-style:italic; font-size:calc(13px + var(--fs-bump)); margin-bottom:6px; }
+  .altnum{ font-size:calc(10px + var(--fs-bump)); color:var(--dim); margin-bottom:20px; }
+
+  .keyword{ font-size:calc(11px + var(--fs-bump)); letter-spacing:.15em; text-transform:uppercase; color:var(--red); margin:16px 0 6px; }
+  .keyword-sub{ font-size:calc(15px + var(--fs-bump)); font-style:italic; color:var(--red); margin:-2px 0 8px; }
+  .judgement{ font-size:calc(13.5px + var(--fs-bump)); line-height:1.65; color:var(--white); max-width:62ch; }
+
+  .tessellation-wrap{ margin-top:28px; max-width:400px; }
+  .tessellation-label{ font-size:calc(10px + var(--fs-bump)); letter-spacing:.14em; text-transform:uppercase; color:var(--gold); margin-bottom:10px; }
+  .motif-tess-box{
+    aspect-ratio:1/1; background:#050505;
+    background-repeat:repeat; background-size:25% 25%;
+  }
+
+  .note{
+    margin-top:40px; font-family:Helvetica,Arial,sans-serif; font-size:calc(11px + var(--fs-bump)); color:var(--dim);
+    text-align:center; line-height:1.7; border-top:1px solid var(--line); padding-top:16px;
+    display:flex; flex-direction:column; align-items:center;
+  }
+  .credit-line{
+    margin-top:18px; padding-top:14px; border-top:1px solid var(--line);
+    display:flex; align-items:center; justify-content:center; gap:10px; flex-wrap:wrap;
+    font-size:calc(10px + var(--fs-bump)); color:var(--dim);
+  }
+  .credit-line .credit-sep{ opacity:.5; }
+  .site-nav-row{
+    display:flex; align-items:center; justify-content:center; gap:10px; flex-wrap:wrap;
+    margin-top:28px; font-family:Helvetica,Arial,sans-serif;
+  }
+  .site-nav-btn{
+    border:1px solid var(--line-strong); background:transparent; color:var(--dim);
+    font-size:calc(10.5px + var(--fs-bump)); letter-spacing:.08em; text-transform:uppercase; padding:9px 16px;
+    cursor:pointer; text-decoration:none; transition:border-color .12s ease, color .12s ease;
+  }
+  .site-nav-btn:not(.disabled):hover{ border-color:var(--gold); color:var(--gold); }
+  .site-nav-btn.disabled{ opacity:.35; cursor:default; }
+  .site-nav-btn[aria-current="page"]{ border-color:var(--red); color:var(--red); cursor:default; pointer-events:none; }
+  .nav-tiles{
+    display:grid; grid-template-columns:repeat(2, 1fr); gap:12px;
+    max-width:840px; margin:18px auto 0;
+  }
+  .nav-tiles > .nav-tile:last-child:nth-child(odd){
+    grid-column:1 / -1; max-width:calc(50% - 6px); justify-self:center;
+  }
+  .nav-tile{
+    display:flex; flex-direction:row; align-items:center; gap:10px;
+    padding:6px 10px; border:1px solid var(--line-strong); text-decoration:none; color:var(--dim);
+    transition:border-color .12s ease, color .12s ease;
+  }
+  .nav-tile:hover{ border-color:var(--gold); }
+  .nav-tile-icon{
+    width:72px; height:72px; flex-shrink:0; display:block;
+    background-repeat:repeat; background-size:36px 36px;
+    background-image:var(--rest-icon);
+    image-rendering:pixelated;
+  }
+  .nav-tile:hover .nav-tile-icon{ background-image:var(--hover-icon); }
+  @media (prefers-reduced-motion: reduce){
+    .nav-tile:hover .nav-tile-icon{ background-image:var(--rest-icon); }
+  }
+  .nav-tile-body{ display:flex; flex-direction:column; justify-content:center; min-width:0; }
+  .nav-tile-label{ font-size:calc(13px + var(--fs-bump)); letter-spacing:.04em; text-transform:uppercase; line-height:1.3; margin:0 0 3px; color:var(--white); }
+  .nav-tile:hover .nav-tile-label{ color:var(--gold); }
+  .nav-tile-excerpt{
+    font-size:calc(11.5px + var(--fs-bump)); line-height:1.4; color:var(--dim); margin:0; min-height:calc((11.5px + var(--fs-bump)) * 2.8);
+    display:-webkit-box; -webkit-line-clamp:2; -webkit-box-orient:vertical; overflow:hidden;
+  }
+  .note > .center-logo-slot{ order:1; }
+  .note > .nav-tiles{ order:2; }
+  .note > .footer-caduceus{ order:3; }
+  .note > .site-nav-btn{ order:4; }
+  .note > .nav-tiles.nav-tiles-group-2{ order:5; }
+  .note > .center-logo-slot.center-logo-slot-bottom{ order:6; }
+  .note > .share-buttons{ order:7; }
+  .note > .credit-line{ order:8; }
+  .note > .footer-title-logo{ order:9; }
+  .site-nav-btn.current{ border-color:var(--red); color:var(--red); }
+  .center-logo-slot{ display:flex; justify-content:center; margin:26px 0; }
+  .center-logo-slot img{ width:60px; height:60px; opacity:.9; }
+  .footer-caduceus{ display:flex; justify-content:center; margin:24px 0; }
+  .footer-caduceus img{ height:clamp(240px, 21vw + 78px, 355.56px); width:auto; opacity:.9; }
+  @media (max-width:768px){ .footer-caduceus img{ height:170px; } }
+
+  /* ---------- mobile ---------- */
+  @media (max-width:768px){
+    .wrap{ padding:20px 16px 48px; }
+    header{ margin-bottom:20px; padding-bottom:16px; }
+    header h1{ font-size:calc(22px + var(--fs-bump)); }
+    .detail-outer{ padding:20px 18px; min-height:0; }
+    .grid-panel{ padding:12px; }
+    .book-bar{ gap:10px; }
+    .book-bar .dl-group{ padding:6px 10px; }
+    .site-nav-btn{ padding:11px 16px; }
+    .book-bar .flag-btn{ width:36px; height:32px; }
+    .book-bar .dl-btn{ padding:10px 14px; }
+  }
+  @media (max-width:480px){
+    header h1{ font-size:calc(19px + var(--fs-bump)); letter-spacing:.02em; }
+    .judgement{ font-size:calc(15px + var(--fs-bump)); }
+    .empty-state{ font-size:calc(14.5px + var(--fs-bump)); }
+    .faq-item summary{ font-size:calc(14px + var(--fs-bump)); }
+    .faq-item p{ font-size:calc(13.5px + var(--fs-bump)); }
+  }
+
+  /* ---------- FAQ (accordéon natif <details>, texte présent en HTML pour l'indexation) ---------- */
+  .corpus-citable{ max-width:64ch; margin:16px auto 0; text-align:center; color:var(--dim); font-family:Helvetica,Arial,sans-serif; font-size:calc(12.5px + var(--fs-bump)); line-height:1.6; }
+  .corpus-citable a{ color:var(--gold); }
+  .faq-block{ max-width:64ch; margin:26px auto 0; text-align:left; font-family:Helvetica,Arial,sans-serif; }
+  .faq-block-title{ font-size:calc(11px + var(--fs-bump)); letter-spacing:.14em; text-transform:uppercase; color:var(--gold); font-weight:400; margin:0 0 14px; text-align:center; }
+  .faq-item{ border-top:1px solid var(--line); padding:12px 0; }
+  .faq-item:last-child{ border-bottom:1px solid var(--line); }
+  .faq-item summary{ cursor:pointer; color:var(--white); font-size:calc(13.5px + var(--fs-bump)); list-style:none; display:flex; justify-content:space-between; align-items:baseline; gap:12px; }
+  .faq-item summary::-webkit-details-marker{ display:none; }
+  .faq-item summary .q-mark{ color:var(--gold); font-size:calc(15px + var(--fs-bump)); flex-shrink:0; }
+  .faq-item[open] summary .q-mark{ transform:rotate(45deg); display:inline-block; }
+  .faq-item p{ color:var(--dim); font-size:calc(12.5px + var(--fs-bump)); line-height:1.7; margin:10px 0 0; }
+</style>
+<link rel="stylesheet" href="../../assets/fonts/barlow-semi-condensed/barlow-semi-condensed.css">
+<link rel="stylesheet" href="../../style.css">
+<link rel="stylesheet" href="../../assets/fonts.css">
+<link rel="stylesheet" href="../../assets/breadcrumb.css">
+<link rel="stylesheet" href="../../assets/atalanta-bg.css">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  "mainEntity": [
+    {
+      "@type": "Question",
+      "name": "什么是 Unified Patterns？",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Unified Patterns 是镶嵌单元，其角与中心相呼应，从而生成单一图案的频率。"
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "创建 Unified Patterns 有哪些限制？",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "只有一个准则起决定作用：半周期平移准则。当一个图案水平和垂直平移六格后，恰好得到交换其两种构造色调所得的网格时，该图案即是统一的；tools/filtre_unified.py 逐格验证这一点。“角与中心相呼应”是它的直觉，而不是定义。"
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "如何在平衡网格中识别出 Unified Patterns？",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "同一检验应用于 1 920 个候选构造（15 个族、2 个色调对、64 个卦），保留 1 024 个，全部来自 15 个族中的 8 个；它们画出 512 个互不相同的网格。将同一种色调赋予某个族 6 个层级的两个半部会产生平衡网格；但这并不决定取舍，取舍仅由半周期平移准则决定。"
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "这些矩阵如何分类？",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "分类利用提花系统来生成并组织平衡矩阵与 Unified Patterns。La Livrée d'Hermès 的第七章专门讨论这些矩阵的二进制分类。"
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "该系统在哪种和谐下得到了验证？",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "编码系统已就 12/12/6/6 的和谐进行了研究与验证（四个填充矩阵，分成两对 12 元素和两对 6 元素）。"
+      }
+    }
+  ]
+}
+</script>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "BreadcrumbList",
+  "itemListElement": [
+    { "@type": "ListItem", "position": 1, "name": "首页", "item": "https://anibal-amiot.com/zh/" },
+    { "@type": "ListItem", "position": 2, "name": "工具", "item": "https://anibal-amiot.com/zh/tools/" },
+    { "@type": "ListItem", "position": 3, "name": "Unified Patterns", "item": "https://anibal-amiot.com/zh/unified-patterns/" }
+  ]
+}
+</script>
+<!-- @head-icons:start — engendré depuis includes/, ne pas éditer ici (voir scripts/build-header.js) -->
+<link rel="icon" href="../../favicon.ico" sizes="32x32">
+<link rel="icon" type="image/png" href="../../assets/favicon-32.png" sizes="32x32">
+<link rel="apple-touch-icon" href="../../assets/apple-touch-icon.png">
+<link rel="preload" href="../../assets/fonts/barlow-semi-condensed/barlow-semi-condensed-latin-300-normal.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="../../assets/fonts/barlow-semi-condensed/barlow-semi-condensed-latin-400-normal.woff2" as="font" type="font/woff2" crossorigin>
+<!-- @head-icons:end -->
+<!-- @hreflang:start — engendré depuis scripts/langues.js, ne pas éditer ici (voir scripts/build-header.js) -->
+<link rel="alternate" hreflang="fr" href="https://anibal-amiot.com/unified-patterns.html">
+<link rel="alternate" hreflang="en" href="https://anibal-amiot.com/en/unified-patterns/">
+<link rel="alternate" hreflang="es" href="https://anibal-amiot.com/es/motivos-unificados/">
+<link rel="alternate" hreflang="th" href="https://anibal-amiot.com/th/unified-patterns/">
+<link rel="alternate" hreflang="zh-Hans" href="https://anibal-amiot.com/zh/unified-patterns/">
+<link rel="alternate" hreflang="pt-PT" href="https://anibal-amiot.com/pt/padroes-unificados/">
+<link rel="alternate" hreflang="x-default" href="https://anibal-amiot.com/en/unified-patterns/">
+<!-- @hreflang:end -->
+</head>
+<body>
+<div class="wrap">
+<!-- @header:start — engendré depuis includes/, ne pas éditer ici (voir scripts/build-header.js) -->
+<a class="skip-link" href="#contenu" style="position:absolute;left:-9999px;">跳到正文</a>
+<header class="site-header">
+  <img src="../../assets/title-logo-footer.png" alt="La Livrée d'Hermès" width="264" height="65" style="width:264px;max-width:80%;height:auto;display:block;margin:0 auto 10px;">
+</header>
+<p class="site-libre"><a href="../../licences.html" hreflang="fr">免费完整访问 —— 本网站没有任何收费内容 —— 许可 CC BY-NC 4.0（法文）</a></p>
+<p class="other-langs trad-auto" lang="zh-Hans">机器翻译，校对进行中。</p>
+<!-- @header:end -->
+<!-- @main:start -->
+<main id="contenu">
+
+  <div class="atalanta-zone" style="--atalanta-plate:url(/assets/atalanta/plate-38-unified-patterns.avif);">
+  <header class="atalanta-block" style="padding:32px 24px;">
+    <span class="corner tl"></span><span class="corner tr"></span><span class="corner bl"></span><span class="corner br"></span>
+    <span class="corner2 tl2"></span><span class="corner2 tr2"></span><span class="corner2 bl2"></span><span class="corner2 br2"></span>
+    <nav class="breadcrumb" aria-label="导航路径">
+      <a href="https://anibal-amiot.com/zh/">首页</a><span class="sep">/</span><a href="https://anibal-amiot.com/zh/tools/">工具</a><span class="sep">/</span><span aria-current="page">Unified Patterns</span>
+    </nav>
+    <div class="eyebrow" id="txt-eyebrow" style="display:none;">La Livrée d'Hermès</div>
+    <h1 id="txt-title">Unified Patterns</h1>
+<!-- @langues:start — engendré depuis scripts/langues.js, ne pas éditer ici (voir scripts/build-header.js) -->
+<link rel="preload" href="../../assets/fonts/libelles/libelles-zh.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="../../assets/fonts/libelles/libelles-ja.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="../../assets/fonts/libelles/libelles-th.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="../../assets/fonts/libelles/libelles-ru.woff2" as="font" type="font/woff2" crossorigin>
+<p class="other-langs">其他语言：<a href="https://anibal-amiot.com/unified-patterns.html" lang="fr">Français</a> · <a href="https://anibal-amiot.com/en/unified-patterns/" lang="en">English</a> · <a href="https://anibal-amiot.com/es/motivos-unificados/" lang="es">Español</a> · <a href="https://anibal-amiot.com/th/unified-patterns/" lang="th">ไทย</a> · <a href="https://anibal-amiot.com/pt/padroes-unificados/" lang="pt-PT">Português</a></p>
+<!-- @langues:end -->
+    <p id="txt-subtitle" style="color:var(--dim);font-size:calc(12px + var(--fs-bump));font-family:Helvetica,Arial,sans-serif;margin:0;">与易经 64 卦对应的 64 个纺织图案 — 点击一格即可自定义其颜色并下载图案。</p>
+    <p class="book-intro" id="txt-bookIntro">La Livrée d'Hermès 是一部哲学与数学之书，可通过下方链接免费阅读。它以幻方的构造及其在提花织物上的转录为中心。</p>
+
+    <div class="book-bar">
+      <span class="dl-group">
+        <a class="dl-label" id="txt-readBook" href="../../zh/book/" target="_blank" rel="noopener">阅读本书</a>
+        <span class="flags">
+          <!-- @drapeaux-lire:start — engendré par scripts/build-langues.js, ne pas éditer ici -->
+          <a class="flag-btn ready" href="../../fr/livre/" target="_blank" rel="noopener" hreflang="fr" title="Français">🇫🇷</a>
+          <a class="flag-btn ready" href="../../en/book/" target="_blank" rel="noopener" hreflang="en" title="English">🇬🇧</a>
+          <a class="flag-btn ready" href="../../es/libro/" target="_blank" rel="noopener" hreflang="es" title="Español">🇪🇸</a>
+          <a class="flag-btn ready" href="../../th/book/" target="_blank" rel="noopener" hreflang="th" title="ไทย">🇹🇭</a>
+          <a class="flag-btn ready" href="../../zh/book/" target="_blank" rel="noopener" hreflang="zh-Hans" title="简体中文">🇨🇳</a>
+          <a class="flag-btn ready" href="../../ru/book/" target="_blank" rel="noopener" hreflang="ru" title="Русский">🇷🇺</a>
+          <a class="flag-btn ready" href="../../pt/book/" target="_blank" rel="noopener" hreflang="pt-PT" title="Português">🇵🇹</a>
+          <a class="flag-btn ready" href="../../hi/book/" target="_blank" rel="noopener" hreflang="hi" title="हिन्दी">🇮🇳</a>
+          <a class="flag-btn ready" href="../../de/book/" target="_blank" rel="noopener" hreflang="de" title="Deutsch — édition en préparation">🇩🇪</a>
+          <a class="flag-btn ready" href="../../it/book/" target="_blank" rel="noopener" hreflang="it" title="Italiano — édition en préparation">🇮🇹</a>
+          <a class="flag-btn ready" href="../../ja/book/" target="_blank" rel="noopener" hreflang="ja" title="日本語 — édition en préparation">🇯🇵</a>
+          <!-- @drapeaux-lire:end -->
+        </span>
+      </span>
+      <span class="dl-group">
+        <span class="dl-label" id="txt-dlYiKing">下载易经译文</span>
+        <span class="flags">
+          <!-- @drapeaux-docx:start — engendré par scripts/build-langues.js, ne pas éditer ici -->
+          <a class="flag-btn ready" href="../../Le-Yi-King-64-hexagrammes.docx" download title="Français (FR)">🇫🇷</a>
+          <a class="flag-btn ready" href="../../Le-Yi-King-64-hexagrammes-EN.docx" download title="English (EN)">🇬🇧</a>
+          <a class="flag-btn ready" href="../../Le-Yi-King-64-hexagrammes-ES.docx" download title="Español (ES)">🇪🇸</a>
+          <a class="flag-btn ready" href="../../Le-Yi-King-64-hexagrammes-TH.docx" download title="ไทย (TH)">🇹🇭</a>
+          <a class="flag-btn ready" href="../../Le-Yi-King-64-hexagrammes-ZH.docx" download title="简体中文 (ZH)">🇨🇳</a>
+          <a class="flag-btn ready" href="../../Le-Yi-King-64-hexagrammes-RU.docx" download title="Русский (RU)">🇷🇺</a>
+          <span class="flag-btn" title="Português — bientôt">🇵🇹</span>
+          <span class="flag-btn" title="हिन्दी — bientôt">🇮🇳</span>
+          <span class="flag-btn" title="Deutsch — bientôt">🇩🇪</span>
+          <span class="flag-btn" title="Italiano — bientôt">🇮🇹</span>
+          <span class="flag-btn" title="日本語 — bientôt">🇯🇵</span>
+          <!-- @drapeaux-docx:end -->
+        </span>
+      </span>
+    </div>
+  </header>
+  </div>
+
+
+  <p class="corpus-citable" id="corpus-citable">可引用语料：<a href="https://doi.org/10.5281/zenodo.24396534" rel="noopener">DOI 10.5281/zenodo.24396534</a>（全部版本） — 1.0 版：<a href="https://doi.org/10.5281/zenodo.24396535" rel="noopener">DOI 10.5281/zenodo.24396535</a>，CC BY-NC 4.0。</p>
+  <p class="corpus-citable corpus-quatre-miroirs" id="quatre-miroirs">在方阵四面镜像下保持不变的统一网格，当轴线从格子之间穿过时形成 288 种形状，当轴线穿过格子中心时形成 3 200 种：<a href="/travaux/four-axis-forms-288/" rel="noopener" hreflang="fr">288 种四轴形状<span class="lien-langue">（法文）</span></a>，<a href="https://doi.org/10.5281/zenodo.24594284" rel="noopener">数据集，DOI 10.5281/zenodo.24594284</a>。</p>
+
+  <div class="faq-block">
+    <p class="faq-block-title">常见问题</p>
+    <details class="faq-item">
+      <summary><h3 class="faq-q">什么是 Unified Patterns？</h3><span class="q-mark">＋</span></summary>
+      <p>Unified Patterns 是镶嵌单元，其角与中心相呼应，从而生成单一图案的频率。</p>
+    </details>
+    <details class="faq-item">
+      <summary><h3 class="faq-q">创建 Unified Patterns 有哪些限制？</h3><span class="q-mark">＋</span></summary>
+      <p>只有一个准则起决定作用：半周期平移准则。当一个图案水平和垂直平移六格后，恰好得到交换其两种构造色调所得的网格时，该图案即是统一的；tools/filtre_unified.py 逐格验证这一点。“角与中心相呼应”是它的直觉，而不是定义。</p>
+    </details>
+    <details class="faq-item">
+      <summary><h3 class="faq-q">如何在平衡网格中识别出 Unified Patterns？</h3><span class="q-mark">＋</span></summary>
+      <p>同一检验应用于 1 920 个候选构造（15 个族、2 个色调对、64 个卦），保留 1 024 个，全部来自 15 个族中的 8 个；它们画出 512 个互不相同的网格。将同一种色调赋予某个族 6 个层级的两个半部会产生平衡网格；但这并不决定取舍，取舍仅由半周期平移准则决定。</p>
+    </details>
+    <details class="faq-item">
+      <summary><h3 class="faq-q">这些矩阵如何分类？</h3><span class="q-mark">＋</span></summary>
+      <p>分类利用提花系统来生成并组织平衡矩阵与 Unified Patterns。La Livrée d'Hermès 的第七章专门讨论这些矩阵的二进制分类。</p>
+    </details>
+    <details class="faq-item">
+      <summary><h3 class="faq-q">该系统在哪种和谐下得到了验证？</h3><span class="q-mark">＋</span></summary>
+      <p>编码系统已就 12/12/6/6 的和谐进行了研究与验证（四个填充矩阵，分成两对 12 元素和两对 6 元素）。</p>
+    </details>
+  </div>
+
+  <div class="layout">
+    <div class="grid-panel">
+      <div class="grid-head">
+        <span class="label">统一图案</span>
+        <span class="label">00 → 63</span>
+      </div>
+      <div class="axis-note">与<b>易经起卦</b>页面相同的时间顺序：<b>创造者</b>在右下，<b>承受者</b>在左上。点击一格即可在旁边打开。</div>
+      <div class="hexgrid" id="hexgrid"></div>
+    </div>
+
+    <div class="detail-outer">
+      <div id="detail">
+        <div class="empty-state"><picture><source srcset="../../assets/logo-caducee-fixe.png" media="(prefers-reduced-motion: reduce)"><img src="../../assets/logo-caducee.gif" class="empty-caduceus" alt="La Livrée d'Hermès" width="420" height="594"></picture>点击棋盘上的一格，即可显示其图案、选择其颜色并查看其镶嵌。</div>
+      </div>
+    </div>
+  </div>
+
+  <!-- ===== Pied de page ===== -->
+  </main>
+<!-- @main:end -->
+<!-- @navtiles:start — engendré depuis scripts/nav-tiles.js, ne pas éditer ici (voir scripts/build-header.js) -->
+<div class="note">
+    <div class="nav-tiles nav-tiles-accueil nav-fixes">
+      <a class="nav-tile" href="../../zh/"><img class="nav-tile-icon" src="../../assets/nav-icons/accueil.png" alt="" width="72" height="72" loading="lazy"><span class="nav-tile-body"><span class="nav-tile-label">首页</span><span class="nav-tile-excerpt">本书、书中图版与全部工具。</span></span></a>
+      <a class="nav-tile" href="../../articles.html" hreflang="fr"><img class="nav-tile-icon" src="../../assets/nav-icons/articles.png" alt="" width="72" height="72" loading="lazy"><span class="nav-tile-body"><span class="nav-tile-label">文章<span class="lien-langue">（法文）</span></span><span class="nav-tile-excerpt">围绕 La Livrée d'Hermès 的思考与研究。</span></span></a>
+    </div>
+
+    <div class="footer-caduceus">
+      <picture><source srcset="../../assets/logo-caducee-fixe.png" media="(prefers-reduced-motion: reduce)"><img src="../../assets/logo-caducee.gif" alt="La Livrée d'Hermès" width="420" height="594" loading="lazy"></picture>
+    </div>
+    <a class="site-nav-btn" href="https://anibal-amiot.com/zh/support/" style="display:inline-block; margin:14px 0;" title="以自定金额支持 La Livrée d'Hermès：一切内容均免费开放（CC BY-NC 4.0）；您的支持用于资助项目的后续发展。">支持本项目</a>
+
+    <nav class="nav-categories" aria-label="网站页面">
+      <details class="nav-cat">
+        <summary><span class="nav-cat-titre">图库</span><span class="nav-cat-nombre">3</span></summary>
+        <ul>
+          <li><a href="../../zh/animations/"><span class="nav-cat-label">动画图库</span><span class="nav-cat-texte">底纹系列的动画，分为六组：可观看、预览并下载为 MP4。</span></a></li>
+          <li><a href="../../zh/two-colour-gallery/"><span class="nav-cat-label">双色图库</span><span class="nav-cat-texte">由轴生成、能在立方体上闭合的 142 种双色图案——读取粒度、铺排、导出。</span></a></li>
+          <li><a href="../../zh/three-colour-gallery/"><span class="nav-cat-label">三色图库</span><span class="nav-cat-texte">由色调混合生成的统一图案——选中一个图案即可查看其铺排效果。</span></a></li>
+        </ul>
+      </details>
+      <details class="nav-cat">
+        <summary><span class="nav-cat-titre">动画</span><span class="nav-cat-nombre">3</span></summary>
+        <ul>
+          <li><a href="../../zh/animations/"><span class="nav-cat-label">动画图库</span><span class="nav-cat-texte">底纹系列的动画，分为六组：可观看、预览并下载为 MP4。</span></a></li>
+          <li><a href="../../zh/wallpapers/"><span class="nav-cat-label">游行</span><span class="nav-cat-texte">游行以全屏方式依次呈现图案，随声音节奏或可调计时器切换：先选类别，再开始。</span></a></li>
+          <li><a href="../../zh/see-your-music/"><span class="nav-cat-label">看见你的音乐</span><span class="nav-cat-texte">选择一首曲子、一个文件或麦克风：本页会找出频谱与声音最接近的 La Livrée d’Hermès 图案。</span></a></li>
+        </ul>
+      </details>
+      <details class="nav-cat">
+        <summary><span class="nav-cat-titre">起卦与印制</span><span class="nav-cat-nombre">4</span></summary>
+        <ul>
+          <li><a href="../../zh/yi-king-draw/"><span class="nav-cat-label">易经起卦</span><span class="nav-cat-texte">随机起一卦并查看其方阵，或浏览六十四变化的棋盘。</span></a></li>
+          <li><a href="../../zh/360-layers/"><span class="nav-cat-label">360 图层</span><span class="nav-cat-texte">抽取并下载可直接付印的打印图层。</span></a></li>
+          <li><a href="../../zh/downloads/"><span class="nav-cat-label">SVG 图案</span><span class="nav-cat-texte">下载 SVG 格式的打印图层，按笔画组合分为 4 类。</span></a></li>
+          <li><a href="../../zh/hexagrams/"><span class="nav-cat-label">六十四卦</span><span class="nav-cat-texte">易经 64 卦：每一卦的卦辞、三爻卦与幻方。</span></a></li>
+        </ul>
+      </details>
+      <details class="nav-cat" open>
+        <summary><span class="nav-cat-titre">创作工具</span><span class="nav-cat-nombre">8</span></summary>
+        <ul>
+          <li><a href="../../zh/create-a-pattern/"><span class="nav-cat-label">创作图案</span><span class="nav-cat-texte">以易经的 60 幅图像为基础，组合出属于您自己的织物图案。</span></a></li>
+          <li><a href="../../zh/two-colour-patterns/"><span class="nav-cat-label">双色图案</span><span class="nav-cat-texte">组合一个 12×12 单元：六个层级，各有其族与色调。</span></a></li>
+          <li><a href="../../creation-bicolore-v2.html" hreflang="fr"><span class="nav-cat-label">双色图案 v2<span class="lien-langue">（法文）</span></span><span class="nav-cat-texte">对角线的第二种切分（YA/AY）：术语与半周期平移的各种状态——与 v1 工具并列。</span></a></li>
+          <li><a href="../../zh/encoder/"><span class="nav-cat-label">编码器</span><span class="nav-cat-texte">基于双重参照、安卡十字与提花织机的几何隐写编码。</span></a></li>
+          <li><a href="../../carter-demo.html" hreflang="fr"><span class="nav-cat-label">Carter Random<span class="lien-langue">（法文）</span></span><span class="nav-cat-texte">交互演示：网格以及由密钥导出的参照。</span></a></li>
+          <li><a href="../../zh/unified-patterns/" aria-current="page"><span class="nav-cat-label">Unified Patterns</span><span class="nav-cat-texte">64 卦对应的 64 种图案，可自定义，并可下载高分辨率文件。</span></a></li>
+          <li><a href="../../zh/chladni/"><span class="nav-cat-label">音流学</span><span class="nav-cat-texte">找出空间频率与您发出的声音最接近的那种铺排。</span></a></li>
+          <li><a href="../../zh/tools/"><span class="nav-cat-label">工具</span><span class="nav-cat-texte">网站的全部交互式工具，汇集于一处。</span></a></li>
+        </ul>
+      </details>
+      <details class="nav-cat">
+        <summary><span class="nav-cat-titre">关于本项目</span><span class="nav-cat-nombre">8</span></summary>
+        <ul>
+          <li><a href="../../zh/book/"><span class="nav-cat-label">论著</span><span class="nav-cat-texte">论著及其各语种译本、六十四卦与词汇表。</span></a></li>
+          <li><a href="../../a-propos.html" hreflang="fr"><span class="nav-cat-label">关于<span class="lien-langue">（法文）</span></span><span class="nav-cat-texte">作者及其著作，处于哲学、数学与应用科学的交汇处。</span></a></li>
+          <li><a href="../../zh/lexicon/"><span class="nav-cat-label">词汇表</span><span class="nav-cat-texte">理解 La Livrée d'Hermès 的十个关键概念。</span></a></li>
+          <li><a href="../../zh/documentary-profile/"><span class="nav-cat-label">文献档案</span><span class="nav-cat-texte">在法国国家工业产权局（INPI）登记的专利与 63 项外观设计，涵盖十二阶方阵。</span></a></li>
+          <li><a href="../../zh/contact/"><span class="nav-cat-label">联系</span><span class="nav-cat-texte">如需合作项目，或订制图案与织物印制，请联系作者。</span></a></li>
+          <li><a href="../../zh/support/"><span class="nav-cat-label">支持</span><span class="nav-cat-texte">以自定金额支持 La Livrée d'Hermès：网站及其内容仍完全免费。</span></a></li>
+          <li><a href="../../zh/figures-and-sources/"><span class="nav-cat-label">数字与出处</span><span class="nav-cat-texte">网站上的每个数字、复现它的脚本以及脚本打印的那一行。</span></a></li>
+          <li><a href="../../zh/works/"><span class="nav-cat-label">成果</span><span class="nav-cat-texte">存档、代码与投稿论文，每一项都有时间戳并公开。</span></a></li>
+        </ul>
+      </details>
+    </nav>
+
+    <div class="center-logo-slot center-logo-slot-bottom">
+      <picture><source srcset="../../assets/logo-static-fixe.png" media="(prefers-reduced-motion: reduce)"><img src="../../assets/logo-static.gif" alt="La Livrée d'Hermès" width="176" height="176" loading="lazy"></picture>
+    </div>
+
+    <div class="credit-line">
+      <span>© <span id="credit-year">2026</span> Anibal Edelberto Amiot — CC BY-NC 4.0</span>
+      <span class="credit-sep">·</span>
+      <span>与 Claude 合作完成</span>
+    </div>
+
+    <div class="footer-title-logo">
+      <img src="../../assets/title-logo-footer.png" alt="La Livrée d'Hermès" width="264" height="65" loading="lazy">
+    </div>
+  </div>
+<!-- @navtiles:end -->
+
+</div>
+
+<script>
+document.getElementById('credit-year').textContent = new Date().getFullYear();
+
+// ---------- ordre chronologique (identique à index.html / 360-calques.html) ----------
+const KINGWEN_BY_CHRONO = [2,24,7,19,15,36,46,11,16,51,40,54,62,55,32,34,8,3,29,60,39,63,48,5,45,17,47,58,31,49,28,43,23,27,4,41,52,22,18,26,35,21,64,38,56,30,50,14,20,42,59,61,53,37,57,9,12,25,6,10,33,13,44,1];
+const CHRONO_BY_KW = {};
+KINGWEN_BY_CHRONO.forEach((kw,chrono)=>{ CHRONO_BY_KW[kw] = chrono; });
+
+// ---------- texte général des 64 hexagrammes (même contenu/source que la page Tirage) ----------
+// HEX_KW[kw] = [pinyin, nom, mot-clé, texte du Jugement]
+const HEX_KW = {
+1:["Qian","乾","发端","阳爻独自跃起，尚未着衣。在图形的最初一级，力量已经完整存在，却还没有取得任何可辨认的形状——它不披任何职能，不担任何角色。这是尚未给自己命名之前、处于纯粹状态的力。这一爻预示后面五爻将是怎样的：行动的能力一点一点为自己缝制衣裳，直到整个图形在顶端发现，即便最大的力量也必须学会自我节制。"],
+2:["Kun","坤","安位","大地承受，形体落定。什么都还没有发生，一切却已成为可能：第一爻的大地不索求什么，只是等待。这不是放弃者的被动，而是明白驯顺若得其解，便蕴含全部未来丰饶的人的耐心。整个图形将从这一种品质展开：先接纳，再谈强加；先安放，再谈营建。"],
+3:["Zhun","屯","萌芽","幼芽在方形的土地下挣扎。一切诞生都始于黑暗与阻力：种子还不知道自己将长成什么形状，只知道向上生长。这一爻说的是并非失败的困难，而是一切真正开端的条件本身——没有什么伟大的事物不是先要从羁绊它的东西中挣脱出来。"],
+4:["Meng","蒙","学习","学徒的无知呼唤老师。无知并非弱点，而是一种开敞：尚未知道的人，正是能够学习的人。整个图形围绕着这种必要的相遇展开：寻求的无经验与回应的有经验——没有这种最初的谦逊，任何教导都无从着力。"],
+5:["Xu","需","容受","水在天下等待它恰当的时辰。等待不是无所事事：而是在条件于别处、在意志所不及之处形成的时候，持恒地守住自己的位置。这一爻教导：急躁毁坏唯有耐心才能成就的事物——雨会在天地准备好相遇时到来，不会提前。"],
+6:["Song","讼","了结","相反力量的不和寻找出路。冲突既不被回避，也不被追求：它被认作它本来的样子，即两种本性上无法无摩擦共存的运动之间的张力。这里的智慧不是不惜代价去赢，而是知道何时一场争执值得打到底，何时应当及时离开。"],
+7:["Shi","师","节奏","集体的纪律如同军队行进般被调校。分散的力量抵不上有组织的力量：这一爻说，真正的力量从来不是一个耀眼动作的力量，而是耐心维持的秩序之力，其中每人知道自己的位置，整体的运动胜过个人的冲动。"],
+8:["Bi","比","编织","诸族的联合从下面打结，如同经线。长久维系在一起的事物，是在不显眼之处一爻一爻编成的，早在结构从外面看得见之前。真正的团结不是自上而下颁布的：它从底部建起，一线一线，直到成为再也无法拆散的织物。"],
+9:["Xiao Chu","小畜","游历","轻轻的制动落在宏大的计划上。每个大计划都有这样的时刻：只可能做细微的节制，只能略微改变事物的走向，而不能彻底改变它。这一爻教导谦逊之举的德行：还不是大举行动的时候，而是耐心地调整可以调整之事的时候。"],
+10:["Lu","履","充盈","每一步都踏在虎尾上而不偏离。危险并不总要避开——有时必须穿越它，只要以全部的专注走过去，不多一个动作。这一爻说，谨慎不是恐惧：它是那种精确的专注，使人能在疏忽即致命之处前行。"],
+11:["Tai","泰","联盟","天与地相遇，自由交流。当上者愿意下降，下者愿意上升，沟通便完全而丰饶。这一爻教导：长久的繁荣总是生于这种相互的交换——从不是单一方向的强加，而总是一次相遇，其中每人同时给予也接受。"],
+12:["Pi","否","迟缓","当沟通被体系的拒绝切断时。这不是一时的意外，而是结构性的阻塞：本该彼此应和的力量，各自凝固在自己的拒绝里。这一爻说，有些时候强行通过毫无用处——要等条件自身移动，或者退出，不在徒劳的斗争中损耗自己的德。"],
+13:["Tong Ren","同人","稳固","向世界敞开的友爱找到了自己的根基。一个共同体只有在不封闭自身时才牢固：正是向他人敞开，寻找连接而非分隔的东西，它才获得持久的基础。这一爻教导：最强的归属往往生于与外界的接触，而不是退缩之中。"],
+14:["Da You","大有","骤起","积累的财富以其经受冲击的能力来衡量。重要的不是占有的数量，而是所建造之物的牢固：真正的拥有经得起考验，而根基不稳的丰裕在第一次碰撞时就会崩塌。这一爻邀人永远不要把积累与真正的财富混为一谈，真正的财富在持久中得到证明。"],
+15:["Qian","谦","炼化","舍己滋养坩埚中的转化。没有一部分自我愿意在过程中消失，就没有什么能真正转化。这一爻说，谦卑不是被动的德行：它是一切深刻转化的主动条件，是旧物在其中溶解、使新物得以成形的坩埚。"],
+16:["Yu","豫","奋起","雷从地中奋出，使万物动起来。有一种能量不受指令，它自行迸发并带动一切，无须强迫。这一爻教导：聚集人心的真正力量从来不来自强制，而来自唯有真诚的热情才能唤起的共同振动。"],
+17:["Sui","随","深潜","顺应时间的运动，要求人回到下面去挖掘源头。人不能长久地跟随而不时常回到滋养运动本身的东西那里。这一爻教导：最恰当的适应不是最灵活的，而是懂得在重新出发之前回到自己本源的适应。"],
+18:["Gu","蛊","修复","矫正一份已经磨损的遗产的败坏。被忽视太久的东西，终将要求艰辛的工作，但这工作不是诅咒——它是在更健全的基础上重建的机会。这一爻说，受损的遗产只有在人拒绝过问它时才算失去。"],
+19:["Lin","临","增长","对生机勃勃的力量怀着善意的趋近，推动耐心的攀升。伟大之事不能一举而得；一切真正成长的东西，都是靠接连的趋近，每一次为下一次做准备。这一爻教导：真正的成长以步计，不以跃计。"],
+20:["Guan","观","汇聚","从塔上远望，使原本分散的事物联合起来。宽广的视野不使注意力分散，反而使之聚拢：登高之后，才发现近看似乎毫无关系的事物之间看不见的联系。这一爻说，理解永远先于恰当行动的能力。"],
+21:["Shi He","噬嗑","锋断","斩断虚假，以接合正当之物。有些障碍绕不过去——必须穿过、咬断，以一个干脆的决定越过。这一爻教导：清明有时需要严厉才能确立，而这严厉若用得恰当，不是暴力，而是公正。"],
+22:["Bi","贲","简化","到了极处，形式的装饰与美让位于决断。一切美都有其有用的限度：越过某一点，装饰必须在行动的必要面前隐退。这一爻提醒：形式服务于内容，而非相反——一旦其中之一侵占了另一个，就须懂得简化。"],
+23:["Bo","剥","蜕变","旧殿的崩塌释放出新的增长的能量。倒下的东西并不带走一切：一个耗尽的形式的毁灭，腾出了后来之物所需的空间与能量。这一爻教导：不要害怕已经空洞的结构的崩解——它总是先于一次更新。"],
+24:["Fu","复","新生","生命的原则回到最浓的黑夜中心。只要在某处还留着那颗重新开始的微小种子，就没有什么是永远失去的。这一爻说，最低点已经蕴含着回归运动的萌芽——正是在最彻底的黑暗里，光明重又开始增长。"],
+25:["Wu Wang","无妄","了结","不加机巧地行动，障碍的结自行解开。复杂几乎总是由算计而生；真正的单纯则在迎战障碍之前就拆除了它们。这一爻教导：自发的正直常常解决最灵巧的诡计只会越缠越紧的事。"],
+26:["Da Chu","大畜","蓄止","力量在内部的积累，面对地势的坚硬。在内部无形地增长的东西，终将遇到外部的阻力——正是这一相遇使积蓄的力量得以显现并被磨砺。这一爻说，障碍不是力量的敌人，而是它必要的考验。"],
+27:["Yi","颐","分辨","滋养精神的与使见解分裂的相反。并非一切养分的提升都相同：有些话语、有些思想使人强健，另一些则使人涣散、衰弱。这一爻邀人在选择精神食粮时，如同选择身体的食物那样用心。"],
+28:["Da Guo","大过","结构","屋脊的栋梁在自身的重量下弯曲。一个被推到承载极限的结构，以它的弯曲本身宣告：它要么折断，要么卸载的时刻。这一爻教导：在断裂发生之前，认出它的先兆。"],
+29:["Kan","坎","考验","在不容测量的水中航行。有些深度永远不能事先完全测定——只能学着凭手边的条件在其中行动，而不妄称能完全掌控。这一爻说，面对危险的真正本领不是消除它，而是学会在其中游泳。"],
+30:["Li","离","辉耀","火的光明依附于有生命之物，以传播它的光彩。没有什么在虚空中发光：一切真正的光明都需要锚定，需要一种可以依附、借以展开的物质。这一爻教导：完全的独立不是理想——即使最纯粹的光，也需要它所照亮的东西。"],
+31:["Xian","咸","共鸣","相互影响的细微情感，几乎不可察觉。人与人之间最深的联系，往往在一句话说出之前，就在这共同感受的隐秘层面上结成。这一爻说，最持久的影响从不是喧嚣地强加的，而是在两个彼此敞开的存在之间，几乎无声地滑过的那一种。"],
+32:["Heng","恒","恒常","时间中的恒心，经得起退让的考验。真正持久的，不是拒绝一切变化的东西，而是懂得在必要时暂时退让、却不失去自身方向的东西。这一爻教导：真正的恒久包含它自己的停顿。"],
+33:["Dun","遁","恒存","恒久靠懂得隐退而确立，从而更持久。看似矛盾，最持久的往往是那个在恰当的时刻懂得从舞台上消失的东西。这一爻教导：战略性的退让不中断连续性——它保护连续性。"],
+34:["Da Zhuang","大壮","共鸣","影响不断放大，直至成为不再自我约束的力量。起初只是一种共鸣的东西，若没有任何框限，可能壮大到脱离一切控制。这一爻警告：没有纪律的力量，迟早会反过来对付施展它的人。"],
+35:["Jin","晋","辉耀","光彩上升，如同太阳，走向正午的认可。一切真正的上升都循着自己的节奏，如同太阳从不一跃直达天顶。这一爻说，应得的认可总在它的时候到来，不早也不晚。"],
+36:["Ming Yi","明夷","考验","在有意遮掩的光下前行。这不是熄灭自己的光，而是在情势使其全然显耀变得危险时，懂得收敛。这一爻教导：即使无人能看见，仍然持守正行的人的自律。"],
+37:["Jia Ren","家人","结构","家庭这一细胞的有序与严谨。没有任何更大的结构，能在它最内在的细胞——家——自身不井然有序、不公正的情况下站得住。这一爻说，天下的秩序，总是始于家的秩序。"],
+38:["Kui","睽","分辨","在抬高人的话与使人分离的话之间进行筛选。并非一切分歧都是决裂：有些对立若得其解，会使思想更精细，而不是将其折断。这一爻教导：把有成效的分歧与不育的冲突区分开来。"],
+39:["Jian","蹇","蓄止","耐心本身成为面对地势的盾牌。面对无法正面越过的东西，耐心不是认命，而是主动的保护——它为通路打开的时刻保存能量。这一爻说，每一个障碍都在凹处包含着正确迂回的指示。"],
+40:["Jie","解","了结","障碍之结松开，通路敞开。看似无法解开的，随着时间，在恰当的时刻放松恰当的张力，终会自行解开。这一爻教导：解脱很少借力而来——它来自压力终于找到恰当出口之时。"],
+41:["Sun","损","舍弃","回到中心，要求愿意失去那些累赘之物。只有接受放走随时间显得多余的东西，才能回到本质。这一爻说，并非一切失去都是贫乏——有些减损，正是回到真正重要之物的条件本身。"],
+42:["Yi","益","蜕变","新的增长的能量被释放。真正成长的东西从不独自成长：真实的增长释放出的能量，惠及的范围比承载它的人更广。这一爻教导：真正的增益，以它所分享的来辨认，不以它所积累的来辨认。"],
+43:["Guai","夬","简化","干脆利落、剔除多余的决断。会有这样一个时刻：犹豫本身比决断的锋刃更危险。这一爻说，真正的突破不在于毁掉一切，而在于恰恰移除那过度威胁整体的部分。"],
+44:["Gou","姤","相遇","不期而遇既带来风险，也带来结合。一切不加预告出现的东西，都带着模糊性：是联结的许诺，还是危险的萌芽，起初永远无从得知。这一爻教导警觉——那不是猜疑，而是相遇之时的明辨。"],
+45:["Cui","萃","汇聚","凝神观看，本身已是无声的聚集。在身体聚到一起之前，分享同一种目光的心灵，在某种意义上已经聚在一起了。这一爻说，真正的联合总是始于不可见之处，早在变得可见之前。"],
+46:["Sheng","升","增长","趋近与成长是同一个垂直的动作。靠近目标与朝向目标成长之间，并无真正的分隔——这两种运动只是一种，如同生长的茎干已经蕴含着将来的树。这一爻教导：当下的小举动与将来的大成果之间的连续。"],
+47:["Kun","困","修复","不先甘愿匮乏，就什么也恢复不了。不先真正经历过赤贫，就没有真正的新生。这一爻说，穿越得好的困顿，不仅是要承受的考验，更是为丰盛的回归做准备的净化。"],
+48:["Jing","井","深潜","只有先在深处汲取过的东西，才能好好追随。没有哪种资源会使停在表面的人受益：必须下去、寻找、真正汲取，井才交出它所含的。这一爻教导：深度是有用的条件本身。"],
+49:["Ge","革","奋起","泽下之火，融化旧皮。一切深刻的变化，都首先要求旧形式消融，无论这一过渡的时刻多么不适。这一爻说，最正当的革命从不是无端的——它回应一种旧形式再也无法容纳的必然。"],
+50:["Ding","鼎","炼化","最不显眼的形式，最能收纳精华。决定一个容器价值的，不是外表的光彩，而是它保存并转化所受之物的能力。这一爻教导：真正的价值，往往栖身于外表看来最谦卑的东西之中。"],
+51:["Zhen","震","骤起","震动之后仍然站立的，才是真正拥有的。震动不创造什么，它只是揭示：在第一次震动中倒下的东西，从来没有看上去那么坚固。这一爻说，考验在某种意义上总是真理的显影剂。"],
+52:["Gen","艮","稳固","运动停止，为的是使根本被看见。唯有在静止中，某些被持续的躁动所遮蔽的东西，才终于显现。这一爻教导：懂得停下，不是放弃行动，而是给自己手段去看清真正该在何处行动。"],
+53:["Jian","渐","迟缓","根、干、枝——一步接一步，使轴线挺直。没有哪种真实的成长会跳过阶段：每一级为下一级做准备，其次序若被颠倒，便会危及一切。这一爻说，渐进发展的耐心本身就是一种力量。"],
+54:["Gui Mei","归妹","联盟","缔结的结合，把两个不平等的次序织进同一幅经纬。并非一切结合都生于完全的平等；有些始于失衡，须随时间找到自己的公正。这一爻教导：长久的忠诚，可以弥补初始条件没有做到公正的地方。"],
+55:["Feng","丰","充盈","正午的时刻，光不再投下阴影。在一切充盈的顶点，有一刹那再没有什么留在隐蔽处——但这一刹那，就其本性而言，此后只能衰减。这一爻教导：享受丰盛，而不忘它自身带有的限度。"],
+56:["Lu","旅","游历","无火无处，制服代替了屋舍。当居所缺席，便要以衣着、姿态、举止来代之——一种不再取决于地点而取决于存在方式的尊严。这一爻说，最牢固的身份，是随身携带、不依赖任何外在锚点的那一种。"],
+57:["Xun","巽","编织","风无声地渗透到处，如同纬线。最含蓄的力量有时最有效：它不遇到正面的阻力，因为它从不以力量的面目宣告自己。这一爻教导持续而无声的影响的力量。"],
+58:["Dui","兑","节奏","泽的光明聚拢并使之共有。不加强迫、仅凭所献之物的自然吸引而聚拢的，创造最持久的联系。这一爻说，真正的共同体以其形成时的轻盈来辨认。"],
+59:["Huan","涣","了结","彼此对峙的东西散开，重新变得流动。最僵硬的阻塞，随时间与恰当的运动，终将自行散去。这一爻教导：涣散不是损失，而是回到流动的状态，这是一切新形式的前提。"],
+60:["Jie","节","容受","竹子长出节，使汁液不致散失。没有那些间隔它的限度，生长本身也会因漫无方向的耗散而失去力量。这一爻说，恰当设立的节制不是生命的刹车，而是生命活力的条件。"],
+61:["Zhong Fu","中孚","学习","心中空虚的中央，成为信任栖身之处。恰恰因为心不封闭自己，保持一片敞开的空间，真诚的信任才能在其中安立。这一爻教导：最深的诚，生于一种迎纳的空，而非封闭的确定。"],
+62:["Xiao Guo","小过","萌芽","小的爻越出了它的框。有些时候，唯有细节、有分寸的举动还能起作用——这时想要大举动，便是判断的错误。这一爻说，在某些情形下，恰当恰恰在于坦然接受的渺小。"],
+63:["Ji Ji","既济","安位","缝已缝合，结已打成。已完成的东西，总在自身带着将来使它解体的萌芽——没有什么完成的事物是永远完成的。这一爻教导：真正的成就，包含对自身脆弱的意识。"],
+64:["Wei Ji","未济","发端","通路已开，经纬尚未织成。什么都还没有完成，却也没有什么是不可能的：门对仍须耐心建造的东西敞开着。这一爻说，未完成不是失败——它是一切将来之物的条件本身，是六十四个图形的整个循环不倦地由此重新出发的起点。"]
+};
+
+const IMAGE_FR = {
+1:"天在天之上运行不息：阳爻重叠两次，同一种力量两次，一个托着另一个，从不屈挠。这里没有任何东西限制运动，也没有任何东西使它停止。这是纯粹刚健之象，它不知休息，因为还没有遇到能够抵抗它的东西。智者观此图形，看到的不是躁动的邀请，而是一个典范：如同天运转不息，君子不断地使自己坚强——不靠一时的用力，而靠如星辰运行般连续不断的修养。",
+2:"大地承载并滋养万物，不加分别：它不挑选所托之物，一概托起。阴爻两次，同一种开敞两次，一个接纳另一个，从不闭合。这是纯粹容受之象——不是率先行动的力量，而是使一切来到它面前的事物得以行动的力量。智者观此图形，懂得慷慨无需光彩：所以君子以宽厚的德行容载万物，如同不拒任何一粒种子的土地一样广阔。",
+3:"云与雷：初始困难之象。上方是尚未成雨的水，下方是寻找出路而尚未找到的震动。没有什么畅流无阻，一切都在摸索，在自己诞生的边缘犹疑。这是拥塞的开端，在尚不知通向何处之前，就须先开辟道路。所以君子面对最初的纷乱，不强求什么：他耐心地一缕一缕织出经纬，从而建立秩序，不向对结果的急躁屈服。",
+4:"山脚下涌出泉水：蒙昧少年之象。水在那里，鲜活，却还不知往何处流；它有力量而无方向。这是无经验的写照，那不是缺陷而是一种状态——学习之前的状态，能量漫溢而不加辨别。所以君子在自己或他人身上认出这一图形，不轻视无知：他以果决的行动培育品格，知道泉水若得善导，终将成河。",
+5:"云升到天之上：等待之象。一切就绪，雨本该落下，却还没有落——时机未熟。这是无声预备之象，它不强迫时辰，而是让时辰自己到来。所以君子饮食，欢愉而安详，等待他的时机：他不耗尽自己去催促本有节奏的事物，而是蓄养力量，以待被需要的时刻。",
+6:"天与水向相反的方向远离：争讼之象。一个上升，一个下降；它们的本性使它们分离，任何表面的妥协都无法使它们合一。这是根本对立之象，单凭善意无法化解。所以君子在任何事情开始之时，便权衡它的结局：不预先衡量这条路能把自己带到多远，就不卷入争端。",
+7:"地中藏着水：军队之象。力量存在，却不外露——它严阵以待，隐而不见，在平静的表面之下受着纪律的约束。这是内敛之力，它无须显露而真实。所以君子以宽容的慷慨使民众增多：真正的权威不靠炫示的力量强加，而在恒常与克制中建立。",
+8:"地上有水：团结之象。水顺应土地的形状，依偎着它，在其上漫延，从不与它相争——无摩擦的联合，彼此的依靠。这是自然结盟之象，它不被强迫，而是被认出。所以古代的君王会合远方的邦国，礼待诸侯：长久的团结不生于强制，而生于相互承认彼此对对方的贡献。",
+9:"风行于天之上：小畜之象。风没有雷的威力，也没有山的体量——它凭轻柔的持续，凭反复的抚触而非冲击起作用。这是含蓄影响之象，它留住而不强迫。所以君子修饰内在文德的细节：大力尚不合时宜之时，靠对细节的耐心打磨，预备将要到来的事。",
+10:"上天下泽：履之象。万物各守其位——天在上，泽在下——正是这被尊重的秩序使行走没有危险。这是恰当距离之象，使人即便在可能咬人之物旁也能前行。所以君子辨别上下，坚定民志：每一步都带着分辨落下，哪怕踏在虎尾之上，也成为稳妥的一步。",
+11:"天地相交：泰之象。本性上应当分离的——上与下——在这里相遇，自由沟通，彼此之间没有阻碍。这是圆成的和谐之象，其中每一种力量找到的是它的补充而非对手。所以君主裁成天地之道，辅助万物：平和不是没有运动，而是相互呼应的力量之间的交换变得顺畅。",
+12:"天地不交：否之象。上者留在上，下者留在下，彼此之间再无流通——各自封闭在自己的本性里。这是不育的断裂之象，最强大的力量也因缺乏交换而耗竭。所以君子收敛其德以避难：当时势不再容许有成效的行动，智慧在于保全根本，而不是对着一堵墙耗尽自己。",
+13:"天与火相亲：同人之象。火焰向天而升，寻求自己的本性，在这共同的运动中，显出彼此仍然相异的事物之间的亲缘。这是建立在共同方向而非划一之上的友爱之象。所以君子区分族类，辨别事物：真正的共同体不否认差异，而是承认差异，以便更好地使它们协调。",
+14:"火在天上：大有之象。光被举到最高处，无一例外地照亮万物——在这样的炽烈之下，没有什么留在阴影里。这是可见的丰盛之象，它的光辉强到迫使人承担责任。所以君子遏恶扬善，顺应天的美意：拥有很多从不是中性的，它要求人分辨自己所滋养的与所舍弃的。",
+15:"地中有山：谦之象。最高的东西在这里被周围的事物所容纳，从不试图凭高度支配风景。这是自愿隐退的伟大之象。所以君子减多益寡，称物平施：谦逊不是渺小，而是对自己足够有把握，以致无须显示自己的力量。",
+16:"雷出地奋：豫之象。被收束的能量骤然释放，这一迸发带动周围的一切——面对这样的光彩，没有什么能保持不动。这是能感染人的奋发之象，它带动而无须强迫。所以古代君王以乐与德崇尚功绩：引导得当的热情，成为聚集意志最柔和也最强大的力量。",
+17:"泽中有雷：随之象。在深处轰鸣的运动，任由周围的事物承载，而不强行改变自己的轨迹——它顺着湖的轮廓而行，而不是把湖打破。这是适应他人节奏之象。所以君子向晚入室休息：跟随不是屈从，而是认出行动该让位于休息的时刻，如同白昼让位于黑夜。",
+18:"山下有风：蛊之象。风钻进山的裂缝，显出随时间而败坏、等待被矫正的东西。这是不可再拖延的必要修复之象。所以君子振作民心，培育德行：面对败坏之物，不是要谴责过去，而是挽起袖子，修复尚可修复的一切。",
+19:"泽上有地：临之象。大地俯向水，趋近它而从不完全支配它——一种循序渐进、绝不粗暴的靠近。这是一步一步前行的善意之象。所以君子教诲不倦，容保民众无疆：真正走近一个人，需要那份从不强求相遇的耐心。",
+20:"风行地上：观之象。风触及大地的每一个角落，却不在任何地方久留——一种放眼广阔的目光，而非流连的动作。这是先于行动的观察之象。所以古代的君王巡视四方，观察民众，设立教化：在对世界采取行动之前，须先学会如其所是地看它，不仓促，不偏见。",
+21:"雷电合：噬嗑之象。震击与光明一同落下，一个显出另一个所打破的东西——在力量与清明这样的结合之下，没有什么能长久隐藏。这是由真理照亮的果断决定之象。所以古代君王明罚敕法：断得公正，首先要看得公正。",
+22:"山下有火：贲之象。火焰照亮山的侧面，却从不妄图在高度上与它相等——一种尊重它所显露之物而不去支配它的修饰。这是服务于内容的装饰之象。所以君子明察诸般政事，却不敢仅凭外表的光亮就断定讼狱：文饰用于显露，绝不用于评判。",
+23:"山附于地：剥之象。看似最坚固的东西——山的巨大质量——其实只由一个可能松动的基础支撑。这是忽视根基者面临崩塌之象。所以居上位者厚下以安其宅：想建得更高，总须先加固承载之物。",
+24:"雷在地中：复之象。生命之力埋在冬的最深处，并未消失——它在不可见处等待重新涌现的时刻。这是隐藏在表面静止中的更新之象。所以古代君王在冬至关闭关口，商旅不行：有些时刻，最大的举动就是什么也不催促，让回归自行完成。",
+25:"天下雷行：无妄之象。运动在辽阔的天宇之下循其轨迹，没有算计，没有迂回，带着无物可藏者的单纯。这是正直、自发、不矫饰的行动之象。所以古代君王以盛德顺应时节，养育万物：无妄不是天真，而是意图与举动的完美一致。",
+26:"天在山中：大畜之象。一股可观的力量被收束，被某种体量不及它、却仍能使它减速的东西所止住。这是接受约束的大力之象。所以君子多识前言往行，以蓄其德：真正的伟大，不仅由它所展开的来证明，也由它所愿意收敛的来证明。",
+27:"山下有雷：颐之象。运动在稳固之物的底部躁动，如同下颌在不动的面孔下活动——提醒人：即便最大的稳固，也依赖于在下面被滋养的东西。所以君子慎言语，节饮食：进入我们体内的，无论经口还是经言，都塑造我们成为什么样的人。",
+28:"泽灭木：大过之象。水升到本该容纳它的东西之上——负荷对于承载它的结构来说过重，将在自身的重量下崩塌。这是极端重担之象。所以君子独立不惧，遁世无闷：有些时刻，负荷超出了任何支撑所能承受，唯一可能的尊严，是不抱怨地直面它。",
+29:"水一再涌来：习坎之象。危险一浪接一浪地重复，从不给人完全的喘息——但水自身在持续的运动中，总会找到自己的水平。这是铸就恒心的反复考验之象。所以君子恒久地修德，教习政事：面对反复到来的危险，也唯有反复的实践才造就娴熟。",
+30:"明而又明：离之象，火之附丽。光从不独自闪耀——它需要所依附之物才能继续发光，正如火焰需要木柴。这是依赖载体的光彩之象。所以大人以继续不断的光明，照耀四方：持久地发光，意味着始终依附于滋养自己光亮的东西。",
+31:"山上有泽：咸之象。水栖于高处，依偎着它而不强迫，正是这种相互的容受使影响得以在二者之间流通。这是在言语介入之前就已共有的感受之象。所以君子虚怀以受人：影响他人，总是从懂得让自己被触动开始。",
+32:"雷风相与：恒之象。两种本性不同的运动在此结合而不相矛盾，各自在共同的恒常中加强对方。这是不被磨损的坚持之象。所以君子立不易方：持久不是抵抗静止之物，而是找到一种可以无限重复而不背叛自己的运动。",
+33:"天下有山：遁之象。天渐渐远离山，保持距离而无敌意，只是出于保全自己运动的需要。这是体面撤退之象，绝非可耻的逃跑。所以君子远小人，不恶而严：及时退出不是软弱，而是认得清留下来比离开代价更大的那一刻的智慧。",
+34:"雷在天上：大壮之象。一股可观的力量升到至高处，人人可见，能震动路径上的一切。这是处于巅峰的力量之象，正因为它能席卷一切，才必须学会自制。所以君子非礼弗履：大力而无恰当的分寸，会成为自己的毁灭。",
+35:"明出地上：晋之象。光一级一级地取得领地，没有一次突然的跳跃——一种既稳妥又自然的上升运动。这是应得的晋升之象。所以君子自昭明德：真正的进步不靠索取，它自会向耐心等到天明的人显现。",
+36:"明入地中：明夷之象。本该发光的东西被埋在下面，被迫遮掩自己的光彩，才能继续存在而不被毁灭。这是必须暂时隐藏才能存活的光明之象。所以君子莅众，用晦而明：有些时代，全然显露自己的光是错误的——这时的智慧是默默地保持正直。",
+37:"风自火出：家人之象。内部的热产生向外传播的运动——始于家中的，终将向外辐射。这是塑造世界的家庭影响之象。所以君子言有物而行有恒：在家的私密中所过的生活，迟早成为我们在其他一切地方所带的东西。",
+38:"上火下泽：睽之象。火向上，水向下——两种本性并肩而立却从不混同，各自忠于自己的方向。这是承认差异而不全然决裂之象。所以君子同而异：认出一种对立，并不要求去消灭它，人可以与反驳我们的东西共处，而不妄图抹去它。",
+39:"山上有水：蹇之象。水遇到斜坡，不能直接前进——它必须绕行，另寻他路，放慢自己的自然流速。这是迫使人迂回的困难之象。所以君子反身修德：外在的障碍若不能硬闯，就成为磨砺自身仍可成长之处的机会。",
+40:"雷雨作：解之象。积聚在空气中的张力终于释放，暴雨倾泻，洗净所经之处——一种使人平静而非毁灭的了结。这是被迫之后得到舒缓之象。所以君子赦过宥罪：真正的解脱不止于自身，也延及那些本可继续被囚禁在自己过错中的人。",
+41:"山下有泽：损之象。下面的水向高处蒸发，似乎在贫乏自己以滋养在上之物——这一损失，其实服务于更广大的平衡。这是造福于比自己更大的整体的舍弃之象。所以君子惩忿窒欲：减去自身过多的东西，往往是别的东西得以成长的条件。",
+42:"风雷：益之象。两种力量相互加强，风放大雷，雷使风尽其全量——一种靠相遇而非孤立来滋养的增长。所以君子见善则迁，有过则改：真正的增益不限于积累，而在于自我修正、一同成长。",
+43:"泽上于天：夬之象。水被举到本该容纳它的东西之上，面临溢出——一种要求清晰而不可回头的决定的极端张力。这是不能再等的决断之象。所以君子施禄及下，居德则忌：果断用力地裁断，总须伴以对受决定影响者的宽厚。",
+44:"天下有风：姤之象。风穿行于空间，无人召唤，触及途中一切——一种强加而来、不是预先安排的相遇。这是须以明辨相待的意外之象。所以君主施命诰四方：不请自来的，值得在被接受或拒绝之前先加审视。",
+45:"泽上于地：萃之象。水积聚，形成共同的水面，把分散时既无力量也无面目的东西汇聚于一处。这是使众多获得凝聚的汇合之象。所以君子除戎器，戒不虞：聚集还不够，还须准备好保护已聚之物。",
+46:"地中生木：升之象。种子在表面之下不可见，耐心地向着光生长，从不跳过阶段——缓慢而不可阻挡的成长。这是靠恒心赢得的上升之象。所以君子顺德，积小以高大：真正成长的东西从不跳步，一切都是一层一层建起来的。",
+47:"泽无水：困之象。本该滋养和支撑的东西枯竭了，在期待丰盈之处留下刺目的匮乏。这是检验穿越者真正本性的衰竭之象。所以君子致命遂志：恰恰是在匮乏中，才显出人真正看重什么，以致愿意为之冒一切风险。",
+48:"木上有水：井之象。水对所有来取水的人始终可及，只要人懂得在恰当的地方放下水桶，它就不竭——一种用度永远不会真正耗尽的公共资源。这是长存的共享之善之象。所以君子劳民劝相：真正滋养一个共同体的，不属于任何人所有，它只是经过懂得汲取的人们的手。",
+49:"泽中有火：革之象。火焰在水面之下燃烧，两种本性不能共存，除非其中一个最终改变另一个——一场必然通向状态改变的对抗。所以君子治历明时：真正的革命不为毁灭而毁灭，它重新整理旧时代留下的混乱。",
+50:"木上有火：鼎之象。火焰把粗糙的原料变成滋养的、精制的、可用的东西——一个容纳转化而自身不被烧尽的器皿。这是精炼而不毁坏的文化之象。所以君子正位凝命：如同鼎赋予所受之物以形，每个人都以自己选择烹煮的东西塑造自己的命运。",
+51:"洊雷：震之象。震击两次，一次重复另一次，经过这样的震荡仍然站立的，终于显出它真正的坚固。这是检验而不毁坏真正有根基之物的考验之象。所以君子恐惧修省：外来的震击，不论多么猛烈，都可能成为有益的内省的机会。",
+52:"兼山：艮之象。两座稳固的山体相叠，一个加强另一个的静止——这一停止不是瘫痪，而是奠基。这是使清明成为可能的休息之象。所以君子思不出其位：在恰当之处停下，不让心思越出眼前的职分，是一切正确见识的条件。",
+53:"山上有木：渐之象。树慢慢生长，一条根接一条根，一圈年轮接一圈年轮，从不抢过成长的任何一步——这份耐心刻在木头本身。所以君子居贤德善俗：真正的发展，如斜坡上的树，以年计，不以日计。",
+54:"上雷下泽：归妹之象。上方的运动带动下方安静之物，进入一种并非总是双方平等选择的结合——一个尽管最初失衡仍然相系的联结。所以君子永终知敝：任何联盟都值得在它的长久中加以审视，而不应只凭开端来评判。",
+55:"雷电皆至：丰之象。运动与光同时达到全然的展开——一个完全充盈的瞬间，稀有而必然短暂。这是不会永恒持续的极盛之象。所以君子折狱致刑：在丰盛的顶点，判断的清明比任何时候都更必要，因为一切也可能在此倾覆。",
+56:"山上有火：旅之象。火焰沿着山坡移动，不在任何地方停留，焚烧遇到的一切而从不在一处扎根。这是无火无定所者之象。所以君子明慎用刑，而不留狱：没有长久的依附，就更需要严谨，才不致在路上迷失。",
+57:"随风：巽之象，重叠的柔顺。风吹，又再吹，坚持而从不击打——一种靠重复而非靠力量来渗透的影响。所以君子申命行事：不能一下子强加的，往往靠耐心坚持的温和恒常而终于立定。",
+58:"丽泽：兑之象，重叠的喜悦。两片水域相通，彼此滋养，仅凭邻近就放大彼此的喜悦。这是分享而倍增、而非分割之象。所以君子朋友讲习：真正的喜悦，如相连的泽水，不因分享而枯竭——反而因此得到加强。",
+59:"风行水上：涣之象。风搅动水面，使凝结之物散开，把冰打成流动的水——一种解放而非毁灭的消散。所以古代君王享于帝，立庙：当分隔众生的东西开始消融，便是重建共同纽带、共有中心的时候。",
+60:"泽上有水：节之象。湖水被堤岸所容，正是这一限度使它成其为湖，而不致流失为无形的沼泽。这是塑形而非窒息的约束之象。所以君子制数度，议德行：恰当选择的节制，赋予万物以形，也包括自己。",
+61:"泽上有风：中孚之象。风掠过水面，使它一直颤动到中心——一种来自外部却触及最深内里的共鸣。这是不加矫饰地传递的诚意之象。所以君子议狱缓死：内在的真诚要求，在裁断触及根本之事前，要花必要的时间。",
+62:"山上有雷：小过之象。运动在顶端躁动，被承载它的体量所收束，虽然能量强烈，幅度却必须保持谦逊。所以君子行过乎恭，丧过乎哀，用过乎俭：当情势要求克制，宁可错在过于谦逊，也不要错在过于野心。",
+63:"水在火上：既济之象。每个元素都占据恰属于它的位置，水制伏火而不将它完全熄灭——一种如此完美的平衡，以致它已经在萌芽中呼唤自己将来的失衡。所以君子思患而豫防之：最彻底的成就从不是最终的终点，而恰恰是警惕必须加倍的时刻。",
+64:"火在水上：未济之象。每个元素都处在与使它们充分相遇相反的位置——火无法温暖从上面逃走的水。这是先于将来秩序的混乱之象。所以君子慎辨物居方：在万物各得其位之前，须先接受眼前混乱的清醒，而不对将生的秩序绝望。"
+};
+
+// ---------- HSL (mêmes fonctions que creation-motifs-yi-king.html) ----------
+function hexToHsl(hex){
+  const r = parseInt(hex.slice(1,3),16)/255, g = parseInt(hex.slice(3,5),16)/255, b = parseInt(hex.slice(5,7),16)/255;
+  const max = Math.max(r,g,b), min = Math.min(r,g,b), l = (max+min)/2;
+  let h = 0, s = 0;
+  const d = max-min;
+  if(d!==0){
+    s = d / (1 - Math.abs(2*l-1));
+    switch(max){
+      case r: h = 60*(((g-b)/d)%6); break;
+      case g: h = 60*((b-r)/d+2); break;
+      default: h = 60*((r-g)/d+4);
+    }
+  }
+  if(h<0) h += 360;
+  return { h, s: s*100, l: l*100 };
+}
+function hslToHex(h,s,l){
+  s/=100; l/=100;
+  const c = (1-Math.abs(2*l-1))*s, x = c*(1-Math.abs((h/60)%2-1)), m = l-c/2;
+  let r=0,g=0,b=0;
+  if(h<60){r=c;g=x;b=0;} else if(h<120){r=x;g=c;b=0;} else if(h<180){r=0;g=c;b=x;}
+  else if(h<240){r=0;g=x;b=c;} else if(h<300){r=x;g=0;b=c;} else {r=c;g=0;b=x;}
+  const toHex = v => Math.round((v+m)*255).toString(16).padStart(2,'0');
+  return '#'+toHex(r)+toHex(g)+toHex(b);
+}
+function clampL(l){ return Math.max(0, Math.min(100, l)); }
+// Dérivation à partir de la structure à 3 classes de gris du gabarit ech_order_new_def_bw.svg :
+// cls-1 = zone neutre (couleur choisie telle quelle), cls-2 = zone foncée (-20% luminosité),
+// cls-3 = zone claire (+20% luminosité).
+function deriveShades(baseHex){
+  const {h,s,l} = hexToHsl(baseHex);
+  return {
+    neutral: baseHex,
+    dark: hslToHex(h, s, clampL(l-20)),
+    light: hslToHex(h, s, clampL(l+20)),
+  };
+}
+function recolorSvg(svgText, shades){
+  return svgText.replace(/<style>[\s\S]*?<\/style>/,
+    `<style>.cls-1{fill:${shades.neutral};}.cls-2{fill:${shades.dark};}.cls-3{fill:${shades.light};}</style>`);
+}
+// Le motif réel n'occupe qu'un petit carré centré (927.29–992.71, 507.26–572.74) au milieu
+// du canevas 1920x1080 du gabarit — le reste est vide. Recadrer sur ce carré pour que le
+// motif remplisse la vignette/l'agrandissement/la tessellation au lieu d'apparaître comme
+// un point minuscule.
+const MOTIF_CROP_VIEWBOX = '922 502 76 76'; // avec marge, pour la vignette/l'agrandissement isolés
+const MOTIF_TESS_VIEWBOX = '927.29 507.26 65.42 65.48'; // bbox exacte, sans marge, pour que les carrés du pavage se touchent
+function cropSvg(svgText, viewBox){
+  return svgText.replace(/viewBox="[^"]*"/, `viewBox="${viewBox}"`);
+}
+function prepareSvg(svgText, shades){
+  return cropSvg(recolorSvg(svgText, shades), MOTIF_CROP_VIEWBOX);
+}
+function prepareTessSvg(svgText, shades){
+  return cropSvg(recolorSvg(svgText, shades), MOTIF_TESS_VIEWBOX);
+}
+function svgDataUri(svgText){
+  return 'data:image/svg+xml;utf8,' + encodeURIComponent(svgText);
+}
+
+// ---------- chargement des 64 motifs ----------
+const MOTIF_RAW = {};
+async function loadAllMotifs(){
+  const kws = Array.from({length:64}, (_,i)=>i+1);
+  await Promise.all(kws.map(async kw=>{
+    const res = await fetch(`../../assets/unified-motifs/${kw}.svg`);
+    MOTIF_RAW[kw] = await res.text();
+  }));
+}
+
+const DEFAULT_COLOR = '#c9a15a';
+let currentColor = DEFAULT_COLOR;
+let currentKw = null;
+
+function buildGrid(){
+  const gridEl = document.getElementById('hexgrid');
+  gridEl.innerHTML = '';
+  const defaultShades = deriveShades(DEFAULT_COLOR);
+  for(let chrono=0; chrono<64; chrono++){
+    const kw = KINGWEN_BY_CHRONO[chrono];
+    const cell = document.createElement('div');
+    cell.className = 'cell';
+    cell.dataset.chrono = chrono;
+    cell.dataset.kw = kw;
+    const label = document.createElement('div'); label.className='num'; label.textContent = chrono;
+    cell.appendChild(label);
+    const img = document.createElement('img');
+    img.src = svgDataUri(prepareSvg(MOTIF_RAW[kw], defaultShades));
+    img.alt = HEX_KW[kw][1];
+    cell.appendChild(img);
+    cell.addEventListener('click', ()=> selectMotif(kw));
+    gridEl.appendChild(cell);
+  }
+}
+
+function selectMotif(kw){
+  currentKw = kw;
+  document.querySelectorAll('.cell').forEach(c=> c.classList.toggle('active', +c.dataset.kw===kw));
+  renderMotifDetail();
+}
+
+function renderMotifDetail(){
+  const kw = currentKw;
+  const info = HEX_KW[kw];
+  const chrono = CHRONO_BY_KW[kw];
+  const panel = document.getElementById('detail');
+  panel.innerHTML = '';
+
+  const wrap = document.createElement('div');
+  wrap.className = 'motif-detail';
+
+  // ---- sélecteur de couleur ----
+  const colorRow = document.createElement('div'); colorRow.className = 'motif-color-row';
+  const colorLabel = document.createElement('span'); colorLabel.className='motif-color-label'; colorLabel.textContent = '颜色';
+  const colorInput = document.createElement('input'); colorInput.type='color'; colorInput.id='motifColorInput'; colorInput.value = currentColor;
+  const swatches = document.createElement('div'); swatches.className='motif-swatches';
+  const swDark = document.createElement('span'); swDark.className='motif-swatch'; swDark.id='swatchDark'; swDark.title='深色区（亮度 −20%）';
+  const swNeutral = document.createElement('span'); swNeutral.className='motif-swatch'; swNeutral.id='swatchNeutral'; swNeutral.title='中性区';
+  const swLight = document.createElement('span'); swLight.className='motif-swatch'; swLight.id='swatchLight'; swLight.title='浅色区（亮度 +20%）';
+  swatches.appendChild(swDark); swatches.appendChild(swNeutral); swatches.appendChild(swLight);
+  const resetBtn = document.createElement('button'); resetBtn.type='button'; resetBtn.className='site-nav-btn'; resetBtn.id='btnResetMotifColor';
+  resetBtn.textContent = '重置颜色';
+  colorRow.appendChild(colorLabel); colorRow.appendChild(colorInput); colorRow.appendChild(swatches); colorRow.appendChild(resetBtn);
+  wrap.appendChild(colorRow);
+
+  // ---- agrandissement ----
+  const boxWrap = document.createElement('div'); boxWrap.className='motif-box-wrap';
+  const liseret1 = document.createElement('div'); liseret1.className='liseret';
+  const box = document.createElement('div'); box.className='motif-box';
+  const enlargedImg = document.createElement('img'); enlargedImg.id='motifEnlargedImg'; enlargedImg.alt = info[1];
+  box.appendChild(enlargedImg);
+  liseret1.appendChild(box);
+  boxWrap.appendChild(liseret1);
+  const dlBtn = document.createElement('span'); dlBtn.className='dl-btn'; dlBtn.id='dlMotifPng'; dlBtn.style.marginTop='10px'; dlBtn.style.display='inline-block';
+  dlBtn.textContent = '下载高分辨率 PNG';
+  boxWrap.appendChild(dlBtn);
+  wrap.appendChild(boxWrap);
+
+  // ---- texte général (même contenu/source que la page Tirage) ----
+  const numBig = document.createElement('div'); numBig.className='num-big';
+  numBig.textContent = 'N° ' + String(chrono).padStart(2,'0') + ' — 时间顺序';
+  wrap.appendChild(numBig);
+  const h2 = document.createElement('h2'); h2.textContent = info[1]; wrap.appendChild(h2);
+  const pin = document.createElement('div'); pin.className='pinyin'; pin.textContent = info[0]; wrap.appendChild(pin);
+  const alt = document.createElement('div'); alt.className='altnum'; alt.textContent = 'King Wen 编号（传统）：' + kw; wrap.appendChild(alt);
+
+  const imgTxt = IMAGE_FR[kw];
+  if(imgTxt){
+    const imgTag = document.createElement('div'); imgTag.className='keyword'; imgTag.textContent = '象';
+    const imgName = document.createElement('div'); imgName.className='keyword-sub'; imgName.textContent = info[1];
+    const imgP = document.createElement('div'); imgP.className='judgement'; imgP.style.marginBottom='18px'; imgP.textContent = imgTxt;
+    wrap.appendChild(imgTag); wrap.appendChild(imgName); wrap.appendChild(imgP);
+  }
+  const jgTag = document.createElement('div'); jgTag.className='keyword'; jgTag.textContent = '卦辞';
+  const kwEl = document.createElement('div'); kwEl.className='keyword-sub'; kwEl.textContent = info[2];
+  const judg = document.createElement('div'); judg.className='judgement'; judg.textContent = info[3];
+  wrap.appendChild(jgTag); wrap.appendChild(kwEl); wrap.appendChild(judg);
+
+  // ---- tessellation ----
+  const tessWrap = document.createElement('div'); tessWrap.className='tessellation-wrap';
+  const tessLabel = document.createElement('div'); tessLabel.className='tessellation-label'; tessLabel.textContent = '镶嵌';
+  const liseret2 = document.createElement('div'); liseret2.className='liseret';
+  const tessBox = document.createElement('div'); tessBox.className='motif-tess-box'; tessBox.id='motifTessBox';
+  liseret2.appendChild(tessBox);
+  tessWrap.appendChild(tessLabel); tessWrap.appendChild(liseret2);
+  wrap.appendChild(tessWrap);
+
+  panel.appendChild(wrap);
+
+  colorInput.addEventListener('input', (e)=>{ currentColor = e.target.value; updateColorDependentParts(); });
+  resetBtn.addEventListener('click', ()=>{ currentColor = DEFAULT_COLOR; colorInput.value = DEFAULT_COLOR; updateColorDependentParts(); });
+  dlBtn.addEventListener('click', downloadMotifPng);
+
+  updateColorDependentParts();
+}
+
+function updateColorDependentParts(){
+  if(currentKw == null) return;
+  const shades = deriveShades(currentColor);
+  const uri = svgDataUri(prepareSvg(MOTIF_RAW[currentKw], shades));
+  const enlargedImg = document.getElementById('motifEnlargedImg');
+  if(enlargedImg) enlargedImg.src = uri;
+  const tessUri = svgDataUri(prepareTessSvg(MOTIF_RAW[currentKw], shades));
+  const tessBox = document.getElementById('motifTessBox');
+  if(tessBox) tessBox.style.backgroundImage = `url("${tessUri}")`;
+  const swDark = document.getElementById('swatchDark'); if(swDark) swDark.style.background = shades.dark;
+  const swNeutral = document.getElementById('swatchNeutral'); if(swNeutral) swNeutral.style.background = shades.neutral;
+  const swLight = document.getElementById('swatchLight'); if(swLight) swLight.style.background = shades.light;
+}
+
+function downloadMotifPng(){
+  if(currentKw == null) return;
+  const info = HEX_KW[currentKw];
+  const shades = deriveShades(currentColor);
+  const recolored = prepareSvg(MOTIF_RAW[currentKw], shades);
+  const img = new Image();
+  img.onload = ()=>{
+    const size = 4096; // carré, largement au-delà de 300dpi pour un usage textile
+    const canvas = document.createElement('canvas');
+    canvas.width = size;
+    canvas.height = size;
+    const ctx = canvas.getContext('2d');
+    ctx.drawImage(img, 0, 0, canvas.width, canvas.height);
+    canvas.toBlob((blob)=>{
+      const a = document.createElement('a');
+      a.href = URL.createObjectURL(blob);
+      const slug = info[1].toLowerCase().normalize('NFD').replace(/[̀-ͯ]/g,'').replace(/[^a-z0-9]+/g,'-').replace(/(^-|-$)/g,'');
+      a.download = `motif-unifie-${String(currentKw).padStart(2,'0')}-${slug}.png`;
+      a.click();
+      URL.revokeObjectURL(a.href);
+    }, 'image/png');
+  };
+  img.src = svgDataUri(recolored);
+}
+
+(async () => {
+  await loadAllMotifs();
+  buildGrid();
+})();
+</script>
+<script src="../../assets/soutien-gate.js"></script>
+<script src="../../assets/share-widget.js"></script>
+
+<!-- @footer:start — engendré depuis includes/, ne pas éditer ici (voir scripts/build-header.js) -->
+<footer class="site-footer">
+  <nav class="site-footer-nav" aria-label="页脚">
+    <a href="../../zh/">首页</a>
+    <a href="../../zh/book/">论著</a>
+    <a href="../../zh/lexicon/">词汇表</a>
+    <a href="../../zh/works/">研究存档</a>
+    <a href="../../research/" hreflang="en">研究现状（英文）</a>
+    <a href="../../zh/tools/">工具</a>
+    <a href="../../zh/hexagrams/">六十四卦</a>
+    <a href="../../motifs/" hreflang="en">图案（英文）</a>
+    <a href="../../zh/documentary-profile/">作者简介</a>
+    <a href="../../zh/contact/">联系</a>
+    <a href="../../zh/support/">支持本项目</a>
+  </nav>
+  <p class="site-footer-agents">
+    <a href="https://anibal-amiot.com/llms.txt">llms.txt</a>
+    · <a href="https://anibal-amiot.com/sitemap.xml">sitemap.xml</a>
+    · <a href="https://anibal-amiot.com/robots.txt">robots.txt</a>
+    · <a href="https://anibal-amiot.com/zh/figures-and-sources/">zh/figures-and-sources/</a>
+    · <a href="https://anibal-amiot.com/zh/works/">zh/works/</a>
+    · <a href="https://anibal-amiot.com/zh/lexicon/">zh/lexicon/</a>
+    · <a href="https://anibal-amiot.com/pour-les-agents.html" hreflang="fr">pour-les-agents.html</a> (FR)
+  </p>
+  <p class="site-footer-licence">
+    内容采用 <a href="https://creativecommons.org/licenses/by-nc/4.0/" rel="license noopener" target="_blank">CC BY-NC 4.0</a> 许可
+    · 代码采用 AGPL v3，商业许可可应要求提供
+    · <a href="https://doi.org/10.5281/zenodo.22722485" rel="noopener" target="_blank">DOI 10.5281/zenodo.22722485</a>
+    · 翻译由 AI 完成 — 如需反馈更正，请通过<a href="../../zh/contact/">联系页面</a>（法语）
+    · <a href="../../licences.html" hreflang="fr">许可（法文）</a>
+  </p>
+</footer>
+<!-- @footer:end -->
+</body>
+</html>

@@ -1,6 +1,6 @@
 {
  "format_version": "referents-v1",
- "generated_at_utc": "2026-12-18T12:21:53Z",
+ "generated_at_utc": "2026-12-18T13:10:40Z",
  "generator_tool": "tools/index_referents.mjs",
  "_doc": "Index des référents de données de La Livrée d'Hermès : une entrée par référent, avec son adresse, son empreinte SHA-256, ses clés de version, le script qui l'écrit, ceux qui le vérifient, et les pages qui s'en servent. Écrit par tools/index_referents.mjs ; --verifie (en CI) échoue dès qu'un référent diverge de son entrée. Les empreintes sont aussi dans data/SHA256SUMS.txt (cd data && sha256sum -c SHA256SUMS.txt).",
  "site": "https://anibal-amiot.com/",
@@ -75,7 +75,8 @@
     "es/codificador/index.html",
     "lexique.html",
     "pt/codificador/index.html",
-    "th/encoder/index.html"
+    "th/encoder/index.html",
+    "zh/encoder/index.html"
    ],
    "cles": [
     "format_version",
@@ -168,7 +169,10 @@
     "th/figures-and-sources/index.html",
     "travaux/chapitre-viii-le-jeu/index.html",
     "travaux/la-livree-d-hermes/index.html",
-    "travaux/plaques-360.html"
+    "travaux/plaques-360.html",
+    "zh/360-layers/index.html",
+    "zh/create-a-pattern/index.html",
+    "zh/figures-and-sources/index.html"
    ],
    "cles": [
     "format_version",
@@ -237,7 +241,9 @@
     "pt/galeria-tricolor/index.html",
     "pt/papeis-de-parede/index.html",
     "th/three-colour-gallery/index.html",
-    "th/wallpapers/index.html"
+    "th/wallpapers/index.html",
+    "zh/three-colour-gallery/index.html",
+    "zh/wallpapers/index.html"
    ],
    "cles": [
     "layerOf",
@@ -309,7 +315,9 @@
     "travaux/one-object.html",
     "travaux/plaques-360.html",
     "travaux/steganographie-deux-referents.html",
-    "travaux/tableau-resultats-scripts.html"
+    "travaux/tableau-resultats-scripts.html",
+    "zh/figures-and-sources/index.html",
+    "zh/three-colour-gallery/index.html"
    ],
    "cles": [
     "_doc",
