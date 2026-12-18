@@ -157,6 +157,51 @@
               "motif": "le texte français n'est plus dans chladni.html"
             }
           ]
+        },
+        "pt": {
+          "dossier": "pt/chladni/",
+          "ogLocale": "pt_PT",
+          "remplacements": [
+            {
+              "fr": "Cymatique — figures de Chladni, gammes et fréquences",
+              "trad": "Cimática — escalas e frequências de Chladni",
+              "source": "traduction IA 2026-12-18, à relire (TODO-RELECTURE.md)"
+            },
+            {
+              "fr": "Figures de Chladni gratuites : gammes, fréquences",
+              "trad": "Figuras de Chladni grátis: gamas, frequências",
+              "source": "traduction IA 2026-12-18, à relire (TODO-RELECTURE.md)",
+              "ancien_fr": "Chladni : figures, gammes, fréquences — La Livrée d'Hermès"
+            },
+            {
+              "fr": "Figures de Chladni gratuites et fréquences du système de motifs : lignes de niveau d'un mode propre de plaque, classification, lien avec la cymatique.",
+              "trad": "Figuras de Chladni grátis e frequências do sistema de padrões: linhas de nível de um modo próprio de placa, classificação, ligação com a cimática.",
+              "source": "traduction IA 2026-12-18, à relire (TODO-RELECTURE.md)",
+              "ancien_fr": "Figures de Chladni et fréquences du système de motifs : lignes de niveau d'un mode propre de plaque, classification des figures réalisables, lien avec la cymatique."
+            },
+            {
+              "fr": "Le pavage dont la fréquence spatiale se rapproche le plus du son que vous émettez. Trois de ces motifs coïncident, vérifié triangle par triangle, avec des modes propres d'une plaque carrée — f = 128 × k² en est la loi, pas une convention.",
+              "trad": "O ladrilhamento cuja frequência espacial mais se aproxima do som que emite. Três destes padrões coincidem, verificado triângulo a triângulo, com modos próprios de uma placa quadrada — f = 128 × k² é a sua lei, não uma convenção.",
+              "source": "traduction IA 2026-12-18, à relire (TODO-RELECTURE.md)"
+            },
+            {
+              "fr": "<section class=\"profile-section editorial-outil\" id=\"a-propos-de-l-outil\">\n<h2>Ce que montre la page Chladni, et comment la lire</h2>\n<p>Cette page associe un son à un pavage. Vous jouez un son pur ou vous activez le micro ; la page cherche, parmi quinze gammes de motifs, celle dont la fréquence est la plus proche du son entendu, et affiche le pavage de cette gamme. La figure est un calcul : rien n'est mesuré sur une plaque réelle.</p>\n<h3>En trois étapes</h3>\n<ol><li>Jouez un son pur avec le générateur (la fréquence choisie pilote directement le pavage), ou activez le micro.</li><li>Observez la gamme retenue et le pavage qu'elle détermine.</li><li>Lisez plus bas « Ce qui n'est pas établi », puis le détail de la vérification.</li></ol>\n<h3>Le lien avec le reste du système</h3>\n<p>Les figures viennent d'une seule fonction, cos(πx/3), coupée à sept hauteurs : ses lignes de niveau retrouvent, droite par droite, le vocabulaire d'axes du système de motifs. Cette identification est exposée dans la note « Axes and Level Sets of a Jacquard Pattern System » (<a href=\"https://anibal-amiot.com/travaux/axes-chladni-v216.html\">page du travail</a>). La page <a href=\"https://anibal-amiot.com/musique-chladni.html\">Voir sa musique</a> la prolonge avec un morceau ou un fichier audio ; le mot « parité » est défini dans le <a href=\"https://anibal-amiot.com/lexique.html#parite\">lexique</a>.</p>\n<p>Textes, figures et données : CC BY-NC 4.0 ; code : AGPL-3.0-only. La page est en accès libre, sans inscription.</p>\n</section>",
+              "trad": "<section class=\"profile-section editorial-outil\" id=\"a-propos-de-l-outil\">\n<h2>O que mostra a página Chladni, e como a ler</h2>\n<p>Esta página associa um som a um ladrilhamento. Toca um som puro ou ativa o microfone; a página procura, entre quinze gamas de padrões, aquela cuja frequência está mais próxima do som ouvido, e apresenta o ladrilhamento dessa gama. A figura é um cálculo: nada é medido numa placa real.</p>\n<h3>Em três passos</h3>\n<ol><li>Toque um som puro com o gerador (a frequência escolhida comanda diretamente o ladrilhamento), ou ative o microfone.</li><li>Observe a gama retida e o ladrilhamento que ela determina.</li><li>Leia mais abaixo «O que não está estabelecido», e depois o pormenor da verificação.</li></ol>\n<h3>A ligação com o resto do sistema</h3>\n<p>As figuras vêm de uma só função, cos(πx/3), cortada a sete alturas: as suas linhas de nível reencontram, reta por reta, o vocabulário de eixos do sistema de padrões. Esta identificação é exposta na nota «Axes and Level Sets of a Jacquard Pattern System» (<a href=\"https://anibal-amiot.com/travaux/axes-chladni-v216.html\" hreflang=\"fr\">página do trabalho (fr)</a>). A página <a href=\"https://anibal-amiot.com/pt/see-your-music/\">Ver a sua música</a> prolonga-a com uma peça ou um ficheiro de áudio; a palavra «paridade» é definida no <a href=\"https://anibal-amiot.com/pt/lexicon/\">léxico</a>.</p>\n<p>Textos, figuras e dados: CC BY-NC 4.0; código: AGPL-3.0-only. A página é de acesso livre, sem inscrição.</p>\n<p class=\"editorial-trad\" lang=\"pt\">Tradução automática, revisão em curso.</p>\n</section>",
+              "source": "traduction IA 2026-12-18, à relire (TODO-RELECTURE.md)"
+            }
+          ],
+          "remplacements_retires": [
+            {
+              "fr": "Un outil d'écoute et un résultat : les seize familles d'axes sont les lignes de niveau de cos(πx/3), mode propre exact d'une plaque carrée à bords guidés et d'une cavité acoustique. Les deux lois de fréquence diffèrent, et une mesure les départagerait.",
+              "trad": "Uma ferramenta de escuta e um resultado: as dezasseis famílias de eixos são as linhas de nível de cos(πx/3), modo próprio exato de uma placa quadrada de bordos guiados e de uma cavidade acústica. As duas leis de frequência diferem, e uma medição desempatá-las-ia.",
+              "source": "traduction IA 2026-12-18, à relire (TODO-RELECTURE.md)"
+            },
+            {
+              "fr": "Les seize familles d'axes sont les lignes de niveau d'un mode propre exact de plaque carrée à bords guidés. Aucune mesure n'a été faite.",
+              "trad": "As dezasseis famílias de eixos são as linhas de nível de um modo próprio exato de placa quadrada de bordos guiados. Nenhuma medição foi feita.",
+              "source": "traduction IA 2026-12-18, à relire (TODO-RELECTURE.md)"
+            }
+          ]
         }
       }
     },
@@ -280,6 +325,42 @@
               "fr": "<section class=\"profile-section editorial-outil\" id=\"a-propos-de-l-outil\">\n<h2>Ce que fait la page 360 calques</h2>\n<p>La page propose les 360 calques du système (15 familles d'axes × 4 bases × 6 niveaux, soit 15 jeux de 24) pour faire une tuile et son motif. On tire six calques, un par niveau, parmi les 4 de son jeu, et on les superpose : 4⁶ = 4 096 superpositions par jeu, chacune donnant une cellule 12 × 12 et son pavage, à télécharger en SVG ou en PDF.</p>\n<h3>En trois étapes</h3>\n<ol><li>Choisissez une catégorie, ou le jeu unifié de 96 plaques.</li><li>Effectuez le tirage : un calque par niveau, dans l'ordre.</li><li>Téléchargez le calque prêt à imprimer ou à découper, et superposez les six.</li></ol>\n<h3>Le lien avec le reste du système</h3>\n<p>Le jeu unifié est un sous-ensemble des 360 calques qui ne produit que des motifs unifiés : 96 plaques, 512 grilles, 256 pavages (<a href=\"https://anibal-amiot.com/unified-patterns.html\">Unified Patterns</a>). Les mêmes six niveaux composent les hexagrammes : l'<a href=\"https://anibal-amiot.com/creation-motifs-yi-king.html\">outil de création de motifs</a> et le <a href=\"https://anibal-amiot.com/tirage-livree-hermes.html\">tirage du Yi King</a> en donnent l'échiquier. Les termes sont définis dans le <a href=\"https://anibal-amiot.com/lexique.html#unifie-pattern-unifie\">lexique</a> ; les résultats et leurs sources sont sur la page <a href=\"https://anibal-amiot.com/travaux.html\">Travaux</a>.</p>\n<p>Textes, figures et données : CC BY-NC 4.0 ; code : AGPL-3.0-only. La page est en accès libre, sans inscription.</p>\n</section>",
               "trad": "<section class=\"profile-section editorial-outil\" id=\"a-propos-de-l-outil\">\n<h2>หน้า 360 แผ่นลายทำอะไร</h2>\n<p>หน้านี้เสนอ 360 แผ่นลายของระบบ (15 ตระกูลแกร × 4 ฐาน × 6 ระดับ หรือ 15 ชุด ชุดละ 24 แผ่น) เพื่อทำกระเบื้องและลายของมัน คุณสุ่มหกแผ่น หนึ่งแผ่นต่อหนึ่งระดับ จาก 4 แผ่นของชุด แล้วซ้อนกัน: 4⁶ = 4,096 การซ้อนต่อชุด แต่ละแบบให้เซลล์ 12 × 12 และลายปูต่อเนื่อง ดาวน์โหลดเป็น SVG หรือ PDF</p>\n<h3>สามขั้นตอน</h3>\n<ol><li>เลือกหมวด หรือชุดรวมเอกภาพ 96 แผ่น</li><li>สุ่ม: หนึ่งแผ่นต่อหนึ่งระดับ ตามลำดับ</li><li>ดาวน์โหลดแผ่นลายที่พร้อมพิมพ์หรือตัด แล้วซ้อนทั้งหกแผ่น</li></ol>\n<h3>ความเชื่อมโยงกับส่วนอื่นของระบบ</h3>\n<p>ชุดรวมเอกภาพเป็นเซตย่อยของ 360 แผ่นลายที่ให้เฉพาะลายรวมเอกภาพ: 96 แผ่น ตาราง 512 แบบ ลายปูต่อเนื่อง 256 แบบ (<a href=\"https://anibal-amiot.com/th/unified-patterns/\">Unified Patterns</a>) หกระดับเดียวกันนี้ประกอบเป็นฉักลักษณ์: <a href=\"https://anibal-amiot.com/th/create-a-pattern/\">เครื่องมือสร้างลาย</a>และ<a href=\"https://anibal-amiot.com/th/yi-king-draw/\">การทอดเหรียญอี้จิง</a>ให้กระดานของมัน ศัพท์นิยามไว้ใน<a href=\"https://anibal-amiot.com/th/lexicon/\">อภิธานศัพท์</a> ผลลัพธ์และแหล่งที่มาอยู่ที่หน้า <a href=\"https://anibal-amiot.com/th/works/\">ผลงาน</a></p>\n<p>ข้อความ ภาพ และข้อมูล: CC BY-NC 4.0 โค้ด: AGPL-3.0-only หน้านี้เข้าถึงได้ฟรี ไม่ต้องลงทะเบียน</p>\n<p class=\"editorial-trad\" lang=\"th\">แปลโดยเครื่อง อยู่ระหว่างการตรวจทาน</p>\n</section>",
               "source": "bloc éditorial du prompt 457 : traduction automatique, relecture en cours"
+            }
+          ]
+        },
+        "pt": {
+          "dossier": "pt/360-camadas/",
+          "ogLocale": "pt_PT",
+          "remplacements": [
+            {
+              "fr": "Faire des tuiles et des motifs : 360 calques à tirer, SVG et PDF à imprimer | La Livrée d'Hermès",
+              "trad": "360 camadas: SVG pronto a imprimir — La Livrée d'Hermès",
+              "source": "traduction IA 2026-12-18, à relire (TODO-RELECTURE.md)"
+            },
+            {
+              "fr": "Calques de motifs (SVG à imprimer) : superposez six calques pour obtenir une cellule 12×12 et son pavage (tuilage) : 360 calques, 4 096 superpositions par jeu, téléchargement en SVG, PDF, PNG et JSON.",
+              "trad": "Tire e descarregue as camadas de impressão de La Livrée d'Hermès, em 4 categorias de combinações de traços, em formato SVG pronto a imprimir.",
+              "source": "traduction IA 2026-12-18, à relire (TODO-RELECTURE.md)"
+            },
+            {
+              "fr": "\"name\": \"360 calques\"",
+              "trad": "\"name\": \"360 camadas\"",
+              "source": "traduction IA 2026-12-18, à relire (TODO-RELECTURE.md)"
+            },
+            {
+              "fr": "<span aria-current=\"page\">360 calques</span>",
+              "trad": "<span aria-current=\"page\">360 camadas</span>",
+              "source": "traduction IA 2026-12-18, à relire (TODO-RELECTURE.md)"
+            },
+            {
+              "fr": "<a href=\"chiffres-et-sources.html\" id=\"txt-dataSourceLink\"",
+              "trad": "<a href=\"pt/numeros-e-fontes/\" id=\"txt-dataSourceLink\"",
+              "source": "traduction IA 2026-12-18, à relire (TODO-RELECTURE.md)"
+            },
+            {
+              "fr": "<section class=\"profile-section editorial-outil\" id=\"a-propos-de-l-outil\">\n<h2>Ce que fait la page 360 calques</h2>\n<p>La page propose les 360 calques du système (15 familles d'axes × 4 bases × 6 niveaux, soit 15 jeux de 24) pour faire une tuile et son motif. On tire six calques, un par niveau, parmi les 4 de son jeu, et on les superpose : 4⁶ = 4 096 superpositions par jeu, chacune donnant une cellule 12 × 12 et son pavage, à télécharger en SVG ou en PDF.</p>\n<h3>En trois étapes</h3>\n<ol><li>Choisissez une catégorie, ou le jeu unifié de 96 plaques.</li><li>Effectuez le tirage : un calque par niveau, dans l'ordre.</li><li>Téléchargez le calque prêt à imprimer ou à découper, et superposez les six.</li></ol>\n<h3>Le lien avec le reste du système</h3>\n<p>Le jeu unifié est un sous-ensemble des 360 calques qui ne produit que des motifs unifiés : 96 plaques, 512 grilles, 256 pavages (<a href=\"https://anibal-amiot.com/unified-patterns.html\">Unified Patterns</a>). Les mêmes six niveaux composent les hexagrammes : l'<a href=\"https://anibal-amiot.com/creation-motifs-yi-king.html\">outil de création de motifs</a> et le <a href=\"https://anibal-amiot.com/tirage-livree-hermes.html\">tirage du Yi King</a> en donnent l'échiquier. Les termes sont définis dans le <a href=\"https://anibal-amiot.com/lexique.html#unifie-pattern-unifie\">lexique</a> ; les résultats et leurs sources sont sur la page <a href=\"https://anibal-amiot.com/travaux.html\">Travaux</a>.</p>\n<p>Textes, figures et données : CC BY-NC 4.0 ; code : AGPL-3.0-only. La page est en accès libre, sans inscription.</p>\n</section>",
+              "trad": "<section class=\"profile-section editorial-outil\" id=\"a-propos-de-l-outil\">\n<h2>O que faz a página 360 camadas</h2>\n<p>A página propõe as 360 camadas do sistema (15 famílias de eixos × 4 bases × 6 níveis, ou seja 15 jogos de 24) para fazer um ladrilho e o seu padrão. Tiram-se seis camadas, uma por nível, entre as 4 do seu jogo, e sobrepõem-se: 4⁶ = 4 096 sobreposições por jogo, cada uma dando uma célula 12 × 12 e o seu ladrilhamento, a descarregar em SVG ou em PDF.</p>\n<h3>Em três passos</h3>\n<ol><li>Escolha uma categoria, ou o jogo unificado de 96 placas.</li><li>Efetue a tiragem: uma camada por nível, por ordem.</li><li>Descarregue a camada pronta a imprimir ou a recortar, e sobreponha as seis.</li></ol>\n<h3>A ligação com o resto do sistema</h3>\n<p>O jogo unificado é um subconjunto das 360 camadas que só produz padrões unificados: 96 placas, 512 grelhas, 256 ladrilhamentos (<a href=\"https://anibal-amiot.com/pt/padroes-unificados/\">Unified Patterns</a>). Os mesmos seis níveis compõem os hexagramas: a <a href=\"https://anibal-amiot.com/pt/criar-um-padrao/\">ferramenta de criação de padrões</a> e a <a href=\"https://anibal-amiot.com/pt/tiragem-i-ching/\">tiragem do I Ching</a> dão-lhes o tabuleiro. Os termos são definidos no <a href=\"https://anibal-amiot.com/pt/lexicon/\">léxico</a>; os resultados e as suas fontes estão na página <a href=\"https://anibal-amiot.com/pt/works/\">Trabalhos</a>.</p>\n<p>Textos, figuras e dados: CC BY-NC 4.0; código: AGPL-3.0-only. A página é de acesso livre, sem inscrição.</p>\n<p class=\"editorial-trad\" lang=\"pt\">Tradução automática, revisão em curso.</p>\n</section>",
+              "source": "traduction IA 2026-12-18, à relire (TODO-RELECTURE.md)"
             }
           ]
         }
@@ -951,7 +1032,7 @@
             },
             {
               "fr": "<section class=\"profile-section editorial-outil\" id=\"a-propos-de-l-outil\">\n<h2>Ce que fait le tirage du Yi King, et comment l'utiliser</h2>\n<p>Cet outil gratuit tire un hexagramme du Yi King comme avec trois pièces : six traits, de bas en haut, chacun étant la somme de trois pièces valant 2 ou 3 (6, 7, 8 ou 9). Il affiche le numéro King Wen et le numéro du site (0 à 63), le nom, le jugement, l'image, les deux trigrammes et le carré magique qui correspond à l'hexagramme.</p>\n<h3>En trois étapes</h3>\n<ol><li>Gardez en tête une question, ou aucune : un seul tirage suffit.</li><li>Appuyez sur « Lancer les pièces (6 traits) » ; les traits mobiles (6 et 9) donnent un second hexagramme.</li><li>Lisez le résultat, ou cliquez une case de l'échiquier pour explorer un hexagramme sans tirage.</li></ol>\n<h3>Le lien avec le reste du système</h3>\n<p>L'échiquier est rangé en ordre binaire, de 00 à 63 : un hexagramme est un mot de six traits, pleins ou brisés. À chaque mot, le site associe un motif de 12 × 12 cases construit à partir de six niveaux (voir les <a href=\"https://anibal-amiot.com/hexagrammes/\">64 hexagrammes</a>, les <a href=\"https://anibal-amiot.com/360-calques.html\">360 calques</a> et la page <a href=\"https://anibal-amiot.com/unified-patterns.html\">Unified Patterns</a>). Les termes « unifié » et « demi-décalage » sont définis dans le <a href=\"https://anibal-amiot.com/lexique.html#unifie-pattern-unifie\">lexique</a>.</p>\n<p>Textes, figures et données : CC BY-NC 4.0 ; code : AGPL-3.0-only. La page est en accès libre, sans inscription.</p>\n</section>",
-              "trad": "<section class=\"profile-section editorial-outil\" id=\"a-propos-de-l-outil\">\n<h2>O que faz a tiragem do I Ching e como a usar</h2>\n<p>Esta ferramenta gratuita tira um hexagrama do I Ching como com três moedas: seis traços, de baixo para cima, cada um sendo a soma de três moedas de valor 2 ou 3 (6, 7, 8 ou 9). Mostra o número King Wen e o número do sítio (0 a 63), o nome, o julgamento, a imagem, os dois trigramas e o quadrado mágico que corresponde ao hexagrama.</p>\n<h3>Em três passos</h3>\n<ol><li>Tenha em mente uma pergunta, ou nenhuma: uma só tiragem basta.</li><li>Prima «Lançar as moedas (6 traços)»; os traços móveis (6 e 9) dão um segundo hexagrama.</li><li>Leia o resultado, ou clique numa casa do tabuleiro para explorar um hexagrama sem tirar.</li></ol>\n<h3>A ligação com o resto do sistema</h3>\n<p>O tabuleiro está ordenado em ordem binária, de 00 a 63: um hexagrama é uma palavra de seis traços, cheios ou quebrados. A cada palavra o sítio associa um padrão de 12 × 12 casas construído a partir de seis níveis (ver os <a href=\"https://anibal-amiot.com/pt/hexagramas/\">64 hexagramas</a>, as <a href=\"https://anibal-amiot.com/360-calques.html\" hreflang=\"fr\">360 camadas (fr)</a> e a página <a href=\"https://anibal-amiot.com/unified-patterns.html\" hreflang=\"fr\">Unified Patterns (fr)</a>). Os termos «unificado» e «meio-deslocamento» são definidos no <a href=\"https://anibal-amiot.com/pt/lexicon/\">léxico</a>.</p>\n<p>Textos, figuras e dados: CC BY-NC 4.0; código: AGPL-3.0-only. A página é de acesso livre, sem inscrição.</p>\n<p class=\"editorial-trad\" lang=\"pt\">Tradução automática, revisão em curso.</p>\n</section>",
+              "trad": "<section class=\"profile-section editorial-outil\" id=\"a-propos-de-l-outil\">\n<h2>O que faz a tiragem do I Ching e como a usar</h2>\n<p>Esta ferramenta gratuita tira um hexagrama do I Ching como com três moedas: seis traços, de baixo para cima, cada um sendo a soma de três moedas de valor 2 ou 3 (6, 7, 8 ou 9). Mostra o número King Wen e o número do sítio (0 a 63), o nome, o julgamento, a imagem, os dois trigramas e o quadrado mágico que corresponde ao hexagrama.</p>\n<h3>Em três passos</h3>\n<ol><li>Tenha em mente uma pergunta, ou nenhuma: uma só tiragem basta.</li><li>Prima «Lançar as moedas (6 traços)»; os traços móveis (6 e 9) dão um segundo hexagrama.</li><li>Leia o resultado, ou clique numa casa do tabuleiro para explorar um hexagrama sem tirar.</li></ol>\n<h3>A ligação com o resto do sistema</h3>\n<p>O tabuleiro está ordenado em ordem binária, de 00 a 63: um hexagrama é uma palavra de seis traços, cheios ou quebrados. A cada palavra o sítio associa um padrão de 12 × 12 casas construído a partir de seis níveis (ver os <a href=\"https://anibal-amiot.com/pt/hexagramas/\">64 hexagramas</a>, as <a href=\"https://anibal-amiot.com/pt/360-camadas/\">360 camadas</a> e a página <a href=\"https://anibal-amiot.com/pt/padroes-unificados/\">Unified Patterns</a>). Os termos «unificado» e «meio-deslocamento» são definidos no <a href=\"https://anibal-amiot.com/pt/lexicon/\">léxico</a>.</p>\n<p>Textos, figuras e dados: CC BY-NC 4.0; código: AGPL-3.0-only. A página é de acesso livre, sem inscrição.</p>\n<p class=\"editorial-trad\" lang=\"pt\">Tradução automática, revisão em curso.</p>\n</section>",
               "source": "bloc éditorial : traduction IA 2026-12-18, relecture en cours (TODO-RELECTURE.md)"
             }
           ],
@@ -1307,6 +1388,22 @@
               "source": "bloc éditorial du prompt 457 : traduction automatique, relecture en cours"
             }
           ]
+        },
+        "pt": {
+          "dossier": "pt/padroes-bicolores/",
+          "ogLocale": "pt_PT",
+          "remplacements": [
+            {
+              "fr": "<section class=\"profile-section editorial-outil\" id=\"a-propos-de-l-outil\">\n<h2>Comment composer une cellule bicolore</h2>\n<p>Cette page compose une cellule 12 × 12 en deux teintes à partir de deux hexagrammes superposés, six niveaux chacun. La combinaison des calques (ou-exclusif) donne la cellule, que l'on peut répéter en trame ; l'adresse de la page garde la composition pour la partager.</p>\n<h3>En trois étapes</h3>\n<ol><li>Choisissez l'hexagramme et le niveau à régler.</li><li>Cliquez un trait pour le régler, niveau après niveau.</li><li>Ajustez les teintes A et B, puis copiez l'adresse de la composition.</li></ol>\n<h3>Le lien avec le reste du système</h3>\n<p>Les calques sont ceux du système (<a href=\"https://anibal-amiot.com/360-calques.html\">360 calques</a>) ; la galerie des motifs bicolores d'ordre 12 est la <a href=\"https://anibal-amiot.com/galerie-bicolore.html\">galerie bicolore</a>. Le critère du demi-décalage, qui compare ces motifs, est défini dans le <a href=\"https://anibal-amiot.com/lexique.html#demi-decalage-demi-periode\">lexique</a> et appliqué dans <a href=\"https://anibal-amiot.com/unified-patterns.html\">Unified Patterns</a>. Les images produites sont libres, pour un usage non commercial (CC BY-NC 4.0).</p>\n<p>Textes, figures et données : CC BY-NC 4.0 ; code : AGPL-3.0-only. La page est en accès libre, sans inscription.</p>\n</section>",
+              "trad": "<section class=\"profile-section editorial-outil\" id=\"a-propos-de-l-outil\">\n<h2>Como compor uma célula bicolor</h2>\n<p>Esta página compõe uma célula 12 × 12 em dois matizes a partir de dois hexagramas sobrepostos, de seis níveis cada um. A combinação das camadas (ou exclusivo) dá a célula, que se pode repetir em trama; o endereço da página guarda a composição para a partilhar.</p>\n<h3>Em três passos</h3>\n<ol><li>Escolha o hexagrama e o nível a regular.</li><li>Clique num traço para o regular, nível após nível.</li><li>Ajuste os matizes A e B, depois copie o endereço da composição.</li></ol>\n<h3>A ligação com o resto do sistema</h3>\n<p>As camadas são as do sistema (<a href=\"https://anibal-amiot.com/pt/360-camadas/\">360 camadas</a>); a galeria dos padrões bicolores de ordem 12 é a <a href=\"https://anibal-amiot.com/pt/galeria-bicolor/\">galeria bicolor</a>. O critério do meio-deslocamento, que compara estes padrões, é definido no <a href=\"https://anibal-amiot.com/pt/lexicon/\">léxico</a> e aplicado em <a href=\"https://anibal-amiot.com/pt/padroes-unificados/\">Unified Patterns</a>. As imagens produzidas são livres, para uso não comercial (CC BY-NC 4.0).</p>\n<p>Textos, figuras e dados: CC BY-NC 4.0; código: AGPL-3.0-only. A página é de acesso livre, sem inscrição.</p>\n<p class=\"editorial-trad\" lang=\"pt\">Tradução automática, revisão em curso.</p>\n</section>",
+              "source": "traduction IA 2026-12-18, à relire (TODO-RELECTURE.md)"
+            },
+            {
+              "fr": "<p class=\"page-explication\" lang=\"fr\">Cette page compose une cellule 12 × 12 en deux teintes à partir de deux hexagrammes superposés, six niveaux chacun : on choisit l'hexagramme, on clique un trait pour le régler, et la combinaison des calques (ou-exclusif) donne la cellule, qu'on peut répéter en trame. Les teintes A et B se règlent librement, et l'adresse de la page garde la composition pour la partager. Elle sert à explorer les motifs bicolores du livre et à les comparer au <a href=\"https://anibal-amiot.com/lexique.html#demi-decalage-demi-periode\">demi-décalage</a>. Les images produites sont libres de téléchargement, pour un usage non commercial (CC BY-NC 4.0) ; l'usage commercial se demande à l'auteur. Anibal Edelberto Amiot, 2026.</p>",
+              "trad": "<p class=\"page-explication\" lang=\"pt-PT\">Esta página compõe uma célula 12 × 12 em dois matizes a partir de dois hexagramas sobrepostos, de seis níveis cada um: escolhe-se o hexagrama, clica-se num traço para o regular, e a combinação das camadas (ou exclusivo) dá a célula, que se pode repetir em trama. Os matizes A e B regulam-se livremente, e o endereço da página guarda a composição para a partilhar. Serve para explorar os padrões bicolores do livro e compará-los com o <a href=\"https://anibal-amiot.com/pt/lexicon/\">meio-deslocamento</a>. As imagens produzidas são de descarregamento livre, para uso não comercial (CC BY-NC 4.0); o uso comercial pede-se ao autor. Anibal Edelberto Amiot, 2026.</p>",
+              "source": "traduction IA 2026-12-18, à relire (TODO-RELECTURE.md)"
+            }
+          ]
         }
       }
     },
@@ -1326,6 +1423,10 @@
         "th": {
           "dossier": "th/three-colour-gallery/",
           "ogLocale": "th_TH"
+        },
+        "pt": {
+          "dossier": "pt/galeria-tricolor/",
+          "ogLocale": "pt_PT"
         }
       }
     },
@@ -1345,6 +1446,10 @@
         "th": {
           "dossier": "th/two-colour-gallery/",
           "ogLocale": "th_TH"
+        },
+        "pt": {
+          "dossier": "pt/galeria-bicolor/",
+          "ogLocale": "pt_PT"
         }
       }
     },
@@ -1364,6 +1469,10 @@
         "th": {
           "dossier": "th/wallpapers/",
           "ogLocale": "th_TH"
+        },
+        "pt": {
+          "dossier": "pt/papeis-de-parede/",
+          "ogLocale": "pt_PT"
         }
       },
       "donnees": [
@@ -1390,6 +1499,10 @@
         "th": {
           "dossier": "th/downloads/",
           "ogLocale": "th_TH"
+        },
+        "pt": {
+          "dossier": "pt/descarregamentos/",
+          "ogLocale": "pt_PT"
         }
       }
     },
@@ -1409,6 +1522,10 @@
         "th": {
           "dossier": "th/encoder/",
           "ogLocale": "th_TH"
+        },
+        "pt": {
+          "dossier": "pt/codificador/",
+          "ogLocale": "pt_PT"
         }
       }
     },
@@ -1428,6 +1545,10 @@
         "th": {
           "dossier": "th/contact/",
           "ogLocale": "th_TH"
+        },
+        "pt": {
+          "dossier": "pt/contacto/",
+          "ogLocale": "pt_PT"
         }
       }
     },
@@ -1447,6 +1568,10 @@
         "th": {
           "dossier": "th/profile/",
           "ogLocale": "th_TH"
+        },
+        "pt": {
+          "dossier": "pt/perfil-documental/",
+          "ogLocale": "pt_PT"
         }
       }
     },
@@ -1466,6 +1591,10 @@
         "th": {
           "dossier": "th/figures-and-sources/",
           "ogLocale": "th_TH"
+        },
+        "pt": {
+          "dossier": "pt/numeros-e-fontes/",
+          "ogLocale": "pt_PT"
         }
       }
     },
@@ -1495,6 +1624,10 @@
         "th": {
           "dossier": "th/unified-patterns/",
           "ogLocale": "th_TH"
+        },
+        "pt": {
+          "dossier": "pt/padroes-unificados/",
+          "ogLocale": "pt_PT"
         }
       }
     },
@@ -1553,6 +1686,17 @@
               "fr": "<section class=\"profile-section editorial-outil\" id=\"a-propos-de-l-outil\">\n<h2>Comment créer son motif du Yi King</h2>\n<p>Cette page transcrit l'échiquier des 64 hexagrammes en motifs textiles. Vous choisissez deux des 60 images du Yi King ; la page génère alors un motif par hexagramme, soit 64 motifs rangés sur un échiquier.</p>\n<h3>En trois étapes</h3>\n<ol><li>Choisissez une première image parmi les 60 images du Yi King.</li><li>Choisissez la seconde : la page génère l'échiquier des 64 hexagrammes.</li><li>Parcourez l'échiquier, ou ouvrez les pages individuelles de motifs : chacune montre la cellule 12 × 12 et son pavage.</li></ol>\n<h3>Le lien avec le reste du système</h3>\n<p>Les 60 images sont les 15 familles d'axes combinées à 4 bases ; chaque hexagramme a six niveaux, d'où les 360 calques du système (<a href=\"https://anibal-amiot.com/360-calques.html\">page 360 calques</a>). Selon la famille et le couple de teintes, 1 024 constructions donnent 512 grilles distinctes et 256 pavages : les comptes et leurs sources sont dans <a href=\"https://anibal-amiot.com/chiffres-et-sources.html\">Chiffres et sources</a>. Les motifs unifiés sont présentés sur la page <a href=\"https://anibal-amiot.com/unified-patterns.html\">Unified Patterns</a>, et le mot « unifié » est défini dans le <a href=\"https://anibal-amiot.com/lexique.html#unifie-pattern-unifie\">lexique</a>.</p>\n<p>Textes, figures et données : CC BY-NC 4.0 ; code : AGPL-3.0-only. La page est en accès libre, sans inscription.</p>\n</section>",
               "trad": "<section class=\"profile-section editorial-outil\" id=\"a-propos-de-l-outil\">\n<h2>สร้างลายอี้จิงของคุณเองอย่างไร</h2>\n<p>หน้านี้ถอดรหัสกระดานฉักลักษณ์ทั้ง 64 ให้เป็นลายผ้า คุณเลือกสองภาพจาก 60 ภาพของอี้จิง หน้าเว็บจะสร้างลายหนึ่งลายต่อหนึ่งฉักลักษณ์ รวม 64 ลายเรียงบนกระดาน</p>\n<h3>สามขั้นตอน</h3>\n<ol><li>เลือกภาพแรกจาก 60 ภาพของอี้จิง</li><li>เลือกภาพที่สอง หน้าเว็บจะสร้างกระดานฉักลักษณ์ทั้ง 64</li><li>ดูกระดาน หรือเปิดหน้าลายแต่ละลาย ซึ่งแสดงเซลล์ 12 × 12 และลายปูต่อเนื่อง</li></ol>\n<h3>ความเชื่อมโยงกับส่วนอื่นของระบบ</h3>\n<p>ภาพทั้ง 60 คือตระกูลแกร 15 ตระกูลรวมกับฐาน 4 ฐาน แต่ละฉักลักษณ์มีหกระดับ จึงเป็น 360 แผ่นลายของระบบ (<a href=\"https://anibal-amiot.com/th/360-layers/\">หน้า 360 แผ่นลาย</a>) ตามตระกูลและคู่สี การสร้าง 1,024 แบบให้ตาราง 512 แบบที่ไม่ซ้ำและลายปูต่อเนื่อง 256 แบบ ตัวเลขและแหล่งที่มาอยู่ใน <a href=\"https://anibal-amiot.com/th/figures-and-sources/\">ตัวเลขและแหล่งที่มา</a> ลายรวมเอกภาพนำเสนอในหน้า <a href=\"https://anibal-amiot.com/th/unified-patterns/\">Unified Patterns</a> และคำว่า «unified» นิยามไว้ใน<a href=\"https://anibal-amiot.com/th/lexicon/\">อภิธานศัพท์</a></p>\n<p>ข้อความ ภาพ และข้อมูล: CC BY-NC 4.0 โค้ด: AGPL-3.0-only หน้านี้เข้าถึงได้ฟรี ไม่ต้องลงทะเบียน</p>\n<p class=\"editorial-trad\" lang=\"th\">แปลโดยเครื่อง อยู่ระหว่างการตรวจทาน</p>\n</section>",
               "source": "bloc éditorial du prompt 457 : traduction automatique, relecture en cours"
+            }
+          ]
+        },
+        "pt": {
+          "dossier": "pt/criar-um-padrao/",
+          "ogLocale": "pt_PT",
+          "remplacements": [
+            {
+              "fr": "<section class=\"profile-section editorial-outil\" id=\"a-propos-de-l-outil\">\n<h2>Comment créer son motif du Yi King</h2>\n<p>Cette page transcrit l'échiquier des 64 hexagrammes en motifs textiles. Vous choisissez deux des 60 images du Yi King ; la page génère alors un motif par hexagramme, soit 64 motifs rangés sur un échiquier.</p>\n<h3>En trois étapes</h3>\n<ol><li>Choisissez une première image parmi les 60 images du Yi King.</li><li>Choisissez la seconde : la page génère l'échiquier des 64 hexagrammes.</li><li>Parcourez l'échiquier, ou ouvrez les pages individuelles de motifs : chacune montre la cellule 12 × 12 et son pavage.</li></ol>\n<h3>Le lien avec le reste du système</h3>\n<p>Les 60 images sont les 15 familles d'axes combinées à 4 bases ; chaque hexagramme a six niveaux, d'où les 360 calques du système (<a href=\"https://anibal-amiot.com/360-calques.html\">page 360 calques</a>). Selon la famille et le couple de teintes, 1 024 constructions donnent 512 grilles distinctes et 256 pavages : les comptes et leurs sources sont dans <a href=\"https://anibal-amiot.com/chiffres-et-sources.html\">Chiffres et sources</a>. Les motifs unifiés sont présentés sur la page <a href=\"https://anibal-amiot.com/unified-patterns.html\">Unified Patterns</a>, et le mot « unifié » est défini dans le <a href=\"https://anibal-amiot.com/lexique.html#unifie-pattern-unifie\">lexique</a>.</p>\n<p>Textes, figures et données : CC BY-NC 4.0 ; code : AGPL-3.0-only. La page est en accès libre, sans inscription.</p>\n</section>",
+              "trad": "<section class=\"profile-section editorial-outil\" id=\"a-propos-de-l-outil\">\n<h2>Como criar o seu padrão do I Ching</h2>\n<p>Esta página transcreve o tabuleiro dos 64 hexagramas em padrões têxteis. Escolhe duas das 60 imagens do I Ching; a página gera então um padrão por hexagrama, ou seja 64 padrões dispostos num tabuleiro.</p>\n<h3>Em três passos</h3>\n<ol><li>Escolha uma primeira imagem entre as 60 imagens do I Ching.</li><li>Escolha a segunda: a página gera o tabuleiro dos 64 hexagramas.</li><li>Percorra o tabuleiro, ou abra as páginas individuais de padrões: cada uma mostra a célula 12 × 12 e o seu ladrilhamento.</li></ol>\n<h3>A ligação com o resto do sistema</h3>\n<p>As 60 imagens são as 15 famílias de eixos combinadas com 4 bases; cada hexagrama tem seis níveis, daí as 360 camadas do sistema (<a href=\"https://anibal-amiot.com/pt/360-camadas/\">página 360 camadas</a>). Consoante a família e o par de matizes, 1 024 construções dão 512 grelhas distintas e 256 ladrilhamentos: as contagens e as suas fontes estão em <a href=\"https://anibal-amiot.com/pt/numeros-e-fontes/\">Números e fontes</a>. Os padrões unificados são apresentados na página <a href=\"https://anibal-amiot.com/pt/padroes-unificados/\">Unified Patterns</a>, e a palavra «unificado» é definida no <a href=\"https://anibal-amiot.com/pt/lexicon/\">léxico</a>.</p>\n<p>Textos, figuras e dados: CC BY-NC 4.0; código: AGPL-3.0-only. A página é de acesso livre, sem inscrição.</p>\n<p class=\"editorial-trad\" lang=\"pt\">Tradução automática, revisão em curso.</p>\n</section>",
+              "source": "traduction IA 2026-12-18, à relire (TODO-RELECTURE.md)"
             }
           ]
         }
@@ -1643,18 +1787,8 @@
           "ogLocale": "pt_PT",
           "remplacements": [
             {
-              "fr": "<nav class=\"breadcrumb\" aria-label=\"Fil d'Ariane\">",
-              "trad": "<nav class=\"breadcrumb\" aria-label=\"Navegação estrutural\">",
-              "source": "fil d'Ariane des pages d'outils de la langue (zh/tools/, ru/tools/, pt/tools/, hi/tools/)"
-            },
-            {
-              "fr": "<a href=\"https://anibal-amiot.com/\">Accueil</a>",
-              "trad": "<a href=\"https://anibal-amiot.com/pt/\">Início</a>",
-              "source": "fil d'Ariane des pages d'outils de la langue"
-            },
-            {
               "fr": "<section class=\"profile-section editorial-outil\" id=\"a-propos-de-l-outil\">\n<h2>À quoi sert « Voir sa musique »</h2>\n<p>La page mesure l'énergie d'un morceau, d'un fichier audio ou du micro aux fréquences des modes d'une plaque carrée, dessine la figure de Chladni correspondante et cherche, parmi les 512 motifs de La Livrée d'Hermès, celui dont le spectre ressemble le plus à celui du son. « Ressembler » veut dire que deux spectres sont proches : ce n'est pas une loi musicale, et un motif n'« exprime » pas un morceau.</p>\n<h3>En trois étapes</h3>\n<ol><li>Appuyez sur « Écouter » : le micro n'est demandé qu'à ce moment, et sans micro la page joue un morceau d'exemple.</li><li>Choisissez un autre morceau ou un fichier audio si vous le souhaitez.</li><li>Dans « Plus d'options », enregistrez une image de la figure ou une vidéo de 15 secondes avec le son.</li></ol>\n<h3>Le lien avec le reste du système</h3>\n<p>Les 512 motifs sont les grilles unifiées de 12 × 12 cases du système (voir <a href=\"https://anibal-amiot.com/unified-patterns.html\">Unified Patterns</a> et le <a href=\"https://anibal-amiot.com/lexique.html#unifie-pattern-unifie\">lexique</a>). La figure de Chladni est celle d'une plaque carrée, dont les lignes de niveau sont étudiées dans la note « Axes and Level Sets » : voir la page <a href=\"https://anibal-amiot.com/chladni.html\">Cymatique</a>. Rien ne quitte votre navigateur, et les images peuvent changer vite : un réglage ralentit les changements.</p>\n<p>Textes, figures et données : CC BY-NC 4.0 ; code : AGPL-3.0-only. La page est en accès libre, sans inscription.</p>\n</section>",
-              "trad": "<section class=\"profile-section editorial-outil\" id=\"a-propos-de-l-outil\">\n<h2>Para que serve «Ver a sua música»</h2>\n<p>A página mede a energia de uma peça musical, de um ficheiro de áudio ou do microfone nas frequências dos modos de uma placa quadrada, desenha a figura de Chladni correspondente e procura, entre os 512 motivos de La Livrée d'Hermès, aquele cujo espectro mais se parece com o do som. «Parecer-se» quer dizer que dois espectros são próximos: não é uma lei musical, e um motivo não «exprime» uma peça.</p>\n<h3>Em três passos</h3>\n<ol><li>Prima «Ouvir»: o microfone só é pedido nesse momento e, sem microfone, a página toca uma peça de exemplo.</li><li>Escolha outra peça ou um ficheiro de áudio, se quiser.</li><li>Em «Mais opções», grave uma imagem da figura ou um vídeo de 15 segundos com som.</li></ol>\n<h3>A ligação com o resto do sistema</h3>\n<p>Os 512 motivos são as grelhas unificadas de 12 × 12 casas do sistema (ver <a href=\"https://anibal-amiot.com/unified-patterns.html\" hreflang=\"fr\">Unified Patterns (fr)</a> e o <a href=\"https://anibal-amiot.com/pt/lexicon/\">léxico</a>). A figura de Chladni é a de uma placa quadrada, cujas linhas de nível são estudadas na nota «Axes and Level Sets»: ver a página <a href=\"https://anibal-amiot.com/chladni.html\" hreflang=\"fr\">Cimática (fr)</a>. Nada sai do seu navegador, e as imagens podem mudar depressa: uma opção abranda as mudanças.</p>\n<p>Textos, figuras e dados: CC BY-NC 4.0; código: AGPL-3.0-only. A página é de acesso livre, sem inscrição.</p>\n<p class=\"editorial-trad\" lang=\"pt\">Tradução automática, revisão em curso.</p>\n</section>",
+              "trad": "<section class=\"profile-section editorial-outil\" id=\"a-propos-de-l-outil\">\n<h2>Para que serve «Ver a sua música»</h2>\n<p>A página mede a energia de uma peça musical, de um ficheiro de áudio ou do microfone nas frequências dos modos de uma placa quadrada, desenha a figura de Chladni correspondente e procura, entre os 512 motivos de La Livrée d'Hermès, aquele cujo espectro mais se parece com o do som. «Parecer-se» quer dizer que dois espectros são próximos: não é uma lei musical, e um motivo não «exprime» uma peça.</p>\n<h3>Em três passos</h3>\n<ol><li>Prima «Ouvir»: o microfone só é pedido nesse momento e, sem microfone, a página toca uma peça de exemplo.</li><li>Escolha outra peça ou um ficheiro de áudio, se quiser.</li><li>Em «Mais opções», grave uma imagem da figura ou um vídeo de 15 segundos com som.</li></ol>\n<h3>A ligação com o resto do sistema</h3>\n<p>Os 512 motivos são as grelhas unificadas de 12 × 12 casas do sistema (ver <a href=\"https://anibal-amiot.com/pt/padroes-unificados/\">Unified Patterns</a> e o <a href=\"https://anibal-amiot.com/pt/lexicon/\">léxico</a>). A figura de Chladni é a de uma placa quadrada, cujas linhas de nível são estudadas na nota «Axes and Level Sets»: ver a página <a href=\"https://anibal-amiot.com/pt/chladni/\">Cimática</a>. Nada sai do seu navegador, e as imagens podem mudar depressa: uma opção abranda as mudanças.</p>\n<p>Textos, figuras e dados: CC BY-NC 4.0; código: AGPL-3.0-only. A página é de acesso livre, sem inscrição.</p>\n<p class=\"editorial-trad\" lang=\"pt\">Tradução automática, revisão em curso.</p>\n</section>",
               "source": "bloc éditorial du prompt 457 : traduction automatique, relecture en cours"
             }
           ]
@@ -1752,56 +1886,64 @@
       "en": "<nav class=\"breadcrumb\" aria-label=\"Breadcrumb\">",
       "es": "<nav class=\"breadcrumb\" aria-label=\"Ruta de navegación\">",
       "th": "<nav class=\"breadcrumb\" aria-label=\"เส้นทางนำทาง\">",
-      "source": "pages en/es/th du site (aria-label de leur fil d'Ariane)"
+      "pt": "<nav class=\"breadcrumb\" aria-label=\"Navegação estrutural\">",
+      "source": "pages en/es/th du site (aria-label de leur fil d'Ariane) ; pt : traduction IA 2026-12-18, à relire (TODO-RELECTURE.md)"
     },
     {
       "fr": "<a href=\"https://anibal-amiot.com/\">Accueil</a>",
       "en": "<a href=\"https://anibal-amiot.com/en/\">Home</a>",
       "es": "<a href=\"https://anibal-amiot.com/es/\">Inicio</a>",
       "th": "<a href=\"https://anibal-amiot.com/th/\">หน้าแรก</a>",
-      "source": "fil d'Ariane des hexagrammes en/es/th"
+      "pt": "<a href=\"https://anibal-amiot.com/pt/\">Início</a>",
+      "source": "fil d'Ariane des hexagrammes en/es/th ; pt : traduction IA 2026-12-18, à relire (TODO-RELECTURE.md)"
     },
     {
       "fr": "\"name\": \"Accueil\", \"item\": \"https://anibal-amiot.com/\"",
       "en": "\"name\": \"Home\", \"item\": \"https://anibal-amiot.com/en/\"",
       "es": "\"name\": \"Inicio\", \"item\": \"https://anibal-amiot.com/es/\"",
       "th": "\"name\": \"หน้าแรก\", \"item\": \"https://anibal-amiot.com/th/\"",
-      "source": "fil d'Ariane des hexagrammes en/es/th"
+      "pt": "\"name\": \"Início\", \"item\": \"https://anibal-amiot.com/pt/\"",
+      "source": "fil d'Ariane des hexagrammes en/es/th ; pt : traduction IA 2026-12-18, à relire (TODO-RELECTURE.md)"
     },
     {
       "fr": "<a href=\"https://anibal-amiot.com/outils.html\">Outils</a>",
       "en": "<a href=\"https://anibal-amiot.com/en/tools/\">Tools</a>",
       "es": "<a href=\"https://anibal-amiot.com/es/herramientas/\">Herramientas</a>",
       "th": "<a href=\"https://anibal-amiot.com/th/tools/\">เครื่องมือ</a>",
-      "source": "nav-tiles (outils) ; la page des outils existe dans les trois langues depuis le prompt 185 (scripts/build-outils-support-langues.js)"
+      "pt": "<a href=\"https://anibal-amiot.com/pt/tools/\">Ferramentas</a>",
+      "source": "nav-tiles (outils) ; la page des outils existe dans les trois langues depuis le prompt 185 (scripts/build-outils-support-langues.js) ; pt : traduction IA 2026-12-18, à relire (TODO-RELECTURE.md)"
     },
     {
       "fr": "\"name\": \"Outils\", \"item\": \"https://anibal-amiot.com/outils.html\"",
       "en": "\"name\": \"Tools\", \"item\": \"https://anibal-amiot.com/en/tools/\"",
       "es": "\"name\": \"Herramientas\", \"item\": \"https://anibal-amiot.com/es/herramientas/\"",
       "th": "\"name\": \"เครื่องมือ\", \"item\": \"https://anibal-amiot.com/th/tools/\"",
-      "source": "nav-tiles (outils)"
+      "pt": "\"name\": \"Ferramentas\", \"item\": \"https://anibal-amiot.com/pt/tools/\"",
+      "source": "nav-tiles (outils) ; pt : traduction IA 2026-12-18, à relire (TODO-RELECTURE.md)"
     },
     {
       "fr": "<a class=\"dl-label\" href=\"fr/livre/\" target=\"_blank\" rel=\"noopener\">Lire le livre</a>",
       "en": "<a class=\"dl-label\" href=\"en/book/\" target=\"_blank\" rel=\"noopener\">Read the book</a>",
       "es": "<a class=\"dl-label\" href=\"es/libro/\" target=\"_blank\" rel=\"noopener\">Leer el libro</a>",
       "th": "<a class=\"dl-label\" href=\"th/book/\" target=\"_blank\" rel=\"noopener\">อ่านหนังสือ</a>",
-      "source": "360-calques.html, UI.<langue>.readBook ; le lien mène au livre dans la langue de la page"
+      "pt": "<a class=\"dl-label\" href=\"pt/book/\" target=\"_blank\" rel=\"noopener\">Ler o livro</a>",
+      "source": "360-calques.html, UI.<langue>.readBook ; le lien mène au livre dans la langue de la page ; pt : traduction IA 2026-12-18, à relire (TODO-RELECTURE.md)"
     },
     {
       "fr": "<span class=\"dl-label\">Télécharger la traduction du Yi-King</span>",
       "en": "<span class=\"dl-label\">Download the Yi-King translation</span>",
       "es": "<span class=\"dl-label\">Descargar la traducción del Yi-King</span>",
       "th": "<span class=\"dl-label\">ดาวน์โหลดคำแปลอี้จิง</span>",
-      "source": "360-calques.html, UI.<langue>.dlYiKing"
+      "pt": "<span class=\"dl-label\">Descarregar a tradução do I Ching</span>",
+      "source": "360-calques.html, UI.<langue>.dlYiKing ; pt : traduction IA 2026-12-18, à relire (TODO-RELECTURE.md)"
     },
     {
       "fr": "La Livrée d'Hermès est un livre de philosophie et de mathématiques, disponible en accès libre au lien ci-dessous. Il est centré sur la construction des carrés magiques et leur transcription en tissage Jacquard.",
       "en": "La Livrée d'Hermès is a book of philosophy and mathematics, freely available at the link below. It is centered on the construction of magic squares and their transcription into Jacquard weaving.",
       "es": "La Livrée d'Hermès es un libro de filosofía y matemáticas, disponible en acceso libre en el enlace siguiente. Está centrado en la construcción de cuadrados mágicos y su transcripción en tejido Jacquard.",
       "th": "La Livrée d'Hermès เป็นหนังสือปรัชญาและคณิตศาสตร์ เปิดให้เข้าถึงได้ฟรีตามลิงก์ด้านล่าง หนังสือเล่มนี้เน้นการสร้างจัตุรัสกลและการถ่ายทอดสู่การทอผ้าแบบฌักการ์",
-      "source": "360-calques.html, UI.<langue>.bookIntro (th : « carré magique » et « Jacquard » ramenés au glossaire)"
+      "pt": "La Livrée d'Hermès é um livro de filosofia e de matemática, disponível em acesso livre na ligação abaixo. Centra-se na construção dos quadrados mágicos e na sua transcrição em tecelagem Jacquard.",
+      "source": "360-calques.html, UI.<langue>.bookIntro (th : « carré magique » et « Jacquard » ramenés au glossaire) ; pt : traduction IA 2026-12-18, à relire (TODO-RELECTURE.md)"
     }
   ]
 }

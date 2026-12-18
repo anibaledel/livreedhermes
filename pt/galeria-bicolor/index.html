@@ -1,0 +1,987 @@
+<!DOCTYPE html>
+<html lang="pt-PT">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>142 padrões bicolores, SVG, bordado — La Livrée d'Hermès</title>
+<meta name="description" content="142 padrões geométricos bicolores gerados pelas dezasseis famílias de eixos e fechados sobre o cubo. Malha em triângulos ou em casas, ladrilhamento, exportação SVG e bordado.">
+<meta property="og:title" content="Galeria bicolor — 142 padrões fechados sobre o cubo">
+<meta property="og:description" content="Os 142 padrões bicolores que a regra de paridade gera e que revestem as seis faces de um cubo. Mude de malha, ladrilhe, exporte em SVG ou em bordado digital.">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://anibal-amiot.com/pt/galeria-bicolor/">
+<meta property="og:image" content="https://anibal-amiot.com/assets/og_image_anibal_amiot.png">
+<meta property="og:locale" content="pt_PT">
+<meta property="og:locale:alternate" content="en_US">
+<meta property="og:site_name" content="La Livrée d'Hermès">
+<link rel="canonical" href="https://anibal-amiot.com/pt/galeria-bicolor/">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Galeria bicolor — 142 padrões fechados sobre o cubo">
+<meta name="twitter:description" content="Os 142 padrões que a regra de paridade gera e que revestem as seis faces de um cubo. Malha, ladrilhamento, exportação SVG e bordado.">
+<meta name="twitter:image" content="https://anibal-amiot.com/assets/og_image_anibal_amiot.png">
+<style>
+  *{box-sizing:border-box;}
+  html{ overflow-x:hidden; }
+  body{ margin:0; background:var(--bg); color:var(--white); min-height:100vh; overflow-x:hidden; }
+  img, canvas, svg{ max-width:100%; }
+  .wrap{ max-width:1280px; margin:0 auto; padding:32px 24px 64px; }
+  header{ text-align:center; margin-bottom:28px; border-bottom:1px solid var(--line); padding-bottom:20px; }
+  header .eyebrow{ letter-spacing:.35em; font-size:calc(11px + var(--fs-bump)); color:var(--red); text-transform:uppercase; font-family:Helvetica,Arial,sans-serif; }
+  header h1{ font-weight:400; font-size:calc(30px + var(--fs-bump)); letter-spacing:.06em; margin:16px 0 8px; }
+  .book-intro{ max-width:60ch; margin:16px auto 0; color:var(--dim); font-family:Helvetica,Arial,sans-serif; font-size:calc(11.5px + var(--fs-bump)); line-height:1.7; }
+
+  .stats{ display:flex; justify-content:center; gap:28px; margin:24px 0 4px; flex-wrap:wrap; font-family:Helvetica,Arial,sans-serif; }
+  .stat .n{ font-size:calc(22px + var(--fs-bump)); color:var(--gold); display:block; font-weight:400; }
+  .stat .l{ font-size:calc(10px + var(--fs-bump)); color:var(--dim); text-transform:uppercase; letter-spacing:.08em; }
+
+  .controls{ display:flex; justify-content:center; gap:8px; flex-wrap:wrap; padding:24px 0 16px; font-family:Helvetica,Arial,sans-serif; }
+  .controls button{
+    background:transparent; color:var(--dim); border:1px solid var(--line-strong);
+    padding:8px 16px; font-size:calc(10.5px + var(--fs-bump)); letter-spacing:.06em; text-transform:uppercase; cursor:pointer;
+    transition:border-color .12s ease, color .12s ease;
+  }
+  .controls button.active{ border-color:var(--red); color:var(--red); }
+  .controls button:hover{ border-color:var(--gold); color:var(--gold); }
+  .grain-hint{
+    text-align:center; font-family:Helvetica,Arial,sans-serif; font-size:calc(11px + var(--fs-bump)); color:var(--dim);
+    margin:24px 0 0;
+  }
+  #grainControls{ padding:10px 0 4px; }
+  #tintClair, #tintSombre{
+    width:28px; height:28px; border:1px solid var(--line-strong); border-radius:50%;
+    padding:0; background:none; cursor:pointer; overflow:hidden; vertical-align:middle; margin-left:6px;
+  }
+  #tintClair::-webkit-color-swatch-wrapper, #tintSombre::-webkit-color-swatch-wrapper{ padding:0; }
+  #tintClair::-webkit-color-swatch, #tintSombre::-webkit-color-swatch{ border:none; border-radius:50%; }
+  .tint-label{ font-size:calc(10.5px + var(--fs-bump)); color:var(--dim); letter-spacing:.06em; text-transform:uppercase; margin-left:14px; }
+
+  /* ---------- barre horizontale défilante ---------- */
+  .gallery-panel{ background:var(--panel); border:1px solid var(--line); padding:18px; }
+  .gallery-label{ font-size:calc(10px + var(--fs-bump)); letter-spacing:.14em; color:var(--dim); text-transform:uppercase; margin-bottom:12px; font-family:Helvetica,Arial,sans-serif; }
+  #gallery{
+    display:flex; gap:3px; overflow-x:auto; padding-bottom:10px;
+    scrollbar-width:thin; scrollbar-color:var(--line) transparent;
+  }
+  #gallery::-webkit-scrollbar{ height:6px; }
+  #gallery::-webkit-scrollbar-thumb{ background:var(--line); }
+  #gallery::-webkit-scrollbar-thumb:hover{ background:var(--gold); }
+  .tile{ position:relative; cursor:pointer; background:#000; flex:0 0 auto; border:1px solid transparent; }
+  .tile canvas{ width:64px; height:64px; display:block; }
+  .tile:hover{ border-color:var(--gold); }
+  .tile.selected{ border-color:var(--red); box-shadow:0 0 0 1px var(--red); }
+  .statut-badge{
+    position:absolute; bottom:2px; left:2px; right:2px; text-align:center;
+    font-family:Helvetica,Arial,sans-serif; font-size:8px; letter-spacing:.04em; text-transform:uppercase;
+    padding:1px 0; color:#fff; background:rgba(0,0,0,.55); pointer-events:none;
+  }
+  .statut-invariant{ border-top:2px solid var(--line-strong); }
+  .statut-inverse{ border-top:2px solid var(--gold); }
+  .statut-echange{ border-top:2px solid var(--red); }
+
+  /* ---------- pavage du motif sélectionné ---------- */
+  .paved-section{ margin-top:32px; }
+  .paved-label{ font-size:calc(10px + var(--fs-bump)); letter-spacing:.14em; color:var(--gold); text-transform:uppercase; margin-bottom:12px; font-family:Helvetica,Arial,sans-serif; }
+  .paved-info{ font-size:calc(12px + var(--fs-bump)); color:var(--dim); margin-bottom:14px; font-family:Helvetica,Arial,sans-serif; }
+  .paved-info b{ color:var(--white); font-weight:400; }
+  .paved-info .ancien-nom{ color:var(--dim); font-size:.9em; }
+  #niveauSelect{
+    background:var(--bg); color:var(--dim); border:1px solid var(--line-strong);
+    font-size:calc(10.5px + var(--fs-bump)); padding:4px 8px; margin-left:8px; cursor:pointer;
+  }
+  .paved-box{ border:1px solid var(--line); background:#000; display:flex; justify-content:center; }
+  .paved-box canvas{ width:100%; max-width:576px; height:auto; display:block; }
+  .paved-actions{ display:flex; gap:8px; flex-wrap:wrap; margin-top:14px; font-family:Helvetica,Arial,sans-serif; }
+  .paved-actions button{
+    background:transparent; color:var(--dim); border:1px solid var(--line-strong);
+    padding:8px 16px; font-size:calc(10.5px + var(--fs-bump)); letter-spacing:.06em; text-transform:uppercase; cursor:pointer;
+    transition:border-color .12s ease, color .12s ease;
+  }
+  .paved-actions button:hover:not(:disabled){ border-color:var(--gold); color:var(--gold); }
+  .paved-actions button:disabled{ opacity:.35; cursor:default; }
+
+  /* ---------- extension aux ordres 18 et 30 (assets/galerie-bicolore-ordres.js) ---------- */
+  .ordre-controles{ padding:8px 0 4px; }
+  .ordres-sup{ margin-top:16px; }
+  .ordres-sup h2{ text-align:center; font-weight:400; font-size:calc(20px + var(--fs-bump)); margin:12px 0 8px; }
+  .ordres-intro{ max-width:70ch; margin:0 auto 12px; color:var(--dim); font-family:Helvetica,Arial,sans-serif; font-size:calc(11.5px + var(--fs-bump)); line-height:1.7; }
+  .ordres-etat{ text-align:center; color:var(--dim); min-height:1.4em; font-family:Helvetica,Arial,sans-serif; font-size:calc(12px + var(--fs-bump)); }
+  .coll-sup{ margin:26px 0; }
+  .coll-sup h3{ font-weight:400; font-size:calc(14px + var(--fs-bump)); color:var(--gold); letter-spacing:.06em; margin:0 0 10px; font-family:Helvetica,Arial,sans-serif; }
+  .grille-sup{ display:grid; grid-template-columns:repeat(auto-fill, minmax(84px, 1fr)); gap:4px; background:var(--panel); border:1px solid var(--line); padding:10px; }
+  .tuile-sup{ position:relative; display:block; padding:0; margin:0; aspect-ratio:1; width:100%; background:var(--bg); border:1px solid transparent; cursor:pointer; }
+  .tuile-sup canvas{ width:100%; height:100%; display:block; }
+  .tuile-sup:hover{ border-color:var(--gold); }
+  .tuile-sup.selected{ border-color:var(--red); box-shadow:0 0 0 1px var(--red); }
+  .tuile-sup:focus-visible{ outline:3px solid var(--gold); outline-offset:1px; }
+  #ordresPave{ background:var(--bg); color:var(--white); border:1px solid var(--line-strong); max-width:min(96vw, 760px); width:100%; padding:16px; }
+  #ordresPave::backdrop{ background:rgba(0,0,0,.78); }
+  #ordresPave h2{ font-weight:400; font-size:calc(16px + var(--fs-bump)); margin:0 0 6px; overflow-wrap:anywhere; }
+  #ordresPave p{ color:var(--dim); margin:0 0 10px; font-family:Helvetica,Arial,sans-serif; font-size:calc(12px + var(--fs-bump)); }
+  #ordresPaveToile{ width:100%; height:auto; aspect-ratio:1; display:block; border:1px solid var(--line); }
+  #ordresPave button{ margin-top:12px; background:transparent; color:var(--dim); border:1px solid var(--line-strong); padding:8px 16px; cursor:pointer; font-size:calc(10.5px + var(--fs-bump)); letter-spacing:.06em; text-transform:uppercase; }
+  #ordresPave button:hover{ border-color:var(--gold); color:var(--gold); }
+  @media (max-width:520px){ .grille-sup{ grid-template-columns:repeat(auto-fill, minmax(72px, 1fr)); padding:6px; } .wrap{ padding-left:12px; padding-right:12px; } }
+
+  .note{
+    margin-top:40px; font-family:Helvetica,Arial,sans-serif; font-size:calc(11px + var(--fs-bump)); color:var(--dim);
+    text-align:center; line-height:1.7; border-top:1px solid var(--line); padding-top:16px;
+    display:flex; flex-direction:column; align-items:center;
+  }
+  .credit-line{
+    margin-top:18px; padding-top:14px; border-top:1px solid var(--line);
+    display:flex; align-items:center; justify-content:center; gap:10px; flex-wrap:wrap; font-size:calc(10px + var(--fs-bump)); color:var(--dim);
+  }
+  .credit-line .credit-sep{ opacity:.5; }
+  .site-nav-btn{
+    border:1px solid var(--line-strong); background:transparent; color:var(--dim);
+    font-size:calc(10.5px + var(--fs-bump)); letter-spacing:.08em; text-transform:uppercase; padding:9px 16px;
+    cursor:pointer; text-decoration:none; transition:border-color .12s ease, color .12s ease;
+  }
+  .site-nav-btn:not(.disabled):hover{ border-color:var(--gold); color:var(--gold); }
+  .nav-tiles{
+    display:grid; grid-template-columns:repeat(2, 1fr); gap:12px;
+    max-width:840px; margin:18px auto 0;
+  }
+  .nav-tiles > .nav-tile:last-child:nth-child(odd){
+    grid-column:1 / -1; max-width:calc(50% - 6px); justify-self:center;
+  }
+  .nav-tile{
+    display:flex; flex-direction:row; align-items:center; gap:10px;
+    padding:6px 10px; border:1px solid var(--line-strong); text-decoration:none; color:var(--dim);
+    transition:border-color .12s ease, color .12s ease;
+  }
+  .nav-tile:hover{ border-color:var(--gold); }
+  .nav-tile-icon{
+    width:72px; height:72px; flex-shrink:0; display:block;
+    background-repeat:repeat; background-size:36px 36px;
+    background-image:var(--rest-icon);
+    image-rendering:pixelated;
+  }
+  .nav-tile:hover .nav-tile-icon{ background-image:var(--hover-icon); }
+  @media (prefers-reduced-motion: reduce){
+    .nav-tile:hover .nav-tile-icon{ background-image:var(--rest-icon); }
+  }
+  .nav-tile-body{ display:flex; flex-direction:column; justify-content:center; min-width:0; }
+  .nav-tile-label{ font-size:calc(13px + var(--fs-bump)); letter-spacing:.04em; text-transform:uppercase; line-height:1.3; margin:0 0 3px; color:var(--white); }
+  .nav-tile:hover .nav-tile-label{ color:var(--gold); }
+  .nav-tile-excerpt{
+    font-size:calc(11.5px + var(--fs-bump)); line-height:1.4; color:var(--dim); margin:0; min-height:calc((11.5px + var(--fs-bump)) * 2.8);
+    display:-webkit-box; -webkit-line-clamp:2; -webkit-box-orient:vertical; overflow:hidden;
+  }
+  .note > .center-logo-slot{ order:1; }
+  .note > .nav-tiles{ order:2; }
+  .note > .footer-caduceus{ order:3; }
+  .note > .site-nav-btn{ order:4; }
+  .note > .nav-tiles.nav-tiles-group-2{ order:5; }
+  .note > .center-logo-slot.center-logo-slot-bottom{ order:6; }
+  .note > .share-buttons{ order:7; }
+  .note > .credit-line{ order:8; }
+  .note > .footer-title-logo{ order:9; }
+  .center-logo-slot{ display:flex; justify-content:center; margin:26px 0; }
+  .center-logo-slot img{ width:60px; height:60px; opacity:.9; }
+  .footer-caduceus{ display:flex; justify-content:center; margin:24px 0; }
+  .footer-caduceus img{ height:clamp(240px, 21vw + 78px, 355.56px); width:auto; opacity:.9; }
+  @media (max-width:768px){ .footer-caduceus img{ height:170px; } }
+
+  @media (max-width:768px){
+    .wrap{ padding:20px 16px 48px; }
+    header{ margin-bottom:20px; padding-bottom:16px; }
+    header h1{ font-size:calc(22px + var(--fs-bump)); }
+    .site-nav-btn{ padding:11px 16px; }
+    .faq-item summary{ font-size:calc(14px + var(--fs-bump)); }
+    .faq-item p{ font-size:calc(13.5px + var(--fs-bump)); }
+  }
+
+  /* ---------- FAQ (accordéon natif <details>, texte présent en HTML pour l'indexation) ---------- */
+  .faq-block{ max-width:64ch; margin:26px auto 0; text-align:left; font-family:Helvetica,Arial,sans-serif; }
+  .faq-block-title{ font-size:calc(11px + var(--fs-bump)); letter-spacing:.14em; text-transform:uppercase; color:var(--gold); font-weight:400; margin:0 0 14px; text-align:center; }
+  .faq-item{ border-top:1px solid var(--line); padding:12px 0; }
+  .faq-item:last-child{ border-bottom:1px solid var(--line); }
+  .faq-item summary{ cursor:pointer; color:var(--white); font-size:calc(13.5px + var(--fs-bump)); list-style:none; display:flex; justify-content:space-between; align-items:baseline; gap:12px; }
+  .faq-item summary::-webkit-details-marker{ display:none; }
+  .faq-item summary .q-mark{ color:var(--gold); font-size:calc(15px + var(--fs-bump)); flex-shrink:0; }
+  .faq-item[open] summary .q-mark{ transform:rotate(45deg); display:inline-block; }
+  .faq-item p{ color:var(--dim); font-size:calc(12.5px + var(--fs-bump)); line-height:1.7; margin:10px 0 0; }
+</style>
+<link rel="stylesheet" href="../../assets/fonts/barlow-semi-condensed/barlow-semi-condensed.css">
+<link rel="stylesheet" href="../../style.css">
+<link rel="stylesheet" href="../../assets/fonts.css">
+<link rel="stylesheet" href="../../assets/breadcrumb.css">
+<link rel="stylesheet" href="../../assets/fond-ecran-fixe.css">
+<link rel="stylesheet" href="../../assets/atalanta-bg.css">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  "mainEntity": [
+    {
+      "@type": "Question",
+      "name": "O que é um padrão bicolor desta galeria?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Cada padrão é o XOR de um subconjunto não vazio (um acorde) das 16 máscaras de base — as 4 famílias bicolores (Yin, Yin mutável, Yang, Yang mutável) nas suas 4 gerações (T0 a T3), cada uma gerada pelos seus próprios eixos traçados."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Porquê 142 padrões e não 144?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "144 figuras fecham sobre o cubo no grão casa (existe um revestimento entre as 8⁶ combinações de simetrias das 6 faces que torna o matiz contínuo de uma face para a outra). Duas delas — o liso claro e o liso escuro — fecham trivialmente e são afastadas da galeria: restam 142 padrões."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "O que muda o grão de leitura?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "O grão C8 lê o matiz triângulo a triângulo (8 por casa, 1152 no total); o grão C1 lê o matiz casa a casa (144 no total, um único bit por casa). O mesmo acorde de eixos gera uma figura diferente consoante o grão escolhido — o fecho sobre o cubo, esse, é verificado no grão casa."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "De onde vêm os eixos?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Do catálogo verificado do estaleiro sobre a lei dos eixos, da paridade e dos ecos: cada família e cada geração é aí uma lista de retas traçadas (natureza e afastamento), reproduzida a partir das pranchas de origem."
+      }
+    }
+  ]
+}
+</script>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "BreadcrumbList",
+  "itemListElement": [
+    { "@type": "ListItem", "position": 1, "name": "Início", "item": "https://anibal-amiot.com/pt/" },
+    { "@type": "ListItem", "position": 2, "name": "Ferramentas", "item": "https://anibal-amiot.com/pt/tools/" },
+    { "@type": "ListItem", "position": 3, "name": "Galeria bicolor", "item": "https://anibal-amiot.com/pt/galeria-bicolor/" }
+  ]
+}
+</script>
+<!-- @head-icons:start — engendré depuis includes/, ne pas éditer ici (voir scripts/build-header.js) -->
+<link rel="icon" href="../../favicon.ico" sizes="32x32">
+<link rel="icon" type="image/png" href="../../assets/favicon-32.png" sizes="32x32">
+<link rel="apple-touch-icon" href="../../assets/apple-touch-icon.png">
+<link rel="preload" href="../../assets/fonts/barlow-semi-condensed/barlow-semi-condensed-latin-300-normal.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="../../assets/fonts/barlow-semi-condensed/barlow-semi-condensed-latin-400-normal.woff2" as="font" type="font/woff2" crossorigin>
+<!-- @head-icons:end -->
+<!-- @hreflang:start — engendré depuis scripts/langues.js, ne pas éditer ici (voir scripts/build-header.js) -->
+<link rel="alternate" hreflang="fr" href="https://anibal-amiot.com/galerie-bicolore.html">
+<link rel="alternate" hreflang="en" href="https://anibal-amiot.com/en/two-colour-gallery/">
+<link rel="alternate" hreflang="es" href="https://anibal-amiot.com/es/galeria-bicolor/">
+<link rel="alternate" hreflang="th" href="https://anibal-amiot.com/th/two-colour-gallery/">
+<link rel="alternate" hreflang="pt-PT" href="https://anibal-amiot.com/pt/galeria-bicolor/">
+<link rel="alternate" hreflang="x-default" href="https://anibal-amiot.com/en/two-colour-gallery/">
+<!-- @hreflang:end -->
+</head>
+<body>
+<div class="wrap">
+<!-- @header:start — engendré depuis includes/, ne pas éditer ici (voir scripts/build-header.js) -->
+<a class="skip-link" href="#contenu" style="position:absolute;left:-9999px;">Ir para o conteúdo</a>
+<header class="site-header">
+  <img src="../../assets/title-logo-footer.png" alt="La Livrée d'Hermès" width="264" height="65" style="width:264px;max-width:80%;height:auto;display:block;margin:0 auto 10px;">
+</header>
+<p class="site-libre"><a href="../../licences.html" hreflang="fr">Acesso livre e completo — nada é vendido neste sítio — licença CC BY-NC 4.0 (em francês)</a></p>
+<p class="other-langs trad-auto" lang="pt">Tradução automática, revisão em curso.</p>
+<!-- @header:end -->
+<!-- @main:start -->
+<main id="contenu">
+
+  <div class="atalanta-zone" style="--atalanta-plate:url(/assets/atalanta/plate-23-galerie.avif);">
+  <header class="atalanta-block" style="padding:32px 24px;">
+    <span class="corner tl"></span><span class="corner tr"></span><span class="corner bl"></span><span class="corner br"></span>
+    <span class="corner2 tl2"></span><span class="corner2 tr2"></span><span class="corner2 bl2"></span><span class="corner2 br2"></span>
+    <nav class="breadcrumb" aria-label="Navegação estrutural">
+      <a href="https://anibal-amiot.com/pt/">Início</a><span class="sep">/</span><a href="https://anibal-amiot.com/pt/tools/">Ferramentas</a><span class="sep">/</span><span aria-current="page">Galeria bicolor</span>
+    </nav>
+    <div class="eyebrow" style="display:none;">La Livrée d'Hermès</div>
+    <h1>Galeria dos Padrões Bicolores</h1>
+<!-- @langues:start — engendré depuis scripts/langues.js, ne pas éditer ici (voir scripts/build-header.js) -->
+<link rel="preload" href="../../assets/fonts/libelles/libelles-zh.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="../../assets/fonts/libelles/libelles-ja.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="../../assets/fonts/libelles/libelles-th.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="../../assets/fonts/libelles/libelles-ru.woff2" as="font" type="font/woff2" crossorigin>
+<p class="other-langs">Outras línguas: <a href="https://anibal-amiot.com/galerie-bicolore.html" lang="fr">Français</a> · <a href="https://anibal-amiot.com/en/two-colour-gallery/" lang="en">English</a> · <a href="https://anibal-amiot.com/es/galeria-bicolor/" lang="es">Español</a> · <a href="https://anibal-amiot.com/th/two-colour-gallery/" lang="th">ไทย</a></p>
+<!-- @langues:end -->
+    <p style="color:var(--dim);font-size:calc(12px + var(--fs-bump));font-family:Helvetica,Arial,sans-serif;margin:0;">Gerados pelos eixos das 16 famílias/gerações, fechados sobre o cubo — selecione um padrão para ver o seu ladrilhamento.</p>
+    <p class="book-intro">La Livrée d'Hermès é um livro de filosofia e de matemática, disponível em acesso livre. Esta galeria é construída a partir do catálogo verificado dos eixos traçados, por XOR de acordes, tendo o fecho geométrico sobre o cubo como único critério de seleção.</p>
+    <p class="book-intro"><a href="../../gammes.html" hreflang="fr">As gamas: os 64 padrões de base, lidos de seis maneiras <span class="lien-langue">(em francês)</span></a>.</p>
+    <p class="lex-defs">Definições: ver o léxico : <a href="https://anibal-amiot.com/pt/lexicon/">pt/lexicon/</a></p>
+
+    <div class="stats" id="stats">
+      <div class="stat"><span class="n" id="statTotal">—</span><span class="l">Padrões da galeria</span></div>
+      <div class="stat"><span class="n" id="statFermes">—</span><span class="l">Fecham sobre o cubo (C1)</span></div>
+      <div class="stat"><span class="n" id="statRang">—</span><span class="l">Posto GF(2), grão atual</span></div>
+      <div class="stat"><span class="n" id="statFigures">—</span><span class="l">Figuras distintas, grão atual</span></div>
+    </div>
+    <p style="color:var(--dim);font-size:calc(11px + var(--fs-bump));font-family:Helvetica,Arial,sans-serif;margin:6px 0 0;opacity:.75;" id="statsNote">
+      A carregar os números a partir de data/bicolore_galerie_v1.json…
+    </p>
+  </header>
+  </div>
+
+  <div class="controls ordre-controles" id="ordreControles" role="group" aria-label="Ordre du motif">
+    <button type="button" data-ordre="12" class="active" aria-pressed="true">Ordre 12</button>
+    <button type="button" data-ordre="18" aria-pressed="false">Ordre 18</button>
+    <button type="button" data-ordre="30" aria-pressed="false">Ordre 30</button>
+  </div>
+
+  <div id="ordre12">
+
+  <div class="faq-block">
+    <h2 class="faq-block-title">Perguntas frequentes</h2>
+    <details class="faq-item">
+      <summary>O que é um padrão bicolor desta galeria?<span class="q-mark">＋</span></summary>
+      <p>Cada padrão é o XOR de um subconjunto não vazio (um acorde) das 16 máscaras de base — as 4 famílias bicolores (Yin, Yin mutável, Yang, Yang mutável) nas suas 4 gerações (T0 a T3), cada uma gerada pelos seus próprios eixos traçados.</p>
+    </details>
+    <details class="faq-item">
+      <summary>Porquê 142 padrões e não 144?<span class="q-mark">＋</span></summary>
+      <p>144 figuras fecham sobre o cubo no grão casa (existe um revestimento entre as 8⁶ combinações de simetrias das 6 faces que torna o matiz contínuo de uma face para a outra). Duas delas — o liso claro e o liso escuro — fecham trivialmente e são afastadas da galeria: restam 142 padrões.</p>
+    </details>
+    <details class="faq-item">
+      <summary>O que muda o grão de leitura?<span class="q-mark">＋</span></summary>
+      <p>O grão C8 lê o matiz triângulo a triângulo (8 por casa, 1152 no total); o grão C1 lê o matiz casa a casa (144 no total, um único bit por casa). O mesmo acorde de eixos gera uma figura diferente consoante o grão escolhido — o fecho sobre o cubo, esse, é verificado no grão casa.</p>
+    </details>
+    <details class="faq-item">
+      <summary>De onde vêm os eixos?<span class="q-mark">＋</span></summary>
+      <p>Do catálogo verificado do estaleiro sobre a lei dos eixos, da paridade e dos ecos: cada família e cada geração é aí uma lista de retas traçadas (natureza e afastamento), reproduzida a partir das pranchas de origem.</p>
+    </details>
+  </div>
+
+  <p class="grain-hint">Escolha o grão de leitura e a coloração</p>
+  <div class="controls" id="grainControls">
+    <button id="btnGrainC8" type="button" data-grain="C8">Grão C8 — triângulo</button>
+    <button id="btnGrainC1" type="button" data-grain="C1">Grão C1 — casa</button>
+    <span class="tint-label">Claro<input type="color" id="tintClair" title="Matiz claro"></span>
+    <span class="tint-label">Escuro<input type="color" id="tintSombre" title="Matiz escuro"></span>
+  </div>
+
+  <p class="grain-hint">Filtro por estado no meio-deslocamento (6, 6)</p>
+  <div class="controls" id="statutControls">
+    <button type="button" data-statut="tous" class="active">Todos</button>
+    <button type="button" data-statut="invariant">Invariante</button>
+    <button type="button" data-statut="inverse">Invertido</button>
+    <button type="button" data-statut="echange">Trocado</button>
+  </div>
+  <div class="controls" id="niveauControls">
+    <label class="tint-label">Nível<select id="niveauSelect"><option value="tous">Todos</option></select></label>
+  </div>
+
+  <div class="gallery-panel">
+    <div class="gallery-label" id="galerie-label">Desloque e clique num padrão para o selecionar</div>
+    <div id="gallery" data-liste-clavier=".tile" data-choisi="selected" aria-labelledby="galerie-label" aria-orientation="horizontal"></div>
+  </div>
+
+  <div class="paved-section" id="pavedSection">
+    <h2 class="paved-label h2-neutre">Ladrilhamento do padrão selecionado</h2>
+    <div class="paved-info" id="pavedInfo"></div>
+    <div class="paved-box"><canvas id="pavedCanvas" role="img" aria-label="Ladrilhamento do padrão selecionado"></canvas></div>
+    <div class="paved-actions">
+      <button type="button" id="btnDlCellSvg">Descarregar o SVG da célula</button>
+      <button type="button" id="btnDlPavedSvg">Descarregar o SVG do ladrilhamento</button>
+      <button type="button" id="btnDlInkstitch" title="Traçado num único caminho por matiz, disponível apenas no grão C1">Descarregar para Ink/Stitch (C1)</button>
+    </div>
+  </div>
+
+  <!-- L'outil « fond d'écran fixe, en vecteur », déplacé de fonds-ecran.html le
+       2026-10-03 : le même module (assets/vue-fond-ecran.js, monterFondEcran),
+       pas une copie. Les adresses de l'ancienne page (?motif=…&fond=…&sup=…
+       &c0=…&c1=…) y sont redirigées et mènent au même rendu. -->
+  <section class="fond-fixe" id="fondFixe" aria-labelledby="ffTitre">
+    <h2 id="ffTitre">Papel de parede fixo, em vetor</h2>
+    <p class="ff-intro">Um padrão do corpus, lido a duas cores (as casas amarelas tornam-se os triângulos que completam a cor mais próxima), e um fundo posto em cada casa. Uma só imagem SVG, sem resolução: cobre o 1920 × 1080, o 2560 × 1440, o 4K e qualquer outro ecrã, por alguns quilobytes. As suas duas cores são as da galeria acima.</p>
+    <div class="ff-choix">
+      <label>Família <select id="ffFamille"></select></label>
+      <label>Hexagrama <select id="ffHex"></select></label>
+      <label>Figura <input type="color" id="ffCouleur1"></label>
+      <label>Fundo <input type="color" id="ffCouleur2"></label>
+      <button type="button" class="ff-preset" data-palette="creme">Creme / tinta</button>
+      <button type="button" class="ff-preset" data-palette="bicolore">Vermelho / branco</button>
+      <button type="button" class="ff-preset" data-palette="monochrome">Monocromático</button>
+      <label>Densidade <input type="range" id="ffDensite" min="3" max="16" step="1" value="6"> <span id="ffDensiteVal">6</span></label>
+    </div>
+    <div class="ff-selecteur"><div class="ff-libelle">Fundo</div><div id="ffSelecteur"></div></div>
+    <p class="ff-erreur" id="ffErreur" hidden></p>
+    <div class="ff-apercu" id="ffApercu" role="img" aria-label="Pré-visualização do papel de parede fixo, no formato 16:9"></div>
+    <p class="ff-description" id="ffDescription"></p>
+    <div class="ff-actions">
+      <button type="button" id="ffSvg">Descarregar o SVG (todas as resoluções)</button>
+      <button type="button" id="ffPng1920">PNG 1920 × 1080</button>
+      <button type="button" id="ffPng2560">PNG 2560 × 1440</button>
+      <button type="button" id="ffPng3840">PNG 3840 × 2160 (4K)</button>
+    </div>
+    <p class="ff-deplace">A animação, em tricolor ou nesta coleção em bicolor, está na página <a href="../../pt/papeis-de-parede/">Papéis de parede</a>.</p>
+  </section>
+
+  </div><!-- /#ordre12 : le contenu d'origine de la page, inchangé -->
+
+  <section class="ordres-sup" id="ordresSup" aria-labelledby="ordresTitre" hidden>
+    <h2 id="ordresTitre">Ordres 18 et 30</h2>
+    <p class="ordres-intro" id="ordresIntro"></p>
+    <p class="ordres-etat" id="ordresEtat" role="status" aria-live="polite"></p>
+    <div id="ordresSections"></div>
+  </section>
+
+  <dialog id="ordresPave" aria-labelledby="ordresPaveTitre">
+    <h2 id="ordresPaveTitre">Pavage</h2>
+    <p id="ordresPaveInfo"></p>
+    <canvas id="ordresPaveToile" width="720" height="720" role="img" aria-label="Pavage continu du motif"></canvas>
+    <button type="button" id="ordresPaveFermer">Fermer</button>
+  </dialog>
+<!-- @citer:start — engendré par scripts/build-citer-galeries.js, ne pas éditer ici -->
+<div class="citer-bloc" style="max-width:64ch;margin:36px auto 0;padding:0 16px;color:var(--dim);font-size:calc(13px + var(--fs-bump));line-height:1.6;">
+<h2 id="citer">Citer cette galerie</h2>
+<p class="rs-meta">Cette galerie n'a pas de DOI propre. La page renvoie au livre La Livrée d'Hermès (DOI en bas de page) : voici la fiche Zenodo de sa version 3.0.</p>
+<p class="rs-citation">Amiot, Anibal Edelberto (2026). La Livrée d'Hermès  (version 3.0). Zenodo. https://doi.org/10.5281/zenodo.23184828</p>
+<dl class="rs-citer">
+<dt>Auteur</dt><dd>Anibal Edelberto Amiot</dd>
+<dt>Titre</dt><dd>La Livrée d'Hermès</dd>
+<dt>Version</dt><dd>3.0</dd>
+<dt>DOI de la version</dt><dd><a href="https://doi.org/10.5281/zenodo.23184828">doi:10.5281/zenodo.23184828</a></dd>
+<dt>Licence</dt><dd>CC BY-NC 4.0</dd>
+<dt>Date de dépôt</dt><dd><time datetime="2026-10-06">6 octobre 2026</time></dd>
+</dl>
+<details class="rs-export"><summary>Exporter la citation (BibTeX, RIS)</summary>
+<pre class="rs-bibtex" lang="en">@misc{amiot2026_zenodo23184828,
+  author = {Amiot, Anibal Edelberto},
+  title = {{La Livrée d'Hermès}},
+  year = {2026},
+  month = {10},
+  version = {3.0},
+  publisher = {Zenodo},
+  doi = {10.5281/zenodo.23184828},
+  url = {https://doi.org/10.5281/zenodo.23184828}
+}</pre>
+<pre class="rs-ris" lang="en">TY  - GEN
+AU  - Amiot, Anibal Edelberto
+TI  - La Livrée d'Hermès
+PY  - 2026
+DA  - 2026/10/06
+ET  - 3.0
+PB  - Zenodo
+DO  - 10.5281/zenodo.23184828
+UR  - https://doi.org/10.5281/zenodo.23184828
+ER  - </pre>
+</details>
+<p class="rs-meta">Données de la fiche Zenodo relevée le 18 décembre 2026.</p>
+</div>
+<!-- @citer:end -->
+
+  </main>
+<!-- @main:end -->
+<!-- @navtiles:start — engendré depuis scripts/nav-tiles.js, ne pas éditer ici (voir scripts/build-header.js) -->
+<div class="note">
+    <div class="nav-tiles nav-tiles-accueil nav-fixes">
+      <a class="nav-tile" href="../../pt/"><img class="nav-tile-icon" src="../../assets/nav-icons/accueil.png" alt="" width="72" height="72" loading="lazy"><span class="nav-tile-body"><span class="nav-tile-label">Início</span><span class="nav-tile-excerpt">O livro, as suas pranchas e todas as ferramentas.</span></span></a>
+      <a class="nav-tile" href="../../articles.html" hreflang="fr"><img class="nav-tile-icon" src="../../assets/nav-icons/articles.png" alt="" width="72" height="72" loading="lazy"><span class="nav-tile-body"><span class="nav-tile-label">Artigos <span class="lien-langue">(em francês)</span></span><span class="nav-tile-excerpt">Reflexões e investigações em torno de La Livrée d'Hermès.</span></span></a>
+    </div>
+
+    <div class="footer-caduceus">
+      <picture><source srcset="../../assets/logo-caducee-fixe.png" media="(prefers-reduced-motion: reduce)"><img src="../../assets/logo-caducee.gif" alt="La Livrée d'Hermès" width="420" height="594" loading="lazy"></picture>
+    </div>
+    <a class="site-nav-btn" href="https://anibal-amiot.com/pt/support/" style="display:inline-block; margin:14px 0;" title="Apoie La Livrée d'Hermès a preço livre: tudo é gratuito, sob licença CC BY-NC 4.0; o seu apoio financia a continuação do projeto.">Apoiar o projeto</a>
+
+    <nav class="nav-categories" aria-label="Páginas do sítio">
+      <details class="nav-cat" open>
+        <summary><span class="nav-cat-titre">Galerias</span><span class="nav-cat-nombre">3</span></summary>
+        <ul>
+          <li><a href="../../pt/animations/"><span class="nav-cat-label">Galeria de animações</span><span class="nav-cat-texte">As animações das coleções de fundos, em seis grupos: para ver, pré-visualizar e descarregar em MP4.</span></a></li>
+          <li><a href="../../pt/galeria-bicolor/" aria-current="page"><span class="nav-cat-label">Galeria bicolor</span><span class="nav-cat-texte">142 padrões bicolores gerados pelos eixos e fechados sobre o cubo: grão de leitura, pavimentação, exportação.</span></a></li>
+          <li><a href="../../pt/galeria-tricolor/"><span class="nav-cat-label">Galeria tricolor</span><span class="nav-cat-texte">Padrões unificados, gerados pela mistura de tons. Escolha um padrão para ver a sua pavimentação.</span></a></li>
+        </ul>
+      </details>
+      <details class="nav-cat">
+        <summary><span class="nav-cat-titre">Animações</span><span class="nav-cat-nombre">3</span></summary>
+        <ul>
+          <li><a href="../../pt/animations/"><span class="nav-cat-label">Galeria de animações</span><span class="nav-cat-texte">As animações das coleções de fundos, em seis grupos: para ver, pré-visualizar e descarregar em MP4.</span></a></li>
+          <li><a href="../../pt/papeis-de-parede/"><span class="nav-cat-label">Desfile</span><span class="nav-cat-texte">O Desfile encadeia os padrões em ecrã inteiro, ao ritmo do som ou de um temporizador regulável: escolha uma categoria e inicie.</span></a></li>
+          <li><a href="../../pt/see-your-music/"><span class="nav-cat-label">Ver a sua música</span><span class="nav-cat-texte">Escolha uma peça, um ficheiro ou o microfone: a página procura o padrão de La Livrée d’Hermès cujo espetro mais se assemelha ao do som.</span></a></li>
+        </ul>
+      </details>
+      <details class="nav-cat">
+        <summary><span class="nav-cat-titre">Tiragens e impressões</span><span class="nav-cat-nombre">4</span></summary>
+        <ul>
+          <li><a href="../../pt/tiragem-i-ching/"><span class="nav-cat-label">Tiragem do I Ching</span><span class="nav-cat-texte">Tire um hexagrama ao acaso e descubra o seu quadrado, ou percorra o tabuleiro das 64 mutações.</span></a></li>
+          <li><a href="../../pt/360-camadas/"><span class="nav-cat-label">360 camadas</span><span class="nav-cat-texte">Gere e descarregue as camadas de impressão, prontas a imprimir.</span></a></li>
+          <li><a href="../../pt/descarregamentos/"><span class="nav-cat-label">Padrões SVG</span><span class="nav-cat-texte">Descarregue as camadas de impressão em SVG, em 4 categorias de combinações de linhas.</span></a></li>
+          <li><a href="../../pt/hexagramas/"><span class="nav-cat-label">Hexagramas</span><span class="nav-cat-texte">Os 64 hexagramas do I Ching: julgamento, trigramas e quadrado mágico de cada um.</span></a></li>
+        </ul>
+      </details>
+      <details class="nav-cat">
+        <summary><span class="nav-cat-titre">Ferramentas criativas</span><span class="nav-cat-nombre">8</span></summary>
+        <ul>
+          <li><a href="../../pt/criar-um-padrao/"><span class="nav-cat-label">Criar um padrão</span><span class="nav-cat-texte">Componha os seus próprios padrões têxteis a partir das 60 figuras do I Ching.</span></a></li>
+          <li><a href="../../pt/padroes-bicolores/"><span class="nav-cat-label">Padrões bicolores</span><span class="nav-cat-texte">Componha uma célula 12×12: seis níveis, cada um com a sua família e o seu tom.</span></a></li>
+          <li><a href="../../creation-bicolore-v2.html" hreflang="fr"><span class="nav-cat-label">Padrões bicolores v2 <span class="lien-langue">(em francês)</span></span><span class="nav-cat-texte">A segunda divisão das diagonais (YA/AY): vocabulário e estados de meio-deslocamento — ao lado da ferramenta v1.</span></a></li>
+          <li><a href="../../pt/codificador/"><span class="nav-cat-label">Codificador</span><span class="nav-cat-texte">Codificação esteganográfica geométrica por duplo referente, cruz ansada e Jacquard.</span></a></li>
+          <li><a href="../../carter-demo.html" hreflang="fr"><span class="nav-cat-label">Carter Random <span class="lien-langue">(em francês)</span></span><span class="nav-cat-texte">Demonstração interativa: a grelha e os referentes derivados da chave.</span></a></li>
+          <li><a href="../../pt/padroes-unificados/"><span class="nav-cat-label">Unified Patterns</span><span class="nav-cat-texte">Os 64 padrões dos hexagramas, personalizáveis e descarregáveis em alta resolução.</span></a></li>
+          <li><a href="../../pt/chladni/"><span class="nav-cat-label">Cimática</span><span class="nav-cat-texte">A pavimentação cuja frequência espacial mais se aproxima do som que emite.</span></a></li>
+          <li><a href="../../pt/tools/"><span class="nav-cat-label">Ferramentas</span><span class="nav-cat-texte">Todas as ferramentas interativas do site, reunidas num só lugar.</span></a></li>
+        </ul>
+      </details>
+      <details class="nav-cat">
+        <summary><span class="nav-cat-titre">Sobre o projeto</span><span class="nav-cat-nombre">8</span></summary>
+        <ul>
+          <li><a href="../../pt/book/"><span class="nav-cat-label">O tratado</span><span class="nav-cat-texte">O tratado e as suas edições traduzidas, os hexagramas e o léxico.</span></a></li>
+          <li><a href="../../a-propos.html" hreflang="fr"><span class="nav-cat-label">Sobre o autor <span class="lien-langue">(em francês)</span></span><span class="nav-cat-texte">O autor e o seu livro, no cruzamento da filosofia, da matemática e das ciências aplicadas.</span></a></li>
+          <li><a href="../../pt/lexicon/"><span class="nav-cat-label">Léxico</span><span class="nav-cat-texte">Dez noções-chave para compreender La Livrée d'Hermès.</span></a></li>
+          <li><a href="../../pt/perfil-documental/"><span class="nav-cat-label">Perfil documental</span><span class="nav-cat-texte">Patentes e 63 desenhos e modelos registados no INPI, que cobrem os quadrados de ordem 12.</span></a></li>
+          <li><a href="../../pt/contacto/"><span class="nav-cat-label">Contacto</span><span class="nav-cat-texte">Contacte o autor para um projeto ou uma encomenda de padrões e impressões têxteis.</span></a></li>
+          <li><a href="../../pt/support/"><span class="nav-cat-label">Apoiar</span><span class="nav-cat-texte">Apoie La Livrée d'Hermès a preço livre: o sítio e o seu conteúdo continuam gratuitos.</span></a></li>
+          <li><a href="../../pt/numeros-e-fontes/"><span class="nav-cat-label">Números e fontes</span><span class="nav-cat-texte">Cada número do sítio, o script que o reproduz e a linha que imprime.</span></a></li>
+          <li><a href="../../pt/works/"><span class="nav-cat-label">Trabalhos</span><span class="nav-cat-texte">Os depósitos, o código e os artigos submetidos, cada um datado e aberto.</span></a></li>
+        </ul>
+      </details>
+    </nav>
+
+    <div class="center-logo-slot center-logo-slot-bottom">
+      <picture><source srcset="../../assets/logo-static-fixe.png" media="(prefers-reduced-motion: reduce)"><img src="../../assets/logo-static.gif" alt="La Livrée d'Hermès" width="176" height="176" loading="lazy"></picture>
+    </div>
+
+    <div class="credit-line">
+      <span>© <span id="credit-year">2026</span> Anibal Edelberto Amiot — CC BY-NC 4.0</span>
+      <span class="credit-sep">·</span>
+      <span>Criado em colaboração com Claude</span>
+    </div>
+
+    <div class="footer-title-logo">
+      <img src="../../assets/title-logo-footer.png" alt="La Livrée d'Hermès" width="264" height="65" loading="lazy">
+    </div>
+  </div>
+<!-- @navtiles:end -->
+
+</div>
+
+<script type="module">
+import { GRID, PER_CELL, triangleGeometry, maskToPavageSvg } from '../../assets/bicolore-render.js';
+import { buildAxes, generateAxesMask, demiDecalageStatus, nomAccordAncien } from '../../assets/bicolore-axes.js';
+import { fermeSurLeCube } from '../../assets/bicolore-cube-c1.mjs';
+import { paletteDeLUrl } from '../../assets/couleurs.js';
+// Les deux couleurs de la page ont un seul écrivain : le sélecteur de l'outil
+// « fond d'écran fixe » (assets/vue-fond-ecran.js), qui tient ?c0 et ?c1. Les
+// champs de la galerie suivent l'état partagé et le changent en le demandant.
+import { monterFondEcran } from '../../assets/vue-fond-ecran.js';
+import { abonner, demanderPalette } from '../../assets/etat-fond-ecran.js';
+
+let DATA = null;
+let AXES = null;
+let grain = 'C8';
+// [clair, sombre] : crème et encre par défaut (assets/couleurs.js, le jeu
+// unique), ou les couleurs de l'URL (?c0=…&c1=…).
+let PALETTE = paletteDeLUrl();
+document.getElementById('tintClair').value = PALETTE[0];
+document.getElementById('tintSombre').value = PALETTE[1];
+let selectedIdx = 0;
+const galleryEl = document.getElementById('gallery');
+const pavedCanvas = document.getElementById('pavedCanvas');
+const pavedInfo = document.getElementById('pavedInfo');
+
+// ---------- masques : recalculés depuis les axes à chaque grain, jamais figés ----------
+const instanceMaskCache = new Map(); // "nature|gen|grain" -> Uint8Array
+function instanceMask(nature, gen, g) {
+  const key = `${nature}|${gen}|${g}`;
+  let m = instanceMaskCache.get(key);
+  if (!m) {
+    m = generateAxesMask(AXES[nature][gen] || [], { grain: g });
+    instanceMaskCache.set(key, m);
+  }
+  return m;
+}
+function xor(a, b) {
+  const out = new Uint8Array(a.length);
+  for (let i = 0; i < a.length; i++) out[i] = a[i] ^ b[i];
+  return out;
+}
+function accordMask(accord, g) {
+  const parts = g === 'C1' ? GRID * GRID : GRID * GRID * PER_CELL;
+  let m = new Uint8Array(parts);
+  for (const [nature, gen] of accord) m = xor(m, instanceMask(nature, gen, g));
+  return m;
+}
+function accordAxesBrute(accord) {
+  let out = [];
+  for (const [nature, gen] of accord) out = out.concat(AXES[nature][gen] || []);
+  return out;
+}
+
+// ---------- statut au demi-décalage (6, 6) : invariant / inversé / échangé ----------
+// Voir assets/bicolore-axes.js::demiDecalageStatus — loi vérifiée sur les 142
+// entrées (0 exception) avant tout affichage, pas seulement calculée.
+const STATUT_LABEL = { invariant: 'Invariante', inverse: 'Invertido', echange: 'Trocado' };
+let entryStatuses = []; // index-aligné sur DATA.entries
+let statutFiltre = 'tous';
+
+// ---------- nommage (prompt-cc-renommage-site.md) ----------
+// nomAccordAncien attend des noms de catalogue ("T2 YIN MUT"), pas le format
+// court de entry.accord (["YIN-MUT","T2"]) — conversion identique à accordLabel.
+function catalogueNamesOf(accord) {
+  return accord.map(([nature, gen]) => `${gen} ${nature.replace('-MUT', ' MUT')}`);
+}
+let entryNoms = []; // index-aligné sur DATA.entries : {nom, niveau, angles}
+let niveauFiltre = 'tous';
+// Étend un masque C1 (144 bits, un par case) en 1152 bits (8 triangles par
+// case, même teinte) pour le rendu — même ordre d'index que triangleGeometry
+// (cellIdx = row*12+col, sector = 0..7) et que casePoint() de bicolore-axes.js.
+function expandC1To1152(mask144) {
+  const out = new Uint8Array(144 * 8);
+  for (let i = 0; i < 144; i++) { const b = mask144[i]; for (let k = 0; k < 8; k++) out[i * 8 + k] = b; }
+  return out;
+}
+function mask1152For(accord, g) {
+  const m = accordMask(accord, g);
+  return g === 'C1' ? expandC1To1152(m) : m;
+}
+
+// ---------- rendu canvas (triangles C8, huit par case) ----------
+function drawMask(canvas, mask1152, sizePx) {
+  canvas.width = sizePx; canvas.height = sizePx;
+  const ctx = canvas.getContext('2d');
+  const cellPx = sizePx / GRID;
+  const parts = GRID * GRID * PER_CELL;
+  for (let i = 0; i < parts; i++) {
+    const pts = triangleGeometry(i, cellPx, PER_CELL);
+    ctx.fillStyle = mask1152[i] ? PALETTE[1] : PALETTE[0];
+    ctx.beginPath();
+    ctx.moveTo(pts[0][0], pts[0][1]);
+    ctx.lineTo(pts[1][0], pts[1][1]);
+    ctx.lineTo(pts[2][0], pts[2][1]);
+    ctx.closePath();
+    ctx.fill();
+  }
+}
+function drawMaskTiled(canvas, mask1152, tileSizePx, repeats) {
+  const size = tileSizePx * repeats;
+  canvas.width = size; canvas.height = size;
+  const ctx = canvas.getContext('2d');
+  const cellPx = tileSizePx / GRID;
+  const parts = GRID * GRID * PER_CELL;
+  const tris = [];
+  for (let i = 0; i < parts; i++) tris.push([triangleGeometry(i, cellPx, PER_CELL), mask1152[i]]);
+  for (let ty = 0; ty < repeats; ty++) for (let tx = 0; tx < repeats; tx++) {
+    const ox = tx * tileSizePx, oy = ty * tileSizePx;
+    for (const [pts, bit] of tris) {
+      ctx.fillStyle = bit ? PALETTE[1] : PALETTE[0];
+      ctx.beginPath();
+      ctx.moveTo(pts[0][0] + ox, pts[0][1] + oy);
+      ctx.lineTo(pts[1][0] + ox, pts[1][1] + oy);
+      ctx.lineTo(pts[2][0] + ox, pts[2][1] + oy);
+      ctx.closePath();
+      ctx.fill();
+    }
+  }
+}
+
+function accordLabel(accord) {
+  return accord.map(([nature, gen]) => `${gen} ${nature}`).join(' + ');
+}
+
+// ---------- galerie ----------
+function visibleIndices() {
+  return DATA.entries.map((_, idx) => idx).filter(idx =>
+    (statutFiltre === 'tous' || entryStatuses[idx] === statutFiltre) &&
+    (niveauFiltre === 'tous' || entryNoms[idx].niveau === niveauFiltre));
+}
+function renderGallery() {
+  galleryEl.innerHTML = '';
+  const frag = document.createDocumentFragment();
+  visibleIndices().forEach(idx => {
+    const entry = DATA.entries[idx];
+    const statut = entryStatuses[idx];
+    const { nom, niveau, angles } = entryNoms[idx];
+    const tile = document.createElement('div');
+    tile.className = 'tile';
+    tile.dataset.idx = idx;
+    tile.id = `o12-b${String(idx).padStart(3, '0')}`; // ancre stable #o12-bNNN : NNN = rang dans data/bicolore_galerie_v1.json (les épingles de l'ordre 12 y renvoient)
+    tile.title = `${nom} (antes ${accordLabel(entry.accord)}) — nível ${niveau}, ângulo${angles.length > 1 ? 's' : ''} ${angles.join('°, ')}° — ${entry.sombre}/144 casas escuras — ${STATUT_LABEL[statut]} no meio-deslocamento`;
+    const canvas = document.createElement('canvas');
+    canvas.setAttribute('role', 'img');
+    canvas.setAttribute('aria-label', nom);
+    drawMask(canvas, mask1152For(entry.accord, grain), 64);
+    tile.appendChild(canvas);
+    const badge = document.createElement('span');
+    badge.className = `statut-badge statut-${statut}`;
+    badge.textContent = nom;
+    tile.appendChild(badge);
+    tile.addEventListener('click', () => selectEntry(idx));
+    frag.appendChild(tile);
+  });
+  galleryEl.appendChild(frag);
+  const idxs = visibleIndices();
+  selectEntry(idxs.includes(selectedIdx) ? selectedIdx : (idxs[0] ?? 0));
+}
+function redrawAll() {
+  document.querySelectorAll('#gallery .tile').forEach(tile => {
+    const idx = +tile.dataset.idx;
+    drawMask(tile.querySelector('canvas'), mask1152For(DATA.entries[idx].accord, grain), 64);
+  });
+  selectEntry(selectedIdx);
+}
+
+function selectEntry(idx) {
+  selectedIdx = idx;
+  document.querySelectorAll('.tile').forEach(t => t.classList.toggle('selected', +t.dataset.idx === idx));
+  const entry = DATA.entries[idx];
+  const statut = entryStatuses[idx];
+  const { nom, niveau, angles } = entryNoms[idx];
+  const mask1152 = mask1152For(entry.accord, grain);
+  drawMaskTiled(pavedCanvas, mask1152, 144, 4);
+  pavedInfo.innerHTML = `<b>${nom}</b> <span class="ancien-nom">(antes ${accordLabel(entry.accord)})</span> — nível ${niveau}, ângulo${angles.length > 1 ? 's' : ''} ${angles.join('°, ')}° — ${entry.sombre}/144 casas escuras no grão C1 — fecha sobre o cubo — <b>${STATUT_LABEL[statut]}</b> no meio-deslocamento (6, 6)`;
+}
+
+// ---------- ancre #o12-bNNN : ouvre le motif et défile jusqu'à lui ----------
+function allerAu12() {
+  const m = /^#o12-b(\d{3})$/.exec(location.hash); if (!m || !DATA) return;
+  const idx = Number(m[1]); if (idx >= DATA.entries.length) return;
+  let tile = document.getElementById(location.hash.slice(1));
+  if (!tile) { statutFiltre = 'tous'; niveauFiltre = 'tous'; renderGallery(); tile = document.getElementById(location.hash.slice(1)); }
+  selectEntry(idx); if (tile) tile.scrollIntoView({ block: 'nearest', inline: 'center' });
+}
+window.addEventListener('hashchange', allerAu12);
+
+// ---------- contrôles ----------
+document.getElementById('btnGrainC8').addEventListener('click', () => setGrain('C8'));
+document.getElementById('btnGrainC1').addEventListener('click', () => setGrain('C1'));
+function setGrain(g) {
+  grain = g;
+  document.getElementById('btnGrainC8').classList.toggle('active', g === 'C8');
+  document.getElementById('btnGrainC1').classList.toggle('active', g === 'C1');
+  document.getElementById('btnDlInkstitch').disabled = g !== 'C1';
+  updateStatsForGrain();
+  redrawAll();
+}
+document.getElementById('tintClair').addEventListener('input', e => demanderPalette([e.target.value, PALETTE[1]]));
+document.getElementById('tintSombre').addEventListener('input', e => demanderPalette([PALETTE[0], e.target.value]));
+abonner((e) => {
+  PALETTE = [...e.palette];
+  document.getElementById('tintClair').value = PALETTE[0];
+  document.getElementById('tintSombre').value = PALETTE[1];
+  if (DATA && AXES) redrawAll();
+});
+monterFondEcran(document.getElementById('fondFixe')).then(() => {
+  if (location.hash === '#fondFixe') document.getElementById('fondFixe').scrollIntoView();
+}).catch((e) => {
+  document.getElementById('ffErreur').hidden = false;
+  document.getElementById('ffErreur').textContent = 'Erro de carregamento: ' + e.message;
+});
+
+document.querySelectorAll('#statutControls button').forEach(btn => {
+  btn.addEventListener('click', () => {
+    statutFiltre = btn.dataset.statut;
+    document.querySelectorAll('#statutControls button').forEach(b => b.classList.toggle('active', b === btn));
+    renderGallery();
+  });
+});
+document.getElementById('niveauSelect').addEventListener('change', e => {
+  niveauFiltre = e.target.value === 'tous' ? 'tous' : Number(e.target.value);
+  renderGallery();
+});
+
+function updateStatsForGrain() {
+  const s = DATA.stats[grain];
+  document.getElementById('statRang').textContent = s.rang;
+  document.getElementById('statFigures').textContent = s.total.toLocaleString('pt-PT');
+}
+
+// ---------- export SVG ----------
+function slug(s) { return String(s).toLowerCase().replace(/[^a-z0-9]+/g, '-').replace(/^-+|-+$/g, ''); }
+function downloadSvgString(svgString, filename) {
+  const blob = new Blob([svgString], { type: 'image/svg+xml' });
+  const url = URL.createObjectURL(blob);
+  const a = document.createElement('a');
+  a.href = url; a.download = filename;
+  document.body.appendChild(a); a.click(); document.body.removeChild(a);
+  URL.revokeObjectURL(url);
+}
+function cellSvgMarkup(mask1152, size) {
+  const cellPx = size / GRID;
+  const parts = GRID * GRID * PER_CELL;
+  const body = [];
+  for (let i = 0; i < parts; i++) {
+    const pts = triangleGeometry(i, cellPx, PER_CELL);
+    const bit = mask1152[i];
+    body.push(`<polygon points="${pts.map(p => p.join(',')).join(' ')}" fill="${bit ? PALETTE[1] : PALETTE[0]}"/>`);
+  }
+  return `<?xml version="1.0" encoding="UTF-8" standalone="no"?>\n<svg xmlns="http://www.w3.org/2000/svg" width="${size}" height="${size}" viewBox="0 0 ${size} ${size}" version="1.1">\n${body.join('\n')}\n</svg>\n`;
+}
+
+// Traçage par arêtes de grille, réutilisé tel quel depuis
+// creation-motifs-yi-king.html::traceColorPath — un seul chemin fermé par
+// teinte, propre à éditer sous Inkscape/Ink-Stitch. Fonctionne sur une
+// grille RECTANGULAIRE (grain C1, une valeur par case) ; le grain C8
+// (triangles) n'a pas d'équivalent Ink/Stitch sur cette page.
+function traceColorPath(grid, targetColor, cellSize) {
+  const R = grid.length, C = grid[0].length;
+  const at = (r, c) => (r >= 0 && r < R && c >= 0 && c < C) ? grid[r][c] : null;
+  const outgoing = new Map();
+  function addEdge(x1, y1, x2, y2, dir) {
+    const k = x1 + ',' + y1;
+    if (!outgoing.has(k)) outgoing.set(k, []);
+    outgoing.get(k).push({ dir, to: x2 + ',' + y2 });
+  }
+  for (let r = 0; r < R; r++) for (let c = 0; c < C; c++) {
+    if (at(r, c) !== targetColor) continue;
+    const x0 = c * cellSize, y0 = r * cellSize, x1 = (c + 1) * cellSize, y1 = (r + 1) * cellSize;
+    if (at(r - 1, c) !== targetColor) addEdge(x0, y0, x1, y0, 'E');
+    if (at(r, c + 1) !== targetColor) addEdge(x1, y0, x1, y1, 'S');
+    if (at(r + 1, c) !== targetColor) addEdge(x1, y1, x0, y1, 'W');
+    if (at(r, c - 1) !== targetColor) addEdge(x0, y1, x0, y0, 'N');
+  }
+  const RIGHT_OF = { E: 'S', S: 'W', W: 'N', N: 'E' };
+  const LEFT_OF = { E: 'N', S: 'E', W: 'S', N: 'W' };
+  const OPPOSITE = { E: 'W', S: 'N', W: 'E', N: 'S' };
+  function pickNext(vertexKey, arriveDir, used) {
+    const all = outgoing.get(vertexKey) || [];
+    const pref = [RIGHT_OF[arriveDir], arriveDir, LEFT_OF[arriveDir], OPPOSITE[arriveDir]];
+    for (const dir of pref) for (let i = 0; i < all.length; i++) {
+      const key = vertexKey + '|' + i;
+      if (all[i].dir === dir && !used.has(key)) return { edge: all[i], usedKey: key };
+    }
+    return null;
+  }
+  const usedEdges = new Set();
+  const subpaths = [];
+  for (const [startKey, edges] of outgoing) {
+    for (let i = 0; i < edges.length; i++) {
+      const usedKey = startKey + '|' + i;
+      if (usedEdges.has(usedKey)) continue;
+      const loopPts = [startKey];
+      usedEdges.add(usedKey);
+      let dir = edges[i].dir;
+      let curKey = edges[i].to;
+      let guard = 0;
+      while (curKey !== startKey && guard < 100000) {
+        guard++;
+        loopPts.push(curKey);
+        const next = pickNext(curKey, dir, usedEdges);
+        if (!next) break;
+        usedEdges.add(next.usedKey);
+        dir = next.edge.dir;
+        curKey = next.edge.to;
+      }
+      subpaths.push(loopPts);
+    }
+  }
+  return subpaths.map(pts => {
+    let s = '';
+    pts.forEach((p, i) => {
+      const [x, y] = p.split(',').map(Number);
+      s += (i === 0 ? `M ${x.toFixed(2)},${y.toFixed(2)}` : ` L ${x.toFixed(2)},${y.toFixed(2)}`);
+    });
+    return s + ' Z';
+  }).join(' ');
+}
+function generateInkstitchSVG(grid, palette) {
+  const cellSize = 10; // même échelle que bases-yang-inkstitch.svg (120mm / 12 cellules)
+  const total = grid.length * cellSize;
+  let paths = '';
+  [0, 1].forEach(bit => {
+    const hex = palette[bit];
+    if (!grid.some(row => row.includes(bit))) return;
+    const d = traceColorPath(grid, bit, cellSize);
+    paths += `<path fill="${hex}" fill-rule="evenodd" d="${d}"/>`;
+  });
+  return `<svg xmlns="http://www.w3.org/2000/svg" width="${total}mm" height="${total}mm" viewBox="0 0 ${total} ${total}">${paths}</svg>`;
+}
+function maskC1ToGrid(mask144) {
+  const grid = [];
+  for (let r = 0; r < GRID; r++) grid.push(Array.from({ length: GRID }, (_, c) => mask144[r * GRID + c]));
+  return grid;
+}
+
+document.getElementById('btnDlCellSvg').addEventListener('click', () => {
+  const entry = DATA.entries[selectedIdx];
+  const svg = cellSvgMarkup(mask1152For(entry.accord, grain), 144);
+  downloadSvgString(svg, `bicolore-${slug(accordLabel(entry.accord))}-${grain}.svg`);
+});
+document.getElementById('btnDlPavedSvg').addEventListener('click', () => {
+  const entry = DATA.entries[selectedIdx];
+  const mask1152 = mask1152For(entry.accord, grain);
+  const svg = maskToPavageSvg(mask1152, PALETTE, 4, 4, { size: 144, perCell: PER_CELL });
+  downloadSvgString(svg, `pavage-${slug(accordLabel(entry.accord))}-${grain}-x4.svg`);
+});
+document.getElementById('btnDlInkstitch').addEventListener('click', () => {
+  if (grain !== 'C1') return;
+  const entry = DATA.entries[selectedIdx];
+  const mask144 = accordMask(entry.accord, 'C1');
+  const grid = maskC1ToGrid(mask144);
+  const svg = generateInkstitchSVG(grid, PALETTE);
+  downloadSvgString(svg, `bicolore-${slug(accordLabel(entry.accord))}-inkstitch.svg`);
+});
+
+// ---------- chargement ----------
+Promise.all([
+  fetch('../../data/AXES/catalogue.json').then(r => r.json()),
+  fetch('../../data/bicolore_galerie_v1.json').then(r => r.json()),
+]).then(([catalogue, data]) => {
+  AXES = buildAxes(catalogue);
+  DATA = data;
+  entryStatuses = DATA.entries.map(entry => demiDecalageStatus(accordAxesBrute(entry.accord), AXES).status);
+  entryNoms = DATA.entries.map(entry => nomAccordAncien(catalogueNamesOf(entry.accord)));
+  const niveaux = [...new Set(entryNoms.map(n => n.niveau))].sort((a, b) => a - b);
+  const niveauSelect = document.getElementById('niveauSelect');
+  for (const n of niveaux) {
+    const opt = document.createElement('option');
+    opt.value = String(n);
+    opt.textContent = String(n);
+    niveauSelect.appendChild(opt);
+  }
+  document.getElementById('statTotal').textContent = data.total;
+  document.getElementById('statFermes').textContent = data.fermeture_totale_c1;
+  document.getElementById('statsNote').textContent =
+    `${data.fermeture_totale_c1} figuras fecham sobre o cubo no grão casa (π = identidade); ` +
+    `o liso claro e o liso escuro ficam de fora, restam ${data.total} padrões. ` +
+    `Posto GF(2) das 16 instâncias: ${data.stats.C8.rang} no grão C8 (${data.stats.C8.total.toLocaleString('pt-PT')} figuras distintas), ` +
+    `${data.stats.C1.rang} no grão C1 (${data.stats.C1.total.toLocaleString('pt-PT')} figuras distintas).`;
+  document.getElementById('btnGrainC8').classList.add('active');
+  updateStatsForGrain();
+  renderGallery();
+  allerAu12();
+}).catch(err => {
+  document.getElementById('statsNote').textContent = 'Erro de carregamento dos dados: ' + err.message;
+  console.error(err);
+});
+
+document.getElementById('credit-year').textContent = new Date().getFullYear();
+</script>
+<script type="module" src="../../assets/galerie-bicolore-ordres.js"></script>
+<script src="../../assets/soutien-gate.js"></script>
+<script src="../../assets/share-widget.js"></script>
+<script src="../../assets/liste-clavier.js"></script>
+
+<!-- @footer:start — engendré depuis includes/, ne pas éditer ici (voir scripts/build-header.js) -->
+<footer class="site-footer">
+  <nav class="site-footer-nav" aria-label="Rodapé">
+    <a href="../../pt/">Início</a>
+    <a href="../../pt/book/">O tratado</a>
+    <a href="../../pt/lexicon/">Léxico</a>
+    <a href="../../pt/works/">Trabalhos</a>
+    <a href="../../research/" hreflang="en">Estado dos trabalhos (em inglês)</a>
+    <a href="../../pt/tools/">Ferramentas</a>
+    <a href="../../pt/hexagramas/">Hexagramas</a>
+    <a href="../../motifs/" hreflang="en">Padrões (em inglês)</a>
+    <a href="../../pt/perfil-documental/">Sobre o autor</a>
+    <a href="../../pt/contacto/">Contacto</a>
+    <a href="../../pt/support/">Apoiar o projeto</a>
+  </nav>
+  <p class="site-footer-agents">
+    <a href="https://anibal-amiot.com/llms.txt">llms.txt</a>
+    · <a href="https://anibal-amiot.com/sitemap.xml">sitemap.xml</a>
+    · <a href="https://anibal-amiot.com/robots.txt">robots.txt</a>
+    · <a href="https://anibal-amiot.com/pt/numeros-e-fontes/">pt/numeros-e-fontes/</a>
+    · <a href="https://anibal-amiot.com/pt/works/">pt/works/</a>
+    · <a href="https://anibal-amiot.com/pt/lexicon/">pt/lexicon/</a>
+    · <a href="https://anibal-amiot.com/pour-les-agents.html" hreflang="fr">pour-les-agents.html</a> (FR)
+  </p>
+  <p class="site-footer-licence">
+    Conteúdos sob <a href="https://creativecommons.org/licenses/by-nc/4.0/" rel="license noopener" target="_blank">CC BY-NC 4.0</a>
+    · código sob AGPL v3, licença comercial a pedido
+    · <a href="https://doi.org/10.5281/zenodo.22722485" rel="noopener" target="_blank">DOI 10.5281/zenodo.22722485</a>
+    · Tradução feita com IA — para assinalar correções, use a <a href="../../pt/contacto/">página de contacto</a> (em francês)
+    · <a href="../../licences.html" hreflang="fr">Licenças (em francês)</a>
+  </p>
+</footer>
+<!-- @footer:end -->
+</body>
+</html>

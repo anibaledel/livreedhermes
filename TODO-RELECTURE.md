@@ -1507,3 +1507,11 @@ Textes nouveaux, traduction automatique du français, **à relire par un lecteur
 - **Variantes de termes** pour les mots-clés et les données structurées (`data/synonymes.json`, clé `hi`).
 - **Tirage du Yi King en hindi** (`data/outils-langues/tirage.json` clé `hi` ; `data/outils-langues.json` entrée `hi` du tirage ; `data/tirage-lire-textes.json` clé `hi`) : l'interface (101 libellés), le bloc éditorial et la section « ई चिंग की निकासी कैसे पढ़ें ».
 - Glossaire respecté : हेक्साग्राम, त्रिग्राम, जादुई वर्ग, ई चिंग, परत, पैटर्न, अंख क्रॉस, अर्ध-विस्थापन, अंकज्यामिति.
+
+## 18 décembre 2026 : portugais (pt-PT), les 13 outils (lot 2a)
+
+Textes nouveaux, traduction automatique du français, **à relire par un lecteur natif** :
+
+- Les 13 outils à quatre langues, en portugais : Cimática (`pt/chladni/`), 360 camadas (`pt/360-camadas/`), Padrões bicolores, Galeria tricolor, Galeria bicolor, Papéis de parede (le Desfile), Descarregamentos, Codificador, Contacto, Perfil documental, Números e fontes, Unified Patterns (`pt/padroes-unificados/`), Criar um padrão (`pt/criar-um-padrao/`).
+- Sources : `data/outils-langues/*.json` (clé `pt` de chaque texte, dont `paires-32.json`, `creation-motifs-yi-king-textes.json`, `telechargements.json` zone `pt`), `data/outils-langues.json` (entrées `pt`, blocs éditoriaux, fil d'Ariane `communs`), dictionnaires `UI.pt` de `chladni.html` et `360-calques.html`.
+- Le courriel de l'auteur figure, comme dans les pages fr, en, es et th, dans la page du Codificador (onglet « Sobre » et licence commerciale) : à retirer de toutes les langues à la fois si Anibal le décide.
