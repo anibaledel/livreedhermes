@@ -1489,3 +1489,12 @@ Textes nouveaux, traduction automatique du français, **à relire par un lecteur
 - **Variantes de termes** pour les mots-clés et les données structurées (`data/synonymes.json`, clé `zh`).
 - **Tirage du Yi King en chinois** (`data/outils-langues/tirage.json` clé `zh` ; `data/outils-langues.json` entrée `zh` du tirage ; `data/tirage-lire-textes.json` clé `zh`) : l'interface (101 libellés), le bloc éditorial et la section « 如何阅读一次易经起卦 ».
 - Glossaire respecté : 幻方 (carré magique), 数形学 (arithmogéométrie), 半周期平移 (demi-décalage).
+
+## 18 décembre 2026 : russe, hexagrammes et tirage
+
+Textes nouveaux, traduction automatique du français, **à relire par un lecteur natif** :
+
+- **Les 64 hexagrammes en russe** (`data/hexagrammes_traduits.json`, clé `ru` : noms traduits du français, titres, jugements et images, 12 commentaires de traits, 8 trigrammes) et les pages `ru/hexagrams/` (`scripts/generate-hexagram-pages-traduites.js`, bloc `ru`).
+- **Variantes de termes** pour les mots-clés et les données structurées (`data/synonymes.json`, clé `ru`).
+- **Tirage du Yi King en russe** (`data/outils-langues/tirage.json` clé `ru` ; `data/outils-langues.json` entrée `ru` du tirage ; `data/tirage-lire-textes.json` clé `ru`) : l'interface (101 libellés), le bloc éditorial et la section « Как читать расклад И цзин ».
+- Glossaire respecté : магический квадрат, И цзин, слой, узор, арифмогеометрия, полусдвиг.

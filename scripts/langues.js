@@ -136,7 +136,7 @@ const LANGUES = {
     lecteur: { titre: "本书 — 阅读器", titreDoc: "La Livrée d'Hermès — 本书", pageLabel: "第 {code} 页 — {i} / {n}", alt: "第 {code} 页", allerA: "跳至", exemple: "例：042", voir: "查看", aideClavier: "← → 翻页 · 点击页面放大", aideTactile: "左右滑动翻页 · 轻触页面放大", prec: "上一页", suiv: "下一页", langues: "本书语言", repliPage: "此版本没有第 {code} 页：显示最接近的第 {proche} 页。" },
   },
   ru: {
-    nom: 'Русский', autres: 'Другие языки:', drapeau: '🇷🇺',
+    nom: 'Русский', hexagrammes: true, autres: 'Другие языки:', drapeau: '🇷🇺',
     pages: { livre: 'ru/book/', accueil: 'ru/', lexique: 'ru/lexicon/', travaux: 'ru/works/', outils: 'ru/tools/', soutien: 'ru/support/' },
     accueil: { lire: 'Читать онлайн', carte: 'Трактат', pret: "Книга <i>La Livrée d'Hermès</i> на русском: чтение онлайн по страницам. Доступны и другие языки.", preparation: "Книга <i>La Livrée d'Hermès</i>: чтение онлайн по страницам на других языках. Русское издание готовится." },
     edition: { titre: 'Русское издание', lire: "Читайте La Livrée d'Hermès онлайн, страница за страницей.", preparation: 'Русское издание готовится. Пока его можно читать онлайн на других языках.', boutonLire: 'Читать книгу онлайн →' },
