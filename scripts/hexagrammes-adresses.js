@@ -10,7 +10,7 @@
      EN  en/hexagrams/<chrono>-<pinyin>-<english name>.html
      ES  es/hexagramas/<chrono>-<pinyin>-<nombre>.html
      TH  th/hexagrams/<chrono>-<pinyin>.html   (le nom thaï ne donne pas d'adresse lisible)
-     DE  de/hexagramme/<chrono>-<pinyin>-<name>.html ; IT  it/esagrammi/… ; JA  ja/hexagrams/<chrono>-<pinyin>.html ; PT  pt/hexagramas/<chrono>-<pinyin>-<nome>.html ; ZH  zh/hexagrams/<chrono>-<pinyin>.html ; RU  ru/hexagrams/<chrono>-<pinyin>.html
+     DE  de/hexagramme/<chrono>-<pinyin>-<name>.html ; IT  it/esagrammi/… ; JA  ja/hexagrams/<chrono>-<pinyin>.html ; PT  pt/hexagramas/<chrono>-<pinyin>-<nome>.html ; ZH  zh/hexagrams/<chrono>-<pinyin>.html ; RU  ru/hexagrams/<chrono>-<pinyin>.html ; HI  hi/hexagrams/<chrono>-<pinyin>.html
    ============================================================ */
 const fs = require('fs');
 const path = require('path');
@@ -28,14 +28,14 @@ function slugify(str) {
 function slug(chrono, lang) {
   const kw = DATA.KINGWEN_BY_CHRONO[chrono];
   const pinyin = DATA.HEX_KW[kw][0];
-  // th, ja, zh et ru : le nom (thaï, kanji, hanzi, cyrillique) ne donne pas d'adresse lisible — le pinyin seul
-  if (lang === 'th' || lang === 'ja' || lang === 'zh' || lang === 'ru') return `${chrono}-${slugify(pinyin)}.html`;
+  // th, ja, zh, ru et hi : le nom (thaï, kanji, hanzi, cyrillique, devanagari) ne donne pas d'adresse lisible — le pinyin seul
+  if (lang === 'th' || lang === 'ja' || lang === 'zh' || lang === 'ru' || lang === 'hi') return `${chrono}-${slugify(pinyin)}.html`;
   const nom = (lang === 'es' || lang === 'de' || lang === 'it' || lang === 'pt') ? TRADUITS[lang].hexagrams[kw].name
     : (lang === 'en' ? DATA.HEX_KW_EN : DATA.HEX_KW)[kw][1];
   return `${chrono}-${slugify(pinyin)}-${slugify(nom)}.html`;
 }
 
-const DOSSIER = { fr: 'hexagrammes', en: 'en/hexagrams', es: 'es/hexagramas', th: 'th/hexagrams', de: 'de/hexagramme', it: 'it/esagrammi', ja: 'ja/hexagrams', pt: 'pt/hexagramas', zh: 'zh/hexagrams', ru: 'ru/hexagrams' };
+const DOSSIER = { fr: 'hexagrammes', en: 'en/hexagrams', es: 'es/hexagramas', th: 'th/hexagrams', de: 'de/hexagramme', it: 'it/esagrammi', ja: 'ja/hexagrams', pt: 'pt/hexagramas', zh: 'zh/hexagrams', ru: 'ru/hexagrams', hi: 'hi/hexagrams' };
 
 // Fichier dans le dépôt et adresse publique d'une page (chrono) ou de l'index (null).
 function fichier(chrono, lang) {
