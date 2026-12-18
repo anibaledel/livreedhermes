@@ -72,6 +72,7 @@ const COLONNE = {
   pt: (n, kw, tr) => `Hexagrama ${n} (n.º King Wen ${kw}): seis linhas, de baixo para cima: ${tr.map((b) => (b === 1 ? 'contínua' : 'partida')).join(', ')}`,
   ja: (n, kw, tr) => `卦 ${n}（文王の順序 ${kw}）：下から上へ六爻：${tr.map((b) => (b === 1 ? '陽（実線）' : '陰（破線）')).join('、')}`,
   zh: (n, kw, tr) => `第 ${n} 卦（King Wen 编号 ${kw}）：六爻，自下而上：${tr.map((b) => (b === 1 ? '阳（实线）' : '阴（断线）')).join('、')}`,
+  ru: (n, kw, tr) => `Гексаграмма ${n} (номер King Wen ${kw}): шесть черт, снизу вверх: ${tr.map((b) => (b === 1 ? 'сплошная' : 'прерывистая')).join(', ')}`,
 };
 
 function traitSVG(bit) {
@@ -116,6 +117,7 @@ const MOIS = {
   pt: ['janeiro', 'fevereiro', 'março', 'abril', 'maio', 'junho', 'julho', 'agosto', 'setembro', 'outubro', 'novembro', 'dezembro'],
   ja: ['1月', '2月', '3月', '4月', '5月', '6月', '7月', '8月', '9月', '10月', '11月', '12月'],
   zh: ['1月', '2月', '3月', '4月', '5月', '6月', '7月', '8月', '9月', '10月', '11月', '12月'],
+  ru: ['января', 'февраля', 'марта', 'апреля', 'мая', 'июня', 'июля', 'августа', 'сентября', 'октября', 'ноября', 'декабря'],
 };
 const L = {
   en: {
@@ -385,6 +387,39 @@ const L = {
     indexCaption: '六十四卦：编号、名称与八卦',
     indexCols: ['编号（本站）', 'King Wen', '卦', '下卦', '上卦'],
     revue: '本翻译尚在校对中；如发现错误，请告知。',
+  },
+  ru: {
+    locale: 'ru_RU', datePublished: '2026-12-18',
+    date: (y, m, d) => `${d} ${MOIS.ru[m - 1]} ${y}`,
+    home: 'Главная', homeUrl: `${SITE}/ru/`, book: 'Книга', bookUrl: `${SITE}/ru/book/`, lexiconUrl: `${SITE}/ru/lexicon/`,
+    hexagrams: 'Гексаграммы', breadcrumb: 'Навигационная цепочка',
+    hexName: (c, n, kw) => HT.nomCourt('ru', c, n, kw),
+    title: (c, p, n, kw) => HT.titre('ru', c, p, n, kw),
+    description: (c, p, n, kw) => [`${HT.enTete('ru', c, p, n, kw)}: суждение, образ, триграммы и магический квадрат.`, `${HT.enTete('ru', c, p, n, kw)}: суждение, образ и магический квадрат.`, `${HT.enTete('ru', c, p, n, kw)}: суждение и магический квадрат.`],
+    sub: (c, kw, hz) => `Двоичный индекс <b>${c}</b> (от 0 до 63; «хронологический номер» сайта, порядок по двоичным весам) · традиционный номер King Wen <b>${kw}</b> · ${hz}`,
+    by: (date) => `<a href="${SITE}/a-propos.html" hreflang="fr">Anibal Edelberto Amiot</a> — обновлено ${date}`,
+    alt: (c, n, kw) => `Магический квадрат и замощение, соответствующие гексаграмме ${c} (номер King Wen ${kw}, ${n})`,
+    figcaption: 'Замощение магического квадрата, соответствующее этой гексаграмме, из La Livrée d\'Hermès.',
+    upper: 'Верхняя триграмма', lower: 'Нижняя триграмма', image: 'Образ', judgement: 'Суждение', sixLines: 'Шесть черт',
+    pos: ['Первая черта', 'Вторая черта', 'Третья черта', 'Четвёртая черта', 'Пятая черта', 'Шестая черта'],
+    readBook: 'Прочитать место в книге (гл. 7.1) →', board: 'Открыть на интерактивной доске →', create: 'Создать узор этой гексаграммы →',
+    source: (bookHref, frHref, pp) => `<b>Источник</b>: <i>La Livrée d'Hermès</i>, Anibal Amiot — <a href="${bookHref}">глава 7.1 (с. ${pp.du}–${pp.au})</a>. <a href="${frHref}" hreflang="fr">Французская версия этой страницы</a>.`,
+    lexicon: (href) => `Понятия, используемые здесь, — магический квадрат, слой и жеребьёвка, И цзин, — см. в <a href="${href}">глоссарии проекта</a>.`,
+    motifsHeading: 'Узоры этой гексаграммы',
+    motifsIntro: 'Из этой гексаграммы получаются восемь жаккардовых узоров 12×12, по одному на каждое допустимое семейство системы. У каждого своя страница (на английском): ячейка, замощение, перекраски и данные.',
+    motifsComplement: (link, c, b, kwb) => `Эта гексаграмма — двоичное дополнение гексаграммы ${link} (63 − ${c} = ${b}): их узоры имеют в точности одну форму, меняются лишь цвета. Ниже — восемь узоров гексаграммы ${b} (номер King Wen ${kwb}), по одному на каждое допустимое семейство (страницы на английском).`,
+    neighbours: 'Соседние гексаграммы', sharing: 'Гексаграммы с общей триграммой',
+    sameUpper: (s, n) => `Та же верхняя триграмма (${s} ${n}): `, sameLower: (s, n) => `Та же нижняя триграмма (${s} ${n}): `,
+    back: '← Все 64 гексаграммы',
+    indexTitle: '64 гексаграммы И цзин бесплатно: названия и номера | La Livrée d\'Hermès',
+    indexDescription: '64 гексаграммы И цзин бесплатно: названия, номера (хронологический и King Wen) и триграммы; для каждой — суждение, образ и магический квадрат.',
+    indexH1: '64 гексаграммы',
+    indexSub: 'Каждая гексаграмма И цзин в хронологическом порядке (по двоичным весам), принятом на этом сайте, с суждением, образом, триграммами и соответствующим магическим квадратом.',
+    indexH2: 'Что такое гексаграмма?',
+    indexIntro: 'Гексаграмма И цзин — фигура из шести черт, сплошных (ян) или прерывистых (инь): всего их 64, и каждая составлена из двух наложенных триграмм. Эта страница перечисляет их в хронологическом порядке сайта (двоичные веса, от 0 до 63) с традиционным номером King Wen. Откройте любую, чтобы прочитать её суждение, образ, шесть черт и соответствующий магический квадрат. Чтобы вытянуть гексаграмму наугад, попробуйте <a href="{TIRAGE}">бесплатное гадание по И цзин</a>.',
+    indexCaption: '64 гексаграммы: номер, название и триграммы',
+    indexCols: ['№ (сайт)', 'King Wen', 'Гексаграмма', 'Нижняя триграмма', 'Верхняя триграмма'],
+    revue: 'Перевод ещё не вычитан; если вы заметили ошибку, сообщите о ней.',
   },
 };
 
@@ -772,7 +807,7 @@ ${scriptAnnee}<script src="${PREFIXE}assets/share-widget.js"></script>
   if (!VERIFIE) console.log(`Généré 64 pages + index dans ${A.DOSSIER[lang]}/`);
 }
 
-for (const lang of ['en', 'es', 'th', 'de', 'it', 'ja', 'pt', 'zh']) genererLangue(lang);
+for (const lang of ['en', 'es', 'th', 'de', 'it', 'ja', 'pt', 'zh', 'ru']) genererLangue(lang);
 if (VERIFIE) {
   if (PERIMEES.length) {
     console.error(`${PERIMEES.length} fichier(s) ne correspondent pas à ce que le générateur produit :`);
@@ -780,5 +815,5 @@ if (VERIFIE) {
     console.error('\nRelancer : node scripts/generate-hexagram-pages.js && node scripts/generate-hexagram-pages-traduites.js && node scripts/build-header.js');
     process.exit(1);
   }
-  console.log('OK    generate-hexagram-pages-traduites : 8 langues × (64 pages + listing) à jour (rien écrit).');
+  console.log('OK    generate-hexagram-pages-traduites : 9 langues × (64 pages + listing) à jour (rien écrit).');
 }
