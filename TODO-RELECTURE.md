@@ -1480,3 +1480,12 @@ Textes nouveaux, traduction automatique du français, **à relire par un lecteur
 - **Variantes de termes** pour les mots-clés et les données structurées (`data/synonymes.json`, clé `pt`).
 - **Tirage du Yi King en portugais** (`data/outils-langues/tirage.json` clé `pt` ; `data/outils-langues.json` entrée `pt` du tirage ; `data/tirage-lire-textes.json` clé `pt`) : l'interface (101 libellés), le bloc éditorial et la section « Como ler uma tiragem ».
 - Le glossaire retenu : I Ching, hexagrama, trigrama, quadrado mágico, camada (calque), padrão (motif), Julgamento, Imagem, Os seis traços.
+
+## 18 décembre 2026 : chinois simplifié (zh-Hans), hexagrammes et tirage
+
+Textes nouveaux, traduction automatique du français, **à relire par un lecteur natif** :
+
+- **Les 64 hexagrammes en chinois** (`data/hexagrammes_traduits.json`, clé `zh` : noms en hanzi simplifiés d'après les noms traditionnels, titres, jugements et images, 12 commentaires de traits, 8 trigrammes) et les pages `zh/hexagrams/` (`scripts/generate-hexagram-pages-traduites.js`, bloc `zh`).
+- **Variantes de termes** pour les mots-clés et les données structurées (`data/synonymes.json`, clé `zh`).
+- **Tirage du Yi King en chinois** (`data/outils-langues/tirage.json` clé `zh` ; `data/outils-langues.json` entrée `zh` du tirage ; `data/tirage-lire-textes.json` clé `zh`) : l'interface (101 libellés), le bloc éditorial et la section « 如何阅读一次易经起卦 ».
+- Glossaire respecté : 幻方 (carré magique), 数形学 (arithmogéométrie), 半周期平移 (demi-décalage).

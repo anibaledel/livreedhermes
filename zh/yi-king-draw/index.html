@@ -1,0 +1,2344 @@
+<!DOCTYPE html>
+<html lang="zh-Hans">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>免费在线易经（Yi King）起卦：抽取一卦，阅读卦辞、象与幻方</title>
+<meta name="description" content="免费在线易经起卦，无需注册：起一卦，阅读它的卦辞、象与幻方，或浏览全部六十四卦。">
+<meta name="keywords" content="数形学、幻方、太阳方阵、安卡十字、易经、提花、垂直性、毕达哥拉斯、柏拉图、回忆说、仪式织物、livrée、Anibal Edelberto Amiot、Q141191562">
+<meta name="author" content="Anibal Edelberto Amiot">
+<link rel="canonical" href="https://anibal-amiot.com/zh/yi-king-draw/">
+<meta property="og:title" content="免费在线易经（Yi King）起卦：抽取一卦，阅读卦辞、象与幻方">
+<meta property="og:description" content="免费在线易经起卦，无需注册：起一卦，阅读它的卦辞、象与幻方，或浏览全部六十四卦。">
+<meta property="og:image" content="https://anibal-amiot.com/assets/og_image_anibal_amiot.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:url" content="https://anibal-amiot.com/zh/yi-king-draw/">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Anibal Edelberto Amiot">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="免费在线易经（Yi King）起卦：抽取一卦，阅读卦辞、象与幻方">
+<meta name="twitter:description" content="免费在线易经起卦，无需注册：起一卦，阅读它的卦辞、象与幻方，或浏览全部六十四卦。">
+<meta name="twitter:image" content="https://anibal-amiot.com/assets/og_image_anibal_amiot.png">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "Person",
+      "@id": "https://anibal-amiot.com/a-propos.html#anibal-amiot",
+      "name": "Anibal Edelberto Amiot",
+      "sameAs": [
+        "https://www.wikidata.org/wiki/Q141191562",
+        "https://github.com/anibaledel/livreedhermes",
+        "https://orcid.org/0009-0002-6414-9448",
+        "https://zenodo.org/search?q=metadata.creators.person_or_org.identifiers.identifier%3A%220009-0002-6414-9448%22"
+      ],
+      "knowsAbout": [
+        "数形学",
+        "幻方",
+        "提花织造",
+        "克拉德尼图形",
+        "有限几何"
+      ],
+      "knowsLanguage": [
+        "fr",
+        "es",
+        "en"
+      ]
+    },
+    {
+      "@type": "Book",
+      "@id": "https://anibal-amiot.com/a-propos.html#la-livree-dhermes",
+      "name": "La Livrée d'Hermès",
+      "subtitle": "数形学论著",
+      "numberOfPages": 111,
+      "author": {
+        "@id": "https://anibal-amiot.com/a-propos.html#anibal-amiot"
+      },
+      "identifier": {
+        "@type": "PropertyValue",
+        "propertyID": "DOI",
+        "value": "10.5281/zenodo.22722485"
+      },
+      "sameAs": "https://zenodo.org/records/22722485",
+      "datePublished": "2026-09-12",
+      "license": "https://creativecommons.org/licenses/by-nc/4.0/",
+      "description": "111 页的数形学论著。适用于各类幻方的原创构造方法，从安卡十字到提花织物。",
+      "url": "https://anibal-amiot.com",
+      "inLanguage": [
+        "fr",
+        "en"
+      ],
+      "genre": [
+        "Mathematics",
+        "Philosophy",
+        "Textile Arts"
+      ]
+    },
+    {
+      "@type": "SoftwareSourceCode",
+      "@id": "https://github.com/anibaledel/livreedhermes",
+      "name": "La Livrée d'Hermès 验证脚本",
+      "codeRepository": "https://github.com/anibaledel/livreedhermes",
+      "programmingLanguage": "Python",
+      "license": "https://www.gnu.org/licenses/agpl-3.0.html",
+      "author": {
+        "@id": "https://anibal-amiot.com/a-propos.html#anibal-amiot"
+      }
+    }
+  ]
+}
+</script>
+<style>
+  *{box-sizing:border-box;}
+  html{ overflow-x:hidden; }
+  body{
+    margin:0;
+    background:var(--bg);
+    color:var(--white);
+    min-height:100vh;
+    overflow-x:hidden;
+  }
+  img, canvas, svg{ max-width:100%; }
+  .wrap{ max-width:1280px; margin:0 auto; padding:32px 24px 64px; }
+  header{
+    text-align:center;
+    margin-bottom:28px;
+    border-bottom:1px solid var(--line);
+    padding-bottom:20px;
+  }
+  header .eyebrow{
+    letter-spacing:.35em;
+    font-size:calc(11px + var(--fs-bump));
+    color:var(--red);
+    text-transform:uppercase;
+    }
+  header h1{ font-weight:400; font-size:calc(30px + var(--fs-bump)); letter-spacing:.06em; margin:16px 0 8px; }
+  .book-intro{
+    max-width:56ch; margin:16px auto 0; color:var(--dim);
+    font-family:Helvetica,Arial,sans-serif; font-size:calc(11.5px + var(--fs-bump)); line-height:1.7;
+  }
+
+  /* ---- proposition accueil (audit lot 2) : menu compact, titre, deux boutons ---- */
+  .home-menu{ display:flex; flex-wrap:wrap; justify-content:center; gap:4px 18px; margin:0 0 18px; padding:0; list-style:none; }
+  .home-menu a{ font-size:calc(11px + var(--fs-bump)); letter-spacing:.1em; text-transform:uppercase; color:var(--dim); text-decoration:none; padding:6px 0; display:inline-block; }
+  .home-menu a:hover, .home-menu a:focus-visible{ color:var(--gold); }
+  .home-menu a.home-menu-soutien{ color:var(--red); border:1px solid var(--red); padding:5px 10px; }
+  .home-menu a.home-menu-soutien:hover, .home-menu a.home-menu-soutien:focus-visible{ color:var(--gold); border-color:var(--gold); }
+  .home-cta{ display:flex; flex-wrap:wrap; justify-content:center; gap:10px; margin:18px 0 4px; }
+  .home-cta a{ font-size:calc(11.5px + var(--fs-bump)); letter-spacing:.1em; text-transform:uppercase; text-decoration:none; padding:11px 18px; border:1px solid var(--red); color:var(--red); transition:background .15s ease, color .15s ease; }
+  .home-cta a:hover, .home-cta a:focus-visible{ background:var(--red); color:#000; }
+  .home-cta a.secondaire{ border-color:var(--gold); color:var(--gold); }
+  .home-cta a.secondaire:hover, .home-cta a.secondaire:focus-visible{ background:var(--gold); color:#000; }
+  .book-bar{
+    display:flex; align-items:center; justify-content:center; gap:14px; flex-wrap:wrap;
+    margin-top:16px; padding-top:16px; border-top:1px solid var(--line);
+    }
+  .app-lang-row{ display:none; }
+  .app-lang-btn{
+    border:1px solid var(--line-strong); background:transparent; color:var(--dim);
+    font-size:calc(10px + var(--fs-bump)); letter-spacing:.08em; text-transform:uppercase; padding:5px 11px;
+    cursor:pointer; transition:border-color .12s ease, color .12s ease;
+  }
+  .app-lang-btn:hover{ border-color:var(--gold); color:var(--gold); }
+  .app-lang-btn.active{ border-color:var(--red); color:var(--red); }  .book-bar .read-btn{
+    border:1px solid var(--red); background:transparent; color:var(--red);
+    font-size:calc(11px + var(--fs-bump)); letter-spacing:.1em; text-transform:uppercase; padding:9px 18px;
+    cursor:pointer; text-decoration:none; transition:background .15s ease, color .15s ease;
+  }
+  .book-bar .read-btn:hover{ background:var(--red); color:#000; }
+  .book-bar .flags{ display:flex; flex-wrap:wrap; justify-content:center; gap:6px; align-items:center; max-width:100%; }
+  .book-bar .flag-btn{
+    border:1px solid var(--line-strong); background:transparent; border-radius:3px;
+    width:30px; height:22px; display:flex; align-items:center; justify-content:center;
+    font-size:calc(14px + var(--fs-bump)); cursor:pointer; text-decoration:none; opacity:.4; filter:grayscale(60%);
+    transition:opacity .12s ease, border-color .12s ease;
+    color:var(--dim); /* sans ceci, un <a> sans couleur explicite hérite du bleu de lien
+                          par défaut du navigateur (#0000EE, 2.23:1 sur --bg) quand
+                          l'emoji drapeau se replie sur son glyphe texte (FR/GB/ES/TH) —
+                          quasi illisible. --dim (8.91:1), comme le .dl-label voisin. */
+  }
+  .book-bar .flag-btn.ready{ opacity:1; filter:none; }
+  .book-bar .flag-btn.ready:hover{ border-color:var(--gold); }
+  .book-bar .flag-btn:not(.ready){ cursor:default; }
+  .book-bar .dl-btn{
+    border:1px solid var(--line-strong); background:transparent; color:var(--dim);
+    font-size:calc(10.5px + var(--fs-bump)); letter-spacing:.08em; text-transform:uppercase; padding:8px 14px;
+    cursor:pointer; text-decoration:none; transition:border-color .12s ease, color .12s ease;
+  }
+  .book-bar .dl-btn:hover{ border-color:var(--gold); color:var(--gold); }
+  .book-bar .dl-group{
+    display:flex; flex-wrap:wrap; justify-content:center; max-width:100%; box-sizing:border-box; align-items:center; gap:8px; border:1px solid var(--line); padding:7px 12px;
+  }
+  .book-bar .dl-label{ font-size:calc(10.5px + var(--fs-bump)); letter-spacing:.06em; text-transform:uppercase; color:var(--dim); }
+  .book-bar .dl-group a.dl-label{ text-decoration:none; cursor:pointer; transition:color .12s ease; }
+  .book-bar .dl-group a.dl-label:hover{ color:var(--gold); }
+
+  .layout{ display:grid; grid-template-columns:300px 1fr; gap:28px; align-items:start; }
+  @media (max-width:980px){ .layout{grid-template-columns:1fr;} }
+  @media (max-width:1040px){ .mutation-hex-row{ flex-direction:column; align-items:center; } .mutation-hex-row .trigram-block{ max-width:280px; } }
+
+  .grid-panel{ background:var(--panel); border:1px solid var(--line); padding:18px; position:sticky; top:24px; }
+  .grid-head{
+    display:flex; justify-content:space-between; align-items:center;
+    margin-bottom:12px; }
+  .grid-head .label{ font-size:calc(10px + var(--fs-bump)); letter-spacing:.14em; color:var(--dim); text-transform:uppercase; }
+  .axis-note{ font-size:calc(9.5px + var(--fs-bump)); color:var(--dim); line-height:1.5; margin-bottom:10px; text-align:center; }
+  .axis-note b{ color:var(--red); font-weight:400; }
+
+  .hexgrid{ display:grid; grid-template-columns:repeat(8,1fr); gap:4px; }
+  .tirage-guide{
+    font-size:calc(11px + var(--fs-bump)); line-height:1.65; color:var(--dim);
+    margin:16px 0 16px; font-family:Helvetica,Arial,sans-serif; text-align:center;
+  }
+  .tirage-guide p{ margin:0 0 10px; }
+  .tirage-guide p:last-child{ margin-bottom:0; }
+  .cell{
+    aspect-ratio:1; background:#050505; border:1px solid var(--line);
+    cursor:pointer; display:flex; flex-direction:column; align-items:center;
+    justify-content:center; gap:1.5px; padding:4px; position:relative;
+    transition:border-color .12s ease, transform .12s ease;
+    /* <button> : neutralise les styles par défaut du navigateur, rien d'autre */
+    font:inherit; color:inherit; text-align:start; margin:0; -webkit-appearance:none; appearance:none;
+  }
+  .cell:focus{ outline:none; }
+  .cell:focus-visible{ outline:2px solid var(--gold); outline-offset:1px; }
+  .sr-only{ position:absolute; width:1px; height:1px; padding:0; margin:-1px; overflow:hidden; clip:rect(0,0,0,0); white-space:nowrap; border:0; }
+  .cell:hover{ border-color:var(--red); transform:translateY(-2px); }
+  .cell.active{ border-color:var(--red); box-shadow:0 0 0 1px var(--red); }
+  .cell.changing{ border-color:var(--gold); box-shadow:0 0 0 1px var(--gold); }
+  .cell .num{
+    position:absolute; top:2px; left:3px; font-size:calc(7px + var(--fs-bump));
+    color:var(--dim); }
+  .cell svg{ width:70%; }
+
+  .draw-btn{
+    margin-top:14px; width:100%; background:transparent; border:1px solid var(--red);
+    color:var(--red); letter-spacing:.1em;
+    text-transform:uppercase; font-size:calc(11px + var(--fs-bump)); padding:11px; cursor:pointer;
+    transition:background .15s ease, color .15s ease;
+  }
+  .draw-btn:hover{ background:var(--red); color:#000; }
+  .draw-btn.secondary{ border-color:var(--line-strong); color:var(--dim); margin-top:8px; }
+  .draw-btn.secondary:hover{ border-color:var(--dim); background:transparent; color:var(--white); }
+
+  .legend{ margin-top:16px; padding-top:14px; border-top:1px solid var(--line); }
+  .legend .label{ font-size:calc(10px + var(--fs-bump)); letter-spacing:.14em; color:var(--dim); text-transform:uppercase; margin-bottom:8px; display:block; }
+  .legend-grid{ display:grid; grid-template-columns:1fr 1fr; gap:8px; }
+  .legend-item{ display:flex; align-items:center; gap:6px; }
+  .legend-item svg{ width:26px; flex-shrink:0; }
+  .legend-item span{ font-size:calc(9px + var(--fs-bump)); color:var(--dim); line-height:1.3; }
+
+  .detail-outer{ background:var(--panel); border:1px solid var(--line); min-height:560px; padding:32px 36px; }
+  .tirage-explication{ max-width:68ch; margin:0 auto 28px; color:var(--dim); line-height:1.7; font-size:calc(13.5px + var(--fs-bump)); }
+  /* prompt 207 : « Comment lire un tirage », texte statique écrit par scripts/build-tirage-texte.js */
+  .tirage-lire{ max-width:68ch; margin:0 auto 28px; color:var(--dim); line-height:1.7; font-size:calc(13.5px + var(--fs-bump)); }
+  .tirage-lire h2{ font-size:calc(20px + var(--fs-bump)); margin:32px 0 8px; color:var(--white); }
+  .tirage-lire h3{ font-size:calc(15px + var(--fs-bump)); margin:20px 0 6px; color:var(--white); }
+  .tirage-lire p, .tirage-lire li{ margin:0 0 10px; }
+  .tirage-lire ol, .tirage-lire ul{ margin:0 0 10px; padding-left:1.4em; }
+  .tirage-lire a{ color:var(--gold); text-decoration:underline; }
+  .tirage-noscript{ max-width:68ch; margin:0 0 14px; padding:10px 14px; border:1px solid var(--gold); border-radius:8px; color:var(--white); line-height:1.5; }
+  .detail-below{ background:var(--panel); border:1px solid var(--line); padding:32px 36px; margin-top:28px; display:none; }
+  .detail-below.visible{ display:block; }
+
+  .num-big{ font-size:calc(12px + var(--fs-bump)); color:var(--red); letter-spacing:.2em; }
+  .detail h2{ font-weight:400; font-size:calc(28px + var(--fs-bump)); margin:6px 0 2px; letter-spacing:.02em; }
+  .pinyin{ color:var(--dim); font-style:italic; font-size:calc(13px + var(--fs-bump)); margin-bottom:6px; }
+  .altnum{ font-size:calc(10px + var(--fs-bump)); color:var(--dim); margin-bottom:8px; }
+  .hex-more-link{ display:inline-block; font-size:calc(10.5px + var(--fs-bump)); color:var(--gold); text-decoration:none; margin-bottom:20px; }
+  .hex-more-link:hover{ text-decoration:underline; }
+
+  .hex-block{ display:flex; gap:30px; align-items:flex-start; margin:18px 0 22px; flex-wrap:wrap; }
+  .lines-col{ display:flex; flex-direction:column; gap:10px; }
+  .lines{ display:flex; flex-direction:column-reverse; gap:9px; }
+  .lines svg{ width:120px; height:16px; opacity:0; transform:translateX(-8px); transition:opacity .3s ease, transform .3s ease; }
+  .lines svg.shown{ opacity:1; transform:translateX(0); }
+  .triad-labels{ display:flex; flex-direction:column-reverse; gap:9px; }
+  .triad-row{ height:16px; display:flex; align-items:center; }
+  .triad-tag{
+    font-size:calc(8px + var(--fs-bump)); font-weight:400; letter-spacing:.12em; text-transform:uppercase;
+    color:var(--dim); opacity:0; transition:opacity .3s ease;
+  }
+  .triad-tag.shown{ opacity:1; }
+
+  .square-wrap{ display:flex; flex-direction:column; align-items:flex-start; gap:6px; padding-top:4px; }
+  .square-wrap .cap{ font-size:calc(9.5px + var(--fs-bump)); letter-spacing:.1em; text-transform:uppercase; color:var(--dim); max-width:150px; line-height:1.5; }
+  .pavage-sq{ width:130px; height:130px; border:1px solid var(--line); background:#050505; }
+
+  .trigram-block{ display:flex; flex-direction:column; gap:10px; min-width:180px; }
+  .trigram-caduceus-wrap{ display:flex; align-items:flex-start; }
+  .trigram-caduceus{
+    width:auto; height:150px; opacity:0; transform:scale(.8);
+    transition:opacity .5s ease, transform .5s ease;
+  }
+  .trigram-caduceus.shown{ opacity:.92; transform:scale(1); }
+  @media (max-width:1320px){ .trigram-caduceus-wrap{ display:none; } }
+  .positions-guide{
+    min-width:220px; max-width:280px; font-family:Georgia,'Times New Roman',serif;
+    font-size:calc(11px + var(--fs-bump)); line-height:1.6; color:var(--dim); text-align:center;
+  }
+  .positions-guide-title{
+    font-size:calc(10.5px + var(--fs-bump)); letter-spacing:.1em; text-transform:uppercase; color:var(--gold);
+    margin:0 0 10px;
+  }
+  .positions-guide-item{ margin-bottom:9px; }
+  .positions-guide-item:last-child{ margin-bottom:0; }
+  .positions-guide-item b{ color:var(--white); font-weight:400; font-style:italic; }
+  .positions-guide-panel{ margin-top:16px; padding-top:14px; border-top:1px solid var(--line); }
+  .positions-guide-toggle{
+    display:flex; align-items:center; justify-content:space-between; width:100%;
+    background:transparent; border:none; color:var(--dim); cursor:pointer;
+    font-size:calc(10px + var(--fs-bump)); letter-spacing:.14em; text-transform:uppercase; padding:0;
+    font-family:inherit;
+  }
+  .positions-guide-toggle:hover{ color:var(--gold); }
+  .positions-guide-toggle .chevron{ display:inline-block; transition:transform .2s ease; font-size:calc(12px + var(--fs-bump)); }
+  .positions-guide-toggle[aria-expanded="true"] .chevron{ transform:rotate(180deg); }
+  .positions-guide-panel .positions-guide{ max-width:none; min-width:0; margin-top:12px; }
+  .positions-guide-panel .positions-guide-title{ display:none; }
+  .trigram-card{
+    border:1px solid var(--line); padding:10px 12px; display:flex; align-items:center; gap:10px;
+  }
+  .trigram-card .sym{ font-size:calc(26px + var(--fs-bump)); color:var(--gold); line-height:1; }
+  .trigram-card .txt{ font-size:calc(10px + var(--fs-bump)); color:var(--dim); line-height:1.5; }
+  .trigram-card .txt b{ color:var(--white); font-weight:400; font-size:calc(11px + var(--fs-bump)); display:block; }
+  .trigram-card .txt .role{ color:var(--red); }
+
+  .xref-row{
+    display:flex; gap:10px; flex-wrap:wrap; margin:14px 0 4px;
+    }
+  .xref-btn{
+    border:1px solid var(--line-strong); background:transparent; color:var(--dim);
+    font-size:calc(9.5px + var(--fs-bump)); letter-spacing:.08em; text-transform:uppercase; padding:6px 10px;
+    cursor:pointer; transition:border-color .12s ease, color .12s ease;
+  }
+  .xref-btn:hover{ border-color:var(--gold); color:var(--gold); }
+  .xref-btn .n{ color:var(--red); margin-right:4px; }
+
+  .keyword{
+    font-size:calc(11px + var(--fs-bump)); letter-spacing:.15em;
+    text-transform:uppercase; color:var(--red); margin:0 0 8px; text-align:center;
+  }
+  .keyword-sub{
+    font-size:calc(16px + var(--fs-bump)); font-style:italic; color:var(--red);
+    margin:-4px 0 8px; text-align:center;
+  }
+  .judgement{ font-size:calc(13.5px + var(--fs-bump)); line-height:1.65; color:var(--white); max-width:62ch; margin:0 auto; text-align:center; }
+
+  .trait-notes{ margin-top:24px; text-align:center; }
+  .trait-note{
+    border-left:none; border-top:2px solid var(--gold); padding:10px 0 0; margin:0 auto 16px; max-width:52ch;
+    }
+  .trait-note .lbl{ font-size:calc(9.5px + var(--fs-bump)); letter-spacing:.12em; text-transform:uppercase; color:var(--gold); margin-bottom:4px; }
+  .trait-note .txt{ font-size:calc(12px + var(--fs-bump)); color:var(--dim); line-height:1.6; font-style:italic; }
+
+  .mutation{ margin-top:32px; padding-top:26px; border-top:1px solid var(--line); }
+  .mutation-head{
+    display:flex; align-items:center; justify-content:center; gap:14px; font-size:calc(10.5px + var(--fs-bump)); letter-spacing:.16em; text-transform:uppercase; color:var(--gold); margin-bottom:16px;
+  }
+  .mutation-head .arrow{ color:var(--dim); font-size:calc(14px + var(--fs-bump)); }
+  .moving-lines{ font-size:calc(11px + var(--fs-bump)); color:var(--dim); margin-bottom:16px; text-align:center; }
+  .moving-lines b{ color:var(--gold); font-weight:400; }
+  .mutation-pair{ display:grid; grid-template-columns:1fr 1fr; gap:28px; }
+  @media (max-width:640px){ .mutation-pair{ grid-template-columns:1fr; } }
+  .mutation-col .num-big{ font-size:calc(10px + var(--fs-bump)); }
+  .mutation-col h3{ font-weight:400; font-size:calc(17px + var(--fs-bump)); margin:4px 0 2px; }
+  .mutation-col .pinyin{ font-size:calc(11.5px + var(--fs-bump)); margin-bottom:8px; }
+  .mutation-col .lines{ margin:10px 0; }
+  .mutation-col .lines svg{ width:80px; height:12px; opacity:1; transform:none; }
+  .mutation-col .pavage-sq{ width:100px; height:100px; }
+  .mutation-col .judgement{ font-size:calc(12px + var(--fs-bump)); line-height:1.55; }
+
+  .share-row{
+    margin-top:18px; display:flex; align-items:center; gap:8px;
+    font-size:calc(10px + var(--fs-bump)); color:var(--dim);
+  }
+  .share-row input{
+    flex:1; background:#050505; border:1px solid var(--line-strong); color:var(--dim);
+    font-size:calc(10px + var(--fs-bump)); padding:6px 8px;
+  }
+  .share-row button{
+    border:1px solid var(--line-strong); background:transparent; color:var(--dim);
+    font-size:calc(9.5px + var(--fs-bump)); letter-spacing:.08em; text-transform:uppercase; padding:6px 10px; cursor:pointer;
+  }
+  .share-row button:hover{ border-color:var(--gold); color:var(--gold); }
+
+  .empty-state{
+    display:flex; flex-direction:column; align-items:center; justify-content:flex-start;
+    min-height:496px; gap:24px;
+    color:var(--dim); font-size:calc(13px + var(--fs-bump));
+    text-align:center; line-height:1.7;
+  }
+  .empty-state img.empty-caduceus{ width:auto; height:200px; max-width:90%; opacity:.95; margin-top:0; }
+  @media (max-width:600px){ .empty-state img.empty-caduceus{ height:140px; } }
+  .note{
+    margin-top:40px; font-size:calc(11px + var(--fs-bump)); color:var(--dim);
+    text-align:center; line-height:1.7; border-top:1px solid var(--line); padding-top:16px;
+    display:flex; flex-direction:column; align-items:center;
+  }
+  /* Ordre visuel du pied de page, indépendant de l'ordre DOM — nécessaire
+     car share-widget.js s'insère lui-même juste avant .credit-line, quel
+     que soit ce qui se trouve déjà à cet endroit ; sans ce découplage, le
+     second gif-cercle (placé juste avant .credit-line dans le HTML) se
+     retrouverait entre le bloc de partage et .credit-line au lieu d'après. */
+  .note > .palette-picker{ order:0; }
+  .note > .center-logo-slot{ order:1; }
+  .note > .nav-tiles{ order:2; }
+  .note > .footer-caduceus{ order:3; }
+  .note > .site-nav-btn{ order:4; }
+  .note > .nav-tiles.nav-tiles-group-2{ order:5; }
+  .note > .center-logo-slot.center-logo-slot-bottom{ order:6; }
+  .note > .share-buttons{ order:7; }
+  .note > .credit-line{ order:8; }
+  .note > .footer-title-logo{ order:9; }
+  .credit-line{
+    margin-top:18px; padding-top:14px; border-top:1px solid var(--line);
+    display:flex; align-items:center; justify-content:center; gap:10px; flex-wrap:wrap;
+    font-size:calc(10px + var(--fs-bump)); color:var(--dim);
+  }
+  .credit-line .credit-sep{ opacity:.5; }
+  .credit-line-secondary{
+    margin-top:6px; display:flex; align-items:center; justify-content:center;
+    font-size:calc(10px + var(--fs-bump)); color:var(--dim);
+  }
+  .credit-line-secondary a{ color:var(--dim); text-decoration:underline; }
+  .credit-line-secondary a:hover{ color:var(--gold); }
+  .site-nav-row{
+    display:flex; align-items:center; justify-content:center; gap:10px; flex-wrap:wrap;
+    margin-top:6px; }
+  .site-nav-btn{
+    border:1px solid var(--line-strong); background:transparent; color:var(--dim);
+    font-size:calc(10.5px + var(--fs-bump)); letter-spacing:.08em; text-transform:uppercase; padding:9px 16px;
+    cursor:pointer; text-decoration:none; transition:border-color .12s ease, color .12s ease;
+  }
+  .site-nav-btn:not(.disabled):hover{ border-color:var(--gold); color:var(--gold); }
+  .site-nav-btn.disabled{ opacity:.35; cursor:default; }
+  /* ---------- carrés de nav : option B — carré 72x72 à gauche, texte à
+     droite, à toutes les largeurs, jamais d'empilement plein-cadre. ---------- */
+  .nav-tiles{
+    display:grid; grid-template-columns:repeat(2, 1fr); gap:12px;
+    max-width:840px; margin:18px auto 0;
+  }
+  .nav-tiles > .nav-tile:last-child:nth-child(odd){
+    grid-column:1 / -1; max-width:calc(50% - 6px); justify-self:center;
+  }
+  .nav-tile{
+    display:flex; flex-direction:row; align-items:center; gap:10px;
+    padding:6px 10px; border:1px solid var(--line-strong); text-decoration:none; color:var(--dim);
+    transition:border-color .12s ease, color .12s ease;
+  }
+  .nav-tile:hover{ border-color:var(--gold); }
+  .nav-tile-icon{
+    width:72px; height:72px; flex-shrink:0; display:block;
+    background-repeat:repeat; background-size:36px 36px;
+    background-image:var(--rest-icon);
+    image-rendering:pixelated;
+  }
+  .nav-tile:hover .nav-tile-icon{ background-image:var(--hover-icon); }
+  @media (prefers-reduced-motion: reduce){
+    .nav-tile:hover .nav-tile-icon{ background-image:var(--rest-icon); }
+  }
+  .nav-tile-body{ display:flex; flex-direction:column; justify-content:center; min-width:0; }
+  .nav-tile-label{ font-size:calc(13px + var(--fs-bump)); letter-spacing:.04em; text-transform:uppercase; line-height:1.3; margin:0 0 3px; color:var(--white); }
+  .nav-tile:hover .nav-tile-label{ color:var(--gold); }
+  .nav-tile-excerpt{
+    font-size:calc(11.5px + var(--fs-bump)); line-height:1.4; color:var(--dim); margin:0; min-height:calc((11.5px + var(--fs-bump)) * 2.8);
+    display:-webkit-box; -webkit-line-clamp:2; -webkit-box-orient:vertical; overflow:hidden;
+  }
+  .palette-picker{
+    display:flex; align-items:center; justify-content:center; gap:14px; flex-wrap:wrap;
+    margin:24px 0 4px; }
+  .palette-label{ font-size:calc(10.5px + var(--fs-bump)); letter-spacing:.08em; text-transform:uppercase; color:var(--dim); }
+  .palette-swatches{ display:flex; align-items:center; gap:10px; }
+  .palette-swatch{
+    width:26px; height:26px; border-radius:50%; border:1px solid var(--line);
+    padding:0; overflow:hidden; position:relative; display:block; background:transparent;
+  }
+  button.palette-swatch{ cursor:pointer; }
+  button.palette-swatch:hover{ border-color:var(--gold); }
+  .palette-swatch input[type="color"]{
+    position:absolute; inset:-4px; width:calc(100% + 8px); height:calc(100% + 8px);
+    border:0; padding:0; cursor:pointer; background:none;
+  }
+  .center-logo-slot{ display:flex; justify-content:center; margin:26px 0; }
+  .center-logo-slot img{ width:60px; height:60px; opacity:.9; }
+  .footer-title-logo{ display:flex; justify-content:center; margin:22px 0 4px; }
+  .footer-title-logo img{ width:220px; max-width:70%; height:auto; opacity:.85; }
+  .footer-caduceus{ display:flex; justify-content:center; margin:24px 0; }
+  .footer-caduceus img{ height:clamp(240px, 21vw + 78px, 355.56px); width:auto; opacity:.9; }
+  @media (max-width:768px){ .footer-caduceus img{ height:170px; } }
+  #credit-logo-slot svg.footer-logo{ width:26px; height:26px; vertical-align:middle; opacity:.9; }
+
+  .mutation-hex-row{ display:flex; align-items:flex-start; justify-content:center; gap:22px; margin:4px 0 24px; flex-wrap:wrap; }
+  .mutation-hex-row .flank-sq{ width:92px; height:92px; border:1px solid var(--line); background:#050505; flex-shrink:0; }
+  .mutation-hex-row .flank-cap{ font-size:calc(8.5px + var(--fs-bump)); font-weight:400; letter-spacing:.08em; text-transform:uppercase; color:var(--dim); text-align:center; margin-top:5px; max-width:92px; }
+  .mutation-hex-row .flank-col{ display:flex; flex-direction:column; align-items:center; }
+  .mutation-hex-row .trigram-block{ flex-shrink:0; min-width:170px; max-width:210px; padding-top:2px; }
+  .mutation-hex-row .trigram-block .trigram-card{ padding:8px 10px; }
+  .mutation-hex-row .trigram-block .sym{ font-size:calc(22px + var(--fs-bump)); }
+  .mutation-hex-row .trigram-block .txt{ font-size:calc(9px + var(--fs-bump)); }
+  .mutation-hex-row .trigram-block .txt b{ font-size:calc(10px + var(--fs-bump)); }
+  .mutation-hex-row .hex-mini{ text-align:center; max-width:150px; }
+  .mutation-hex-row .hex-mini .num-big{ font-size:calc(10px + var(--fs-bump)); }
+  .mutation-hex-row .hex-mini h3{ font-weight:400; font-size:calc(16px + var(--fs-bump)); margin:4px 0 2px; color:var(--white); }
+  .mutation-hex-row .hex-mini .pinyin{ font-size:calc(11px + var(--fs-bump)); margin:8px 0; color:var(--dim); }
+  .mutation-hex-row .hex-mini .lines{ margin:0 auto; align-items:center; }
+  .mutation-hex-row .hex-mini .lines svg{ width:92px; height:13px; opacity:1; transform:none; }
+  .mutation-hex-row .arrow-mid{ color:var(--dim); font-size:calc(22px + var(--fs-bump)); padding:0 2px; align-self:center; }
+
+  .posterior-text{ max-height:0; overflow:hidden; transition:max-height .9s ease; }
+  .posterior-text.open{ max-height:700px; }
+  .posterior-text .tag{ font-size:calc(9.5px + var(--fs-bump)); letter-spacing:.14em; text-transform:uppercase; color:var(--gold); margin-bottom:16px; text-align:center; }
+
+  .side-band{
+    position:fixed; top:0; bottom:0; width:150px; display:flex; align-items:center; justify-content:center;
+    pointer-events:none; z-index:5; opacity:0; transition:opacity .5s ease, width .3s ease;
+  }
+  .side-band.visible{ opacity:1; }
+  .side-band.left{ left:0; }
+  .side-band.right{ right:0; }
+  .side-band .band-inner{ position:relative; width:100%; height:100%; }
+  .side-band canvas{ position:absolute; top:0; left:0; width:100%; height:100%; border:0; background:#050505; }
+  .side-band canvas.post-canvas{ opacity:0; transition:opacity .2s linear; }
+  @media (max-width:1320px){ .side-band{ display:none; } }
+  @media (min-width:1620px){ .side-band{ width:222px; } }
+  @media (min-width:1900px){ .side-band{ width:290px; } }
+
+  /* ---------- mobile : mise en page ---------- */
+  @media (max-width:768px){
+    .wrap{ padding:20px 16px 48px; }
+    header{ margin-bottom:20px; padding-bottom:16px; }
+    header h1{ font-size:calc(24px + var(--fs-bump)); }
+    .detail-outer, .detail-below{ padding:20px 18px; min-height:0; }
+    .empty-state{ min-height:0; }
+    .empty-state img.empty-caduceus{ display:none; }
+    .grid-panel{ padding:12px; }
+    .hex-block{ gap:18px; }
+    .book-bar{ gap:10px; }
+    .book-bar .dl-group{ padding:6px 10px; }
+    .mutation-hex-row{ gap:14px; align-items:center; }
+    /* zones de touche plus confortables au doigt */
+    .xref-btn{ padding:9px 12px; }
+    .site-nav-btn{ padding:11px 16px; }
+    .nav-tiles{ grid-template-columns:1fr; gap:8px; }
+    .share-row button{ padding:9px 12px; }
+    .book-bar .flag-btn{ width:36px; height:32px; }
+    .book-bar .dl-btn{ padding:10px 14px; }
+    .draw-btn{ padding:13px; }
+  }
+  @media (max-width:480px){
+    header h1{ font-size:calc(20px + var(--fs-bump)); letter-spacing:.03em; }
+    header p{ font-size:calc(14px + var(--fs-bump)); }
+    /* texte de lecture courant : lisible sans zoomer */
+    .judgement{ font-size:calc(16px + var(--fs-bump)); }
+    .trait-note .txt{ font-size:calc(14.5px + var(--fs-bump)); }
+    .pinyin{ font-size:calc(15px + var(--fs-bump)); }
+    .empty-state{ font-size:calc(14.5px + var(--fs-bump)); }
+    .lines svg{ width:96px; }
+    .mutation-col .lines svg{ width:68px; }
+    .pavage-sq{ width:104px; height:104px; }
+    .mutation-col .pavage-sq{ width:84px; height:84px; }
+    .trigram-block{ min-width:0; width:100%; }
+    .square-wrap .cap{ max-width:120px; }
+    .mutation-hex-row .flank-sq{ width:72px; height:72px; }
+    .mutation-hex-row .flank-cap{ max-width:72px; }
+    .mutation-hex-row .hex-mini .lines svg{ width:72px; }
+  }
+</style>
+<link rel="stylesheet" href="../../assets/fonts/barlow-semi-condensed/barlow-semi-condensed.css">
+<link rel="stylesheet" href="../../style.css">
+<link rel="stylesheet" href="../../assets/fonts.css">
+<link rel="stylesheet" href="../../assets/atalanta-bg.css">
+<!-- @head-icons:start — engendré depuis includes/, ne pas éditer ici (voir scripts/build-header.js) -->
+<link rel="icon" href="../../favicon.ico" sizes="32x32">
+<link rel="icon" type="image/png" href="../../assets/favicon-32.png" sizes="32x32">
+<link rel="apple-touch-icon" href="../../assets/apple-touch-icon.png">
+<link rel="preload" href="../../assets/fonts/barlow-semi-condensed/barlow-semi-condensed-latin-300-normal.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="../../assets/fonts/barlow-semi-condensed/barlow-semi-condensed-latin-400-normal.woff2" as="font" type="font/woff2" crossorigin>
+<!-- @head-icons:end -->
+<!-- @hreflang:start — engendré depuis scripts/langues.js, ne pas éditer ici (voir scripts/build-header.js) -->
+<link rel="alternate" hreflang="fr" href="https://anibal-amiot.com/tirage-livree-hermes.html">
+<link rel="alternate" hreflang="en" href="https://anibal-amiot.com/en/yi-king-draw/">
+<link rel="alternate" hreflang="es" href="https://anibal-amiot.com/es/tirada-del-yi-king/">
+<link rel="alternate" hreflang="th" href="https://anibal-amiot.com/th/yi-king-draw/">
+<link rel="alternate" hreflang="zh-Hans" href="https://anibal-amiot.com/zh/yi-king-draw/">
+<link rel="alternate" hreflang="pt-PT" href="https://anibal-amiot.com/pt/tiragem-i-ching/">
+<link rel="alternate" hreflang="de" href="https://anibal-amiot.com/de/i-ging-orakel/">
+<link rel="alternate" hreflang="it" href="https://anibal-amiot.com/it/estrazione-i-ching/">
+<link rel="alternate" hreflang="ja" href="https://anibal-amiot.com/ja/yi-king-draw/">
+<link rel="alternate" hreflang="x-default" href="https://anibal-amiot.com/en/yi-king-draw/">
+<!-- @hreflang:end -->
+<!-- @tirage-webapp:start — engendré par scripts/build-tirage-texte.js, ne pas éditer ici -->
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "WebApplication",
+  "@id": "https://anibal-amiot.com/zh/yi-king-draw/#application",
+  "url": "https://anibal-amiot.com/zh/yi-king-draw/",
+  "name": "免费在线易经（Yi King）起卦：抽取一卦，阅读卦辞、象与幻方",
+  "description": "免费在线易经起卦，无需注册：起一卦，阅读它的卦辞、象与幻方，或浏览全部六十四卦。",
+  "applicationCategory": "EntertainmentApplication",
+  "operatingSystem": "Web",
+  "isAccessibleForFree": true,
+  "inLanguage": "zh",
+  "license": "https://creativecommons.org/licenses/by-nc/4.0/",
+  "creator": {
+    "@type": "Person",
+    "@id": "https://anibal-amiot.com/a-propos.html#anibal-amiot",
+    "name": "Anibal Edelberto Amiot",
+    "url": "https://anibal-amiot.com/a-propos.html",
+    "sameAs": [
+      "https://orcid.org/0009-0002-6414-9448"
+    ]
+  }
+}
+</script>
+<!-- @tirage-webapp:end -->
+</head>
+<body>
+<div class="wrap">
+<!-- @header:start — engendré depuis includes/, ne pas éditer ici (voir scripts/build-header.js) -->
+<a class="skip-link" href="#contenu" style="position:absolute;left:-9999px;">跳到正文</a>
+<header class="site-header">
+  <img src="../../assets/title-logo-footer.png" alt="La Livrée d'Hermès" width="264" height="65" style="width:264px;max-width:80%;height:auto;display:block;margin:0 auto 10px;">
+</header>
+<p class="site-libre"><a href="../../licences.html" hreflang="fr">免费完整访问 —— 本网站没有任何收费内容 —— 许可 CC BY-NC 4.0（法文）</a></p>
+<p class="other-langs trad-auto" lang="zh-Hans">机器翻译，校对进行中。</p>
+<!-- @header:end -->
+<nav aria-label="主菜单" id="homeMenuNav">
+  <ul class="home-menu">
+    <li><a href="../../la-livree-d-hermes.html" id="txt-menuTraite" hreflang="fr">论著<span class="lien-langue">（法文）</span></a></li>
+    <li><a href="../../zh/tools/" id="txt-menuOutils">工具</a></li>
+    <li><a href="../../articles.html" id="txt-menuArticles" hreflang="fr">文章<span class="lien-langue">（法文）</span></a></li>
+    <li><a href="../../zh/lexicon/" id="txt-menuLexique">词汇表</a></li>
+    <li><a href="../../a-propos.html" id="txt-menuAPropos" hreflang="fr">关于<span class="lien-langue">（法文）</span></a></li>
+    <li><a href="../../zh/support/" class="home-menu-soutien" id="txt-menuSoutenir">支持</a></li>
+  </ul>
+</nav>
+<!-- @main:start -->
+<main id="contenu">
+  <div class="atalanta-zone" style="--atalanta-plate:url(/assets/atalanta/plate-18-index.avif);">
+  <header class="atalanta-block" style="padding:32px 24px;">
+    <span class="corner tl"></span><span class="corner tr"></span><span class="corner bl"></span><span class="corner br"></span>
+    <span class="corner2 tl2"></span><span class="corner2 tr2"></span><span class="corner2 bl2"></span><span class="corner2 br2"></span>
+    <div class="eyebrow" id="txt-eyebrow" style="display:none;">La Livrée d'Hermès</div>
+<!-- @langues:start — engendré depuis scripts/langues.js, ne pas éditer ici (voir scripts/build-header.js) -->
+<link rel="preload" href="../../assets/fonts/libelles/libelles-zh.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="../../assets/fonts/libelles/libelles-ja.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="../../assets/fonts/libelles/libelles-th.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="../../assets/fonts/libelles/libelles-ru.woff2" as="font" type="font/woff2" crossorigin>
+<p class="other-langs">其他语言：<a href="https://anibal-amiot.com/tirage-livree-hermes.html" lang="fr">Français</a> · <a href="https://anibal-amiot.com/en/yi-king-draw/" lang="en">English</a> · <a href="https://anibal-amiot.com/es/tirada-del-yi-king/" lang="es">Español</a> · <a href="https://anibal-amiot.com/th/yi-king-draw/" lang="th">ไทย</a> · <a href="https://anibal-amiot.com/pt/tiragem-i-ching/" lang="pt-PT">Português</a> · <a href="https://anibal-amiot.com/de/i-ging-orakel/" lang="de">Deutsch</a> · <a href="https://anibal-amiot.com/it/estrazione-i-ching/" lang="it">Italiano</a> · <a href="https://anibal-amiot.com/ja/yi-king-draw/" lang="ja">日本語</a></p>
+<!-- @langues:end -->
+    <h1 id="txt-title">La Livrée d'Hermès——一部 111 页的论著</h1>
+    <p class="book-intro" id="txt-bookIntro">La Livrée d'Hermès 是一部哲学与数学之书，可通过下方链接免费阅读。它以幻方的构造及其在提花织物上的转录为中心。</p>
+    <div class="home-cta">
+      <a href="../../book-viewer/?read=fr" id="txt-ctaLire">在线阅读</a>
+    </div>
+    <p class="book-intro" id="txt-newOnSite">站点新内容：在<a href="../../zh/lexicon/" style="color:var(--gold);">词汇表</a>中了解项目的关键概念，或阅读延伸这一思路的<a href="../../articles.html" style="color:var(--gold);" hreflang="fr">文章<span class="lien-langue">（法文）</span></a>（法文）。您也可以在一处找到站点的全部<a href="../../zh/tools/" style="color:var(--gold);">工具</a>与<a href="../../la-livree-d-hermes.html" style="color:var(--gold);" hreflang="fr">论著<span class="lien-langue">（法文）</span></a>。</p>
+  </header>
+  </div>
+
+  <!-- Traduction automatique de la page (Google Translate, gratuit) — complète les langues
+       écrites à la main (FR/EN) pour tout le reste, à la volée, côté visiteur. -->
+    <h2 class="section-h2" id="txt-bookTitle">本书</h2>
+    <div class="book-bar">
+      <span class="dl-group">
+        <a class="dl-label" id="txt-readBook" href="../../zh/book/" target="_blank" rel="noopener">阅读本书</a>
+        <span class="flags" id="txt-langBookTitle" title="本书语言">
+          <!-- @drapeaux-lire:start — engendré par scripts/build-langues.js, ne pas éditer ici -->
+          <a class="flag-btn ready" href="../../fr/livre/" target="_blank" rel="noopener" hreflang="fr" title="Français">🇫🇷</a>
+          <a class="flag-btn ready" href="../../en/book/" target="_blank" rel="noopener" hreflang="en" title="English">🇬🇧</a>
+          <a class="flag-btn ready" href="../../es/libro/" target="_blank" rel="noopener" hreflang="es" title="Español">🇪🇸</a>
+          <a class="flag-btn ready" href="../../th/book/" target="_blank" rel="noopener" hreflang="th" title="ไทย">🇹🇭</a>
+          <a class="flag-btn ready" href="../../zh/book/" target="_blank" rel="noopener" hreflang="zh-Hans" title="简体中文">🇨🇳</a>
+          <a class="flag-btn ready" href="../../ru/book/" target="_blank" rel="noopener" hreflang="ru" title="Русский">🇷🇺</a>
+          <a class="flag-btn ready" href="../../pt/book/" target="_blank" rel="noopener" hreflang="pt-PT" title="Português">🇵🇹</a>
+          <a class="flag-btn ready" href="../../hi/book/" target="_blank" rel="noopener" hreflang="hi" title="हिन्दी">🇮🇳</a>
+          <a class="flag-btn ready" href="../../de/book/" target="_blank" rel="noopener" hreflang="de" title="Deutsch — édition en préparation">🇩🇪</a>
+          <a class="flag-btn ready" href="../../it/book/" target="_blank" rel="noopener" hreflang="it" title="Italiano — édition en préparation">🇮🇹</a>
+          <a class="flag-btn ready" href="../../ja/book/" target="_blank" rel="noopener" hreflang="ja" title="日本語 — édition en préparation">🇯🇵</a>
+          <!-- @drapeaux-lire:end -->
+        </span>
+      </span>
+      <span class="dl-group">
+        <span class="dl-label" id="txt-dlYiKing">下载易经译文</span>
+        <span class="flags">
+          <!-- @drapeaux-docx:start — engendré par scripts/build-langues.js, ne pas éditer ici -->
+          <a class="flag-btn ready" href="../../Le-Yi-King-64-hexagrammes.docx" download title="Français (FR)">🇫🇷</a>
+          <a class="flag-btn ready" href="../../Le-Yi-King-64-hexagrammes-EN.docx" download title="English (EN)">🇬🇧</a>
+          <a class="flag-btn ready" href="../../Le-Yi-King-64-hexagrammes-ES.docx" download title="Español (ES)">🇪🇸</a>
+          <a class="flag-btn ready" href="../../Le-Yi-King-64-hexagrammes-TH.docx" download title="ไทย (TH)">🇹🇭</a>
+          <a class="flag-btn ready" href="../../Le-Yi-King-64-hexagrammes-ZH.docx" download title="简体中文 (ZH)">🇨🇳</a>
+          <a class="flag-btn ready" href="../../Le-Yi-King-64-hexagrammes-RU.docx" download title="Русский (RU)">🇷🇺</a>
+          <span class="flag-btn" title="Português — bientôt">🇵🇹</span>
+          <span class="flag-btn" title="हिन्दी — bientôt">🇮🇳</span>
+          <span class="flag-btn" title="Deutsch — bientôt">🇩🇪</span>
+          <span class="flag-btn" title="Italiano — bientôt">🇮🇹</span>
+          <span class="flag-btn" title="日本語 — bientôt">🇯🇵</span>
+          <!-- @drapeaux-docx:end -->
+        </span>
+      </span>
+    </div>
+    <p class="couverture-langues"><!-- @couverture:start — engendré par scripts/build-couverture.js, ne pas éditer ici -->本论著已公开存档法语、英语、西班牙语、泰语、简体中文、俄语、葡萄牙语和印地语版本；德语、意大利语和日语版本正在准备中。本网站中，首页、论著页面、词汇表、研究存档列表、工具页面和支持页面有法语、英语、西班牙语、泰语、简体中文、俄语、葡萄牙语、印地语、德语、意大利语和日语版本；全部 64 卦有法语、英语、西班牙语、泰语、简体中文、葡萄牙语、德语、意大利语和日语版本；文章和全部 256 个图案页面有法语和英语版本。<!-- @couverture:end --></p>
+
+  <div class="layout">
+    <div class="grid-panel">
+      <div class="grid-head" id="gridHead">
+        <h2 class="label h2-neutre" id="txt-grid">棋盘</h2>
+        <span class="label">00 → 63</span>
+      </div>
+      <div class="axis-note" id="txt-axisNote">行 = <b>上</b>卦（0 至 7，自上而下）· 列 = <b>下</b>卦（0 至 7，自左而右）· 编号 = 行×8 + 列</div>
+      <div class="hexgrid" id="hexgrid" role="group" aria-label="L'échiquier : 64 hexagrammes, flèches pour se déplacer"></div>
+      <div class="sr-only" id="hexgridAnnonce" aria-live="polite"></div>
+      <h2 class="section-h2" id="txt-oracleTitle">占卜</h2>
+        <div class="tirage-guide" id="txt-tirageGuide"><p>易经是一部智慧之书，可用作占卜。若您有具体的问题，请在按下起卦按钮之前先在心中默念。若没有特定问题，这一卦指示的是当下的情形。您可以为多个问题连续起卦——但一次起卦本身，对于您所问之事，已足以给出相应的启示。</p><p>如果您只是想探索各卦及相关图像的含义，可直接选择棋盘上的一格。如需进一步了解这些图像，欢迎阅读本书。</p></div>
+      <!-- @tirage-noscript:start — engendré par scripts/build-tirage-texte.js, ne pas éditer ici -->
+      <noscript><p class="tirage-noscript" role="note">起卦与棋盘需要 JavaScript：请启用它以掷硬币。下方的“如何阅读一次起卦”文字无需它也能阅读。</p></noscript>
+      <!-- @tirage-noscript:end -->
+      <button type="button" class="draw-btn" id="drawBtn">掷硬币（6 爻）</button>
+
+      <div class="legend">
+        <span class="label" id="txt-legendLabel">爻——传统象征</span>
+        <div class="legend-grid" id="legendGrid"></div>
+      </div>
+
+      <div class="positions-guide-panel">
+        <button type="button" class="positions-guide-toggle" id="positionsGuideToggle" aria-expanded="false">
+          <span id="txt-positionsGuideToggle">六个位置的含义</span>
+          <span class="chevron">▾</span>
+        </button>
+        <div class="positions-guide" id="positionsGuideContent" hidden><p class="positions-guide-title">六个位置的含义（自下而上）</p><div class="positions-guide-item"><b>初爻——根基。</b>情形的起点。一个开始被提出、而尚未被解决的问题。</div><div class="positions-guide-item"><b>二爻——内在的支撑。</b>下卦的中位，常与自内部支撑人的东西相联——一种信任关系，一份稳定的资源。</div><div class="positions-guide-item"><b>三爻——过渡。</b>处在内在世界与外在世界的交界。位置天然不稳：在犹豫与付诸行动之间的张力。</div><div class="positions-guide-item"><b>四爻——门槛。</b>上卦的开端。进入社会或职业世界，常与主位（五爻）相邻。</div><div class="positions-guide-item"><b>五爻——主位。</b>上卦的中心——整卦中最得正、影响最大的位置。</div><div class="positions-guide-item"><b>上爻——极致。</b>周期的终点。常是一种已到尽头的情形的过度或超越。</div></div>
+      </div>
+    </div>
+
+    <div class="detail-outer">
+      <div id="detail">
+        <div class="empty-state" id="txt-emptyState"><picture><source srcset="../../assets/logo-caducee-fixe.png" media="(prefers-reduced-motion: reduce)"><img src="../../assets/logo-caducee.gif" class="empty-caduceus" alt="La Livrée d'Hermès" width="420" height="594"></picture></div>
+      </div>
+    </div>
+  </div>
+
+  <div class="detail-below" id="detailBelow"></div>
+
+  <section class="tirage-explication" id="txt-tirageResultat"><p>易经起卦免费、在线、无需注册。按下“掷硬币（6 爻）”：六次投掷画出一卦，自初爻（下）至上爻（上）。每一爻或阴或阳，或固定或变动。结果显示所得之卦，先是它的 King Wen 编号，再是本站编号、名称、卦辞与象、上下两个三爻卦以及相应的幻方；对每个变爻，还会显示该爻的评注。六爻的评注可在该卦的页面阅读，并有链接“进一步了解此卦”。您也可以直接点击 64 格棋盘上的某一卦。六十四卦的文本也可作为 Word 文档下载（“下载易经译文”）。</p></section>
+
+  <!-- @tirage-lire:start — engendré par scripts/build-tirage-texte.js depuis data/tirage-lire-textes.json, ne pas éditer ici -->
+  <section class="tirage-lire" id="lire-un-tirage" aria-labelledby="lire-un-tirage-titre">
+    <h2 id="lire-un-tirage-titre">如何阅读一次易经起卦</h2>
+    <h3>什么是一次起卦</h3>
+    <p>一次起卦给出六爻，自下而上排列。每一爻或为阴（断）或为阳（连），六爻合起来构成一卦，即六十四卦之一。</p>
+    <h3>本页如何起卦</h3>
+    <p>本页为每一爻掷三枚硬币，连续六次；第一次投掷构成最下面的一爻。每枚硬币以相同概率取 2 或 3，由浏览器的伪随机数生成器（Math.random）抽取。</p>
+    <p>三枚硬币之和决定这一爻：6 为变阴，7 为固定阳，8 为固定阴，9 为变阳。概率为：6 占八分之一，7 占八分之三，8 占八分之三，9 占八分之一：每四爻中有一爻是变爻。</p>
+    <h3>结果包含什么</h3>
+    <p>结果给出该卦传统的 King Wen 编号，然后是它在本站时间顺序中的编号（0 至 63）、名称、六爻、与之对应的幻方铺排、上下两个三爻卦、象与卦辞。链接“进一步了解此卦”会打开所得之卦的页面。<a href="../../zh/hexagrams/">六十四卦一览</a>把这两个编号并排列出。</p>
+    <h3>变爻与第二个卦</h3>
+    <p>得 6 或 9 的爻是变爻：页面会标出。此时它显示变前之卦（所起之卦）与变后之卦，后者的每个变爻都已翻转（阴变阳，阳变阴），并给出每个变爻的位置与评注。没有变爻时只有一个卦。六爻的评注可在该卦的页面阅读。</p>
+    <h3>不慌不忙地读</h3>
+    <ol>
+      <li>读卦辞。</li>
+      <li>读象。</li>
+      <li>在书中对照方阵，位置见该卦页面的指引。</li>
+    </ol>
+    <h3>设备上留下什么</h3>
+    <p>起卦在您的浏览器中计算，无需账号。本页不保存任何起卦历史：只在设备上记住显示设置（语言、调色板）。结果写入页面网址（?tire=…），因此可以复制链接。</p>
+    <p>本站属于 <a href="../../a-propos.html" hreflang="fr">Anibal Edelberto Amiot<span class="lien-langue">（法文）</span></a>，采用 CC BY-NC 4.0 许可。</p>
+    <h3>延伸阅读</h3>
+    <ul>
+      <li><a href="../../zh/hexagrams/">六十四卦</a>，附其两个编号</li>
+      <li><a href="../../zh/book/">《La Livrée d’Hermès》一书</a></li>
+      <li><a href="../../zh/lexicon/">项目词汇表</a></li>
+    </ul>
+  </section>
+  <!-- @tirage-lire:end -->
+
+  <!-- @editorial:start — bloc éditorial de l'outil (prompt 457), écrit à la main -->
+<section class="profile-section editorial-outil" id="a-propos-de-l-outil">
+<h2>易经起卦的作用与用法</h2>
+<p>这个免费工具像用三枚硬币一样起一卦：六爻，自下而上，每一爻是三枚硬币之和，每枚值 2 或 3（得 6、7、8 或 9）。它会显示 King Wen 编号与本站编号（0 至 63）、名称、卦辞、象、上下两个三爻卦，以及与该卦对应的幻方。</p>
+<h3>三个步骤</h3>
+<ol><li>心中默念一个问题，或不带问题：一次起卦就够了。</li><li>按下“掷硬币（6 爻）”；变爻（6 与 9）会给出第二个卦。</li><li>阅读结果，或点击棋盘上的一格，不起卦而直接浏览某一卦。</li></ol>
+<h3>与系统其余部分的联系</h3>
+<p>棋盘按二进制顺序排列，从 00 到 63：一卦是由六爻组成的“字”，爻为实线或断线。本站为每个“字”配上一个由六个层次构成的 12 × 12 格图案（参见<a href="https://anibal-amiot.com/zh/hexagrams/">六十四卦</a>、<a href="https://anibal-amiot.com/360-calques.html" hreflang="fr">360 图层（法文）</a>与页面 <a href="https://anibal-amiot.com/unified-patterns.html" hreflang="fr">Unified Patterns（法文）</a>）。“统一”与“半周期平移”等术语在<a href="https://anibal-amiot.com/zh/lexicon/">词汇表</a>中有定义。</p>
+<p>文本、图示与数据：CC BY-NC 4.0；代码：AGPL-3.0-only。本页免费开放，无需注册。</p>
+<p class="editorial-trad" lang="zh-Hans">机器翻译，校对进行中。</p>
+</section>
+<!-- @editorial:end -->
+</main>
+<!-- @main:end -->
+<div class="note">
+    <div class="palette-picker" id="palettePicker">
+      <span class="palette-label" id="txt-paletteLabel">调色板</span>
+      <div class="palette-swatches" id="paletteSwatches"></div>
+      <button type="button" class="site-nav-btn" id="btnResetPalette">重置调色板</button>
+    </div>
+
+    <div class="center-logo-slot">
+      <picture><source srcset="../../assets/logo-static-fixe.png" media="(prefers-reduced-motion: reduce)"><img src="../../assets/logo-static.gif" alt="La Livrée d'Hermès" width="176" height="176" loading="lazy"></picture>
+    </div>
+
+  </div>
+<!-- @navtiles:start — engendré depuis scripts/nav-tiles.js, ne pas éditer ici (voir scripts/build-header.js) -->
+<div class="note">
+    <div class="nav-tiles nav-tiles-accueil nav-fixes">
+      <a class="nav-tile" href="../../zh/"><img class="nav-tile-icon" src="../../assets/nav-icons/accueil.png" alt="" width="72" height="72" loading="lazy"><span class="nav-tile-body"><span class="nav-tile-label">首页</span><span class="nav-tile-excerpt">本书、书中图版与全部工具。</span></span></a>
+      <a class="nav-tile" href="../../articles.html" hreflang="fr"><img class="nav-tile-icon" src="../../assets/nav-icons/articles.png" alt="" width="72" height="72" loading="lazy"><span class="nav-tile-body"><span class="nav-tile-label">文章<span class="lien-langue">（法文）</span></span><span class="nav-tile-excerpt">围绕 La Livrée d'Hermès 的思考与研究。</span></span></a>
+    </div>
+
+    <div class="footer-caduceus">
+      <picture><source srcset="../../assets/logo-caducee-fixe.png" media="(prefers-reduced-motion: reduce)"><img src="../../assets/logo-caducee.gif" alt="La Livrée d'Hermès" width="420" height="594" loading="lazy"></picture>
+    </div>
+    <a class="site-nav-btn" href="https://anibal-amiot.com/zh/support/" style="display:inline-block; margin:14px 0;" title="以自定金额支持 La Livrée d'Hermès：一切内容均免费开放（CC BY-NC 4.0）；您的支持用于资助项目的后续发展。">支持本项目</a>
+
+    <nav class="nav-categories" aria-label="网站页面">
+      <details class="nav-cat">
+        <summary><span class="nav-cat-titre">图库</span><span class="nav-cat-nombre">3</span></summary>
+        <ul>
+          <li><a href="../../zh/animations/"><span class="nav-cat-label">动画图库</span><span class="nav-cat-texte">底纹系列的动画，分为六组：可观看、预览并下载为 MP4。</span></a></li>
+          <li><a href="../../galerie-bicolore.html" hreflang="fr"><span class="nav-cat-label">双色图库<span class="lien-langue">（法文）</span></span><span class="nav-cat-texte">由轴生成、能在立方体上闭合的 142 种双色图案——读取粒度、铺排、导出。</span></a></li>
+          <li><a href="../../galerie-patterns-unifies.html" hreflang="fr"><span class="nav-cat-label">三色图库<span class="lien-langue">（法文）</span></span><span class="nav-cat-texte">由色调混合生成的统一图案——选中一个图案即可查看其铺排效果。</span></a></li>
+        </ul>
+      </details>
+      <details class="nav-cat">
+        <summary><span class="nav-cat-titre">动画</span><span class="nav-cat-nombre">3</span></summary>
+        <ul>
+          <li><a href="../../zh/animations/"><span class="nav-cat-label">动画图库</span><span class="nav-cat-texte">底纹系列的动画，分为六组：可观看、预览并下载为 MP4。</span></a></li>
+          <li><a href="../../fonds-ecran.html" hreflang="fr"><span class="nav-cat-label">游行<span class="lien-langue">（法文）</span></span><span class="nav-cat-texte">游行以全屏方式依次呈现图案，随声音节奏或可调计时器切换：先选类别，再开始。</span></a></li>
+          <li><a href="../../zh/see-your-music/"><span class="nav-cat-label">看见你的音乐</span><span class="nav-cat-texte">选择一首曲子、一个文件或麦克风：本页会找出频谱与声音最接近的 La Livrée d’Hermès 图案。</span></a></li>
+        </ul>
+      </details>
+      <details class="nav-cat" open>
+        <summary><span class="nav-cat-titre">起卦与印制</span><span class="nav-cat-nombre">4</span></summary>
+        <ul>
+          <li><a href="../../zh/yi-king-draw/" aria-current="page"><span class="nav-cat-label">易经起卦</span><span class="nav-cat-texte">随机起一卦并查看其方阵，或浏览六十四变化的棋盘。</span></a></li>
+          <li><a href="../../360-calques.html" hreflang="fr"><span class="nav-cat-label">360 图层<span class="lien-langue">（法文）</span></span><span class="nav-cat-texte">抽取并下载可直接付印的打印图层。</span></a></li>
+          <li><a href="../../telechargements.html" hreflang="fr"><span class="nav-cat-label">SVG 图案<span class="lien-langue">（法文）</span></span><span class="nav-cat-texte">下载 SVG 格式的打印图层，按笔画组合分为 4 类。</span></a></li>
+          <li><a href="../../zh/hexagrams/"><span class="nav-cat-label">六十四卦</span><span class="nav-cat-texte">易经 64 卦：每一卦的卦辞、三爻卦与幻方。</span></a></li>
+        </ul>
+      </details>
+      <details class="nav-cat">
+        <summary><span class="nav-cat-titre">创作工具</span><span class="nav-cat-nombre">8</span></summary>
+        <ul>
+          <li><a href="../../creation-motifs-yi-king.html" hreflang="fr"><span class="nav-cat-label">创作图案<span class="lien-langue">（法文）</span></span><span class="nav-cat-texte">以易经的 60 幅图像为基础，组合出属于您自己的织物图案。</span></a></li>
+          <li><a href="../../bicolore.html" hreflang="fr"><span class="nav-cat-label">双色图案<span class="lien-langue">（法文）</span></span><span class="nav-cat-texte">组合一个 12×12 单元：六个层级，各有其族与色调。</span></a></li>
+          <li><a href="../../creation-bicolore-v2.html" hreflang="fr"><span class="nav-cat-label">双色图案 v2<span class="lien-langue">（法文）</span></span><span class="nav-cat-texte">对角线的第二种切分（YA/AY）：术语与半周期平移的各种状态——与 v1 工具并列。</span></a></li>
+          <li><a href="../../encodeur.html" hreflang="fr"><span class="nav-cat-label">编码器<span class="lien-langue">（法文）</span></span><span class="nav-cat-texte">基于双重参照、安卡十字与提花织机的几何隐写编码。</span></a></li>
+          <li><a href="../../carter-demo.html" hreflang="fr"><span class="nav-cat-label">Carter Random<span class="lien-langue">（法文）</span></span><span class="nav-cat-texte">交互演示：网格以及由密钥导出的参照。</span></a></li>
+          <li><a href="../../unified-patterns.html" hreflang="fr"><span class="nav-cat-label">Unified Patterns<span class="lien-langue">（法文）</span></span><span class="nav-cat-texte">64 卦对应的 64 种图案，可自定义，并可下载高分辨率文件。</span></a></li>
+          <li><a href="../../chladni.html" hreflang="fr"><span class="nav-cat-label">音流学<span class="lien-langue">（法文）</span></span><span class="nav-cat-texte">找出空间频率与您发出的声音最接近的那种铺排。</span></a></li>
+          <li><a href="../../zh/tools/"><span class="nav-cat-label">工具</span><span class="nav-cat-texte">网站的全部交互式工具，汇集于一处。</span></a></li>
+        </ul>
+      </details>
+      <details class="nav-cat">
+        <summary><span class="nav-cat-titre">关于本项目</span><span class="nav-cat-nombre">8</span></summary>
+        <ul>
+          <li><a href="../../zh/book/"><span class="nav-cat-label">论著</span><span class="nav-cat-texte">论著及其各语种译本、六十四卦与词汇表。</span></a></li>
+          <li><a href="../../a-propos.html" hreflang="fr"><span class="nav-cat-label">关于<span class="lien-langue">（法文）</span></span><span class="nav-cat-texte">作者及其著作，处于哲学、数学与应用科学的交汇处。</span></a></li>
+          <li><a href="../../zh/lexicon/"><span class="nav-cat-label">词汇表</span><span class="nav-cat-texte">理解 La Livrée d'Hermès 的十个关键概念。</span></a></li>
+          <li><a href="../../profil.html" hreflang="fr"><span class="nav-cat-label">文献档案<span class="lien-langue">（法文）</span></span><span class="nav-cat-texte">在法国国家工业产权局（INPI）登记的专利与 63 项外观设计，涵盖十二阶方阵。</span></a></li>
+          <li><a href="../../contact.html" hreflang="fr"><span class="nav-cat-label">联系<span class="lien-langue">（法文）</span></span><span class="nav-cat-texte">如需合作项目，或订制图案与织物印制，请联系作者。</span></a></li>
+          <li><a href="../../zh/support/"><span class="nav-cat-label">支持</span><span class="nav-cat-texte">以自定金额支持 La Livrée d'Hermès：网站及其内容仍完全免费。</span></a></li>
+          <li><a href="../../chiffres-et-sources.html" hreflang="fr"><span class="nav-cat-label">数字与出处<span class="lien-langue">（法文）</span></span><span class="nav-cat-texte">网站上的每个数字、复现它的脚本以及脚本打印的那一行。</span></a></li>
+          <li><a href="../../zh/works/"><span class="nav-cat-label">成果</span><span class="nav-cat-texte">存档、代码与投稿论文，每一项都有时间戳并公开。</span></a></li>
+        </ul>
+      </details>
+    </nav>
+
+    <div class="center-logo-slot center-logo-slot-bottom">
+      <picture><source srcset="../../assets/logo-static-fixe.png" media="(prefers-reduced-motion: reduce)"><img src="../../assets/logo-static.gif" alt="La Livrée d'Hermès" width="176" height="176" loading="lazy"></picture>
+    </div>
+
+    <div class="credit-line">
+      <span>© <span id="credit-year">2026</span> Anibal Edelberto Amiot — CC BY-NC 4.0</span>
+      <span class="credit-sep">·</span>
+      <span>与 Claude 合作完成</span>
+    </div>
+
+    <div class="footer-title-logo">
+      <img src="../../assets/title-logo-footer.png" alt="La Livrée d'Hermès" width="264" height="65" loading="lazy">
+    </div>
+  </div>
+<!-- @navtiles:end -->
+</div>
+
+<script src="../../assets/calque-engine.js"></script>
+<script>
+// ---------- données de référence (nom / mot-clé / jugement) ----------
+const HEX_KW = {
+1:["Qian","乾","发端","阳爻独自跃起，尚未着衣。在图形的最初一级，力量已经完整存在，却还没有取得任何可辨认的形状——它不披任何职能，不担任何角色。这是尚未给自己命名之前、处于纯粹状态的力。这一爻预示后面五爻将是怎样的：行动的能力一点一点为自己缝制衣裳，直到整个图形在顶端发现，即便最大的力量也必须学会自我节制。"],
+2:["Kun","坤","安位","大地承受，形体落定。什么都还没有发生，一切却已成为可能：第一爻的大地不索求什么，只是等待。这不是放弃者的被动，而是明白驯顺若得其解，便蕴含全部未来丰饶的人的耐心。整个图形将从这一种品质展开：先接纳，再谈强加；先安放，再谈营建。"],
+3:["Zhun","屯","萌芽","幼芽在方形的土地下挣扎。一切诞生都始于黑暗与阻力：种子还不知道自己将长成什么形状，只知道向上生长。这一爻说的是并非失败的困难，而是一切真正开端的条件本身——没有什么伟大的事物不是先要从羁绊它的东西中挣脱出来。"],
+4:["Meng","蒙","学习","学徒的无知呼唤老师。无知并非弱点，而是一种开敞：尚未知道的人，正是能够学习的人。整个图形围绕着这种必要的相遇展开：寻求的无经验与回应的有经验——没有这种最初的谦逊，任何教导都无从着力。"],
+5:["Xu","需","容受","水在天下等待它恰当的时辰。等待不是无所事事：而是在条件于别处、在意志所不及之处形成的时候，持恒地守住自己的位置。这一爻教导：急躁毁坏唯有耐心才能成就的事物——雨会在天地准备好相遇时到来，不会提前。"],
+6:["Song","讼","了结","相反力量的不和寻找出路。冲突既不被回避，也不被追求：它被认作它本来的样子，即两种本性上无法无摩擦共存的运动之间的张力。这里的智慧不是不惜代价去赢，而是知道何时一场争执值得打到底，何时应当及时离开。"],
+7:["Shi","师","节奏","集体的纪律如同军队行进般被调校。分散的力量抵不上有组织的力量：这一爻说，真正的力量从来不是一个耀眼动作的力量，而是耐心维持的秩序之力，其中每人知道自己的位置，整体的运动胜过个人的冲动。"],
+8:["Bi","比","编织","诸族的联合从下面打结，如同经线。长久维系在一起的事物，是在不显眼之处一爻一爻编成的，早在结构从外面看得见之前。真正的团结不是自上而下颁布的：它从底部建起，一线一线，直到成为再也无法拆散的织物。"],
+9:["Xiao Chu","小畜","游历","轻轻的制动落在宏大的计划上。每个大计划都有这样的时刻：只可能做细微的节制，只能略微改变事物的走向，而不能彻底改变它。这一爻教导谦逊之举的德行：还不是大举行动的时候，而是耐心地调整可以调整之事的时候。"],
+10:["Lu","履","充盈","每一步都踏在虎尾上而不偏离。危险并不总要避开——有时必须穿越它，只要以全部的专注走过去，不多一个动作。这一爻说，谨慎不是恐惧：它是那种精确的专注，使人能在疏忽即致命之处前行。"],
+11:["Tai","泰","联盟","天与地相遇，自由交流。当上者愿意下降，下者愿意上升，沟通便完全而丰饶。这一爻教导：长久的繁荣总是生于这种相互的交换——从不是单一方向的强加，而总是一次相遇，其中每人同时给予也接受。"],
+12:["Pi","否","迟缓","当沟通被体系的拒绝切断时。这不是一时的意外，而是结构性的阻塞：本该彼此应和的力量，各自凝固在自己的拒绝里。这一爻说，有些时候强行通过毫无用处——要等条件自身移动，或者退出，不在徒劳的斗争中损耗自己的德。"],
+13:["Tong Ren","同人","稳固","向世界敞开的友爱找到了自己的根基。一个共同体只有在不封闭自身时才牢固：正是向他人敞开，寻找连接而非分隔的东西，它才获得持久的基础。这一爻教导：最强的归属往往生于与外界的接触，而不是退缩之中。"],
+14:["Da You","大有","骤起","积累的财富以其经受冲击的能力来衡量。重要的不是占有的数量，而是所建造之物的牢固：真正的拥有经得起考验，而根基不稳的丰裕在第一次碰撞时就会崩塌。这一爻邀人永远不要把积累与真正的财富混为一谈，真正的财富在持久中得到证明。"],
+15:["Qian","谦","炼化","舍己滋养坩埚中的转化。没有一部分自我愿意在过程中消失，就没有什么能真正转化。这一爻说，谦卑不是被动的德行：它是一切深刻转化的主动条件，是旧物在其中溶解、使新物得以成形的坩埚。"],
+16:["Yu","豫","奋起","雷从地中奋出，使万物动起来。有一种能量不受指令，它自行迸发并带动一切，无须强迫。这一爻教导：聚集人心的真正力量从来不来自强制，而来自唯有真诚的热情才能唤起的共同振动。"],
+17:["Sui","随","深潜","顺应时间的运动，要求人回到下面去挖掘源头。人不能长久地跟随而不时常回到滋养运动本身的东西那里。这一爻教导：最恰当的适应不是最灵活的，而是懂得在重新出发之前回到自己本源的适应。"],
+18:["Gu","蛊","修复","矫正一份已经磨损的遗产的败坏。被忽视太久的东西，终将要求艰辛的工作，但这工作不是诅咒——它是在更健全的基础上重建的机会。这一爻说，受损的遗产只有在人拒绝过问它时才算失去。"],
+19:["Lin","临","增长","对生机勃勃的力量怀着善意的趋近，推动耐心的攀升。伟大之事不能一举而得；一切真正成长的东西，都是靠接连的趋近，每一次为下一次做准备。这一爻教导：真正的成长以步计，不以跃计。"],
+20:["Guan","观","汇聚","从塔上远望，使原本分散的事物联合起来。宽广的视野不使注意力分散，反而使之聚拢：登高之后，才发现近看似乎毫无关系的事物之间看不见的联系。这一爻说，理解永远先于恰当行动的能力。"],
+21:["Shi He","噬嗑","锋断","斩断虚假，以接合正当之物。有些障碍绕不过去——必须穿过、咬断，以一个干脆的决定越过。这一爻教导：清明有时需要严厉才能确立，而这严厉若用得恰当，不是暴力，而是公正。"],
+22:["Bi","贲","简化","到了极处，形式的装饰与美让位于决断。一切美都有其有用的限度：越过某一点，装饰必须在行动的必要面前隐退。这一爻提醒：形式服务于内容，而非相反——一旦其中之一侵占了另一个，就须懂得简化。"],
+23:["Bo","剥","蜕变","旧殿的崩塌释放出新的增长的能量。倒下的东西并不带走一切：一个耗尽的形式的毁灭，腾出了后来之物所需的空间与能量。这一爻教导：不要害怕已经空洞的结构的崩解——它总是先于一次更新。"],
+24:["Fu","复","新生","生命的原则回到最浓的黑夜中心。只要在某处还留着那颗重新开始的微小种子，就没有什么是永远失去的。这一爻说，最低点已经蕴含着回归运动的萌芽——正是在最彻底的黑暗里，光明重又开始增长。"],
+25:["Wu Wang","无妄","了结","不加机巧地行动，障碍的结自行解开。复杂几乎总是由算计而生；真正的单纯则在迎战障碍之前就拆除了它们。这一爻教导：自发的正直常常解决最灵巧的诡计只会越缠越紧的事。"],
+26:["Da Chu","大畜","蓄止","力量在内部的积累，面对地势的坚硬。在内部无形地增长的东西，终将遇到外部的阻力——正是这一相遇使积蓄的力量得以显现并被磨砺。这一爻说，障碍不是力量的敌人，而是它必要的考验。"],
+27:["Yi","颐","分辨","滋养精神的与使见解分裂的相反。并非一切养分的提升都相同：有些话语、有些思想使人强健，另一些则使人涣散、衰弱。这一爻邀人在选择精神食粮时，如同选择身体的食物那样用心。"],
+28:["Da Guo","大过","结构","屋脊的栋梁在自身的重量下弯曲。一个被推到承载极限的结构，以它的弯曲本身宣告：它要么折断，要么卸载的时刻。这一爻教导：在断裂发生之前，认出它的先兆。"],
+29:["Kan","坎","考验","在不容测量的水中航行。有些深度永远不能事先完全测定——只能学着凭手边的条件在其中行动，而不妄称能完全掌控。这一爻说，面对危险的真正本领不是消除它，而是学会在其中游泳。"],
+30:["Li","离","辉耀","火的光明依附于有生命之物，以传播它的光彩。没有什么在虚空中发光：一切真正的光明都需要锚定，需要一种可以依附、借以展开的物质。这一爻教导：完全的独立不是理想——即使最纯粹的光，也需要它所照亮的东西。"],
+31:["Xian","咸","共鸣","相互影响的细微情感，几乎不可察觉。人与人之间最深的联系，往往在一句话说出之前，就在这共同感受的隐秘层面上结成。这一爻说，最持久的影响从不是喧嚣地强加的，而是在两个彼此敞开的存在之间，几乎无声地滑过的那一种。"],
+32:["Heng","恒","恒常","时间中的恒心，经得起退让的考验。真正持久的，不是拒绝一切变化的东西，而是懂得在必要时暂时退让、却不失去自身方向的东西。这一爻教导：真正的恒久包含它自己的停顿。"],
+33:["Dun","遁","恒存","恒久靠懂得隐退而确立，从而更持久。看似矛盾，最持久的往往是那个在恰当的时刻懂得从舞台上消失的东西。这一爻教导：战略性的退让不中断连续性——它保护连续性。"],
+34:["Da Zhuang","大壮","共鸣","影响不断放大，直至成为不再自我约束的力量。起初只是一种共鸣的东西，若没有任何框限，可能壮大到脱离一切控制。这一爻警告：没有纪律的力量，迟早会反过来对付施展它的人。"],
+35:["Jin","晋","辉耀","光彩上升，如同太阳，走向正午的认可。一切真正的上升都循着自己的节奏，如同太阳从不一跃直达天顶。这一爻说，应得的认可总在它的时候到来，不早也不晚。"],
+36:["Ming Yi","明夷","考验","在有意遮掩的光下前行。这不是熄灭自己的光，而是在情势使其全然显耀变得危险时，懂得收敛。这一爻教导：即使无人能看见，仍然持守正行的人的自律。"],
+37:["Jia Ren","家人","结构","家庭这一细胞的有序与严谨。没有任何更大的结构，能在它最内在的细胞——家——自身不井然有序、不公正的情况下站得住。这一爻说，天下的秩序，总是始于家的秩序。"],
+38:["Kui","睽","分辨","在抬高人的话与使人分离的话之间进行筛选。并非一切分歧都是决裂：有些对立若得其解，会使思想更精细，而不是将其折断。这一爻教导：把有成效的分歧与不育的冲突区分开来。"],
+39:["Jian","蹇","蓄止","耐心本身成为面对地势的盾牌。面对无法正面越过的东西，耐心不是认命，而是主动的保护——它为通路打开的时刻保存能量。这一爻说，每一个障碍都在凹处包含着正确迂回的指示。"],
+40:["Jie","解","了结","障碍之结松开，通路敞开。看似无法解开的，随着时间，在恰当的时刻放松恰当的张力，终会自行解开。这一爻教导：解脱很少借力而来——它来自压力终于找到恰当出口之时。"],
+41:["Sun","损","舍弃","回到中心，要求愿意失去那些累赘之物。只有接受放走随时间显得多余的东西，才能回到本质。这一爻说，并非一切失去都是贫乏——有些减损，正是回到真正重要之物的条件本身。"],
+42:["Yi","益","蜕变","新的增长的能量被释放。真正成长的东西从不独自成长：真实的增长释放出的能量，惠及的范围比承载它的人更广。这一爻教导：真正的增益，以它所分享的来辨认，不以它所积累的来辨认。"],
+43:["Guai","夬","简化","干脆利落、剔除多余的决断。会有这样一个时刻：犹豫本身比决断的锋刃更危险。这一爻说，真正的突破不在于毁掉一切，而在于恰恰移除那过度威胁整体的部分。"],
+44:["Gou","姤","相遇","不期而遇既带来风险，也带来结合。一切不加预告出现的东西，都带着模糊性：是联结的许诺，还是危险的萌芽，起初永远无从得知。这一爻教导警觉——那不是猜疑，而是相遇之时的明辨。"],
+45:["Cui","萃","汇聚","凝神观看，本身已是无声的聚集。在身体聚到一起之前，分享同一种目光的心灵，在某种意义上已经聚在一起了。这一爻说，真正的联合总是始于不可见之处，早在变得可见之前。"],
+46:["Sheng","升","增长","趋近与成长是同一个垂直的动作。靠近目标与朝向目标成长之间，并无真正的分隔——这两种运动只是一种，如同生长的茎干已经蕴含着将来的树。这一爻教导：当下的小举动与将来的大成果之间的连续。"],
+47:["Kun","困","修复","不先甘愿匮乏，就什么也恢复不了。不先真正经历过赤贫，就没有真正的新生。这一爻说，穿越得好的困顿，不仅是要承受的考验，更是为丰盛的回归做准备的净化。"],
+48:["Jing","井","深潜","只有先在深处汲取过的东西，才能好好追随。没有哪种资源会使停在表面的人受益：必须下去、寻找、真正汲取，井才交出它所含的。这一爻教导：深度是有用的条件本身。"],
+49:["Ge","革","奋起","泽下之火，融化旧皮。一切深刻的变化，都首先要求旧形式消融，无论这一过渡的时刻多么不适。这一爻说，最正当的革命从不是无端的——它回应一种旧形式再也无法容纳的必然。"],
+50:["Ding","鼎","炼化","最不显眼的形式，最能收纳精华。决定一个容器价值的，不是外表的光彩，而是它保存并转化所受之物的能力。这一爻教导：真正的价值，往往栖身于外表看来最谦卑的东西之中。"],
+51:["Zhen","震","骤起","震动之后仍然站立的，才是真正拥有的。震动不创造什么，它只是揭示：在第一次震动中倒下的东西，从来没有看上去那么坚固。这一爻说，考验在某种意义上总是真理的显影剂。"],
+52:["Gen","艮","稳固","运动停止，为的是使根本被看见。唯有在静止中，某些被持续的躁动所遮蔽的东西，才终于显现。这一爻教导：懂得停下，不是放弃行动，而是给自己手段去看清真正该在何处行动。"],
+53:["Jian","渐","迟缓","根、干、枝——一步接一步，使轴线挺直。没有哪种真实的成长会跳过阶段：每一级为下一级做准备，其次序若被颠倒，便会危及一切。这一爻说，渐进发展的耐心本身就是一种力量。"],
+54:["Gui Mei","归妹","联盟","缔结的结合，把两个不平等的次序织进同一幅经纬。并非一切结合都生于完全的平等；有些始于失衡，须随时间找到自己的公正。这一爻教导：长久的忠诚，可以弥补初始条件没有做到公正的地方。"],
+55:["Feng","丰","充盈","正午的时刻，光不再投下阴影。在一切充盈的顶点，有一刹那再没有什么留在隐蔽处——但这一刹那，就其本性而言，此后只能衰减。这一爻教导：享受丰盛，而不忘它自身带有的限度。"],
+56:["Lu","旅","游历","无火无处，制服代替了屋舍。当居所缺席，便要以衣着、姿态、举止来代之——一种不再取决于地点而取决于存在方式的尊严。这一爻说，最牢固的身份，是随身携带、不依赖任何外在锚点的那一种。"],
+57:["Xun","巽","编织","风无声地渗透到处，如同纬线。最含蓄的力量有时最有效：它不遇到正面的阻力，因为它从不以力量的面目宣告自己。这一爻教导持续而无声的影响的力量。"],
+58:["Dui","兑","节奏","泽的光明聚拢并使之共有。不加强迫、仅凭所献之物的自然吸引而聚拢的，创造最持久的联系。这一爻说，真正的共同体以其形成时的轻盈来辨认。"],
+59:["Huan","涣","了结","彼此对峙的东西散开，重新变得流动。最僵硬的阻塞，随时间与恰当的运动，终将自行散去。这一爻教导：涣散不是损失，而是回到流动的状态，这是一切新形式的前提。"],
+60:["Jie","节","容受","竹子长出节，使汁液不致散失。没有那些间隔它的限度，生长本身也会因漫无方向的耗散而失去力量。这一爻说，恰当设立的节制不是生命的刹车，而是生命活力的条件。"],
+61:["Zhong Fu","中孚","学习","心中空虚的中央，成为信任栖身之处。恰恰因为心不封闭自己，保持一片敞开的空间，真诚的信任才能在其中安立。这一爻教导：最深的诚，生于一种迎纳的空，而非封闭的确定。"],
+62:["Xiao Guo","小过","萌芽","小的爻越出了它的框。有些时候，唯有细节、有分寸的举动还能起作用——这时想要大举动，便是判断的错误。这一爻说，在某些情形下，恰当恰恰在于坦然接受的渺小。"],
+63:["Ji Ji","既济","安位","缝已缝合，结已打成。已完成的东西，总在自身带着将来使它解体的萌芽——没有什么完成的事物是永远完成的。这一爻教导：真正的成就，包含对自身脆弱的意识。"],
+64:["Wei Ji","未济","发端","通路已开，经纬尚未织成。什么都还没有完成，却也没有什么是不可能的：门对仍须耐心建造的东西敞开着。这一爻说，未完成不是失败——它是一切将来之物的条件本身，是六十四个图形的整个循环不倦地由此重新出发的起点。"]
+};
+
+const IMAGE_FR = {
+1:"天在天之上运行不息：阳爻重叠两次，同一种力量两次，一个托着另一个，从不屈挠。这里没有任何东西限制运动，也没有任何东西使它停止。这是纯粹刚健之象，它不知休息，因为还没有遇到能够抵抗它的东西。智者观此图形，看到的不是躁动的邀请，而是一个典范：如同天运转不息，君子不断地使自己坚强——不靠一时的用力，而靠如星辰运行般连续不断的修养。",
+2:"大地承载并滋养万物，不加分别：它不挑选所托之物，一概托起。阴爻两次，同一种开敞两次，一个接纳另一个，从不闭合。这是纯粹容受之象——不是率先行动的力量，而是使一切来到它面前的事物得以行动的力量。智者观此图形，懂得慷慨无需光彩：所以君子以宽厚的德行容载万物，如同不拒任何一粒种子的土地一样广阔。",
+3:"云与雷：初始困难之象。上方是尚未成雨的水，下方是寻找出路而尚未找到的震动。没有什么畅流无阻，一切都在摸索，在自己诞生的边缘犹疑。这是拥塞的开端，在尚不知通向何处之前，就须先开辟道路。所以君子面对最初的纷乱，不强求什么：他耐心地一缕一缕织出经纬，从而建立秩序，不向对结果的急躁屈服。",
+4:"山脚下涌出泉水：蒙昧少年之象。水在那里，鲜活，却还不知往何处流；它有力量而无方向。这是无经验的写照，那不是缺陷而是一种状态——学习之前的状态，能量漫溢而不加辨别。所以君子在自己或他人身上认出这一图形，不轻视无知：他以果决的行动培育品格，知道泉水若得善导，终将成河。",
+5:"云升到天之上：等待之象。一切就绪，雨本该落下，却还没有落——时机未熟。这是无声预备之象，它不强迫时辰，而是让时辰自己到来。所以君子饮食，欢愉而安详，等待他的时机：他不耗尽自己去催促本有节奏的事物，而是蓄养力量，以待被需要的时刻。",
+6:"天与水向相反的方向远离：争讼之象。一个上升，一个下降；它们的本性使它们分离，任何表面的妥协都无法使它们合一。这是根本对立之象，单凭善意无法化解。所以君子在任何事情开始之时，便权衡它的结局：不预先衡量这条路能把自己带到多远，就不卷入争端。",
+7:"地中藏着水：军队之象。力量存在，却不外露——它严阵以待，隐而不见，在平静的表面之下受着纪律的约束。这是内敛之力，它无须显露而真实。所以君子以宽容的慷慨使民众增多：真正的权威不靠炫示的力量强加，而在恒常与克制中建立。",
+8:"地上有水：团结之象。水顺应土地的形状，依偎着它，在其上漫延，从不与它相争——无摩擦的联合，彼此的依靠。这是自然结盟之象，它不被强迫，而是被认出。所以古代的君王会合远方的邦国，礼待诸侯：长久的团结不生于强制，而生于相互承认彼此对对方的贡献。",
+9:"风行于天之上：小畜之象。风没有雷的威力，也没有山的体量——它凭轻柔的持续，凭反复的抚触而非冲击起作用。这是含蓄影响之象，它留住而不强迫。所以君子修饰内在文德的细节：大力尚不合时宜之时，靠对细节的耐心打磨，预备将要到来的事。",
+10:"上天下泽：履之象。万物各守其位——天在上，泽在下——正是这被尊重的秩序使行走没有危险。这是恰当距离之象，使人即便在可能咬人之物旁也能前行。所以君子辨别上下，坚定民志：每一步都带着分辨落下，哪怕踏在虎尾之上，也成为稳妥的一步。",
+11:"天地相交：泰之象。本性上应当分离的——上与下——在这里相遇，自由沟通，彼此之间没有阻碍。这是圆成的和谐之象，其中每一种力量找到的是它的补充而非对手。所以君主裁成天地之道，辅助万物：平和不是没有运动，而是相互呼应的力量之间的交换变得顺畅。",
+12:"天地不交：否之象。上者留在上，下者留在下，彼此之间再无流通——各自封闭在自己的本性里。这是不育的断裂之象，最强大的力量也因缺乏交换而耗竭。所以君子收敛其德以避难：当时势不再容许有成效的行动，智慧在于保全根本，而不是对着一堵墙耗尽自己。",
+13:"天与火相亲：同人之象。火焰向天而升，寻求自己的本性，在这共同的运动中，显出彼此仍然相异的事物之间的亲缘。这是建立在共同方向而非划一之上的友爱之象。所以君子区分族类，辨别事物：真正的共同体不否认差异，而是承认差异，以便更好地使它们协调。",
+14:"火在天上：大有之象。光被举到最高处，无一例外地照亮万物——在这样的炽烈之下，没有什么留在阴影里。这是可见的丰盛之象，它的光辉强到迫使人承担责任。所以君子遏恶扬善，顺应天的美意：拥有很多从不是中性的，它要求人分辨自己所滋养的与所舍弃的。",
+15:"地中有山：谦之象。最高的东西在这里被周围的事物所容纳，从不试图凭高度支配风景。这是自愿隐退的伟大之象。所以君子减多益寡，称物平施：谦逊不是渺小，而是对自己足够有把握，以致无须显示自己的力量。",
+16:"雷出地奋：豫之象。被收束的能量骤然释放，这一迸发带动周围的一切——面对这样的光彩，没有什么能保持不动。这是能感染人的奋发之象，它带动而无须强迫。所以古代君王以乐与德崇尚功绩：引导得当的热情，成为聚集意志最柔和也最强大的力量。",
+17:"泽中有雷：随之象。在深处轰鸣的运动，任由周围的事物承载，而不强行改变自己的轨迹——它顺着湖的轮廓而行，而不是把湖打破。这是适应他人节奏之象。所以君子向晚入室休息：跟随不是屈从，而是认出行动该让位于休息的时刻，如同白昼让位于黑夜。",
+18:"山下有风：蛊之象。风钻进山的裂缝，显出随时间而败坏、等待被矫正的东西。这是不可再拖延的必要修复之象。所以君子振作民心，培育德行：面对败坏之物，不是要谴责过去，而是挽起袖子，修复尚可修复的一切。",
+19:"泽上有地：临之象。大地俯向水，趋近它而从不完全支配它——一种循序渐进、绝不粗暴的靠近。这是一步一步前行的善意之象。所以君子教诲不倦，容保民众无疆：真正走近一个人，需要那份从不强求相遇的耐心。",
+20:"风行地上：观之象。风触及大地的每一个角落，却不在任何地方久留——一种放眼广阔的目光，而非流连的动作。这是先于行动的观察之象。所以古代的君王巡视四方，观察民众，设立教化：在对世界采取行动之前，须先学会如其所是地看它，不仓促，不偏见。",
+21:"雷电合：噬嗑之象。震击与光明一同落下，一个显出另一个所打破的东西——在力量与清明这样的结合之下，没有什么能长久隐藏。这是由真理照亮的果断决定之象。所以古代君王明罚敕法：断得公正，首先要看得公正。",
+22:"山下有火：贲之象。火焰照亮山的侧面，却从不妄图在高度上与它相等——一种尊重它所显露之物而不去支配它的修饰。这是服务于内容的装饰之象。所以君子明察诸般政事，却不敢仅凭外表的光亮就断定讼狱：文饰用于显露，绝不用于评判。",
+23:"山附于地：剥之象。看似最坚固的东西——山的巨大质量——其实只由一个可能松动的基础支撑。这是忽视根基者面临崩塌之象。所以居上位者厚下以安其宅：想建得更高，总须先加固承载之物。",
+24:"雷在地中：复之象。生命之力埋在冬的最深处，并未消失——它在不可见处等待重新涌现的时刻。这是隐藏在表面静止中的更新之象。所以古代君王在冬至关闭关口，商旅不行：有些时刻，最大的举动就是什么也不催促，让回归自行完成。",
+25:"天下雷行：无妄之象。运动在辽阔的天宇之下循其轨迹，没有算计，没有迂回，带着无物可藏者的单纯。这是正直、自发、不矫饰的行动之象。所以古代君王以盛德顺应时节，养育万物：无妄不是天真，而是意图与举动的完美一致。",
+26:"天在山中：大畜之象。一股可观的力量被收束，被某种体量不及它、却仍能使它减速的东西所止住。这是接受约束的大力之象。所以君子多识前言往行，以蓄其德：真正的伟大，不仅由它所展开的来证明，也由它所愿意收敛的来证明。",
+27:"山下有雷：颐之象。运动在稳固之物的底部躁动，如同下颌在不动的面孔下活动——提醒人：即便最大的稳固，也依赖于在下面被滋养的东西。所以君子慎言语，节饮食：进入我们体内的，无论经口还是经言，都塑造我们成为什么样的人。",
+28:"泽灭木：大过之象。水升到本该容纳它的东西之上——负荷对于承载它的结构来说过重，将在自身的重量下崩塌。这是极端重担之象。所以君子独立不惧，遁世无闷：有些时刻，负荷超出了任何支撑所能承受，唯一可能的尊严，是不抱怨地直面它。",
+29:"水一再涌来：习坎之象。危险一浪接一浪地重复，从不给人完全的喘息——但水自身在持续的运动中，总会找到自己的水平。这是铸就恒心的反复考验之象。所以君子恒久地修德，教习政事：面对反复到来的危险，也唯有反复的实践才造就娴熟。",
+30:"明而又明：离之象，火之附丽。光从不独自闪耀——它需要所依附之物才能继续发光，正如火焰需要木柴。这是依赖载体的光彩之象。所以大人以继续不断的光明，照耀四方：持久地发光，意味着始终依附于滋养自己光亮的东西。",
+31:"山上有泽：咸之象。水栖于高处，依偎着它而不强迫，正是这种相互的容受使影响得以在二者之间流通。这是在言语介入之前就已共有的感受之象。所以君子虚怀以受人：影响他人，总是从懂得让自己被触动开始。",
+32:"雷风相与：恒之象。两种本性不同的运动在此结合而不相矛盾，各自在共同的恒常中加强对方。这是不被磨损的坚持之象。所以君子立不易方：持久不是抵抗静止之物，而是找到一种可以无限重复而不背叛自己的运动。",
+33:"天下有山：遁之象。天渐渐远离山，保持距离而无敌意，只是出于保全自己运动的需要。这是体面撤退之象，绝非可耻的逃跑。所以君子远小人，不恶而严：及时退出不是软弱，而是认得清留下来比离开代价更大的那一刻的智慧。",
+34:"雷在天上：大壮之象。一股可观的力量升到至高处，人人可见，能震动路径上的一切。这是处于巅峰的力量之象，正因为它能席卷一切，才必须学会自制。所以君子非礼弗履：大力而无恰当的分寸，会成为自己的毁灭。",
+35:"明出地上：晋之象。光一级一级地取得领地，没有一次突然的跳跃——一种既稳妥又自然的上升运动。这是应得的晋升之象。所以君子自昭明德：真正的进步不靠索取，它自会向耐心等到天明的人显现。",
+36:"明入地中：明夷之象。本该发光的东西被埋在下面，被迫遮掩自己的光彩，才能继续存在而不被毁灭。这是必须暂时隐藏才能存活的光明之象。所以君子莅众，用晦而明：有些时代，全然显露自己的光是错误的——这时的智慧是默默地保持正直。",
+37:"风自火出：家人之象。内部的热产生向外传播的运动——始于家中的，终将向外辐射。这是塑造世界的家庭影响之象。所以君子言有物而行有恒：在家的私密中所过的生活，迟早成为我们在其他一切地方所带的东西。",
+38:"上火下泽：睽之象。火向上，水向下——两种本性并肩而立却从不混同，各自忠于自己的方向。这是承认差异而不全然决裂之象。所以君子同而异：认出一种对立，并不要求去消灭它，人可以与反驳我们的东西共处，而不妄图抹去它。",
+39:"山上有水：蹇之象。水遇到斜坡，不能直接前进——它必须绕行，另寻他路，放慢自己的自然流速。这是迫使人迂回的困难之象。所以君子反身修德：外在的障碍若不能硬闯，就成为磨砺自身仍可成长之处的机会。",
+40:"雷雨作：解之象。积聚在空气中的张力终于释放，暴雨倾泻，洗净所经之处——一种使人平静而非毁灭的了结。这是被迫之后得到舒缓之象。所以君子赦过宥罪：真正的解脱不止于自身，也延及那些本可继续被囚禁在自己过错中的人。",
+41:"山下有泽：损之象。下面的水向高处蒸发，似乎在贫乏自己以滋养在上之物——这一损失，其实服务于更广大的平衡。这是造福于比自己更大的整体的舍弃之象。所以君子惩忿窒欲：减去自身过多的东西，往往是别的东西得以成长的条件。",
+42:"风雷：益之象。两种力量相互加强，风放大雷，雷使风尽其全量——一种靠相遇而非孤立来滋养的增长。所以君子见善则迁，有过则改：真正的增益不限于积累，而在于自我修正、一同成长。",
+43:"泽上于天：夬之象。水被举到本该容纳它的东西之上，面临溢出——一种要求清晰而不可回头的决定的极端张力。这是不能再等的决断之象。所以君子施禄及下，居德则忌：果断用力地裁断，总须伴以对受决定影响者的宽厚。",
+44:"天下有风：姤之象。风穿行于空间，无人召唤，触及途中一切——一种强加而来、不是预先安排的相遇。这是须以明辨相待的意外之象。所以君主施命诰四方：不请自来的，值得在被接受或拒绝之前先加审视。",
+45:"泽上于地：萃之象。水积聚，形成共同的水面，把分散时既无力量也无面目的东西汇聚于一处。这是使众多获得凝聚的汇合之象。所以君子除戎器，戒不虞：聚集还不够，还须准备好保护已聚之物。",
+46:"地中生木：升之象。种子在表面之下不可见，耐心地向着光生长，从不跳过阶段——缓慢而不可阻挡的成长。这是靠恒心赢得的上升之象。所以君子顺德，积小以高大：真正成长的东西从不跳步，一切都是一层一层建起来的。",
+47:"泽无水：困之象。本该滋养和支撑的东西枯竭了，在期待丰盈之处留下刺目的匮乏。这是检验穿越者真正本性的衰竭之象。所以君子致命遂志：恰恰是在匮乏中，才显出人真正看重什么，以致愿意为之冒一切风险。",
+48:"木上有水：井之象。水对所有来取水的人始终可及，只要人懂得在恰当的地方放下水桶，它就不竭——一种用度永远不会真正耗尽的公共资源。这是长存的共享之善之象。所以君子劳民劝相：真正滋养一个共同体的，不属于任何人所有，它只是经过懂得汲取的人们的手。",
+49:"泽中有火：革之象。火焰在水面之下燃烧，两种本性不能共存，除非其中一个最终改变另一个——一场必然通向状态改变的对抗。所以君子治历明时：真正的革命不为毁灭而毁灭，它重新整理旧时代留下的混乱。",
+50:"木上有火：鼎之象。火焰把粗糙的原料变成滋养的、精制的、可用的东西——一个容纳转化而自身不被烧尽的器皿。这是精炼而不毁坏的文化之象。所以君子正位凝命：如同鼎赋予所受之物以形，每个人都以自己选择烹煮的东西塑造自己的命运。",
+51:"洊雷：震之象。震击两次，一次重复另一次，经过这样的震荡仍然站立的，终于显出它真正的坚固。这是检验而不毁坏真正有根基之物的考验之象。所以君子恐惧修省：外来的震击，不论多么猛烈，都可能成为有益的内省的机会。",
+52:"兼山：艮之象。两座稳固的山体相叠，一个加强另一个的静止——这一停止不是瘫痪，而是奠基。这是使清明成为可能的休息之象。所以君子思不出其位：在恰当之处停下，不让心思越出眼前的职分，是一切正确见识的条件。",
+53:"山上有木：渐之象。树慢慢生长，一条根接一条根，一圈年轮接一圈年轮，从不抢过成长的任何一步——这份耐心刻在木头本身。所以君子居贤德善俗：真正的发展，如斜坡上的树，以年计，不以日计。",
+54:"上雷下泽：归妹之象。上方的运动带动下方安静之物，进入一种并非总是双方平等选择的结合——一个尽管最初失衡仍然相系的联结。所以君子永终知敝：任何联盟都值得在它的长久中加以审视，而不应只凭开端来评判。",
+55:"雷电皆至：丰之象。运动与光同时达到全然的展开——一个完全充盈的瞬间，稀有而必然短暂。这是不会永恒持续的极盛之象。所以君子折狱致刑：在丰盛的顶点，判断的清明比任何时候都更必要，因为一切也可能在此倾覆。",
+56:"山上有火：旅之象。火焰沿着山坡移动，不在任何地方停留，焚烧遇到的一切而从不在一处扎根。这是无火无定所者之象。所以君子明慎用刑，而不留狱：没有长久的依附，就更需要严谨，才不致在路上迷失。",
+57:"随风：巽之象，重叠的柔顺。风吹，又再吹，坚持而从不击打——一种靠重复而非靠力量来渗透的影响。所以君子申命行事：不能一下子强加的，往往靠耐心坚持的温和恒常而终于立定。",
+58:"丽泽：兑之象，重叠的喜悦。两片水域相通，彼此滋养，仅凭邻近就放大彼此的喜悦。这是分享而倍增、而非分割之象。所以君子朋友讲习：真正的喜悦，如相连的泽水，不因分享而枯竭——反而因此得到加强。",
+59:"风行水上：涣之象。风搅动水面，使凝结之物散开，把冰打成流动的水——一种解放而非毁灭的消散。所以古代君王享于帝，立庙：当分隔众生的东西开始消融，便是重建共同纽带、共有中心的时候。",
+60:"泽上有水：节之象。湖水被堤岸所容，正是这一限度使它成其为湖，而不致流失为无形的沼泽。这是塑形而非窒息的约束之象。所以君子制数度，议德行：恰当选择的节制，赋予万物以形，也包括自己。",
+61:"泽上有风：中孚之象。风掠过水面，使它一直颤动到中心——一种来自外部却触及最深内里的共鸣。这是不加矫饰地传递的诚意之象。所以君子议狱缓死：内在的真诚要求，在裁断触及根本之事前，要花必要的时间。",
+62:"山上有雷：小过之象。运动在顶端躁动，被承载它的体量所收束，虽然能量强烈，幅度却必须保持谦逊。所以君子行过乎恭，丧过乎哀，用过乎俭：当情势要求克制，宁可错在过于谦逊，也不要错在过于野心。",
+63:"水在火上：既济之象。每个元素都占据恰属于它的位置，水制伏火而不将它完全熄灭——一种如此完美的平衡，以致它已经在萌芽中呼唤自己将来的失衡。所以君子思患而豫防之：最彻底的成就从不是最终的终点，而恰恰是警惕必须加倍的时刻。",
+64:"火在水上：未济之象。每个元素都处在与使它们充分相遇相反的位置——火无法温暖从上面逃走的水。这是先于将来秩序的混乱之象。所以君子慎辨物居方：在万物各得其位之前，须先接受眼前混乱的清醒，而不对将生的秩序绝望。"
+};
+
+// ---------- trigrammes (données traditionnelles publiques, indexées par valeur 0-7) ----------
+// valeur = trait_bas + trait_milieu*2 + trait_haut*4  (1=yang, 0=yin)
+const TRIGRAMS = [{"name":"Kun","symbol":"☷","nature":"承受者","image":"地","role":"母"},{"name":"Zhen","symbol":"☳","nature":"震动者","image":"雷","role":"长子"},{"name":"Kan","symbol":"☵","nature":"深险者","image":"水","role":"中子"},{"name":"Dui","symbol":"☱","nature":"喜悦者","image":"泽","role":"少女"},{"name":"Gen","symbol":"☶","nature":"止息者","image":"山","role":"少子"},{"name":"Li","symbol":"☲","nature":"附丽者","image":"火","role":"中女"},{"name":"Xun","symbol":"☴","nature":"柔顺者","image":"风","role":"长女"},{"name":"Qian","symbol":"☰","nature":"创造者","image":"天","role":"父"}];
+function trigramValue(bits3){ return bits3[0] + bits3[1]*2 + bits3[2]*4; }
+function trigramOf(bits3){ return curTrigrams()[trigramValue(bits3)]; }
+
+// ---------- échiquier : votre agencement ----------
+// ligne r (0..7, haut->bas) = valeur du trigramme SUPÉRIEUR (poids 32/16/8)
+// colonne c (0..7, gauche->droite) = valeur du trigramme INFÉRIEUR (poids 4/2/1)
+// N° chronologique = r*8 + c  (strictement croissant, ligne par ligne)
+// table vérifiée par calcul : case 0 = Kun/Kun (tout yin), case 63 = Qian/Qian (tout yang)
+const KINGWEN_BY_CHRONO = [2,24,7,19,15,36,46,11,16,51,40,54,62,55,32,34,8,3,29,60,39,63,48,5,45,17,47,58,31,49,28,43,23,27,4,41,52,22,18,26,35,21,64,38,56,30,50,14,20,42,59,61,53,37,57,9,12,25,6,10,33,13,44,1];
+
+// nom chinois (caractères traditionnels) par n° King Wen — source : wengu.tartarie.com/wg/wengu.php?l=Yijing&lang=fr
+const HANZI_BY_KW = {
+  1:"乾",2:"坤",3:"屯",4:"蒙",5:"需",6:"訟",7:"師",8:"比",9:"小畜",10:"履",
+  11:"泰",12:"否",13:"同人",14:"大有",15:"謙",16:"豫",17:"隨",18:"蠱",19:"臨",20:"觀",
+  21:"噬嗑",22:"賁",23:"剝",24:"復",25:"無妄",26:"大畜",27:"頤",28:"大過",29:"坎",30:"離",
+  31:"咸",32:"恆",33:"遯",34:"大壯",35:"晉",36:"明夷",37:"家人",38:"睽",39:"蹇",40:"解",
+  41:"損",42:"益",43:"夬",44:"姤",45:"萃",46:"升",47:"困",48:"井",49:"革",50:"鼎",
+  51:"震",52:"艮",53:"漸",54:"歸妹",55:"豐",56:"旅",57:"巽",58:"兌",59:"渙",60:"節",
+  61:"中孚",62:"小過",63:"既濟",64:"未濟"
+};
+
+// ---------- lien vers la page hexagramme statique (/hexagrammes/) ----------
+// même règle de nommage que scripts/generate-hexagram-pages.js : ne pas modifier
+// l'une sans l'autre.
+function slugifyFr(str){
+  return str.normalize('NFD').replace(/[̀-ͯ]/g,'').toLowerCase().replace(/[^a-z0-9]+/g,'-').replace(/^-+|-+$/g,'');
+}
+function hexagramPageUrl(chrono){
+  // la page de l'hexagramme dans la langue de la page (scripts/build-outils-langues.js,
+  // adresses de scripts/hexagrammes-adresses.js)
+  return ["../../zh/hexagrams/0-kun.html","../../zh/hexagrams/1-fu.html","../../zh/hexagrams/2-shi.html","../../zh/hexagrams/3-lin.html","../../zh/hexagrams/4-qian.html","../../zh/hexagrams/5-ming-yi.html","../../zh/hexagrams/6-sheng.html","../../zh/hexagrams/7-tai.html","../../zh/hexagrams/8-yu.html","../../zh/hexagrams/9-zhen.html","../../zh/hexagrams/10-jie.html","../../zh/hexagrams/11-gui-mei.html","../../zh/hexagrams/12-xiao-guo.html","../../zh/hexagrams/13-feng.html","../../zh/hexagrams/14-heng.html","../../zh/hexagrams/15-da-zhuang.html","../../zh/hexagrams/16-bi.html","../../zh/hexagrams/17-zhun.html","../../zh/hexagrams/18-kan.html","../../zh/hexagrams/19-jie.html","../../zh/hexagrams/20-jian.html","../../zh/hexagrams/21-ji-ji.html","../../zh/hexagrams/22-jing.html","../../zh/hexagrams/23-xu.html","../../zh/hexagrams/24-cui.html","../../zh/hexagrams/25-sui.html","../../zh/hexagrams/26-kun.html","../../zh/hexagrams/27-dui.html","../../zh/hexagrams/28-xian.html","../../zh/hexagrams/29-ge.html","../../zh/hexagrams/30-da-guo.html","../../zh/hexagrams/31-guai.html","../../zh/hexagrams/32-bo.html","../../zh/hexagrams/33-yi.html","../../zh/hexagrams/34-meng.html","../../zh/hexagrams/35-sun.html","../../zh/hexagrams/36-gen.html","../../zh/hexagrams/37-bi.html","../../zh/hexagrams/38-gu.html","../../zh/hexagrams/39-da-chu.html","../../zh/hexagrams/40-jin.html","../../zh/hexagrams/41-shi-he.html","../../zh/hexagrams/42-wei-ji.html","../../zh/hexagrams/43-kui.html","../../zh/hexagrams/44-lu.html","../../zh/hexagrams/45-li.html","../../zh/hexagrams/46-ding.html","../../zh/hexagrams/47-da-you.html","../../zh/hexagrams/48-guan.html","../../zh/hexagrams/49-yi.html","../../zh/hexagrams/50-huan.html","../../zh/hexagrams/51-zhong-fu.html","../../zh/hexagrams/52-jian.html","../../zh/hexagrams/53-jia-ren.html","../../zh/hexagrams/54-xun.html","../../zh/hexagrams/55-xiao-chu.html","../../zh/hexagrams/56-pi.html","../../zh/hexagrams/57-wu-wang.html","../../zh/hexagrams/58-song.html","../../zh/hexagrams/59-lu.html","../../zh/hexagrams/60-dun.html","../../zh/hexagrams/61-tong-ren.html","../../zh/hexagrams/62-gou.html","../../zh/hexagrams/63-qian.html"][chrono];
+}
+
+function chronoOf(r,c){ return r*8+c; }
+function traitsFromChrono(chrono){
+  const r = Math.floor(chrono/8), c = chrono%8;
+  return [c&1,(c>>1)&1,(c>>2)&1, r&1,(r>>1)&1,(r>>2)&1]; // trait1(bas)..trait6(haut)
+}
+function rcFromTraits(traits){
+  const c = traits[0] + traits[1]*2 + traits[2]*4;
+  const r = traits[3] + traits[4]*2 + traits[5]*4;
+  return {r,c};
+}
+function chronoFromTraits(traits){ const {r,c}=rcFromTraits(traits); return chronoOf(r,c); }
+
+// ---------- hexagrammes liés (calculés, pas de texte copié) ----------
+function binomeTraits(traits){ return traits.slice().reverse(); }          // retourné (miroir haut/bas)
+function opposeTraits(traits){ return traits.map(b=>1-b); }                // inversé (chaque trait change)
+
+// ---------- glyphes de traits : symbolique traditionnelle ----------
+// yang fixe : trait plein. yang mutant : trait plein + cercle au centre (va se briser)
+// yin fixe : trait coupé. yin mutant : trait coupé + croix au centre (va se remplir)
+function traitSVG(bit, moving){
+  const W=120,H=16, midY=H/2, cx=W/2;
+  let inner='';
+  if(bit===1){
+    inner += `<rect x="0" y="${midY-2.5}" width="${W}" height="5" fill="var(--white)"/>`;
+    if(moving){
+      inner += `<circle cx="${cx}" cy="${midY}" r="6" fill="var(--red)"/>`;
+    }
+  } else {
+    const gap = 22;
+    const segW = (W-gap)/2;
+    inner += `<rect x="0" y="${midY-2.5}" width="${segW}" height="5" fill="var(--red)"/>`;
+    inner += `<rect x="${segW+gap}" y="${midY-2.5}" width="${segW}" height="5" fill="var(--red)"/>`;
+    if(moving){
+      inner += `<line x1="${segW+2}" y1="${midY-6}" x2="${segW+gap-2}" y2="${midY+6}" stroke="var(--white)" stroke-width="1.6"/>`;
+      inner += `<line x1="${segW+2}" y1="${midY+6}" x2="${segW+gap-2}" y2="${midY-6}" stroke="var(--white)" stroke-width="1.6"/>`;
+    }
+  }
+  return `<svg viewBox="0 0 ${W} ${H}" xmlns="http://www.w3.org/2000/svg">${inner}</svg>`;
+}
+
+function makeCellSVG(traits){
+  return `<svg viewBox="0 0 40 60" xmlns="http://www.w3.org/2000/svg">${
+    traits.slice().reverse().map((b,i)=>{
+      const y=i*9;
+      if(b===1) return `<rect x="4" y="${y+3}" width="32" height="3" fill="var(--white)"/>`;
+      return `<rect x="4" y="${y+3}" width="13" height="3" fill="var(--red)"/><rect x="23" y="${y+3}" width="13" height="3" fill="var(--red)"/>`;
+    }).join('')
+  }</svg>`;
+}
+
+// ---------- pavage : transcription réelle en carré de 144 (12x12) ----------
+// LAYER_OF[r][c] = quel calque (1-6, = quelle position de trait 1-6) possède cette cellule.
+// Structure vérifiée invariante (symétrie 4 axes) sur le jeu de calques YANG teinte YANG ;
+// utilisée comme charpente commune pour les 4 jeux.
+const LAYER_OF = [[1,1,3,4,6,6,6,6,4,3,1,1],[1,2,2,5,5,6,6,5,5,2,2,1],[3,2,3,4,5,4,4,5,4,3,2,3],[4,5,4,3,2,3,3,2,3,4,5,4],[6,5,5,2,2,1,1,2,2,5,5,6],[6,6,4,3,1,1,1,1,3,4,6,6],[6,6,4,3,1,1,1,1,3,4,6,6],[6,5,5,2,2,1,1,2,2,5,5,6],[4,5,4,3,2,3,3,2,3,4,5,4],[3,2,3,4,5,4,4,5,4,3,2,3],[1,2,2,5,5,6,6,5,5,2,2,1],[1,1,3,4,6,6,6,6,4,3,1,1]];
+
+// La correspondance position/nature -> couleur est fournie par CalqueEngine
+// (assets/calque-engine.js), qui reconstruit les grilles à partir des vrais
+// calques SVG (assets/trait-cartes/) plutôt que de grilles codées en dur.
+const PALETTE = { V:'#662d91', M:'#ee2a7b', O:'#fbb040' };
+
+// ---------- registre de repeinture (canvas -> dernier appel de dessin) ----------
+// permet de rejouer tous les dessins de pavage en cours quand la palette change,
+// sans redéclencher un tirage.
+const __pavageRepaints = new Map();
+function paintAndTrack(canvas, fn){
+  fn();
+  if(canvas) __pavageRepaints.set(canvas, fn);
+}
+window.repaintAllPavage = function(){
+  for(const [canvas, fn] of __pavageRepaints){
+    if(!document.body.contains(canvas)){ __pavageRepaints.delete(canvas); continue; }
+    fn();
+  }
+};
+
+function natureKeyForTrait(bit, moving){
+  if(bit===1) return moving ? 'YANGMUT' : 'YANG';
+  return moving ? 'YINMUT' : 'YIN';
+}
+
+// traits: [trait1(bas)..trait6(haut)] ; movingSet: positions (0-indexées) mutantes
+// upTo: dernière position (0-indexée) à révéler, pour l'animation progressive
+function drawPavageTile(canvas, traits, movingSet, upTo){
+  const ctx = canvas.getContext('2d');
+  const cw = canvas.clientWidth || 58, chFull = canvas.clientHeight || 400;
+  const w = canvas.width = cw*2, h = canvas.height = chFull*2;
+  ctx.fillStyle='#050505'; ctx.fillRect(0,0,w,h);
+  const limit = (upTo===undefined) ? 5 : upTo;
+  const BASE_TILE = 116; // taille fixe d'une tuile (en px de canvas, dpr x2 déjà appliqué) — indépendante de la largeur de la bande
+  const cellSize = BASE_TILE/12;
+  const tilesX = Math.ceil(w/BASE_TILE) + 1;
+  const tilesY = Math.ceil(h/BASE_TILE) + 1;
+  for(let ty=0; ty<tilesY; ty++){
+    for(let tx=0; tx<tilesX; tx++){
+      const offsetX = tx*BASE_TILE, offsetY = ty*BASE_TILE;
+      for(let r=0;r<12;r++){
+        for(let c=0;c<12;c++){
+          const pos = LAYER_OF[r][c];
+          const i = pos-1;
+          if(i>limit) continue;
+          const nature = natureKeyForTrait(traits[i], movingSet && movingSet.has(i));
+          const label = window.CalqueEngine.colorAt(nature, r, c);
+          const x = offsetX + c*cellSize, y = offsetY + r*cellSize;
+          if(label){
+            ctx.fillStyle = PALETTE[label];
+            ctx.fillRect(x, y, cellSize-0.6, cellSize-0.6);
+          } else {
+            ctx.strokeStyle = 'rgba(107,107,107,0.4)'; ctx.lineWidth = 1;
+            ctx.strokeRect(x+2, y+2, cellSize-5, cellSize-5);
+          }
+        }
+      }
+    }
+  }
+}
+
+// traits: [trait1(bas)..trait6(haut)] ; movingSet: positions (0-indexées) mutantes
+// upTo: dernière position (0-indexée) à révéler, pour l'animation progressive
+function drawPavageSquare(canvas, traits, movingSet, upTo){
+  const ctx = canvas.getContext('2d');
+  const w = canvas.width = canvas.clientWidth*2;
+  const h = canvas.height = canvas.clientHeight*2;
+  ctx.fillStyle='#050505'; ctx.fillRect(0,0,w,h);
+  const limit = (upTo===undefined) ? 5 : upTo;
+  const cw = w/12, ch = h/12;
+  for(let r=0;r<12;r++){
+    for(let c=0;c<12;c++){
+      const pos = LAYER_OF[r][c];        // 1-6
+      const i = pos-1;                    // index 0-5 dans traits[]
+      if(i>limit) continue;               // pas encore révélé
+      const nature = natureKeyForTrait(traits[i], movingSet && movingSet.has(i));
+      const label = window.CalqueEngine.colorAt(nature, r, c);
+      const x = c*cw, y = r*ch;
+      if(label){
+        ctx.fillStyle = PALETTE[label];
+        ctx.fillRect(x, y, cw-1, ch-1);
+      } else {
+        // nature pas encore reçue : placeholder neutre
+        ctx.strokeStyle = 'rgba(107,107,107,0.4)'; ctx.lineWidth = 1;
+        ctx.strokeRect(x+2, y+2, cw-5, ch-5);
+      }
+    }
+  }
+}
+
+// ---------- bandes latérales : pavage synchronisé au défilement (nouveau) ----------
+let bandLeftAnt, bandLeftPost, bandRightAnt, bandRightPost, bandLeftEl, bandRightEl;
+
+function ensureSideBands(){
+  if(bandLeftEl) return;
+  function makeBand(side){
+    const el = document.createElement('div');
+    el.className = 'side-band ' + side;
+    const inner = document.createElement('div'); inner.className='band-inner';
+    const ant = document.createElement('canvas'); ant.className='ant-canvas';
+    const post = document.createElement('canvas'); post.className='post-canvas';
+    inner.appendChild(ant); inner.appendChild(post);
+    el.appendChild(inner);
+    document.body.appendChild(el);
+    return { el, ant, post };
+  }
+  const L = makeBand('left'); const R = makeBand('right');
+  bandLeftEl = L.el; bandLeftAnt = L.ant; bandLeftPost = L.post;
+  bandRightEl = R.el; bandRightAnt = R.ant; bandRightPost = R.post;
+  window.addEventListener('scroll', updateBandScrollCrossfade, {passive:true});
+  window.addEventListener('resize', updateBandScrollCrossfade);
+}
+
+function resetSideBands(){
+  ensureSideBands();
+  bandLeftEl.classList.add('visible');
+  bandRightEl.classList.add('visible');
+  [bandLeftPost, bandRightPost].forEach(c=>{ c.style.opacity = 0; });
+  [bandLeftAnt, bandRightAnt, bandLeftPost, bandRightPost].forEach(c=>{
+    const ctx = c.getContext('2d');
+    const w = c.width = c.clientWidth*2, h = c.height = c.clientHeight*2;
+    ctx.fillStyle = '#050505'; ctx.fillRect(0,0,w,h);
+  });
+}
+
+function drawBandsProgressive(traits, movingSet, upTo){
+  if(!bandLeftAnt) return;
+  paintAndTrack(bandLeftAnt, ()=> drawPavageTile(bandLeftAnt, traits, movingSet, upTo));
+  paintAndTrack(bandRightAnt, ()=> drawPavageTile(bandRightAnt, traits, movingSet, upTo));
+}
+
+function finalizeBandsPost(derivedTraits){
+  if(!bandLeftPost) return;
+  paintAndTrack(bandLeftPost, ()=> drawPavageTile(bandLeftPost, derivedTraits, new Set(), 5));
+  paintAndTrack(bandRightPost, ()=> drawPavageTile(bandRightPost, derivedTraits, new Set(), 5));
+  updateBandScrollCrossfade();
+}
+
+function updateBandScrollCrossfade(){
+  if(!bandLeftPost) return;
+  const row = document.getElementById('antPostRow');
+  if(!row){ bandLeftPost.style.opacity = 0; bandRightPost.style.opacity = 0; return; }
+  const rect = row.getBoundingClientRect();
+  const vc = window.innerHeight/2;
+  let frac = (vc - rect.top) / Math.max(rect.height,1);
+  frac = Math.max(0, Math.min(1, frac));
+  bandLeftPost.style.opacity = frac;
+  bandRightPost.style.opacity = frac;
+}
+
+// ---------- commentaires de traits mutants (texte original, par position 1-6 et nature) ----------
+// Position 1-2 = Terre, 3-4 = Homme, 5-6 = Ciel ; au sein de chaque paire, le premier trait est la base, le second l'achèvement.
+// ---------- textes de traits spécifiques par hexagramme (composition originale, croisée avec
+// le texte source chinois classique et la traduction anglaise de James Legge, 1882, domaine
+// public — jamais copiée telle quelle, toujours réécrite). Rempli progressivement hexagramme
+// par hexagramme ; à défaut, on retombe sur le commentaire générique par position (LINE_COMMENT).
+const HEXLINES = {
+  43: {
+    1: "Aux orteils, la force s'avance : marcher sans que la puissance suive encore ne mène qu'à l'échec.",
+    2: "Le cri d'alarme résonne jusque dans la nuit : même si des armes se lèvent, rien ici ne doit inquiéter.",
+    3: "La fermeté se lit jusque sur le visage : présage funeste. Mais marcher seul sous la pluie, trempé comme par la colère, ne mérite aucun reproche.",
+    4: "Sans plus de peau sur les cuisses, on avance à peine, comme entraîné. Mener comme on mène un mouton dissiperait le regret — mais la parole, ici, ne trouve pas crédit.",
+    5: "Comme l'amarante arrachée d'un geste ferme sur le chemin du milieu : nulle faute ne s'attache à cette marche.",
+    6: "Nul cri ne s'élève : au bout du chemin, l'issue reste funeste."
+  }
+};
+function hexLineText(kwNum, pos, bit){
+  if(HEXLINES[kwNum] && HEXLINES[kwNum][pos]) return HEXLINES[kwNum][pos];
+  return curLineComment()[pos][bit]; // repli générique tant que l'hexagramme n'a pas son texte propre
+}
+
+const LINE_COMMENT = {"1":{"0":"地之根基，虚空闭合：原本只是一个开口的东西，开始被充满。","1":"地之根基，充实震动：承载整个图形的阳之发端，甘愿让出位置。"},"2":{"0":"受容之地达到极盛：承托图形下部的无声容纳，将要彰显自己。","1":"坚实之地触及它的极限：撑起整座建筑的牢固，正准备改变本性。"},"3":{"0":"在地与人之间的门槛，柔顺积蓄：本性上退让的东西，正准备变得刚硬。","1":"在地与人之间的门槛，刚力摇摆：一向以坚定行事的东西，在转身之前犹豫。"},"4":{"0":"在人的倾听之中，空处被填满：原本只是接受的从容，不久将要彰显自己。","1":"在人的行动之中，充实遇到界限：引领图形的主动，向自身收回。"},"5":{"0":"在智者之位，虚空被充满：一向含蓄地治理的柔顺，充入新的力量。","1":"在智者之位，充实变得中空：从中心治理图形的力量，正准备反转。"},"6":{"0":"在顶端，虚空达到极盛而闭合：最极端的开口，倾向它的反面。","1":"在顶端，充实走完它的路程而破碎：登峰造极的东西，不回转便无法再进一步。"}};
+
+// ---------- traduction anglaise (structure i18n) ----------
+const HEX_KW_EN = {
+1:["Qian","The Creative","Onset","The unbroken line surges forth alone, not yet clothed in form. At this very first degree of the figure, the power already exists in full, yet it has taken on no recognizable shape — it wears no function, no role. This is force in its pure state, before it has given itself a name. This line announces what the five that follow will be: a progression in which the power to act gradually fashions itself a garment, until the whole figure, at its summit, discovers that even the greatest force must learn to hold itself back."],
+2:["Kun","The Receptive","Ground","The soil receives, and form settles into place. Nothing has yet happened, and yet everything is already made possible: the earth of the first line demands nothing, it waits. This is not the passivity of one who gives up, but the patience of one who knows that rightly understood docility carries within it all the fruitfulness to come. The whole figure will unfold from this one quality alone: to welcome before wishing to impose, to settle before presuming to build."],
+3:["Zhun","Difficulty at the Beginning","Germination","The seed struggles beneath the earth of the square. Every birth begins in darkness and resistance: the seed does not yet know the form it will take, it only knows how to push. This line speaks of a difficulty that is not a failure but the very condition of any true beginning — nothing great has ever emerged without first having to break free of what held it back."],
+4:["Meng","Youthful Folly","Apprenticeship","The disciple's ignorance calls the master forth. It is not a weakness to not yet know — it is an opening: the one who does not yet know is precisely the one who can learn. The whole figure turns on this necessary meeting between the inexperience that seeks and the experience that answers — without this first humility, no teaching can take hold."],
+5:["Xu","Waiting","Containment","The water waits beneath the sky for its rightful hour. To wait is not to do nothing: it is to hold one's position with constancy while conditions form elsewhere, beyond the reach of will. This line teaches that haste destroys what only patience can accomplish — the rain will come when heaven and earth are ready to meet, not before."],
+6:["Song","Conflict","Resolution","The discord of opposing forces seeks its way out. Conflict is neither avoided nor sought: it is recognized for what it is, a tension between two movements that cannot, by nature, coexist without friction. The wisdom here is not to win at all costs, but to know when a quarrel deserves to be carried through and when it deserves to be left in time."],
+7:["Shi","The Army","Cadence","Collective discipline falls into step, like a marching troop. No scattered force is worth an organized one: this line says that true power is never a single brilliant gesture, but a patiently maintained order, where each knows his place and the movement of the whole outweighs individual impulse."],
+8:["Bi","Holding Together","Weaving","The union of clans is knotted from below, like the warp thread. What holds together lastingly is woven in discretion, thread by thread, long before the structure becomes visible from outside. True solidarity is never decreed from above: it is built from the base, thread by thread, until it forms a weave that nothing can undo."],
+9:["Xiao Chu","The Taming Power of the Small","Wayfaring","The light rein set upon the great design. Every great project knows moments when only a minor restraint is possible, when one can only gently redirect the course of things without radically changing it. This line teaches the virtue of the modest gesture: it is not yet time to act on a grand scale, it is time to adjust, patiently, what can be adjusted."],
+10:["Lu","Treading","Fullness","Every step placed upon the tiger's tail without wavering. Danger is not always to be avoided — sometimes it must be crossed, provided one walks through it with total attention, without a single misstep. This line says that caution is not fear: it is that exact concentration which allows one to advance where carelessness would be fatal."],
+11:["Tai","Peace","Alliance","Heaven and Earth meet and exchange freely. When what is above consents to descend and what is below consents to rise, communication becomes total and fruitful. This line teaches that lasting prosperity is always born of this reciprocal exchange — never of a single imposed direction, always of a meeting where each gives and receives in turn."],
+12:["Pi","Standstill","Slowness","When communication is severed by the system's refusal. This is not a passing accident but a structural block: the forces that should answer each other have each frozen in their own refusal. This line says that there are moments when nothing is gained by forcing the passage — one must wait for conditions themselves to shift, or withdraw without losing one's virtue in a vain struggle."],
+13:["Tong Ren","Fellowship with Men","Stability","The brotherhood that opens to the world finds its footing. A community is solid only if it does not close in on itself: it is by opening to others, by seeking what connects rather than what divides, that it finds a lasting foundation. This line teaches that the strongest belonging is often born in contact with the outside, not in withdrawal."],
+14:["Da You","Possession in Great Measure","Jolt","Accumulated wealth is measured by its capacity to weather the shock. It is not the quantity possessed that counts, but the solidity of what has been built: true possession withstands trial, while ill-founded abundance collapses at the first blow. This line invites us never to mistake accumulation for true wealth, which proves itself only over time."],
+15:["Qian","Modesty","Alchemy","Self-effacement nourishes the transmutation within the crucible. Nothing truly transforms without some part of the self consenting to dissolve in the process. This line says that humility is not a passive virtue: it is the active condition of all deep transformation, the crucible where the old dissolves so the new may take shape."],
+16:["Yu","Enthusiasm","Momentum","Thunder rises from the earth and sets bodies into motion. There exists an energy that cannot be commanded, that springs forth and carries along of its own accord, without needing to be forced. This line teaches that the true power to gather others never comes from constraint, but from that shared vibration which only sincere enthusiasm can awaken."],
+17:["Sui","Following","Depth","To follow the movement of time requires descending again to dig the source. One cannot follow lastingly without returning, now and then, to what nourishes the movement itself. This line teaches that the truest adaptation is not the most mobile, but the one that knows how to return to its own origin before setting off again."],
+18:["Gu","Work on What Has Been Spoiled","Repair","Setting right the corruption of a worn inheritance. What has been neglected too long ends up demanding demanding work, but this work is not a curse — it is the chance to rebuild on healthier foundations. This line says that a damaged inheritance is lost only if one refuses to attend to it."],
+19:["Lin","Approach","Growth","The benevolent approach of living forces spurs a patient rise. Nothing great is ever won all at once; everything that truly grows does so through successive approaches, each preparing the next. This line teaches that authentic growth is measured in steps, not leaps."],
+20:["Guan","Contemplation","Convergence","Looking into the distance from the tower gathers what was scattered. A broad vision does not scatter attention, it gathers it: it is by rising above that one discovers the invisible links between things that, up close, seemed unrelated. This line says that understanding always precedes the power to act rightly."],
+21:["Shi He","Biting Through","Edge","Cutting away the false to weld together what is true. There are obstacles that cannot be worked around — they must be crossed, bitten through, overcome by a clean decision. This line teaches that clarity sometimes needs hardness to assert itself, and that this hardness, rightly used, is not violence but justice."],
+22:["Bi","Grace","Distillation","Ornament and beauty of form yield, at the extreme, to decision. All beauty has its useful limit: past a certain point, ornament must give way to the necessity of acting. This line reminds us that form serves substance, never the reverse — the moment one encroaches on the other, simplicity must be restored."],
+23:["Bo","Splitting Apart","Mutation","The collapse of the old edifice frees the energy of new growth. What crumbles does not take everything down with it: the ruin of an exhausted form releases the space and energy needed for what follows. This line teaches not to fear the splitting apart of structures grown hollow — it always precedes renewal."],
+24:["Fu","Return","Rebirth","The vital principle returns at the very heart of the deepest night. Nothing is ever truly lost as long as, somewhere, that tiny seed persists which begins again. This line says that the lowest point already contains, in seed, the movement of return — it is precisely in the deepest darkness that light begins to grow once more."],
+25:["Wu Wang","Innocence","Resolution","Acting without artifice dissolves the knots of obstruction by itself. Complication is born almost always of calculation; true simplicity, on the other hand, defuses obstacles before even confronting them. This line teaches that spontaneous uprightness often resolves what the cleverest scheming only tangles further."],
+26:["Da Chu","The Taming Power of the Great","Restraint","The inner accumulation of power confronts the hardness of the terrain. What grows within, unseen, always ends up meeting an outer resistance — and it is this very encounter that reveals and refines the accumulated force. This line says the obstacle is not the enemy of power, but its necessary trial."],
+27:["Yi","Nourishment","Distinction","What nourishes the spirit stands opposed to what divides the views. Not all nourishment elevates equally: some words, some thoughts strengthen, others scatter and weaken. This line invites us to choose what feeds the mind with the same care we choose what feeds the body."],
+28:["Da Guo","Preponderance of the Great","Structure","The ridgepole bends under its own weight. A structure pushed to the extreme of its capacity announces, by its very bending, the moment when it must either break or be relieved. This line teaches us to recognize the warning signs of collapse before it occurs."],
+29:["Kan","The Abysmal","Trial","Navigating water that will not be sounded. Certain depths can never be fully measured in advance — one can only learn to move within them with what means are at hand, never claiming to master them entirely. This line says that true skill before danger is not to eliminate it, but to learn to swim in it."],
+30:["Li","That Which Clings, Fire","Radiance","The clarity of fire clings to what lives, to spread its glow. Nothing shines in a vacuum: all true brightness needs an anchor, a matter to bind itself to in order to unfold. This line teaches that total independence is not an ideal — even the purest light needs something to illuminate."],
+31:["Xian","Influence","Resonance","The subtle emotion of mutual influence, barely perceptible. The deepest bonds between beings are often formed before a single word is spoken, in that quiet register of shared feeling. This line says that the most lasting influence is never the one that imposes itself loudly, but the one that slips, almost unnoticed, between two presences open to each other."],
+32:["Heng","Duration","Permanence","Constancy through time endures the trial of withdrawal. What truly lasts is not what refuses all change, but what knows, when needed, how to withdraw for a time without losing its own direction. This line teaches that true duration includes its own pauses."],
+33:["Dun","Retreat","Permanence","Duration affirms itself by knowing how to withdraw the better to last. Paradoxically, what lasts longest is often what knew, at the right moment, how to leave the stage. This line teaches that strategic withdrawal does not interrupt continuity — it protects it."],
+34:["Da Zhuang","The Power of the Great","Resonance","Influence amplifies until it becomes a force no longer contained. What begins as simple resonance can, if nothing comes to frame it, grow until it escapes all control. This line warns that power without discipline sooner or later turns against the one who wields it."],
+35:["Jin","Progress","Radiance","Brightness rises, like the sun, toward the recognition of noon. Every true ascent follows its own rhythm, like the sun, which never leaps straight to its zenith. This line says that deserved recognition always arrives in its own time, never before, never after."],
+36:["Ming Yi","Darkening of the Light","Trial","Advancing beneath a light deliberately veiled. It is not a matter of extinguishing one's own clarity, but of knowing how to contain it when circumstances make its full brightness dangerous. This line teaches the discipline of one who continues to act rightly, even when no one can yet see it."],
+37:["Jia Ren","The Family","Structure","The ordered rigor of the family cell. No wider structure holds together unless its most intimate cell — the home — is itself ordered and just. This line says that the order of the world always begins with the order of the household."],
+38:["Kui","Opposition","Distinction","The sorting occurs between words that elevate and those that divide. Not every disagreement is a rupture: some oppositions, rightly understood, refine thought rather than breaking it. This line teaches how to distinguish fruitful disagreement from sterile conflict."],
+39:["Jian","Obstruction","Restraint","Patience itself becomes a shield against the terrain. Facing what cannot be crossed head-on, patience is not resignation but an active protection — it preserves energy for the moment when the passage will open. This line says every obstacle holds, in outline, the indication of the right detour."],
+40:["Jie","Deliverance","Resolution","The knots of obstruction come loose, the passage opens. What seemed inextricable ends up, with time and the right tension released at the right moment, coming undone by itself. This line teaches that deliverance rarely comes by force — it comes when pressure finally finds its rightful outlet."],
+41:["Sun","Decrease","Renunciation","Returning to the center demands consenting to lose what encumbered. One returns to the essential only by accepting to let go of what, over time, proved superfluous. This line says not every loss is impoverishment — some decreases are the very condition of the return to what truly matters."],
+42:["Yi","Increase","Mutation","The energy of a fresh growth is released. What truly grows never does so alone: authentic growth releases an energy that benefits more than the one who carries it. This line teaches that true increase is recognized by what it shares, not by what it hoards."],
+43:["Guai","Breakthrough","Distillation","The decision that cuts clean and eliminates the superfluous. There comes a moment when hesitation itself becomes more dangerous than the sharpness of the decision. This line says true breakthrough does not consist in destroying everything, but in precisely removing what, in excess, threatened the whole."],
+44:["Gou","Coming to Meet","Edge","The unforeseen encounter risks as much as it unites. Everything that presents itself without warning carries an ambiguity within it: promise of connection or seed of danger, one never knows which at first. This line teaches the vigilance that is not suspicion, but discernment at the very moment of encounter."],
+45:["Cui","Gathering Together","Convergence","Contemplation is already a silent gathering. Even before bodies come together, minds that share the same outlook are, in a sense, already gathered. This line says true union always begins in the invisible, long before it becomes visible."],
+46:["Sheng","Pushing Upward","Growth","To approach and to grow are a single vertical gesture. There is no real separation between drawing near one's goal and growing toward it — the two movements are one, as the growing stem is already, in seed, the tree to come. This line teaches the continuity between the small present gesture and the great future result."],
+47:["Kun","Oppression","Repair","Nothing is restored without first consenting to lack. There is no true rebirth without first having passed through the real experience of deprivation. This line says that oppression, well endured, is not merely a trial to suffer but a purification that prepares the return of abundance."],
+48:["Jing","The Well","Depth","One only truly follows what one has first drawn from the depths. No resource benefits one who stays on the surface: one must descend, search, truly draw for the well to yield what it holds. This line teaches that depth is the very condition of usefulness."],
+49:["Ge","Revolution","Momentum","The fire beneath the lake dissolves the old skin. Every deep change first requires the old form to dissolve, however uncomfortable that moment of transition may be. This line says the rightest revolution is never gratuitous — it answers a necessity the old form could no longer contain."],
+50:["Ding","The Cauldron","Alchemy","The most discreet form is the one that best gathers the essence. It is not outward brilliance that defines a vessel's worth, but its capacity to preserve and transform what it receives. This line teaches that true value often resides in what seems most modest in appearance."],
+51:["Zhen","The Arousing","Jolt","What remains standing after the shock is what was truly possessed. The shock creates nothing, it reveals: what collapses at the first tremor was never as solid as it seemed. This line says trial is always, in some way, a revealer of truth."],
+52:["Gen","Keeping Still","Stability","Movement halts so that the essential may be seen. Only in stillness do certain things, masked by constant agitation, finally become visible. This line teaches that knowing how to stop is not renouncing action, it is giving oneself the means to see where to act truly."],
+53:["Jian","Development","Slowness","Root, trunk, branch — one step after another straightens the axis. No authentic growth skips a stage: each degree prepares the next, in an order that nothing can reverse without compromising everything. This line says the patience of gradual development is itself a form of strength."],
+54:["Gui Mei","The Marrying Maiden","Alliance","The sealed union binds two unequal orders into a single weave. Not every union is born in perfect equality; some begin in imbalance and must, over time, find their own justice. This line teaches that loyalty over time can repair what the initial conditions had not made fair."],
+55:["Feng","Abundance","Fullness","The hour of full noon, when light casts no more shadow. There exists an instant, at the summit of all plenitude, when nothing remains hidden — but this instant, by its very nature, can only decline afterward. This line teaches us to savor abundance without forgetting it carries its own limit within it."],
+56:["Lu","The Wanderer","Wayfaring","With neither hearth nor home, the livery stands in for the house. When a dwelling is lacking, it is the garment, the bearing, the conduct that must take its place — a dignity no longer dependent on place but on manner of being. This line says the most solid identity is the one carried with oneself, independent of any outer anchor."],
+57:["Xun","The Gentle, Wind","Weaving","The wind penetrates everywhere without a sound, like the weft. The most discreet force is sometimes the most effective: it meets no head-on resistance because it never announces itself as force. This line teaches the power of continuous, silent influence."],
+58:["Dui","The Joyous","Cadence","The clarity of the lake that gathers and holds in common. What gathers without constraint, by the sheer natural attraction of what it offers, creates the most lasting bonds. This line says true community is recognized by the lightness with which it forms."],
+59:["Huan","Dispersion","Resolution","What clashed disperses and turns fluid again. The most rigid blockages end up, given time and the right movement, dispersing on their own. This line teaches that dissolution is not a loss but a return to the fluid state, a prelude to any new form."],
+60:["Jie","Limitation","Containment","The bamboo sets its nodes so the sap will not disperse. Without the limits that punctuate it, growth itself would lose its strength by scattering without direction. This line says well-placed limitation is not a brake on life, but the condition of its vigor."],
+61:["Zhong Fu","Inner Truth","Apprenticeship","The empty center of the heart becomes the place where trust dwells. It is precisely because the heart does not close in on itself, because it remains an open space, that true trust can settle there. This line teaches that the deepest sincerity is born of a welcoming emptiness, not a closed certainty."],
+62:["Xiao Guo","Preponderance of the Small","Germination","The small line overflows its frame. There are moments when only the detail, the measured gesture, can still act — wanting grand action then would be a misjudgment. This line says rightness, in certain circumstances, is found precisely in accepted smallness."],
+63:["Ji Ji","After Completion","Ground","The seam is closed, the stitch is knotted. What is finished always carries within it the seed of what will come undo it — nothing finished is ever eternally finished. This line teaches that true completion includes awareness of its own fragility."],
+64:["Wei Ji","Before Completion","Onset","The passage is open but the weave is not yet woven. Nothing is yet accomplished, but nothing is impossible either: the door remains open to what, patiently, still remains to be built. This line says the unfinished is not a failure — it is the very condition of all that remains to come, the point from which the entire cycle of the 64 figures endlessly begins again."]
+};
+
+const LINE_COMMENT_EN = {
+  1: {
+    1: "At the base of the earth, fullness stirs: the yang onset that carried the whole figure now yields its place.",
+    0: "At the base of the earth, emptiness closes over: what was still an opening begins to fill."
+  },
+  2: {
+    1: "The steadied earth reaches its limit: the solidity that upheld the structure is about to change its nature.",
+    0: "The receptive earth reaches its fullness: the silent welcome that carried the lower figure is about to assert itself."
+  },
+  3: {
+    1: "At the threshold between earth and man, force wavers: what acted through firmness hesitates before turning.",
+    0: "At the threshold between earth and man, suppleness gathers weight: what once yielded by nature is about to harden."
+  },
+  4: {
+    1: "In the action of man, fullness meets its limit: the initiative that led the figure folds back upon itself.",
+    0: "In the listening of man, the hollow fills: the openness that received is about to assert itself."
+  },
+  5: {
+    1: "At the sage's seat, fullness hollows out: the force that governed the figure from its center is about to invert.",
+    0: "At the sage's seat, emptiness fills: the suppleness that governed with discretion gathers a new force."
+  },
+  6: {
+    1: "At the summit, fullness completes its course and breaks: what had culminated cannot go further without turning back.",
+    0: "At the summit, emptiness reaches its fullest extent and closes: the furthest opening turns toward its opposite."
+  }
+};
+
+const TRIGRAMS_EN = [
+  { name:"Kun",  symbol:"☷", nature:"The Receptive",   image:"the Earth",    role:"the mother" },
+  { name:"Zhen", symbol:"☳", nature:"The Arousing",    image:"Thunder",      role:"the eldest son" },
+  { name:"Kan",  symbol:"☵", nature:"The Abysmal",     image:"Water",        role:"the middle son" },
+  { name:"Dui",  symbol:"☱", nature:"The Joyous",      image:"the Lake",     role:"the youngest daughter" },
+  { name:"Gen",  symbol:"☶", nature:"Keeping Still",   image:"the Mountain", role:"the youngest son" },
+  { name:"Li",   symbol:"☲", nature:"That Which Clings", image:"Fire",       role:"the middle daughter" },
+  { name:"Xun",  symbol:"☴", nature:"The Gentle",      image:"Wind",         role:"the eldest daughter" },
+  { name:"Qian", symbol:"☰", nature:"The Creative",    image:"Heaven",       role:"the father" },
+];
+
+// UI strings: static interface text per language
+const UI = {
+  zh: {"eyebrow":"La Livrée d'Hermès","title":"La Livrée d'Hermès——一部 111 页的论著","ctaLire":"在线阅读","ctaLireHref":"../../book-viewer/?read=zh","menuNav":"主菜单","menuTraite":"论著","menuOutils":"工具","menuArticles":"文章","menuLexique":"词汇表","menuAPropos":"关于","menuSoutenir":"支持","readBook":"阅读本书","langBookTitle":"本书语言","dlYiKing":"下载易经译文","dl360":"360 个图案档案","grid":"棋盘","oracleTitle":"占卜","bookTitle":"本书","toolsTitle":"工具","drawBtn":"掷硬币（6 爻）","legendLabel":"爻——传统象征","legendYangFixe":"固定阳爻","legendYangMut":"变阳爻——将要断开","legendYinFixe":"固定阴爻","legendYinMut":"变阴爻——将要充实","emptyState":"点击棋盘上的一格即可查看一卦，<br>或掷硬币得到一次解读——若有变爻，还会显示变爻及其所变之卦。","axisNote":"行 = <b>上</b>卦（0 至 7，自上而下）· 列 = <b>下</b>卦（0 至 7，自左而右）· 编号 = 行×8 + 列","chronoLabel":"时间顺序","kingWenLabel":"King Wen 编号（传统）：","kingWenShort":"King Wen 编号","hexMoreInfo":"进一步了解此卦 →","imageLabel":"象","judgementLabel":"卦辞","navHexagrammes":"六十四卦","navMotif":"创作图案","navUnified":"Unified Patterns","navGalerie":"图库","navMotifsSvg":"SVG 图案","navCymatique":"音流学","navWallpaper":"壁纸","navPrint":"360 图层","navEncodeur":"编码器","navContact":"联系","navAbout":"关于","navLexique":"词汇表","navArticles":"文章","navHexagrammesDesc":"易经 64 卦：每一卦的卦辞、三爻卦与幻方。","navMotifDesc":"以易经的 60 幅图像为基础，组合出属于您自己的织物图案。","navUnifiedDesc":"六十四卦的 64 个图案，可自定义，并可下载高分辨率版本。","navGalerieDesc":"由色调混合生成的统一图案——选中一个图案即可查看其铺排效果。","navMotifsSvgDesc":"下载 SVG 格式的打印图层，按笔画组合分为 4 类。","navCymatiqueDesc":"找出空间频率与您发出的声音最接近的那种铺排。","navWallpaperDesc":"全屏织物壁纸，可随声音变化，也可切换为节奏可调的冥想模式。","navPrintDesc":"抽取并下载可直接付印的打印图层。","navEncodeurDesc":"基于双重参照、安卡十字与提花织机的几何隐写编码。","navContactDesc":"如需合作项目，或订制图案与织物印制，请联系作者。","navAboutDesc":"作者及其著作，处于哲学、数学与应用科学的交汇处。","navLexiqueDesc":"理解 La Livrée d'Hermès 的十个关键概念。","navArticlesDesc":"围绕 La Livrée d'Hermès 的思考与研究。","superior":"上卦","inferior":"下卦","xrefBinome":"二联（翻转）","xrefOppose":"对立（颠倒）","pavageFixed":"铺排——仅固定爻","pavageReprod":"铺排——复现于起始卦之下","traitMutant":"变爻——位置 ","triadTerreBase":"地（起始）","triadTerreFin":"地（极致）","triadHommeBase":"人（起始）","triadHommeFin":"人（极致）","triadCielBase":"天（起始）","triadCielFin":"天（极致）","hexAnt":"变前之卦","hexPost":"变后之卦","movingLines":"变爻：","movingLinesEnd":"——它们是两种情形之间唯一发生变化的爻。","pavageAnt":"铺排——变前情形","pavagePost":"铺排——变后情形","situationTag":"情形将变成什么","copyLink":"复制链接","copied":"已复制","footerNote1":"二进制时间编号（其体系，第 067 页）——名称与卦辞仍是传统易经的，仅作参考。","footerNote2Pre":"铺排：在 144 方阵中的真实转录，由其第 1–6 层计算得出。四套组合——","footerNote2Post":"——现已全部集成。","footerNote3":"一次起卦的结果编码在网址中（<code>?tire=</code>）——复制链接即可原样分享或找回。","yangFixeW":"固定阳爻","yinFixeW":"固定阴爻","yangMutW":"变阳爻","yinMutW":"变阴爻","paletteLabel":"调色板","paletteReset":"重置调色板","positionsGuideToggle":"六个位置的含义","positionsGuide":"<p class=\"positions-guide-title\">六个位置的含义（自下而上）</p><div class=\"positions-guide-item\"><b>初爻——根基。</b>情形的起点。一个开始被提出、而尚未被解决的问题。</div><div class=\"positions-guide-item\"><b>二爻——内在的支撑。</b>下卦的中位，常与自内部支撑人的东西相联——一种信任关系，一份稳定的资源。</div><div class=\"positions-guide-item\"><b>三爻——过渡。</b>处在内在世界与外在世界的交界。位置天然不稳：在犹豫与付诸行动之间的张力。</div><div class=\"positions-guide-item\"><b>四爻——门槛。</b>上卦的开端。进入社会或职业世界，常与主位（五爻）相邻。</div><div class=\"positions-guide-item\"><b>五爻——主位。</b>上卦的中心——整卦中最得正、影响最大的位置。</div><div class=\"positions-guide-item\"><b>上爻——极致。</b>周期的终点。常是一种已到尽头的情形的过度或超越。</div>","newOnSiteHtml":"站点新内容：在<a href=\"../../zh/lexicon/\" style=\"color:var(--gold);\">词汇表</a>中了解项目的关键概念，或阅读延伸这一思路的<a href=\"../../articles.html\" style=\"color:var(--gold);\">文章</a>（法文）。您也可以在一处找到站点的全部<a href=\"../../outils.html\" style=\"color:var(--gold);\">工具</a>与<a href=\"../../la-livree-d-hermes.html\" style=\"color:var(--gold);\">论著</a>。","bookIntro":"La Livrée d'Hermès 是一部哲学与数学之书，可通过下方链接免费阅读。它以幻方的构造及其在提花织物上的转录为中心。","tirageGuide":"<p>易经是一部智慧之书，可用作占卜。若您有具体的问题，请在按下起卦按钮之前先在心中默念。若没有特定问题，这一卦指示的是当下的情形。您可以为多个问题连续起卦——但一次起卦本身，对于您所问之事，已足以给出相应的启示。</p><p>如果您只是想探索各卦及相关图像的含义，可直接选择棋盘上的一格。如需进一步了解这些图像，欢迎阅读本书。</p>","tirageResultat":"<p>易经起卦免费、在线、无需注册。按下“掷硬币（6 爻）”：六次投掷画出一卦，自初爻（下）至上爻（上）。每一爻或阴或阳，或固定或变动。结果显示所得之卦，先是它的 King Wen 编号，再是本站编号、名称、卦辞与象、上下两个三爻卦以及相应的幻方；对每个变爻，还会显示该爻的评注。六爻的评注可在该卦的页面阅读，并有链接“进一步了解此卦”。您也可以直接点击 64 格棋盘上的某一卦。六十四卦的文本也可作为 Word 文档下载（“下载易经译文”）。</p>","sitePre":"本站编号 ","sitePost":"","linkFieldLabel":"此结果的网址","complementLabel":"互补卦（六爻皆变）：King Wen 编号 "},
+  fr: {
+    eyebrow:"La Livrée d'Hermès", title:"La Livrée d'Hermès — traité en 111 pages",
+    ctaLire:"Lire en ligne", ctaLireHref:"../../book-viewer/?read=fr",
+    menuNav:"Menu principal", menuTraite:"Le traité", menuOutils:"Outils", menuArticles:"Articles", menuLexique:"Lexique", menuAPropos:"À propos", menuSoutenir:"Soutenir",
+    readBook:"Lire le livre", langBookTitle:"Langue du livre",
+    dlYiKing:"Télécharger la traduction du Yi-King", dl360:"Archive 360 motifs",
+    grid:"L'échiquier", oracleTitle:"L'oracle", bookTitle:"Le livre", toolsTitle:"Les outils", drawBtn:"Tirer aux pièces (6 traits)",
+    legendLabel:"Traits — symbolique traditionnelle",
+    legendYangFixe:"Yang fixe", legendYangMut:"Yang mutant — va se briser",
+    legendYinFixe:"Yin fixe", legendYinMut:"Yin mutant — va se remplir",
+    emptyState:"Cliquez une case de l'échiquier pour consulter un hexagramme,<br>ou tirez aux pièces pour une lecture — avec, le cas échéant, ses traits mutants et l'hexagramme qui en résulte.",
+    axisNote:'Lignes = trigramme <b>supérieur</b> (0 à 7, haut en bas) · Colonnes = trigramme <b>inférieur</b> (0 à 7, gauche à droite) · N° = ligne×8 + colonne',
+    chronoLabel:"ORDRE CHRONOLOGIQUE", sitePre:"n° ", sitePost:" du site", kingWenLabel:"n° King Wen (traditionnel) : ", kingWenShort:"King Wen n°", complementLabel:"Complément (les six traits changés) : King Wen n° ",
+    hexMoreInfo:"En savoir plus sur cet hexagramme →",
+    imageLabel:"Image", judgementLabel:"Jugement", navHexagrammes:"Hexagrammes", navMotif:"Créer un motif", navUnified:"Unified Patterns", navGalerie:"Galerie", navMotifsSvg:"Motifs SVG", navCymatique:"Cymatique", navWallpaper:"Fond d'écran", navPrint:"Impression", navEncodeur:"Encodeur", navContact:"Contact", navAbout:"À propos", navLexique:"Lexique", navArticles:"Articles",
+    navHexagrammesDesc:"Les 64 hexagrammes du Yi-King : jugement, trigrammes et carré magique pour chacun.",
+    navMotifDesc:"Composez vos propres motifs textiles à partir des 60 images du Yi King.",
+    navUnifiedDesc:"Les 64 motifs des hexagrammes, personnalisables et téléchargeables en haute résolution.",
+    navGalerieDesc:"Patterns unifiés, engendrés par mélange de teintes — sélectionnez un motif pour voir son pavage.",
+    navMotifsSvgDesc:"Téléchargez les calques d'impression en 4 catégories de combinaisons de traits, au format SVG.",
+    navCymatiqueDesc:"Le pavage dont la fréquence spatiale se rapproche le plus du son que vous émettez.",
+    navWallpaperDesc:"Fonds d'écran textiles plein écran, réactifs au son ou en mode méditatif à rythme réglable.",
+    navPrintDesc:"Tirez et téléchargez les calques d'impression, prêts à imprimer.",
+    navEncodeurDesc:"Encodage stéganographique géométrique par double référent, croix ansée et Jacquard.",
+    navContactDesc:"Contactez l'auteur pour un projet ou une commande de motifs et tirages textiles.",
+    navAboutDesc:"L'auteur et son livre, au croisement de la philosophie, des mathématiques et des sciences appliquées.",
+    navLexiqueDesc:"Dix notions clés pour comprendre La Livrée d'Hermès.",
+    navArticlesDesc:"Réflexions et recherches autour de La Livrée d'Hermès.",
+    superior:"Supérieur", inferior:"Inférieur",
+    xrefBinome:"Binôme (retourné)", xrefOppose:"Opposé (inversé)",
+    pavageFixed:"Pavage — traits fixes uniquement", pavageReprod:"Pavage — reproduit sous le départ",
+    traitMutant:"Trait mutant — position ", triadTerreBase:"Terre (base)", triadTerreFin:"Terre (achèvement)",
+    triadHommeBase:"Homme (base)", triadHommeFin:"Homme (achèvement)", triadCielBase:"Ciel (base)", triadCielFin:"Ciel (achèvement)",
+    hexAnt:"Hexagramme antérieur", hexPost:"Hexagramme postérieur",
+    movingLines:"Traits mutants : ", movingLinesEnd:" — ce sont les seuls traits qui basculent entre les deux situations.",
+    pavageAnt:"Pavage — situation antérieure", pavagePost:"Pavage — situation postérieure",
+    situationTag:"Ce que devient la situation",
+    copyLink:"Copier le lien", linkFieldLabel:"Adresse de ce résultat", copied:"Copié",
+    footerNote1:"Numérotation chronologique binaire (votre système, p.067) — le nom et le jugement restent ceux du Yi-king traditionnel, à titre de repère.",
+    footerNote2Pre:"Pavage : transcription réelle en carré de 144, calculée à partir de vos calques 1-6. Les quatre jeux — ", footerNote2Post:" — sont désormais tous intégrés.",
+    footerNote3:'Un tirage effectué est encodé dans l\'URL (<code>?tire=</code>) — copiez le lien pour le partager ou le retrouver tel quel.',
+    yangFixeW:"Yang fixe", yinFixeW:"Yin fixe", yangMutW:"Yang mutant", yinMutW:"Yin mutant",
+    paletteLabel:"Palette", paletteReset:"Réinitialiser la palette",
+    positionsGuideToggle:"Signification des 6 positions",
+    positionsGuide:'<p class="positions-guide-title">Signification des 6 positions (du bas vers le haut)</p>'
+      + '<div class="positions-guide-item"><b>1er trait — La base.</b> Le point de départ de la situation. Une question qui commence à se poser plutôt qu\'à se résoudre.</div>'
+      + '<div class="positions-guide-item"><b>2e trait — Le soutien intérieur.</b> La position centrale du trigramme inférieur, souvent associée à ce qui vous porte de l\'intérieur — une relation de confiance, une ressource stable.</div>'
+      + '<div class="positions-guide-item"><b>3e trait — La transition.</b> À la frontière entre le monde intérieur et le monde extérieur. Position instable par nature : la tension entre l\'hésitation et le passage à l\'action.</div>'
+      + '<div class="positions-guide-item"><b>4e trait — Le seuil.</b> Le début du trigramme supérieur. L\'entrée dans le monde social ou professionnel, souvent aux côtés direct de la position dirigeante (5e trait).</div>'
+      + '<div class="positions-guide-item"><b>5e trait — Le dirigeant.</b> Le centre du trigramme supérieur — la position la plus juste et la plus influente de l\'hexagramme.</div>'
+      + '<div class="positions-guide-item"><b>6e trait — L\'achèvement.</b> La fin du cycle. Souvent l\'excès ou le dépassement d\'une situation arrivée à son terme.</div>',
+    newOnSiteHtml:"Nouveau sur le site : découvrez les notions clés du projet dans le <a href=\"../../lexique.html\" style=\"color:var(--gold);\">lexique</a>, ou lisez les <a href=\"../../articles.html\" style=\"color:var(--gold);\">articles</a> qui prolongent la démarche. Retrouvez aussi tous les <a href=\"../../outils.html\" style=\"color:var(--gold);\">outils</a> du site et <a href=\"../../la-livree-d-hermes.html\" style=\"color:var(--gold);\">le traité</a> en un seul endroit.",
+    bookIntro:"La Livrée d'Hermès est un livre de philosophie et de mathématiques, disponible en accès libre au lien ci-dessous. Il est centré sur la construction des carrés magiques et leur transcription en tissage Jacquard.",
+    tirageResultat:'<p>Le tirage du Yi King est gratuit, en ligne et sans inscription. Appuyez sur « Tirer aux pièces (6 traits) » : six lancers dessinent un hexagramme, du premier trait (en bas) au sixième (en haut). Chaque trait est yin ou yang, fixe ou mutant. Le résultat affiche l\'hexagramme tiré avec son numéro King Wen puis son numéro du site, son nom, son jugement et son image, ses deux trigrammes et le carré magique associé ; pour chaque trait mutant, il affiche aussi le commentaire de ce trait. Les commentaires des six traits se lisent sur la page de l\'hexagramme, par le lien « En savoir plus sur cet hexagramme ». Vous pouvez aussi cliquer directement un hexagramme sur l\'échiquier des 64. Le texte des 64 hexagrammes se télécharge aussi en document Word (« Télécharger la traduction du Yi-King »).</p>',
+    tirageGuide:'<p>Le Yi King est un livre de sagesse qui peut s\'utiliser comme un oracle. Si vous avez une question précise, intériorisez-la avant d\'appuyer sur Tirage. Sans question particulière, le tirage indique la situation du moment. Vous pouvez enchaîner plusieurs tirages pour plusieurs questions — mais un seul tirage se suffit déjà à lui-même pour le message qui correspond à votre consultation.</p>'
+      + '<p>Si vous souhaitez simplement explorer la signification des hexagrammes et des images en corrélation, sélectionnez directement une case de l\'échiquier. Pour plus d\'informations sur les images, n\'hésitez pas à lire le livre.</p>'
+  },
+  en: {
+    eyebrow:"La Livrée d'Hermès", title:"La Livrée d'Hermès — a treatise in 111 pages",
+    ctaLire:"Read online", ctaLireHref:"../../book-viewer/?read=en",
+    menuNav:"Main menu", menuTraite:"The treatise", menuOutils:"Tools", menuArticles:"Articles", menuLexique:"Lexicon", menuAPropos:"About", menuSoutenir:"Support",
+    readBook:"Read the book", langBookTitle:"Book language",
+    dlYiKing:"Download the Yi-King translation", dl360:"360-motifs archive",
+    grid:"The grid", oracleTitle:"The oracle", bookTitle:"The book", toolsTitle:"The tools", drawBtn:"Cast the coins (6 lines)",
+    legendLabel:"Lines — traditional symbolism",
+    legendYangFixe:"Fixed yang", legendYangMut:"Moving yang — about to break",
+    legendYinFixe:"Fixed yin", legendYinMut:"Moving yin — about to fill",
+    emptyState:"Click a square on the board to consult a hexagram,<br>or cast the coins for a reading — with, where relevant, its moving lines and the hexagram that results.",
+    axisNote:'Rows = <b>upper</b> trigram (0 to 7, top to bottom) · Columns = <b>lower</b> trigram (0 to 7, left to right) · No. = row×8 + column',
+    chronoLabel:"CHRONOLOGICAL ORDER", sitePre:"site no. ", sitePost:"", kingWenLabel:"King Wen no. (traditional): ", kingWenShort:"King Wen no. ", complementLabel:"Complement (all six lines changed): King Wen no. ",
+    hexMoreInfo:"More about this hexagram →",
+    imageLabel:"Image", judgementLabel:"Judgment", navHexagrammes:"Hexagrams", navMotif:"Create a motif", navUnified:"Unified Patterns", navGalerie:"Gallery", navMotifsSvg:"SVG Patterns", navCymatique:"Cymatics", navWallpaper:"Wallpaper", navPrint:"Printing", navEncodeur:"Encoder", navContact:"Contact", navAbout:"About", navLexique:"Glossary", navArticles:"Articles",
+    /* TODO Claude Code (draft, à valider) : traductions EN des descriptions de nav-tiles */
+    navHexagrammesDesc:"The 64 hexagrams of the Yi-King: judgment, trigrams and magic square for each.",
+    navMotifDesc:"Compose your own textile motifs from the 60 images of the Yi King.",
+    navUnifiedDesc:"The 64 motifs of the hexagrams, customizable and downloadable in high resolution.",
+    navGalerieDesc:"512 distinct grids (256 tilings), generated by hue blending — select a motif to see its tiling.",
+    navMotifsSvgDesc:"Download the print layers in 4 categories of line combinations, in SVG format.",
+    navCymatiqueDesc:"The tiling whose spatial frequency comes closest to the sound you make.",
+    navWallpaperDesc:"Full-screen textile wallpapers, sound-reactive or in a meditative mode with adjustable pace.",
+    navPrintDesc:"Pull and download the print layers, ready to print.",
+    navEncodeurDesc:"Geometric steganographic encoding by double referent, ankh and Jacquard.",
+    navContactDesc:"Contact the author for a project or a commission of motifs and textile prints.",
+    navAboutDesc:"The author and his book, at the crossing of philosophy, mathematics and applied sciences.",
+    navLexiqueDesc:"Ten key notions for understanding La Livrée d'Hermès.",
+    navArticlesDesc:"Reflections and research around La Livrée d'Hermès.",
+    superior:"Upper", inferior:"Lower",
+    xrefBinome:"Binomial (flipped)", xrefOppose:"Opposite (inverted)",
+    pavageFixed:"Tiling — fixed lines only", pavageReprod:"Tiling — reproduced below the starting hexagram",
+    traitMutant:"Moving line — position ", triadTerreBase:"Earth (base)", triadTerreFin:"Earth (completion)",
+    triadHommeBase:"Man (base)", triadHommeFin:"Man (completion)", triadCielBase:"Heaven (base)", triadCielFin:"Heaven (completion)",
+    hexAnt:"Hexagram before", hexPost:"Hexagram after",
+    movingLines:"Moving lines: ", movingLinesEnd:" — these are the only lines that shift between the two situations.",
+    pavageAnt:"Tiling — situation before", pavagePost:"Tiling — situation after",
+    situationTag:"What the situation becomes",
+    copyLink:"Copy link", linkFieldLabel:"Address of this result", copied:"Copied",
+    footerNote1:"Chronological binary numbering (your own system, p.067) — the name and judgment remain those of the traditional I Ching, as a reference point.",
+    footerNote2Pre:"Tiling: a true transcription into a square of 144, calculated from your layers 1-6. All four sets — ", footerNote2Post:" — are now fully integrated.",
+    footerNote3:'A completed casting is encoded in the URL (<code>?tire=</code>) — copy the link to share it or find it again exactly as it was.',
+    yangFixeW:"Fixed yang", yinFixeW:"Fixed yin", yangMutW:"Moving yang", yinMutW:"Moving yin",
+    paletteLabel:"Palette", paletteReset:"Reset the palette",
+    positionsGuideToggle:"Meaning of the 6 positions",
+    positionsGuide:'<p class="positions-guide-title">Meaning of the 6 positions (bottom to top)</p>'
+      + '<div class="positions-guide-item"><b>1st line — The base.</b> The starting point of the situation. A question beginning to arise rather than to resolve.</div>'
+      + '<div class="positions-guide-item"><b>2nd line — Inner support.</b> The central position of the lower trigram, often associated with what carries you from within — a trusted relationship, a stable resource.</div>'
+      + '<div class="positions-guide-item"><b>3rd line — The transition.</b> At the border between the inner and outer worlds. Unstable by nature: the tension between hesitation and taking action.</div>'
+      + '<div class="positions-guide-item"><b>4th line — The threshold.</b> The start of the upper trigram. The entry into the social or professional world, often directly beside the ruling position (5th line).</div>'
+      + '<div class="positions-guide-item"><b>5th line — The ruler.</b> The center of the upper trigram — the most correct and influential position of the hexagram.</div>'
+      + '<div class="positions-guide-item"><b>6th line — Completion.</b> The end of the cycle. Often excess, or the overshooting of a situation that has run its course.</div>',
+    newOnSiteHtml:"New to the site? The project's key notions are explained in the <a href=\"../../en/lexicon/\" style=\"color:var(--gold);\">lexicon</a>, and the <a href=\"../../articles.html\" style=\"color:var(--gold);\">articles</a> (in French) take the approach further. All the site's <a href=\"../../outils.html\" style=\"color:var(--gold);\">tools</a> and <a href=\"../../en/book/\" style=\"color:var(--gold);\">the treatise</a> are also gathered in one place.",
+    bookIntro:"La Livrée d'Hermès is a book of philosophy and mathematics, freely available at the link below. It is centered on the construction of magic squares and their transcription into Jacquard weaving.",
+    tirageResultat:'<p>The Yi King draw is free, online and needs no sign-up. Press “Cast the coins (6 lines)”: six casts build a hexagram, from the first line (bottom) to the sixth (top). Each line is yin or yang, fixed or changing. The result shows the hexagram drawn with its King Wen number, then its number on this site, its name, judgement and image, its two trigrams and the associated magic square; for each moving line it also shows that line’s comment. The comments on all six lines are on the hexagram’s page, through the “More about this hexagram” link. You can also click any hexagram on the board of 64. The text of the 64 hexagrams can also be downloaded as a Word document (“Download the Yi-King translation”).</p>',
+    tirageGuide:'<p>The Yi Jing is a book of wisdom that can be used as an oracle. If you have a specific question, hold it in mind before pressing Cast. Without a particular question, the casting shows the situation of the moment. You can chain several castings for several questions — but a single casting is already enough on its own for the message that corresponds to your consultation.</p>'
+      + '<p>If you simply want to explore the meaning of the hexagrams and their related images, select a square on the board directly. For more information about the images, feel free to read the book.</p>'
+  }
+};
+
+const LANG_STORAGE_KEY = 'lldh-lang';
+function initialLang(){
+  let stored = null;
+  try{ stored = localStorage.getItem(LANG_STORAGE_KEY); }catch(e){}
+  // Français par défaut, quelle que soit la langue du navigateur : l'adresse /
+  // est la page française, sa jumelle anglaise est /en/ (hreflang, voir
+  // scripts/langues.js). L'ancienne détection par navigator.languages servait
+  // l'anglais aux robots anglophones — Googlebot compris — sous une page
+  // déclarée française, titre et description en français : une seule adresse
+  // pour deux langues, et des signaux contradictoires. L'anglais reste à un
+  // clic (boutons FR/EN, mémorisés) ou par /?lang=en, lien donné par /en/.
+  return (stored === 'fr' || stored === 'en') ? stored : 'fr';
+}
+let LANG = 'zh'; // page zh-Hans (scripts/build-outils-langues.js)
+function t(key){ return (UI[LANG] && UI[LANG][key]!==undefined) ? UI[LANG][key] : UI.fr[key]; }
+function curHexKW(){ return LANG==='en' ? HEX_KW_EN : HEX_KW; }
+function curLineComment(){ return LANG==='en' ? LINE_COMMENT_EN : LINE_COMMENT; }
+function curTrigrams(){ return LANG==='en' ? TRIGRAMS_EN : TRIGRAMS; }
+// L'Image n'existe pour l'instant qu'en français (texte original) ; les autres langues
+// retombent sur le français en attendant leur traduction propre.
+const IMAGE_EN = {
+1:"Heaven moves without ceasing above Heaven: the unbroken line twice over, the same force twice, one carrying the other without ever faltering. Nothing here limits the movement; nothing stops it. This is the image of pure vigor, the kind that knows no rest because it has not yet met what could resist it. The sage who contemplates this figure does not see an invitation to agitation, but a model: just as Heaven turns without interruption, the noble one never stops strengthening himself — not through occasional effort, but through a discipline as continuous as the movement of the stars.",
+2:"Earth carries and nourishes without distinction: it does not choose what it supports, it supports everything. The broken line twice over, the same openness twice, one welcoming the other without ever closing. This is the image of pure capacity — not the one that acts first, but the one that makes possible the action of all that comes to it. The sage who contemplates this figure understands that generosity needs no brilliance: thus the noble one welcomes all beings with generous virtue, as vast as the soil that refuses no seed.",
+3:"Cloud and Thunder: the image of initial difficulty. Above, water not yet rain; below, the shock that seeks its way without yet finding it. Nothing flows freely, everything searches, everything hesitates at the edge of its own birth. This is the figure of a cluttered beginning, one that must clear itself a path before even knowing where it leads. Thus the noble one, faced with initial disorder, forces nothing: he brings order by patiently weaving the threads together, strand by strand, without yielding to impatience for the outcome.",
+4:"At the foot of the mountain a spring wells up: the image of youthful folly. The water is there, lively, but it does not yet know where to flow; it has strength without direction. This is the portrait of inexperience, not as a flaw but as a state — the state before learning, when energy overflows without discernment. Thus the noble one, recognizing this figure in himself or in another, does not despise ignorance: he nourishes his character through resolute action, knowing that the spring, well guided, will become a river.",
+5:"Clouds rise above Heaven: the image of waiting. Everything is in place for the rain to fall, and yet it does not fall yet — the moment is not ripe. This is the figure of silent preparation, one that does not force the hour but lets it come. Thus the noble one eats and drinks, joyful and serene, while awaiting his hour: he does not exhaust himself trying to hasten what has its own rhythm, he nourishes his strength for the moment it will be needed.",
+6:"Heaven and Water move apart in opposite directions: the image of conflict. One rises, the other descends; their very natures separate them, and no surface compromise can reunite them. This is the figure of fundamental opposition, one that is not resolved by good will alone. Thus the noble one, at the very start of any undertaking, weighs its end: he does not enter a dispute without having measured, in advance, how far this path may lead him.",
+7:"Within the Earth, Water lies hidden: the image of the army. Strength exists, but does not display itself — it holds itself ready, invisible, disciplined beneath a calm surface. This is the figure of contained power, one that needs no show to be real. Thus the noble one increases his people through tolerant generosity: true authority is never imposed through displayed force, but built through constancy and restraint.",
+8:"Upon the Earth, Water: the image of holding together. Water takes the shape of the ground, nestles into it, spreads without ever fighting it — union without friction, mutual support. This is the figure of natural alliance, one that is not forced but recognized. Thus the ancient kings gathered the distant kingdoms and honored their princes: lasting solidarity is never born of constraint, but of the mutual recognition of what each brings to the other.",
+9:"Wind moves above Heaven: the image of the small's taming power. Wind lacks the might of thunder or the mass of a mountain — it acts through gentle insistence, through repeated touch rather than shock. This is the figure of discreet influence, one that restrains without constraining. Thus the noble one refines the features of his inner culture: when the greater force is not yet called for, it is through the patient refinement of detail that one prepares what is to come.",
+10:"Above, Heaven; below, the Lake: the image of treading. Each thing keeps its proper place — heaven remains above, the lake below — and it is this respected order that makes walking possible without danger. This is the figure of the right distance, one that allows advance even near what could bite. Thus the noble one distinguishes high from low, and steadies the resolve of the people: each step placed with discernment, even upon the tiger's tail, becomes a safe step.",
+11:"Heaven and Earth unite: the image of peace. What should, by nature, remain separate — high and low — meets here and communicates freely, with no obstacle between them. This is the figure of accomplished harmony, where each force finds its complement rather than its adversary. Thus the sovereign shapes the way of Heaven and Earth and comes to the aid of all beings: peace is not the absence of movement, but exchange become fluid between forces that answer one another.",
+12:"Heaven and Earth do not communicate: the image of standstill. What is above stays above, what is below stays below, and nothing circulates between them any longer — each closes in on its own nature. This is the figure of sterile rupture, where even the mightiest forces exhaust themselves for lack of exchange. Thus the noble one withdraws into his own virtue to escape danger: when the time no longer allows fruitful action, wisdom consists in preserving what is essential rather than wearing oneself out against a wall.",
+13:"Heaven and Fire join together: the image of fellowship with others. The flame rises toward heaven, seeking its own nature, and in this shared movement a kinship appears between things that nonetheless remain distinct. This is the figure of brotherhood founded on a shared direction rather than on uniformity. Thus the noble one distinguishes species and classifies categories: true community does not deny differences, it recognizes them in order to better bring them into harmony.",
+14:"Fire at the summit of Heaven: the image of great possession. Light, carried to the very highest point, illuminates everything without exception — nothing remains in shadow beneath such a blaze. This is the figure of visible abundance, one that shines so brightly it compels responsibility. Thus the noble one curbs evil and exalts good, obeying the favor of Heaven: to possess much is never neutral, it obliges one to discern what to nourish and what to cut away.",
+15:"Within the Earth stands the mountain: the image of modesty. What is highest here allows itself to be contained by what surrounds it, never seeking to dominate the landscape by height alone. This is the figure of greatness that effaces itself willingly. Thus the noble one reduces what is excessive and increases what is lacking, weighing all things with equity: modesty is not smallness, it is strength secure enough in itself that it need not show itself.",
+16:"Thunder bursts forth from the Earth: the image of enthusiasm. Contained energy suddenly releases, and this eruption sets everything around it into motion — nothing remains still before such a burst. This is the figure of contagious momentum, one that carries others along without needing to force them. Thus the ancient kings honored merit through music and virtue: well-directed enthusiasm becomes the gentlest and most powerful force for gathering wills together.",
+17:"In the midst of the Lake, Thunder: the image of following. The movement that rumbles in the depths lets itself be carried by what surrounds it rather than forcing its own path — it follows the contour of the lake instead of breaking it. This is the figure of adapting to another's rhythm. Thus the noble one, at dusk, returns home to rest: to follow is not to submit, it is to recognize the moment when action must yield to rest, as day yields to night.",
+18:"Beneath the mountain, Wind: the image of work on what has been spoiled. Wind rushes into the mountain's fissures, revealing what, over time, has grown corrupt and awaits redress. This is the figure of necessary repair, one that can no longer be postponed. Thus the noble one rouses the people and nourishes their virtue: faced with what is spoiled, the task is not to condemn the past, but to roll up one's sleeves and restore what can still be restored.",
+19:"Above the Lake, the Earth: the image of approach. The earth leans toward the water, drawing near without ever fully dominating it — a movement of gradual approach, never abrupt. This is the figure of benevolence that advances step by step. Thus the noble one teaches without tiring and embraces the people without limit: truly approaching someone requires this patience that never forces the encounter.",
+20:"Wind travels across the Earth: the image of contemplation. The wind touches every corner of the ground without lingering long anywhere — a gaze that embraces widely rather than a gesture that dwells. This is the figure of observation that precedes action. Thus the ancient kings visited the regions, observed the people, and established their teaching: before acting on the world, one must first learn to see it as it is, without haste or bias.",
+21:"Thunder and Lightning unite: the image of biting through. Shock and light strike together, one revealing what the other breaks — nothing can hide for long beneath such a union of force and clarity. This is the figure of the decisive cut illuminated by truth. Thus the ancient kings made punishments clear and kept the laws watchful: cutting rightly first requires seeing rightly.",
+22:"Beneath the mountain, Fire: the image of grace. The flame lights the mountain's flanks without ever claiming to equal its height — an adornment that respects what it reveals rather than dominating it. This is the figure of ornament in service of substance. Thus the noble one sheds light on the many affairs of the day, yet never presumes to settle disputes by appearances alone: grace serves to reveal, never to judge.",
+23:"The mountain rests upon the Earth: the image of splitting apart. What seemed most solid — the mountain's own mass — is in fact only sustained by a base that can give way. This is the figure of collapse awaiting whoever neglects its foundations. Thus the great secure what lies below, that their own house may find rest: before building higher, one must always strengthen what carries the weight.",
+24:"Thunder within the Earth: the image of return. The vital force, buried deep in winter, has not vanished — it waits, invisible, for the moment to rise again. This is the figure of renewal hidden within apparent stillness. Thus the ancient kings, at the solstice, closed the passes; merchants and travelers no longer moved about: there are moments when the greatest act is to hasten nothing, letting the return accomplish itself.",
+25:"Beneath Heaven, Thunder travels on: the image of innocence. Movement follows its course beneath the vast celestial expanse, without calculation or detour, with the simplicity of something that has nothing to hide. This is the figure of upright, spontaneous, unfeigned action. Thus the ancient kings, rich in virtue and attuned to the season, nourished the ten thousand beings: innocence is not naivety, it is the perfect alignment between intention and gesture.",
+26:"Within Heaven, the mountain: the image of the great's taming power. A considerable power holds itself contained, restrained by something that, without matching its size, can nonetheless check it. This is the figure of great force accepting to be disciplined. Thus the noble one keeps in memory the words and deeds of the ancients: true greatness is proven not only by what it deploys, but by what it accepts to contain.",
+27:"Beneath the mountain, Thunder: the image of nourishment. Movement stirs at the base of what is stable, as the jaw stirs beneath the still face — a reminder that even the greatest stability depends on what nourishes it from below. Thus the noble one watches over his words and measures his food and drink: what enters us, through the mouth or through words, shapes what we become.",
+28:"The Lake submerges the wood: the image of the great in excess. Water rises above what should normally contain it — a load too heavy for the structure that bears it, ready to give way under its own weight. This is the figure of the extreme burden. Thus the noble one, standing alone and unafraid, may leave the world without bitterness: there are moments when the load exceeds what any support can bear, and the only dignity left is to face it without complaint.",
+29:"Water comes and comes again: the image of the abysmal doubled. Danger repeats, wave after wave, never offering complete respite — yet water itself, in its constant motion, always finds its own level. This is the figure of repeated trial that forges constancy. Thus the noble one steadily practices virtue and teaches the ways of things: facing danger that returns, only repeated practice, in turn, builds mastery.",
+30:"Brightness, and brightness again: the image of Fire that clings. Light never shines alone — it needs something to hold onto in order to keep radiating, just as flame needs wood. This is the figure of brilliance dependent on a support. Thus the great man, through his unbroken radiance, illuminates the four horizons: to shine lastingly requires staying attached to what nourishes one's own light.",
+31:"On the mountain, a Lake: the image of influence. Water rests upon the height, settling into it without forcing it, and it is this mutual receptiveness that lets influence circulate between the two. This is the figure of shared sensitivity, even before words intervene. Thus the noble one welcomes emptiness into himself, that he may receive others: to influence begins always with knowing how to let oneself be touched.",
+32:"Thunder and Wind: the image of duration. Two movements different by nature join here without contradicting one another, each reinforcing the other in shared constancy. This is the figure of perseverance that does not wear out. Thus the noble one stands firm without changing direction: to last is not to resist all change, it is to find the movement that can repeat itself indefinitely without betraying itself.",
+33:"Beneath Heaven, the mountain: the image of retreat. Heaven gradually distances itself from the mountain, taking its leave without hostility, simply out of the need to preserve its own movement. This is the figure of dignified withdrawal, never shameful flight. Thus the noble one keeps small men at a distance — not out of hatred, but out of dignity: to withdraw in time is not weakness, it is the wisdom of one who knows when staying would cost more than leaving.",
+34:"Thunder above Heaven: the image of the great's power. Considerable force rises to the very highest point, visible to all, capable of shaking whatever lies in its path. This is the figure of power at its peak, one that must learn to master itself precisely because it could sweep everything away. Thus the noble one walks no path but those in keeping with right conduct: great force without proper measure becomes its own ruin.",
+35:"The Sun rises above the Earth: the image of progress. Light gains ground, degree by degree, without a single abrupt leap — a rising movement as sure as it is natural. This is the figure of deserved advancement. Thus the noble one, of his own accord, brings his bright virtue into the light: true progress is never claimed, it simply manifests itself to whoever knows how to wait for daybreak.",
+36:"Light descends into the Earth: the image of darkening. What should shine finds itself buried, forced to veil its own brightness in order to survive intact. This is the figure of clarity that must, for a time, conceal itself to endure. Thus the noble one leads the multitude by veiling his own clarity, while remaining lucid within: there are eras when showing one's full light would be a mistake — wisdom then lies in remaining just, in silence.",
+37:"Wind is born of Fire: the image of the family. Inner warmth engenders a movement that spreads outward — what begins at the hearth always ends up radiating elsewhere. This is the figure of domestic influence shaping the wider world. Thus the noble one grounds his words in substance, and his conduct in constancy: what is lived within the intimacy of the home becomes, sooner or later, what one carries everywhere else.",
+38:"Above, Fire; below, the Lake: the image of opposition. Fire rises, water falls — two natures that live side by side without ever merging, each faithful to its own direction. This is the figure of assumed difference without total rupture. Thus the noble one, within what is shared, discerns what differs: recognizing an opposition does not require destroying it — one can coexist with what contradicts us without pretending to erase it.",
+39:"On the mountain, Water: the image of obstruction. Water meets the slope and cannot advance directly — it must go around, seek another path, slow its natural course. This is the figure of difficulty that imposes a detour. Thus the noble one turns back upon himself and shapes his own virtue: when the outer obstacle cannot be forced, it becomes the occasion to work on what, within, can still grow.",
+40:"Thunder and Rain arise: the image of deliverance. The tension built up in the air is finally released, the storm breaks and purifies what it crosses — a resolution that soothes rather than destroys. This is the figure of relief after constraint. Thus the noble one forgives faults and shows clemency toward wrongs: true deliverance does not stop at oneself, it extends also to those still held captive by their own mistakes.",
+41:"Beneath the mountain, the Lake: the image of decrease. The water below evaporates toward the height, seeming to impoverish itself to nourish what towers over it — a loss that, in truth, serves a wider balance. This is the figure of renunciation that benefits something greater than oneself. Thus the noble one restrains his anger and contains his desires: decreasing what is excessive in oneself is often the condition for something else to grow.",
+42:"Wind and Thunder: the image of increase. Two forces reinforce one another, wind amplifying thunder and thunder giving wind its full measure — a growth that feeds on encounter rather than isolation. Thus the noble one, seeing good, moves toward it; having a fault, he corrects it: true increase is never limited to accumulating, it consists in correcting oneself and growing together.",
+43:"The Lake rises above Heaven: the image of breakthrough. Water, carried higher than what should normally contain it, threatens to overflow — an extreme tension that calls for a clear, irreversible decision. This is the figure of resolution that can wait no longer. Thus the noble one spreads his bounty downward, never resting on virtue alone: cutting decisively must always be accompanied by generosity toward those the decision affects.",
+44:"Beneath Heaven, Wind: the image of coming to meet. Wind travels through space without having been summoned, touching everything in its path — an encounter that imposes itself rather than being planned. This is the figure of the unforeseen that must be welcomed with discernment. Thus the sovereign, through his decrees, instructs the four horizons: what comes to meet us uninvited deserves to be examined before being accepted or turned away.",
+45:"The Lake rises above the Earth: the image of gathering together. Water accumulates and forms a shared expanse, gathering into one place what, scattered, would have had neither strength nor face. This is the figure of convergence that gives substance to the many. Thus the noble one repairs his weapons to guard against the unforeseen: gathering is not enough, one must also prepare to protect what has been gathered.",
+46:"Within the Earth, wood grows: the image of pushing upward. The seed, unseen beneath the surface, patiently pushes toward the light without ever skipping a stage — a growth slow but unstoppable. This is the figure of ascent earned through constancy. Thus the noble one, yielding to virtue, accumulates the small to reach what is high and great: nothing that truly grows skips a step, everything is built layer upon layer.",
+47:"The Lake is without water: the image of oppression. What should nourish and sustain has dried up, leaving behind a glaring lack where abundance was expected. This is the figure of exhaustion that tests the true nature of the one who endures it. Thus the noble one stakes his life to accomplish his purpose: it is precisely in lack that what one truly values is revealed, to the point of being ready to risk everything for it.",
+48:"Upon the wood, Water: the image of the well. Water remains accessible to all who come to draw from it, inexhaustible as long as one knows where to lower the bucket — a shared resource that use never truly depletes. This is the figure of the common good that endures. Thus the noble one comforts the people and urges them toward mutual aid: what truly nourishes a community belongs to no one in particular, it only passes through the hands of those who know how to draw from it.",
+49:"Within the Lake, Fire: the image of revolution. Flame burns beneath the water's surface, two natures that cannot coexist without one eventually transforming the other — a confrontation that necessarily leads to a change of state. Thus the noble one sets the calendar in order and makes the seasons clear: true revolution does not destroy for destruction's sake, it reorders what the old time had left confused.",
+50:"Upon the wood, Fire: the image of the cauldron. Flame transforms raw matter into something nourishing, refined, usable — a vessel that contains the transformation without being consumed by it. This is the figure of culture that refines without destroying. Thus the noble one steadies his destiny by making it upright: as the cauldron gives shape to what it receives, each person shapes their own destiny by what they choose to let cook within it.",
+51:"Thunder doubled: the image of shock. The blow strikes twice, one echoing the other, and what remains standing after such a jolt finally reveals its true solidity. This is the figure of trial that tests without destroying what is truly well-founded. Thus the noble one, in fear and trembling, examines and cultivates his own conduct: the outer shock, however brutal, can become the occasion for a salutary inner reckoning.",
+52:"Mountains joined together: the image of stillness. Two stable masses rest one upon the other, one reinforcing the stillness of the other — a halt that is not paralysis but foundation. This is the figure of rest that makes clarity possible. Thus the noble one lets no thought stray beyond the place he occupies: stopping in the right place, without letting the mind wander beyond the task at hand, is the condition for all true vision.",
+53:"On the mountain, a tree: the image of gradual development. The tree grows slowly, root after root, ring after ring, never skipping a single stage of its growth — a patience written into the wood itself. Thus the noble one establishes himself in worthy virtue and improves the ways of the world: true development, like that of the tree on the slope, is measured in years, not days.",
+54:"Above, Thunder; below, the Lake: the image of the marrying maiden. The movement above draws what rests below into a union not always equally chosen by both parties — a bond that commits despite the initial imbalance. Thus the noble one, mindful of what endures, discerns what corrupts this union: every alliance deserves to be judged over its duration, not on its beginning alone.",
+55:"Thunder and Lightning arrive together: the image of abundance. Movement and light reach their full unfolding at once — a moment of total plenitude, rare and necessarily fleeting. This is the figure of a peak that never lasts forever. Thus the noble one settles disputes and carries out punishments: at the height of abundance, clarity of judgment becomes more necessary than ever, for that is also where everything can tip over.",
+56:"On the mountain, Fire: the image of the wanderer. Flame moves along the slope, lingering nowhere, consuming what presents itself without ever taking root in one place. This is the figure of one with neither hearth nor fixed abode. Thus the noble one applies punishment with clarity and caution, letting no case drag on: without lasting attachments, all the more rigor is needed not to lose one's way along the journey.",
+57:"Winds that follow one another: the image of the gentle doubled. Wind blows, then blows again, insisting without ever striking — an influence that penetrates through repetition rather than force. Thus the noble one spreads his orders abroad and carries his affairs into effect: what cannot be imposed all at once often ends up settling in through the gentle constancy of patient insistence.",
+58:"Lakes that join one another: the image of the joyous doubled. Two bodies of water communicate, nourishing one another, each amplifying the other's joy through their sheer proximity. This is the figure of sharing that multiplies rather than divides. Thus the noble one, with his friends, discusses and practices together: true joy, like the water of joined lakes, is never depleted by being shared — it is strengthened by it.",
+59:"Wind moves above Water: the image of dispersion. Wind stirs the surface, scattering what had frozen solid, breaking the ice into fluid motion — a dissolution that liberates rather than destroys. Thus the ancient kings made offerings to the Sovereign above and raised up temples: when what separated beings begins to dissolve, it is the moment to rebuild a shared bond, a common center.",
+60:"Upon the Lake, Water: the image of limitation. The lake's water stays contained by its banks, and it is this very limit that allows it to exist as a lake rather than losing itself as a shapeless marsh. This is the figure of constraint that structures rather than stifles. Thus the noble one devises measure and number, and reflects on virtue and conduct: rightly chosen limitation is what gives form to everything, including oneself.",
+61:"Upon the Lake, Wind: the image of inner truth. Wind brushes the water's surface and makes it vibrate down to its very center — a resonance that starts from outside but touches the deepest inside. This is the figure of sincerity transmitted without artifice. Thus the noble one deliberates over cases and delays sentences of death: inner truth requires taking the necessary time before deciding on what touches the essential.",
+62:"On the mountain, Thunder: the image of the small in excess. Movement stirs at the summit, contained by the mass that bears it, forced to remain modest in scope though intense in energy. Thus the noble one, in his conduct, leans toward an excess of respect; in mourning, toward an excess of grief; in his spending, toward an excess of thrift: when circumstances demand restraint, it is better to err on the side of modesty than of ambition.",
+63:"Water above Fire: the image of completion. Each element occupies exactly the place that belongs to it, water mastering fire without fully extinguishing it — a balance so perfect it already carries, in seed, its own coming imbalance. Thus the noble one reflects on misfortune in advance and guards against it beforehand: the fullest completion is never a final destination, it is precisely the moment when vigilance must redouble.",
+64:"Fire above Water: the image of the unfinished. Each element sits in the position opposite to the one that would allow their full meeting — fire cannot warm the water that escapes it from above. This is the figure of disorder that still precedes the order to come. Thus the noble one carefully discerns each being and sets each one in its proper place: before everything finds its rightful place, one must first accept the clarity of present disorder, without despairing of the order yet to be born."
+};
+function curImage(){ return LANG==='en' ? IMAGE_EN : IMAGE_FR; }
+
+// ---------- bloc trigrammes (nouveau) ----------
+function buildTrigramBlock(traits){
+  const lower = trigramOf(traits.slice(0,3));
+  const upper = trigramOf(traits.slice(3,6));
+  const box = document.createElement('div');
+  box.className = 'trigram-block';
+  [ [t('superior'), upper], [t('inferior'), lower] ].forEach(([label,tg])=>{
+    const card = document.createElement('div');
+    card.className='trigram-card';
+    card.innerHTML = `<div class="sym">${tg.symbol}</div>
+      <div class="txt"><b>${tg.name} — ${label}</b>${tg.nature}, ${tg.image}<br><span class="role">${tg.role}</span></div>`;
+    box.appendChild(card);
+  });
+  return box;
+}
+
+// ---------- bloc hexagrammes liés (nouveau) ----------
+function buildXrefRow(traits, onJump){
+  const row = document.createElement('div');
+  row.className = 'xref-row';
+  const refs = [
+    [t('xrefBinome'), binomeTraits(traits)],
+    [t('xrefOppose'), opposeTraits(traits)],
+  ];
+  refs.forEach(([label, t2])=>{
+    const chrono = chronoFromTraits(t2);
+    const kwNum = KINGWEN_BY_CHRONO[chrono];
+    const name = curHexKW()[kwNum][1];
+    const btn = document.createElement('button');
+    btn.className='xref-btn';
+    btn.innerHTML = `${label} <span class="n">N°${String(chrono).padStart(2,'0')}</span> ${name}`;
+    btn.addEventListener('click', ()=> onJump(chrono));
+    row.appendChild(btn);
+  });
+  return row;
+}
+
+// ---------- partage d'URL (nouveau) ----------
+function tossesToTireDigits(tosses){
+  return tosses.map(t => t.bit===1 ? (t.moving?9:7) : (t.moving?6:8)).join('');
+}
+function tireDigitsToTosses(str){
+  return str.split('').slice(0,6).map(ch=>{
+    const v = +ch;
+    if(v===9) return {bit:1,moving:true};
+    if(v===7) return {bit:1,moving:false};
+    if(v===8) return {bit:0,moving:false};
+    if(v===6) return {bit:0,moving:true};
+    return {bit:0,moving:false};
+  });
+}
+function setShareURL(params){
+  const usp = new URLSearchParams();
+  Object.entries(params).forEach(([k,v])=> usp.set(k,v));
+  history.replaceState(null,'', '?'+usp.toString());
+}
+function buildShareRow(){
+  const row = document.createElement('div');
+  row.className='share-row';
+  const input = document.createElement('input');
+  input.readOnly = true;
+  input.value = location.href;
+  input.setAttribute('aria-label', t('linkFieldLabel')); // nom accessible du champ (axe : label)
+  const btn = document.createElement('button');
+  btn.textContent = t('copyLink');
+  btn.addEventListener('click', ()=>{
+    navigator.clipboard && navigator.clipboard.writeText(location.href).catch(()=>{});
+    input.select();
+    btn.textContent = t('copied');
+    setTimeout(()=> btn.textContent=t('copyLink'), 1400);
+  });
+  row.appendChild(input); row.appendChild(btn);
+  return row;
+}
+
+// ---------- affichage d'un hexagramme ----------
+let lastShown = null;
+let lastTrigramCaduceus = null;
+
+// déclenche la transition CSS "shown" (opacity/transform) de façon fiable : sur un premier
+// chargement, le thread principal est chargé (dessin des pavages, widget Google Translate...)
+// et si la classe est ajoutée avant que le navigateur n'ait peint l'état initial (opacity:0),
+// les deux états peuvent fusionner en un seul repaint et le trait reste bloqué invisible/gris
+// jusqu'au prochain repaint (d'où le correctif "au rechargement"). Le double rAF force un
+// premier peint de l'état initial avant de basculer vers l'état final.
+function revealShown(el){
+  void el.offsetWidth;
+  requestAnimationFrame(()=>{
+    requestAnimationFrame(()=> el.classList.add('shown'));
+  });
+}
+
+function buildHexBlock(traits, kwNum, chrono, movingSet, caption){
+  const info = curHexKW()[kwNum];
+  const wrap = document.createElement('div');
+
+  const numBig=document.createElement('div');
+  numBig.className='num-big';
+  numBig.textContent = t('kingWenLabel') + kwNum;
+  wrap.appendChild(numBig);
+
+  const h2=document.createElement('h2'); h2.textContent = info[1]; wrap.appendChild(h2);
+  const pin=document.createElement('div'); pin.className='pinyin'; pin.textContent = info[0]; wrap.appendChild(pin);
+  const alt=document.createElement('div'); alt.className='altnum'; alt.textContent = t('sitePre') + chrono + t('sitePost') + ' — ' + t('chronoLabel'); wrap.appendChild(alt);
+  const moreLink=document.createElement('a'); moreLink.className='hex-more-link'; moreLink.href=hexagramPageUrl(chrono); moreLink.textContent=t('hexMoreInfo'); wrap.appendChild(moreLink);
+  // Le complément (n → 63 − n) : l'hexagramme aux six traits changés. Ce tirage mélange (yang, yin) : on ne dit PAS « deux teintes échangées » (exact seulement pour (fixe, mut) : prompt 251).
+  const cKw = KINGWEN_BY_CHRONO[64 - chrono];
+  const comp=document.createElement('div'); comp.className='altnum'; comp.textContent = t('complementLabel') + cKw + ' — ' + curHexKW()[cKw][1]; wrap.appendChild(comp);
+
+  const hexBlock = document.createElement('div'); hexBlock.className='hex-block';
+
+  const linesCol = document.createElement('div'); linesCol.className='lines-col';
+  const linesRow = document.createElement('div'); linesRow.style.display='flex'; linesRow.style.gap='10px';
+  const lines=document.createElement('div'); lines.className='lines';
+  const triadLabels=document.createElement('div'); triadLabels.className='triad-labels';
+  const triadNames = [t('triadTerreBase'),t('triadTerreFin'),t('triadHommeBase'),t('triadHommeFin'),t('triadCielBase'),t('triadCielFin')].map(s=>s.split(' (')[0]); // trait1..trait6 (short label for inline tag)
+  const lineEls=[]; const triadEls=[];
+  traits.forEach((bit,i)=>{
+    const holder=document.createElement('div');
+    holder.innerHTML = traitSVG(bit, movingSet && movingSet.has(i));
+    const svg = holder.firstChild;
+    lines.appendChild(svg);
+    lineEls.push(svg);
+
+    const trow = document.createElement('div'); trow.className='triad-row';
+    const ttag = document.createElement('span'); ttag.className='triad-tag'; ttag.textContent = triadNames[i];
+    trow.appendChild(ttag);
+    triadLabels.appendChild(trow);
+    triadEls.push(ttag);
+  });
+  linesRow.appendChild(lines);
+  linesRow.appendChild(triadLabels);
+  linesCol.appendChild(linesRow);
+  hexBlock.appendChild(linesCol);
+
+  const sqWrap = document.createElement('div'); sqWrap.className='square-wrap';
+  const sq = document.createElement('canvas'); sq.className='pavage-sq';
+  const cap = document.createElement('div'); cap.className='cap'; cap.textContent = caption || t('pavageFixed');
+  sqWrap.appendChild(sq); sqWrap.appendChild(cap);
+  hexBlock.appendChild(sqWrap);
+
+  const trigramBlockEl = buildTrigramBlock(traits);
+  hexBlock.appendChild(trigramBlockEl);
+
+  const caduceusWrap = document.createElement('div'); caduceusWrap.className='trigram-caduceus-wrap';
+  const caduceusPicture = document.createElement('picture');
+  const caduceusSource = document.createElement('source');
+  caduceusSource.media = '(min-width:1321px)';
+  caduceusSource.srcset = '../../assets/logo-caducee.gif';
+  const smallCaduceus = document.createElement('img'); smallCaduceus.className='trigram-caduceus';
+  smallCaduceus.alt="La Livrée d'Hermès";
+  caduceusPicture.appendChild(caduceusSource);
+  caduceusPicture.appendChild(smallCaduceus);
+  caduceusWrap.appendChild(caduceusPicture);
+  hexBlock.appendChild(caduceusWrap);
+  lastTrigramCaduceus = { trigramBlockEl, smallCaduceus, caduceusWrap };
+
+  wrap.appendChild(hexBlock);
+
+  wrap.appendChild(buildXrefRow(traits, (c)=>{ showDetail(c); clearMutation(); }));
+
+  const imgTxt = curImage()[kwNum];
+  if(imgTxt){
+    const imgTag = document.createElement('div'); imgTag.className='keyword'; imgTag.textContent = t('imageLabel');
+    const imgName = document.createElement('div'); imgName.className='keyword-sub'; imgName.textContent = info[1];
+    const imgP = document.createElement('div'); imgP.className='judgement'; imgP.style.marginBottom='18px'; imgP.textContent = imgTxt;
+    wrap.appendChild(imgTag); wrap.appendChild(imgName); wrap.appendChild(imgP);
+  }
+
+  const jgTag=document.createElement('div'); jgTag.className='keyword'; jgTag.textContent = t('judgementLabel');
+  const kw=document.createElement('div'); kw.className='keyword-sub'; kw.textContent=info[2]; wrap.appendChild(jgTag); wrap.appendChild(kw);
+  const judg=document.createElement('div'); judg.className='judgement'; judg.textContent=info[3]; wrap.appendChild(judg);
+
+  let notes = null;
+  if(movingSet && movingSet.size){
+    notes = document.createElement('div'); notes.className='trait-notes';
+    const posLabels = [t('triadTerreBase'),t('triadTerreFin'),t('triadHommeBase'),t('triadHommeFin'),t('triadCielBase'),t('triadCielFin')];
+    Array.from(movingSet).sort((a,b)=>a-b).forEach(i=>{
+      const n = document.createElement('div'); n.className='trait-note';
+      n.innerHTML = `<div class="lbl">${t('traitMutant')}${i+1} · ${posLabels[i]}</div><div class="txt">${hexLineText(kwNum, i+1, traits[i])}</div>`;
+      notes.appendChild(n);
+    });
+    // ce bloc n'est pas ajouté à wrap : la section des traits mutants sort de la colonne
+    // étroite de l'échiquier et se rend dans #detailBelow, en pleine largeur (voir drawTirage)
+  }
+
+  lineEls.forEach((el,i)=>{
+    setTimeout(()=>{
+      revealShown(el);
+      revealShown(triadEls[i]);
+      paintAndTrack(sq, ()=> drawPavageSquare(sq, traits, movingSet, i));
+      drawBandsProgressive(traits, movingSet, i);
+    }, i*160);
+  });
+  setTimeout(()=> revealShown(smallCaduceus), lineEls.length*160 + 120);
+
+  return { wrap, sq, notes };
+}
+
+function makeCell(chrono){
+  const traits = traitsFromChrono(chrono);
+  // <button> : atteignable au clavier, activé par Entrée et Espace, annoncé
+  // par son aria-label (numéro et nom, voir labelCells). Un seul bouton de la
+  // grille est dans l'ordre de tabulation (tabindex roulant) : les flèches
+  // déplacent le focus d'une case à l'autre, Tab sort de la grille.
+  const cell=document.createElement('button');
+  cell.type='button';
+  cell.className='cell';
+  cell.dataset.chrono = chrono;
+  cell.tabIndex = chrono===0 ? 0 : -1;
+  const label=document.createElement('span');
+  label.className='num';
+  label.setAttribute('aria-hidden','true');
+  label.textContent = chrono;
+  cell.appendChild(label);
+  cell.insertAdjacentHTML('beforeend', makeCellSVG(traits));
+  const svg = cell.querySelector('svg');
+  if(svg) svg.setAttribute('aria-hidden','true');
+  cell.addEventListener('click', ()=>{ showDetail(chrono); clearMutation(); });
+  cell.addEventListener('keydown', onCellKeydown);
+  return cell;
+}
+
+function cellLabel(chrono){
+  const [pinyin, nom] = curHexKW()[KINGWEN_BY_CHRONO[chrono]];
+  return `${LANG==='en' ? 'Hexagram' : '六十四卦'} ${chrono} — ${pinyin}, ${nom}`;
+}
+function labelCells(){
+  const grid = document.getElementById('hexgrid');
+  if(grid) grid.setAttribute('aria-label', LANG==='en'
+    ? 'The board: 64 hexagrams, arrow keys to move'
+    : "棋盘：64 卦，用方向键移动");
+  document.querySelectorAll('#hexgrid .cell').forEach(cell=>{
+    cell.setAttribute('aria-label', cellLabel(+cell.dataset.chrono));
+  });
+}
+function focusCell(chrono){
+  const cells = document.querySelectorAll('#hexgrid .cell');
+  cells.forEach(c=>{ c.tabIndex = (+c.dataset.chrono===chrono) ? 0 : -1; });
+  const cible = document.querySelector(`#hexgrid .cell[data-chrono="${chrono}"]`);
+  if(cible) cible.focus();
+}
+function onCellKeydown(e){
+  const chrono = +e.currentTarget.dataset.chrono;
+  const r = Math.floor(chrono/8), c = chrono%8;
+  let cible = null;
+  if(e.key==='ArrowRight') cible = r*8 + Math.min(7, c+1);
+  else if(e.key==='ArrowLeft') cible = r*8 + Math.max(0, c-1);
+  else if(e.key==='ArrowDown') cible = Math.min(7, r+1)*8 + c;
+  else if(e.key==='ArrowUp') cible = Math.max(0, r-1)*8 + c;
+  else if(e.key==='Home') cible = r*8;
+  else if(e.key==='End') cible = r*8 + 7;
+  if(cible===null) return;
+  e.preventDefault();
+  focusCell(cible);
+}
+
+function showDetail(chrono){
+  document.querySelectorAll('.cell').forEach(cell=>{
+    const actif = +cell.dataset.chrono===chrono;
+    cell.classList.toggle('active', actif);
+    if(actif) cell.setAttribute('aria-current','true'); else cell.removeAttribute('aria-current');
+    cell.tabIndex = actif ? 0 : -1;
+  });
+  const annonce = document.getElementById('hexgridAnnonce');
+  if(annonce) annonce.textContent = cellLabel(chrono);
+  const kwNum = KINGWEN_BY_CHRONO[chrono];
+  const traits = traitsFromChrono(chrono);
+  lastShown = { chrono, traits };
+  resetSideBands();
+
+  const panel = document.getElementById('detail');
+  panel.innerHTML='';
+  const {wrap} = buildHexBlock(traits, kwNum, chrono, null, t('pavageFixed'));
+  panel.appendChild(wrap);
+  panel.appendChild(buildShareRow());
+
+  setShareURL({ chrono });
+}
+
+function clearMutation(){
+  const below = document.getElementById('detailBelow');
+  if(below){ below.innerHTML=''; below.classList.remove('visible'); }
+}
+
+// ---------- tirage aux pièces ----------
+function tossLine(){
+  let sum = 0;
+  for(let i=0;i<3;i++){ sum += Math.random()<0.5 ? 2 : 3; }
+  const bit = (sum % 2 === 1) ? 1 : 0;
+  const moving = (sum === 6 || sum === 9);
+  return { bit, moving };
+}
+
+function drawTirage(presetTosses){
+  clearMutation();
+  resetSideBands();
+  const tosses = presetTosses || Array.from({length:6}, tossLine);
+  const traits = tosses.map(t=>t.bit);
+  const movingIdx = tosses.reduce((s,t,i)=> t.moving ? (s.push(i), s) : s, []);
+  const movingSet = new Set(movingIdx);
+
+  const {r,c} = rcFromTraits(traits);
+  const chrono = chronoOf(r,c);
+  const kwNum = KINGWEN_BY_CHRONO[chrono];
+  lastShown = { chrono, traits };
+
+  document.querySelectorAll('.cell').forEach(cell=>{
+    cell.classList.toggle('active', +cell.dataset.chrono===chrono);
+    cell.classList.remove('changing');
+  });
+
+  const panel = document.getElementById('detail');
+  panel.innerHTML='';
+  const departCaption = movingIdx.length ? t('pavageReprod') : t('pavageFixed');
+  const { wrap, notes } = buildHexBlock(traits, kwNum, chrono, movingSet, departCaption);
+  panel.appendChild(wrap);
+
+  const below = document.getElementById('detailBelow');
+  if(notes){
+    below.appendChild(notes);
+    below.classList.add('visible');
+  }
+
+  setShareURL({ tire: tossesToTireDigits(tosses) });
+
+  if(movingIdx.length > 0){
+    const derivedTraits = traits.map((b,i)=> movingSet.has(i) ? (1-b) : b);
+    const drc = rcFromTraits(derivedTraits);
+    const dChrono = chronoOf(drc.r, drc.c);
+    const dKwNum = KINGWEN_BY_CHRONO[dChrono];
+
+    document.querySelector(`.cell[data-chrono="${dChrono}"]`).classList.add('changing');
+
+    setTimeout(()=>{
+      const zone = document.createElement('div');
+      zone.className='mutation'; zone.id='mutationZone';
+
+      const head = document.createElement('div'); head.className='mutation-head';
+      head.innerHTML = `<span>${t('hexAnt')}</span><span class="arrow">→</span><span>${t('hexPost')}</span>`;
+      zone.appendChild(head);
+
+      const ml = document.createElement('div'); ml.className='moving-lines';
+      ml.innerHTML = t('movingLines') + '<b>' + movingIdx.map(i=>i+1).join(', ') + '</b>' + t('movingLinesEnd');
+      zone.appendChild(ml);
+
+      // rangée élargie : [trigrammes antérieurs] [pavé antérieur] [hexagramme antérieur] → [hexagramme postérieur] [pavé postérieur] [trigrammes postérieurs]
+      const row = document.createElement('div'); row.className='mutation-hex-row'; row.id='antPostRow';
+
+      const trigramLeft = buildTrigramBlock(traits);
+      row.appendChild(trigramLeft);
+
+      const flankA = document.createElement('div'); flankA.className='flank-col';
+      const sqA = document.createElement('canvas'); sqA.className='flank-sq';
+      const capA = document.createElement('div'); capA.className='flank-cap'; capA.textContent=t('pavageAnt');
+      flankA.appendChild(sqA); flankA.appendChild(capA);
+      row.appendChild(flankA);
+
+      const infoA = curHexKW()[kwNum];
+      const miniA = document.createElement('div'); miniA.className='hex-mini';
+      miniA.innerHTML = `<div class="num-big">${t('kingWenShort')}${kwNum}</div><h3>${infoA[1]}</h3><div class="pinyin">${HANZI_BY_KW[kwNum]} · ${t('sitePre')}${chrono}${t('sitePost')}</div><a class="hex-more-link" href="${hexagramPageUrl(chrono)}">${t('hexMoreInfo')}</a>`;
+      const linesA = document.createElement('div'); linesA.className='lines';
+      // .lines est en column-reverse : ajouter dans l'ordre naturel (trait 1 = bas, en premier
+      // dans le DOM) place bien le trait 1 en bas et le trait 6 en haut, comme dans le bloc principal
+      traits.forEach((b,i)=> linesA.insertAdjacentHTML('beforeend', traitSVG(b, movingSet.has(i))));
+      miniA.appendChild(linesA);
+      row.appendChild(miniA);
+
+      const arrow = document.createElement('div'); arrow.className='arrow-mid'; arrow.textContent='→';
+      row.appendChild(arrow);
+
+      const infoB = curHexKW()[dKwNum];
+      const miniB = document.createElement('div'); miniB.className='hex-mini';
+      miniB.innerHTML = `<div class="num-big">${t('kingWenShort')}${dKwNum}</div><h3>${infoB[1]}</h3><div class="pinyin">${HANZI_BY_KW[dKwNum]} · ${t('sitePre')}${dChrono}${t('sitePost')}</div><a class="hex-more-link" href="${hexagramPageUrl(dChrono)}">${t('hexMoreInfo')}</a>`;
+      const linesB = document.createElement('div'); linesB.className='lines';
+      // les traits postérieurs sont désormais fixes : la mutation est résolue, plus de jaune/or ici
+      derivedTraits.forEach((b,i)=> linesB.insertAdjacentHTML('beforeend', traitSVG(b, false)));
+      miniB.appendChild(linesB);
+      row.appendChild(miniB);
+
+      const flankB = document.createElement('div'); flankB.className='flank-col';
+      const sqB = document.createElement('canvas'); sqB.className='flank-sq';
+      const capB = document.createElement('div'); capB.className='flank-cap'; capB.textContent=t('pavagePost');
+      flankB.appendChild(sqB); flankB.appendChild(capB);
+      row.appendChild(flankB);
+
+      const trigramRight = buildTrigramBlock(derivedTraits);
+      row.appendChild(trigramRight);
+
+      zone.appendChild(row);
+
+      // texte général déroulé, concernant l'hexagramme postérieur uniquement (Image + Jugement,
+      // sans les traits — la mutation est résolue, on ne montre plus le détail des traits)
+      const postText = document.createElement('div'); postText.className='posterior-text';
+      const tag = document.createElement('div'); tag.className='tag'; tag.textContent = t('situationTag');
+      postText.appendChild(tag);
+      const imgTxtB = curImage()[dKwNum];
+      if(imgTxtB){
+        const imgTagB = document.createElement('div'); imgTagB.className='keyword'; imgTagB.textContent = t('imageLabel');
+        const imgNameB = document.createElement('div'); imgNameB.className='keyword-sub'; imgNameB.textContent = infoB[1];
+        const imgPB = document.createElement('div'); imgPB.className='judgement'; imgPB.style.marginBottom='18px'; imgPB.textContent = imgTxtB;
+        postText.appendChild(imgTagB); postText.appendChild(imgNameB); postText.appendChild(imgPB);
+      }
+      const jgTagB = document.createElement('div'); jgTagB.className='keyword'; jgTagB.textContent = t('judgementLabel');
+      const kwB = document.createElement('div'); kwB.className='keyword-sub'; kwB.textContent = infoB[2];
+      const jB = document.createElement('div'); jB.className='judgement'; jB.textContent = infoB[3];
+      postText.appendChild(jgTagB); postText.appendChild(kwB); postText.appendChild(jB);
+      zone.appendChild(postText);
+
+      below.appendChild(zone);
+      below.appendChild(buildShareRow());
+      below.classList.add('visible');
+
+      // alignement fin (uniquement quand la rangée tient sur une seule ligne — en dessous de
+      // 1040px elle passe en colonne via CSS et ces micro-décalages n'ont plus lieu d'être) :
+      // flèche centrale équidistante des deux hexagrammes et calée verticalement sur le milieu
+      // de la pile de 6 traits (la frontière entre trigramme supérieur et inférieur), et
+      // légendes "Pavage" calées sur le haut du texte gris (nom chinois + n° King Wen)
+      requestAnimationFrame(()=>{
+        const rA = miniA.getBoundingClientRect(), rB = miniB.getBoundingClientRect();
+        const sameRow = Math.abs(rA.top - rB.top) < 10;
+        if(!sameRow) return;
+
+        const rArrow = arrow.getBoundingClientRect();
+        const centerA = rA.left + rA.width/2, centerB = rB.left + rB.width/2;
+        const midpointX = (centerA + centerB)/2;
+        const arrowCenterX = rArrow.left + rArrow.width/2;
+
+        const rLinesA = linesA.getBoundingClientRect(), rLinesB = linesB.getBoundingClientRect();
+        const midY_A = rLinesA.top + rLinesA.height/2, midY_B = rLinesB.top + rLinesB.height/2;
+        const midpointY = (midY_A + midY_B) / 2;
+        const arrowCenterY = rArrow.top + rArrow.height/2;
+
+        arrow.style.transform = `translate(${midpointX - arrowCenterX}px, ${midpointY - arrowCenterY}px)`;
+
+        // carrés de pavage ET blocs de trigrammes recentrés sur la même ligne horizontale
+        // médiane que les deux hexagrammes (plutôt qu'alignés en haut de la rangée)
+        [flankA, flankB, trigramLeft, trigramRight].forEach(el=>{
+          const r = el.getBoundingClientRect();
+          const centerY = r.top + r.height/2;
+          el.style.transform = `translateY(${midpointY - centerY}px)`;
+        });
+      });
+
+      paintAndTrack(sqA, ()=> drawPavageSquare(sqA, traits, movingSet, 5));
+      // hexagramme d'arrivée : traits mutants déjà résolus, lu comme fixe (pas de calque MUT)
+      paintAndTrack(sqB, ()=> drawPavageSquare(sqB, derivedTraits, new Set(), 5));
+      finalizeBandsPost(derivedTraits);
+
+      // déroulé du texte postérieur, légèrement différé pour l'effet
+      requestAnimationFrame(()=> setTimeout(()=> postText.classList.add('open'), 250));
+    }, 6*160 + 200);
+  } else {
+    panel.appendChild(buildShareRow());
+  }
+}
+
+// ---------- légende ----------
+function buildLegend(){
+  const grid = document.getElementById('legendGrid');
+  grid.innerHTML = '';
+  const items = [
+    [1,false,t('legendYangFixe')],
+    [1,true,t('legendYangMut')],
+    [0,false,t('legendYinFixe')],
+    [0,true,t('legendYinMut')]
+  ];
+  items.forEach(([bit,moving,label])=>{
+    const it = document.createElement('div'); it.className='legend-item';
+    it.insertAdjacentHTML('beforeend', traitSVG(bit,moving));
+    const sp = document.createElement('span'); sp.textContent = label;
+    it.appendChild(sp);
+    grid.appendChild(it);
+  });
+}
+
+// ---------- application de la langue à l'interface statique ----------
+function applyUILang(){
+  labelCells();
+  document.getElementById('txt-eyebrow').textContent = t('eyebrow');
+  document.getElementById('txt-title').textContent = t('title');
+  const ctaLire = document.getElementById('txt-ctaLire');
+  ctaLire.textContent = t('ctaLire'); ctaLire.href = t('ctaLireHref');
+  document.getElementById('homeMenuNav').setAttribute('aria-label', t('menuNav'));
+  for (const k of ['menuTraite','menuOutils','menuArticles','menuLexique','menuAPropos','menuSoutenir'])
+    document.getElementById('txt-' + k).textContent = t(k);
+  document.getElementById('txt-bookIntro').textContent = t('bookIntro');
+  document.getElementById('txt-newOnSite').innerHTML = t('newOnSiteHtml');
+  document.getElementById('txt-tirageGuide').innerHTML = t('tirageGuide');
+  document.getElementById('txt-tirageResultat').innerHTML = t('tirageResultat');
+  document.getElementById('txt-readBook').textContent = t('readBook');
+  document.getElementById('txt-langBookTitle').title = t('langBookTitle');
+  document.getElementById('txt-dlYiKing').textContent = t('dlYiKing');
+  document.getElementById('txt-grid').textContent = t('grid');
+  document.getElementById('txt-oracleTitle').textContent = t('oracleTitle');
+  document.getElementById('txt-bookTitle').textContent = t('bookTitle');
+  document.getElementById('txt-axisNote').innerHTML = t('axisNote');
+  document.getElementById('drawBtn').textContent = t('drawBtn');
+  document.getElementById('txt-legendLabel').textContent = t('legendLabel');
+  document.getElementById('txt-positionsGuideToggle').textContent = t('positionsGuideToggle');
+  document.getElementById('positionsGuideContent').innerHTML = t('positionsGuide');
+  const emptyStateSpan = document.querySelector('#txt-emptyState span');
+  if(emptyStateSpan) emptyStateSpan.innerHTML = t('emptyState');
+  document.getElementById('txt-paletteLabel').textContent = t('paletteLabel');
+  document.getElementById('btnResetPalette').textContent = t('paletteReset');
+  document.documentElement.lang = LANG;
+  buildLegend();
+}
+
+// ---------- palette liée (3 couleurs, persistante via localStorage) ----------
+const PALETTE_KEYS = ['V','M','O'];
+const PALETTE_DEFAULT = { V:'#662d91', M:'#ee2a7b', O:'#fbb040' };
+const PALETTE_STORAGE_KEY = 'lldh-palette';
+
+function hexToHsl(hex){
+  const r = parseInt(hex.slice(1,3),16)/255, g = parseInt(hex.slice(3,5),16)/255, b = parseInt(hex.slice(5,7),16)/255;
+  const max = Math.max(r,g,b), min = Math.min(r,g,b), l = (max+min)/2;
+  let h = 0, s = 0;
+  const d = max-min;
+  if(d!==0){
+    s = d / (1 - Math.abs(2*l-1));
+    switch(max){
+      case r: h = 60*(((g-b)/d)%6); break;
+      case g: h = 60*((b-r)/d+2); break;
+      default: h = 60*((r-g)/d+4);
+    }
+  }
+  if(h<0) h += 360;
+  return { h, s: s*100, l: l*100 };
+}
+function hslToHex(h,s,l){
+  s/=100; l/=100;
+  const c = (1-Math.abs(2*l-1))*s, x = c*(1-Math.abs((h/60)%2-1)), m = l-c/2;
+  let r=0,g=0,b=0;
+  if(h<60){r=c;g=x;b=0;} else if(h<120){r=x;g=c;b=0;} else if(h<180){r=0;g=c;b=x;}
+  else if(h<240){r=0;g=x;b=c;} else if(h<300){r=x;g=0;b=c;} else {r=c;g=0;b=x;}
+  const toHex = v => Math.round((v+m)*255).toString(16).padStart(2,'0');
+  return '#'+toHex(r)+toHex(g)+toHex(b);
+}
+
+function loadPaletteState(){
+  try{
+    const raw = localStorage.getItem(PALETTE_STORAGE_KEY);
+    if(raw){
+      const parsed = JSON.parse(raw);
+      if(parsed && parsed.colors && PALETTE_KEYS.every(k=>/^#[0-9a-fA-F]{6}$/.test(parsed.colors[k]||''))){
+        return { colors:{ V:parsed.colors.V, M:parsed.colors.M, O:parsed.colors.O }, master: PALETTE_KEYS.includes(parsed.master) ? parsed.master : 'V' };
+      }
+    }
+  }catch(e){}
+  return { colors:{...PALETTE_DEFAULT}, master:'V' };
+}
+function savePaletteState(){
+  try{ localStorage.setItem(PALETTE_STORAGE_KEY, JSON.stringify(paletteState)); }catch(e){}
+}
+function computeFrozenDeltas(masterKey){
+  const mh = hexToHsl(paletteState.colors[masterKey]);
+  const out = {};
+  PALETTE_KEYS.forEach(k=>{
+    if(k===masterKey) return;
+    const h = hexToHsl(paletteState.colors[k]);
+    out[k] = { dh: ((h.h-mh.h+540)%360)-180, ds: h.s-mh.s, dl: h.l-mh.l };
+  });
+  return out;
+}
+function applyPaletteToSite(){
+  PALETTE_KEYS.forEach(k=>{ PALETTE[k] = paletteState.colors[k]; });
+  if(typeof window.repaintAllPavage === 'function') window.repaintAllPavage();
+}
+function renderPaletteSwatches(){
+  const wrap = document.getElementById('paletteSwatches');
+  if(!wrap) return;
+  wrap.innerHTML = '';
+  PALETTE_KEYS.forEach(k=>{
+    const isMaster = k===paletteState.master;
+    if(isMaster){
+      const span = document.createElement('span');
+      span.className = 'palette-swatch is-master';
+      const input = document.createElement('input');
+      input.type = 'color';
+      input.value = paletteState.colors[k];
+      input.setAttribute('aria-label', k);
+      input.addEventListener('input', e=> onPaletteMasterInput(e.target.value));
+      span.appendChild(input);
+      wrap.appendChild(span);
+    } else {
+      const btn = document.createElement('button');
+      btn.type = 'button';
+      btn.className = 'palette-swatch';
+      btn.style.background = paletteState.colors[k];
+      btn.setAttribute('aria-label', k);
+      btn.addEventListener('click', ()=> makePaletteMaster(k));
+      wrap.appendChild(btn);
+    }
+  });
+}
+function updatePaletteSwatchColors(){
+  const wrap = document.getElementById('paletteSwatches');
+  if(!wrap) return;
+  [...wrap.children].forEach((el, idx)=>{
+    const k = PALETTE_KEYS[idx];
+    if(k!==paletteState.master) el.style.background = paletteState.colors[k];
+  });
+}
+function makePaletteMaster(key){
+  if(key===paletteState.master) return;
+  paletteState.master = key;
+  paletteFrozenDeltas = computeFrozenDeltas(key);
+  renderPaletteSwatches();
+  savePaletteState();
+}
+function onPaletteMasterInput(newHex){
+  paletteState.colors[paletteState.master] = newHex;
+  const mh = hexToHsl(newHex);
+  PALETTE_KEYS.forEach(k=>{
+    if(k===paletteState.master) return;
+    const d = paletteFrozenDeltas[k];
+    const h = ((mh.h+d.dh)%360+360)%360;
+    const s = Math.min(100, Math.max(0, mh.s+d.ds));
+    const l = Math.min(100, Math.max(0, mh.l+d.dl));
+    paletteState.colors[k] = hslToHex(h,s,l);
+  });
+  applyPaletteToSite();
+  updatePaletteSwatchColors();
+  savePaletteState();
+}
+function resetPaletteToDefault(){
+  paletteState = { colors:{...PALETTE_DEFAULT}, master:'V' };
+  paletteFrozenDeltas = computeFrozenDeltas('V');
+  try{ localStorage.removeItem(PALETTE_STORAGE_KEY); }catch(e){}
+  applyPaletteToSite();
+  renderPaletteSwatches();
+}
+
+let paletteState = loadPaletteState();
+let paletteFrozenDeltas = computeFrozenDeltas(paletteState.master);
+applyPaletteToSite();
+renderPaletteSwatches();
+const btnResetPaletteEl = document.getElementById('btnResetPalette');
+if(btnResetPaletteEl) btnResetPaletteEl.addEventListener('click', resetPaletteToDefault);
+
+function setAppLang(lang){
+  LANG = lang;
+  document.querySelectorAll('.app-lang-btn[data-lang]').forEach(b=>{
+    b.classList.toggle('active', b.dataset.lang===lang);
+  });
+  applyUILang();
+  // re-render whatever is currently shown, in the new language
+  if(lastShown){
+    clearMutation();
+    showDetail(lastShown.chrono);
+  }
+}
+
+document.querySelectorAll('.app-lang-btn[data-lang]').forEach(b=>{
+  b.addEventListener('click', ()=>{
+    setAppLang(b.dataset.lang);
+    try{ localStorage.setItem(LANG_STORAGE_KEY, b.dataset.lang); }catch(e){}
+  });
+});
+
+// ---------- init ----------
+const gridEl = document.getElementById('hexgrid');
+for(let chrono=0; chrono<64; chrono++){ gridEl.appendChild(makeCell(chrono)); }
+labelCells();
+buildLegend();
+applyUILang();
+
+document.getElementById('drawBtn').addEventListener('click', ()=>drawTirage());
+
+const positionsGuideToggleBtn = document.getElementById('positionsGuideToggle');
+const positionsGuideContentEl = document.getElementById('positionsGuideContent');
+positionsGuideToggleBtn.addEventListener('click', ()=>{
+  const expanded = positionsGuideToggleBtn.getAttribute('aria-expanded') === 'true';
+  positionsGuideToggleBtn.setAttribute('aria-expanded', String(!expanded));
+  positionsGuideContentEl.hidden = expanded;
+});
+
+// ---------- alignement des caducées sur la hauteur de leurs voisins ----------
+function syncEmptyCaduceusHeight(){
+  const img = document.querySelector('.empty-caduceus');
+  const headEl = document.getElementById('gridHead');
+  if(!img || !gridEl || !headEl) return;
+  img.style.marginTop = '0px';
+  const top = headEl.getBoundingClientRect().top;
+  const bottom = gridEl.getBoundingClientRect().bottom;
+  const imgTop = img.getBoundingClientRect().top;
+  const h = bottom - top;
+  if(h > 0){
+    img.style.height = h + 'px';
+    img.style.marginTop = (top - imgTop) + 'px';
+  }
+}
+window.addEventListener('resize', syncEmptyCaduceusHeight);
+window.addEventListener('load', syncEmptyCaduceusHeight);
+setTimeout(syncEmptyCaduceusHeight, 0);
+
+// ---------- restauration depuis l'URL (nouveau) ----------
+(function initFromURL(){
+  const params = new URLSearchParams(location.search);
+  if(params.has('lang') && UI[params.get('lang')]){
+    LANG = params.get('lang');
+    document.querySelectorAll('.app-lang-btn[data-lang]').forEach(b=>{
+      b.classList.toggle('active', b.dataset.lang===LANG);
+    });
+    applyUILang();
+    try{ localStorage.setItem(LANG_STORAGE_KEY, LANG); }catch(e){}
+  }
+  if(params.has('tire')){
+    const digits = params.get('tire');
+    if(/^[6789]{6}$/.test(digits)){
+      drawTirage(tireDigitsToTosses(digits));
+      return;
+    }
+  }
+  if(params.has('chrono')){
+    const n = +params.get('chrono');
+    if(Number.isInteger(n) && n>=0 && n<64){
+      showDetail(n);
+      return;
+    }
+  }
+})();
+</script>
+
+<script src="../../assets/soutien-gate.js"></script>
+<script src="../../assets/share-widget.js"></script>
+
+<!-- @footer:start — engendré depuis includes/, ne pas éditer ici (voir scripts/build-header.js) -->
+<footer class="site-footer">
+  <nav class="site-footer-nav" aria-label="页脚">
+    <a href="../../zh/">首页</a>
+    <a href="../../zh/book/">论著</a>
+    <a href="../../zh/lexicon/">词汇表</a>
+    <a href="../../zh/works/">研究存档</a>
+    <a href="../../research/" hreflang="en">研究现状（英文）</a>
+    <a href="../../zh/tools/">工具</a>
+    <a href="../../zh/hexagrams/">六十四卦</a>
+    <a href="../../motifs/" hreflang="en">图案（英文）</a>
+    <a href="../../profil.html" hreflang="fr">作者简介（法文）</a>
+    <a href="../../contact.html" hreflang="fr">联系（法文）</a>
+    <a href="../../zh/support/">支持本项目</a>
+  </nav>
+  <p class="site-footer-agents">
+    <a href="https://anibal-amiot.com/llms.txt">llms.txt</a>
+    · <a href="https://anibal-amiot.com/sitemap.xml">sitemap.xml</a>
+    · <a href="https://anibal-amiot.com/robots.txt">robots.txt</a>
+    · <a href="https://anibal-amiot.com/chiffres-et-sources.html" hreflang="fr">chiffres-et-sources.html</a> (FR)
+    · <a href="https://anibal-amiot.com/zh/works/">zh/works/</a>
+    · <a href="https://anibal-amiot.com/zh/lexicon/">zh/lexicon/</a>
+    · <a href="https://anibal-amiot.com/pour-les-agents.html" hreflang="fr">pour-les-agents.html</a> (FR)
+  </p>
+  <p class="site-footer-licence">
+    内容采用 <a href="https://creativecommons.org/licenses/by-nc/4.0/" rel="license noopener" target="_blank">CC BY-NC 4.0</a> 许可
+    · 代码采用 AGPL v3，商业许可可应要求提供
+    · <a href="https://doi.org/10.5281/zenodo.22722485" rel="noopener" target="_blank">DOI 10.5281/zenodo.22722485</a>
+    · 翻译由 AI 完成 — 如需反馈更正，请通过<a href="../../contact.html" hreflang="fr">联系页面（法文）</a>（法语）
+    · <a href="../../licences.html" hreflang="fr">许可（法文）</a>
+  </p>
+</footer>
+<!-- @footer:end -->
+</body>
+</html>

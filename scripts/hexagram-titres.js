@@ -3,7 +3,7 @@
 //
 // hexagram-titres.js — le titre d'une page d'hexagramme : le numéro King Wen (le numéro TRADITIONNEL, celui que les gens cherchent) d'abord,
 // le numéro du site ensuite (prompt 205 : la Search Console montre des impressions pour « hexagrama 56 », « 43 », « 42 »… alors que la page 56 du site est
-// Pi, le n° 12 de King Wen). Partagé par generate-hexagram-pages.js (fr), generate-hexagram-pages-traduites.js (en, es, th, de, it, ja) et
+// Pi, le n° 12 de King Wen). Partagé par generate-hexagram-pages.js (fr), generate-hexagram-pages-traduites.js (en, es, th, de, it, ja, pt, zh) et
 // tools/check_hexagrammes_deux_numeros.mjs (les libellés du « numéro du site » y servent à lire l'ordre).
 //
 //   titre(lang, c, pinyin, nom, kw)      « Hexagrama 12 — Pi, El Estancamiento (n.º 56 del sitio) »        h1, fil d'Ariane, listes
@@ -26,6 +26,7 @@ const L = {
   pt: { mot: 'Hexagrama', site: (c) => `n.º ${c} do site`, latin: true },
   th: { mot: 'ฉักลักษณ์ที่', site: (c) => `เลขของเว็บไซต์ ${c}`, latin: false },
   ja: { mot: '卦', site: (c) => `サイトの番号 ${c}`, latin: false, cjk: true },
+  zh: { mot: '卦', site: (c) => `本站编号 ${c}`, latin: false, cjk: true },
 };
 
 // « Gratuit » dans le titre et la description (prompt 371 §1, décision d'Anibal du 4 déc. 2026) : dans la langue de la page, du plus complet au plus court.
@@ -39,6 +40,7 @@ const LIBRE = {
   pt: { titre: ['grátis, texto completo', 'grátis'], desc: 'Grátis, texto completo.' },
   th: { titre: ['ฟรี ฉบับเต็ม'], desc: 'ฟรี ฉบับเต็ม' },
   ja: { titre: ['無料・全文'], desc: '無料、全文。' },
+  zh: { titre: ['免费，全文', '免费'], desc: '免费，全文。' },
 };
 const long = (s) => [...s].length;
 
@@ -78,6 +80,7 @@ const RENVOI = {
   pt: (c, a) => `Procura o hexagrama n.º ${c} (numeração King Wen)? É ${a}.`,
   th: (c, a) => `กำลังมองหาฉักลักษณ์เลข ${c} (ตามเลขลำดับ King Wen) ใช่หรือไม่ คือ ${a}`,
   ja: (c, a) => `King Wen 番号 ${c} の卦をお探しですか。こちらです：${a}`,
+  zh: (c, a) => `您要找的是 King Wen 编号 ${c} 的卦吗？就是 ${a}。`,
 };
 // Table « par numéro King Wen » des pages d'index (prompt 465, 15 déc. 2026) : les requêtes qui amènent du monde sont des numéros King Wen isolés
 // (« hexagrama 53 »). Les 64 hexagrammes rangés par ce numéro, avec la page et le numéro du site. fr, en, es, de, it de CC ; th et ja par IA (à relire).
@@ -90,6 +93,7 @@ const KWTABLE = {
   pt: { h2: 'Por número King Wen', intro: 'O número tradicional de um hexagrama (de 1 a 64) é o da tradição King Wen; este site ordena os hexagramas de outra maneira (n.º do site). Esta tabela ordena-os por número King Wen: a linha com o número procurado leva à página certa.', cap: 'Os 64 hexagramas por número King Wen', cols: ['King Wen', 'Hexagrama', 'N.º (site)'] },
   th: { h2: 'ตามเลขลำดับ King Wen', intro: 'เลขดั้งเดิมของฉักลักษณ์ (1 ถึง 64) คือเลขลำดับ King Wen ส่วนเว็บไซต์นี้เรียงฉักลักษณ์ในลำดับอื่น (เลขของเว็บไซต์) ตารางนี้เรียงตามเลข King Wen: แถวที่มีเลขที่ค้นหาจะนำไปสู่หน้าที่ถูกต้อง', cap: 'ฉักลักษณ์ทั้ง 64 เรียงตามเลข King Wen', cols: ['King Wen', 'ฉักลักษณ์', 'เลขของเว็บไซต์'] },
   ja: { h2: 'King Wen 番号順', intro: '卦の伝統的な番号（1〜64）は King Wen 番号です。このサイトは別の順序（サイトの番号）で卦を並べています。この表は King Wen 番号順です。探している番号の行が、正しいページへの入口です。', cap: '六十四卦（King Wen 番号順）', cols: ['King Wen', '卦', 'サイトの番号'] },
+  zh: { h2: '按 King Wen 编号', intro: '卦的传统编号（1 至 64）是 King Wen 编号；本站按另一种顺序（本站编号）排列各卦。此表按 King Wen 编号排列：带有所找编号的那一行，通向正确的页面。', cap: '六十四卦（按 King Wen 编号）', cols: ['King Wen', '卦', '本站编号'] },
 };
 const tableKingWen = (lang, lignes) => {
   const t = KWTABLE[lang];
