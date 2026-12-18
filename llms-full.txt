@@ -193,6 +193,8 @@ https://anibal-amiot.com/en/works/
   First version (1.0.0) of the paper, kept as published. Continued by the record 10.5281/zenodo.22986529, the one to cite.
 - Corpus de 256 grilles unifiées 12×12 (tricolore et lecture binaire) — La Livrée d'Hermès (dataset, version 1.0): https://doi.org/10.5281/zenodo.24396534
   The reference corpus of 256 three-colour 12 × 12 grids (128 pattern/negative pairs, 64 classes up to translation), with the binary reading of each grid and a verification script.
+- Catalogue UP : 111 classes tricolores et 253 classes bicolores à demi-décalage, en trois lectures séparées, avec code et données (dataset, version 1.0.0): https://doi.org/10.5281/zenodo.25277284
+  The catalogue of unified patterns with the half-shift: 111 three-colour classes and 253 two-colour classes, in three separate readings (the 256-grid core, the historical 884, the 409 package), with the code and data that recompute them.
 
 ### Travaux et scripts (résumés, résultats chiffrés, scripts) / Works and scripts
 
@@ -1467,6 +1469,22 @@ Scripts : https://anibal-amiot.com/code/corpus256_verifier.html ; https://anibal
 
 À compléter par l'auteur :
 - le script verifier.py ne porte pas d'en-tête de licence (la fiche est en CC BY-NC 4.0) : à préciser
+
+#### Catalogue UP : 111 classes tricolores et 253 classes bicolores à demi-décalage / UP catalogue: 111 three-colour classes and 253 two-colour half-shift classes
+Anibal Edelberto Amiot (ORCID 0009-0002-6414-9448) — Jeu de données — Déposé publiquement (version 1.0.0, 16 décembre 2026) / Deposited publicly (version 1.0.0, 16 December 2026) — DOI version 10.5281/zenodo.25277286, DOI concept 10.5281/zenodo.25277284 — CC BY-NC 4.0
+https://anibal-amiot.com/travaux/catalogue-up.html
+
+Le catalogue des motifs unifiés à demi-décalage, en trois lectures séparées. 111 classes tricolores : les 64 classes du corpus de 256 grilles, 35 classes propres au corpus historique « 884 » et 12 classes propres au paquet « 409 ». 253 classes bicolores : 111 lectures par triangles locaux, 123 lectures par la règle d'aplat et 20 lectures directionnelles du paquet 409, moins une classe commune (111 + 123 + 20 − 1). Le dépôt contient le code et les données qui recalculent ces classes et leurs images.
+
+The catalogue of unified patterns with the half-shift, in three separate readings. 111 three-colour classes: the 64 classes of the 256-grid corpus, 35 classes specific to the historical '884' corpus and 12 classes specific to the '409' package. 253 two-colour classes: 111 readings by local triangles, 123 readings by the flat-fill rule and 20 directional readings of the 409 package, minus one shared class (111 + 123 + 20 − 1). The deposit holds the code and data that recompute these classes and their images.
+
+Nombres :
+- (aucun)
+
+Dépendances : https://anibal-amiot.com/travaux/corpus-256-grilles.html
+
+À compléter par l'auteur :
+- les nombres du catalogue (111 classes tricolores, 253 classes bicolores) ne sont pas encore reliés à un script du dépôt dans ce registre : à compléter
 
 #### Stéganographie géométrique modulaire par double référent : la croix ansée (référent 256) et les calques Yi King (référent 360) / Modular Geometric Steganography via Dual Referents: A 256-Form Table and a 360-Form Table as Independent Reading Masks
 Anibal Edelberto Amiot (ORCID 0009-0002-6414-9448) — Note — Note technique de 3 pages (septembre 2026), en anglais et en français (le PDF français est sans accents), reçues le 9 décembre 2026 ; manuscrit, non publié, pas de DOI, ne pas citer comme publié ; pas de dépôt Zenodo / Three-page technical note (September 2026), in English and French (the French PDF is unaccented), received on 9 December 2026; manuscript, not published, no DOI, do not cite as published; no Zenodo deposit — pas de DOI
