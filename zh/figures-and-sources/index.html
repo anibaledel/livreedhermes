@@ -1,0 +1,528 @@
+<!DOCTYPE html>
+<html lang="zh-Hans">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>数字与出处 — La Livrée d'Hermès</title>
+<meta name="description" content="可验证的研究：带时间戳的工作。本站的每一个数字、重现它的仓库脚本，以及它打印的那一行：2 个安卡十字、256 个太阳方阵、360 个图层、512 个统一网格。">
+<meta property="og:title" content="数字与出处 — La Livrée d'Hermès">
+<meta property="og:description" content="可验证的研究：带时间戳的工作。本站的每一个数字、重现它的仓库脚本，以及它打印的那一行：2 个安卡十字、256 个太阳方阵、360 个图层、512 个统一网格。">
+<meta property="og:image" content="https://anibal-amiot.com/assets/title-logo-footer-og.png">
+<meta property="og:url" content="https://anibal-amiot.com/zh/figures-and-sources/">
+<meta property="og:type" content="website">
+<link rel="canonical" href="https://anibal-amiot.com/zh/figures-and-sources/">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="数字与出处 — La Livrée d'Hermès">
+<meta name="twitter:description" content="可验证的研究：带时间戳的工作。本站的每一个数字、重现它的仓库脚本，以及它打印的那一行：2 个安卡十字、256 个太阳方阵、360 个图层、512 个统一网格。">
+<meta name="twitter:image" content="https://anibal-amiot.com/assets/title-logo-footer-og.png">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Dataset",
+  "name": "256 个统一 12 × 12 网格的语料 — La Livrée d'Hermès",
+  "description": "256 个 12 × 12 格的三色网格（色调对 yang / yang_mut，4 对族 × 64 个卦），统一且可按二进制读取，含 72 个深色格与 72 个浅色格，其读取经 (6, 6) 平移后反转；128 对 {图案, 负片} 以及 64 个环面平移意义下的等价类。文件 data/corpus-256.json，附 CSV 与验证脚本。",
+  "url": "https://anibal-amiot.com/zh/figures-and-sources/",
+  "inLanguage": "zh-Hans",
+  "identifier": "https://doi.org/10.5281/zenodo.24396534",
+  "sameAs": "https://doi.org/10.5281/zenodo.24396535",
+  "license": "https://creativecommons.org/licenses/by-nc/4.0/",
+  "version": "1.0",
+  "datePublished": "2026-11-20",
+  "creator": { "@type": "Person", "@id": "https://anibal-amiot.com/a-propos.html#anibal-amiot", "name": "Anibal Edelberto Amiot", "url": "https://anibal-amiot.com/a-propos.html" },
+  "isAccessibleForFree": true,
+  "distribution": [{ "@type": "DataDownload", "name": "Corpus de 256 grilles unifiées 12 × 12 — La Livrée d'Hermès (JSON)", "encodingFormat": "application/json", "contentUrl": "https://doi.org/10.5281/zenodo.24396535" }]
+}
+</script>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "BreadcrumbList",
+  "itemListElement": [
+    { "@type": "ListItem", "position": 1, "name": "首页", "item": "https://anibal-amiot.com/zh/" },
+    { "@type": "ListItem", "position": 2, "name": "La Livrée d'Hermès", "item": "https://anibal-amiot.com/zh/book/" },
+    { "@type": "ListItem", "position": 3, "name": "数字与出处", "item": "https://anibal-amiot.com/zh/figures-and-sources/" }
+  ]
+}
+</script>
+
+<style>
+  *{box-sizing:border-box;}
+  html{ overflow-x:hidden; }
+  body{
+    margin:0; background:var(--bg); color:var(--white);
+    min-height:100vh;
+    overflow-x:hidden;
+  }
+  img, canvas, svg{ max-width:100%; }
+  .wrap{ max-width:1120px; margin:0 auto; padding:32px 24px 64px; }
+  header{ text-align:center; margin-bottom:28px; border-bottom:1px solid var(--line); padding-bottom:20px; }
+  header h1{ font-weight:400; font-size:calc(28px + var(--fs-bump)); letter-spacing:.05em; margin:8px 0 4px; }
+  header p{ color:var(--dim); font-size:calc(12px + var(--fs-bump)); margin:0 0 20px; }
+
+  /* ---------- contenu lexique (même traitement que profil.html) ---------- */
+  .profile-body{ padding:24px 0 8px; }
+  .profile-intro{
+    max-width:64ch; margin:0 auto 34px; color:var(--dim);
+    font-size:calc(15px + var(--fs-bump)); line-height:1.8; text-align:center;
+  }
+  .profile-section{ max-width:64ch; margin:0 auto 34px; text-align:center; }
+  .profile-section h2{
+    font-size:calc(12px + var(--fs-bump)); letter-spacing:.14em; text-transform:uppercase; color:var(--gold);
+    font-weight:400; margin:0 0 16px; padding-bottom:8px; border-bottom:1px solid var(--line);
+  }
+  .profile-section p.profile-text{ color:var(--dim); font-size:calc(14px + var(--fs-bump)); line-height:1.7; margin:0; }
+  .profile-section p.profile-text b{ color:var(--white); font-weight:400; }
+  /* ---------- tableau des chiffres et sorties de script ---------- */
+  .chiffres{
+    width:100%; max-width:80ch; margin:0 auto 34px; border-collapse:collapse;
+    text-align:left; font-size:calc(12.5px + var(--fs-bump));
+  }
+  /* Le doré du site : sans cette règle, les liens hors .profile-sources
+     tombent sur le bleu par défaut du navigateur, illisible sur fond noir. */
+  .profile-intro a, .profile-text a, .chiffres a, .duree a{ color:var(--gold); text-decoration:underline; text-decoration-color:rgba(201,161,90,.45); text-underline-offset:3px; }
+  .profile-intro a:hover, .profile-text a:hover, .chiffres a:hover, .duree a:hover{ text-decoration-color:currentColor; }
+  .chiffres th, .chiffres td{ padding:8px 10px; border-bottom:1px solid var(--line); vertical-align:top; }
+  .chiffres th{ color:var(--gold); font-weight:400; letter-spacing:.02em; }
+  .chiffres td:first-child{ color:var(--white); white-space:nowrap; }
+  .chiffres td{ color:var(--dim); line-height:1.5; }
+  @media (max-width:600px){
+    .chiffres th, .chiffres td{ padding:8px 6px; overflow-wrap:anywhere; }
+    .chiffres td:first-child{ white-space:normal; }
+  }
+  .chiffres code, .sortie code{ font-family:ui-monospace, SFMono-Regular, Menlo, monospace; }
+  .sortie{
+    max-width:64ch; margin:0 auto 26px; padding:14px 16px;
+    border:1px solid var(--line); background:var(--panel); overflow-x:auto;
+    font-family:ui-monospace, SFMono-Regular, Menlo, monospace;
+    font-size:calc(11.5px + var(--fs-bump)); line-height:1.6; color:var(--dim);
+    white-space:pre-wrap; overflow-wrap:anywhere; tab-size:2;
+    /* pre-wrap plutôt que pre : une ligne trop longue se replie au lieu
+       d'être masquée hors du cadre. Le lecteur voit tout, quitte à perdre
+       l'alignement des colonnes — le contenu prime sur la mise en colonne. */
+  }
+  .sortie b{ color:var(--white); font-weight:400; }
+  .commande{
+    max-width:64ch; margin:0 auto 10px; color:var(--gold);
+    font-family:ui-monospace, SFMono-Regular, Menlo, monospace;
+    font-size:calc(11.5px + var(--fs-bump)); text-align:center;
+  }
+  .commande-note{ font-family:inherit; color:var(--dim); font-style:italic;
+    font-size:calc(11px + var(--fs-bump)); margin-left:.6em; }
+  .duree{ max-width:64ch; margin:0 auto 26px; text-align:center;
+    font-size:calc(11px + var(--fs-bump)); color:var(--dim); font-style:italic; }
+  @media (max-width:640px){
+    .chiffres{ font-size:calc(11.5px + var(--fs-bump)); }
+    .chiffres th, .chiffres td{ padding:7px 6px; }
+  }
+  .profile-sources{ max-width:64ch; margin:0 auto; color:var(--dim); font-size:calc(14px + var(--fs-bump)); line-height:1.7; text-align:center; }
+  .profile-sources a{ color:var(--gold); text-decoration:underline; text-decoration-color:rgba(201,161,90,.45); text-underline-offset:3px; }
+  .profile-sources a:hover{ text-decoration-color:currentColor; }
+
+  /* ---------- FAQ (accordéon natif <details>, texte présent en HTML pour l'indexation) ---------- */
+  .faq-block{ max-width:64ch; margin:0 auto 40px; text-align:left; }
+  .faq-block-title{ font-size:calc(12px + var(--fs-bump)); letter-spacing:.14em; text-transform:uppercase; color:var(--gold); font-weight:400; margin:0 0 16px; text-align:center; }
+  .faq-item{ border-top:1px solid var(--line); padding:14px 0; }
+  .faq-item:last-child{ border-bottom:1px solid var(--line); }
+  .faq-item summary{ cursor:pointer; color:var(--white); font-size:calc(14.5px + var(--fs-bump)); list-style:none; display:flex; justify-content:space-between; align-items:baseline; gap:12px; }
+  .faq-item summary::-webkit-details-marker{ display:none; }
+  .faq-item summary .q-mark{ color:var(--gold); font-size:calc(16px + var(--fs-bump)); flex-shrink:0; }
+  .faq-item[open] summary .q-mark{ transform:rotate(45deg); display:inline-block; }
+  .faq-item p{ color:var(--dim); font-size:calc(14px + var(--fs-bump)); line-height:1.7; margin:12px 0 0; }
+
+  /* ---------- pied de page (identique aux autres pages) ---------- */
+  .note{
+    margin-top:60px; padding-top:24px; border-top:1px solid var(--line); text-align:center;
+    display:flex; flex-direction:column; align-items:center;
+  }
+  .credit-line{
+    display:flex; align-items:center; justify-content:center; gap:10px; flex-wrap:wrap;
+    font-size:calc(10px + var(--fs-bump)); color:var(--dim); margin-top:10px;
+  }
+  .credit-line .credit-sep{ opacity:.5; }
+  .credit-line-secondary{
+    margin-top:6px; display:flex; align-items:center; justify-content:center;
+    font-size:calc(10px + var(--fs-bump)); color:var(--dim);
+  }
+  .credit-line-secondary a{ color:var(--dim); text-decoration:underline; }
+  .credit-line-secondary a:hover{ color:var(--gold); }
+  .site-nav-row{
+    display:flex; align-items:center; justify-content:center; gap:10px; flex-wrap:wrap;
+    margin-top:6px; }
+  .site-nav-btn{
+    border:1px solid var(--line-strong); background:transparent; color:var(--dim);
+    font-size:calc(10.5px + var(--fs-bump)); letter-spacing:.08em; text-transform:uppercase; padding:9px 16px;
+    cursor:pointer; text-decoration:none; transition:border-color .12s ease, color .12s ease;
+  }
+  .site-nav-btn:not(.disabled):hover{ border-color:var(--gold); color:var(--gold); }
+  .site-nav-btn.disabled{ opacity:.35; cursor:default; }
+  .nav-tiles{
+    display:grid; grid-template-columns:repeat(2, 1fr); gap:12px;
+    max-width:840px; margin:18px auto 0;
+  }
+  .nav-tiles > .nav-tile:last-child:nth-child(odd){
+    grid-column:1 / -1; max-width:calc(50% - 6px); justify-self:center;
+  }
+  .nav-tile{
+    display:flex; flex-direction:row; align-items:center; gap:10px;
+    padding:6px 10px; border:1px solid var(--line-strong); text-decoration:none; color:var(--dim);
+    transition:border-color .12s ease, color .12s ease;
+  }
+  .nav-tile:hover{ border-color:var(--gold); }
+  .nav-tile-icon{
+    width:72px; height:72px; flex-shrink:0; display:block;
+    background-repeat:repeat; background-size:36px 36px;
+    background-image:var(--rest-icon);
+    image-rendering:pixelated;
+  }
+  .nav-tile:hover .nav-tile-icon{ background-image:var(--hover-icon); }
+  @media (prefers-reduced-motion: reduce){
+    .nav-tile:hover .nav-tile-icon{ background-image:var(--rest-icon); }
+  }
+  .nav-tile-body{ display:flex; flex-direction:column; justify-content:center; min-width:0; }
+  .nav-tile-label{ font-size:calc(13px + var(--fs-bump)); letter-spacing:.04em; text-transform:uppercase; line-height:1.3; margin:0 0 3px; color:var(--white); }
+  .nav-tile:hover .nav-tile-label{ color:var(--gold); }
+  .nav-tile-excerpt{
+    font-size:calc(11.5px + var(--fs-bump)); line-height:1.4; color:var(--dim); margin:0; min-height:calc((11.5px + var(--fs-bump)) * 2.8);
+    display:-webkit-box; -webkit-line-clamp:2; -webkit-box-orient:vertical; overflow:hidden;
+  }
+  .note > .center-logo-slot{ order:1; }
+  .note > .nav-tiles{ order:2; }
+  .note > .footer-caduceus{ order:3; }
+  .note > .site-nav-btn{ order:4; }
+  .note > .nav-tiles.nav-tiles-group-2{ order:5; }
+  .note > .center-logo-slot.center-logo-slot-bottom{ order:6; }
+  .note > .share-buttons{ order:7; }
+  .note > .credit-line{ order:8; }
+  .note > .footer-title-logo{ order:9; }
+  .site-nav-btn[aria-current="page"]{ border-color:var(--red); color:var(--red); cursor:default; pointer-events:none; }
+  .site-nav-btn.current{ border-color:var(--red); color:var(--red); }
+  .center-logo-slot{ display:flex; justify-content:center; margin:26px 0; }
+  .center-logo-slot img{ width:60px; height:60px; opacity:.9; }
+  .footer-title-logo{ display:flex; justify-content:center; margin:22px 0 4px; }
+  .footer-title-logo img{ width:220px; max-width:70%; height:auto; opacity:.85; }
+  .footer-caduceus{ display:flex; justify-content:center; margin:24px 0; }
+  .footer-caduceus img{ height:clamp(240px, 21vw + 78px, 355.56px); width:auto; opacity:.9; }
+  @media (max-width:768px){ .footer-caduceus img{ height:170px; } }
+
+  /* ---------- mobile : mise en page ---------- */
+  @media (max-width:768px){
+    .wrap{ padding:20px 16px 48px; }
+    header{ margin-bottom:20px; padding-bottom:16px; }
+    header h1{ font-size:calc(22px + var(--fs-bump)); }
+    .site-nav-btn{ padding:11px 16px; }
+  }
+  @media (max-width:480px){
+    header h1{ font-size:calc(19px + var(--fs-bump)); letter-spacing:.02em; }
+    header p{ font-size:calc(14px + var(--fs-bump)); }
+    .profile-intro, .profile-section p.profile-text, .profile-sources{ font-size:calc(14.5px + var(--fs-bump)); }
+    .faq-item summary{ font-size:calc(15px + var(--fs-bump)); }
+    .faq-item p{ font-size:calc(14.5px + var(--fs-bump)); }
+  }
+
+  /* ---------- colonnes latérales décoratives (gif animé, mécanisme repris de la page Articles) ---------- */
+  .side-band{
+    position:fixed; top:0; bottom:0; width:150px;
+    pointer-events:none; z-index:5; opacity:0; transition:width .3s ease;
+    background-image:url('../../assets/caducee-unified-patterns-tint.gif');
+    background-repeat:repeat; background-size:116px 116px; background-color:#050505;
+  }
+  .side-band.visible{ animation:sideBandFadeIn .5s ease forwards; }
+  @keyframes sideBandFadeIn{ from{ opacity:0; } to{ opacity:1; } }
+  .side-band.left{ left:0; }
+  .side-band.right{ right:0; }
+  @media (max-width:1320px){ .side-band{ display:none; } }
+  @media (min-width:1620px){ .side-band{ width:222px; } }
+  @media (min-width:1900px){ .side-band{ width:290px; } }
+  @media (prefers-reduced-motion: reduce){ .side-band{ display:none; } }
+</style>
+<link rel="stylesheet" href="../../assets/fonts/barlow-semi-condensed/barlow-semi-condensed.css">
+<link rel="stylesheet" href="../../style.css">
+<link rel="stylesheet" href="../../assets/fonts.css">
+<link rel="stylesheet" href="../../assets/breadcrumb.css">
+<link rel="stylesheet" href="../../assets/atalanta-bg.css">
+<!-- @head-icons:start — engendré depuis includes/, ne pas éditer ici (voir scripts/build-header.js) -->
+<link rel="icon" href="../../favicon.ico" sizes="32x32">
+<link rel="icon" type="image/png" href="../../assets/favicon-32.png" sizes="32x32">
+<link rel="apple-touch-icon" href="../../assets/apple-touch-icon.png">
+<link rel="preload" href="../../assets/fonts/barlow-semi-condensed/barlow-semi-condensed-latin-300-normal.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="../../assets/fonts/barlow-semi-condensed/barlow-semi-condensed-latin-400-normal.woff2" as="font" type="font/woff2" crossorigin>
+<!-- @head-icons:end -->
+<!-- @hreflang:start — engendré depuis scripts/langues.js, ne pas éditer ici (voir scripts/build-header.js) -->
+<link rel="alternate" hreflang="fr" href="https://anibal-amiot.com/chiffres-et-sources.html">
+<link rel="alternate" hreflang="en" href="https://anibal-amiot.com/en/figures-and-sources/">
+<link rel="alternate" hreflang="es" href="https://anibal-amiot.com/es/cifras-y-fuentes/">
+<link rel="alternate" hreflang="th" href="https://anibal-amiot.com/th/figures-and-sources/">
+<link rel="alternate" hreflang="zh-Hans" href="https://anibal-amiot.com/zh/figures-and-sources/">
+<link rel="alternate" hreflang="pt-PT" href="https://anibal-amiot.com/pt/numeros-e-fontes/">
+<link rel="alternate" hreflang="x-default" href="https://anibal-amiot.com/en/figures-and-sources/">
+<!-- @hreflang:end -->
+</head>
+<body>
+<div class="side-band left visible"></div>
+<div class="side-band right visible"></div>
+<div class="wrap">
+<!-- @header:start — engendré depuis includes/, ne pas éditer ici (voir scripts/build-header.js) -->
+<a class="skip-link" href="#contenu" style="position:absolute;left:-9999px;">跳到正文</a>
+<header class="site-header">
+  <img src="../../assets/title-logo-footer.png" alt="La Livrée d'Hermès" width="264" height="65" style="width:264px;max-width:80%;height:auto;display:block;margin:0 auto 10px;">
+</header>
+<p class="site-libre"><a href="../../licences.html" hreflang="fr">免费完整访问 —— 本网站没有任何收费内容 —— 许可 CC BY-NC 4.0（法文）</a></p>
+<p class="other-langs trad-auto" lang="zh-Hans">机器翻译，校对进行中。</p>
+<!-- @header:end -->
+<!-- @main:start -->
+<main id="contenu">
+  <div class="atalanta-zone" style="--atalanta-plate:url(/assets/atalanta/plate-26-lexique.avif);">
+  <header class="atalanta-block" style="padding:32px 24px;">
+    <span class="corner tl"></span><span class="corner tr"></span><span class="corner bl"></span><span class="corner br"></span>
+    <span class="corner2 tl2"></span><span class="corner2 tr2"></span><span class="corner2 bl2"></span><span class="corner2 br2"></span>
+    <nav class="breadcrumb" aria-label="导航路径">
+      <a href="https://anibal-amiot.com/zh/">首页</a><span class="sep">/</span><a href="https://anibal-amiot.com/zh/book/">La Livrée d'Hermès</a><span class="sep">/</span><span aria-current="page">数字与出处</span>
+    </nav>
+    <h1>数字与出处</h1>
+<!-- @langues:start — engendré depuis scripts/langues.js, ne pas éditer ici (voir scripts/build-header.js) -->
+<link rel="preload" href="../../assets/fonts/libelles/libelles-zh.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="../../assets/fonts/libelles/libelles-ja.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="../../assets/fonts/libelles/libelles-th.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="../../assets/fonts/libelles/libelles-ru.woff2" as="font" type="font/woff2" crossorigin>
+<p class="other-langs">其他语言：<a href="https://anibal-amiot.com/chiffres-et-sources.html" lang="fr">Français</a> · <a href="https://anibal-amiot.com/en/figures-and-sources/" lang="en">English</a> · <a href="https://anibal-amiot.com/es/cifras-y-fuentes/" lang="es">Español</a> · <a href="https://anibal-amiot.com/th/figures-and-sources/" lang="th">ไทย</a> · <a href="https://anibal-amiot.com/pt/numeros-e-fontes/" lang="pt-PT">Português</a></p>
+<!-- @langues:end -->
+    <p>每一个数字、重现它的脚本，以及它打印的那一行</p>
+  </header>
+  </div>
+
+
+  <div class="profile-body">
+    <p class="profile-intro">本站所提出的数字并非要人轻信的断言。每一个都出自仓库中的一个脚本，该脚本读取已发布的数据，并可在几分钟内重新运行。本页把它们汇集在一起：陈述、命令，以及它所打印的内容 — 即带有该数字的那些行，与您自己运行时得到的一致（脚本以法文打印）。只有运行时间因机器而异。代码采用<a href="https://www.gnu.org/licenses/agpl-3.0.html">AGPL v3</a>，位于 <a href="https://github.com/anibaledel/livreedhermes">GitHub 仓库</a>。</p>
+
+    <table class="chiffres">
+      <thead><tr><th>数字</th><th>它所陈述的</th><th>验证处</th></tr></thead>
+      <tbody>
+        <tr><td>111</td><td>论著页数</td><td>定义性数据（书本身；若其改变，<code>check_livres.py</code> 即失败）— <a href="https://doi.org/10.5281/zenodo.22722485">Zenodo</a></td></tr>
+        <tr><td>2</td><td>6 阶安卡十字</td><td><code>croix_ansee.py</code></td></tr>
+        <tr><td>256</td><td>6 阶太阳方阵：两个安卡十字的 256 种相容着色（准则 I–IV 与条件 (b)），每个十字 128 种 — 并非所有 6 阶幻方</td><td><code>enum_criteres.py</code>, <code>verif_protocole.py</code></td></tr>
+        <tr><td>256 / 128 / 64</td><td>与 Anibal 于 2026 年 11 月 19 日确定的动画参考语料：色调对 yang / yang_mut 的 256 个三色网格（4 对族 × 64 个卦），统一、可读，二进制读取为 72 深 / 72 浅，并经 (6, 6) 平移后反转；128 对 {图案, 负片}；64 个环面平移意义下的等价类。已存入 Zenodo（1.0 版，2026 年 11 月 20 日，CC BY-NC 4.0）：DOI 10.5281/zenodo.24396534（全部版本），10.5281/zenodo.24396535（1.0 版）。</td><td><code>corpus_256.mjs</code></td></tr>
+        <tr><td>64</td><td>由拼装得到的 12 阶幻方，常数 870</td><td><code>verif_protocole.py</code></td></tr>
+        <tr><td>360</td><td>图层：15 个轴族 × 4 种性质 × 6 个层级</td><td><code>referent_360_v3.json</code></td></tr>
+        <tr><td>0,71 … 4,53</td><td>六个层级到 12×12 单元中心的最小距离，严格递增（0,71；2,12；2,55；3,54；3,81；4,53）：卦的第 1 爻即层级 1，包含中心，第 6 爻即层级 6，最外围；位于边缘的格数：12、0、8、8、0、16（只有第 2 爻和第 5 爻不触及边缘）；第 1 至 3 爻构成下卦（“内”），第 4 至 6 爻构成上卦（“外”）</td><td><code>convention_six_traits.py</code></td></tr>
+        <tr><td>15 个中的 8 个</td><td>被半周期平移准则接纳的族</td><td><code>cube_edges.py</code></td></tr>
+        <tr><td>512 / 256 / 128</td><td>统一网格、平面铺排、对称轨道</td><td><code>cube_edges.py</code></td></tr>
+        <tr><td>256 / 128 / 64</td><td>其中在立方体上闭合的</td><td><code>cube_edges.py</code></td></tr>
+        <tr><td>256 位</td><td>Carter 的密钥长度；几何并不增加任何东西</td><td>标准长度，无脚本：标准 AES-256-GCM 与 XChaCha20-Poly1305</td></tr>
+        <tr><td>8191 / 4095</td><td>由 16 个轴实例的异或得到的不同双色图形，三角形粒度 / 格粒度</td><td><code>tools/bicolore_galerie_comptes.mjs</code></td></tr>
+        <tr><td>13 / 12</td><td>16 个实例的 GF(2) 秩，三角形粒度 / 格粒度 — 在 C1 上，若图形保持规则赋予它们的极性则为 12（若强加一个浅色参考区域则为 11，[A] §5.4）；在 C8 上则与约定无关</td><td><code>tools/bicolore_galerie_comptes.mjs</code></td></tr>
+        <tr><td>144</td><td>在格粒度上于立方体上闭合的双色图形 (π = 恒等)</td><td><code>assets/bicolore-cube-c1.mjs</code></td></tr>
+        <tr><td>142</td><td>双色图库的图案：144 个闭合图形，减去纯浅色与纯深色</td><td><code>tools/bicolore_galerie_data.mjs</code>, <code>data/bicolore_galerie_v1.json</code></td></tr>
+        <tr><td>7</td><td>独自在立方体上闭合的双色族（阴/变阴），最小和弦 = 1 个实例 — 勿与仓库中另一个关于阳/变阳族及完全不同性质（已绘制直线 vs. 带状系统）的“7”混淆</td><td><code>tools/bicolore_galerie_comptes.mjs</code></td></tr>
+        <tr><td>6 400</td><td>15 个立方体上的完美网格：63 个支撑、23 296 个可容许网格、5 702 种不同读取</td><td><code>audit297.py</code></td></tr>
+        <tr><td>576</td><td>5 个立方体上的完美网格：19 个支撑、2 368 个可容许网格、516 种不同读取</td><td><code>audit297.py</code></td></tr>
+        <tr><td>3 488</td><td>不同形状，两种放置合并（6 976 个网格）</td><td><code>audit297.py</code></td></tr>
+        <tr><td>3 200</td><td>四条镜像轴都经过格子中心的 3 200 个 12 × 12 三色形状</td><td><code>couverture_quatre_axes.py</code></td></tr>
+        <tr><td>288</td><td>具有四条镜像轴的 288 个 12 × 12 三色铺排之族，单一图案，每种颜色 48 / 48 / 48 格，可由语料的二进制读取读出：语料中的 32 个形状与 256 个新形状</td><td><code>couverture_quatre_axes.py</code></td></tr>
+        <tr><td>K = 32</td><td>谱：语料固定色调的壳 K = 32（权重 0,5）— 断言，此处无打印行</td><td>断言：<a href="https://zenodo.org/doi/10.5281/zenodo.24631961">Zenodo 存档 v2.16</a></td></tr>
+        <tr><td>K = 128</td><td>谱：语料固定色调的壳 K = 128（权重 0,5）— 断言，此处无打印行</td><td>断言：<a href="https://zenodo.org/doi/10.5281/zenodo.24631961">Zenodo 存档 v2.16</a></td></tr>
+        <tr><td>96 / 285 / 3 200</td><td>不同的对比度谱：512 个网格的语料为 96，288 种形状为 285，3 200 种形状为 3 200；不同的固定色调：1、5 和 15</td><td><code>spectres_de_son_unified.py</code></td></tr>
+      </tbody>
+    </table>
+    <p class="duree">同一张表，机器可读，每个结果都附带打印的那一行及其状态 — 已在 Zenodo 所存日志上验证、已在仓库所存日志上验证、由持续集成验证，或仅为断言： <a href="https://anibal-amiot.com/data/resultats-etablis.json">data/resultats-etablis.json</a>.</p>
+
+    <p class="faq-block-title" style="max-width:64ch;margin:46px auto 26px;padding-top:34px;border-top:1px solid var(--line);">每个脚本打印的内容</p>
+
+    <section class="profile-section">
+      <h2>统一 12 × 12 网格（代码 geo-pad v1.0.5）</h2>
+      <p class="profile-text">geo-pad 包（Zenodo 10.5281/zenodo.24708069，1.0.5 版）的脚本 audit297.py 重新统计 15 个立方体和 5 个立方体上的完美网格、它们的支撑、不同读取与形状。其输出复制于下，择行摘录；完整日志在仓库中。</p>
+    </section>
+    <p class="commande">python3 docs/sources/2026-12-01/geo-pad-protocole-v1.0.5/audit297.py</p>
+    <pre class="sortie">11 {'supports': 19, 'admissibles': 2368, 'parfaites': 576} cubes 5 lectures distinctes 516
+0 {'supports': 63, 'admissibles': 23296, 'parfaites': 6400} cubes 15 lectures distinctes 5702
+Grilles et formes distinctes, deux placements reunis 6976 3488</pre>
+    <p class="duree">约 9 秒（会话容器，Intel Xeon 2,10 GHz）；完整日志：<a href="https://github.com/anibaledel/livreedhermes/blob/main/docs/journaux/2026-12-01/audit297-geo-pad-v1.0.5.log">docs/journaux/2026-12-01/audit297-geo-pad-v1.0.5.log</a></p>
+
+    <section class="profile-section">
+      <h2>两个安卡十字</h2>
+      <p class="profile-text">枚举从可能的配对出发，不假定对称性，并应用图版 040 的准则。中心对称作为结果自然出现 — 8 个中有 8 个 — 而不是作为假设。</p>
+    </section>
+    <p class="commande">python tools/croix_ansee.py</p>
+    <pre class="sortie">choix bruts (2 paires par ligne, 6 lignes) : 64
+appariements cohérents                    : 8
+  dont à symétrie centrale                : 8
+critères II–III sur les lignes seules     : 8
+critères II–III sur lignes et colonnes    : <b>2</b></pre>
+    <p class="duree">数秒 — 随后脚本绘制这两个十字</p>
+
+    <section class="profile-section">
+      <h2>256 个太阳方阵</h2>
+      <p class="profile-text">两个脚本在此汇合。<code>enum_criteres.py</code> 不读取任何数据即进行枚举：从准则出发并计数。<code>verif_protocole.py</code> 从已发布的 256 个方阵出发，验证它们是幻方。两条路径得到同一个数字。</p>
+    </section>
+    <p class="commande">python tools/enum_criteres.py</p>
+    <pre class="sortie">jeux R/B : 48384
+colorations I–IV : 1492352 ; magiques complètes : 128 ; temps 180s
+avec la condition (b) (diagonales de même couleur par ligne ; paires miroir = un trait + une paire unie) : <b>128</b> ; magiques : <b>128</b></pre>
+    <p class="duree">约三分钟；显示的时间因机器而异</p>
+    <div class="profile-section">
+      <p class="profile-text">那一百五十万是仅在四条准则<i>之下</i>的集合。128 只有在再加上十字的行结构时才出现。这 128 个属于<i>一个</i>十字；第二个十字给出另外 128 个 — 因此共 256。两个十字是对立的：方阵的任何旋转或镜像都不能把一个变成另一个。从一个到另一个，要经过四分之一转再加上选择的互换。</p>
+    </div>
+    <p class="commande">python tools/verif_protocole.py<span class="commande-note">— 带有数字的行摘录</span></p>
+    <pre class="sortie">§5       carrés magiques complets (lignes, colonnes, deux diagonales) : <b>256/256</b>
+§2       diagonales : deux cases centralement symétriques, même teinte (gris ou jaune), donc somme 37 : 256/256
+§5/§7    ordre 12, les 64 assemblages 2×2 sous le même protocole (constante 870) : <b>64/64</b></pre>
+    <p class="duree">数秒</p>
+
+    <section class="profile-section">
+      <h2>360 个图层</h2>
+      <p class="profile-text">图案词汇：15 个轴族 × 4 种性质得到 60 个图像，每个图像在六个层级上绘制 — 因此共 360 个图层。这个数字由数据文件本身承载，而不是由注释。</p>
+    </section>
+    <p class="commande">python -c "import json; print(len(json.load(open('data/referent_360_v3.json'))['calques']))"</p>
+    <pre class="sortie"><b>360</b></pre>
+
+    <section class="profile-section">
+      <h2>半周期平移准则与立方体</h2>
+      <p class="profile-text">如果一个图案平移半个周期后等同于交换它的两个图像，则它是统一的。该准则在 15 个族中只保留 8 个 — 恰好包含一个对角基（阳或变阳）的那些 — 而所得网格中恰好一半在立方体的六个面上闭合。</p>
+    </section>
+    <p class="commande">python tools/cube_edges.py<span class="commande-note">— 带有数字的行摘录</span></p>
+    <pre class="sortie">familles : 15 ; <b>images : 60</b>
+couples unifiés (6 couples testés par famille) : 16 dans <b>8</b> familles
+
+Corpus (Théorème 2)
+    grilles distinctes : <b>512</b>
+    pavages distincts  : <b>256</b>
+
+Règle d'arête (Théorème 3)
+    grilles distinctes   : <b>256</b>
+    pavages distincts    : <b>128</b>
+
+Orbites de Γ (Section 4 et Remarque de la Section 6)
+    corpus   : <b>128</b> orbites ; grilles du corpus par orbite : {4: 128}
+    retenues : <b>64</b> ; exclues : 64 ; orbites mixtes : 0  ✓ (l'habillabilité est constante sur les orbites)</pre>
+    <p class="duree">约四十五秒</p>
+
+    <section class="profile-section">
+      <h2>没有脚本的两个数字</h2>
+      <p class="profile-text"><b>111 页</b>可在书中自己数出：所存的八份 PDF 每份都是 111 页。<b>256 位</b>是 Carter 级联使用的两种标准加密的密钥长度，且不加修改：AES-256-GCM 套在 XChaCha20-Poly1305 之上，使用相互独立的密钥。几何不为安全增加任何东西，即使布局已知，证明依然成立。</p>
+    </section>
+
+    <p class="profile-sources">更进一步：<a href="../../zh/lexicon/">词汇表</a>解释各概念，<a href="../../zh/book/">在线阅读本书</a>，或查看<a href="../../zh/documentary-profile/">文献档案</a>了解专利与出版物。内容采用 <a href="https://creativecommons.org/licenses/by-nc/4.0/">CC BY-NC 4.0</a>，代码采用 <a href="https://www.gnu.org/licenses/agpl-3.0.html">AGPL v3</a>.</p>
+  </div>
+
+  </main>
+<!-- @main:end -->
+<!-- @navtiles:start — engendré depuis scripts/nav-tiles.js, ne pas éditer ici (voir scripts/build-header.js) -->
+<div class="note">
+    <div class="nav-tiles nav-tiles-accueil nav-fixes">
+      <a class="nav-tile" href="../../zh/"><img class="nav-tile-icon" src="../../assets/nav-icons/accueil.png" alt="" width="72" height="72" loading="lazy"><span class="nav-tile-body"><span class="nav-tile-label">首页</span><span class="nav-tile-excerpt">本书、书中图版与全部工具。</span></span></a>
+      <a class="nav-tile" href="../../articles.html" hreflang="fr"><img class="nav-tile-icon" src="../../assets/nav-icons/articles.png" alt="" width="72" height="72" loading="lazy"><span class="nav-tile-body"><span class="nav-tile-label">文章<span class="lien-langue">（法文）</span></span><span class="nav-tile-excerpt">围绕 La Livrée d'Hermès 的思考与研究。</span></span></a>
+    </div>
+
+    <div class="footer-caduceus">
+      <picture><source srcset="../../assets/logo-caducee-fixe.png" media="(prefers-reduced-motion: reduce)"><img src="../../assets/logo-caducee.gif" alt="La Livrée d'Hermès" width="420" height="594" loading="lazy"></picture>
+    </div>
+    <a class="site-nav-btn" href="https://anibal-amiot.com/zh/support/" style="display:inline-block; margin:14px 0;" title="以自定金额支持 La Livrée d'Hermès：一切内容均免费开放（CC BY-NC 4.0）；您的支持用于资助项目的后续发展。">支持本项目</a>
+
+    <nav class="nav-categories" aria-label="网站页面">
+      <details class="nav-cat">
+        <summary><span class="nav-cat-titre">图库</span><span class="nav-cat-nombre">3</span></summary>
+        <ul>
+          <li><a href="../../zh/animations/"><span class="nav-cat-label">动画图库</span><span class="nav-cat-texte">底纹系列的动画，分为六组：可观看、预览并下载为 MP4。</span></a></li>
+          <li><a href="../../zh/two-colour-gallery/"><span class="nav-cat-label">双色图库</span><span class="nav-cat-texte">由轴生成、能在立方体上闭合的 142 种双色图案——读取粒度、铺排、导出。</span></a></li>
+          <li><a href="../../zh/three-colour-gallery/"><span class="nav-cat-label">三色图库</span><span class="nav-cat-texte">由色调混合生成的统一图案——选中一个图案即可查看其铺排效果。</span></a></li>
+        </ul>
+      </details>
+      <details class="nav-cat">
+        <summary><span class="nav-cat-titre">动画</span><span class="nav-cat-nombre">3</span></summary>
+        <ul>
+          <li><a href="../../zh/animations/"><span class="nav-cat-label">动画图库</span><span class="nav-cat-texte">底纹系列的动画，分为六组：可观看、预览并下载为 MP4。</span></a></li>
+          <li><a href="../../zh/wallpapers/"><span class="nav-cat-label">游行</span><span class="nav-cat-texte">游行以全屏方式依次呈现图案，随声音节奏或可调计时器切换：先选类别，再开始。</span></a></li>
+          <li><a href="../../zh/see-your-music/"><span class="nav-cat-label">看见你的音乐</span><span class="nav-cat-texte">选择一首曲子、一个文件或麦克风：本页会找出频谱与声音最接近的 La Livrée d’Hermès 图案。</span></a></li>
+        </ul>
+      </details>
+      <details class="nav-cat">
+        <summary><span class="nav-cat-titre">起卦与印制</span><span class="nav-cat-nombre">4</span></summary>
+        <ul>
+          <li><a href="../../zh/yi-king-draw/"><span class="nav-cat-label">易经起卦</span><span class="nav-cat-texte">随机起一卦并查看其方阵，或浏览六十四变化的棋盘。</span></a></li>
+          <li><a href="../../zh/360-layers/"><span class="nav-cat-label">360 图层</span><span class="nav-cat-texte">抽取并下载可直接付印的打印图层。</span></a></li>
+          <li><a href="../../zh/downloads/"><span class="nav-cat-label">SVG 图案</span><span class="nav-cat-texte">下载 SVG 格式的打印图层，按笔画组合分为 4 类。</span></a></li>
+          <li><a href="../../zh/hexagrams/"><span class="nav-cat-label">六十四卦</span><span class="nav-cat-texte">易经 64 卦：每一卦的卦辞、三爻卦与幻方。</span></a></li>
+        </ul>
+      </details>
+      <details class="nav-cat">
+        <summary><span class="nav-cat-titre">创作工具</span><span class="nav-cat-nombre">8</span></summary>
+        <ul>
+          <li><a href="../../zh/create-a-pattern/"><span class="nav-cat-label">创作图案</span><span class="nav-cat-texte">以易经的 60 幅图像为基础，组合出属于您自己的织物图案。</span></a></li>
+          <li><a href="../../zh/two-colour-patterns/"><span class="nav-cat-label">双色图案</span><span class="nav-cat-texte">组合一个 12×12 单元：六个层级，各有其族与色调。</span></a></li>
+          <li><a href="../../creation-bicolore-v2.html" hreflang="fr"><span class="nav-cat-label">双色图案 v2<span class="lien-langue">（法文）</span></span><span class="nav-cat-texte">对角线的第二种切分（YA/AY）：术语与半周期平移的各种状态——与 v1 工具并列。</span></a></li>
+          <li><a href="../../zh/encoder/"><span class="nav-cat-label">编码器</span><span class="nav-cat-texte">基于双重参照、安卡十字与提花织机的几何隐写编码。</span></a></li>
+          <li><a href="../../carter-demo.html" hreflang="fr"><span class="nav-cat-label">Carter Random<span class="lien-langue">（法文）</span></span><span class="nav-cat-texte">交互演示：网格以及由密钥导出的参照。</span></a></li>
+          <li><a href="../../zh/unified-patterns/"><span class="nav-cat-label">Unified Patterns</span><span class="nav-cat-texte">64 卦对应的 64 种图案，可自定义，并可下载高分辨率文件。</span></a></li>
+          <li><a href="../../zh/chladni/"><span class="nav-cat-label">音流学</span><span class="nav-cat-texte">找出空间频率与您发出的声音最接近的那种铺排。</span></a></li>
+          <li><a href="../../zh/tools/"><span class="nav-cat-label">工具</span><span class="nav-cat-texte">网站的全部交互式工具，汇集于一处。</span></a></li>
+        </ul>
+      </details>
+      <details class="nav-cat" open>
+        <summary><span class="nav-cat-titre">关于本项目</span><span class="nav-cat-nombre">8</span></summary>
+        <ul>
+          <li><a href="../../zh/book/"><span class="nav-cat-label">论著</span><span class="nav-cat-texte">论著及其各语种译本、六十四卦与词汇表。</span></a></li>
+          <li><a href="../../a-propos.html" hreflang="fr"><span class="nav-cat-label">关于<span class="lien-langue">（法文）</span></span><span class="nav-cat-texte">作者及其著作，处于哲学、数学与应用科学的交汇处。</span></a></li>
+          <li><a href="../../zh/lexicon/"><span class="nav-cat-label">词汇表</span><span class="nav-cat-texte">理解 La Livrée d'Hermès 的十个关键概念。</span></a></li>
+          <li><a href="../../zh/documentary-profile/"><span class="nav-cat-label">文献档案</span><span class="nav-cat-texte">在法国国家工业产权局（INPI）登记的专利与 63 项外观设计，涵盖十二阶方阵。</span></a></li>
+          <li><a href="../../zh/contact/"><span class="nav-cat-label">联系</span><span class="nav-cat-texte">如需合作项目，或订制图案与织物印制，请联系作者。</span></a></li>
+          <li><a href="../../zh/support/"><span class="nav-cat-label">支持</span><span class="nav-cat-texte">以自定金额支持 La Livrée d'Hermès：网站及其内容仍完全免费。</span></a></li>
+          <li><a href="../../zh/figures-and-sources/" aria-current="page"><span class="nav-cat-label">数字与出处</span><span class="nav-cat-texte">网站上的每个数字、复现它的脚本以及脚本打印的那一行。</span></a></li>
+          <li><a href="../../zh/works/"><span class="nav-cat-label">成果</span><span class="nav-cat-texte">存档、代码与投稿论文，每一项都有时间戳并公开。</span></a></li>
+        </ul>
+      </details>
+    </nav>
+
+    <div class="center-logo-slot center-logo-slot-bottom">
+      <picture><source srcset="../../assets/logo-static-fixe.png" media="(prefers-reduced-motion: reduce)"><img src="../../assets/logo-static.gif" alt="La Livrée d'Hermès" width="176" height="176" loading="lazy"></picture>
+    </div>
+
+    <div class="credit-line">
+      <span>© <span id="credit-year">2026</span> Anibal Edelberto Amiot — CC BY-NC 4.0</span>
+      <span class="credit-sep">·</span>
+      <span>与 Claude 合作完成</span>
+    </div>
+
+    <div class="footer-title-logo">
+      <img src="../../assets/title-logo-footer.png" alt="La Livrée d'Hermès" width="264" height="65" loading="lazy">
+    </div>
+  </div>
+<!-- @navtiles:end -->
+</div>
+
+<script src="../../assets/share-widget.js"></script>
+<script src="../../assets/soutien-gate.js"></script>
+
+<!-- @footer:start — engendré depuis includes/, ne pas éditer ici (voir scripts/build-header.js) -->
+<footer class="site-footer">
+  <nav class="site-footer-nav" aria-label="页脚">
+    <a href="../../zh/">首页</a>
+    <a href="../../zh/book/">论著</a>
+    <a href="../../zh/lexicon/">词汇表</a>
+    <a href="../../zh/works/">研究存档</a>
+    <a href="../../research/" hreflang="en">研究现状（英文）</a>
+    <a href="../../zh/tools/">工具</a>
+    <a href="../../zh/hexagrams/">六十四卦</a>
+    <a href="../../motifs/" hreflang="en">图案（英文）</a>
+    <a href="../../zh/documentary-profile/">作者简介</a>
+    <a href="../../zh/contact/">联系</a>
+    <a href="../../zh/support/">支持本项目</a>
+  </nav>
+  <p class="site-footer-agents">
+    <a href="https://anibal-amiot.com/llms.txt">llms.txt</a>
+    · <a href="https://anibal-amiot.com/sitemap.xml">sitemap.xml</a>
+    · <a href="https://anibal-amiot.com/robots.txt">robots.txt</a>
+    · <a href="https://anibal-amiot.com/zh/figures-and-sources/">zh/figures-and-sources/</a>
+    · <a href="https://anibal-amiot.com/zh/works/">zh/works/</a>
+    · <a href="https://anibal-amiot.com/zh/lexicon/">zh/lexicon/</a>
+    · <a href="https://anibal-amiot.com/pour-les-agents.html" hreflang="fr">pour-les-agents.html</a> (FR)
+  </p>
+  <p class="site-footer-licence">
+    内容采用 <a href="https://creativecommons.org/licenses/by-nc/4.0/" rel="license noopener" target="_blank">CC BY-NC 4.0</a> 许可
+    · 代码采用 AGPL v3，商业许可可应要求提供
+    · <a href="https://doi.org/10.5281/zenodo.22722485" rel="noopener" target="_blank">DOI 10.5281/zenodo.22722485</a>
+    · 翻译由 AI 完成 — 如需反馈更正，请通过<a href="../../zh/contact/">联系页面</a>（法语）
+    · <a href="../../licences.html" hreflang="fr">许可（法文）</a>
+  </p>
+</footer>
+<!-- @footer:end -->
+</body>
+</html>

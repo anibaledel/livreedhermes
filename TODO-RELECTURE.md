@@ -1515,3 +1515,12 @@ Textes nouveaux, traduction automatique du français, **à relire par un lecteur
 - Les 13 outils à quatre langues, en portugais : Cimática (`pt/chladni/`), 360 camadas (`pt/360-camadas/`), Padrões bicolores, Galeria tricolor, Galeria bicolor, Papéis de parede (le Desfile), Descarregamentos, Codificador, Contacto, Perfil documental, Números e fontes, Unified Patterns (`pt/padroes-unificados/`), Criar um padrão (`pt/criar-um-padrao/`).
 - Sources : `data/outils-langues/*.json` (clé `pt` de chaque texte, dont `paires-32.json`, `creation-motifs-yi-king-textes.json`, `telechargements.json` zone `pt`), `data/outils-langues.json` (entrées `pt`, blocs éditoriaux, fil d'Ariane `communs`), dictionnaires `UI.pt` de `chladni.html` et `360-calques.html`.
 - Le courriel de l'auteur figure, comme dans les pages fr, en, es et th, dans la page du Codificador (onglet « Sobre » et licence commerciale) : à retirer de toutes les langues à la fois si Anibal le décide.
+
+## 18 décembre 2026 : chinois simplifié (zh-Hans), les 13 outils (lot 2b)
+
+Textes nouveaux, traduction automatique du français, **à relire par un lecteur natif** :
+
+- Les 13 outils à quatre langues, en chinois : `zh/chladni/`, `zh/360-layers/`, `zh/two-colour-patterns/`, `zh/three-colour-gallery/`, `zh/two-colour-gallery/`, `zh/wallpapers/`, `zh/downloads/`, `zh/encoder/`, `zh/contact/`, `zh/documentary-profile/`, `zh/figures-and-sources/`, `zh/unified-patterns/`, `zh/create-a-pattern/`.
+- Sources : `data/outils-langues/*.json` (clé `zh` de chaque texte, dont `paires-32.json`, `creation-motifs-yi-king-textes.json`, `telechargements.json` zone `zh`), `data/outils-langues.json` (entrées `zh`, blocs éditoriaux, fil d'Ariane `communs`), dictionnaires `UI.zh` de `chladni.html` et `360-calques.html`.
+- Glossaire retenu : 幻方, 数形学, 半周期平移, 图层, 图案, 铺排, 色调, 层级, 族 ; les noms d'applications sont ceux des tuiles de navigation (游行, 壁纸, 数字与出处, 文献档案…).
+- Le courriel de l'auteur figure, comme dans les pages fr, en, es, th et pt, dans la page du Codificador : à retirer de toutes les langues à la fois si Anibal le décide.
