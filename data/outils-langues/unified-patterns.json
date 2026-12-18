@@ -6,224 +6,256 @@
    "en": "The 64 textile patterns associated with the 64 hexagrams of the Yi King, customisable in colour and downloadable in high resolution for textile printing.",
    "es": "Los 64 motivos textiles asociados a los 64 hexagramas del Yi King, personalizables en color y descargables en alta resolución para impresión textil.",
    "th": "ลวดลายผ้า 64 แบบที่ผูกกับฉักลักษณ์ 64 ตัวของอี้จิง ปรับสีได้ และดาวน์โหลดได้ในความละเอียดสูงสำหรับพิมพ์ลงผ้า",
-   "source": "SANS SOURCE"
+   "pt": "Como fazer um padrão simétrico a partir de uma grelha 12×12: o critério do meio-deslocamento, os 64 padrões dos hexagramas do I Ching (quadricolor, ladrilhamento), para personalizar e descarregar.",
+   "source": "SANS SOURCE ; pt : traduction IA 2026-12-18, à relire (TODO-RELECTURE.md)"
   },
   {
    "fr": "Faire un motif symétrique sur une grille 12×12 : les 64 motifs unifiés des hexagrammes",
    "en": "Unified Patterns — 64 hexagram patterns — La Livrée d'Hermès",
    "es": "Unified Patterns — los 64 motivos de los hexagramas — La Livrée d'Hermès",
    "th": "Unified Patterns — ลวดลาย 64 แบบของฉักลักษณ์ — La Livrée d'Hermès",
-   "source": "FR : nom du menu (« Magic quadricolore ») ; en, es, th : traduction par IA (Claude), à relire — docs/i18n/i18n_todo_unified-patterns.md"
+   "pt": "Fazer um padrão simétrico numa grelha 12×12: os 64 padrões unificados dos hexagramas",
+   "source": "FR : nom du menu (« Magic quadricolore ») ; en, es, th : traduction par IA (Claude), à relire — docs/i18n/i18n_todo_unified-patterns.md ; pt : traduction IA 2026-12-18, à relire (TODO-RELECTURE.md)"
   },
   {
    "fr": "<p class=\"faq-block-title\">Questions fréquentes</p>",
    "en": "<p class=\"faq-block-title\">Frequently asked questions</p>",
    "es": "<p class=\"faq-block-title\">Preguntas frecuentes</p>",
    "th": "<p class=\"faq-block-title\">คำถามที่พบบ่อย</p>",
-   "source": "SANS SOURCE"
+   "pt": "<p class=\"faq-block-title\">Perguntas frequentes</p>",
+   "source": "SANS SOURCE ; pt : traduction IA 2026-12-18, à relire (TODO-RELECTURE.md)"
   },
   {
    "fr": "Qu'est-ce que les Unified Patterns ?",
    "en": "What are Unified Patterns?",
    "es": "¿Qué son los Unified Patterns?",
    "th": "Unified Patterns คืออะไร",
-   "source": "SANS SOURCE"
+   "pt": "O que são os Unified Patterns?",
+   "source": "SANS SOURCE ; pt : traduction IA 2026-12-18, à relire (TODO-RELECTURE.md)"
   },
   {
    "fr": "Les Unified Patterns sont des cellules de tessellation où les coins font écho au centre, afin de générer la fréquence d'un seul motif.",
    "en": "Unified Patterns are tessellation cells in which the corners echo the centre, so as to generate the frequency of a single pattern.",
    "es": "Los Unified Patterns son celdas de teselación en las que las esquinas hacen eco del centro, para generar la frecuencia de un solo motivo.",
    "th": "Unified Patterns คือเซลล์ปูลายที่มุมทั้งสี่สะท้อนจุดกึ่งกลาง เพื่อสร้างความถี่ของลวดลายเพียงแบบเดียว",
-   "source": "SANS SOURCE"
+   "pt": "Os Unified Patterns são células de tesselação em que os cantos fazem eco ao centro, de modo a gerar a frequência de um único padrão.",
+   "source": "SANS SOURCE ; pt : traduction IA 2026-12-18, à relire (TODO-RELECTURE.md)"
   },
   {
    "fr": "Quelles sont les contraintes de création des Unified Patterns ?",
    "en": "What are the constraints for creating Unified Patterns?",
    "es": "¿Cuáles son las restricciones de creación de los Unified Patterns?",
    "th": "ข้อกำหนดในการสร้าง Unified Patterns มีอะไรบ้าง",
-   "source": "SANS SOURCE"
+   "pt": "Quais são as restrições de criação dos Unified Patterns?",
+   "source": "SANS SOURCE ; pt : traduction IA 2026-12-18, à relire (TODO-RELECTURE.md)"
   },
   {
    "fr": "Un seul critère décide : le critère du demi-décalage. Un motif est unifié lorsque son décalage de six cases, horizontalement et verticalement, produit exactement la grille obtenue en échangeant ses deux teintes de construction ; tools/filtre_unified.py le vérifie case par case. « Les coins font écho au centre » en est l'intuition, pas la définition.",
    "en": "One criterion decides: the half-shift criterion. A pattern is unified when shifting it by six cells, horizontally and vertically, gives exactly the grid obtained by swapping its two construction tints; tools/filtre_unified.py checks it cell by cell. “The corners echo the centre” is the intuition, not the definition.",
    "es": "Un solo criterio decide: el criterio del semidesplazamiento. Un motivo es unificado cuando su desplazamiento de seis casillas, en horizontal y en vertical, produce exactamente la cuadrícula que se obtiene intercambiando sus dos matices de construcción; tools/filtre_unified.py lo comprueba casilla por casilla. «Las esquinas hacen eco del centro» es la intuición, no la definición.",
    "th": "เกณฑ์เดียวเป็นตัวตัดสิน คือเกณฑ์การเลื่อนครึ่งคาบ ลวดลายหนึ่งเป็นลวดลายรวมเป็นหนึ่งเมื่อการเลื่อนหกช่องทั้งในแนวนอนและแนวตั้งให้ตารางที่ตรงกับตารางที่ได้จากการสลับโทนสีสองสีที่ใช้สร้างลวดลายนั้นทุกประการ tools/filtre_unified.py ตรวจสอบทีละช่อง “มุมสะท้อนจุดศูนย์กลาง” เป็นเพียงสัญชาตญาณ ไม่ใช่นิยาม",
-   "source": "critère du demi-décalage, tools/filtre_unified.py (prompt 208 B, galerie des Patterns Unifiés)"
+   "pt": "Um só critério decide: o critério do meio-deslocamento. Um padrão é unificado quando o seu deslocamento de seis casas, na horizontal e na vertical, produz exatamente a grelha obtida trocando os seus dois matizes de construção; tools/filtre_unified.py verifica-o casa a casa. «Os cantos fazem eco ao centro» é a sua intuição, não a definição.",
+   "source": "critère du demi-décalage, tools/filtre_unified.py (prompt 208 B, galerie des Patterns Unifiés) ; pt : traduction IA 2026-12-18, à relire (TODO-RELECTURE.md)"
   },
   {
    "fr": "Comment les Unified Patterns sont-ils identifiés parmi les grilles équilibrées ?",
    "en": "How are Unified Patterns identified among the balanced grids?",
    "es": "¿Cómo se identifican los Unified Patterns entre las rejillas equilibradas?",
    "th": "Unified Patterns ถูกระบุอย่างไรจากตารางที่สมดุลทั้งหมด",
-   "source": "SANS SOURCE"
+   "pt": "Como são identificados os Unified Patterns entre as grelhas equilibradas?",
+   "source": "SANS SOURCE ; pt : traduction IA 2026-12-18, à relire (TODO-RELECTURE.md)"
   },
   {
    "fr": "Le même test, appliqué aux 1 920 constructions candidates (15 familles, 2 couples de teintes, 64 hexagrammes), en retient 1 024, toutes dans 8 des 15 familles ; elles dessinent 512 grilles distinctes. Associer une seule et même teinte aux deux moitiés de 6 niveaux d'une famille produit une grille équilibrée ; cela ne décide pas du choix, que le critère du demi-décalage décide seul.",
    "en": "The same test, applied to the 1,920 candidate constructions (15 families, 2 pairs of tints, 64 hexagrams), keeps 1,024 of them, all in 8 of the 15 families; they draw 512 distinct grids. Assigning one and the same tint to both 6-level halves of a family produces a balanced grid; that does not decide the selection, which the half-shift criterion alone decides.",
    "es": "La misma prueba, aplicada a las 1 920 construcciones candidatas (15 familias, 2 pares de matices, 64 hexagramas), retiene 1 024, todas en 8 de las 15 familias; dibujan 512 cuadrículas distintas. Asociar un mismo matiz a las dos mitades de 6 niveles de una familia produce una cuadrícula equilibrada; eso no decide la selección, que decide por sí solo el criterio del semidesplazamiento.",
    "th": "การทดสอบเดียวกันนี้ เมื่อใช้กับการสร้างที่เป็นตัวเลือกทั้งหมด 1,920 แบบ (15 ตระกูล 2 คู่โทนสี 64 ฉักลักษณ์) คัดไว้ 1,024 แบบ ทั้งหมดอยู่ใน 8 จาก 15 ตระกูล และให้ตารางที่ต่างกัน 512 แบบ การกำหนดโทนสีเดียวกันให้แก่ทั้งสองครึ่งของตระกูล ซึ่งมีครึ่งละ 6 ระดับ จะได้ตารางที่สมดุล แต่ไม่ได้เป็นตัวกำหนดการคัดเลือก ซึ่งเกณฑ์การเลื่อนครึ่งคาบเป็นตัวกำหนดเพียงอย่างเดียว",
-   "source": "critère du demi-décalage, tools/filtre_unified.py (prompt 208 B, galerie des Patterns Unifiés)"
+   "pt": "O mesmo teste, aplicado às 1 920 construções candidatas (15 famílias, 2 pares de matizes, 64 hexagramas), retém 1 024, todas em 8 das 15 famílias; desenham 512 grelhas distintas. Associar um único e mesmo matiz às duas metades de 6 níveis de uma família produz uma grelha equilibrada; isso não decide a escolha, que o critério do meio-deslocamento decide sozinho.",
+   "source": "critère du demi-décalage, tools/filtre_unified.py (prompt 208 B, galerie des Patterns Unifiés) ; pt : traduction IA 2026-12-18, à relire (TODO-RELECTURE.md)"
   },
   {
    "fr": "Comment ces matrices sont-elles classifiées ?",
    "en": "How are these matrices classified?",
    "es": "¿Cómo se clasifican estas matrices?",
    "th": "เมทริกซ์เหล่านี้ถูกจัดประเภทอย่างไร",
-   "source": "SANS SOURCE"
+   "pt": "Como são classificadas estas matrizes?",
+   "source": "SANS SOURCE ; pt : traduction IA 2026-12-18, à relire (TODO-RELECTURE.md)"
   },
   {
    "fr": "La classification utilise le système Jacquard pour générer et organiser les matrices équilibrées et les Unified Patterns. Le chapitre VII de La Livrée d'Hermès est consacré à la classification binaire de ces matrices.",
    "en": "The classification uses the Jacquard system to generate and organise the balanced matrices and the Unified Patterns. Chapter VII of La Livrée d'Hermès is devoted to the binary classification of these matrices.",
    "es": "La clasificación utiliza el sistema Jacquard para generar y organizar las matrices equilibradas y los Unified Patterns. El capítulo VII de La Livrée d'Hermès está dedicado a la clasificación binaria de estas matrices.",
    "th": "การจัดประเภทใช้ระบบฌักการ์เพื่อสร้างและจัดระเบียบเมทริกซ์ที่สมดุลและ Unified Patterns บทที่ VII ของ La Livrée d'Hermès ว่าด้วยการจัดประเภทเมทริกซ์เหล่านี้แบบเลขฐานสอง",
-   "source": "SANS SOURCE"
+   "pt": "A classificação usa o sistema Jacquard para gerar e organizar as matrizes equilibradas e os Unified Patterns. O capítulo VII de La Livrée d'Hermès é dedicado à classificação binária destas matrizes.",
+   "source": "SANS SOURCE ; pt : traduction IA 2026-12-18, à relire (TODO-RELECTURE.md)"
   },
   {
    "fr": "Sur quelle harmonie ce système a-t-il été vérifié ?",
    "en": "On which harmony has this system been verified?",
    "es": "¿Sobre qué armonía se ha verificado este sistema?",
    "th": "ระบบนี้ได้รับการตรวจสอบกับฮาร์โมนีใด",
-   "source": "SANS SOURCE"
+   "pt": "Sobre que harmonia foi verificado este sistema?",
+   "source": "SANS SOURCE ; pt : traduction IA 2026-12-18, à relire (TODO-RELECTURE.md)"
   },
   {
    "fr": "Le système d'encodage a été étudié et vérifié pour l'harmonie 12/12/6/6 (quatre matrices de remplissage réparties en deux paires de 12 et deux paires de 6 éléments).",
    "en": "The encoding system has been studied and verified for the 12/12/6/6 harmony (four filling matrices arranged in two pairs of 12 and two pairs of 6 elements).",
    "es": "El sistema de codificación se ha estudiado y verificado para la armonía 12/12/6/6 (cuatro matrices de relleno repartidas en dos pares de 12 y dos pares de 6 elementos).",
    "th": "ระบบการเข้ารหัสได้รับการศึกษาและตรวจสอบสำหรับฮาร์โมนี 12/12/6/6 (เมทริกซ์เติมสี่ชุด แบ่งเป็นสองคู่ของ 12 และสองคู่ของ 6 องค์ประกอบ)",
-   "source": "SANS SOURCE"
+   "pt": "O sistema de codificação foi estudado e verificado para a harmonia 12/12/6/6 (quatro matrizes de preenchimento repartidas em dois pares de 12 e dois pares de 6 elementos).",
+   "source": "SANS SOURCE ; pt : traduction IA 2026-12-18, à relire (TODO-RELECTURE.md)"
   },
   {
    "fr": "Les 64 motifs textiles associés aux 64 hexagrammes du Yi King — cliquez une case pour personnaliser sa couleur et télécharger le motif.",
    "en": "The 64 textile patterns associated with the 64 hexagrams of the Yi King — click a cell to customise its colour and download the pattern.",
    "es": "Los 64 motivos textiles asociados a los 64 hexagramas del Yi King: haga clic en una casilla para personalizar su color y descargar el motivo.",
    "th": "ลวดลายผ้า 64 แบบที่ผูกกับฉักลักษณ์ 64 ตัวของอี้จิง — คลิกช่องเพื่อปรับสีและดาวน์โหลดลวดลาย",
-   "source": "SANS SOURCE"
+   "pt": "Os 64 padrões têxteis associados aos 64 hexagramas do I Ching — clique numa casa para personalizar a sua cor e descarregar o padrão.",
+   "source": "SANS SOURCE ; pt : traduction IA 2026-12-18, à relire (TODO-RELECTURE.md)"
   },
   {
    "fr": "<a class=\"dl-label\" id=\"txt-readBook\" href=\"fr/livre/\" target=\"_blank\" rel=\"noopener\">Lire le livre</a>",
    "en": "<a class=\"dl-label\" id=\"txt-readBook\" href=\"en/book/\" target=\"_blank\" rel=\"noopener\">Read the book</a>",
    "es": "<a class=\"dl-label\" id=\"txt-readBook\" href=\"es/libro/\" target=\"_blank\" rel=\"noopener\">Leer el libro</a>",
    "th": "<a class=\"dl-label\" id=\"txt-readBook\" href=\"th/book/\" target=\"_blank\" rel=\"noopener\">อ่านหนังสือ</a>",
-   "source": "360-calques.html, UI.<langue>.readBook"
+   "pt": "<a class=\"dl-label\" id=\"txt-readBook\" href=\"pt/book/\" target=\"_blank\" rel=\"noopener\">Ler o livro</a>",
+   "source": "360-calques.html, UI.<langue>.readBook ; pt : traduction IA 2026-12-18, à relire (TODO-RELECTURE.md)"
   },
   {
    "fr": "<span class=\"dl-label\" id=\"txt-dlYiKing\">Télécharger la traduction du Yi-King</span>",
    "en": "<span class=\"dl-label\" id=\"txt-dlYiKing\">Download the Yi-King translation</span>",
    "es": "<span class=\"dl-label\" id=\"txt-dlYiKing\">Descargar la traducción del Yi-King</span>",
    "th": "<span class=\"dl-label\" id=\"txt-dlYiKing\">ดาวน์โหลดคำแปลอี้จิง</span>",
-   "source": "360-calques.html, UI.<langue>.dlYiKing"
+   "pt": "<span class=\"dl-label\" id=\"txt-dlYiKing\">Descarregar a tradução do I Ching</span>",
+   "source": "360-calques.html, UI.<langue>.dlYiKing ; pt : traduction IA 2026-12-18, à relire (TODO-RELECTURE.md)"
   },
   {
    "fr": "<span class=\"label\">Motifs unifiés</span>",
    "en": "<span class=\"label\">Unified patterns</span>",
    "es": "<span class=\"label\">Motivos unificados</span>",
    "th": "<span class=\"label\">ลวดลายรวมเป็นหนึ่ง</span>",
-   "source": "glossaire (motif unifié)"
+   "pt": "<span class=\"label\">Padrões unificados</span>",
+   "source": "glossaire (motif unifié) ; pt : traduction IA 2026-12-18, à relire (TODO-RELECTURE.md)"
   },
   {
    "fr": "Même ordre chronologique que la page <b>Tirage</b> : <b>Le Créateur</b> en bas à droite, <b>Le Réceptif</b> en haut à gauche. Cliquez une case pour l'ouvrir ci-contre.",
    "en": "Same chronological order as the <b>Yi King draw</b> page: <b>The Creative</b> bottom right, <b>The Receptive</b> top left. Click a cell to open it alongside.",
    "es": "Mismo orden cronológico que la página <b>Tirada del Yi King</b>: <b>Lo Creativo</b> abajo a la derecha, <b>Lo Receptivo</b> arriba a la izquierda. Haga clic en una casilla para abrirla al lado.",
    "th": "ลำดับตามเวลาเดียวกับหน้า <b>การเสี่ยงทายอี้จิง</b>: <b>ผู้สร้างสรรค์</b> อยู่มุมล่างขวา <b>ผู้รับ</b> อยู่มุมบนซ้าย คลิกช่องเพื่อเปิดดูข้าง ๆ",
-   "source": "SANS SOURCE (noms des hexagrammes 1 et 2 et de la page du tirage : pages traduites et tuiles)"
+   "pt": "Mesma ordem cronológica que a página <b>Tiragem do I Ching</b>: <b>O Criativo</b> em baixo à direita, <b>O Receptivo</b> em cima à esquerda. Clique numa casa para a abrir ao lado.",
+   "source": "SANS SOURCE (noms des hexagrammes 1 et 2 et de la page du tirage : pages traduites et tuiles) ; pt : traduction IA 2026-12-18, à relire (TODO-RELECTURE.md)"
   },
   {
    "fr": "Cliquez une case de l'échiquier pour afficher son motif, choisir sa couleur et voir sa tessellation.",
    "en": "Click a cell of the chessboard to show its pattern, choose its colour and see its tessellation.",
    "es": "Haga clic en una casilla del tablero para mostrar su motivo, elegir su color y ver su teselación.",
    "th": "คลิกช่องบนกระดานเพื่อแสดงลวดลาย เลือกสี และดูการปูลาย",
-   "source": "SANS SOURCE"
+   "pt": "Clique numa casa do tabuleiro para mostrar o seu padrão, escolher a sua cor e ver a sua tesselação.",
+   "source": "SANS SOURCE ; pt : traduction IA 2026-12-18, à relire (TODO-RELECTURE.md)"
   },
   {
    "fr": "colorLabel.textContent = 'Couleur';",
    "en": "colorLabel.textContent = 'Colour';",
    "es": "colorLabel.textContent = 'Color';",
    "th": "colorLabel.textContent = 'สี';",
-   "source": "SANS SOURCE"
+   "pt": "colorLabel.textContent = 'Cor';",
+   "source": "SANS SOURCE ; pt : traduction IA 2026-12-18, à relire (TODO-RELECTURE.md)"
   },
   {
    "fr": "swDark.title='Zone foncée (-20% luminosité)';",
    "en": "swDark.title='Dark zone (-20% lightness)';",
    "es": "swDark.title='Zona oscura (-20 % de luminosidad)';",
    "th": "swDark.title='โซนเข้ม (ความสว่าง -20%)';",
-   "source": "SANS SOURCE"
+   "pt": "swDark.title='Zona escura (-20% de luminosidade)';",
+   "source": "SANS SOURCE ; pt : traduction IA 2026-12-18, à relire (TODO-RELECTURE.md)"
   },
   {
    "fr": "swNeutral.title='Zone neutre';",
    "en": "swNeutral.title='Neutral zone';",
    "es": "swNeutral.title='Zona neutra';",
    "th": "swNeutral.title='โซนกลาง';",
-   "source": "SANS SOURCE"
+   "pt": "swNeutral.title='Zona neutra';",
+   "source": "SANS SOURCE ; pt : traduction IA 2026-12-18, à relire (TODO-RELECTURE.md)"
   },
   {
    "fr": "swLight.title='Zone claire (+20% luminosité)';",
    "en": "swLight.title='Light zone (+20% lightness)';",
    "es": "swLight.title='Zona clara (+20 % de luminosidad)';",
    "th": "swLight.title='โซนอ่อน (ความสว่าง +20%)';",
-   "source": "SANS SOURCE"
+   "pt": "swLight.title='Zona clara (+20% de luminosidade)';",
+   "source": "SANS SOURCE ; pt : traduction IA 2026-12-18, à relire (TODO-RELECTURE.md)"
   },
   {
    "fr": "resetBtn.textContent = 'Réinitialiser la couleur';",
    "en": "resetBtn.textContent = 'Reset the colour';",
    "es": "resetBtn.textContent = 'Restablecer el color';",
    "th": "resetBtn.textContent = 'คืนค่าสี';",
-   "source": "SANS SOURCE"
+   "pt": "resetBtn.textContent = 'Repor a cor';",
+   "source": "SANS SOURCE ; pt : traduction IA 2026-12-18, à relire (TODO-RELECTURE.md)"
   },
   {
    "fr": "dlBtn.textContent = 'Télécharger PNG haute résolution';",
    "en": "dlBtn.textContent = 'Download high-resolution PNG';",
    "es": "dlBtn.textContent = 'Descargar PNG en alta resolución';",
    "th": "dlBtn.textContent = 'ดาวน์โหลด PNG ความละเอียดสูง';",
-   "source": "SANS SOURCE"
+   "pt": "dlBtn.textContent = 'Descarregar PNG de alta resolução';",
+   "source": "SANS SOURCE ; pt : traduction IA 2026-12-18, à relire (TODO-RELECTURE.md)"
   },
   {
    "fr": "' — ORDRE CHRONOLOGIQUE'",
    "en": "' — CHRONOLOGICAL ORDER'",
    "es": "' — ORDEN CRONOLÓGICO'",
    "th": "' — ลำดับตามเวลา'",
-   "source": "tirage-livree-hermes.html, UI.en.chronoLabel ; es, th : pages d'hexagrammes"
+   "pt": "' — ORDEM CRONOLÓGICA'",
+   "source": "tirage-livree-hermes.html, UI.en.chronoLabel ; es, th : pages d'hexagrammes ; pt : traduction IA 2026-12-18, à relire (TODO-RELECTURE.md)"
   },
   {
    "fr": "'n° King Wen (traditionnel) : '",
    "en": "'King Wen no. (traditional): '",
    "es": "'n.º King Wen (tradicional): '",
    "th": "'ลำดับ King Wen (ดั้งเดิม): '",
-   "source": "tirage-livree-hermes.html, UI.en.kingWenLabel ; es, th : pages d'hexagrammes"
+   "pt": "'n.º King Wen (tradicional): '",
+   "source": "tirage-livree-hermes.html, UI.en.kingWenLabel ; es, th : pages d'hexagrammes ; pt : traduction IA 2026-12-18, à relire (TODO-RELECTURE.md)"
   },
   {
    "fr": "imgTag.textContent = 'Image';",
    "en": "imgTag.textContent = 'Image';",
    "es": "imgTag.textContent = 'Imagen';",
    "th": "imgTag.textContent = 'ภาพลักษณ์';",
-   "source": "pages d'hexagrammes en, es, th"
+   "pt": "imgTag.textContent = 'Imagem';",
+   "source": "pages d'hexagrammes en, es, th ; pt : traduction IA 2026-12-18, à relire (TODO-RELECTURE.md)"
   },
   {
    "fr": "jgTag.textContent = 'Jugement';",
    "en": "jgTag.textContent = 'Judgement';",
    "es": "jgTag.textContent = 'Juicio';",
    "th": "jgTag.textContent = 'คำตัดสิน';",
-   "source": "pages d'hexagrammes en, es, th"
+   "pt": "jgTag.textContent = 'Julgamento';",
+   "source": "pages d'hexagrammes en, es, th ; pt : traduction IA 2026-12-18, à relire (TODO-RELECTURE.md)"
   },
   {
    "fr": "tessLabel.textContent = 'Tessellation';",
    "en": "tessLabel.textContent = 'Tessellation';",
    "es": "tessLabel.textContent = 'Teselación';",
    "th": "tessLabel.textContent = 'การปูลาย';",
-   "source": "SANS SOURCE"
+   "pt": "tessLabel.textContent = 'Tesselação';",
+   "source": "SANS SOURCE ; pt : traduction IA 2026-12-18, à relire (TODO-RELECTURE.md)"
   },
   {
    "fr": "<p class=\"corpus-citable\" id=\"corpus-citable\">Corpus citable : <a href=\"https://doi.org/10.5281/zenodo.24396534\" rel=\"noopener\">DOI 10.5281/zenodo.24396534</a> (toutes versions) — version 1.0 : <a href=\"https://doi.org/10.5281/zenodo.24396535\" rel=\"noopener\">DOI 10.5281/zenodo.24396535</a>, CC BY-NC 4.0.</p>",
    "en": "<p class=\"corpus-citable\" id=\"corpus-citable\">Citable corpus: <a href=\"https://doi.org/10.5281/zenodo.24396534\" rel=\"noopener\">DOI 10.5281/zenodo.24396534</a> (all versions) — version 1.0: <a href=\"https://doi.org/10.5281/zenodo.24396535\" rel=\"noopener\">DOI 10.5281/zenodo.24396535</a>, CC BY-NC 4.0.</p>",
    "es": "<p class=\"corpus-citable\" id=\"corpus-citable\">Corpus citable: <a href=\"https://doi.org/10.5281/zenodo.24396534\" rel=\"noopener\">DOI 10.5281/zenodo.24396534</a> (todas las versiones) — versión 1.0: <a href=\"https://doi.org/10.5281/zenodo.24396535\" rel=\"noopener\">DOI 10.5281/zenodo.24396535</a>, CC BY-NC 4.0.</p>",
    "th": "<p class=\"corpus-citable\" id=\"corpus-citable\">คลังตารางที่อ้างอิงได้: <a href=\"https://doi.org/10.5281/zenodo.24396534\" rel=\"noopener\">DOI 10.5281/zenodo.24396534</a> (ทุกเวอร์ชัน) — เวอร์ชัน 1.0: <a href=\"https://doi.org/10.5281/zenodo.24396535\" rel=\"noopener\">DOI 10.5281/zenodo.24396535</a>, CC BY-NC 4.0</p>",
-   "source": "dépôt Zenodo du corpus (prompt 182) ; EN/ES de la main de CC, TH traduit depuis le français, à relire"
+   "pt": "<p class=\"corpus-citable\" id=\"corpus-citable\">Corpus citável: <a href=\"https://doi.org/10.5281/zenodo.24396534\" rel=\"noopener\">DOI 10.5281/zenodo.24396534</a> (todas as versões) — versão 1.0: <a href=\"https://doi.org/10.5281/zenodo.24396535\" rel=\"noopener\">DOI 10.5281/zenodo.24396535</a>, CC BY-NC 4.0.</p>",
+   "source": "dépôt Zenodo du corpus (prompt 182) ; EN/ES de la main de CC, TH traduit depuis le français, à relire ; pt : traduction IA 2026-12-18, à relire (TODO-RELECTURE.md)"
   },
   {
    "fr": "<p class=\"corpus-citable corpus-quatre-miroirs\" id=\"quatre-miroirs\">Les grilles unifiées invariantes par les quatre miroirs du carré forment 288 formes quand les axes passent entre les cases et 3 200 quand ils passent par les centres : <a href=\"/travaux/four-axis-forms-288/\" rel=\"noopener\">les 288 formes à quatre axes</a>, <a href=\"https://doi.org/10.5281/zenodo.24594284\" rel=\"noopener\">lot de données, DOI 10.5281/zenodo.24594284</a>.</p>",
    "en": "<p class=\"corpus-citable corpus-quatre-miroirs\" id=\"quatre-miroirs\">Unified grids invariant under the four mirrors of the square form 288 shapes when the axes run between the cells and 3,200 when they run through the cell centres: <a href=\"/travaux/four-axis-forms-288/\" rel=\"noopener\">the 288 four-axis forms</a>, <a href=\"https://doi.org/10.5281/zenodo.24594284\" rel=\"noopener\">dataset, DOI 10.5281/zenodo.24594284</a>.</p>",
    "es": "<p class=\"corpus-citable corpus-quatre-miroirs\" id=\"quatre-miroirs\">Las cuadrículas unificadas invariantes por los cuatro espejos del cuadrado forman 288 formas cuando los ejes pasan entre las casillas y 3 200 cuando pasan por los centros: <a href=\"/travaux/four-axis-forms-288/\" rel=\"noopener\">las 288 formas de cuatro ejes</a>, <a href=\"https://doi.org/10.5281/zenodo.24594284\" rel=\"noopener\">conjunto de datos, DOI 10.5281/zenodo.24594284</a>.</p>",
    "th": "<p class=\"corpus-citable corpus-quatre-miroirs\" id=\"quatre-miroirs\">ตารางรวมที่ไม่เปลี่ยนภายใต้กระจกสี่บานของสี่เหลี่ยมจัตุรัสมี 288 รูปเมื่อแกนผ่านระหว่างช่อง และ 3,200 รูปเมื่อแกนผ่านศูนย์กลางช่อง: <a href=\"/travaux/four-axis-forms-288/\" rel=\"noopener\">288 รูปสี่แกน</a>, <a href=\"https://doi.org/10.5281/zenodo.24594284\" rel=\"noopener\">ชุดข้อมูล DOI 10.5281/zenodo.24594284</a></p>",
-   "source": "ajout du prompt 321 ; EN/ES/TH traduits depuis le français, à relire"
+   "pt": "<p class=\"corpus-citable corpus-quatre-miroirs\" id=\"quatre-miroirs\">As grelhas unificadas invariantes pelos quatro espelhos do quadrado formam 288 formas quando os eixos passam entre as casas e 3 200 quando passam pelos centros: <a href=\"/travaux/four-axis-forms-288/\" rel=\"noopener\">as 288 formas de quatro eixos</a>, <a href=\"https://doi.org/10.5281/zenodo.24594284\" rel=\"noopener\">conjunto de dados, DOI 10.5281/zenodo.24594284</a>.</p>",
+   "source": "ajout du prompt 321 ; EN/ES/TH traduits depuis le français, à relire ; pt : traduction IA 2026-12-18, à relire (TODO-RELECTURE.md)"
   }
  ]
 }

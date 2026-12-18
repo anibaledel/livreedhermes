@@ -1,6 +1,6 @@
 {
  "format_version": "referents-v1",
- "generated_at_utc": "2026-12-18T01:36:54Z",
+ "generated_at_utc": "2026-12-18T12:21:53Z",
  "generator_tool": "tools/index_referents.mjs",
  "_doc": "Index des référents de données de La Livrée d'Hermès : une entrée par référent, avec son adresse, son empreinte SHA-256, ses clés de version, le script qui l'écrit, ceux qui le vérifient, et les pages qui s'en servent. Écrit par tools/index_referents.mjs ; --verifie (en CI) échoue dès qu'un référent diverge de son entrée. Les empreintes sont aussi dans data/SHA256SUMS.txt (cd data && sha256sum -c SHA256SUMS.txt).",
  "site": "https://anibal-amiot.com/",
@@ -74,6 +74,7 @@
     "encodeur.html",
     "es/codificador/index.html",
     "lexique.html",
+    "pt/codificador/index.html",
     "th/encoder/index.html"
    ],
    "cles": [
@@ -159,6 +160,9 @@
     "es/360-capas/index.html",
     "es/cifras-y-fuentes/index.html",
     "es/crear-un-motivo/index.html",
+    "pt/360-camadas/index.html",
+    "pt/criar-um-padrao/index.html",
+    "pt/numeros-e-fontes/index.html",
     "th/360-layers/index.html",
     "th/create-a-pattern/index.html",
     "th/figures-and-sources/index.html",
@@ -230,6 +234,8 @@
     "es/galeria-tricolor/index.html",
     "fonds-ecran.html",
     "galerie-patterns-unifies.html",
+    "pt/galeria-tricolor/index.html",
+    "pt/papeis-de-parede/index.html",
     "th/three-colour-gallery/index.html",
     "th/wallpapers/index.html"
    ],
@@ -290,6 +296,8 @@
     "galerie-patterns-unifies.html",
     "lexique.html",
     "pour-les-agents.html",
+    "pt/galeria-tricolor/index.html",
+    "pt/numeros-e-fontes/index.html",
     "reference/unified-patterns.html",
     "research/index.html",
     "th/figures-and-sources/index.html",
