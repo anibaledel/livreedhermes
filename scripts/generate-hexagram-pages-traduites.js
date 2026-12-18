@@ -51,7 +51,7 @@ function ecrire(chemin, contenu) {
 const PREFIXE = '../../';
 const SITE = 'https://anibal-amiot.com';
 // un lien vers une page du site vise sa version dans la langue de la page, si elle existe
-const { adresseDans, annonceVers, espaceAvant } = require('./langues.js');
+const { LANGUES, adresseDans, annonceVers, espaceAvant } = require('./langues.js');
 const TODAY = new Date().toISOString().slice(0, 10);
 const escapeHtml = (s) => String(s).replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;').replace(/"/g, '&quot;');
 
@@ -69,6 +69,7 @@ const COLONNE = {
   th: (n, kw, tr) => `ฉักลักษณ์ที่ ${n} (ลำดับ King Wen ที่ ${kw}): หกเส้น จากล่างขึ้นบน: ${tr.map((b) => (b === 1 ? 'เส้นทึบ' : 'เส้นขาด')).join(', ')}`,
   de: (n, kw, tr) => `Hexagramm ${n} (King-Wen-Nr. ${kw}): sechs Linien, von unten nach oben: ${tr.map((b) => (b === 1 ? 'durchgezogen' : 'unterbrochen')).join(', ')}`,
   it: (n, kw, tr) => `Esagramma ${n} (n. King Wen ${kw}): sei linee, dal basso verso l'alto: ${tr.map((b) => (b === 1 ? 'intera' : 'spezzata')).join(', ')}`,
+  pt: (n, kw, tr) => `Hexagrama ${n} (n.º King Wen ${kw}): seis linhas, de baixo para cima: ${tr.map((b) => (b === 1 ? 'contínua' : 'partida')).join(', ')}`,
   ja: (n, kw, tr) => `卦 ${n}（文王の順序 ${kw}）：下から上へ六爻：${tr.map((b) => (b === 1 ? '陽（実線）' : '陰（破線）')).join('、')}`,
 };
 
@@ -111,6 +112,7 @@ const MOIS = {
   th: ['มกราคม', 'กุมภาพันธ์', 'มีนาคม', 'เมษายน', 'พฤษภาคม', 'มิถุนายน', 'กรกฎาคม', 'สิงหาคม', 'กันยายน', 'ตุลาคม', 'พฤศจิกายน', 'ธันวาคม'],
   de: ['Januar', 'Februar', 'März', 'April', 'Mai', 'Juni', 'Juli', 'August', 'September', 'Oktober', 'November', 'Dezember'],
   it: ['gennaio', 'febbraio', 'marzo', 'aprile', 'maggio', 'giugno', 'luglio', 'agosto', 'settembre', 'ottobre', 'novembre', 'dicembre'],
+  pt: ['janeiro', 'fevereiro', 'março', 'abril', 'maio', 'junho', 'julho', 'agosto', 'setembro', 'outubro', 'novembro', 'dezembro'],
   ja: ['1月', '2月', '3月', '4月', '5月', '6月', '7月', '8月', '9月', '10月', '11月', '12月'],
 };
 const L = {
@@ -180,6 +182,40 @@ const L = {
     indexCols: ["N.º (sitio)", "King Wen", "Hexagrama", "Trigrama inferior", "Trigrama superior"],
     // Même mention que chladni.html (UI.es.i18nReviewNote).
     revue: 'Traducción en revisión — si detectas un error, indícalo.',
+  },
+  pt: {
+    locale: 'pt_PT', datePublished: '2026-12-18',
+    date: (y, m, d) => `${d} de ${MOIS.pt[m - 1]} de ${y}`,
+    home: 'Início', homeUrl: `${SITE}/pt/`, book: 'O livro', bookUrl: `${SITE}/pt/book/`, lexiconUrl: `${SITE}/pt/lexicon/`,
+    hexagrams: 'Hexagramas', breadcrumb: 'Caminho de navegação',
+    hexName: (c, n, kw) => HT.nomCourt('pt', c, n, kw),
+    title: (c, p, n, kw) => HT.titre('pt', c, p, n, kw),
+    description: (c, p, n, kw) => [`${HT.enTete('pt', c, p, n, kw)}: julgamento, imagem, trigramas e quadrado mágico.`, `${HT.enTete('pt', c, p, n, kw)}: julgamento, imagem e quadrado mágico.`, `${HT.enTete('pt', c, p, n, kw)}: julgamento e quadrado mágico.`],
+    sub: (c, kw, hz) => `Índice binário <b>${c}</b> (0 a 63; «n.º cronológico» do site, ordem por pesos binários) · n.º tradicional King Wen <b>${kw}</b> · ${hz}`,
+    by: (date) => `Por <a href="${SITE}/a-propos.html" hreflang="fr">Anibal Edelberto Amiot</a> — Atualizado em ${date}`,
+    alt: (c, n, kw) => `Quadrado mágico / padrão associado ao hexagrama ${c} (n.º King Wen ${kw}, ${n})`,
+    figcaption: "Padrão do quadrado mágico associado a este hexagrama, La Livrée d'Hermès.",
+    upper: 'Trigrama superior', lower: 'Trigrama inferior', image: 'Imagem', judgement: 'Julgamento', sixLines: 'Os seis traços',
+    pos: ['Primeiro traço', 'Segundo traço', 'Terceiro traço', 'Quarto traço', 'Quinto traço', 'Sexto traço'],
+    readBook: 'Ler a passagem no livro (cap. 7.1) →', board: 'Ver no tabuleiro interativo →', create: 'Criar o padrão deste hexagrama →',
+    source: (bookHref, frHref, pp) => `<b>Fonte</b>: <i>La Livrée d'Hermès</i>, Anibal Amiot — <a href="${bookHref}">capítulo 7.1 (pp. ${pp.du}–${pp.au})</a>. <a href="${frHref}" hreflang="fr">Versão francesa desta página</a>.`,
+    lexicon: (href) => `Para as noções aqui usadas — quadrado mágico, camada e tiragem, o I Ching — consulte o <a href="${href}">léxico do projeto</a>.`,
+    motifsHeading: 'Os padrões deste hexagrama',
+    motifsIntro: 'Deste hexagrama geram-se oito padrões Jacquard de 12×12, um por cada família admissível do sistema. Cada um tem a sua página (em inglês): célula, pavimentação, recolorações e dados.',
+    motifsComplement: (link, c, b, kwb) => `Este hexagrama é o complemento binário do hexagrama ${link} (63 − ${c} = ${b}): os seus padrões têm exatamente a mesma forma; só as suas cores se permutam. Estes são os oito padrões do hexagrama ${b} (n.º King Wen ${kwb}), um por cada família admissível (páginas em inglês).`,
+    neighbours: 'Hexagramas vizinhos', sharing: 'Hexagramas que partilham um trigrama',
+    sameUpper: (s, n) => `Mesmo trigrama superior (${s} ${n}): `, sameLower: (s, n) => `Mesmo trigrama inferior (${s} ${n}): `,
+    back: '← Os 64 hexagramas',
+    indexTitle: "Os 64 hexagramas do I Ching, grátis: nomes e números | La Livrée d'Hermès",
+    indexDescription: "Os 64 hexagramas do I Ching, grátis, com o seu nome, o seu número (cronológico e King Wen) e os seus trigramas; de cada um, julgamento, imagem e quadrado mágico.",
+    indexH1: 'Os 64 hexagramas',
+    indexSub: 'Cada hexagrama do I Ching, na ordem cronológica (por pesos binários) que este site usa, com o seu julgamento, a sua imagem, os seus trigramas e o quadrado mágico associado.',
+    indexH2: "O que é um hexagrama?",
+    indexIntro: "Um hexagrama do I Ching é uma figura de seis linhas, contínuas (yang) ou partidas (yin): são 64, cada uma formada por dois trigramas sobrepostos. Esta página lista-os na ordem cronológica do site (pesos binários, de 0 a 63), com o número tradicional King Wen. Abra um para ler o seu julgamento, a sua imagem, as suas seis linhas e o quadrado mágico associado. Para tirar um ao acaso, experimente a <a href=\"{TIRAGE}\">tiragem do I Ching grátis</a>.",
+    indexCaption: "Os 64 hexagramas: número, nome e trigramas",
+    indexCols: ["N.º (site)", "King Wen", "Hexagrama", "Trigrama inferior", "Trigrama superior"],
+    // Même mention que chladni.html (UI.pt.i18nReviewNote) : traduction par l'IA, à relire.
+    revue: 'Tradução em revisão — se detetar um erro, indique-o.',
   },
   th: {
     locale: 'th_TH', datePublished: '2026-10-01',
@@ -405,7 +441,7 @@ const SYN = require('./synonymes.js');
         </div>`;
 
     const html = `<!DOCTYPE html>
-<html lang="${lang}">
+<html lang="${LANGUES[lang].hreflang || lang}">
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
@@ -428,7 +464,7 @@ const SYN = require('./synonymes.js');
   "@type": "DefinedTerm",
   "name": ${JSON.stringify(l.hexName(chrono, name, kw))},
   "description": ${JSON.stringify(description)},
-  "inLanguage": "${lang}",
+  "inLanguage": "${LANGUES[lang].hreflang || lang}",
   "inDefinedTermSet": "${l.lexiconUrl}",
   "url": "${url}",
   "datePublished": "${l.datePublished}",
@@ -459,7 +495,7 @@ const SYN = require('./synonymes.js');
   "creditText": "Anibal Edelberto Amiot — La Livrée d'Hermès",
   "copyrightNotice": "© ${l.datePublished.slice(0, 4)} Anibal Edelberto Amiot.",
   "representativeOfPage": true,
-  "inLanguage": "${lang}"
+  "inLanguage": "${LANGUES[lang].hreflang || lang}"
 }
 </script>
 <script type="application/ld+json">
@@ -470,7 +506,7 @@ const SYN = require('./synonymes.js');
   "url": "${url}",
   "name": ${JSON.stringify(titleMeta)},
   "description": ${JSON.stringify(description)},
-  "inLanguage": "${lang}",
+  "inLanguage": "${LANGUES[lang].hreflang || lang}",
   "isPartOf": { "@id": "${SITE}/#website" },
   "license": "https://creativecommons.org/licenses/by-nc/4.0/"
 }
@@ -605,7 +641,7 @@ ${scriptAnnee}<script src="${PREFIXE}assets/share-widget.js"></script>
   const outPath = path.join(ROOT, A.fichier(null, lang));
   const ancien = fs.existsSync(outPath) ? fs.readFileSync(outPath, 'utf8') : null;
   const html = `<!DOCTYPE html>
-<html lang="${lang}">
+<html lang="${LANGUES[lang].hreflang || lang}">
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
@@ -627,7 +663,7 @@ ${scriptAnnee}<script src="${PREFIXE}assets/share-widget.js"></script>
   "@type": "CollectionPage",
   "name": ${JSON.stringify(l.indexTitle)},
   "description": ${JSON.stringify(l.indexDescription)},
-  "inLanguage": "${lang}",
+  "inLanguage": "${LANGUES[lang].hreflang || lang}",
   "url": "${url}",
   "hasPart": [
 ${info.map((i) => `    { "@type": "DefinedTerm", "name": ${JSON.stringify(l.hexName(i.chrono, i.name, i.kw))}, "url": "${A.url(i.chrono, lang)}" }`).join(',\n')}
@@ -701,7 +737,7 @@ ${scriptAnnee}<script src="${PREFIXE}assets/share-widget.js"></script>
   if (!VERIFIE) console.log(`Généré 64 pages + index dans ${A.DOSSIER[lang]}/`);
 }
 
-for (const lang of ['en', 'es', 'th', 'de', 'it', 'ja']) genererLangue(lang);
+for (const lang of ['en', 'es', 'th', 'de', 'it', 'ja', 'pt']) genererLangue(lang);
 if (VERIFIE) {
   if (PERIMEES.length) {
     console.error(`${PERIMEES.length} fichier(s) ne correspondent pas à ce que le générateur produit :`);
@@ -709,5 +745,5 @@ if (VERIFIE) {
     console.error('\nRelancer : node scripts/generate-hexagram-pages.js && node scripts/generate-hexagram-pages-traduites.js && node scripts/build-header.js');
     process.exit(1);
   }
-  console.log('OK    generate-hexagram-pages-traduites : 6 langues × (64 pages + listing) à jour (rien écrit).');
+  console.log('OK    generate-hexagram-pages-traduites : 7 langues × (64 pages + listing) à jour (rien écrit).');
 }

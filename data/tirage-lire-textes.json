@@ -118,5 +118,22 @@
         "このサイトは[[apropos|Anibal Edelberto Amiot]]によるもので、ライセンスはCC BY-NC 4.0です。"] },
       { "h3": "さらに読む", "ul": ["[[hex|64卦]]（二つの番号つき）", "[[livre|書籍『La Livrée d’Hermès』]]", "[[lexique|プロジェクトの用語集]]"] }
     ]
+  },
+  "pt": {
+    "titre": "Como ler uma tiragem do I Ching",
+    "noscript": "A tiragem e o tabuleiro precisam de JavaScript: ative-o para lançar as moedas. O texto «Como ler uma tiragem», mais abaixo, lê-se sem ele.",
+    "sections": [
+      { "h3": "O que é uma tiragem", "p": ["Uma tiragem dá seis traços, colocados de baixo para cima. Cada traço é yin (quebrado) ou yang (inteiro), e os seis juntos formam um hexagrama, um dos 64."] },
+      { "h3": "Como esta página faz a tiragem", "p": [
+        "A página lança três moedas por cada traço, seis vezes seguidas; o primeiro lançamento faz o traço de baixo. Cada moeda vale 2 ou 3 com a mesma probabilidade, sorteada pelo gerador pseudoaleatório do navegador (Math.random).",
+        "A soma das três moedas dá o traço: 6, yin mutável; 7, yang fixo; 8, yin fixo; 9, yang mutável. As probabilidades são 1 em 8 para o 6, 3 em 8 para o 7, 3 em 8 para o 8 e 1 em 8 para o 9: um traço em cada quatro é mutável."] },
+      { "h3": "O que contém o resultado", "p": ["O resultado dá o número tradicional King Wen do hexagrama, depois o seu número na ordem cronológica do sítio (de 0 a 63), o seu nome, os seus seis traços, o ladrilhamento do quadrado mágico que lhe corresponde, os seus dois trigramas, a sua imagem e o seu julgamento. A ligação «Mais sobre este hexagrama» abre a página do hexagrama obtido. A [[hex|lista dos 64 hexagramas]] põe os dois números lado a lado."] },
+      { "h3": "Traços mutáveis e segundo hexagrama", "p": ["Um traço que sai 6 ou 9 é mutável: a página assinala-o. Mostra então o hexagrama anterior (a tiragem) e o hexagrama posterior, no qual cada traço mutável se inverte (o yin passa a yang, o yang a yin), com a posição e o comentário de cada traço mutável. Sem traço mutável só há um hexagrama. Os comentários dos seis traços leem-se na página do hexagrama."] },
+      { "h3": "Ler sem pressa", "ol": ["Ler o julgamento.", "Ler a imagem.", "Olhar o quadrado no livro, na passagem que indica a página do hexagrama."] },
+      { "h3": "O que fica no dispositivo", "p": [
+        "A tiragem é calculada no seu navegador, sem conta. A página não guarda nenhum histórico de tiragens: apenas memoriza no dispositivo definições de visualização (língua, paleta). O resultado é escrito no endereço da página (?tire=…), o que permite copiar a ligação.",
+        "O sítio é de [[apropos|Anibal Edelberto Amiot]], sob licença CC BY-NC 4.0."] },
+      { "h3": "Para ir mais longe", "ul": ["[[hex|Os 64 hexagramas]], com os seus dois números", "[[livre|O livro La Livrée d’Hermès]]", "[[lexique|O léxico do projeto]]"] }
+    ]
   }
 }

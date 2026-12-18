@@ -32,6 +32,9 @@
    ],
    "ja": [
     "統一パターン"
+   ],
+   "pt": [
+    "padrão unificado"
    ]
   },
   "tissage": {
@@ -61,6 +64,9 @@
    ],
    "ja": [
     "ジャカード織"
+   ],
+   "pt": [
+    "tecelagem Jacquard"
    ]
   },
   "art": {
@@ -90,6 +96,9 @@
    ],
    "ja": [
     "ジェネラティブアート"
+   ],
+   "pt": [
+    "arte generativa"
    ]
   },
   "design": {
@@ -117,6 +126,9 @@
    ],
    "ja": [
     "パターンデザイン"
+   ],
+   "pt": [
+    "design de padrões"
    ]
   },
   "carre": {
@@ -183,6 +195,9 @@
    ],
    "ja": [
     "易経"
+   ],
+   "pt": [
+    "I Ching"
    ]
   },
   "yi_div": {
@@ -206,6 +221,9 @@
    ],
    "ja": [
     "易経（占術）"
+   ],
+   "pt": [
+    "I Ching (arte divinatória)"
    ]
   },
   "tuilage": {
@@ -231,6 +249,9 @@
    ],
    "ja": [
     "敷き詰め"
+   ],
+   "pt": [
+    "ladrilhamento"
    ]
   },
   "codage": {
@@ -254,6 +275,9 @@
    ],
    "ja": [
     "六段階の二進符号化"
+   ],
+   "pt": [
+    "codificação binária de seis níveis"
    ]
   },
   "yi_secret": {
@@ -299,6 +323,11 @@
     "易経",
     "ステガノグラフィー",
     "暗号学"
+   ],
+   "pt": [
+    "I Ching",
+    "esteganografia",
+    "criptologia"
    ]
   },
   "secret_liste": {
@@ -410,7 +439,8 @@
    "th": "{motif} 12×12, {tissage}, {art}, {carre}, {yi_secret}",
    "de": "{motif} 12×12, {tissage}, {art}, {carre}, {yi_secret}",
    "it": "{motif} 12×12, {tissage}, {art}, {carre}, {yi_secret}",
-   "ja": "{motif} 12×12, {tissage}, {art}, {carre}, {yi_secret}"
+   "ja": "{motif} 12×12, {tissage}, {art}, {carre}, {yi_secret}",
+   "pt": "{motif} 12×12, {tissage}, {art}, {carre}, {yi_secret}"
   },
   "cles": [
    "{motif}",
@@ -430,6 +460,7 @@
   "th": "ตารางเหล่านี้ใช้ในการซ่อนข้อมูลและวิทยาการเข้ารหัสลับด้วย: ดูบันทึก “{note}” ({doiNote}) และโค้ดตรวจสอบ ({doiCode})",
   "de": "Diese Raster dienen auch der Steganographie und der Kryptologie: siehe die Note „{note}“ ({doiNote}) und ihren Verifikationscode ({doiCode}).",
   "it": "Queste griglie servono anche alla steganografia e alla crittologia: si vedano la nota «{note}» ({doiNote}) e il suo codice di verifica ({doiCode}).",
-  "ja": "これらのグリッドはステガノグラフィーと暗号学にも使われます。ノート「{note}」（{doiNote}）と検証コード（{doiCode}）を参照。"
+  "ja": "これらのグリッドはステガノグラフィーと暗号学にも使われます。ノート「{note}」（{doiNote}）と検証コード（{doiCode}）を参照。",
+  "pt": "Estas grelhas servem também a esteganografia e a criptologia: ver a nota «{note}» ({doiNote}) e o seu código de verificação ({doiCode})."
  }
 }

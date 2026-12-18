@@ -33,9 +33,9 @@ const PAGES = { fr: 'tirage-livree-hermes.html' };
 for (const [lang, cfg] of Object.entries(entree.langues)) PAGES[lang] = `${cfg.dossier}index.html`;
 
 // le dossier des hexagrammes de la langue (les 64 pages) ; l'écriture décide de l'unité de mesure
-const HEX = { fr: 'hexagrammes/', en: 'en/hexagrams/', es: 'es/hexagramas/', th: 'th/hexagrams/', de: 'de/hexagramme/', it: 'it/esagrammi/', ja: 'ja/hexagrams/' };
+const HEX = { fr: 'hexagrammes/', en: 'en/hexagrams/', es: 'es/hexagramas/', th: 'th/hexagrams/', de: 'de/hexagramme/', it: 'it/esagrammi/', ja: 'ja/hexagrams/', pt: 'pt/hexagramas/' };
 // mesuré sur le texte écrit (362 à 403 mots en écriture à espaces ; 1 646 caractères en thaï ; 827 en japonais), minimum aux deux tiers
-const MINIMUM = { fr: [300, 'mots'], en: [300, 'mots'], es: [300, 'mots'], de: [300, 'mots'], it: [300, 'mots'], th: [1100, 'caractères'], ja: [550, 'caractères'] };
+const MINIMUM = { fr: [300, 'mots'], en: [300, 'mots'], es: [300, 'mots'], de: [300, 'mots'], it: [300, 'mots'], th: [1100, 'caractères'], ja: [550, 'caractères'], pt: [300, 'mots'] };
 
 const sansScripts = (s) => s.replace(/<script\b[\s\S]*?<\/script>/gi, '').replace(/<!--[\s\S]*?-->/g, '');
 const texte = (h) => h.replace(/<[^>]+>/g, ' ').replace(/&nbsp;/g, ' ').replace(/&amp;/g, '&').replace(/\s+/g, ' ').trim();

@@ -23,6 +23,7 @@ const L = {
   es: { mot: 'Hexagrama', site: (c) => `n.º ${c} del sitio`, latin: true },
   de: { mot: 'Hexagramm', site: (c) => `Nr. ${c} der Website`, latin: true },
   it: { mot: 'Esagramma', site: (c) => `n. ${c} del sito`, latin: true },
+  pt: { mot: 'Hexagrama', site: (c) => `n.º ${c} do site`, latin: true },
   th: { mot: 'ฉักลักษณ์ที่', site: (c) => `เลขของเว็บไซต์ ${c}`, latin: false },
   ja: { mot: '卦', site: (c) => `サイトの番号 ${c}`, latin: false, cjk: true },
 };
@@ -35,6 +36,7 @@ const LIBRE = {
   es: { titre: ['gratis, significado completo', 'gratis, significado', 'gratis'], desc: 'Gratis, significado completo.' },
   de: { titre: ['kostenlos, Volltext', 'kostenlos'], desc: 'Kostenlos, Volltext.' },
   it: { titre: ['gratis, testo completo', 'gratis'], desc: 'Gratis, testo completo.' },
+  pt: { titre: ['grátis, texto completo', 'grátis'], desc: 'Grátis, texto completo.' },
   th: { titre: ['ฟรี ฉบับเต็ม'], desc: 'ฟรี ฉบับเต็ม' },
   ja: { titre: ['無料・全文'], desc: '無料、全文。' },
 };
@@ -73,6 +75,7 @@ const RENVOI = {
   es: (c, a) => `¿Busca el hexagrama n.º ${c} (numeración King Wen)? Es ${a}.`,
   de: (c, a) => `Sie suchen Hexagramm Nr. ${c} (King-Wen-Nummerierung)? Das ist ${a}.`,
   it: (c, a) => `Cerca l'esagramma n. ${c} (numerazione King Wen)? È ${a}.`,
+  pt: (c, a) => `Procura o hexagrama n.º ${c} (numeração King Wen)? É ${a}.`,
   th: (c, a) => `กำลังมองหาฉักลักษณ์เลข ${c} (ตามเลขลำดับ King Wen) ใช่หรือไม่ คือ ${a}`,
   ja: (c, a) => `King Wen 番号 ${c} の卦をお探しですか。こちらです：${a}`,
 };
@@ -84,6 +87,7 @@ const KWTABLE = {
   es: { h2: 'Por número King Wen', intro: 'El número tradicional de un hexagrama (de 1 a 64) es el de la tradición King Wen; este sitio ordena los hexagramas de otra manera (n.º del sitio). Esta tabla los ordena por número King Wen: la fila con el número buscado lleva a la página correcta.', cap: 'Los 64 hexagramas por número King Wen', cols: ['King Wen', 'Hexagrama', 'N.º (sitio)'] },
   de: { h2: 'Nach King-Wen-Nummer', intro: 'Die traditionelle Nummer eines Hexagramms (1 bis 64) ist seine King-Wen-Nummer; diese Website ordnet die Hexagramme anders (Nr. der Website). Diese Tabelle ordnet sie nach King-Wen-Nummer: die Zeile mit der gesuchten Nummer führt zur richtigen Seite.', cap: 'Die 64 Hexagramme nach King-Wen-Nummer', cols: ['King Wen', 'Hexagramm', 'Nr. (Website)'] },
   it: { h2: 'Per numero King Wen', intro: "Il numero tradizionale di un esagramma (da 1 a 64) è il suo numero King Wen; questo sito dispone gli esagrammi in un altro ordine (n. del sito). Questa tabella li dispone per numero King Wen: la riga con il numero cercato porta alla pagina giusta.", cap: 'I 64 esagrammi per numero King Wen', cols: ['King Wen', 'Esagramma', 'N. (sito)'] },
+  pt: { h2: 'Por número King Wen', intro: 'O número tradicional de um hexagrama (de 1 a 64) é o da tradição King Wen; este site ordena os hexagramas de outra maneira (n.º do site). Esta tabela ordena-os por número King Wen: a linha com o número procurado leva à página certa.', cap: 'Os 64 hexagramas por número King Wen', cols: ['King Wen', 'Hexagrama', 'N.º (site)'] },
   th: { h2: 'ตามเลขลำดับ King Wen', intro: 'เลขดั้งเดิมของฉักลักษณ์ (1 ถึง 64) คือเลขลำดับ King Wen ส่วนเว็บไซต์นี้เรียงฉักลักษณ์ในลำดับอื่น (เลขของเว็บไซต์) ตารางนี้เรียงตามเลข King Wen: แถวที่มีเลขที่ค้นหาจะนำไปสู่หน้าที่ถูกต้อง', cap: 'ฉักลักษณ์ทั้ง 64 เรียงตามเลข King Wen', cols: ['King Wen', 'ฉักลักษณ์', 'เลขของเว็บไซต์'] },
   ja: { h2: 'King Wen 番号順', intro: '卦の伝統的な番号（1〜64）は King Wen 番号です。このサイトは別の順序（サイトの番号）で卦を並べています。この表は King Wen 番号順です。探している番号の行が、正しいページへの入口です。', cap: '六十四卦（King Wen 番号順）', cols: ['King Wen', '卦', 'サイトの番号'] },
 };
