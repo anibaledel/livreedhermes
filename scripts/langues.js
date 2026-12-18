@@ -144,7 +144,7 @@ const LANGUES = {
     lecteur: { titre: "Книга — просмотр", titreDoc: "La Livrée d'Hermès — Книга", pageLabel: "Страница {code} — {i} / {n}", alt: "Страница {code}", allerA: "Перейти к странице", exemple: "напр. 042", voir: "Открыть", aideClavier: "← → — листать · щелчок по странице — увеличить", aideTactile: "Листайте влево/вправо · коснитесь страницы, чтобы увеличить", prec: "Предыдущая страница", suiv: "Следующая страница", langues: "Язык книги", repliPage: "Страницы {code} нет в этом издании: открыта ближайшая, {proche}." },
   },
   pt: {
-    nom: 'Português', autres: 'Outras línguas:', hreflang: 'pt-PT', drapeau: '🇵🇹',
+    nom: 'Português', autres: 'Outras línguas:', hexagrammes: true, hreflang: 'pt-PT', drapeau: '🇵🇹',
     pages: { livre: 'pt/book/', accueil: 'pt/', lexique: 'pt/lexicon/', travaux: 'pt/works/', outils: 'pt/tools/', soutien: 'pt/support/' },
     accueil: { lire: 'Ler online', carte: 'O tratado', pret: "O livro <i>La Livrée d'Hermès</i> em português: leitura online, página a página. Também disponível noutras línguas.", preparation: "O livro <i>La Livrée d'Hermès</i>: leitura online, página a página, noutras línguas. A edição portuguesa está em preparação." },
     edition: { titre: 'Edição portuguesa', lire: "Leia La Livrée d'Hermès online, página a página.", preparation: 'A edição portuguesa está em preparação. Entretanto, o livro pode ser lido online noutras línguas.', boutonLire: 'Ler o livro online →' },

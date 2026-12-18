@@ -1471,3 +1471,12 @@ Textes nouveaux, traduction automatique, **à relire par un lecteur natif** (tha
 - **Accueils en, es, th, zh, ru, pt, hi, de, it, ja** (`scripts/build-accueil-applications.js`, table `TEXTES`) : le bouton « Lancer les applications » et la phrase « Toutes les applications : la page … ».
 - **Pages Outils traduites** (`scripts/build-outils-categories.js`) : les quatre noms de catégories (Son et animations ; Création ; Galeries et téléchargements ; Encodage) dans chaque langue.
 - Les cartes reprennent les libellés des tuiles de navigation (par exemple « Parade » pour le Défilé), déjà traduits ; les cibles non traduites pointent vers la page française, avec `hreflang="fr"`.
+
+## 18 décembre 2026 : portugais (pt-PT), hexagrammes et tirage
+
+Textes nouveaux, traduction automatique du français, **à relire par un lecteur natif** :
+
+- **Les 64 hexagrammes en portugais** (`data/hexagrammes_traduits.json`, clé `pt` : noms, titres et textes des jugements et des images, 12 commentaires de traits, 8 trigrammes) et les pages `pt/hexagramas/` (`scripts/generate-hexagram-pages-traduites.js`, bloc `pt`).
+- **Variantes de termes** pour les mots-clés et les données structurées (`data/synonymes.json`, clé `pt`).
+- **Tirage du Yi King en portugais** (`data/outils-langues/tirage.json` clé `pt` ; `data/outils-langues.json` entrée `pt` du tirage ; `data/tirage-lire-textes.json` clé `pt`) : l'interface (101 libellés), le bloc éditorial et la section « Como ler uma tiragem ».
+- Le glossaire retenu : I Ching, hexagrama, trigrama, quadrado mágico, camada (calque), padrão (motif), Julgamento, Imagem, Os seis traços.
