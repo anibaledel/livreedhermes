@@ -1,0 +1,693 @@
+<!DOCTYPE html>
+<html lang="hi">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>12×12 द्विवर्णी कोशिका रचें — La Livrée d'Hermès</title>
+<meta name="description" content="ज्यामितीय पैटर्न जनरेटर: हेक्साग्राम की प्रत्येक रेखा के लिए एक, छह द्विवर्णी स्तर परत-दर-परत रखकर 12×12 कोशिका रचें, और रचना को उसके URL से साझा करें।">
+<meta property="og:title" content="Composer une cellule bicolore 12×12 — La Livrée d'Hermès">
+<meta property="og:description" content="ज्यामितीय पैटर्न जनरेटर: हेक्साग्राम की प्रत्येक रेखा के लिए एक, छह द्विवर्णी स्तर परत-दर-परत रखकर 12×12 कोशिका रचें, और रचना को उसके URL से साझा करें।">
+<meta property="og:url" content="https://anibal-amiot.com/hi/two-colour-patterns/">
+<meta property="og:type" content="website">
+<meta property="og:image" content="https://anibal-amiot.com/assets/og_image_anibal_amiot.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="La Livrée d'Hermès — traité d'arithmogéométrie, par Anibal Edelberto Amiot">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Composer une cellule bicolore 12×12 — La Livrée d'Hermès">
+<meta name="twitter:description" content="ज्यामितीय पैटर्न जनरेटर: हेक्साग्राम की प्रत्येक रेखा के लिए एक, छह द्विवर्णी स्तर परत-दर-परत रखकर 12×12 कोशिका रचें, और रचना को उसके URL से साझा करें।">
+<meta name="twitter:image" content="https://anibal-amiot.com/assets/og_image_anibal_amiot.png">
+<meta name="author" content="Anibal Edelberto Amiot">
+<link rel="canonical" href="https://anibal-amiot.com/hi/two-colour-patterns/">
+<link rel="stylesheet" href="../../assets/fonts/barlow-semi-condensed/barlow-semi-condensed.css">
+<link rel="stylesheet" href="../../style.css">
+<link rel="stylesheet" href="../../assets/fonts.css">
+<link rel="stylesheet" href="../../assets/breadcrumb.css">
+<style>
+  *{box-sizing:border-box;}
+  html{ overflow-x:hidden; }
+  body{ margin:0; background:var(--bg); color:var(--white); min-height:100vh; overflow-x:hidden; }
+  img, canvas, svg{ max-width:100%; }
+  .wrap{ max-width:1120px; margin:0 auto; padding:32px 24px 64px; }
+  header{ text-align:center; margin-bottom:28px; border-bottom:1px solid var(--line); padding-bottom:20px; }
+  header h1{ font-weight:400; font-size:calc(28px + var(--fs-bump)); letter-spacing:.05em; margin:8px 0 4px; }
+  header p{ color:var(--dim); font-size:calc(12px + var(--fs-bump)); margin:0 0 20px; }
+
+  .composer{ display:flex; gap:28px; align-items:flex-start; justify-content:center; flex-wrap:wrap; }
+
+  .hexselect{ display:flex; flex-direction:column-reverse; gap:8px; padding:16px 10px; border:1px solid var(--line-strong); background:var(--panel); }
+  .hexselect button{
+    all:unset; cursor:pointer; width:88px; height:22px; display:flex; align-items:center; justify-content:center;
+    position:relative;
+  }
+  .hexselect button .bar{ display:flex; gap:10%; width:100%; height:9px; }
+  .hexselect button .bar span{ flex:1; background:var(--white); }
+  .hexselect button.gap .bar{ gap:14%; }
+  .hexselect button.gap .bar span{ background:var(--red); }
+  .hexselect button[aria-pressed="true"]{ outline:2px solid var(--gold); outline-offset:4px; }
+  .hexselect button .num{
+    position:absolute; left:-22px; font-size:11px; color:var(--dim); opacity:.6;
+  }
+  .hexselect button.all-toggle{
+    margin-top:8px; padding-top:10px; border-top:1px solid var(--line-strong);
+    font-size:11px; letter-spacing:.08em; text-transform:uppercase; color:var(--dim); height:auto;
+  }
+  .hexselect button.all-toggle[aria-pressed="true"]{ color:var(--gold); }
+
+  .hextabs{ display:flex; gap:6px; margin-bottom:10px; }
+  .hextabs button{
+    all:unset; cursor:pointer; flex:1; text-align:center; padding:6px 4px; font-size:11px;
+    letter-spacing:.06em; text-transform:uppercase; color:var(--dim); border:1px solid var(--line-strong);
+  }
+  .hextabs button[aria-pressed="true"]{ color:var(--gold); border-color:var(--gold); }
+
+  .ctl-toggle{ display:flex; gap:8px; }
+  .ctl-toggle button{
+    all:unset; cursor:pointer; flex:1; text-align:center; padding:8px 4px; font-size:12px;
+    color:var(--dim); border:1px solid var(--line-strong); background:var(--bg);
+  }
+  .ctl-toggle button[aria-pressed="true"]{ color:var(--gold); border-color:var(--gold); }
+
+  .famille-picker{ display:flex; gap:10px; margin-top:8px; }
+  .famille-list{
+    flex:1; max-height:160px; overflow-y:auto; border:1px solid var(--line-strong); background:var(--bg);
+  }
+  .famille-list button{
+    all:unset; cursor:pointer; display:block; width:100%; padding:5px 8px; font-size:11.5px; color:var(--white);
+    box-sizing:border-box;
+  }
+  .famille-list button:hover, .famille-list button:focus-visible{ background:var(--panel); color:var(--gold); }
+  .famille-list button[aria-selected="true"]{ color:var(--gold); }
+  .famille-preview{
+    flex:0 0 70px; width:70px; height:70px; border:1px solid var(--line-strong); background:var(--bg);
+  }
+
+  .preview{ border:1px solid var(--line); padding:18px; text-align:center; }
+  .preview svg{ display:block; width:340px; max-width:70vw; height:auto; border:1px solid var(--line); }
+  .preview p{ margin:10px 0 0; font-size:12px; color:var(--dim); opacity:.7; }
+
+  .controls{ width:300px; max-width:100%; border:1px solid var(--line); padding:18px; background:var(--panel); }
+  .controls h2{ font-size:calc(11px + var(--fs-bump)); letter-spacing:.14em; text-transform:uppercase; color:var(--gold); font-weight:400; margin:0 0 14px; }
+  .ctl-colors{ display:flex; gap:16px; margin-bottom:20px; padding-bottom:18px; border-bottom:1px solid var(--line); }
+  .ctl-colors label{ display:flex; flex-direction:column; gap:6px; font-size:12px; color:var(--dim); flex:1; }
+  .ctl-colors input[type="color"]{ width:100%; height:32px; border:1px solid var(--line-strong); background:none; padding:2px; }
+  .ctl-level label{ display:block; font-size:12px; color:var(--dim); margin:12px 0 4px; }
+  .ctl-level select{
+    width:100%; padding:8px; background:var(--bg); color:var(--white); border:1px solid var(--line-strong); font-family:inherit; font-size:13px;
+  }
+
+  .share{ max-width:1120px; margin:32px auto 0; padding:0 24px; }
+  .share label{ display:block; font-size:12px; color:var(--dim); opacity:.7; margin-bottom:6px; }
+  .share input{ width:100%; padding:10px; background:var(--panel); color:var(--white); border:1px solid var(--line-strong); font-family:inherit; font-size:12px; }
+
+  @media (max-width:768px){
+    .wrap{ padding:20px 16px 48px; } header h1{ font-size:calc(22px + var(--fs-bump)); }
+    .composer{ flex-direction:column; align-items:center; }
+    .hexselect{ flex-direction:row; }
+  }
+</style>
+<!-- @head-icons:start — engendré depuis includes/, ne pas éditer ici (voir scripts/build-header.js) -->
+<link rel="icon" href="../../favicon.ico" sizes="32x32">
+<link rel="icon" type="image/png" href="../../assets/favicon-32.png" sizes="32x32">
+<link rel="apple-touch-icon" href="../../assets/apple-touch-icon.png">
+<link rel="preload" href="../../assets/fonts/barlow-semi-condensed/barlow-semi-condensed-latin-300-normal.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="../../assets/fonts/barlow-semi-condensed/barlow-semi-condensed-latin-400-normal.woff2" as="font" type="font/woff2" crossorigin>
+<!-- @head-icons:end -->
+<!-- @hreflang:start — engendré depuis scripts/langues.js, ne pas éditer ici (voir scripts/build-header.js) -->
+<link rel="alternate" hreflang="fr" href="https://anibal-amiot.com/bicolore.html">
+<link rel="alternate" hreflang="en" href="https://anibal-amiot.com/en/two-colour-patterns/">
+<link rel="alternate" hreflang="es" href="https://anibal-amiot.com/es/motivos-bicolores/">
+<link rel="alternate" hreflang="th" href="https://anibal-amiot.com/th/two-colour-patterns/">
+<link rel="alternate" hreflang="zh-Hans" href="https://anibal-amiot.com/zh/two-colour-patterns/">
+<link rel="alternate" hreflang="ru" href="https://anibal-amiot.com/ru/two-colour-patterns/">
+<link rel="alternate" hreflang="pt-PT" href="https://anibal-amiot.com/pt/padroes-bicolores/">
+<link rel="alternate" hreflang="hi" href="https://anibal-amiot.com/hi/two-colour-patterns/">
+<link rel="alternate" hreflang="x-default" href="https://anibal-amiot.com/en/two-colour-patterns/">
+<!-- @hreflang:end -->
+<!-- @jsonld-page:start — engendré par scripts/build-jsonld-pages.js, ne pas éditer ici -->
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "WebPage",
+  "@id": "https://anibal-amiot.com/hi/two-colour-patterns/#page",
+  "url": "https://anibal-amiot.com/hi/two-colour-patterns/",
+  "name": "Composer une cellule bicolore 12×12 — La Livrée d'Hermès",
+  "description": "ज्यामितीय पैटर्न जनरेटर: हेक्साग्राम की प्रत्येक रेखा के लिए एक, छह द्विवर्णी स्तर परत-दर-परत रखकर 12×12 कोशिका रचें, और रचना को उसके URL से साझा करें।",
+  "inLanguage": "hi",
+  "isPartOf": {
+    "@id": "https://anibal-amiot.com/#website"
+  },
+  "author": {
+    "@type": "Person",
+    "@id": "https://anibal-amiot.com/a-propos.html#anibal-amiot",
+    "name": "Anibal Edelberto Amiot",
+    "sameAs": [
+      "https://www.wikidata.org/wiki/Q141191562",
+      "https://orcid.org/0009-0002-6414-9448"
+    ]
+  },
+  "license": "https://creativecommons.org/licenses/by-nc/4.0/",
+  "isAccessibleForFree": true,
+  "copyrightHolder": {
+    "@type": "Person",
+    "name": "Anibal Edelberto Amiot"
+  },
+  "copyrightYear": 2026,
+  "creditText": "Anibal Edelberto Amiot, Composer une cellule bicolore 12×12 — La Livrée d'Hermès, 2026"
+}
+</script>
+<!-- @jsonld-page:end -->
+</head>
+<body>
+<div class="wrap">
+<!-- @header:start — engendré depuis includes/, ne pas éditer ici (voir scripts/build-header.js) -->
+<a class="skip-link" href="#contenu" style="position:absolute;left:-9999px;">सामग्री पर जाएँ</a>
+<header class="site-header">
+  <img src="../../assets/title-logo-footer.png" alt="La Livrée d'Hermès" width="264" height="65" style="width:264px;max-width:80%;height:auto;display:block;margin:0 auto 10px;">
+</header>
+<p class="site-libre"><a href="../../licences.html" hreflang="fr">मुक्त और पूर्ण पहुँच — इस साइट पर कुछ भी बेचा नहीं जाता — लाइसेंस CC BY-NC 4.0 (फ़्रेंच में)</a></p>
+<p class="other-langs trad-auto" lang="hi">मशीनी अनुवाद, समीक्षा जारी है।</p>
+<!-- @header:end -->
+<!-- @main:start -->
+<main id="contenu">
+  <header>
+    <nav class="breadcrumb" aria-label="नेविगेशन पथ">
+      <a href="https://anibal-amiot.com/hi/">मुखपृष्ठ</a><span class="sep">/</span><a href="https://anibal-amiot.com/hi/tools/">उपकरण</a><span class="sep">/</span><span aria-current="page">द्विवर्णी पैटर्न</span>
+    </nav>
+    <h1>द्विवर्णी पैटर्न</h1>
+<!-- @langues:start — engendré depuis scripts/langues.js, ne pas éditer ici (voir scripts/build-header.js) -->
+<link rel="preload" href="../../assets/fonts/libelles/libelles-zh.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="../../assets/fonts/libelles/libelles-ja.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="../../assets/fonts/libelles/libelles-th.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="../../assets/fonts/libelles/libelles-ru.woff2" as="font" type="font/woff2" crossorigin>
+<p class="other-langs">अन्य भाषाएँ: <a href="https://anibal-amiot.com/bicolore.html" lang="fr">Français</a> · <a href="https://anibal-amiot.com/en/two-colour-patterns/" lang="en">English</a> · <a href="https://anibal-amiot.com/es/motivos-bicolores/" lang="es">Español</a> · <a href="https://anibal-amiot.com/th/two-colour-patterns/" lang="th">ไทย</a> · <a href="https://anibal-amiot.com/zh/two-colour-patterns/" lang="zh-Hans">简体中文</a> · <a href="https://anibal-amiot.com/ru/two-colour-patterns/" lang="ru">Русский</a> · <a href="https://anibal-amiot.com/pt/padroes-bicolores/" lang="pt-PT">Português</a></p>
+<!-- @langues:end -->
+    <p class="page-explication" lang="hi">यह पृष्ठ दो ऊपर-तले रखे हेक्साग्रामों से, हर एक के छह स्तरों के साथ, 12 × 12 की द्विवर्णी कोशिका रचता है: हेक्साग्राम चुनें, किसी रेखा पर क्लिक करके उसे समायोजित करें, और परतों का संयोजन (विशिष्ट-या) कोशिका देता है, जिसे बुनावट के रूप में दोहराया जा सकता है। रंगतें A और B स्वतंत्र रूप से समायोजित होती हैं, और पृष्ठ का पता रचना को साझा करने के लिए सहेजता है। यह पुस्तक के द्विवर्णी पैटर्न को खोजने और उनकी <a href="https://anibal-amiot.com/hi/lexicon/">अर्ध-विस्थापन</a> से तुलना करने के काम आता है। बनाई छवियाँ डाउनलोड के लिए मुक्त हैं, गैर-व्यावसायिक उपयोग के लिए (CC BY-NC 4.0); व्यावसायिक उपयोग लेखक से माँगा जाता है। Anibal Edelberto Amiot, 2026।</p>
+    <p>दो ऊपर-तले रखे हेक्साग्राम, हर एक के छह स्तर — हेक्साग्राम चुनें, किसी रेखा पर क्लिक करके उसे समायोजित करें।</p>
+  </header>
+
+  <div class="composer">
+    <div>
+      <div class="hextabs" id="hexTabs" role="group" aria-label="संपादित हो रहा हेक्साग्राम"></div>
+      <div class="hexselect" id="hexSelect" role="group" aria-label="स्तर चयनकर्ता (रेखा 1 नीचे, रेखा 6 ऊपर)"></div>
+    </div>
+
+    <div class="preview">
+      <div id="paneMotif"></div>
+      <p>कोशिका 12×12 — <span id="previewLevelNum">स्तर 1 चयनित</span></p>
+    </div>
+
+    <div class="controls">
+      <h2>बुनावट</h2>
+      <div class="ctl-level" style="margin-bottom:20px; padding-bottom:18px; border-bottom:1px solid var(--line);">
+        <label for="trameSelect">कोशिका · खंड</label>
+        <select id="trameSelect"></select>
+      </div>
+      <h2>संयोजन</h2>
+      <div class="ctl-level" style="margin-bottom:20px; padding-bottom:18px; border-bottom:1px solid var(--line);">
+        <div class="ctl-toggle" id="combineToggle" role="group" aria-label="दोनों हेक्साग्राम कैसे मिलते हैं">
+          <button type="button" data-mode="calque">परत</button>
+          <button type="button" data-mode="xor">विशिष्ट-या</button>
+        </div>
+      </div>
+      <h2>रंग</h2>
+      <div class="ctl-colors">
+        <label>रंगत A <input type="color" id="colorA"></label>
+        <label>रंगत B <input type="color" id="colorB"></label>
+      </div>
+      <h2 id="levelHeading">स्तर 1</h2>
+      <div class="ctl-level">
+        <label for="familleSelect">परिवार</label>
+        <select id="familleSelect"></select>
+        <div class="famille-picker">
+          <div class="famille-list" id="familleList" role="listbox" aria-label="कर्सर ले जाने पर पूर्वावलोकन — चुनने के लिए क्लिक करें"></div>
+          <canvas class="famille-preview" id="famillePreview" width="70" height="70" aria-hidden="true"></canvas>
+        </div>
+        <label for="etatSelect">अवस्था</label>
+        <select id="etatSelect">
+          <option value="yang">यांग रंगत</option>
+          <option value="yin">यिन रंगत</option>
+        </select>
+      </div>
+    </div>
+  </div>
+
+  <div class="share">
+    <label for="shareUrl">इस रचना का URL</label>
+    <input type="text" id="shareUrl" readonly onclick="this.select()">
+  </div>
+
+<script type="module">
+import { composeNiveauxMask, maskToPavageSvg, combineMasks, hexToBits } from '../../assets/bicolore-render.js';
+// Couleurs par défaut : le jeu de constantes unique (crème et encre).
+import { PALETTE_DEFAUT } from '../../assets/couleurs.js';
+
+const N_LEVELS = 6;
+
+// Une trame = un fichier de données au même format (grid/parts/per_cell/
+// layers/familles) ; le rendu (composeNiveauxMask, maskToPavageSvg) ne
+// change pas d'une trame à l'autre, seule la source chargée change.
+const TRAMES = {
+  C8B3: { file: '../../data/referent_bicolore_v1.json', label: 'C8·B3 — मूल' },
+  C8B2: { file: '../../data/referent_bicolore_c8b2_v1.json', label: 'C8·B2 — मूल T2' },
+  C16B1: { file: '../../data/referent_bicolore_c16b1_v1.json', label: 'C16·B1 — व्युत्पन्न (समरूपता + ग्नोमोन)' },
+  C4B3: { file: '../../data/referent_bicolore_c4b3_v1.json', label: 'C4·B3 — मूल 6' },
+};
+const DEFAULT_TRAME = 'C8B3';
+
+function familleLabel(key) {
+  const terms = key.split('+');
+  const used = new Set();
+  const parts = [];
+  for (const pole of ['YIN', 'YANG']) {
+    const mut = pole + '-MUT';
+    if (terms.includes(pole) && terms.includes(mut)) {
+      parts.push(pole[0] + pole.slice(1).toLowerCase() + ' शुद्ध');
+      used.add(pole); used.add(mut);
+    }
+  }
+  for (const t of terms) {
+    if (used.has(t)) continue;
+    if (t.endsWith('-MUT')) {
+      const base = t.slice(0, -4);
+      parts.push(base[0] + base.slice(1).toLowerCase() + ' (परिवर्तनशील)');
+    } else {
+      parts.push(t[0] + t.slice(1).toLowerCase());
+    }
+  }
+  return parts.join(' + ');
+}
+
+async function main() {
+  const params = new URLSearchParams(location.search);
+  const trame = TRAMES[params.get('t')] ? params.get('t') : DEFAULT_TRAME;
+
+  const trameSelect = document.getElementById('trameSelect');
+  Object.entries(TRAMES).forEach(([key, { label }]) => {
+    const opt = document.createElement('option');
+    opt.value = key;
+    opt.textContent = label;
+    trameSelect.appendChild(opt);
+  });
+  trameSelect.value = trame;
+  trameSelect.addEventListener('change', () => {
+    const p = new URLSearchParams(location.search);
+    p.set('t', trameSelect.value);
+    location.href = '?' + p.toString();
+  });
+
+  const res = await fetch(TRAMES[trame].file);
+  const data = await res.json();
+
+  const familleKeys = Object.keys(data.familles).sort((a, b) => {
+    const na = a.split('+').length, nb = b.split('+').length;
+    return na - nb || a.localeCompare(b);
+  });
+
+  // Deux hexagrammes indépendants, superposés — le droit (2) au-dessus.
+  // Un seul jeu de contrôles (hexSelect, familleSelect, etatSelect) : la
+  // sélection de trait (`selected`) est partagée, seul `activeHex` dit
+  // vers lequel des deux tableaux `hexagrams[1]`/`hexagrams[2]` les
+  // clics et les changements sont dirigés.
+  function readLevels(prefix, fallbackKey) {
+    const levels = [];
+    for (let n = 1; n <= N_LEVELS; n++) {
+      const raw = params.get(prefix + n);
+      let name = fallbackKey, teinte = 'yang';
+      if (raw) {
+        const [rn, rt] = raw.split('.');
+        if (data.familles[rn] && (rt === 'yang' || rt === 'yin')) { name = rn; teinte = rt; }
+      }
+      levels.push({ name, teinte });
+    }
+    return levels;
+  }
+  const hexagrams = {
+    1: readLevels('l', familleKeys[0]),
+    2: readLevels('r', familleKeys[1] || familleKeys[0]),
+  };
+  let activeHex = 1;
+
+  const combineMode = (params.get('m') === 'xor') ? 'xor' : 'calque';
+
+  const colorA = /^#[0-9a-f]{6}$/i.test(params.get('c0') || '') ? '#' + params.get('c0').replace('#', '') : PALETTE_DEFAUT[1];
+  const colorB = /^#[0-9a-f]{6}$/i.test(params.get('c1') || '') ? '#' + params.get('c1').replace('#', '') : PALETTE_DEFAUT[0];
+  document.getElementById('colorA').value = colorA;
+  document.getElementById('colorB').value = colorB;
+
+  const combineToggle = document.getElementById('combineToggle');
+  const combineBtns = [...combineToggle.querySelectorAll('button')];
+  function renderCombineToggle() {
+    combineBtns.forEach(b => b.setAttribute('aria-pressed', b.dataset.mode === state.combineMode ? 'true' : 'false'));
+  }
+  const state = { combineMode };
+  combineBtns.forEach(b => b.addEventListener('click', () => {
+    state.combineMode = b.dataset.mode;
+    renderCombineToggle();
+    render();
+  }));
+  renderCombineToggle();
+
+  const hexTabs = document.getElementById('hexTabs');
+  const tabBtns = [1, 2].map(h => {
+    const b = document.createElement('button');
+    b.type = 'button';
+    b.textContent = 'हेक्साग्राम ' + h;
+    b.addEventListener('click', () => {
+      activeHex = h;
+      renderTabs();
+      syncControls();
+      renderBars();
+    });
+    hexTabs.appendChild(b);
+    return b;
+  });
+  function renderTabs() {
+    tabBtns.forEach((b, i) => b.setAttribute('aria-pressed', (i + 1) === activeHex ? 'true' : 'false'));
+  }
+  renderTabs();
+
+  let selected = new Set([1]);
+
+  const familleSelect = document.getElementById('familleSelect');
+  familleKeys.forEach(k => {
+    const opt = document.createElement('option');
+    opt.value = k;
+    opt.textContent = familleLabel(k);
+    familleSelect.appendChild(opt);
+  });
+  const etatSelect = document.getElementById('etatSelect');
+
+  // Aperçu au survol : un select natif ne déclenche pas d'événement de
+  // survol fiable sur ses <option> (rendues par le système, hors DOM) —
+  // la liste ci-dessous est donc un second contrôle, cliquable comme le
+  // select (même valeur, même événement), qui existe pour le survol.
+  // Rendu réduit exprès : mesuré, le rendu triangle par triangle coûte
+  // ~22ms en C8 et ~55ms en C16 par aperçu (trop pour rester fluide sous
+  // un survol rapide) contre <1ms pour 144 cases pleines au pixel près —
+  // un aperçu par case, pas par triangle.
+  const GRID = 12;
+  const famillePreviewCanvas = document.getElementById('famillePreview');
+  const previewCtx = famillePreviewCanvas.getContext('2d');
+  function drawCoarsePreview(name, teinte) {
+    const perCellNow = data.per_cell;
+    const bitArr = hexToBits(data.familles[name][teinte], GRID * GRID * perCellNow);
+    const size = famillePreviewCanvas.width;
+    const cellPx = size / GRID;
+    const colorA = document.getElementById('colorA').value;
+    const colorB = document.getElementById('colorB').value;
+    for (let row = 0; row < GRID; row++) {
+      for (let col = 0; col < GRID; col++) {
+        const cell = row * GRID + col;
+        let dark = 0;
+        for (let s = 0; s < perCellNow; s++) dark += bitArr[cell * perCellNow + s];
+        previewCtx.fillStyle = (dark >= perCellNow / 2) ? colorA : colorB;
+        previewCtx.fillRect(col * cellPx, row * cellPx, cellPx + 0.5, cellPx + 0.5);
+      }
+    }
+  }
+
+  const familleList = document.getElementById('familleList');
+  const familleItems = familleKeys.map(k => {
+    const b = document.createElement('button');
+    b.type = 'button';
+    b.role = 'option';
+    b.dataset.key = k;
+    b.textContent = familleLabel(k);
+    b.addEventListener('mouseenter', () => drawCoarsePreview(k, etatSelect.value));
+    b.addEventListener('focus', () => drawCoarsePreview(k, etatSelect.value));
+    b.addEventListener('click', () => {
+      familleSelect.value = k;
+      familleSelect.dispatchEvent(new Event('change'));
+    });
+    familleList.appendChild(b);
+    return b;
+  });
+  familleList.addEventListener('mouseleave', () => drawCoarsePreview(familleSelect.value, etatSelect.value));
+  function renderFamilleList() {
+    familleItems.forEach(b => b.setAttribute('aria-selected', b.dataset.key === familleSelect.value ? 'true' : 'false'));
+    drawCoarsePreview(familleSelect.value, etatSelect.value);
+  }
+
+  const hexSelect = document.getElementById('hexSelect');
+  const bars = [];
+
+  // Placé en premier dans le DOM : comme .hexselect est en
+  // column-reverse (trait 1 en bas, trait 6 en haut), le premier enfant
+  // du DOM est celui qui s'affiche le plus bas — donc sous le trait 1,
+  // sous tout l'hexagramme.
+  const allBtn = document.createElement('button');
+  allBtn.type = 'button';
+  allBtn.className = 'all-toggle';
+  allBtn.textContent = 'सभी';
+  allBtn.addEventListener('click', toggleAll);
+  hexSelect.appendChild(allBtn);
+
+  for (let n = 1; n <= N_LEVELS; n++) {
+    const btn = document.createElement('button');
+    btn.type = 'button';
+    btn.dataset.level = String(n);
+    btn.innerHTML = '<span class="num">' + n + '</span><span class="bar"></span>';
+    btn.addEventListener('click', () => selectLevel(n));
+    hexSelect.appendChild(btn);
+    bars.push(btn);
+  }
+
+  function renderBars() {
+    const levels = hexagrams[activeHex];
+    bars.forEach((btn, i) => {
+      const n = i + 1;
+      const lvl = levels[n - 1];
+      const bar = btn.querySelector('.bar');
+      btn.classList.toggle('gap', lvl.teinte === 'yin');
+      bar.innerHTML = lvl.teinte === 'yin' ? '<span></span><span></span>' : '<span></span>';
+      btn.setAttribute('aria-pressed', selected.has(n) ? 'true' : 'false');
+    });
+    allBtn.setAttribute('aria-pressed', selected.size === N_LEVELS ? 'true' : 'false');
+  }
+
+  function syncControls() {
+    const heading = document.getElementById('levelHeading');
+    const previewNum = document.getElementById('previewLevelNum');
+    const prefix = 'हेक्साग्राम ' + activeHex + ' — ';
+    if (selected.size === 0) {
+      familleSelect.disabled = true;
+      etatSelect.disabled = true;
+      heading.textContent = prefix + 'कोई स्तर चयनित नहीं';
+      previewNum.textContent = 'कोई स्तर चयनित नहीं';
+      renderFamilleList();
+      return;
+    }
+    familleSelect.disabled = false;
+    etatSelect.disabled = false;
+    const levels = hexagrams[activeHex];
+    const nums = [...selected].sort((a, b) => a - b);
+    const lvl = levels[nums[0] - 1];
+    familleSelect.value = lvl.name;
+    etatSelect.value = lvl.teinte;
+    if (nums.length === 1) {
+      heading.textContent = prefix + 'स्तर ' + nums[0];
+      previewNum.textContent = 'स्तर ' + nums[0] + ' चयनित';
+    } else {
+      heading.textContent = prefix + nums.length + ' स्तर';
+      previewNum.textContent = 'स्तर ' + nums.join(', ') + ' चयनित';
+    }
+    renderFamilleList();
+  }
+
+  function selectLevel(n) {
+    selected = new Set([n]);
+    syncControls();
+    renderBars();
+  }
+
+  function toggleAll() {
+    selected = selected.size === N_LEVELS ? new Set() : new Set([1, 2, 3, 4, 5, 6]);
+    syncControls();
+    renderBars();
+  }
+
+  function updateUrl() {
+    const p = new URLSearchParams();
+    p.set('t', trame);
+    hexagrams[1].forEach((lvl, i) => p.set('l' + (i + 1), lvl.name + '.' + lvl.teinte));
+    hexagrams[2].forEach((lvl, i) => p.set('r' + (i + 1), lvl.name + '.' + lvl.teinte));
+    p.set('m', state.combineMode);
+    p.set('c0', document.getElementById('colorA').value.replace('#', ''));
+    p.set('c1', document.getElementById('colorB').value.replace('#', ''));
+    const url = location.origin + location.pathname + '?' + p.toString();
+    history.replaceState(null, '', '?' + p.toString());
+    document.getElementById('shareUrl').value = url;
+  }
+
+  function render() {
+    const palette = [document.getElementById('colorA').value, document.getElementById('colorB').value];
+    const perCell = data.per_cell;
+    // La combinaison s'applique aux deux masques une fois produits,
+    // jamais avant : composeNiveauxMask ne sait rien de calque/xor, et
+    // combineMasks ne sait rien de la cellule ni du bloc.
+    const mask1 = composeNiveauxMask(data.familles, data.layers, hexagrams[1], { perCell });
+    const mask2 = composeNiveauxMask(data.familles, data.layers, hexagrams[2], { perCell });
+    const mask = combineMasks(mask1, mask2, state.combineMode);
+    document.getElementById('paneMotif').innerHTML = maskToPavageSvg(mask, palette, 1, 1, { size: 500, perCell });
+    updateUrl();
+  }
+
+  familleSelect.addEventListener('change', () => {
+    const levels = hexagrams[activeHex];
+    for (const n of selected) levels[n - 1].name = familleSelect.value;
+    renderBars();
+    renderFamilleList();
+    render();
+  });
+  etatSelect.addEventListener('change', () => {
+    const levels = hexagrams[activeHex];
+    for (const n of selected) levels[n - 1].teinte = etatSelect.value;
+    renderBars();
+    renderFamilleList();
+    render();
+  });
+  document.getElementById('colorA').addEventListener('input', () => { renderFamilleList(); render(); });
+  document.getElementById('colorB').addEventListener('input', () => { renderFamilleList(); render(); });
+
+  selectLevel(1);
+  render();
+}
+
+main().catch(err => {
+  console.error(err);
+  document.querySelector('.composer').innerHTML = `<p style="color:var(--red);">लोड करने में त्रुटि: ${err.message}</p>`;
+});
+</script>
+
+<!-- @editorial:start — bloc éditorial de l'outil (prompt 457), écrit à la main -->
+<section class="profile-section editorial-outil" id="a-propos-de-l-outil">
+<h2>द्विवर्णी कोशिका कैसे रचें</h2>
+<p>यह पृष्ठ दो ऊपर-तले रखे हेक्साग्रामों से, हर एक के छह स्तरों के साथ, दो रंगतों में एक 12 × 12 कोशिका रचता है। परतों का संयोजन (विशिष्ट-या) कोशिका देता है, जिसे बुनावट के रूप में दोहराया जा सकता है; पृष्ठ का पता रचना को साझा करने के लिए सहेजता है।</p>
+<h3>तीन चरणों में</h3>
+<ol><li>हेक्साग्राम और समायोजित करने का स्तर चुनें।</li><li>किसी रेखा पर क्लिक करके उसे, स्तर-दर-स्तर, समायोजित करें।</li><li>रंगतें A और B समायोजित करें, फिर रचना का पता कॉपी करें।</li></ol>
+<h3>प्रणाली के शेष भाग से संबंध</h3>
+<p>परतें प्रणाली की हैं (<a href="https://anibal-amiot.com/hi/360-layers/">360 परतें</a>); क्रम 12 के द्विवर्णी पैटर्न की दीर्घा <a href="https://anibal-amiot.com/hi/two-colour-gallery/">द्विवर्णी दीर्घा</a> है। इन पैटर्नों की तुलना करने वाली अर्ध-विस्थापन की कसौटी <a href="https://anibal-amiot.com/hi/lexicon/">शब्दावली</a> में परिभाषित है और <a href="https://anibal-amiot.com/hi/unified-patterns/">Unified Patterns</a> में लागू होती है। बनाई छवियाँ गैर-व्यावसायिक उपयोग के लिए मुक्त हैं (CC BY-NC 4.0)।</p>
+<p>पाठ, आकृतियाँ और डेटा: CC BY-NC 4.0; कोड: AGPL-3.0-only। यह पृष्ठ मुक्त पहुँच में है, बिना पंजीकरण के।</p>
+<p class="editorial-trad" lang="hi">मशीनी अनुवाद, समीक्षा जारी है।</p>
+</section>
+<!-- @editorial:end -->
+</main>
+<!-- @main:end -->
+</div>
+<!-- @navtiles:start — engendré depuis scripts/nav-tiles.js, ne pas éditer ici (voir scripts/build-header.js) -->
+<div class="note">
+    <div class="nav-tiles nav-tiles-accueil nav-fixes">
+      <a class="nav-tile" href="../../hi/"><img class="nav-tile-icon" src="../../assets/nav-icons/accueil.png" alt="" width="72" height="72" loading="lazy"><span class="nav-tile-body"><span class="nav-tile-label">मुखपृष्ठ</span><span class="nav-tile-excerpt">पुस्तक, उसके चित्रफलक और सभी उपकरण।</span></span></a>
+      <a class="nav-tile" href="../../articles.html" hreflang="fr"><img class="nav-tile-icon" src="../../assets/nav-icons/articles.png" alt="" width="72" height="72" loading="lazy"><span class="nav-tile-body"><span class="nav-tile-label">लेख <span class="lien-langue">(फ़्रेंच में)</span></span><span class="nav-tile-excerpt">La Livrée d'Hermès से जुड़े चिंतन और शोध।</span></span></a>
+    </div>
+
+    <div class="footer-caduceus">
+      <picture><source srcset="../../assets/logo-caducee-fixe.png" media="(prefers-reduced-motion: reduce)"><img src="../../assets/logo-caducee.gif" alt="La Livrée d'Hermès" width="420" height="594" loading="lazy"></picture>
+    </div>
+    <a class="site-nav-btn" href="https://anibal-amiot.com/hi/support/" style="display:inline-block; margin:14px 0;" title="La Livrée d'Hermès को अपनी इच्छा से तय की गई राशि से सहयोग दें: सब कुछ निःशुल्क है, CC BY-NC 4.0 लाइसेंस के अंतर्गत; आपका सहयोग परियोजना को आगे बढ़ाता है।">परियोजना को सहयोग दें</a>
+
+    <nav class="nav-categories" aria-label="साइट के पृष्ठ">
+      <details class="nav-cat">
+        <summary><span class="nav-cat-titre">गैलरी</span><span class="nav-cat-nombre">3</span></summary>
+        <ul>
+          <li><a href="../../hi/animations/"><span class="nav-cat-label">एनिमेशन गैलरी</span><span class="nav-cat-texte">पृष्ठभूमि-संग्रहों के एनिमेशन, छह समूहों में: देखें, पूर्वावलोकन करें और MP4 में डाउनलोड करें।</span></a></li>
+          <li><a href="../../hi/two-colour-gallery/"><span class="nav-cat-label">द्विवर्णी दीर्घा</span><span class="nav-cat-texte">अक्षों से बने और घन पर बंद 142 द्विवर्णी पैटर्न: पठन-कण, टाइलिंग, निर्यात।</span></a></li>
+          <li><a href="../../hi/three-colour-gallery/"><span class="nav-cat-label">त्रिवर्णी दीर्घा</span><span class="nav-cat-texte">रंगों के मिश्रण से बने एकीकृत पैटर्न। उसकी टाइलिंग देखने के लिए एक पैटर्न चुनें।</span></a></li>
+        </ul>
+      </details>
+      <details class="nav-cat">
+        <summary><span class="nav-cat-titre">एनिमेशन</span><span class="nav-cat-nombre">3</span></summary>
+        <ul>
+          <li><a href="../../hi/animations/"><span class="nav-cat-label">एनिमेशन गैलरी</span><span class="nav-cat-texte">पृष्ठभूमि-संग्रहों के एनिमेशन, छह समूहों में: देखें, पूर्वावलोकन करें और MP4 में डाउनलोड करें।</span></a></li>
+          <li><a href="../../hi/wallpapers/"><span class="nav-cat-label">जुलूस</span><span class="nav-cat-texte">जुलूस पैटर्न को पूरी स्क्रीन पर क्रम से दिखाता है, ध्वनि की लय पर या समायोज्य टाइमर पर: एक श्रेणी चुनें, फिर शुरू करें।</span></a></li>
+          <li><a href="../../hi/see-your-music/"><span class="nav-cat-label">अपने संगीत को देखें</span><span class="nav-cat-texte">कोई रचना, फ़ाइल या माइक्रोफ़ोन चुनें: पृष्ठ La Livrée d’Hermès का वह पैटर्न खोजता है जिसका स्पेक्ट्रम ध्वनि के सबसे निकट हो।</span></a></li>
+        </ul>
+      </details>
+      <details class="nav-cat">
+        <summary><span class="nav-cat-titre">प्रश्न और मुद्रण</span><span class="nav-cat-nombre">4</span></summary>
+        <ul>
+          <li><a href="../../hi/yi-king-draw/"><span class="nav-cat-label">ई चिंग से प्रश्न</span><span class="nav-cat-texte">यादृच्छिक रूप से एक हेक्साग्राम निकालें और उसका वर्ग देखें, या 64 परिवर्तनों की बिसात देखें।</span></a></li>
+          <li><a href="../../hi/360-layers/"><span class="nav-cat-label">360 परतें</span><span class="nav-cat-texte">मुद्रण की परतें बनाएँ और डाउनलोड करें, छापने के लिए तैयार।</span></a></li>
+          <li><a href="../../hi/downloads/"><span class="nav-cat-label">SVG पैटर्न</span><span class="nav-cat-texte">रेखा-संयोजनों की 4 श्रेणियों में, मुद्रण की परतें SVG में डाउनलोड करें।</span></a></li>
+          <li><a href="../../hi/hexagrams/"><span class="nav-cat-label">हेक्साग्राम</span><span class="nav-cat-texte">ई चिंग के 64 हेक्साग्राम: प्रत्येक का निर्णय, त्रिग्राम और जादुई वर्ग।</span></a></li>
+        </ul>
+      </details>
+      <details class="nav-cat" open>
+        <summary><span class="nav-cat-titre">रचनात्मक उपकरण</span><span class="nav-cat-nombre">8</span></summary>
+        <ul>
+          <li><a href="../../hi/create-a-pattern/"><span class="nav-cat-label">पैटर्न बनाएँ</span><span class="nav-cat-texte">ई चिंग की 60 आकृतियों से अपने स्वयं के वस्त्र-पैटर्न रचें।</span></a></li>
+          <li><a href="../../hi/two-colour-patterns/" aria-current="page"><span class="nav-cat-label">द्विवर्णी पैटर्न</span><span class="nav-cat-texte">एक 12×12 कोशिका रचें: छह स्तर, प्रत्येक का अपना परिवार और अपना रंग।</span></a></li>
+          <li><a href="../../creation-bicolore-v2.html" hreflang="fr"><span class="nav-cat-label">द्विवर्णी पैटर्न v2 <span class="lien-langue">(फ़्रेंच में)</span></span><span class="nav-cat-texte">विकर्णों का दूसरा विभाजन (YA/AY): शब्दावली और अर्ध-विस्थापन की अवस्थाएँ — उपकरण v1 के साथ।</span></a></li>
+          <li><a href="../../hi/encoder/"><span class="nav-cat-label">एनकोडर</span><span class="nav-cat-texte">दोहरे संदर्भ, अंख क्रॉस और जैक्वार्ड द्वारा ज्यामितीय स्टेग्नोग्राफ़िक एनकोडिंग।</span></a></li>
+          <li><a href="../../carter-demo.html" hreflang="fr"><span class="nav-cat-label">Carter Random <span class="lien-langue">(फ़्रेंच में)</span></span><span class="nav-cat-texte">संवादात्मक प्रदर्शन: ग्रिड और कुंजी से निकले संदर्भ।</span></a></li>
+          <li><a href="../../hi/unified-patterns/"><span class="nav-cat-label">Unified Patterns</span><span class="nav-cat-texte">हेक्साग्रामों के 64 पैटर्न, अनुकूलन योग्य और उच्च रिज़ॉल्यूशन में डाउनलोड योग्य।</span></a></li>
+          <li><a href="../../hi/chladni/"><span class="nav-cat-label">साइमैटिक्स</span><span class="nav-cat-texte">वह टाइलिंग जिसकी स्थानिक आवृत्ति उसकी उत्सर्जित ध्वनि के सबसे निकट है।</span></a></li>
+          <li><a href="../../hi/tools/"><span class="nav-cat-label">उपकरण</span><span class="nav-cat-texte">साइट के सभी संवादात्मक उपकरण, एक ही स्थान पर।</span></a></li>
+        </ul>
+      </details>
+      <details class="nav-cat">
+        <summary><span class="nav-cat-titre">परियोजना के बारे में</span><span class="nav-cat-nombre">8</span></summary>
+        <ul>
+          <li><a href="../../hi/book/"><span class="nav-cat-label">ग्रंथ</span><span class="nav-cat-texte">ग्रंथ और उसके अनूदित संस्करण, हेक्साग्राम और शब्दावली।</span></a></li>
+          <li><a href="../../a-propos.html" hreflang="fr"><span class="nav-cat-label">लेखक के बारे में <span class="lien-langue">(फ़्रेंच में)</span></span><span class="nav-cat-texte">लेखक और उनकी पुस्तक — दर्शन, गणित और अनुप्रयुक्त विज्ञान के संगम पर।</span></a></li>
+          <li><a href="../../hi/lexicon/"><span class="nav-cat-label">शब्दावली</span><span class="nav-cat-texte">La Livrée d'Hermès को समझने के लिए दस मुख्य अवधारणाएँ।</span></a></li>
+          <li><a href="../../hi/documentary-profile/"><span class="nav-cat-label">दस्तावेज़ी परिचय</span><span class="nav-cat-texte">INPI में पंजीकृत पेटेंट और 63 डिज़ाइन, जो कोटि 12 के वर्गों को समेटते हैं।</span></a></li>
+          <li><a href="../../hi/contact/"><span class="nav-cat-label">संपर्क</span><span class="nav-cat-texte">किसी परियोजना, या पैटर्न और वस्त्र-मुद्रण के ऑर्डर के लिए लेखक से संपर्क करें।</span></a></li>
+          <li><a href="../../hi/support/"><span class="nav-cat-label">सहयोग दें</span><span class="nav-cat-texte">अपनी चुनी राशि से La Livrée d'Hermès को सहयोग दें: साइट और उसकी सामग्री निःशुल्क रहती है।</span></a></li>
+          <li><a href="../../hi/figures-and-sources/"><span class="nav-cat-label">आँकड़े और स्रोत</span><span class="nav-cat-texte">साइट का हर आँकड़ा, उसे दोहराने वाली स्क्रिप्ट और उसकी छापी हुई पंक्ति।</span></a></li>
+          <li><a href="../../hi/works/"><span class="nav-cat-label">कार्य</span><span class="nav-cat-texte">जमा किए गए अभिलेख, कोड और प्रस्तुत लेख, हर एक समय-मुहर के साथ और खुला।</span></a></li>
+        </ul>
+      </details>
+    </nav>
+
+    <div class="center-logo-slot center-logo-slot-bottom">
+      <picture><source srcset="../../assets/logo-static-fixe.png" media="(prefers-reduced-motion: reduce)"><img src="../../assets/logo-static.gif" alt="La Livrée d'Hermès" width="176" height="176" loading="lazy"></picture>
+    </div>
+
+    <div class="credit-line">
+      <span>© <span id="credit-year">2026</span> Anibal Edelberto Amiot — CC BY-NC 4.0</span>
+      <span class="credit-sep">·</span>
+      <span>Claude के सहयोग से निर्मित</span>
+    </div>
+
+    <div class="footer-title-logo">
+      <img src="../../assets/title-logo-footer.png" alt="La Livrée d'Hermès" width="264" height="65" loading="lazy">
+    </div>
+  </div>
+<!-- @navtiles:end -->
+<!-- @footer:start — engendré depuis includes/, ne pas éditer ici (voir scripts/build-header.js) -->
+<footer class="site-footer">
+  <nav class="site-footer-nav" aria-label="पाद-सूची">
+    <a href="../../hi/">मुखपृष्ठ</a>
+    <a href="../../hi/book/">ग्रंथ</a>
+    <a href="../../hi/lexicon/">शब्दावली</a>
+    <a href="../../hi/works/">कृतियाँ</a>
+    <a href="../../research/" hreflang="en">Research state (अंग्रेज़ी में)</a>
+    <a href="../../hi/tools/">उपकरण</a>
+    <a href="../../hi/hexagrams/">हेक्साग्राम</a>
+    <a href="../../motifs/" hreflang="en">पैटर्न (अंग्रेज़ी में)</a>
+    <a href="../../hi/documentary-profile/">लेखक के बारे में</a>
+    <a href="../../hi/contact/">संपर्क</a>
+    <a href="../../hi/support/">परियोजना को सहयोग दें</a>
+  </nav>
+  <p class="site-footer-agents">
+    <a href="https://anibal-amiot.com/llms.txt">llms.txt</a>
+    · <a href="https://anibal-amiot.com/sitemap.xml">sitemap.xml</a>
+    · <a href="https://anibal-amiot.com/robots.txt">robots.txt</a>
+    · <a href="https://anibal-amiot.com/hi/figures-and-sources/">hi/figures-and-sources/</a>
+    · <a href="https://anibal-amiot.com/hi/works/">hi/works/</a>
+    · <a href="https://anibal-amiot.com/hi/lexicon/">hi/lexicon/</a>
+    · <a href="https://anibal-amiot.com/pour-les-agents.html" hreflang="fr">pour-les-agents.html</a> (FR)
+  </p>
+  <p class="site-footer-licence">
+    सामग्री <a href="https://creativecommons.org/licenses/by-nc/4.0/" rel="license noopener" target="_blank">CC BY-NC 4.0</a> के अंतर्गत
+    · कोड AGPL v3 के अंतर्गत, व्यावसायिक लाइसेंस अनुरोध पर
+    · <a href="https://doi.org/10.5281/zenodo.22722485" rel="noopener" target="_blank">DOI 10.5281/zenodo.22722485</a>
+    · अनुवाद AI द्वारा किया गया है — सुधार बताने के लिए <a href="../../hi/contact/">संपर्क पृष्ठ</a> (फ़्रेंच में) का उपयोग करें
+    · <a href="../../licences.html" hreflang="fr">लाइसेंस (फ़्रेंच में)</a>
+  </p>
+</footer>
+<!-- @footer:end -->
+</body>
+</html>
