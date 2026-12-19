@@ -1,0 +1,532 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>数値と出典：すべての数値とそのスクリプト — La Livrée d'Hermès</title>
+<meta name="description" content="検証可能な研究：日時の記録された成果。サイトのすべての数値、それを再現するリポジトリのスクリプト、その出力行：2 つの取っ手付き十字、256 の太陽方陣、360 の層、512 の統一グリッド。">
+<meta property="og:title" content="数値と出典：すべての数値とそのスクリプト — La Livrée d'Hermès">
+<meta property="og:description" content="検証可能な研究：日時の記録された成果。サイトのすべての数値、それを再現するリポジトリのスクリプト、その出力行：2 つの取っ手付き十字、256 の太陽方陣、360 の層、512 の統一グリッド。">
+<meta property="og:image" content="https://anibal-amiot.com/assets/title-logo-footer-og.png">
+<meta property="og:url" content="https://anibal-amiot.com/ja/figures-and-sources/">
+<meta property="og:type" content="website">
+<link rel="canonical" href="https://anibal-amiot.com/ja/figures-and-sources/">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="数値と出典：すべての数値とそのスクリプト — La Livrée d'Hermès">
+<meta name="twitter:description" content="検証可能な研究：日時の記録された成果。サイトのすべての数値、それを再現するリポジトリのスクリプト、その出力行：2 つの取っ手付き十字、256 の太陽方陣、360 の層、512 の統一グリッド。">
+<meta name="twitter:image" content="https://anibal-amiot.com/assets/title-logo-footer-og.png">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Dataset",
+  "name": "256 の統一 12 × 12 グリッドのコーパス — La Livrée d'Hermès",
+  "description": "12 × 12 マスの 256 の三色グリッド（色合いの組 yang / yang_mut、族の 4 組 × 64 の卦）。統一され、二進の読み取りで読め、暗いマス 72・明るいマス 72 で、その読み取りは (6, 6) のずらしで反転します。128 の組 {紋様、ネガ} と、トーラス平行移動を除いた 64 のクラス。ファイル data/corpus-256.json、CSV と検証スクリプト付き。",
+  "url": "https://anibal-amiot.com/ja/figures-and-sources/",
+  "inLanguage": "ja",
+  "identifier": "https://doi.org/10.5281/zenodo.24396534",
+  "sameAs": "https://doi.org/10.5281/zenodo.24396535",
+  "license": "https://creativecommons.org/licenses/by-nc/4.0/",
+  "version": "1.0",
+  "datePublished": "2026-11-20",
+  "creator": { "@type": "Person", "@id": "https://anibal-amiot.com/a-propos.html#anibal-amiot", "name": "Anibal Edelberto Amiot", "url": "https://anibal-amiot.com/a-propos.html" },
+  "isAccessibleForFree": true,
+  "distribution": [{ "@type": "DataDownload", "name": "Corpus de 256 grilles unifiées 12 × 12 — La Livrée d'Hermès (JSON)", "encodingFormat": "application/json", "contentUrl": "https://doi.org/10.5281/zenodo.24396535" }]
+}
+</script>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "BreadcrumbList",
+  "itemListElement": [
+    { "@type": "ListItem", "position": 1, "name": "トップ", "item": "https://anibal-amiot.com/ja/" },
+    { "@type": "ListItem", "position": 2, "name": "La Livrée d'Hermès", "item": "https://anibal-amiot.com/ja/book/" },
+    { "@type": "ListItem", "position": 3, "name": "数値と出典", "item": "https://anibal-amiot.com/ja/figures-and-sources/" }
+  ]
+}
+</script>
+
+<style>
+  *{box-sizing:border-box;}
+  html{ overflow-x:hidden; }
+  body{
+    margin:0; background:var(--bg); color:var(--white);
+    min-height:100vh;
+    overflow-x:hidden;
+  }
+  img, canvas, svg{ max-width:100%; }
+  .wrap{ max-width:1120px; margin:0 auto; padding:32px 24px 64px; }
+  header{ text-align:center; margin-bottom:28px; border-bottom:1px solid var(--line); padding-bottom:20px; }
+  header h1{ font-weight:400; font-size:calc(28px + var(--fs-bump)); letter-spacing:.05em; margin:8px 0 4px; }
+  header p{ color:var(--dim); font-size:calc(12px + var(--fs-bump)); margin:0 0 20px; }
+
+  /* ---------- contenu lexique (même traitement que profil.html) ---------- */
+  .profile-body{ padding:24px 0 8px; }
+  .profile-intro{
+    max-width:64ch; margin:0 auto 34px; color:var(--dim);
+    font-size:calc(15px + var(--fs-bump)); line-height:1.8; text-align:center;
+  }
+  .profile-section{ max-width:64ch; margin:0 auto 34px; text-align:center; }
+  .profile-section h2{
+    font-size:calc(12px + var(--fs-bump)); letter-spacing:.14em; text-transform:uppercase; color:var(--gold);
+    font-weight:400; margin:0 0 16px; padding-bottom:8px; border-bottom:1px solid var(--line);
+  }
+  .profile-section p.profile-text{ color:var(--dim); font-size:calc(14px + var(--fs-bump)); line-height:1.7; margin:0; }
+  .profile-section p.profile-text b{ color:var(--white); font-weight:400; }
+  /* ---------- tableau des chiffres et sorties de script ---------- */
+  .chiffres{
+    width:100%; max-width:80ch; margin:0 auto 34px; border-collapse:collapse;
+    text-align:left; font-size:calc(12.5px + var(--fs-bump));
+  }
+  /* Le doré du site : sans cette règle, les liens hors .profile-sources
+     tombent sur le bleu par défaut du navigateur, illisible sur fond noir. */
+  .profile-intro a, .profile-text a, .chiffres a, .duree a{ color:var(--gold); text-decoration:underline; text-decoration-color:rgba(201,161,90,.45); text-underline-offset:3px; }
+  .profile-intro a:hover, .profile-text a:hover, .chiffres a:hover, .duree a:hover{ text-decoration-color:currentColor; }
+  .chiffres th, .chiffres td{ padding:8px 10px; border-bottom:1px solid var(--line); vertical-align:top; }
+  .chiffres th{ color:var(--gold); font-weight:400; letter-spacing:.02em; }
+  .chiffres td:first-child{ color:var(--white); white-space:nowrap; }
+  .chiffres td{ color:var(--dim); line-height:1.5; }
+  @media (max-width:600px){
+    .chiffres th, .chiffres td{ padding:8px 6px; overflow-wrap:anywhere; }
+    .chiffres td:first-child{ white-space:normal; }
+  }
+  .chiffres code, .sortie code{ font-family:ui-monospace, SFMono-Regular, Menlo, monospace; }
+  .sortie{
+    max-width:64ch; margin:0 auto 26px; padding:14px 16px;
+    border:1px solid var(--line); background:var(--panel); overflow-x:auto;
+    font-family:ui-monospace, SFMono-Regular, Menlo, monospace;
+    font-size:calc(11.5px + var(--fs-bump)); line-height:1.6; color:var(--dim);
+    white-space:pre-wrap; overflow-wrap:anywhere; tab-size:2;
+    /* pre-wrap plutôt que pre : une ligne trop longue se replie au lieu
+       d'être masquée hors du cadre. Le lecteur voit tout, quitte à perdre
+       l'alignement des colonnes — le contenu prime sur la mise en colonne. */
+  }
+  .sortie b{ color:var(--white); font-weight:400; }
+  .commande{
+    max-width:64ch; margin:0 auto 10px; color:var(--gold);
+    font-family:ui-monospace, SFMono-Regular, Menlo, monospace;
+    font-size:calc(11.5px + var(--fs-bump)); text-align:center;
+  }
+  .commande-note{ font-family:inherit; color:var(--dim); font-style:italic;
+    font-size:calc(11px + var(--fs-bump)); margin-left:.6em; }
+  .duree{ max-width:64ch; margin:0 auto 26px; text-align:center;
+    font-size:calc(11px + var(--fs-bump)); color:var(--dim); font-style:italic; }
+  @media (max-width:640px){
+    .chiffres{ font-size:calc(11.5px + var(--fs-bump)); }
+    .chiffres th, .chiffres td{ padding:7px 6px; }
+  }
+  .profile-sources{ max-width:64ch; margin:0 auto; color:var(--dim); font-size:calc(14px + var(--fs-bump)); line-height:1.7; text-align:center; }
+  .profile-sources a{ color:var(--gold); text-decoration:underline; text-decoration-color:rgba(201,161,90,.45); text-underline-offset:3px; }
+  .profile-sources a:hover{ text-decoration-color:currentColor; }
+
+  /* ---------- FAQ (accordéon natif <details>, texte présent en HTML pour l'indexation) ---------- */
+  .faq-block{ max-width:64ch; margin:0 auto 40px; text-align:left; }
+  .faq-block-title{ font-size:calc(12px + var(--fs-bump)); letter-spacing:.14em; text-transform:uppercase; color:var(--gold); font-weight:400; margin:0 0 16px; text-align:center; }
+  .faq-item{ border-top:1px solid var(--line); padding:14px 0; }
+  .faq-item:last-child{ border-bottom:1px solid var(--line); }
+  .faq-item summary{ cursor:pointer; color:var(--white); font-size:calc(14.5px + var(--fs-bump)); list-style:none; display:flex; justify-content:space-between; align-items:baseline; gap:12px; }
+  .faq-item summary::-webkit-details-marker{ display:none; }
+  .faq-item summary .q-mark{ color:var(--gold); font-size:calc(16px + var(--fs-bump)); flex-shrink:0; }
+  .faq-item[open] summary .q-mark{ transform:rotate(45deg); display:inline-block; }
+  .faq-item p{ color:var(--dim); font-size:calc(14px + var(--fs-bump)); line-height:1.7; margin:12px 0 0; }
+
+  /* ---------- pied de page (identique aux autres pages) ---------- */
+  .note{
+    margin-top:60px; padding-top:24px; border-top:1px solid var(--line); text-align:center;
+    display:flex; flex-direction:column; align-items:center;
+  }
+  .credit-line{
+    display:flex; align-items:center; justify-content:center; gap:10px; flex-wrap:wrap;
+    font-size:calc(10px + var(--fs-bump)); color:var(--dim); margin-top:10px;
+  }
+  .credit-line .credit-sep{ opacity:.5; }
+  .credit-line-secondary{
+    margin-top:6px; display:flex; align-items:center; justify-content:center;
+    font-size:calc(10px + var(--fs-bump)); color:var(--dim);
+  }
+  .credit-line-secondary a{ color:var(--dim); text-decoration:underline; }
+  .credit-line-secondary a:hover{ color:var(--gold); }
+  .site-nav-row{
+    display:flex; align-items:center; justify-content:center; gap:10px; flex-wrap:wrap;
+    margin-top:6px; }
+  .site-nav-btn{
+    border:1px solid var(--line-strong); background:transparent; color:var(--dim);
+    font-size:calc(10.5px + var(--fs-bump)); letter-spacing:.08em; text-transform:uppercase; padding:9px 16px;
+    cursor:pointer; text-decoration:none; transition:border-color .12s ease, color .12s ease;
+  }
+  .site-nav-btn:not(.disabled):hover{ border-color:var(--gold); color:var(--gold); }
+  .site-nav-btn.disabled{ opacity:.35; cursor:default; }
+  .nav-tiles{
+    display:grid; grid-template-columns:repeat(2, 1fr); gap:12px;
+    max-width:840px; margin:18px auto 0;
+  }
+  .nav-tiles > .nav-tile:last-child:nth-child(odd){
+    grid-column:1 / -1; max-width:calc(50% - 6px); justify-self:center;
+  }
+  .nav-tile{
+    display:flex; flex-direction:row; align-items:center; gap:10px;
+    padding:6px 10px; border:1px solid var(--line-strong); text-decoration:none; color:var(--dim);
+    transition:border-color .12s ease, color .12s ease;
+  }
+  .nav-tile:hover{ border-color:var(--gold); }
+  .nav-tile-icon{
+    width:72px; height:72px; flex-shrink:0; display:block;
+    background-repeat:repeat; background-size:36px 36px;
+    background-image:var(--rest-icon);
+    image-rendering:pixelated;
+  }
+  .nav-tile:hover .nav-tile-icon{ background-image:var(--hover-icon); }
+  @media (prefers-reduced-motion: reduce){
+    .nav-tile:hover .nav-tile-icon{ background-image:var(--rest-icon); }
+  }
+  .nav-tile-body{ display:flex; flex-direction:column; justify-content:center; min-width:0; }
+  .nav-tile-label{ font-size:calc(13px + var(--fs-bump)); letter-spacing:.04em; text-transform:uppercase; line-height:1.3; margin:0 0 3px; color:var(--white); }
+  .nav-tile:hover .nav-tile-label{ color:var(--gold); }
+  .nav-tile-excerpt{
+    font-size:calc(11.5px + var(--fs-bump)); line-height:1.4; color:var(--dim); margin:0; min-height:calc((11.5px + var(--fs-bump)) * 2.8);
+    display:-webkit-box; -webkit-line-clamp:2; -webkit-box-orient:vertical; overflow:hidden;
+  }
+  .note > .center-logo-slot{ order:1; }
+  .note > .nav-tiles{ order:2; }
+  .note > .footer-caduceus{ order:3; }
+  .note > .site-nav-btn{ order:4; }
+  .note > .nav-tiles.nav-tiles-group-2{ order:5; }
+  .note > .center-logo-slot.center-logo-slot-bottom{ order:6; }
+  .note > .share-buttons{ order:7; }
+  .note > .credit-line{ order:8; }
+  .note > .footer-title-logo{ order:9; }
+  .site-nav-btn[aria-current="page"]{ border-color:var(--red); color:var(--red); cursor:default; pointer-events:none; }
+  .site-nav-btn.current{ border-color:var(--red); color:var(--red); }
+  .center-logo-slot{ display:flex; justify-content:center; margin:26px 0; }
+  .center-logo-slot img{ width:60px; height:60px; opacity:.9; }
+  .footer-title-logo{ display:flex; justify-content:center; margin:22px 0 4px; }
+  .footer-title-logo img{ width:220px; max-width:70%; height:auto; opacity:.85; }
+  .footer-caduceus{ display:flex; justify-content:center; margin:24px 0; }
+  .footer-caduceus img{ height:clamp(240px, 21vw + 78px, 355.56px); width:auto; opacity:.9; }
+  @media (max-width:768px){ .footer-caduceus img{ height:170px; } }
+
+  /* ---------- mobile : mise en page ---------- */
+  @media (max-width:768px){
+    .wrap{ padding:20px 16px 48px; }
+    header{ margin-bottom:20px; padding-bottom:16px; }
+    header h1{ font-size:calc(22px + var(--fs-bump)); }
+    .site-nav-btn{ padding:11px 16px; }
+  }
+  @media (max-width:480px){
+    header h1{ font-size:calc(19px + var(--fs-bump)); letter-spacing:.02em; }
+    header p{ font-size:calc(14px + var(--fs-bump)); }
+    .profile-intro, .profile-section p.profile-text, .profile-sources{ font-size:calc(14.5px + var(--fs-bump)); }
+    .faq-item summary{ font-size:calc(15px + var(--fs-bump)); }
+    .faq-item p{ font-size:calc(14.5px + var(--fs-bump)); }
+  }
+
+  /* ---------- colonnes latérales décoratives (gif animé, mécanisme repris de la page Articles) ---------- */
+  .side-band{
+    position:fixed; top:0; bottom:0; width:150px;
+    pointer-events:none; z-index:5; opacity:0; transition:width .3s ease;
+    background-image:url('../../assets/caducee-unified-patterns-tint.gif');
+    background-repeat:repeat; background-size:116px 116px; background-color:#050505;
+  }
+  .side-band.visible{ animation:sideBandFadeIn .5s ease forwards; }
+  @keyframes sideBandFadeIn{ from{ opacity:0; } to{ opacity:1; } }
+  .side-band.left{ left:0; }
+  .side-band.right{ right:0; }
+  @media (max-width:1320px){ .side-band{ display:none; } }
+  @media (min-width:1620px){ .side-band{ width:222px; } }
+  @media (min-width:1900px){ .side-band{ width:290px; } }
+  @media (prefers-reduced-motion: reduce){ .side-band{ display:none; } }
+</style>
+<link rel="stylesheet" href="../../assets/fonts/barlow-semi-condensed/barlow-semi-condensed.css">
+<link rel="stylesheet" href="../../style.css">
+<link rel="stylesheet" href="../../assets/fonts.css">
+<link rel="stylesheet" href="../../assets/breadcrumb.css">
+<link rel="stylesheet" href="../../assets/atalanta-bg.css">
+<!-- @head-icons:start — engendré depuis includes/, ne pas éditer ici (voir scripts/build-header.js) -->
+<link rel="icon" href="../../favicon.ico" sizes="32x32">
+<link rel="icon" type="image/png" href="../../assets/favicon-32.png" sizes="32x32">
+<link rel="apple-touch-icon" href="../../assets/apple-touch-icon.png">
+<link rel="preload" href="../../assets/fonts/barlow-semi-condensed/barlow-semi-condensed-latin-300-normal.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="../../assets/fonts/barlow-semi-condensed/barlow-semi-condensed-latin-400-normal.woff2" as="font" type="font/woff2" crossorigin>
+<!-- @head-icons:end -->
+<!-- @hreflang:start — engendré depuis scripts/langues.js, ne pas éditer ici (voir scripts/build-header.js) -->
+<link rel="alternate" hreflang="fr" href="https://anibal-amiot.com/chiffres-et-sources.html">
+<link rel="alternate" hreflang="en" href="https://anibal-amiot.com/en/figures-and-sources/">
+<link rel="alternate" hreflang="es" href="https://anibal-amiot.com/es/cifras-y-fuentes/">
+<link rel="alternate" hreflang="th" href="https://anibal-amiot.com/th/figures-and-sources/">
+<link rel="alternate" hreflang="zh-Hans" href="https://anibal-amiot.com/zh/figures-and-sources/">
+<link rel="alternate" hreflang="ru" href="https://anibal-amiot.com/ru/figures-and-sources/">
+<link rel="alternate" hreflang="pt-PT" href="https://anibal-amiot.com/pt/numeros-e-fontes/">
+<link rel="alternate" hreflang="hi" href="https://anibal-amiot.com/hi/figures-and-sources/">
+<link rel="alternate" hreflang="de" href="https://anibal-amiot.com/de/figures-and-sources/">
+<link rel="alternate" hreflang="it" href="https://anibal-amiot.com/it/figures-and-sources/">
+<link rel="alternate" hreflang="ja" href="https://anibal-amiot.com/ja/figures-and-sources/">
+<link rel="alternate" hreflang="x-default" href="https://anibal-amiot.com/en/figures-and-sources/">
+<!-- @hreflang:end -->
+</head>
+<body>
+<div class="side-band left visible"></div>
+<div class="side-band right visible"></div>
+<div class="wrap">
+<!-- @header:start — engendré depuis includes/, ne pas éditer ici (voir scripts/build-header.js) -->
+<a class="skip-link" href="#contenu" style="position:absolute;left:-9999px;">本文へ移動</a>
+<header class="site-header">
+  <img src="../../assets/title-logo-footer.png" alt="La Livrée d'Hermès" width="264" height="65" style="width:264px;max-width:80%;height:auto;display:block;margin:0 auto 10px;">
+</header>
+<p class="site-libre"><a href="../../licences.html" hreflang="fr">自由で完全なアクセス — このサイトに有料のものはありません — ライセンス CC BY-NC 4.0（フランス語）</a></p>
+<!-- @header:end -->
+<!-- @main:start -->
+<main id="contenu">
+  <div class="atalanta-zone" style="--atalanta-plate:url(/assets/atalanta/plate-26-lexique.avif);">
+  <header class="atalanta-block" style="padding:32px 24px;">
+    <span class="corner tl"></span><span class="corner tr"></span><span class="corner bl"></span><span class="corner br"></span>
+    <span class="corner2 tl2"></span><span class="corner2 tr2"></span><span class="corner2 bl2"></span><span class="corner2 br2"></span>
+    <nav class="breadcrumb" aria-label="パンくずリスト">
+      <a href="https://anibal-amiot.com/ja/">トップ</a><span class="sep">/</span><a href="https://anibal-amiot.com/ja/book/">La Livrée d'Hermès</a><span class="sep">/</span><span aria-current="page">数値と出典</span>
+    </nav>
+    <h1>数値と出典</h1>
+<!-- @langues:start — engendré depuis scripts/langues.js, ne pas éditer ici (voir scripts/build-header.js) -->
+<link rel="preload" href="../../assets/fonts/libelles/libelles-zh.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="../../assets/fonts/libelles/libelles-ja.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="../../assets/fonts/libelles/libelles-th.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="../../assets/fonts/libelles/libelles-ru.woff2" as="font" type="font/woff2" crossorigin>
+<p class="other-langs">他の言語：<a href="https://anibal-amiot.com/chiffres-et-sources.html" lang="fr">Français</a> · <a href="https://anibal-amiot.com/en/figures-and-sources/" lang="en">English</a> · <a href="https://anibal-amiot.com/es/cifras-y-fuentes/" lang="es">Español</a> · <a href="https://anibal-amiot.com/th/figures-and-sources/" lang="th">ไทย</a> · <a href="https://anibal-amiot.com/zh/figures-and-sources/" lang="zh-Hans">简体中文</a> · <a href="https://anibal-amiot.com/ru/figures-and-sources/" lang="ru">Русский</a> · <a href="https://anibal-amiot.com/pt/numeros-e-fontes/" lang="pt-PT">Português</a> · <a href="https://anibal-amiot.com/hi/figures-and-sources/" lang="hi">हिन्दी</a> · <a href="https://anibal-amiot.com/de/figures-and-sources/" lang="de">Deutsch</a> · <a href="https://anibal-amiot.com/it/figures-and-sources/" lang="it">Italiano</a></p>
+<!-- @langues:end -->
+    <p>すべての数、それを再現するスクリプト、そして出力される行</p>
+  </header>
+  </div>
+
+
+  <div class="profile-body">
+    <p class="profile-intro">このサイトで示す数値は、鵜呑みにすべき主張ではありません。それぞれがリポジトリのスクリプトから出てきます。スクリプトは公開データを読み、数分で再実行できます。このページはそれらを一か所にまとめます：主張、コマンド、そして出力 — 数値を担う行で、ご自身で実行すれば得られるとおりのものです（スクリプトの出力はフランス語です）。機械ごとに変わるのは実行時間だけです。コードは<a href="https://www.gnu.org/licenses/agpl-3.0.html">AGPL v3</a>のもと、<a href="https://github.com/anibaledel/livreedhermes">GitHub リポジトリ</a>にあります。</p>
+
+    <table class="chiffres">
+      <thead><tr><th>数値</th><th>それが述べること</th><th>確認できる場所</th></tr></thead>
+      <tbody>
+        <tr><td>111</td><td>論考のページ数</td><td>定義のデータ（本。<code>check_livres.py</code> は変わると失敗します）— <a href="https://doi.org/10.5281/zenodo.22722485">Zenodo</a></td></tr>
+        <tr><td>2</td><td>6 次の取っ手付き十字</td><td><code>croix_ansee.py</code></td></tr>
+        <tr><td>256</td><td>6 次の太陽方陣：二つの取っ手付き十字の、条件を満たす 256 通りの色づけ（基準 I–IV と条件 (b)）、十字ごとに 128 — 6 次の魔方陣すべてではありません</td><td><code>enum_criteres.py</code>, <code>verif_protocole.py</code></td></tr>
+        <tr><td>256 / 128 / 64</td><td>Anibal と 2026 年 11 月 19 日に定めたアニメーションの基準コーパス：yang / yang_mut の組の三色グリッド 256（族の 4 組 × 64 の卦）。統一され、読み取り可能で、二進の読み取りでは暗 72 / 明 72、(6, 6) のずらしで反転。128 の組 {紋様、ネガ}。トーラス平行移動を除いた 64 のクラス。Zenodo に納められています（バージョン 1.0、2026 年 11 月 20 日、CC BY-NC 4.0）：DOI 10.5281/zenodo.24396534（全バージョン）、10.5281/zenodo.24396535（バージョン 1.0）。</td><td><code>corpus_256.mjs</code></td></tr>
+        <tr><td>64</td><td>組み合わせによる 12 次の魔方陣、定数 870</td><td><code>verif_protocole.py</code></td></tr>
+        <tr><td>360</td><td>層：15 の軸の族 × 4 つの性質 × 6 階層</td><td><code>referent_360_v3.json</code></td></tr>
+        <tr><td>0,71 … 4,53</td><td>六つの階層の 12×12 セルの中心からの最小距離、厳密に増加（0,71；2,12；2,55；3,54；3,81；4,53）：卦の爻 1 は中心を含む階層 1、爻 6 は最も周縁の階層 6；縁にあるマス：12、0、8、8、0、16（縁に触れないのは爻 2 と 5 だけ）；爻 1 から 3 が下卦（「内」）、爻 4 から 6 が上卦（「外」）を成します</td><td><code>convention_six_traits.py</code></td></tr>
+        <tr><td>15 のうち 8</td><td>半周期ずらしの基準で認められる族</td><td><code>cube_edges.py</code></td></tr>
+        <tr><td>512 / 256 / 128</td><td>統一グリッド、平面の敷き詰め、対称性の軌道</td><td><code>cube_edges.py</code></td></tr>
+        <tr><td>256 / 128 / 64</td><td>そのうち、立方体上で閉じるもの</td><td><code>cube_edges.py</code></td></tr>
+        <tr><td>256 ビット</td><td>Carter の鍵の大きさ。幾何学は何も加えない</td><td>標準的な大きさ、スクリプトなし：規格 AES-256-GCM と XChaCha20-Poly1305</td></tr>
+        <tr><td>8191 / 4095</td><td>16 の軸のインスタンスの XOR による異なる二色図形、三角形粒度 / マス粒度</td><td><code>tools/bicolore_galerie_comptes.mjs</code></td></tr>
+        <tr><td>13 / 12</td><td>16 のインスタンスの GF(2) の階数、三角形粒度 / マス粒度 — C1 では、図形が規則の与える極性を保つなら 12（基準領域を明るく固定するなら 11、[A] §5.4）、C8 では規約に依存するものはありません</td><td><code>tools/bicolore_galerie_comptes.mjs</code></td></tr>
+        <tr><td>144</td><td>マス粒度で立方体上で閉じる二色図形（π = 恒等）</td><td><code>assets/bicolore-cube-c1.mjs</code></td></tr>
+        <tr><td>142</td><td>二色ギャラリーの紋様：閉じる 144 から、明るい単色と暗い単色を除いたもの</td><td><code>tools/bicolore_galerie_data.mjs</code>, <code>data/bicolore_galerie_v1.json</code></td></tr>
+        <tr><td>7</td><td>立方体上で単独で閉じる二色の族（陰/変陰）、最小の和音 = 1 インスタンス — リポジトリにある別の「7」（陽/変陽の族と全く別の性質、作図直線と帯の系の対比）と混同しないこと</td><td><code>tools/bicolore_galerie_comptes.mjs</code></td></tr>
+        <tr><td>6 400</td><td>15 個の立方体上の完全なグリッド：63 の支持、23 296 の許容グリッド、5 702 の異なる読み取り</td><td><code>audit297.py</code></td></tr>
+        <tr><td>576</td><td>5 個の立方体上の完全なグリッド：19 の支持、2 368 の許容グリッド、516 の異なる読み取り</td><td><code>audit297.py</code></td></tr>
+        <tr><td>3 488</td><td>異なる形、二つの配置を合わせて（6 976 のグリッド）</td><td><code>audit297.py</code></td></tr>
+        <tr><td>3 200</td><td>四つの鏡映軸がマスの中心を通る、3 200 の三色 12 × 12 の形</td><td><code>couverture_quatre_axes.py</code></td></tr>
+        <tr><td>288</td><td>四つの鏡映軸を持つ 288 の三色 12 × 12 の敷き詰めの族。紋様は一つ、色ごとに 48 / 48 / 48 マス、コーパスの二進の読み取りで読める：コーパスの形 32 と新しい形 256</td><td><code>couverture_quatre_axes.py</code></td></tr>
+        <tr><td>K = 32</td><td>スペクトル：コーパスの固定色合いの殻 K = 32（重み 0,5）— 主張のみ、ここには出力行なし</td><td>主張のみ：<a href="https://zenodo.org/doi/10.5281/zenodo.24631961">Zenodo アーカイブ v2.16</a></td></tr>
+        <tr><td>K = 128</td><td>スペクトル：コーパスの固定色合いの殻 K = 128（重み 0,5）— 主張のみ、ここには出力行なし</td><td>主張のみ：<a href="https://zenodo.org/doi/10.5281/zenodo.24631961">Zenodo アーカイブ v2.16</a></td></tr>
+        <tr><td>96 / 285 / 3 200</td><td>異なるコントラストのスペクトル：512 のグリッドのコーパスで 96、288 の形で 285、3 200 の形で 3 200；異なる固定色合い：1、5、15</td><td><code>spectres_de_son_unified.py</code></td></tr>
+      </tbody>
+    </table>
+    <p class="duree">同じ表を機械可読にしたもので、各結果について出力行とその状態を示します — Zenodo に納められた記録で検証済み、リポジトリに納められた記録で検証済み、CI で検証済み、または主張のみ： <a href="https://anibal-amiot.com/data/resultats-etablis.json">data/resultats-etablis.json</a>.</p>
+
+    <p class="faq-block-title" style="max-width:64ch;margin:46px auto 26px;padding-top:34px;border-top:1px solid var(--line);">各スクリプトが出力するもの</p>
+
+    <section class="profile-section">
+      <h2>統一 12 × 12 グリッド（geo-pad コード v1.0.5）</h2>
+      <p class="profile-text">geo-pad パッケージのスクリプト audit297.py（Zenodo 10.5281/zenodo.24708069、バージョン 1.0.5）は、15 個と 5 個の立方体上の完全なグリッド、その支持、異なる読み取り、そして形を数え直します。その出力を、選んだ行について以下に写します。全記録はリポジトリにあります。</p>
+    </section>
+    <p class="commande">python3 docs/sources/2026-12-01/geo-pad-protocole-v1.0.5/audit297.py</p>
+    <pre class="sortie">11 {'supports': 19, 'admissibles': 2368, 'parfaites': 576} cubes 5 lectures distinctes 516
+0 {'supports': 63, 'admissibles': 23296, 'parfaites': 6400} cubes 15 lectures distinctes 5702
+Grilles et formes distinctes, deux placements reunis 6976 3488</pre>
+    <p class="duree">約 9 秒（セッションコンテナ、Intel Xeon 2,10 GHz）；全記録：<a href="https://github.com/anibaledel/livreedhermes/blob/main/docs/journaux/2026-12-01/audit297-geo-pad-v1.0.5.log">docs/journaux/2026-12-01/audit297-geo-pad-v1.0.5.log</a></p>
+
+    <section class="profile-section">
+      <h2>二つの取っ手付き十字</h2>
+      <p class="profile-text">列挙は可能な対合から始まり、対称性を仮定せず、図版 040 の基準を適用します。中心対称性は、仮定ではなく帰結として — 8 のうち 8 — 現れます。</p>
+    </section>
+    <p class="commande">python tools/croix_ansee.py</p>
+    <pre class="sortie">choix bruts (2 paires par ligne, 6 lignes) : 64
+appariements cohérents                    : 8
+  dont à symétrie centrale                : 8
+critères II–III sur les lignes seules     : 8
+critères II–III sur lignes et colonnes    : <b>2</b></pre>
+    <p class="duree">数秒 — その後スクリプトが二つの十字を描きます</p>
+
+    <section class="profile-section">
+      <h2>256 の太陽方陣</h2>
+      <p class="profile-text">ここで二つのスクリプトが出会います。<code>enum_criteres.py</code> はデータを一切読まずに列挙します：基準から始めて数えます。<code>verif_protocole.py</code> は公開された 256 の方陣から始めて、それらが魔方陣であることを検証します。二つの道は同じ数で出会います。</p>
+    </section>
+    <p class="commande">python tools/enum_criteres.py</p>
+    <pre class="sortie">jeux R/B : 48384
+colorations I–IV : 1492352 ; magiques complètes : 128 ; temps 180s
+avec la condition (b) (diagonales de même couleur par ligne ; paires miroir = un trait + une paire unie) : <b>128</b> ; magiques : <b>128</b></pre>
+    <p class="duree">約 3 分。表示される時間は機械によって異なります</p>
+    <div class="profile-section">
+      <p class="profile-text">150 万という数は、四つの基準<i>だけ</i>のもとでの集合です。128 は、十字の行構造をさらに課して初めて現れます。この 128 は<i>一つの</i>十字のもので、もう一つの十字がほかの 128 を与えます — よって 256。二つの十字は相反しています：方陣のどんな回転も鏡映も、一方から他方へは移しません。一方から他方へは、四分の一回転と選択の入れ替えを合成して移ります。</p>
+    </div>
+    <p class="commande">python tools/verif_protocole.py<span class="commande-note">— 数値を担う行の抜粋</span></p>
+    <pre class="sortie">§5       carrés magiques complets (lignes, colonnes, deux diagonales) : <b>256/256</b>
+§2       diagonales : deux cases centralement symétriques, même teinte (gris ou jaune), donc somme 37 : 256/256
+§5/§7    ordre 12, les 64 assemblages 2×2 sous le même protocole (constante 870) : <b>64/64</b></pre>
+    <p class="duree">数秒</p>
+
+    <section class="profile-section">
+      <h2>360 の層</h2>
+      <p class="profile-text">紋様の語彙：15 の軸の族 × 4 つの性質で 60 の像になり、それぞれが 6 階層にわたって描かれます — よって 360 の層。この数は、コメントではなく、データファイル自体が担っています。</p>
+    </section>
+    <p class="commande">python -c "import json; print(len(json.load(open('data/referent_360_v3.json'))['calques']))"</p>
+    <pre class="sortie"><b>360</b></pre>
+
+    <section class="profile-section">
+      <h2>半周期ずらしの基準と立方体</h2>
+      <p class="profile-text">紋様が統一されているのは、その半周期の平行移動が二つの像の入れ替えに等しいときです。この基準は 15 の族のうち 8 つだけを残します — 対角の基底をちょうど一つ、陽または変陽で数えるもの — そして得られるグリッドのちょうど半分が立方体の六面で閉じます。</p>
+    </section>
+    <p class="commande">python tools/cube_edges.py<span class="commande-note">— 数値を担う行の抜粋</span></p>
+    <pre class="sortie">familles : 15 ; <b>images : 60</b>
+couples unifiés (6 couples testés par famille) : 16 dans <b>8</b> familles
+
+Corpus (Théorème 2)
+    grilles distinctes : <b>512</b>
+    pavages distincts  : <b>256</b>
+
+Règle d'arête (Théorème 3)
+    grilles distinctes   : <b>256</b>
+    pavages distincts    : <b>128</b>
+
+Orbites de Γ (Section 4 et Remarque de la Section 6)
+    corpus   : <b>128</b> orbites ; grilles du corpus par orbite : {4: 128}
+    retenues : <b>64</b> ; exclues : 64 ; orbites mixtes : 0  ✓ (l'habillabilité est constante sur les orbites)</pre>
+    <p class="duree">約 45 秒</p>
+
+    <section class="profile-section">
+      <h2>スクリプトのない二つの数</h2>
+      <p class="profile-text"><b>111 ページ</b>は本そのものの中で数えられます：納められた 8 つの PDF はそれぞれ 111 ページです。<b>256 ビット</b>は、Carter が変更せずに連鎖して使う二つの標準暗号の鍵の大きさです：独立した鍵のもとで、XChaCha20-Poly1305 の上に AES-256-GCM を重ねます。幾何学は安全性に何も加えず、配置が知られていても、証明は成り立ちます。</p>
+    </section>
+
+    <p class="profile-sources">さらに進むには：概念については<a href="../../ja/lexicon/">用語集</a>、<a href="../../ja/book/">オンラインの本</a>、特許と出版物については<a href="../../ja/documentary-profile/">資料プロフィール</a>をご覧ください。内容は<a href="https://creativecommons.org/licenses/by-nc/4.0/">CC BY-NC 4.0</a>、コードは<a href="https://www.gnu.org/licenses/agpl-3.0.html">AGPL v3</a>.</p>
+  </div>
+
+  </main>
+<!-- @main:end -->
+<!-- @navtiles:start — engendré depuis scripts/nav-tiles.js, ne pas éditer ici (voir scripts/build-header.js) -->
+<div class="note">
+    <div class="nav-tiles nav-tiles-accueil nav-fixes">
+      <a class="nav-tile" href="../../ja/"><img class="nav-tile-icon" src="../../assets/nav-icons/accueil.png" alt="" width="72" height="72" loading="lazy"><span class="nav-tile-body"><span class="nav-tile-label">トップ</span><span class="nav-tile-excerpt">本、その図版、すべてのツール。</span></span></a>
+      <a class="nav-tile" href="../../articles.html" hreflang="fr"><img class="nav-tile-icon" src="../../assets/nav-icons/articles.png" alt="" width="72" height="72" loading="lazy"><span class="nav-tile-body"><span class="nav-tile-label">記事<span class="lien-langue">（フランス語）</span></span><span class="nav-tile-excerpt">La Livrée d'Hermès をめぐる考察と研究。</span></span></a>
+    </div>
+
+    <div class="footer-caduceus">
+      <picture><source srcset="../../assets/logo-caducee-fixe.png" media="(prefers-reduced-motion: reduce)"><img src="../../assets/logo-caducee.gif" alt="La Livrée d'Hermès" width="420" height="594" loading="lazy"></picture>
+    </div>
+    <a class="site-nav-btn" href="https://anibal-amiot.com/ja/support/" style="display:inline-block; margin:14px 0;" title="La Livrée d'Hermès を好きな金額で支援できます。すべて CC BY-NC 4.0 で自由に使え、支援はプロジェクトの継続に充てられます。">プロジェクトを支援する</a>
+
+    <nav class="nav-categories" aria-label="サイトのページ">
+      <details class="nav-cat">
+        <summary><span class="nav-cat-titre">ギャラリー</span><span class="nav-cat-nombre">3</span></summary>
+        <ul>
+          <li><a href="../../ja/animations/"><span class="nav-cat-label">アニメーションギャラリー</span><span class="nav-cat-texte">背景コレクションのアニメーションを6つのグループで：視聴、プレビュー、MP4 でのダウンロードができます。</span></a></li>
+          <li><a href="../../ja/two-colour-gallery/"><span class="nav-cat-label">二色ギャラリー</span><span class="nav-cat-texte">軸から生まれ、立方体上で閉じる142の二色紋様。読み取り粒度、敷き詰め、書き出し。</span></a></li>
+          <li><a href="../../ja/three-colour-gallery/"><span class="nav-cat-label">三色ギャラリー</span><span class="nav-cat-texte">色合いの混合から生まれた統一紋様。紋様を選ぶと、その敷き詰めを見られます。</span></a></li>
+        </ul>
+      </details>
+      <details class="nav-cat">
+        <summary><span class="nav-cat-titre">アニメーション</span><span class="nav-cat-nombre">3</span></summary>
+        <ul>
+          <li><a href="../../ja/animations/"><span class="nav-cat-label">アニメーションギャラリー</span><span class="nav-cat-texte">背景コレクションのアニメーションを6つのグループで：視聴、プレビュー、MP4 でのダウンロードができます。</span></a></li>
+          <li><a href="../../ja/wallpapers/"><span class="nav-cat-label">パレード</span><span class="nav-cat-texte">パレードは紋様を全画面で次々に見せます。音のリズム、または調整できるタイマーで切り替わります。カテゴリーを選んで始めてください。</span></a></li>
+          <li><a href="../../ja/see-your-music/"><span class="nav-cat-label">自分の音楽を見る</span><span class="nav-cat-texte">曲、ファイル、またはマイクを選ぶと、スペクトルが音に最も近い La Livrée d’Hermès の紋様をページが探します。</span></a></li>
+        </ul>
+      </details>
+      <details class="nav-cat">
+        <summary><span class="nav-cat-titre">占いと印刷</span><span class="nav-cat-nombre">4</span></summary>
+        <ul>
+          <li><a href="../../ja/yi-king-draw/"><span class="nav-cat-label">易経の占い</span><span class="nav-cat-texte">卦をランダムに引いてその方陣を見るか、64の変化の盤を見て回れます。</span></a></li>
+          <li><a href="../../ja/360-layers/"><span class="nav-cat-label">360層</span><span class="nav-cat-texte">印刷用のレイヤーを抽出してダウンロードします。</span></a></li>
+          <li><a href="../../ja/downloads/"><span class="nav-cat-label">SVG 紋様</span><span class="nav-cat-texte">線の組み合わせ4分類の印刷用レイヤーを SVG でダウンロードします。</span></a></li>
+          <li><a href="../../ja/hexagrams/"><span class="nav-cat-label">六十四卦</span><span class="nav-cat-texte">易経の64卦：それぞれの卦辞、八卦、魔方陣。</span></a></li>
+        </ul>
+      </details>
+      <details class="nav-cat">
+        <summary><span class="nav-cat-titre">創作ツール</span><span class="nav-cat-nombre">8</span></summary>
+        <ul>
+          <li><a href="../../ja/create-a-pattern/"><span class="nav-cat-label">紋様をつくる</span><span class="nav-cat-texte">易経の60の像から、自分だけの織物紋様を組み立てます。</span></a></li>
+          <li><a href="../../ja/two-colour-patterns/"><span class="nav-cat-label">二色紋様</span><span class="nav-cat-texte">12×12 のセルを組み立てます。6つの階層に、それぞれの族と色合いがあります。</span></a></li>
+          <li><a href="../../creation-bicolore-v2.html" hreflang="fr"><span class="nav-cat-label">二色紋様 v2<span class="lien-langue">（フランス語）</span></span><span class="nav-cat-texte">対角線の第二の分割（YA/AY）、語彙、半周期ずらしの状態。v1 のツールと並びます。</span></a></li>
+          <li><a href="../../ja/encoder/"><span class="nav-cat-label">符号化器</span><span class="nav-cat-texte">二重の参照、取っ手付き十字、ジャカードによる幾何学的ステガノグラフィ符号化。</span></a></li>
+          <li><a href="../../carter-demo.html" hreflang="fr"><span class="nav-cat-label">Carter Random<span class="lien-langue">（フランス語）</span></span><span class="nav-cat-texte">インタラクティブなデモ：鍵から導かれるグリッドと参照。</span></a></li>
+          <li><a href="../../ja/unified-patterns/"><span class="nav-cat-label">Unified Patterns</span><span class="nav-cat-texte">64卦の紋様。カスタマイズでき、高解像度でダウンロードできます。</span></a></li>
+          <li><a href="../../ja/chladni/"><span class="nav-cat-label">キマティクス</span><span class="nav-cat-texte">空間周波数があなたの出す音に最も近い敷き詰め。</span></a></li>
+          <li><a href="../../ja/tools/"><span class="nav-cat-label">ツール</span><span class="nav-cat-texte">サイトのすべてのインタラクティブなツールを一か所に。</span></a></li>
+        </ul>
+      </details>
+      <details class="nav-cat" open>
+        <summary><span class="nav-cat-titre">プロジェクトについて</span><span class="nav-cat-nombre">8</span></summary>
+        <ul>
+          <li><a href="../../ja/book/"><span class="nav-cat-label">論考</span><span class="nav-cat-texte">論考と各言語の翻訳版、六十四卦、用語集。</span></a></li>
+          <li><a href="../../a-propos.html" hreflang="fr"><span class="nav-cat-label">著者について<span class="lien-langue">（フランス語）</span></span><span class="nav-cat-texte">哲学・数学・応用科学の交点にある、著者とその本。</span></a></li>
+          <li><a href="../../ja/lexicon/"><span class="nav-cat-label">用語集</span><span class="nav-cat-texte">La Livrée d'Hermès を理解するための10の鍵となる概念。</span></a></li>
+          <li><a href="../../ja/documentary-profile/"><span class="nav-cat-label">資料プロフィール</span><span class="nav-cat-texte">INPI に登録された特許と63の意匠。12次方陣を対象としています。</span></a></li>
+          <li><a href="../../ja/contact/"><span class="nav-cat-label">連絡先</span><span class="nav-cat-texte">紋様や織物プリントのプロジェクト・ご依頼は著者までご連絡ください。</span></a></li>
+          <li><a href="../../ja/support/"><span class="nav-cat-label">支援する</span><span class="nav-cat-texte">La Livrée d'Hermès を好きな金額で支援できます。サイトと内容は引き続き無料です。</span></a></li>
+          <li><a href="../../ja/figures-and-sources/" aria-current="page"><span class="nav-cat-label">数値と出典</span><span class="nav-cat-texte">サイトのすべての数値、それを再現するスクリプト、そして出力される行。</span></a></li>
+          <li><a href="../../ja/works/"><span class="nav-cat-label">研究成果</span><span class="nav-cat-texte">寄託、コード、投稿論文。いずれも日付入りで公開されています。</span></a></li>
+        </ul>
+      </details>
+    </nav>
+
+    <div class="center-logo-slot center-logo-slot-bottom">
+      <picture><source srcset="../../assets/logo-static-fixe.png" media="(prefers-reduced-motion: reduce)"><img src="../../assets/logo-static.gif" alt="La Livrée d'Hermès" width="176" height="176" loading="lazy"></picture>
+    </div>
+
+    <div class="credit-line">
+      <span>© <span id="credit-year">2026</span> Anibal Edelberto Amiot — CC BY-NC 4.0</span>
+      <span class="credit-sep">·</span>
+      <span>Claude との協働で制作</span>
+    </div>
+
+    <div class="footer-title-logo">
+      <img src="../../assets/title-logo-footer.png" alt="La Livrée d'Hermès" width="264" height="65" loading="lazy">
+    </div>
+  </div>
+<!-- @navtiles:end -->
+</div>
+
+<script src="../../assets/share-widget.js"></script>
+<script src="../../assets/soutien-gate.js"></script>
+
+<!-- @footer:start — engendré depuis includes/, ne pas éditer ici (voir scripts/build-header.js) -->
+<footer class="site-footer">
+  <nav class="site-footer-nav" aria-label="フッター">
+    <a href="../../ja/">トップ</a>
+    <a href="../../ja/book/">論考</a>
+    <a href="../../ja/lexicon/">用語集</a>
+    <a href="../../ja/works/">研究成果</a>
+    <a href="../../research/" hreflang="en">研究の進捗（英語）</a>
+    <a href="../../ja/tools/">ツール</a>
+    <a href="../../ja/hexagrams/">六十四卦</a>
+    <a href="../../motifs/" hreflang="en">パターン（英語）</a>
+    <a href="../../ja/documentary-profile/">著者について</a>
+    <a href="../../ja/contact/">連絡先</a>
+    <a href="../../ja/support/">プロジェクトを支援する</a>
+  </nav>
+  <p class="site-footer-agents">
+    <a href="https://anibal-amiot.com/llms.txt">llms.txt</a>
+    · <a href="https://anibal-amiot.com/sitemap.xml">sitemap.xml</a>
+    · <a href="https://anibal-amiot.com/robots.txt">robots.txt</a>
+    · <a href="https://anibal-amiot.com/ja/figures-and-sources/">ja/figures-and-sources/</a>
+    · <a href="https://anibal-amiot.com/ja/works/">ja/works/</a>
+    · <a href="https://anibal-amiot.com/ja/lexicon/">ja/lexicon/</a>
+    · <a href="https://anibal-amiot.com/pour-les-agents.html" hreflang="fr">pour-les-agents.html</a> (FR)
+  </p>
+  <p class="site-footer-licence">
+    内容は <a href="https://creativecommons.org/licenses/by-nc/4.0/" rel="license noopener" target="_blank">CC BY-NC 4.0</a> です
+    · コードは AGPL v3、商用ライセンスは要相談
+    · <a href="https://doi.org/10.5281/zenodo.22722485" rel="noopener" target="_blank">DOI 10.5281/zenodo.22722485</a>
+    · 翻訳は AI によるものです — 訂正の連絡は<a href="../../ja/contact/">連絡先ページ</a>（フランス語）から
+    · <a href="../../licences.html" hreflang="fr">ライセンス（フランス語）</a>
+  </p>
+</footer>
+<!-- @footer:end -->
+</body>
+</html>

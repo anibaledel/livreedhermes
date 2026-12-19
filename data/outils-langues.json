@@ -427,6 +427,51 @@
               "source": "traduction IA 2026-12-19, à relire (TODO-RELECTURE.md)"
             }
           ]
+        },
+        "ja": {
+          "dossier": "ja/chladni/",
+          "ogLocale": "ja_JP",
+          "remplacements": [
+            {
+              "fr": "Cymatique — figures de Chladni, gammes et fréquences",
+              "trad": "キマティクス — クラドニ図形、音階と周波数",
+              "source": "traduction IA 2026-12-19, à relire (TODO-RELECTURE.md)"
+            },
+            {
+              "fr": "Figures de Chladni gratuites : gammes, fréquences",
+              "trad": "無料のクラドニ図形：音階と周波数を調べる",
+              "source": "traduction IA 2026-12-19, à relire (TODO-RELECTURE.md)",
+              "ancien_fr": "Chladni : figures, gammes, fréquences — La Livrée d'Hermès"
+            },
+            {
+              "fr": "Figures de Chladni gratuites et fréquences du système de motifs : lignes de niveau d'un mode propre de plaque, classification, lien avec la cymatique.",
+              "trad": "無料のクラドニ図形と紋様システムの周波数：板の固有モードの等高線、分類、キマティクスとの関係。",
+              "source": "traduction IA 2026-12-19, à relire (TODO-RELECTURE.md)",
+              "ancien_fr": "Figures de Chladni et fréquences du système de motifs : lignes de niveau d'un mode propre de plaque, classification des figures réalisables, lien avec la cymatique."
+            },
+            {
+              "fr": "Le pavage dont la fréquence spatiale se rapproche le plus du son que vous émettez. Trois de ces motifs coïncident, vérifié triangle par triangle, avec des modes propres d'une plaque carrée — f = 128 × k² en est la loi, pas une convention.",
+              "trad": "あなたの出す音に空間周波数が最も近い敷き詰め。これらの紋様のうち三つは、三角形ごとに検証すると、正方形の板の固有モードと一致します — f = 128 × k² はその法則であり、約束事ではありません。",
+              "source": "traduction IA 2026-12-19, à relire (TODO-RELECTURE.md)"
+            },
+            {
+              "fr": "<section class=\"profile-section editorial-outil\" id=\"a-propos-de-l-outil\">\n<h2>Ce que montre la page Chladni, et comment la lire</h2>\n<p>Cette page associe un son à un pavage. Vous jouez un son pur ou vous activez le micro ; la page cherche, parmi quinze gammes de motifs, celle dont la fréquence est la plus proche du son entendu, et affiche le pavage de cette gamme. La figure est un calcul : rien n'est mesuré sur une plaque réelle.</p>\n<h3>En trois étapes</h3>\n<ol><li>Jouez un son pur avec le générateur (la fréquence choisie pilote directement le pavage), ou activez le micro.</li><li>Observez la gamme retenue et le pavage qu'elle détermine.</li><li>Lisez plus bas « Ce qui n'est pas établi », puis le détail de la vérification.</li></ol>\n<h3>Le lien avec le reste du système</h3>\n<p>Les figures viennent d'une seule fonction, cos(πx/3), coupée à sept hauteurs : ses lignes de niveau retrouvent, droite par droite, le vocabulaire d'axes du système de motifs. Cette identification est exposée dans la note « Axes and Level Sets of a Jacquard Pattern System » (<a href=\"https://anibal-amiot.com/travaux/axes-chladni-v216.html\">page du travail</a>). La page <a href=\"https://anibal-amiot.com/musique-chladni.html\">Voir sa musique</a> la prolonge avec un morceau ou un fichier audio ; le mot « parité » est défini dans le <a href=\"https://anibal-amiot.com/lexique.html#parite\">lexique</a>.</p>\n<p>Textes, figures et données : CC BY-NC 4.0 ; code : AGPL-3.0-only. La page est en accès libre, sans inscription.</p>\n</section>",
+              "trad": "<section class=\"profile-section editorial-outil\" id=\"a-propos-de-l-outil\">\n<h2>クラドニのページが示すもの、その読み方</h2>\n<p>このページは、音と敷き詰めを結びつけます。純音を鳴らすか、マイクを有効にすると、ページは十五の紋様の音階の中から、聞こえた音に最も近い周波数のものを探し、その音階の敷き詰めを表示します。図形は計算です：実際の板では何も測定していません。</p>\n<h3>三つのステップ</h3>\n<ol><li>ジェネレーターで純音を鳴らします（選んだ周波数が敷き詰めを直接動かします）、またはマイクを有効にします。</li><li>選ばれた音階と、それが決める敷き詰めを観察します。</li><li>下の「確立されていないこと」を読み、続いて検証の詳細をご覧ください。</li></ol>\n<h3>システムのほかの部分とのつながり</h3>\n<p>図形は、一つの関数 cos(πx/3) を七つの高さで切ったものに由来します：その等高線は、紋様システムの軸の語彙を、直線ごとに再び見いだします。この同定は、ノート「Axes and Level Sets of a Jacquard Pattern System」で示されています（<a href=\"https://anibal-amiot.com/travaux/axes-chladni-v216.html\" hreflang=\"fr\">成果のページ（フランス語）</a>）。<a href=\"https://anibal-amiot.com/ja/see-your-music/\">自分の音楽を見る</a>のページは、これを曲や音声ファイルに広げます。「偶奇」という語は<a href=\"https://anibal-amiot.com/ja/lexicon/\">用語集</a>で定義されています。</p>\n<p>文章、図版、データ：CC BY-NC 4.0；コード：AGPL-3.0-only。このページは、登録なしで自由に利用できます。</p>\n<p class=\"editorial-trad\" lang=\"ja\">機械翻訳です。校正中です。</p>\n</section>",
+              "source": "traduction IA 2026-12-19, à relire (TODO-RELECTURE.md)"
+            }
+          ],
+          "remplacements_retires": [
+            {
+              "fr": "Un outil d'écoute et un résultat : les seize familles d'axes sont les lignes de niveau de cos(πx/3), mode propre exact d'une plaque carrée à bords guidés et d'une cavité acoustique. Les deux lois de fréquence diffèrent, et une mesure les départagerait.",
+              "trad": "聴取の道具と一つの結果：十六の軸の族は cos(πx/3) の等高線で、縁が案内された正方形の板と音響空洞の厳密な固有モードです。二つの周波数の法則は異なり、測定が両者を分けるでしょう。",
+              "source": "traduction IA 2026-12-19, à relire (TODO-RELECTURE.md)"
+            },
+            {
+              "fr": "Les seize familles d'axes sont les lignes de niveau d'un mode propre exact de plaque carrée à bords guidés. Aucune mesure n'a été faite.",
+              "trad": "十六の軸の族は、縁が案内された正方形の板の厳密な固有モードの等高線です。測定は行われていません。",
+              "source": "traduction IA 2026-12-19, à relire (TODO-RELECTURE.md)"
+            }
+          ]
         }
       }
     },
@@ -765,6 +810,42 @@
             {
               "fr": "<section class=\"profile-section editorial-outil\" id=\"a-propos-de-l-outil\">\n<h2>Ce que fait la page 360 calques</h2>\n<p>La page propose les 360 calques du système (15 familles d'axes × 4 bases × 6 niveaux, soit 15 jeux de 24) pour faire une tuile et son motif. On tire six calques, un par niveau, parmi les 4 de son jeu, et on les superpose : 4⁶ = 4 096 superpositions par jeu, chacune donnant une cellule 12 × 12 et son pavage, à télécharger en SVG ou en PDF.</p>\n<h3>En trois étapes</h3>\n<ol><li>Choisissez une catégorie, ou le jeu unifié de 96 plaques.</li><li>Effectuez le tirage : un calque par niveau, dans l'ordre.</li><li>Téléchargez le calque prêt à imprimer ou à découper, et superposez les six.</li></ol>\n<h3>Le lien avec le reste du système</h3>\n<p>Le jeu unifié est un sous-ensemble des 360 calques qui ne produit que des motifs unifiés : 96 plaques, 512 grilles, 256 pavages (<a href=\"https://anibal-amiot.com/unified-patterns.html\">Unified Patterns</a>). Les mêmes six niveaux composent les hexagrammes : l'<a href=\"https://anibal-amiot.com/creation-motifs-yi-king.html\">outil de création de motifs</a> et le <a href=\"https://anibal-amiot.com/tirage-livree-hermes.html\">tirage du Yi King</a> en donnent l'échiquier. Les termes sont définis dans le <a href=\"https://anibal-amiot.com/lexique.html#unifie-pattern-unifie\">lexique</a> ; les résultats et leurs sources sont sur la page <a href=\"https://anibal-amiot.com/travaux.html\">Travaux</a>.</p>\n<p>Textes, figures et données : CC BY-NC 4.0 ; code : AGPL-3.0-only. La page est en accès libre, sans inscription.</p>\n</section>",
               "trad": "<section class=\"profile-section editorial-outil\" id=\"a-propos-de-l-outil\">\n<h2>Che cosa fa la pagina 360 strati</h2>\n<p>La pagina propone i 360 strati del sistema (15 famiglie di assi × 4 basi × 6 livelli, cioè 15 insiemi da 24) per fare una tessera e il suo motivo. Si estraggono sei strati, uno per livello, tra i 4 del proprio insieme, e li si sovrappone: 4⁶ = 4 096 sovrapposizioni per insieme, ciascuna dà una cella 12 × 12 e la sua pavimentazione, da scaricare in SVG o in PDF.</p>\n<h3>In tre passi</h3>\n<ol><li>Scegli una categoria, o l'insieme unificato di 96 piastre.</li><li>Effettua l'estrazione: uno strato per livello, nell'ordine.</li><li>Scarica lo strato pronto da stampare o da tagliare, e sovrapponi i sei.</li></ol>\n<h3>Il legame con il resto del sistema</h3>\n<p>L'insieme unificato è un sottoinsieme dei 360 strati che produce solo motivi unificati: 96 piastre, 512 griglie, 256 pavimentazioni (<a href=\"https://anibal-amiot.com/it/unified-patterns/\">Unified Patterns</a>). Gli stessi sei livelli compongono gli esagrammi: lo <a href=\"https://anibal-amiot.com/it/create-a-pattern/\">strumento di creazione di motivi</a> e l'<a href=\"https://anibal-amiot.com/it/estrazione-i-ching/\">estrazione dello Yi King</a> ne danno la scacchiera. I termini sono definiti nel <a href=\"https://anibal-amiot.com/it/lexicon/\">lessico</a>; i risultati e le loro fonti sono nella pagina <a href=\"https://anibal-amiot.com/it/works/\">Lavori</a>.</p>\n<p>Testi, figure e dati: CC BY-NC 4.0; codice: AGPL-3.0-only. La pagina è ad accesso libero, senza iscrizione.</p>\n<p class=\"editorial-trad\" lang=\"it\">Traduzione automatica, revisione in corso.</p>\n</section>",
+              "source": "traduction IA 2026-12-19, à relire (TODO-RELECTURE.md)"
+            }
+          ]
+        },
+        "ja": {
+          "dossier": "ja/360-layers/",
+          "ogLocale": "ja_JP",
+          "remplacements": [
+            {
+              "fr": "Faire des tuiles et des motifs : 360 calques à tirer, SVG et PDF à imprimer | La Livrée d'Hermès",
+              "trad": "360 層：印刷できる SVG — La Livrée d'Hermès",
+              "source": "traduction IA 2026-12-19, à relire (TODO-RELECTURE.md)"
+            },
+            {
+              "fr": "Calques de motifs (SVG à imprimer) : superposez six calques pour obtenir une cellule 12×12 et son pavage (tuilage) : 360 calques, 4 096 superpositions par jeu, téléchargement en SVG, PDF, PNG et JSON.",
+              "trad": "線の組み合わせ 4 カテゴリーの、La Livrée d'Hermès の印刷用の層を抽選して、すぐ印刷できる SVG としてダウンロードします。",
+              "source": "traduction IA 2026-12-19, à relire (TODO-RELECTURE.md)"
+            },
+            {
+              "fr": "\"name\": \"360 calques\"",
+              "trad": "\"name\": \"360 層\"",
+              "source": "traduction IA 2026-12-19, à relire (TODO-RELECTURE.md)"
+            },
+            {
+              "fr": "<span aria-current=\"page\">360 calques</span>",
+              "trad": "<span aria-current=\"page\">360 層</span>",
+              "source": "traduction IA 2026-12-19, à relire (TODO-RELECTURE.md)"
+            },
+            {
+              "fr": "<a href=\"chiffres-et-sources.html\" id=\"txt-dataSourceLink\"",
+              "trad": "<a href=\"ja/figures-and-sources/\" id=\"txt-dataSourceLink\"",
+              "source": "traduction IA 2026-12-19, à relire (TODO-RELECTURE.md)"
+            },
+            {
+              "fr": "<section class=\"profile-section editorial-outil\" id=\"a-propos-de-l-outil\">\n<h2>Ce que fait la page 360 calques</h2>\n<p>La page propose les 360 calques du système (15 familles d'axes × 4 bases × 6 niveaux, soit 15 jeux de 24) pour faire une tuile et son motif. On tire six calques, un par niveau, parmi les 4 de son jeu, et on les superpose : 4⁶ = 4 096 superpositions par jeu, chacune donnant une cellule 12 × 12 et son pavage, à télécharger en SVG ou en PDF.</p>\n<h3>En trois étapes</h3>\n<ol><li>Choisissez une catégorie, ou le jeu unifié de 96 plaques.</li><li>Effectuez le tirage : un calque par niveau, dans l'ordre.</li><li>Téléchargez le calque prêt à imprimer ou à découper, et superposez les six.</li></ol>\n<h3>Le lien avec le reste du système</h3>\n<p>Le jeu unifié est un sous-ensemble des 360 calques qui ne produit que des motifs unifiés : 96 plaques, 512 grilles, 256 pavages (<a href=\"https://anibal-amiot.com/unified-patterns.html\">Unified Patterns</a>). Les mêmes six niveaux composent les hexagrammes : l'<a href=\"https://anibal-amiot.com/creation-motifs-yi-king.html\">outil de création de motifs</a> et le <a href=\"https://anibal-amiot.com/tirage-livree-hermes.html\">tirage du Yi King</a> en donnent l'échiquier. Les termes sont définis dans le <a href=\"https://anibal-amiot.com/lexique.html#unifie-pattern-unifie\">lexique</a> ; les résultats et leurs sources sont sur la page <a href=\"https://anibal-amiot.com/travaux.html\">Travaux</a>.</p>\n<p>Textes, figures et données : CC BY-NC 4.0 ; code : AGPL-3.0-only. La page est en accès libre, sans inscription.</p>\n</section>",
+              "trad": "<section class=\"profile-section editorial-outil\" id=\"a-propos-de-l-outil\">\n<h2>360 層のページでできること</h2>\n<p>このページは、システムの 360 の層（15 の軸の族 × 4 つの基底 × 6 階層、すなわち 24 ずつの 15 のセット）を提示し、タイルとその紋様を作れます。自分のセットの 4 つの層から、階層ごとに一つ、六つの層を抽選して重ねます：セットごとに 4⁶ = 4 096 の重ね合わせがあり、それぞれが 12 × 12 のセルとその敷き詰めを与え、SVG または PDF でダウンロードできます。</p>\n<h3>三つのステップ</h3>\n<ol><li>カテゴリー、または 96 枚の板の統一セットを選びます。</li><li>抽選を行います：階層ごとに一つの層を、順に。</li><li>印刷や切り出しにそのまま使える層をダウンロードし、六つを重ねます。</li></ol>\n<h3>システムのほかの部分とのつながり</h3>\n<p>統一セットは、統一紋様だけを生み出す 360 の層の部分集合です：96 枚の板、512 のグリッド、256 の敷き詰め（<a href=\"https://anibal-amiot.com/ja/unified-patterns/\">Unified Patterns</a>）。同じ六つの階層が卦を構成します：<a href=\"https://anibal-amiot.com/ja/create-a-pattern/\">紋様を作る道具</a>と<a href=\"https://anibal-amiot.com/ja/yi-king-draw/\">易経の占い</a>が、その盤を示します。用語は<a href=\"https://anibal-amiot.com/ja/lexicon/\">用語集</a>で定義され、結果とその出典は<a href=\"https://anibal-amiot.com/ja/works/\">成果</a>のページにあります。</p>\n<p>文章、図版、データ：CC BY-NC 4.0；コード：AGPL-3.0-only。このページは、登録なしで自由に利用できます。</p>\n<p class=\"editorial-trad\" lang=\"ja\">機械翻訳です。校正中です。</p>\n</section>",
               "source": "traduction IA 2026-12-19, à relire (TODO-RELECTURE.md)"
             }
           ]
@@ -1337,7 +1418,7 @@
             },
             {
               "fr": "<section class=\"profile-section editorial-outil\" id=\"a-propos-de-l-outil\">\n<h2>Ce que fait le tirage du Yi King, et comment l'utiliser</h2>\n<p>Cet outil gratuit tire un hexagramme du Yi King comme avec trois pièces : six traits, de bas en haut, chacun étant la somme de trois pièces valant 2 ou 3 (6, 7, 8 ou 9). Il affiche le numéro King Wen et le numéro du site (0 à 63), le nom, le jugement, l'image, les deux trigrammes et le carré magique qui correspond à l'hexagramme.</p>\n<h3>En trois étapes</h3>\n<ol><li>Gardez en tête une question, ou aucune : un seul tirage suffit.</li><li>Appuyez sur « Lancer les pièces (6 traits) » ; les traits mobiles (6 et 9) donnent un second hexagramme.</li><li>Lisez le résultat, ou cliquez une case de l'échiquier pour explorer un hexagramme sans tirage.</li></ol>\n<h3>Le lien avec le reste du système</h3>\n<p>L'échiquier est rangé en ordre binaire, de 00 à 63 : un hexagramme est un mot de six traits, pleins ou brisés. À chaque mot, le site associe un motif de 12 × 12 cases construit à partir de six niveaux (voir les <a href=\"https://anibal-amiot.com/hexagrammes/\">64 hexagrammes</a>, les <a href=\"https://anibal-amiot.com/360-calques.html\">360 calques</a> et la page <a href=\"https://anibal-amiot.com/unified-patterns.html\">Unified Patterns</a>). Les termes « unifié » et « demi-décalage » sont définis dans le <a href=\"https://anibal-amiot.com/lexique.html#unifie-pattern-unifie\">lexique</a>.</p>\n<p>Textes, figures et données : CC BY-NC 4.0 ; code : AGPL-3.0-only. La page est en accès libre, sans inscription.</p>\n</section>",
-              "trad": "<section class=\"profile-section editorial-outil\" id=\"a-propos-de-l-outil\">\n<h2>易経の卦の引き方と使い方</h2>\n<p>この無料ツールは、三枚のコインを投げるように易経の卦を一つ引きます。下から上へ六本の爻があり、それぞれ2か3の値をもつ三枚のコインの合計（6、7、8、9）です。文王番号とサイト番号（0〜63）、名称、卦辞、図像、二つの八卦、その卦に対応する魔方陣を表示します。</p>\n<h3>三つの手順</h3>\n<ol><li>問いを一つ決めてもよく、決めなくてもかまいません。一度の投擲で十分です。</li><li>「コインを投げる（6爻）」を押します。変爻（6と9）は第二の卦を与えます。</li><li>結果を読むか、盤の升目をクリックして、投げずに卦を調べます。</li></ol>\n<h3>システムの他の部分とのつながり</h3>\n<p>盤は00から63までの二進順に並んでいます。卦は、実線または破線の六本の爻でできた語です。サイトは各語に、六つの層から作った12×12マスの模様を対応させます（<a href=\"https://anibal-amiot.com/ja/hexagrams/\">64卦</a>、<a href=\"https://anibal-amiot.com/360-calques.html\" hreflang=\"fr\">360のトレース</a>、<a href=\"https://anibal-amiot.com/unified-patterns.html\" hreflang=\"fr\">Unified Patterns</a>のページを参照）。「統一」と「半周期シフト」は<a href=\"https://anibal-amiot.com/ja/lexicon/\">用語集</a>で定義しています。</p>\n<p>テキスト、図、データ：CC BY-NC 4.0、コード：AGPL-3.0-only。このページは登録なしで自由に使えます。</p>\n<p class=\"editorial-trad\" lang=\"ja\">自動翻訳、校正中。</p>\n</section>",
+              "trad": "<section class=\"profile-section editorial-outil\" id=\"a-propos-de-l-outil\">\n<h2>易経の卦の引き方と使い方</h2>\n<p>この無料ツールは、三枚のコインを投げるように易経の卦を一つ引きます。下から上へ六本の爻があり、それぞれ2か3の値をもつ三枚のコインの合計（6、7、8、9）です。文王番号とサイト番号（0〜63）、名称、卦辞、図像、二つの八卦、その卦に対応する魔方陣を表示します。</p>\n<h3>三つの手順</h3>\n<ol><li>問いを一つ決めてもよく、決めなくてもかまいません。一度の投擲で十分です。</li><li>「コインを投げる（6爻）」を押します。変爻（6と9）は第二の卦を与えます。</li><li>結果を読むか、盤の升目をクリックして、投げずに卦を調べます。</li></ol>\n<h3>システムの他の部分とのつながり</h3>\n<p>盤は00から63までの二進順に並んでいます。卦は、実線または破線の六本の爻でできた語です。サイトは各語に、六つの層から作った12×12マスの模様を対応させます（<a href=\"https://anibal-amiot.com/ja/hexagrams/\">64卦</a>、<a href=\"https://anibal-amiot.com/ja/360-layers/\">360のトレース</a>、<a href=\"https://anibal-amiot.com/ja/unified-patterns/\">Unified Patterns</a>のページを参照）。「統一」と「半周期シフト」は<a href=\"https://anibal-amiot.com/ja/lexicon/\">用語集</a>で定義しています。</p>\n<p>テキスト、図、データ：CC BY-NC 4.0、コード：AGPL-3.0-only。このページは登録なしで自由に使えます。</p>\n<p class=\"editorial-trad\" lang=\"ja\">自動翻訳、校正中。</p>\n</section>",
               "source": "bloc éditorial du prompt 457 : traduction automatique, relecture en cours"
             }
           ],
@@ -1889,6 +1970,22 @@
               "source": "traduction IA 2026-12-19, à relire (TODO-RELECTURE.md)"
             }
           ]
+        },
+        "ja": {
+          "dossier": "ja/two-colour-patterns/",
+          "ogLocale": "ja_JP",
+          "remplacements": [
+            {
+              "fr": "<section class=\"profile-section editorial-outil\" id=\"a-propos-de-l-outil\">\n<h2>Comment composer une cellule bicolore</h2>\n<p>Cette page compose une cellule 12 × 12 en deux teintes à partir de deux hexagrammes superposés, six niveaux chacun. La combinaison des calques (ou-exclusif) donne la cellule, que l'on peut répéter en trame ; l'adresse de la page garde la composition pour la partager.</p>\n<h3>En trois étapes</h3>\n<ol><li>Choisissez l'hexagramme et le niveau à régler.</li><li>Cliquez un trait pour le régler, niveau après niveau.</li><li>Ajustez les teintes A et B, puis copiez l'adresse de la composition.</li></ol>\n<h3>Le lien avec le reste du système</h3>\n<p>Les calques sont ceux du système (<a href=\"https://anibal-amiot.com/360-calques.html\">360 calques</a>) ; la galerie des motifs bicolores d'ordre 12 est la <a href=\"https://anibal-amiot.com/galerie-bicolore.html\">galerie bicolore</a>. Le critère du demi-décalage, qui compare ces motifs, est défini dans le <a href=\"https://anibal-amiot.com/lexique.html#demi-decalage-demi-periode\">lexique</a> et appliqué dans <a href=\"https://anibal-amiot.com/unified-patterns.html\">Unified Patterns</a>. Les images produites sont libres, pour un usage non commercial (CC BY-NC 4.0).</p>\n<p>Textes, figures et données : CC BY-NC 4.0 ; code : AGPL-3.0-only. La page est en accès libre, sans inscription.</p>\n</section>",
+              "trad": "<section class=\"profile-section editorial-outil\" id=\"a-propos-de-l-outil\">\n<h2>二色のセルの作り方</h2>\n<p>このページは、重ねた二つの卦（それぞれ六つの階層）から、二つの色合いで 12 × 12 のセルを構成します。層の組み合わせ（排他的論理和）がセルを与え、それを格子として繰り返せます。ページのアドレスが構成を保存するので、共有できます。</p>\n<h3>三つのステップ</h3>\n<ol><li>卦と、調整する階層を選びます。</li><li>爻をクリックして、階層ごとに調整します。</li><li>色合い A と B を調整し、構成のアドレスをコピーします。</li></ol>\n<h3>システムのほかの部分とのつながり</h3>\n<p>層はシステムのもの（<a href=\"https://anibal-amiot.com/ja/360-layers/\">360 層</a>）で、12 次の二色紋様のギャラリーは<a href=\"https://anibal-amiot.com/ja/two-colour-gallery/\">二色ギャラリー</a>です。これらの紋様を比較する半周期ずらしの基準は、<a href=\"https://anibal-amiot.com/ja/lexicon/\">用語集</a>で定義され、<a href=\"https://anibal-amiot.com/ja/unified-patterns/\">Unified Patterns</a>で適用されます。作られた画像は、非商用の利用であれば自由です（CC BY-NC 4.0）。</p>\n<p>文章、図版、データ：CC BY-NC 4.0；コード：AGPL-3.0-only。このページは、登録なしで自由に利用できます。</p>\n<p class=\"editorial-trad\" lang=\"ja\">機械翻訳です。校正中です。</p>\n</section>",
+              "source": "traduction IA 2026-12-19, à relire (TODO-RELECTURE.md)"
+            },
+            {
+              "fr": "<p class=\"page-explication\" lang=\"fr\">Cette page compose une cellule 12 × 12 en deux teintes à partir de deux hexagrammes superposés, six niveaux chacun : on choisit l'hexagramme, on clique un trait pour le régler, et la combinaison des calques (ou-exclusif) donne la cellule, qu'on peut répéter en trame. Les teintes A et B se règlent librement, et l'adresse de la page garde la composition pour la partager. Elle sert à explorer les motifs bicolores du livre et à les comparer au <a href=\"https://anibal-amiot.com/lexique.html#demi-decalage-demi-periode\">demi-décalage</a>. Les images produites sont libres de téléchargement, pour un usage non commercial (CC BY-NC 4.0) ; l'usage commercial se demande à l'auteur. Anibal Edelberto Amiot, 2026.</p>",
+              "trad": "<p class=\"page-explication\" lang=\"ja\">このページは、重ねた二つの卦（それぞれ六つの階層）から、二色の 12 × 12 のセルを構成します：卦を選び、爻をクリックして調整すると、層の組み合わせ（排他的論理和）がセルを与え、それを格子として繰り返せます。色合い A と B は自由に調整でき、ページのアドレスが構成を保存するので、共有できます。本の二色紋様を調べ、<a href=\"https://anibal-amiot.com/ja/lexicon/\">半周期ずらし</a>と比べるために使います。作られた画像は、非商用の利用であれば自由にダウンロードできます（CC BY-NC 4.0）。商用利用は著者にお尋ねください。Anibal Edelberto Amiot、2026。</p>",
+              "source": "traduction IA 2026-12-19, à relire (TODO-RELECTURE.md)"
+            }
+          ]
         }
       }
     },
@@ -1932,6 +2029,10 @@
         "it": {
           "dossier": "it/three-colour-gallery/",
           "ogLocale": "it_IT"
+        },
+        "ja": {
+          "dossier": "ja/three-colour-gallery/",
+          "ogLocale": "ja_JP"
         }
       }
     },
@@ -1975,6 +2076,10 @@
         "it": {
           "dossier": "it/two-colour-gallery/",
           "ogLocale": "it_IT"
+        },
+        "ja": {
+          "dossier": "ja/two-colour-gallery/",
+          "ogLocale": "ja_JP"
         }
       }
     },
@@ -2018,6 +2123,10 @@
         "it": {
           "dossier": "it/wallpapers/",
           "ogLocale": "it_IT"
+        },
+        "ja": {
+          "dossier": "ja/wallpapers/",
+          "ogLocale": "ja_JP"
         }
       },
       "donnees": [
@@ -2068,6 +2177,10 @@
         "it": {
           "dossier": "it/downloads/",
           "ogLocale": "it_IT"
+        },
+        "ja": {
+          "dossier": "ja/downloads/",
+          "ogLocale": "ja_JP"
         }
       }
     },
@@ -2111,6 +2224,10 @@
         "it": {
           "dossier": "it/encoder/",
           "ogLocale": "it_IT"
+        },
+        "ja": {
+          "dossier": "ja/encoder/",
+          "ogLocale": "ja_JP"
         }
       }
     },
@@ -2154,6 +2271,10 @@
         "it": {
           "dossier": "it/contact/",
           "ogLocale": "it_IT"
+        },
+        "ja": {
+          "dossier": "ja/contact/",
+          "ogLocale": "ja_JP"
         }
       }
     },
@@ -2197,6 +2318,10 @@
         "it": {
           "dossier": "it/documentary-profile/",
           "ogLocale": "it_IT"
+        },
+        "ja": {
+          "dossier": "ja/documentary-profile/",
+          "ogLocale": "ja_JP"
         }
       }
     },
@@ -2240,6 +2365,10 @@
         "it": {
           "dossier": "it/figures-and-sources/",
           "ogLocale": "it_IT"
+        },
+        "ja": {
+          "dossier": "ja/figures-and-sources/",
+          "ogLocale": "ja_JP"
         }
       }
     },
@@ -2293,6 +2422,10 @@
         "it": {
           "dossier": "it/unified-patterns/",
           "ogLocale": "it_IT"
+        },
+        "ja": {
+          "dossier": "ja/unified-patterns/",
+          "ogLocale": "ja_JP"
         }
       }
     },
@@ -2419,6 +2552,17 @@
               "source": "traduction IA 2026-12-19, à relire (TODO-RELECTURE.md)"
             }
           ]
+        },
+        "ja": {
+          "dossier": "ja/create-a-pattern/",
+          "ogLocale": "ja_JP",
+          "remplacements": [
+            {
+              "fr": "<section class=\"profile-section editorial-outil\" id=\"a-propos-de-l-outil\">\n<h2>Comment créer son motif du Yi King</h2>\n<p>Cette page transcrit l'échiquier des 64 hexagrammes en motifs textiles. Vous choisissez deux des 60 images du Yi King ; la page génère alors un motif par hexagramme, soit 64 motifs rangés sur un échiquier.</p>\n<h3>En trois étapes</h3>\n<ol><li>Choisissez une première image parmi les 60 images du Yi King.</li><li>Choisissez la seconde : la page génère l'échiquier des 64 hexagrammes.</li><li>Parcourez l'échiquier, ou ouvrez les pages individuelles de motifs : chacune montre la cellule 12 × 12 et son pavage.</li></ol>\n<h3>Le lien avec le reste du système</h3>\n<p>Les 60 images sont les 15 familles d'axes combinées à 4 bases ; chaque hexagramme a six niveaux, d'où les 360 calques du système (<a href=\"https://anibal-amiot.com/360-calques.html\">page 360 calques</a>). Selon la famille et le couple de teintes, 1 024 constructions donnent 512 grilles distinctes et 256 pavages : les comptes et leurs sources sont dans <a href=\"https://anibal-amiot.com/chiffres-et-sources.html\">Chiffres et sources</a>. Les motifs unifiés sont présentés sur la page <a href=\"https://anibal-amiot.com/unified-patterns.html\">Unified Patterns</a>, et le mot « unifié » est défini dans le <a href=\"https://anibal-amiot.com/lexique.html#unifie-pattern-unifie\">lexique</a>.</p>\n<p>Textes, figures et données : CC BY-NC 4.0 ; code : AGPL-3.0-only. La page est en accès libre, sans inscription.</p>\n</section>",
+              "trad": "<section class=\"profile-section editorial-outil\" id=\"a-propos-de-l-outil\">\n<h2>自分の易経の紋様の作り方</h2>\n<p>このページは、64 の卦の盤をテキスタイル紋様に書き写します。易経の 60 の像から二つを選ぶと、ページが卦ごとに一つの紋様、つまり盤に並んだ 64 の紋様を生成します。</p>\n<h3>三つのステップ</h3>\n<ol><li>易経の 60 の像から、最初の像を選びます。</li><li>二つ目を選びます：ページが 64 の卦の盤を生成します。</li><li>盤を見て回るか、個別の紋様ページを開きます：それぞれが 12 × 12 のセルとその敷き詰めを示します。</li></ol>\n<h3>システムのほかの部分とのつながり</h3>\n<p>60 の像は、15 の軸の族を 4 つの基底と組み合わせたものです。各卦は六つの階層を持ち、そこからシステムの 360 の層が生じます（<a href=\"https://anibal-amiot.com/ja/360-layers/\">360 層のページ</a>）。族と色合いの組により、1 024 の構成が 512 の異なるグリッドと 256 の敷き詰めを与えます：数え上げとその出典は<a href=\"https://anibal-amiot.com/ja/figures-and-sources/\">数値と出典</a>にあります。統一紋様は<a href=\"https://anibal-amiot.com/ja/unified-patterns/\">Unified Patterns</a>のページで紹介され、「統一」という語は<a href=\"https://anibal-amiot.com/ja/lexicon/\">用語集</a>で定義されています。</p>\n<p>文章、図版、データ：CC BY-NC 4.0；コード：AGPL-3.0-only。このページは、登録なしで自由に利用できます。</p>\n<p class=\"editorial-trad\" lang=\"ja\">機械翻訳です。校正中です。</p>\n</section>",
+              "source": "traduction IA 2026-12-19, à relire (TODO-RELECTURE.md)"
+            }
+          ]
         }
       }
     },
@@ -2531,18 +2675,8 @@
           "ogLocale": "ja_JP",
           "remplacements": [
             {
-              "fr": "<nav class=\"breadcrumb\" aria-label=\"Fil d'Ariane\">",
-              "trad": "<nav class=\"breadcrumb\" aria-label=\"パンくずリスト\">",
-              "source": "fil d'Ariane des pages d'outils de la langue (zh/tools/, ru/tools/, pt/tools/, hi/tools/)"
-            },
-            {
-              "fr": "<a href=\"https://anibal-amiot.com/\">Accueil</a>",
-              "trad": "<a href=\"https://anibal-amiot.com/ja/\">トップ</a>",
-              "source": "fil d'Ariane des pages d'outils de la langue"
-            },
-            {
               "fr": "<section class=\"profile-section editorial-outil\" id=\"a-propos-de-l-outil\">\n<h2>À quoi sert « Voir sa musique »</h2>\n<p>La page mesure l'énergie d'un morceau, d'un fichier audio ou du micro aux fréquences des modes d'une plaque carrée, dessine la figure de Chladni correspondante et cherche, parmi les 512 motifs de La Livrée d'Hermès, celui dont le spectre ressemble le plus à celui du son. « Ressembler » veut dire que deux spectres sont proches : ce n'est pas une loi musicale, et un motif n'« exprime » pas un morceau.</p>\n<h3>En trois étapes</h3>\n<ol><li>Appuyez sur « Écouter » : le micro n'est demandé qu'à ce moment, et sans micro la page joue un morceau d'exemple.</li><li>Choisissez un autre morceau ou un fichier audio si vous le souhaitez.</li><li>Dans « Plus d'options », enregistrez une image de la figure ou une vidéo de 15 secondes avec le son.</li></ol>\n<h3>Le lien avec le reste du système</h3>\n<p>Les 512 motifs sont les grilles unifiées de 12 × 12 cases du système (voir <a href=\"https://anibal-amiot.com/unified-patterns.html\">Unified Patterns</a> et le <a href=\"https://anibal-amiot.com/lexique.html#unifie-pattern-unifie\">lexique</a>). La figure de Chladni est celle d'une plaque carrée, dont les lignes de niveau sont étudiées dans la note « Axes and Level Sets » : voir la page <a href=\"https://anibal-amiot.com/chladni.html\">Cymatique</a>. Rien ne quitte votre navigateur, et les images peuvent changer vite : un réglage ralentit les changements.</p>\n<p>Textes, figures et données : CC BY-NC 4.0 ; code : AGPL-3.0-only. La page est en accès libre, sans inscription.</p>\n</section>",
-              "trad": "<section class=\"profile-section editorial-outil\" id=\"a-propos-de-l-outil\">\n<h2>「音楽を見る」の役割</h2>\n<p>このページは、楽曲、音声ファイル、またはマイクの音のエネルギーを正方形の板の固有モードの周波数で測り、対応するクラドニ図形を描き、La Livrée d'Hermès の512個の模様のうち、スペクトルが音のスペクトルに最も似ているものを探します。「似ている」とは二つのスペクトルが近いという意味です。音楽の法則ではなく、模様が楽曲を「表現する」わけでもありません。</p>\n<h3>三つの手順</h3>\n<ol><li>「聴く」を押します。マイクはそのときだけ要求され、マイクがなければ例の曲を再生します。</li><li>お望みなら、別の曲や音声ファイルを選びます。</li><li>「その他のオプション」で、図形の画像、または音つきの15秒の動画を記録します。</li></ol>\n<h3>システムの他の部分とのつながり</h3>\n<p>512個の模様は、システムの12×12マスの統一グリッドです（<a href=\"https://anibal-amiot.com/unified-patterns.html\" hreflang=\"fr\">Unified Patterns</a>と<a href=\"https://anibal-amiot.com/ja/lexicon/\">用語集</a>を参照）。クラドニ図形は正方形の板のもので、その等高線はノート「Axes and Level Sets」で研究されています。<a href=\"https://anibal-amiot.com/chladni.html\" hreflang=\"fr\">キマティクス</a>のページを参照してください。何もブラウザの外には出ません。画像は急に変わることがあり、設定で変化を遅くできます。</p>\n<p>テキスト、図、データ：CC BY-NC 4.0、コード：AGPL-3.0-only。このページは登録なしで自由に使えます。</p>\n<p class=\"editorial-trad\" lang=\"ja\">自動翻訳、校正中。</p>\n</section>",
+              "trad": "<section class=\"profile-section editorial-outil\" id=\"a-propos-de-l-outil\">\n<h2>「音楽を見る」の役割</h2>\n<p>このページは、楽曲、音声ファイル、またはマイクの音のエネルギーを正方形の板の固有モードの周波数で測り、対応するクラドニ図形を描き、La Livrée d'Hermès の512個の模様のうち、スペクトルが音のスペクトルに最も似ているものを探します。「似ている」とは二つのスペクトルが近いという意味です。音楽の法則ではなく、模様が楽曲を「表現する」わけでもありません。</p>\n<h3>三つの手順</h3>\n<ol><li>「聴く」を押します。マイクはそのときだけ要求され、マイクがなければ例の曲を再生します。</li><li>お望みなら、別の曲や音声ファイルを選びます。</li><li>「その他のオプション」で、図形の画像、または音つきの15秒の動画を記録します。</li></ol>\n<h3>システムの他の部分とのつながり</h3>\n<p>512個の模様は、システムの12×12マスの統一グリッドです（<a href=\"https://anibal-amiot.com/ja/unified-patterns/\">Unified Patterns</a>と<a href=\"https://anibal-amiot.com/ja/lexicon/\">用語集</a>を参照）。クラドニ図形は正方形の板のもので、その等高線はノート「Axes and Level Sets」で研究されています。<a href=\"https://anibal-amiot.com/ja/chladni/\">キマティクス</a>のページを参照してください。何もブラウザの外には出ません。画像は急に変わることがあり、設定で変化を遅くできます。</p>\n<p>テキスト、図、データ：CC BY-NC 4.0、コード：AGPL-3.0-only。このページは登録なしで自由に使えます。</p>\n<p class=\"editorial-trad\" lang=\"ja\">自動翻訳、校正中。</p>\n</section>",
               "source": "bloc éditorial du prompt 457 : traduction automatique, relecture en cours"
             }
           ]
@@ -2560,9 +2694,10 @@
       "zh": "<nav class=\"breadcrumb\" aria-label=\"导航路径\">",
       "ru": "<nav class=\"breadcrumb\" aria-label=\"Навигационная цепочка\">",
       "hi": "<nav class=\"breadcrumb\" aria-label=\"नेविगेशन पथ\">",
-      "source": "pages en/es/th du site (aria-label de leur fil d'Ariane) ; pt : traduction IA 2026-12-18, à relire (TODO-RELECTURE.md) ; zh : traduction IA 2026-12-18, à relire (TODO-RELECTURE.md) ; ru : traduction IA 2026-12-18, à relire (TODO-RELECTURE.md) ; hi : traduction IA 2026-12-19, à relire (TODO-RELECTURE.md) ; de : traduction IA 2026-12-19, à relire (TODO-RELECTURE.md) ; it : traduction IA 2026-12-19, à relire (TODO-RELECTURE.md)",
+      "source": "pages en/es/th du site (aria-label de leur fil d'Ariane) ; pt : traduction IA 2026-12-18, à relire (TODO-RELECTURE.md) ; zh : traduction IA 2026-12-18, à relire (TODO-RELECTURE.md) ; ru : traduction IA 2026-12-18, à relire (TODO-RELECTURE.md) ; hi : traduction IA 2026-12-19, à relire (TODO-RELECTURE.md) ; de : traduction IA 2026-12-19, à relire (TODO-RELECTURE.md) ; it : traduction IA 2026-12-19, à relire (TODO-RELECTURE.md) ; ja : traduction IA 2026-12-19, à relire (TODO-RELECTURE.md)",
       "de": "<nav class=\"breadcrumb\" aria-label=\"Brotkrumennavigation\">",
-      "it": "<nav class=\"breadcrumb\" aria-label=\"Percorso di navigazione\">"
+      "it": "<nav class=\"breadcrumb\" aria-label=\"Percorso di navigazione\">",
+      "ja": "<nav class=\"breadcrumb\" aria-label=\"パンくずリスト\">"
     },
     {
       "fr": "<a href=\"https://anibal-amiot.com/\">Accueil</a>",
@@ -2573,9 +2708,10 @@
       "zh": "<a href=\"https://anibal-amiot.com/zh/\">首页</a>",
       "ru": "<a href=\"https://anibal-amiot.com/ru/\">Главная</a>",
       "hi": "<a href=\"https://anibal-amiot.com/hi/\">मुखपृष्ठ</a>",
-      "source": "fil d'Ariane des hexagrammes en/es/th ; pt : traduction IA 2026-12-18, à relire (TODO-RELECTURE.md) ; zh : traduction IA 2026-12-18, à relire (TODO-RELECTURE.md) ; ru : traduction IA 2026-12-18, à relire (TODO-RELECTURE.md) ; hi : traduction IA 2026-12-19, à relire (TODO-RELECTURE.md) ; de : traduction IA 2026-12-19, à relire (TODO-RELECTURE.md) ; it : traduction IA 2026-12-19, à relire (TODO-RELECTURE.md)",
+      "source": "fil d'Ariane des hexagrammes en/es/th ; pt : traduction IA 2026-12-18, à relire (TODO-RELECTURE.md) ; zh : traduction IA 2026-12-18, à relire (TODO-RELECTURE.md) ; ru : traduction IA 2026-12-18, à relire (TODO-RELECTURE.md) ; hi : traduction IA 2026-12-19, à relire (TODO-RELECTURE.md) ; de : traduction IA 2026-12-19, à relire (TODO-RELECTURE.md) ; it : traduction IA 2026-12-19, à relire (TODO-RELECTURE.md) ; ja : traduction IA 2026-12-19, à relire (TODO-RELECTURE.md)",
       "de": "<a href=\"https://anibal-amiot.com/de/\">Startseite</a>",
-      "it": "<a href=\"https://anibal-amiot.com/it/\">Pagina iniziale</a>"
+      "it": "<a href=\"https://anibal-amiot.com/it/\">Pagina iniziale</a>",
+      "ja": "<a href=\"https://anibal-amiot.com/ja/\">トップ</a>"
     },
     {
       "fr": "\"name\": \"Accueil\", \"item\": \"https://anibal-amiot.com/\"",
@@ -2586,9 +2722,10 @@
       "zh": "\"name\": \"首页\", \"item\": \"https://anibal-amiot.com/zh/\"",
       "ru": "\"name\": \"Главная\", \"item\": \"https://anibal-amiot.com/ru/\"",
       "hi": "\"name\": \"मुखपृष्ठ\", \"item\": \"https://anibal-amiot.com/hi/\"",
-      "source": "fil d'Ariane des hexagrammes en/es/th ; pt : traduction IA 2026-12-18, à relire (TODO-RELECTURE.md) ; zh : traduction IA 2026-12-18, à relire (TODO-RELECTURE.md) ; ru : traduction IA 2026-12-18, à relire (TODO-RELECTURE.md) ; hi : traduction IA 2026-12-19, à relire (TODO-RELECTURE.md) ; de : traduction IA 2026-12-19, à relire (TODO-RELECTURE.md) ; it : traduction IA 2026-12-19, à relire (TODO-RELECTURE.md)",
+      "source": "fil d'Ariane des hexagrammes en/es/th ; pt : traduction IA 2026-12-18, à relire (TODO-RELECTURE.md) ; zh : traduction IA 2026-12-18, à relire (TODO-RELECTURE.md) ; ru : traduction IA 2026-12-18, à relire (TODO-RELECTURE.md) ; hi : traduction IA 2026-12-19, à relire (TODO-RELECTURE.md) ; de : traduction IA 2026-12-19, à relire (TODO-RELECTURE.md) ; it : traduction IA 2026-12-19, à relire (TODO-RELECTURE.md) ; ja : traduction IA 2026-12-19, à relire (TODO-RELECTURE.md)",
       "de": "\"name\": \"Startseite\", \"item\": \"https://anibal-amiot.com/de/\"",
-      "it": "\"name\": \"Pagina iniziale\", \"item\": \"https://anibal-amiot.com/it/\""
+      "it": "\"name\": \"Pagina iniziale\", \"item\": \"https://anibal-amiot.com/it/\"",
+      "ja": "\"name\": \"トップ\", \"item\": \"https://anibal-amiot.com/ja/\""
     },
     {
       "fr": "<a href=\"https://anibal-amiot.com/outils.html\">Outils</a>",
@@ -2599,9 +2736,10 @@
       "zh": "<a href=\"https://anibal-amiot.com/zh/tools/\">工具</a>",
       "ru": "<a href=\"https://anibal-amiot.com/ru/tools/\">Инструменты</a>",
       "hi": "<a href=\"https://anibal-amiot.com/hi/tools/\">उपकरण</a>",
-      "source": "nav-tiles (outils) ; la page des outils existe dans les trois langues depuis le prompt 185 (scripts/build-outils-support-langues.js) ; pt : traduction IA 2026-12-18, à relire (TODO-RELECTURE.md) ; zh : traduction IA 2026-12-18, à relire (TODO-RELECTURE.md) ; ru : traduction IA 2026-12-18, à relire (TODO-RELECTURE.md) ; hi : traduction IA 2026-12-19, à relire (TODO-RELECTURE.md) ; de : traduction IA 2026-12-19, à relire (TODO-RELECTURE.md) ; it : traduction IA 2026-12-19, à relire (TODO-RELECTURE.md)",
+      "source": "nav-tiles (outils) ; la page des outils existe dans les trois langues depuis le prompt 185 (scripts/build-outils-support-langues.js) ; pt : traduction IA 2026-12-18, à relire (TODO-RELECTURE.md) ; zh : traduction IA 2026-12-18, à relire (TODO-RELECTURE.md) ; ru : traduction IA 2026-12-18, à relire (TODO-RELECTURE.md) ; hi : traduction IA 2026-12-19, à relire (TODO-RELECTURE.md) ; de : traduction IA 2026-12-19, à relire (TODO-RELECTURE.md) ; it : traduction IA 2026-12-19, à relire (TODO-RELECTURE.md) ; ja : traduction IA 2026-12-19, à relire (TODO-RELECTURE.md)",
       "de": "<a href=\"https://anibal-amiot.com/de/tools/\">Werkzeuge</a>",
-      "it": "<a href=\"https://anibal-amiot.com/it/tools/\">Strumenti</a>"
+      "it": "<a href=\"https://anibal-amiot.com/it/tools/\">Strumenti</a>",
+      "ja": "<a href=\"https://anibal-amiot.com/ja/tools/\">ツール</a>"
     },
     {
       "fr": "\"name\": \"Outils\", \"item\": \"https://anibal-amiot.com/outils.html\"",
@@ -2612,9 +2750,10 @@
       "zh": "\"name\": \"工具\", \"item\": \"https://anibal-amiot.com/zh/tools/\"",
       "ru": "\"name\": \"Инструменты\", \"item\": \"https://anibal-amiot.com/ru/tools/\"",
       "hi": "\"name\": \"उपकरण\", \"item\": \"https://anibal-amiot.com/hi/tools/\"",
-      "source": "nav-tiles (outils) ; pt : traduction IA 2026-12-18, à relire (TODO-RELECTURE.md) ; zh : traduction IA 2026-12-18, à relire (TODO-RELECTURE.md) ; ru : traduction IA 2026-12-18, à relire (TODO-RELECTURE.md) ; hi : traduction IA 2026-12-19, à relire (TODO-RELECTURE.md) ; de : traduction IA 2026-12-19, à relire (TODO-RELECTURE.md) ; it : traduction IA 2026-12-19, à relire (TODO-RELECTURE.md)",
+      "source": "nav-tiles (outils) ; pt : traduction IA 2026-12-18, à relire (TODO-RELECTURE.md) ; zh : traduction IA 2026-12-18, à relire (TODO-RELECTURE.md) ; ru : traduction IA 2026-12-18, à relire (TODO-RELECTURE.md) ; hi : traduction IA 2026-12-19, à relire (TODO-RELECTURE.md) ; de : traduction IA 2026-12-19, à relire (TODO-RELECTURE.md) ; it : traduction IA 2026-12-19, à relire (TODO-RELECTURE.md) ; ja : traduction IA 2026-12-19, à relire (TODO-RELECTURE.md)",
       "de": "\"name\": \"Werkzeuge\", \"item\": \"https://anibal-amiot.com/de/tools/\"",
-      "it": "\"name\": \"Strumenti\", \"item\": \"https://anibal-amiot.com/it/tools/\""
+      "it": "\"name\": \"Strumenti\", \"item\": \"https://anibal-amiot.com/it/tools/\"",
+      "ja": "\"name\": \"ツール\", \"item\": \"https://anibal-amiot.com/ja/tools/\""
     },
     {
       "fr": "<a class=\"dl-label\" href=\"fr/livre/\" target=\"_blank\" rel=\"noopener\">Lire le livre</a>",
@@ -2625,9 +2764,10 @@
       "zh": "<a class=\"dl-label\" href=\"zh/book/\" target=\"_blank\" rel=\"noopener\">阅读本书</a>",
       "ru": "<a class=\"dl-label\" href=\"ru/book/\" target=\"_blank\" rel=\"noopener\">Читать книгу</a>",
       "hi": "<a class=\"dl-label\" href=\"hi/book/\" target=\"_blank\" rel=\"noopener\">पुस्तक पढ़ें</a>",
-      "source": "360-calques.html, UI.<langue>.readBook ; le lien mène au livre dans la langue de la page ; pt : traduction IA 2026-12-18, à relire (TODO-RELECTURE.md) ; zh : traduction IA 2026-12-18, à relire (TODO-RELECTURE.md) ; ru : traduction IA 2026-12-18, à relire (TODO-RELECTURE.md) ; hi : traduction IA 2026-12-19, à relire (TODO-RELECTURE.md) ; de : traduction IA 2026-12-19, à relire (TODO-RELECTURE.md) ; it : traduction IA 2026-12-19, à relire (TODO-RELECTURE.md)",
+      "source": "360-calques.html, UI.<langue>.readBook ; le lien mène au livre dans la langue de la page ; pt : traduction IA 2026-12-18, à relire (TODO-RELECTURE.md) ; zh : traduction IA 2026-12-18, à relire (TODO-RELECTURE.md) ; ru : traduction IA 2026-12-18, à relire (TODO-RELECTURE.md) ; hi : traduction IA 2026-12-19, à relire (TODO-RELECTURE.md) ; de : traduction IA 2026-12-19, à relire (TODO-RELECTURE.md) ; it : traduction IA 2026-12-19, à relire (TODO-RELECTURE.md) ; ja : traduction IA 2026-12-19, à relire (TODO-RELECTURE.md)",
       "de": "<a class=\"dl-label\" href=\"de/book/\" target=\"_blank\" rel=\"noopener\">Das Buch lesen</a>",
-      "it": "<a class=\"dl-label\" href=\"it/book/\" target=\"_blank\" rel=\"noopener\">Leggere il libro</a>"
+      "it": "<a class=\"dl-label\" href=\"it/book/\" target=\"_blank\" rel=\"noopener\">Leggere il libro</a>",
+      "ja": "<a class=\"dl-label\" href=\"ja/book/\" target=\"_blank\" rel=\"noopener\">本を読む</a>"
     },
     {
       "fr": "<span class=\"dl-label\">Télécharger la traduction du Yi-King</span>",
@@ -2638,9 +2778,10 @@
       "zh": "<span class=\"dl-label\">下载易经译文</span>",
       "ru": "<span class=\"dl-label\">Скачать перевод И цзин</span>",
       "hi": "<span class=\"dl-label\">ई चिंग का अनुवाद डाउनलोड करें</span>",
-      "source": "360-calques.html, UI.<langue>.dlYiKing ; pt : traduction IA 2026-12-18, à relire (TODO-RELECTURE.md) ; zh : traduction IA 2026-12-18, à relire (TODO-RELECTURE.md) ; ru : traduction IA 2026-12-18, à relire (TODO-RELECTURE.md) ; hi : traduction IA 2026-12-19, à relire (TODO-RELECTURE.md) ; de : traduction IA 2026-12-19, à relire (TODO-RELECTURE.md) ; it : traduction IA 2026-12-19, à relire (TODO-RELECTURE.md)",
+      "source": "360-calques.html, UI.<langue>.dlYiKing ; pt : traduction IA 2026-12-18, à relire (TODO-RELECTURE.md) ; zh : traduction IA 2026-12-18, à relire (TODO-RELECTURE.md) ; ru : traduction IA 2026-12-18, à relire (TODO-RELECTURE.md) ; hi : traduction IA 2026-12-19, à relire (TODO-RELECTURE.md) ; de : traduction IA 2026-12-19, à relire (TODO-RELECTURE.md) ; it : traduction IA 2026-12-19, à relire (TODO-RELECTURE.md) ; ja : traduction IA 2026-12-19, à relire (TODO-RELECTURE.md)",
       "de": "<span class=\"dl-label\">Die Übersetzung des I Ging herunterladen</span>",
-      "it": "<span class=\"dl-label\">Scaricare la traduzione dello Yi King</span>"
+      "it": "<span class=\"dl-label\">Scaricare la traduzione dello Yi King</span>",
+      "ja": "<span class=\"dl-label\">易経の翻訳をダウンロード</span>"
     },
     {
       "fr": "La Livrée d'Hermès est un livre de philosophie et de mathématiques, disponible en accès libre au lien ci-dessous. Il est centré sur la construction des carrés magiques et leur transcription en tissage Jacquard.",
@@ -2651,9 +2792,10 @@
       "zh": "La Livrée d'Hermès 是一部哲学与数学之书，可通过下方链接免费阅读。它以幻方的构造及其在提花织物上的转录为中心。",
       "ru": "La Livrée d'Hermès — книга по философии и математике, доступная в свободном доступе по ссылке ниже. В её центре — построение магических квадратов и их запись в жаккардовой ткани.",
       "hi": "La Livrée d'Hermès दर्शन और गणित की पुस्तक है, जो नीचे दिए लिंक पर मुक्त पहुँच में उपलब्ध है। इसका केंद्र जादुई वर्गों का निर्माण और उनका जैक्वार्ड बुनाई में प्रतिलेखन है।",
-      "source": "360-calques.html, UI.<langue>.bookIntro (th : « carré magique » et « Jacquard » ramenés au glossaire) ; pt : traduction IA 2026-12-18, à relire (TODO-RELECTURE.md) ; zh : traduction IA 2026-12-18, à relire (TODO-RELECTURE.md) ; ru : traduction IA 2026-12-18, à relire (TODO-RELECTURE.md) ; hi : traduction IA 2026-12-19, à relire (TODO-RELECTURE.md) ; de : traduction IA 2026-12-19, à relire (TODO-RELECTURE.md) ; it : traduction IA 2026-12-19, à relire (TODO-RELECTURE.md)",
+      "source": "360-calques.html, UI.<langue>.bookIntro (th : « carré magique » et « Jacquard » ramenés au glossaire) ; pt : traduction IA 2026-12-18, à relire (TODO-RELECTURE.md) ; zh : traduction IA 2026-12-18, à relire (TODO-RELECTURE.md) ; ru : traduction IA 2026-12-18, à relire (TODO-RELECTURE.md) ; hi : traduction IA 2026-12-19, à relire (TODO-RELECTURE.md) ; de : traduction IA 2026-12-19, à relire (TODO-RELECTURE.md) ; it : traduction IA 2026-12-19, à relire (TODO-RELECTURE.md) ; ja : traduction IA 2026-12-19, à relire (TODO-RELECTURE.md)",
       "de": "La Livrée d'Hermès ist ein Buch über Philosophie und Mathematik, unter dem folgenden Link frei zugänglich. Es dreht sich um die Konstruktion magischer Quadrate und ihre Übertragung in die Jacquard-Weberei.",
-      "it": "La Livrée d'Hermès è un libro di filosofia e di matematica, ad accesso libero al link qui sotto. È incentrato sulla costruzione dei quadrati magici e sulla loro trascrizione nella tessitura Jacquard."
+      "it": "La Livrée d'Hermès è un libro di filosofia e di matematica, ad accesso libero al link qui sotto. È incentrato sulla costruzione dei quadrati magici e sulla loro trascrizione nella tessitura Jacquard.",
+      "ja": "La Livrée d'Hermès は、下のリンクで自由に読める哲学と数学の本です。魔方陣の構成と、そのジャカード織りへの転写を中心にしています。"
     }
   ]
 }
