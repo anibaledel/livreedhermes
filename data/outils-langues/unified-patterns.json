@@ -11,6 +11,7 @@
    "ru": "Как сделать симметричный узор на сетке 12×12: критерий полусдвига, 64 узора гексаграмм И цзин (четырёхцветный, замощение), с настройкой и скачиванием.",
    "hi": "12×12 ग्रिड से सममित पैटर्न कैसे बनाएँ: अर्ध-विस्थापन की कसौटी, ई चिंग के हेक्साग्रामों के 64 पैटर्न (चतुर्वर्णी, टाइलिंग), अनुकूलन और डाउनलोड के साथ।",
    "de": "Wie man aus einem 12×12-Raster ein symmetrisches Muster macht: das Halbverschiebungskriterium, die 64 Muster der I-Ging-Hexagramme (vierfarbig, Parkettierung), anpassbar und herunterladbar.",
+   "it": "Come fare un motivo simmetrico a partire da una griglia 12×12: il criterio del semi-spostamento, i 64 motivi degli esagrammi dello Yi King (quadricolore, pavimentazione), da personalizzare e scaricare.",
    "source": "SANS SOURCE ; pt : traduction IA 2026-12-18, à relire (TODO-RELECTURE.md)"
   },
   {
@@ -23,6 +24,7 @@
    "ru": "Сделать симметричный узор на сетке 12×12: 64 унифицированных узора гексаграмм",
    "hi": "12×12 ग्रिड पर सममित पैटर्न बनाना: हेक्साग्रामों के 64 एकीकृत पैटर्न",
    "de": "Ein symmetrisches Muster auf einem 12×12-Raster erzeugen: die 64 vereinheitlichten Muster der Hexagramme",
+   "it": "Fare un motivo simmetrico su una griglia 12×12: i 64 motivi unificati degli esagrammi",
    "source": "FR : nom du menu (« Magic quadricolore ») ; en, es, th : traduction par IA (Claude), à relire — docs/i18n/i18n_todo_unified-patterns.md ; pt : traduction IA 2026-12-18, à relire (TODO-RELECTURE.md)"
   },
   {
@@ -35,6 +37,7 @@
    "ru": "<p class=\"faq-block-title\">Частые вопросы</p>",
    "hi": "<p class=\"faq-block-title\">अक्सर पूछे जाने वाले प्रश्न</p>",
    "de": "<p class=\"faq-block-title\">Häufige Fragen</p>",
+   "it": "<p class=\"faq-block-title\">Domande frequenti</p>",
    "source": "SANS SOURCE ; pt : traduction IA 2026-12-18, à relire (TODO-RELECTURE.md)"
   },
   {
@@ -47,6 +50,7 @@
    "ru": "Что такое Unified Patterns?",
    "hi": "Unified Patterns क्या हैं?",
    "de": "Was sind Unified Patterns?",
+   "it": "Che cosa sono gli Unified Patterns?",
    "source": "SANS SOURCE ; pt : traduction IA 2026-12-18, à relire (TODO-RELECTURE.md)"
   },
   {
@@ -59,6 +63,7 @@
    "ru": "Unified Patterns — это ячейки мозаики, в которых углы перекликаются с центром, чтобы порождать частоту единственного узора.",
    "hi": "Unified Patterns टेसेलेशन की वे कोशिकाएँ हैं जिनमें कोने केंद्र से प्रतिध्वनित होते हैं, ताकि एक ही पैटर्न की आवृत्ति उत्पन्न हो।",
    "de": "Unified Patterns sind Parkettierungszellen, in denen die Ecken das Zentrum widerspiegeln, um die Frequenz eines einzigen Musters zu erzeugen.",
+   "it": "Gli Unified Patterns sono celle di tassellazione in cui gli angoli riecheggiano il centro, così da generare la frequenza di un solo motivo.",
    "source": "SANS SOURCE ; pt : traduction IA 2026-12-18, à relire (TODO-RELECTURE.md)"
   },
   {
@@ -71,6 +76,7 @@
    "ru": "Каковы ограничения при создании Unified Patterns?",
    "hi": "Unified Patterns के निर्माण पर क्या बंदिशें हैं?",
    "de": "Welche Bedingungen gelten für die Erzeugung von Unified Patterns?",
+   "it": "Quali sono i vincoli di creazione degli Unified Patterns?",
    "source": "SANS SOURCE ; pt : traduction IA 2026-12-18, à relire (TODO-RELECTURE.md)"
   },
   {
@@ -83,6 +89,7 @@
    "ru": "Решает один критерий: критерий полусдвига. Узор унифицирован, когда его сдвиг на шесть клеток по горизонтали и по вертикали даёт в точности сетку, получаемую обменом двух его оттенков построения; tools/filtre_unified.py проверяет это клетка за клеткой. «Углы перекликаются с центром» — это интуиция, а не определение.",
    "hi": "निर्णय एक ही कसौटी करती है: अर्ध-विस्थापन की कसौटी। कोई पैटर्न तब एकीकृत होता है जब उसका क्षैतिज और ऊर्ध्वाधर छह खानों का विस्थापन ठीक वही ग्रिड देता है जो उसकी निर्माण की दो रंगतों को अदला-बदली करने से मिलता है; tools/filtre_unified.py इसे खाना-दर-खाना जाँचता है। «कोने केंद्र से प्रतिध्वनित होते हैं» उसकी अंतर्दृष्टि है, परिभाषा नहीं।",
    "de": "Ein einziges Kriterium entscheidet: das Halbverschiebungskriterium. Ein Muster ist vereinheitlicht, wenn seine Verschiebung um sechs Felder, horizontal und vertikal, genau das Raster ergibt, das man durch Vertauschen seiner beiden Konstruktionsfarbtöne erhält; tools/filtre_unified.py prüft dies Feld für Feld. «Die Ecken spiegeln das Zentrum» ist die Anschauung dazu, nicht die Definition.",
+   "it": "Decide un solo criterio: il criterio del semi-spostamento. Un motivo è unificato quando il suo spostamento di sei caselle, in orizzontale e in verticale, produce esattamente la griglia ottenuta scambiando le sue due tinte di costruzione; tools/filtre_unified.py lo verifica casella per casella. «Gli angoli riecheggiano il centro» ne è l'intuizione, non la definizione.",
    "source": "critère du demi-décalage, tools/filtre_unified.py (prompt 208 B, galerie des Patterns Unifiés) ; pt : traduction IA 2026-12-18, à relire (TODO-RELECTURE.md)"
   },
   {
@@ -95,6 +102,7 @@
    "ru": "Как Unified Patterns выделяются среди сбалансированных сеток?",
    "hi": "संतुलित ग्रिडों के बीच Unified Patterns की पहचान कैसे होती है?",
    "de": "Wie werden Unified Patterns unter den ausgewogenen Rastern erkannt?",
+   "it": "Come vengono identificati gli Unified Patterns tra le griglie equilibrate?",
    "source": "SANS SOURCE ; pt : traduction IA 2026-12-18, à relire (TODO-RELECTURE.md)"
   },
   {
@@ -107,6 +115,7 @@
    "ru": "Тот же тест, применённый к 1 920 кандидатам на построение (15 семейств, 2 пары оттенков, 64 гексаграммы), оставляет 1 024, все — в 8 из 15 семейств; они рисуют 512 различных сеток. Сопоставление одного и того же оттенка двум половинам из 6 уровней семейства даёт сбалансированную сетку; это не определяет выбор, который решается одним лишь критерием полусдвига.",
    "hi": "वही परीक्षण, 1 920 उम्मीदवार रचनाओं (15 परिवार, 2 रंगत-जोड़े, 64 हेक्साग्राम) पर लगाने से 1 024 बचते हैं, सभी 15 में से 8 परिवारों में; वे 512 भिन्न ग्रिड खींचते हैं। किसी परिवार के 6 स्तरों के दोनों आधों को एक ही रंगत देने से संतुलित ग्रिड बनता है; इससे चयन तय नहीं होता, जिसे अकेले अर्ध-विस्थापन की कसौटी तय करती है।",
    "de": "Derselbe Test, angewandt auf die 1 920 in Frage kommenden Konstruktionen (15 Familien, 2 Farbtonpaare, 64 Hexagramme), behält 1 024 davon, alle in 8 der 15 Familien; sie zeichnen 512 verschiedene Raster. Ein und denselben Farbton den beiden Hälften zu je 6 Ebenen einer Familie zuzuordnen ergibt ein ausgewogenes Raster; das entscheidet die Auswahl nicht, die allein das Halbverschiebungskriterium trifft.",
+   "it": "Lo stesso test, applicato alle 1 920 costruzioni candidate (15 famiglie, 2 coppie di tinte, 64 esagrammi), ne trattiene 1 024, tutte in 8 delle 15 famiglie; esse disegnano 512 griglie distinte. Associare una sola e stessa tinta alle due metà di 6 livelli di una famiglia produce una griglia equilibrata; ciò non decide la scelta, che il criterio del semi-spostamento decide da solo.",
    "source": "critère du demi-décalage, tools/filtre_unified.py (prompt 208 B, galerie des Patterns Unifiés) ; pt : traduction IA 2026-12-18, à relire (TODO-RELECTURE.md)"
   },
   {
@@ -119,6 +128,7 @@
    "ru": "Как классифицируются эти матрицы?",
    "hi": "इन आव्यूहों का वर्गीकरण कैसे होता है?",
    "de": "Wie werden diese Matrizen klassifiziert?",
+   "it": "Come vengono classificate queste matrici?",
    "source": "SANS SOURCE ; pt : traduction IA 2026-12-18, à relire (TODO-RELECTURE.md)"
   },
   {
@@ -131,6 +141,7 @@
    "ru": "Классификация использует систему Жаккарда для порождения и упорядочения сбалансированных матриц и Unified Patterns. Глава VII La Livrée d'Hermès посвящена двоичной классификации этих матриц.",
    "hi": "वर्गीकरण संतुलित आव्यूहों और Unified Patterns को उत्पन्न और व्यवस्थित करने के लिए जैक्वार्ड प्रणाली का उपयोग करता है। La Livrée d'Hermès का अध्याय VII इन आव्यूहों के द्विआधारी वर्गीकरण को समर्पित है।",
    "de": "Die Klassifikation verwendet das Jacquard-System, um die ausgewogenen Matrizen und die Unified Patterns zu erzeugen und zu ordnen. Kapitel VII von La Livrée d'Hermès ist der binären Klassifikation dieser Matrizen gewidmet.",
+   "it": "La classificazione usa il sistema Jacquard per generare e ordinare le matrici equilibrate e gli Unified Patterns. Il capitolo VII di La Livrée d'Hermès è dedicato alla classificazione binaria di queste matrici.",
    "source": "SANS SOURCE ; pt : traduction IA 2026-12-18, à relire (TODO-RELECTURE.md)"
   },
   {
@@ -143,6 +154,7 @@
    "ru": "На какой гармонии проверена эта система?",
    "hi": "यह प्रणाली किस सामंजस्य पर जाँची गई?",
    "de": "Für welche Harmonie wurde dieses System überprüft?",
+   "it": "Su quale armonia è stato verificato questo sistema?",
    "source": "SANS SOURCE ; pt : traduction IA 2026-12-18, à relire (TODO-RELECTURE.md)"
   },
   {
@@ -155,6 +167,7 @@
    "ru": "Система кодирования изучена и проверена для гармонии 12/12/6/6 (четыре заполняющие матрицы, разделённые на две пары по 12 и две пары по 6 элементов).",
    "hi": "कूटन प्रणाली का अध्ययन और सत्यापन 12/12/6/6 सामंजस्य के लिए किया गया (चार भराव-आव्यूह, 12 तत्त्वों के दो जोड़ों और 6 तत्त्वों के दो जोड़ों में बँटे)।",
    "de": "Das Kodierungssystem wurde für die Harmonie 12/12/6/6 untersucht und überprüft (vier Füllmatrizen, aufgeteilt in zwei Paare zu je 12 und zwei Paare zu je 6 Elementen).",
+   "it": "Il sistema di codifica è stato studiato e verificato per l'armonia 12/12/6/6 (quattro matrici di riempimento ripartite in due coppie da 12 e due coppie da 6 elementi).",
    "source": "SANS SOURCE ; pt : traduction IA 2026-12-18, à relire (TODO-RELECTURE.md)"
   },
   {
@@ -167,6 +180,7 @@
    "ru": "64 текстильных узора, соответствующих 64 гексаграммам И цзин — щёлкните клетку, чтобы настроить её цвет и скачать узор.",
    "hi": "ई चिंग के 64 हेक्साग्रामों से जुड़े 64 वस्त्र पैटर्न — रंग अनुकूलित करने और पैटर्न डाउनलोड करने के लिए किसी खाने पर क्लिक करें।",
    "de": "Die 64 Textilmuster zu den 64 Hexagrammen des I Ging — klicken Sie auf ein Feld, um seine Farbe anzupassen und das Muster herunterzuladen.",
+   "it": "I 64 motivi tessili associati ai 64 esagrammi dello Yi King — clicca una casella per personalizzarne il colore e scaricare il motivo.",
    "source": "SANS SOURCE ; pt : traduction IA 2026-12-18, à relire (TODO-RELECTURE.md)"
   },
   {
@@ -179,6 +193,7 @@
    "ru": "<a class=\"dl-label\" id=\"txt-readBook\" href=\"ru/book/\" target=\"_blank\" rel=\"noopener\">Читать книгу</a>",
    "hi": "<a class=\"dl-label\" id=\"txt-readBook\" href=\"hi/book/\" target=\"_blank\" rel=\"noopener\">पुस्तक पढ़ें</a>",
    "de": "<a class=\"dl-label\" id=\"txt-readBook\" href=\"de/book/\" target=\"_blank\" rel=\"noopener\">Das Buch lesen</a>",
+   "it": "<a class=\"dl-label\" id=\"txt-readBook\" href=\"it/book/\" target=\"_blank\" rel=\"noopener\">Leggere il libro</a>",
    "source": "360-calques.html, UI.<langue>.readBook ; pt : traduction IA 2026-12-18, à relire (TODO-RELECTURE.md)"
   },
   {
@@ -191,6 +206,7 @@
    "ru": "<span class=\"dl-label\" id=\"txt-dlYiKing\">Скачать перевод И цзин</span>",
    "hi": "<span class=\"dl-label\" id=\"txt-dlYiKing\">ई चिंग का अनुवाद डाउनलोड करें</span>",
    "de": "<span class=\"dl-label\" id=\"txt-dlYiKing\">Die Übersetzung des I Ging herunterladen</span>",
+   "it": "<span class=\"dl-label\" id=\"txt-dlYiKing\">Scaricare la traduzione dello Yi King</span>",
    "source": "360-calques.html, UI.<langue>.dlYiKing ; pt : traduction IA 2026-12-18, à relire (TODO-RELECTURE.md)"
   },
   {
@@ -203,6 +219,7 @@
    "ru": "<span class=\"label\">Унифицированные узоры</span>",
    "hi": "<span class=\"label\">एकीकृत पैटर्न</span>",
    "de": "<span class=\"label\">Vereinheitlichte Muster</span>",
+   "it": "<span class=\"label\">Motivi unificati</span>",
    "source": "glossaire (motif unifié) ; pt : traduction IA 2026-12-18, à relire (TODO-RELECTURE.md)"
   },
   {
@@ -215,6 +232,7 @@
    "ru": "Тот же хронологический порядок, что и на странице <b>Гадание по И цзин</b>: <b>Созидающее</b> внизу справа, <b>Принимающее</b> вверху слева. Щёлкните клетку, чтобы открыть её рядом.",
    "hi": "<b>निकासी</b> पृष्ठ के समान कालक्रमिक क्रम: <b>सृजनकर्ता</b> नीचे दाएँ, <b>ग्रहणशील</b> ऊपर बाएँ। किसी खाने को बगल में खोलने के लिए उस पर क्लिक करें।",
    "de": "Dieselbe chronologische Reihenfolge wie auf der Seite <b>Ziehung</b>: <b>Das Schöpferische</b> unten rechts, <b>Das Empfangende</b> oben links. Klicken Sie auf ein Feld, um es nebenan zu öffnen.",
+   "it": "Stesso ordine cronologico della pagina <b>Estrazione</b>: <b>Il Creativo</b> in basso a destra, <b>Il Ricettivo</b> in alto a sinistra. Clicca una casella per aprirla accanto.",
    "source": "SANS SOURCE (noms des hexagrammes 1 et 2 et de la page du tirage : pages traduites et tuiles) ; pt : traduction IA 2026-12-18, à relire (TODO-RELECTURE.md)"
   },
   {
@@ -227,6 +245,7 @@
    "ru": "Щёлкните клетку доски, чтобы показать её узор, выбрать цвет и увидеть её замощение.",
    "hi": "किसी खाने का पैटर्न दिखाने, उसका रंग चुनने और उसकी टाइलिंग देखने के लिए बिसात के उस खाने पर क्लिक करें।",
    "de": "Klicken Sie auf ein Feld des Schachbretts, um sein Muster anzuzeigen, seine Farbe zu wählen und seine Parkettierung zu sehen.",
+   "it": "Clicca una casella della scacchiera per mostrare il suo motivo, sceglierne il colore e vederne la pavimentazione.",
    "source": "SANS SOURCE ; pt : traduction IA 2026-12-18, à relire (TODO-RELECTURE.md)"
   },
   {
@@ -239,6 +258,7 @@
    "ru": "colorLabel.textContent = 'Цвет';",
    "hi": "colorLabel.textContent = 'रंग';",
    "de": "colorLabel.textContent = 'Farbe';",
+   "it": "colorLabel.textContent = 'Colore';",
    "source": "SANS SOURCE ; pt : traduction IA 2026-12-18, à relire (TODO-RELECTURE.md)"
   },
   {
@@ -251,6 +271,7 @@
    "ru": "swDark.title='Тёмная зона (−20% яркости)';",
    "hi": "swDark.title='गहरा क्षेत्र (−20% चमक)';",
    "de": "swDark.title='Dunkle Zone (-20 % Helligkeit)';",
+   "it": "swDark.title='Zona scura (-20% di luminosità)';",
    "source": "SANS SOURCE ; pt : traduction IA 2026-12-18, à relire (TODO-RELECTURE.md)"
   },
   {
@@ -263,6 +284,7 @@
    "ru": "swNeutral.title='Нейтральная зона';",
    "hi": "swNeutral.title='तटस्थ क्षेत्र';",
    "de": "swNeutral.title='Neutrale Zone';",
+   "it": "swNeutral.title='Zona neutra';",
    "source": "SANS SOURCE ; pt : traduction IA 2026-12-18, à relire (TODO-RELECTURE.md)"
   },
   {
@@ -275,6 +297,7 @@
    "ru": "swLight.title='Светлая зона (+20% яркости)';",
    "hi": "swLight.title='हल्का क्षेत्र (+20% चमक)';",
    "de": "swLight.title='Helle Zone (+20 % Helligkeit)';",
+   "it": "swLight.title='Zona chiara (+20% di luminosità)';",
    "source": "SANS SOURCE ; pt : traduction IA 2026-12-18, à relire (TODO-RELECTURE.md)"
   },
   {
@@ -287,6 +310,7 @@
    "ru": "resetBtn.textContent = 'Сбросить цвет';",
    "hi": "resetBtn.textContent = 'रंग रीसेट करें';",
    "de": "resetBtn.textContent = 'Farbe zurücksetzen';",
+   "it": "resetBtn.textContent = 'Reimposta il colore';",
    "source": "SANS SOURCE ; pt : traduction IA 2026-12-18, à relire (TODO-RELECTURE.md)"
   },
   {
@@ -299,6 +323,7 @@
    "ru": "dlBtn.textContent = 'Скачать PNG высокого разрешения';",
    "hi": "dlBtn.textContent = 'उच्च-रिज़ॉल्यूशन PNG डाउनलोड करें';",
    "de": "dlBtn.textContent = 'PNG in hoher Auflösung herunterladen';",
+   "it": "dlBtn.textContent = 'Scarica PNG ad alta risoluzione';",
    "source": "SANS SOURCE ; pt : traduction IA 2026-12-18, à relire (TODO-RELECTURE.md)"
   },
   {
@@ -311,6 +336,7 @@
    "ru": "' — ХРОНОЛОГИЧЕСКИЙ ПОРЯДОК'",
    "hi": "' — कालक्रमिक क्रम'",
    "de": "' — CHRONOLOGISCHE REIHENFOLGE'",
+   "it": "' — ORDINE CRONOLOGICO'",
    "source": "tirage-livree-hermes.html, UI.en.chronoLabel ; es, th : pages d'hexagrammes ; pt : traduction IA 2026-12-18, à relire (TODO-RELECTURE.md)"
   },
   {
@@ -323,6 +349,7 @@
    "ru": "'№ King Wen (традиционный): '",
    "hi": "'King Wen क्र. (परंपरागत): '",
    "de": "'King-Wen-Nr. (traditionell): '",
+   "it": "'n. King Wen (tradizionale): '",
    "source": "tirage-livree-hermes.html, UI.en.kingWenLabel ; es, th : pages d'hexagrammes ; pt : traduction IA 2026-12-18, à relire (TODO-RELECTURE.md)"
   },
   {
@@ -335,6 +362,7 @@
    "ru": "imgTag.textContent = 'Образ';",
    "hi": "imgTag.textContent = 'छवि';",
    "de": "imgTag.textContent = 'Bild';",
+   "it": "imgTag.textContent = 'Immagine';",
    "source": "pages d'hexagrammes en, es, th ; pt : traduction IA 2026-12-18, à relire (TODO-RELECTURE.md)"
   },
   {
@@ -347,6 +375,7 @@
    "ru": "jgTag.textContent = 'Суждение';",
    "hi": "jgTag.textContent = 'निर्णय';",
    "de": "jgTag.textContent = 'Urteil';",
+   "it": "jgTag.textContent = 'Giudizio';",
    "source": "pages d'hexagrammes en, es, th ; pt : traduction IA 2026-12-18, à relire (TODO-RELECTURE.md)"
   },
   {
@@ -359,6 +388,7 @@
    "ru": "tessLabel.textContent = 'Замощение';",
    "hi": "tessLabel.textContent = 'टेसेलेशन';",
    "de": "tessLabel.textContent = 'Parkettierung';",
+   "it": "tessLabel.textContent = 'Pavimentazione';",
    "source": "SANS SOURCE ; pt : traduction IA 2026-12-18, à relire (TODO-RELECTURE.md)"
   },
   {
@@ -371,6 +401,7 @@
    "ru": "<p class=\"corpus-citable\" id=\"corpus-citable\">Цитируемый корпус: <a href=\"https://doi.org/10.5281/zenodo.24396534\" rel=\"noopener\">DOI 10.5281/zenodo.24396534</a> (все версии) — версия 1.0: <a href=\"https://doi.org/10.5281/zenodo.24396535\" rel=\"noopener\">DOI 10.5281/zenodo.24396535</a>, CC BY-NC 4.0.</p>",
    "hi": "<p class=\"corpus-citable\" id=\"corpus-citable\">उद्धरण-योग्य संग्रह: <a href=\"https://doi.org/10.5281/zenodo.24396534\" rel=\"noopener\">DOI 10.5281/zenodo.24396534</a> (सभी संस्करण) — संस्करण 1.0: <a href=\"https://doi.org/10.5281/zenodo.24396535\" rel=\"noopener\">DOI 10.5281/zenodo.24396535</a>, CC BY-NC 4.0।</p>",
    "de": "<p class=\"corpus-citable\" id=\"corpus-citable\">Zitierfähiges Korpus: <a href=\"https://doi.org/10.5281/zenodo.24396534\" rel=\"noopener\">DOI 10.5281/zenodo.24396534</a> (alle Versionen) — Version 1.0: <a href=\"https://doi.org/10.5281/zenodo.24396535\" rel=\"noopener\">DOI 10.5281/zenodo.24396535</a>, CC BY-NC 4.0.</p>",
+   "it": "<p class=\"corpus-citable\" id=\"corpus-citable\">Corpus citabile: <a href=\"https://doi.org/10.5281/zenodo.24396534\" rel=\"noopener\">DOI 10.5281/zenodo.24396534</a> (tutte le versioni) — versione 1.0: <a href=\"https://doi.org/10.5281/zenodo.24396535\" rel=\"noopener\">DOI 10.5281/zenodo.24396535</a>, CC BY-NC 4.0.</p>",
    "source": "dépôt Zenodo du corpus (prompt 182) ; EN/ES de la main de CC, TH traduit depuis le français, à relire ; pt : traduction IA 2026-12-18, à relire (TODO-RELECTURE.md)"
   },
   {
@@ -383,6 +414,7 @@
    "ru": "<p class=\"corpus-citable corpus-quatre-miroirs\" id=\"quatre-miroirs\">Унифицированные сетки, инвариантные относительно четырёх зеркал квадрата, образуют 288 форм, когда оси проходят между клетками, и 3 200, когда они проходят через центры: <a href=\"/travaux/four-axis-forms-288/\" rel=\"noopener\">288 четырёхосных форм</a>, <a href=\"https://doi.org/10.5281/zenodo.24594284\" rel=\"noopener\">набор данных, DOI 10.5281/zenodo.24594284</a>.</p>",
    "hi": "<p class=\"corpus-citable corpus-quatre-miroirs\" id=\"quatre-miroirs\">वर्ग के चारों दर्पणों से अपरिवर्तित एकीकृत ग्रिड, जब अक्ष खानों के बीच से गुज़रते हैं तो 288 आकृतियाँ बनाते हैं, और जब केंद्रों से गुज़रते हैं तो 3 200: <a href=\"/travaux/four-axis-forms-288/\" rel=\"noopener\">288 चतुर्अक्षीय आकृतियाँ</a>, <a href=\"https://doi.org/10.5281/zenodo.24594284\" rel=\"noopener\">डेटा-संच, DOI 10.5281/zenodo.24594284</a>।</p>",
    "de": "<p class=\"corpus-citable corpus-quatre-miroirs\" id=\"quatre-miroirs\">Die unter den vier Spiegelungen des Quadrats unveränderlichen vereinheitlichten Raster bilden 288 Formen, wenn die Achsen zwischen den Feldern verlaufen, und 3 200, wenn sie durch die Mittelpunkte gehen: <a href=\"/travaux/four-axis-forms-288/\" rel=\"noopener\">die 288 Vierachsenformen</a>, <a href=\"https://doi.org/10.5281/zenodo.24594284\" rel=\"noopener\">Datensatz, DOI 10.5281/zenodo.24594284</a>.</p>",
+   "it": "<p class=\"corpus-citable corpus-quatre-miroirs\" id=\"quatre-miroirs\">Le griglie unificate invarianti rispetto ai quattro specchi del quadrato formano 288 forme quando gli assi passano tra le caselle e 3 200 quando passano per i centri: <a href=\"/travaux/four-axis-forms-288/\" rel=\"noopener\">le 288 forme a quattro assi</a>, <a href=\"https://doi.org/10.5281/zenodo.24594284\" rel=\"noopener\">lotto di dati, DOI 10.5281/zenodo.24594284</a>.</p>",
    "source": "ajout du prompt 321 ; EN/ES/TH traduits depuis le français, à relire ; pt : traduction IA 2026-12-18, à relire (TODO-RELECTURE.md)"
   }
  ]
