@@ -1552,3 +1552,12 @@ Textes nouveaux, traduction automatique du français, **à relire par un lecteur
 - Glossaire retenu : magisches Quadrat, Arithmogeometrie, Halbverschiebung, Schicht, Muster, Parkettierung, Farbton, Ebene, Familie, Henkelkreuz ; les noms d'applications sont ceux des tuiles de navigation (Umzug, Hintergrundbild, Zahlen und Quellen, Dokumentationsprofil…). La page tirage (lot 1) emploie « 360 Schablonen » pour le lien vers les 360 calques : à harmoniser en « 360 Schichten » à la relecture.
 - Le courriel de l'auteur figure, comme dans les pages fr, en, es, th, pt, zh, ru et hi, dans la page du Codificador : à retirer de toutes les langues à la fois si Anibal le décide.
 - **Correction** (balise manquante, découverte pendant ce lot) : dans `data/outils-langues/telechargements.json`, le premier texte (titre) des langues zh, ru et hi n'avait pas sa balise `<title>…</title>` ; les pages `zh/downloads/`, `ru/downloads/` et `hi/downloads/` n'avaient donc pas de balise `<title>`. Corrigé ici (les trois langues) ; pour zh, déjà fusionnée dans `main`, la correction arrive avec ce lot. Aucun contrôle ne l'avait signalé : à ajouter aux contrôles si Anibal le souhaite.
+
+## 19 décembre 2026 : italien, les 13 outils (lot 2f)
+
+Textes nouveaux, traduction automatique du français, **à relire par un lecteur natif** :
+
+- Les 13 outils à quatre langues, en italien : `it/chladni/`, `it/360-layers/`, `it/two-colour-patterns/`, `it/three-colour-gallery/`, `it/two-colour-gallery/`, `it/wallpapers/`, `it/downloads/`, `it/encoder/`, `it/contact/`, `it/documentary-profile/`, `it/figures-and-sources/`, `it/unified-patterns/`, `it/create-a-pattern/`.
+- Sources : `data/outils-langues/*.json` (clé `it` de chaque texte, dont `paires-32.json`, `creation-motifs-yi-king-textes.json`, `telechargements.json` zone `it`), `data/outils-langues.json` (entrées `it`, blocs éditoriaux, fil d'Ariane `communs`), dictionnaires `UI.it` de `chladni.html` et `360-calques.html`.
+- Glossaire retenu : quadrato magico, aritmogeometria, semi-spostamento, strato, motivo, pavimentazione, tinta, livello, famiglia, croce ansata ; les noms d'applications sont ceux des tuiles de navigation (Sfilata, Sfondo, Cifre e fonti, Profilo documentale, Cimatica…). La page tirage (lot 1) emploie « 360 lucidi » pour le lien vers les 360 calques : à harmoniser en « 360 strati » à la relecture.
+- Le courriel de l'auteur figure, comme dans les pages des autres langues, dans la page du Codificatore : à retirer de toutes les langues à la fois si Anibal le décide.
