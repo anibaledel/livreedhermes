@@ -1,0 +1,1138 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Vereinheitlichte Muster eines 12×12-Rasters: die Galerie der 512 Raster und ihrer Parkettierungen</title>
+<meta name="description" content="Wie sehen die vereinheitlichten Muster eines 12×12-Rasters aus? Die Galerie der Unified Patterns von La Livrée d&#x27;Hermès, erzeugt durch Farbtonmischung; jedes Muster zeigt seine Parkettierung.">
+<meta property="og:title" content="Motifs unifiés d&#x27;une grille 12×12 : la galerie des 512 grilles et de leurs pavages">
+<meta property="og:description" content="Wie sehen die vereinheitlichten Muster eines 12×12-Rasters aus? Die Galerie der Unified Patterns von La Livrée d&#x27;Hermès, erzeugt durch Farbtonmischung; jedes Muster zeigt seine Parkettierung.">
+<meta property="og:image" content="https://anibal-amiot.com/assets/title-logo-footer-og.png">
+<meta property="og:url" content="https://anibal-amiot.com/de/three-colour-gallery/">
+<meta property="og:type" content="website">
+<link rel="canonical" href="https://anibal-amiot.com/de/three-colour-gallery/">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Motifs unifiés d&#x27;une grille 12×12 : la galerie des 512 grilles et de leurs pavages">
+<meta name="twitter:description" content="Wie sehen die vereinheitlichten Muster eines 12×12-Rasters aus? Die Galerie der Unified Patterns von La Livrée d&#x27;Hermès, erzeugt durch Farbtonmischung; jedes Muster zeigt seine Parkettierung.">
+<meta name="twitter:image" content="https://anibal-amiot.com/assets/title-logo-footer-og.png">
+<style>
+  *{box-sizing:border-box;}
+  html{ overflow-x:hidden; }
+  body{ margin:0; background:var(--bg); color:var(--white); min-height:100vh; overflow-x:hidden; }
+  img, canvas, svg{ max-width:100%; }
+  .wrap{ max-width:1280px; margin:0 auto; padding:32px 24px 64px; }
+  header{ text-align:center; margin-bottom:28px; border-bottom:1px solid var(--line); padding-bottom:20px; }
+  header .eyebrow{ letter-spacing:.35em; font-size:calc(11px + var(--fs-bump)); color:var(--red); text-transform:uppercase; font-family:Helvetica,Arial,sans-serif; }
+  header h1{ font-weight:400; font-size:calc(30px + var(--fs-bump)); letter-spacing:.06em; margin:16px 0 8px; }
+  .book-intro{ max-width:56ch; margin:16px auto 0; color:var(--dim); font-family:Helvetica,Arial,sans-serif; font-size:calc(11.5px + var(--fs-bump)); line-height:1.7; }
+  .book-bar{
+    display:flex; align-items:center; justify-content:center; gap:14px; flex-wrap:wrap;
+    margin-top:16px; padding-top:16px; border-top:1px solid var(--line); font-family:Helvetica,Arial,sans-serif;
+  }
+  .book-bar .flags{ display:flex; flex-wrap:wrap; justify-content:center; gap:6px; align-items:center; max-width:100%; }
+  .book-bar .flag-btn{
+    border:1px solid var(--line-strong); background:transparent; border-radius:3px;
+    width:30px; height:22px; display:flex; align-items:center; justify-content:center;
+    font-size:calc(14px + var(--fs-bump)); cursor:pointer; text-decoration:none; opacity:.4; filter:grayscale(60%);
+    transition:opacity .12s ease, border-color .12s ease;
+    color:var(--dim); /* sans ceci, un <a> sans couleur explicite hérite du bleu de lien
+                          par défaut du navigateur (#0000EE, 2.23:1 sur --bg) quand
+                          l'emoji drapeau se replie sur son glyphe texte (FR/GB/ES/TH) —
+                          quasi illisible. --dim (8.91:1), comme le .dl-label voisin. */
+  }
+  .book-bar .flag-btn.ready{ opacity:1; filter:none; }
+  .book-bar .flag-btn.ready:hover{ border-color:var(--gold); }
+  .book-bar .flag-btn:not(.ready){ cursor:default; }
+  .book-bar .dl-group{ display:flex; flex-wrap:wrap; justify-content:center; max-width:100%; box-sizing:border-box; align-items:center; gap:8px; border:1px solid var(--line); padding:7px 12px; }
+  .book-bar .dl-label{ font-size:calc(10.5px + var(--fs-bump)); letter-spacing:.06em; text-transform:uppercase; color:var(--dim); }
+  .book-bar .dl-group a.dl-label{ text-decoration:none; cursor:pointer; transition:color .12s ease; }
+  .book-bar .dl-group a.dl-label:hover{ color:var(--gold); }
+
+  .stats{ display:flex; justify-content:center; gap:28px; margin:24px 0 4px; flex-wrap:wrap; font-family:Helvetica,Arial,sans-serif; }
+  .comptes{ max-width:62ch; margin:14px auto 0; padding:0; list-style:none; text-align:left; font-family:Helvetica,Arial,sans-serif; font-size:calc(11.5px + var(--fs-bump)); line-height:1.6; color:var(--dim); overflow-wrap:anywhere; }
+  .comptes li{ padding:6px 0; border-top:1px solid var(--line); }
+  .comptes b{ color:var(--gold); font-weight:400; }
+  .critere{ max-width:62ch; margin:16px auto 0; padding:12px 16px; text-align:left; border:1px solid var(--line-strong); border-radius:3px; font-family:Helvetica,Arial,sans-serif; font-size:calc(11.5px + var(--fs-bump)); line-height:1.65; color:var(--dim); overflow-wrap:anywhere; }
+  .critere h2{ margin:0 0 6px; font-size:calc(12.5px + var(--fs-bump)); font-weight:400; color:var(--gold); letter-spacing:.04em; }
+  .critere p{ margin:6px 0 0; }
+  .figure-demi-decalage{ margin:12px 0 0; }
+  .figure-demi-decalage img{ display:block; max-width:100%; height:auto; margin:0 auto; border-radius:3px; }
+  .figure-demi-decalage figcaption{ margin-top:8px; font-size:calc(10.5px + var(--fs-bump)); line-height:1.5; }
+  .stat .n{ font-size:calc(22px + var(--fs-bump)); color:var(--gold); display:block; font-weight:400; }
+  .stat .l{ font-size:calc(10px + var(--fs-bump)); color:var(--dim); text-transform:uppercase; letter-spacing:.08em; }
+
+  .controls{ display:flex; justify-content:center; gap:8px; flex-wrap:wrap; padding:24px 0 16px; font-family:Helvetica,Arial,sans-serif; }
+  .controls button{
+    background:transparent; color:var(--dim); border:1px solid var(--line-strong);
+    padding:8px 16px; font-size:calc(10.5px + var(--fs-bump)); letter-spacing:.06em; text-transform:uppercase; cursor:pointer;
+    transition:border-color .12s ease, color .12s ease;
+  }
+  .controls button.active{ border-color:var(--red); color:var(--red); }
+  .controls button:hover{ border-color:var(--gold); color:var(--gold); }
+  .mode-hint{
+    text-align:center; font-family:Helvetica,Arial,sans-serif; font-size:calc(11px + var(--fs-bump)); color:var(--dim);
+    margin:24px 0 0;
+  }
+  #modeControls{ padding:10px 0 4px; }
+  #controls{ padding-top:8px; }
+  #tintPicker{
+    width:28px; height:28px; border:1px solid var(--line-strong); border-radius:50%;
+    padding:0; background:none; cursor:pointer; overflow:hidden;
+  }
+  #tintPicker::-webkit-color-swatch-wrapper{ padding:0; }
+  #tintPicker::-webkit-color-swatch{ border:none; border-radius:50%; }
+
+  /* ---------- barre horizontale défilante ---------- */
+  .gallery-panel{ background:var(--panel); border:1px solid var(--line); padding:18px; }
+  .gallery-label{ font-size:calc(10px + var(--fs-bump)); letter-spacing:.14em; color:var(--dim); text-transform:uppercase; margin-bottom:12px; font-family:Helvetica,Arial,sans-serif; }
+  #gallery{
+    display:flex; gap:3px; overflow-x:auto; padding-bottom:10px;
+    scrollbar-width:thin; scrollbar-color:var(--line) transparent;
+  }
+  #gallery::-webkit-scrollbar{ height:6px; }
+  #gallery::-webkit-scrollbar-thumb{ background:var(--line); }
+  #gallery::-webkit-scrollbar-thumb:hover{ background:var(--gold); }
+  .tile{ position:relative; cursor:pointer; background:#000; flex:0 0 auto; border:1px solid transparent; }
+  .tile canvas{ width:64px; height:64px; display:block; }
+  .tile:hover{ border-color:var(--gold); }
+  .tile.selected{ border-color:var(--red); box-shadow:0 0 0 1px var(--red); }
+  .tile.ferme::before{
+    content:''; position:absolute; top:2px; left:2px; width:6px; height:6px; border-radius:50%;
+    background:var(--gold); box-shadow:0 0 2px 1px rgba(0,0,0,.8); pointer-events:none; z-index:1;
+  }
+
+  /* ---------- pavage du motif sélectionné ---------- */
+  .paved-section{ margin-top:32px; }
+  .paved-label{ font-size:calc(10px + var(--fs-bump)); letter-spacing:.14em; color:var(--gold); text-transform:uppercase; margin-bottom:12px; font-family:Helvetica,Arial,sans-serif; }
+  .paved-info{ font-size:calc(12px + var(--fs-bump)); color:var(--dim); margin-bottom:14px; font-family:Helvetica,Arial,sans-serif; }
+  .paved-info b{ color:var(--white); font-weight:400; }
+  .paved-box{ border:1px solid var(--line); background:#000; display:flex; justify-content:center; }
+  .paved-box canvas{ width:100%; max-width:576px; height:auto; display:block; }
+  .paved-actions{ display:flex; gap:8px; flex-wrap:wrap; margin-top:14px; font-family:Helvetica,Arial,sans-serif; }
+  .paved-actions button{
+    background:transparent; color:var(--dim); border:1px solid var(--line-strong);
+    padding:8px 16px; font-size:calc(10.5px + var(--fs-bump)); letter-spacing:.06em; text-transform:uppercase; cursor:pointer;
+    transition:border-color .12s ease, color .12s ease;
+  }
+  .paved-actions button:hover{ border-color:var(--gold); color:var(--gold); }
+
+  .note{
+    margin-top:40px; font-family:Helvetica,Arial,sans-serif; font-size:calc(11px + var(--fs-bump)); color:var(--dim);
+    text-align:center; line-height:1.7; border-top:1px solid var(--line); padding-top:16px;
+    display:flex; flex-direction:column; align-items:center;
+  }
+  .credit-line{
+    margin-top:18px; padding-top:14px; border-top:1px solid var(--line);
+    display:flex; align-items:center; justify-content:center; gap:10px; flex-wrap:wrap; font-size:calc(10px + var(--fs-bump)); color:var(--dim);
+  }
+  .credit-line .credit-sep{ opacity:.5; }
+  .site-nav-row{ display:flex; align-items:center; justify-content:center; gap:10px; flex-wrap:wrap; margin-top:28px; font-family:Helvetica,Arial,sans-serif; }
+  .site-nav-btn{
+    border:1px solid var(--line-strong); background:transparent; color:var(--dim);
+    font-size:calc(10.5px + var(--fs-bump)); letter-spacing:.08em; text-transform:uppercase; padding:9px 16px;
+    cursor:pointer; text-decoration:none; transition:border-color .12s ease, color .12s ease;
+  }
+  .site-nav-btn:not(.disabled):hover{ border-color:var(--gold); color:var(--gold); }
+  .site-nav-btn.current{ border-color:var(--red); color:var(--red); }
+  .site-nav-btn[aria-current="page"]{ border-color:var(--red); color:var(--red); cursor:default; pointer-events:none; }
+  .nav-tiles{
+    display:grid; grid-template-columns:repeat(2, 1fr); gap:12px;
+    max-width:840px; margin:18px auto 0;
+  }
+  .nav-tiles > .nav-tile:last-child:nth-child(odd){
+    grid-column:1 / -1; max-width:calc(50% - 6px); justify-self:center;
+  }
+  .nav-tile{
+    display:flex; flex-direction:row; align-items:center; gap:10px;
+    padding:6px 10px; border:1px solid var(--line-strong); text-decoration:none; color:var(--dim);
+    transition:border-color .12s ease, color .12s ease;
+  }
+  .nav-tile:hover{ border-color:var(--gold); }
+  .nav-tile-icon{
+    width:72px; height:72px; flex-shrink:0; display:block;
+    background-repeat:repeat; background-size:36px 36px;
+    background-image:var(--rest-icon);
+    image-rendering:pixelated;
+  }
+  .nav-tile:hover .nav-tile-icon{ background-image:var(--hover-icon); }
+  @media (prefers-reduced-motion: reduce){
+    .nav-tile:hover .nav-tile-icon{ background-image:var(--rest-icon); }
+  }
+  .nav-tile-body{ display:flex; flex-direction:column; justify-content:center; min-width:0; }
+  .nav-tile-label{ font-size:calc(13px + var(--fs-bump)); letter-spacing:.04em; text-transform:uppercase; line-height:1.3; margin:0 0 3px; color:var(--white); }
+  .nav-tile:hover .nav-tile-label{ color:var(--gold); }
+  .nav-tile-excerpt{
+    font-size:calc(11.5px + var(--fs-bump)); line-height:1.4; color:var(--dim); margin:0; min-height:calc((11.5px + var(--fs-bump)) * 2.8);
+    display:-webkit-box; -webkit-line-clamp:2; -webkit-box-orient:vertical; overflow:hidden;
+  }
+  .note > .center-logo-slot{ order:1; }
+  .note > .nav-tiles{ order:2; }
+  .note > .footer-caduceus{ order:3; }
+  .note > .site-nav-btn{ order:4; }
+  .note > .nav-tiles.nav-tiles-group-2{ order:5; }
+  .note > .center-logo-slot.center-logo-slot-bottom{ order:6; }
+  .note > .share-buttons{ order:7; }
+  .note > .credit-line{ order:8; }
+  .note > .footer-title-logo{ order:9; }
+  .center-logo-slot{ display:flex; justify-content:center; margin:26px 0; }
+  .center-logo-slot img{ width:60px; height:60px; opacity:.9; }
+  .footer-caduceus{ display:flex; justify-content:center; margin:24px 0; }
+  .footer-caduceus img{ height:clamp(240px, 21vw + 78px, 355.56px); width:auto; opacity:.9; }
+  @media (max-width:768px){ .footer-caduceus img{ height:170px; } }
+
+  @media (max-width:768px){
+    .wrap{ padding:20px 16px 48px; }
+    header{ margin-bottom:20px; padding-bottom:16px; }
+    header h1{ font-size:calc(22px + var(--fs-bump)); }
+    .site-nav-btn{ padding:11px 16px; }
+    .book-bar .flag-btn{ width:36px; height:32px; }
+    .faq-item summary{ font-size:calc(14px + var(--fs-bump)); }
+    .faq-item p{ font-size:calc(13.5px + var(--fs-bump)); }
+  }
+
+  /* ---------- FAQ (accordéon natif <details>, texte présent en HTML pour l'indexation) ---------- */
+  .corpus-citable{ max-width:64ch; margin:16px auto 0; text-align:center; color:var(--dim); font-family:Helvetica,Arial,sans-serif; font-size:calc(12.5px + var(--fs-bump)); line-height:1.6; }
+  .corpus-citable a{ color:var(--gold); }
+  .faq-block{ max-width:64ch; margin:26px auto 0; text-align:left; font-family:Helvetica,Arial,sans-serif; }
+  .faq-block-title{ font-size:calc(11px + var(--fs-bump)); letter-spacing:.14em; text-transform:uppercase; color:var(--gold); font-weight:400; margin:0 0 14px; text-align:center; }
+  .faq-item{ border-top:1px solid var(--line); padding:12px 0; }
+  .faq-item:last-child{ border-bottom:1px solid var(--line); }
+  .faq-item summary{ cursor:pointer; color:var(--white); font-size:calc(13.5px + var(--fs-bump)); list-style:none; display:flex; justify-content:space-between; align-items:baseline; gap:12px; }
+  .faq-item summary::-webkit-details-marker{ display:none; }
+  .faq-item summary .q-mark{ color:var(--gold); font-size:calc(15px + var(--fs-bump)); flex-shrink:0; }
+  .faq-item[open] summary .q-mark{ transform:rotate(45deg); display:inline-block; }
+  .faq-item p{ color:var(--dim); font-size:calc(12.5px + var(--fs-bump)); line-height:1.7; margin:10px 0 0; }
+</style>
+<link rel="stylesheet" href="../../assets/fonts/barlow-semi-condensed/barlow-semi-condensed.css">
+<link rel="stylesheet" href="../../style.css">
+<link rel="stylesheet" href="../../assets/fonts.css">
+<link rel="stylesheet" href="../../assets/breadcrumb.css">
+<link rel="stylesheet" href="../../assets/atalanta-bg.css">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  "mainEntity": [
+    {
+      "@type": "Question",
+      "name": "Was sind Unified Patterns?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Unified Patterns sind Parkettierungszellen, in denen die Ecken das Zentrum widerspiegeln, um die Frequenz eines einzigen Musters zu erzeugen."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Welche Bedingungen gelten für die Erzeugung von Unified Patterns?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Ein einziges Kriterium entscheidet: das Halbverschiebungskriterium. Ein Muster ist vereinheitlicht, wenn seine Verschiebung um sechs Felder, horizontal und vertikal, genau das Raster ergibt, das man durch Vertauschen seiner beiden Konstruktionsfarbtöne erhält; tools/filtre_unified.py prüft dies Feld für Feld. «Die Ecken spiegeln das Zentrum» ist die Anschauung dazu, nicht die Definition."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Wie werden Unified Patterns unter den ausgewogenen Rastern erkannt?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Derselbe Test, angewandt auf die 1 920 in Frage kommenden Konstruktionen (15 Familien, 2 Farbtonpaare, 64 Hexagramme), behält 1 024 davon, alle in 8 der 15 Familien; sie zeichnen 512 verschiedene Raster. Ein und denselben Farbton den beiden Hälften zu je 6 Ebenen einer Familie zuzuordnen ergibt ein ausgewogenes Raster; das entscheidet die Auswahl nicht, die allein das Halbverschiebungskriterium trifft."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Wie werden diese Familien klassifiziert?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Die Klassifikation verwendet das Jacquard-System, um die ausgewogenen Familien und die Unified Patterns zu erzeugen und zu ordnen. Kapitel VII von La Livrée d'Hermès ist der binären Klassifikation dieser Familien gewidmet."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Für welche Harmonie wurde dieses System überprüft?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Auf zwei unabhängigen Wegen. Die Schließung auf dem Würfel (Kantenregel): Raster, deren Bekleidung die Stetigkeit von einer Kante zur anderen wahrt, schließen den Würfel. Und die Zählung der Bahnen unter der vollständigen Symmetriegruppe (Drehungen, Spiegelung, Halbverschiebung): Die 512 verschiedenen Raster verteilen sich auf 128 Bahnen — die Halbverschiebung eines Rasters (Translation um eine halbe Periode) lässt seine Parkettierung stets unverändert."
+      }
+    }
+  ]
+}
+</script>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Dataset",
+  "name": "Korpus von 256 vereinheitlichten 12 × 12-Rastern — La Livrée d'Hermès",
+  "description": "256 dreifarbige Raster aus 12 × 12 Feldern (Farbtonpaar yang / yang_mut, 4 Familienpaare × 64 Hexagramme), vereinheitlicht und durch binäres Lesen lesbar, mit 72 dunklen und 72 hellen Feldern, deren Lesart durch die Verschiebung (6, 6) invertiert wird; 128 Paare {Muster, Negativ} und 64 Klassen bis auf Torus-Translation. Datei data/corpus-256.json, mit CSV und Prüfskript.",
+  "url": "https://anibal-amiot.com/de/three-colour-gallery/",
+  "inLanguage": "de",
+  "identifier": "https://doi.org/10.5281/zenodo.24396534",
+  "sameAs": "https://doi.org/10.5281/zenodo.24396535",
+  "license": "https://creativecommons.org/licenses/by-nc/4.0/",
+  "version": "1.0",
+  "datePublished": "2026-11-20",
+  "creator": { "@type": "Person", "@id": "https://anibal-amiot.com/a-propos.html#anibal-amiot", "name": "Anibal Edelberto Amiot", "url": "https://anibal-amiot.com/a-propos.html" },
+  "isAccessibleForFree": true,
+  "distribution": [{ "@type": "DataDownload", "name": "Corpus de 256 grilles unifiées 12 × 12 — La Livrée d'Hermès (JSON)", "encodingFormat": "application/json", "contentUrl": "https://doi.org/10.5281/zenodo.24396535" }]
+}
+</script>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "BreadcrumbList",
+  "itemListElement": [
+    { "@type": "ListItem", "position": 1, "name": "Startseite", "item": "https://anibal-amiot.com/de/" },
+    { "@type": "ListItem", "position": 2, "name": "Werkzeuge", "item": "https://anibal-amiot.com/de/tools/" },
+    { "@type": "ListItem", "position": 3, "name": "Galerie", "item": "https://anibal-amiot.com/de/three-colour-gallery/" }
+  ]
+}
+</script>
+<!-- @head-icons:start — engendré depuis includes/, ne pas éditer ici (voir scripts/build-header.js) -->
+<link rel="icon" href="../../favicon.ico" sizes="32x32">
+<link rel="icon" type="image/png" href="../../assets/favicon-32.png" sizes="32x32">
+<link rel="apple-touch-icon" href="../../assets/apple-touch-icon.png">
+<link rel="preload" href="../../assets/fonts/barlow-semi-condensed/barlow-semi-condensed-latin-300-normal.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="../../assets/fonts/barlow-semi-condensed/barlow-semi-condensed-latin-400-normal.woff2" as="font" type="font/woff2" crossorigin>
+<!-- @head-icons:end -->
+<!-- @hreflang:start — engendré depuis scripts/langues.js, ne pas éditer ici (voir scripts/build-header.js) -->
+<link rel="alternate" hreflang="fr" href="https://anibal-amiot.com/galerie-patterns-unifies.html">
+<link rel="alternate" hreflang="en" href="https://anibal-amiot.com/en/three-colour-gallery/">
+<link rel="alternate" hreflang="es" href="https://anibal-amiot.com/es/galeria-tricolor/">
+<link rel="alternate" hreflang="th" href="https://anibal-amiot.com/th/three-colour-gallery/">
+<link rel="alternate" hreflang="zh-Hans" href="https://anibal-amiot.com/zh/three-colour-gallery/">
+<link rel="alternate" hreflang="ru" href="https://anibal-amiot.com/ru/three-colour-gallery/">
+<link rel="alternate" hreflang="pt-PT" href="https://anibal-amiot.com/pt/galeria-tricolor/">
+<link rel="alternate" hreflang="hi" href="https://anibal-amiot.com/hi/three-colour-gallery/">
+<link rel="alternate" hreflang="de" href="https://anibal-amiot.com/de/three-colour-gallery/">
+<link rel="alternate" hreflang="x-default" href="https://anibal-amiot.com/en/three-colour-gallery/">
+<!-- @hreflang:end -->
+</head>
+<body>
+<div class="wrap">
+<!-- @header:start — engendré depuis includes/, ne pas éditer ici (voir scripts/build-header.js) -->
+<a class="skip-link" href="#contenu" style="position:absolute;left:-9999px;">Zum Inhalt springen</a>
+<header class="site-header">
+  <img src="../../assets/title-logo-footer.png" alt="La Livrée d'Hermès" width="264" height="65" style="width:264px;max-width:80%;height:auto;display:block;margin:0 auto 10px;">
+</header>
+<p class="site-libre"><a href="../../licences.html" hreflang="fr">Freier und vollständiger Zugang — auf dieser Seite wird nichts verkauft — Lizenz CC BY-NC 4.0 (auf Französisch)</a></p>
+<!-- @header:end -->
+<!-- @main:start -->
+<main id="contenu">
+
+  <div class="atalanta-zone" style="--atalanta-plate:url(/assets/atalanta/plate-23-galerie.avif);">
+  <header class="atalanta-block" style="padding:32px 24px;">
+    <span class="corner tl"></span><span class="corner tr"></span><span class="corner bl"></span><span class="corner br"></span>
+    <span class="corner2 tl2"></span><span class="corner2 tr2"></span><span class="corner2 bl2"></span><span class="corner2 br2"></span>
+    <nav class="breadcrumb" aria-label="Brotkrumennavigation">
+      <a href="https://anibal-amiot.com/de/">Startseite</a><span class="sep">/</span><a href="https://anibal-amiot.com/de/tools/">Werkzeuge</a><span class="sep">/</span><span aria-current="page">Galerie</span>
+    </nav>
+    <div class="eyebrow" style="display:none;">La Livrée d'Hermès</div>
+    <h1>Dreifarbige Galerie</h1>
+<!-- @langues:start — engendré depuis scripts/langues.js, ne pas éditer ici (voir scripts/build-header.js) -->
+<link rel="preload" href="../../assets/fonts/libelles/libelles-zh.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="../../assets/fonts/libelles/libelles-ja.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="../../assets/fonts/libelles/libelles-th.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="../../assets/fonts/libelles/libelles-ru.woff2" as="font" type="font/woff2" crossorigin>
+<p class="other-langs">Andere Sprachen: <a href="https://anibal-amiot.com/galerie-patterns-unifies.html" lang="fr">Français</a> · <a href="https://anibal-amiot.com/en/three-colour-gallery/" lang="en">English</a> · <a href="https://anibal-amiot.com/es/galeria-tricolor/" lang="es">Español</a> · <a href="https://anibal-amiot.com/th/three-colour-gallery/" lang="th">ไทย</a> · <a href="https://anibal-amiot.com/zh/three-colour-gallery/" lang="zh-Hans">简体中文</a> · <a href="https://anibal-amiot.com/ru/three-colour-gallery/" lang="ru">Русский</a> · <a href="https://anibal-amiot.com/pt/galeria-tricolor/" lang="pt-PT">Português</a> · <a href="https://anibal-amiot.com/hi/three-colour-gallery/" lang="hi">हिन्दी</a></p>
+<!-- @langues:end -->
+    <p style="color:var(--dim);font-size:calc(12px + var(--fs-bump));font-family:Helvetica,Arial,sans-serif;margin:0;">Erzeugt durch Farbtonmischung auf den Schichtfamilien — wählen Sie ein Muster, um seine Parkettierung zu sehen.</p>
+    <p style="color:var(--dim);font-size:calc(12px + var(--fs-bump));font-family:Helvetica,Arial,sans-serif;margin:8px 0 0;"><a href="../../motifs/" style="color:var(--gold);" hreflang="en">Die 256 einzelnen Musterseiten durchsuchen (auf Englisch und Französisch) → <span class="lien-langue">(auf Englisch)</span></a></p>
+    <p class="book-intro">La Livrée d'Hermès ist ein Buch über Philosophie und Mathematik, unter dem folgenden Link frei zugänglich. Es dreht sich um die Konstruktion magischer Quadrate und ihre Übertragung in die Jacquard-Weberei.</p>
+    <p class="book-intro"><a href="../../gammes.html" hreflang="fr">Die Tonleitern: die 64 Basismuster, auf sechs Arten gelesen (darunter die dreifarbige Tonleiter) <span class="lien-langue">(auf Französisch)</span></a>.</p>
+    <p class="lex-defs">Definitionen: siehe Lexikon : <a href="https://anibal-amiot.com/de/lexicon/">de/lexicon/</a></p>
+
+    <div class="book-bar">
+      <span class="dl-group">
+        <a class="dl-label" href="../../de/book/" target="_blank" rel="noopener">Das Buch lesen</a>
+        <span class="flags">
+          <!-- @drapeaux-lire:start — engendré par scripts/build-langues.js, ne pas éditer ici -->
+          <a class="flag-btn ready" href="../../fr/livre/" target="_blank" rel="noopener" hreflang="fr" title="Français">🇫🇷</a>
+          <a class="flag-btn ready" href="../../en/book/" target="_blank" rel="noopener" hreflang="en" title="English">🇬🇧</a>
+          <a class="flag-btn ready" href="../../es/libro/" target="_blank" rel="noopener" hreflang="es" title="Español">🇪🇸</a>
+          <a class="flag-btn ready" href="../../th/book/" target="_blank" rel="noopener" hreflang="th" title="ไทย">🇹🇭</a>
+          <a class="flag-btn ready" href="../../zh/book/" target="_blank" rel="noopener" hreflang="zh-Hans" title="简体中文">🇨🇳</a>
+          <a class="flag-btn ready" href="../../ru/book/" target="_blank" rel="noopener" hreflang="ru" title="Русский">🇷🇺</a>
+          <a class="flag-btn ready" href="../../pt/book/" target="_blank" rel="noopener" hreflang="pt-PT" title="Português">🇵🇹</a>
+          <a class="flag-btn ready" href="../../hi/book/" target="_blank" rel="noopener" hreflang="hi" title="हिन्दी">🇮🇳</a>
+          <a class="flag-btn ready" href="../../de/book/" target="_blank" rel="noopener" hreflang="de" title="Deutsch — édition en préparation">🇩🇪</a>
+          <a class="flag-btn ready" href="../../it/book/" target="_blank" rel="noopener" hreflang="it" title="Italiano — édition en préparation">🇮🇹</a>
+          <a class="flag-btn ready" href="../../ja/book/" target="_blank" rel="noopener" hreflang="ja" title="日本語 — édition en préparation">🇯🇵</a>
+          <!-- @drapeaux-lire:end -->
+        </span>
+      </span>
+      <span class="dl-group">
+        <span class="dl-label">Die Übersetzung des I Ging herunterladen</span>
+        <span class="flags">
+          <!-- @drapeaux-docx:start — engendré par scripts/build-langues.js, ne pas éditer ici -->
+          <a class="flag-btn ready" href="../../Le-Yi-King-64-hexagrammes.docx" download title="Français (FR)">🇫🇷</a>
+          <a class="flag-btn ready" href="../../Le-Yi-King-64-hexagrammes-EN.docx" download title="English (EN)">🇬🇧</a>
+          <a class="flag-btn ready" href="../../Le-Yi-King-64-hexagrammes-ES.docx" download title="Español (ES)">🇪🇸</a>
+          <a class="flag-btn ready" href="../../Le-Yi-King-64-hexagrammes-TH.docx" download title="ไทย (TH)">🇹🇭</a>
+          <a class="flag-btn ready" href="../../Le-Yi-King-64-hexagrammes-ZH.docx" download title="简体中文 (ZH)">🇨🇳</a>
+          <a class="flag-btn ready" href="../../Le-Yi-King-64-hexagrammes-RU.docx" download title="Русский (RU)">🇷🇺</a>
+          <span class="flag-btn" title="Português — bientôt">🇵🇹</span>
+          <span class="flag-btn" title="हिन्दी — bientôt">🇮🇳</span>
+          <span class="flag-btn" title="Deutsch — bientôt">🇩🇪</span>
+          <span class="flag-btn" title="Italiano — bientôt">🇮🇹</span>
+          <span class="flag-btn" title="日本語 — bientôt">🇯🇵</span>
+          <!-- @drapeaux-docx:end -->
+        </span>
+      </span>
+    </div>
+
+    <div class="stats">
+      <div class="stat"><span class="n">1024</span><span class="l">Konstruktionen</span></div>
+      <div class="stat"><span class="n">512</span><span class="l">Verschiedene Raster</span></div>
+      <div class="stat"><span class="n">256</span><span class="l">Parkettierungen</span></div>
+    </div>
+    <p style="color:var(--dim);font-size:calc(11px + var(--fs-bump));font-family:Helvetica,Arial,sans-serif;margin:6px 0 0;opacity:.75;">1024 zählt Konstruktionen (Familie × Farbtonpaar × Hexagramm), nicht Formen: Mehrere Konstruktionen können dasselbe Raster zeichnen, oder ein Raster und sein um eine halbe Periode verschobenes dieselbe Parkettierung — daher 512 verschiedene Raster und 256 Parkettierungen.</p>
+    <ul class="comptes" id="comptes-unifies">
+      <li><b>1 024 Konstruktionen</b> — Tripel (Familie, Farbtonpaar, Hexagramm), die das untenstehende Kriterium behält, in 8 der 15 Familien. Keine Äquivalenz: Jedes Tripel zählt einmal.</li>
+      <li><b>512 verschiedene Raster</b> — Konstruktionen, die dasselbe 12 × 12-Raster zeichnen, werden einmal gezählt.</li>
+      <li><b>256 Parkettierungen</b> — ein Raster und sein um eine halbe Periode verschobenes (6 Felder in Zeile und Spalte) ergeben dieselbe Parkettierung der Ebene: Sie werden zusammen gezählt.</li>
+      <li><b>128 Bahnen</b> — die 512 verschiedenen Raster, zusammengefasst unter der vollständigen Symmetriegruppe (Drehungen, Spiegelung, Halbverschiebung); jede Bahn enthält 4 Raster des Korpus.</li>
+    </ul>
+    <p class="corpus-citable" id="corpus-citable">Zitierfähiges Korpus: <a href="https://doi.org/10.5281/zenodo.24396534" rel="noopener">DOI 10.5281/zenodo.24396534</a> (alle Versionen) — Version 1.0: <a href="https://doi.org/10.5281/zenodo.24396535" rel="noopener">DOI 10.5281/zenodo.24396535</a>, CC BY-NC 4.0.</p>
+    <div class="critere" id="critere-exact">
+      <h2>Das genaue Kriterium</h2>
+      <p>Eine Konstruktion (Familie, Farbton A, Farbton B, Hexagramm <i>n</i>) ergibt das 12 × 12-Raster <i>g</i>. Sei <i>d</i> das Raster <i>g</i>, um 6 Felder in der Zeile und 6 Felder in der Spalte verschoben, wobei die Ränder zusammengefügt werden (Torus): <i>d</i>[r][c] = <i>g</i>[(r−6) mod 12][(c−6) mod 12]. Sei <i>s</i> das Raster desselben Hexagramms, in dem die beiden Farbtöne A und B vertauscht sind. Die Konstruktion wird genau dann behalten, wenn <i>d</i> = <i>s</i>, Feld für Feld, ohne Ausnahme.</p>
+      <figure class="figure-demi-decalage">
+        <img src="../../assets/figures/demi-decalage-patterns-unifies.svg" width="624" height="200" loading="lazy" alt="Drei Raster aus 12 × 12 Feldern, violett, magenta und orange, aus einer tatsächlichen, vom Kriterium behaltenen Konstruktion (Familie BASE-YANG, Farbtöne yang und yang_mut, Hexagramm Nr. 0). Links das Raster g. In der Mitte dasselbe Raster, um sechs Felder in Zeile und Spalte verschoben: Die violetten und magentafarbenen Felder sind dort vertauscht. Rechts das Raster desselben Hexagramms, dessen beide Konstruktionsfarbtöne vertauscht sind: Es ist Feld für Feld mit dem mittleren identisch.">
+        <figcaption>Familie BASE-YANG, Farbtöne A = yang und B = yang_mut, Hexagramm Nr. 0: eine tatsächlich vom Kriterium behaltene Konstruktion. Von links nach rechts: das Raster <i>g</i>; <i>g</i>, um 6 Felder in Zeile und Spalte verschoben (<i>d</i>); das Raster desselben Hexagramms mit vertauschten Farbtönen A und B (<i>s</i>). Die beiden weißen Striche markieren die Halbperiode von 6 Feldern. <i>d</i> und <i>s</i> sind Feld für Feld identisch: Das verlangt das Kriterium, und das prüft <code>tools/figure_demi_decalage.py</code>, bevor es die Abbildung schreibt.</figcaption>
+      </figure>
+      <p>Das ist das Halbverschiebungskriterium, wie <code>tools/filtre_unified.py</code> es berechnet (es behält 1 024 Konstruktionen in 8 Familien); <code>tools/cube_edges.py</code> prüft seine Folgerungen (512 verschiedene Raster, 256 Parkettierungen, 128 Bahnen).</p>
+      <p><b>Anschauung, ohne Definitionswert:</b> «Die Ecken spiegeln das Zentrum» — die Verschiebung um eine halbe Periode bringt das Zentrum auf die Ecken, und das Kriterium verlangt, dass diese Verschiebung dem Vertauschen der beiden Farbtöne entspricht.</p>
+    </div>
+  </header>
+  </div>
+
+
+  <div class="faq-block">
+    <h2 class="faq-block-title">Häufige Fragen</h2>
+    <details class="faq-item">
+      <summary><h3 class="faq-q">Was sind Unified Patterns?</h3><span class="q-mark">＋</span></summary>
+      <p>Unified Patterns sind Parkettierungszellen, in denen die Ecken das Zentrum widerspiegeln, um die Frequenz eines einzigen Musters zu erzeugen.</p>
+    </details>
+    <details class="faq-item">
+      <summary><h3 class="faq-q">Welche Bedingungen gelten für die Erzeugung von Unified Patterns?</h3><span class="q-mark">＋</span></summary>
+      <p>Ein einziges Kriterium entscheidet: das Halbverschiebungskriterium. Ein Muster ist vereinheitlicht, wenn seine Verschiebung um sechs Felder, horizontal und vertikal, genau das Raster ergibt, das man durch Vertauschen seiner beiden Konstruktionsfarbtöne erhält; tools/filtre_unified.py prüft dies Feld für Feld. «Die Ecken spiegeln das Zentrum» ist die Anschauung dazu, nicht die Definition.</p>
+    </details>
+    <details class="faq-item">
+      <summary><h3 class="faq-q">Wie werden Unified Patterns unter den ausgewogenen Rastern erkannt?</h3><span class="q-mark">＋</span></summary>
+      <p>Derselbe Test, angewandt auf die 1 920 in Frage kommenden Konstruktionen (15 Familien, 2 Farbtonpaare, 64 Hexagramme), behält 1 024 davon, alle in 8 der 15 Familien; sie zeichnen 512 verschiedene Raster. Ein und denselben Farbton den beiden Hälften zu je 6 Ebenen einer Familie zuzuordnen ergibt ein ausgewogenes Raster; das entscheidet die Auswahl nicht, die allein das Halbverschiebungskriterium trifft.</p>
+    </details>
+    <details class="faq-item">
+      <summary><h3 class="faq-q">Wie werden diese Familien klassifiziert?</h3><span class="q-mark">＋</span></summary>
+      <p>Die Klassifikation verwendet das Jacquard-System, um die ausgewogenen Familien und die Unified Patterns zu erzeugen und zu ordnen. Kapitel VII von La Livrée d'Hermès ist der binären Klassifikation dieser Familien gewidmet.</p>
+    </details>
+    <details class="faq-item">
+      <summary><h3 class="faq-q">Für welche Harmonie wurde dieses System überprüft?</h3><span class="q-mark">＋</span></summary>
+      <p>Auf zwei unabhängigen Wegen. Die Schließung auf dem Würfel (Kantenregel): Raster, deren Bekleidung die Stetigkeit von einer Kante zur anderen wahrt, schließen den Würfel. Und die Zählung der Bahnen unter der vollständigen Symmetriegruppe (Drehungen, Spiegelung, Halbverschiebung): Die 512 verschiedenen Raster verteilen sich auf 128 Bahnen — die Halbverschiebung eines Rasters (Translation um eine halbe Periode) lässt seine Parkettierung stets unverändert.</p>
+    </details>
+  </div>
+
+  <p class="mode-hint">Wählen Sie die Anzeigeart und ihre Färbung</p>
+  <div class="controls" id="modeControls">
+    <button id="btnColorMode" type="button">Einfarbig</button>
+    <input type="color" id="tintPicker" value="#db694c" title="Einen Farbton wählen">
+  </div>
+
+  <div class="controls" id="controls"></div>
+  <div class="controls" id="k2Controls"></div>
+
+  <div class="gallery-panel">
+    <div class="gallery-label" id="galerie-label">Scrollen Sie und klicken Sie auf ein Muster, um es auszuwählen</div>
+    <div id="gallery" data-liste-clavier=".tile" data-choisi="selected" aria-labelledby="galerie-label" aria-orientation="horizontal"></div>
+  </div>
+
+  <div class="paved-section" id="pavedSection">
+    <h2 class="paved-label h2-neutre">Parkettierung des ausgewählten Musters</h2>
+    <div class="paved-info" id="pavedInfo"></div>
+    <div class="paved-info" id="pavedFiche" style="margin-top:6px;"></div>
+    <div class="paved-info" id="pavedCode" style="margin-top:6px;"><label for="codeInverse">Einen Code lesen (9 Bit):</label> <input type="text" id="codeInverse" inputmode="numeric" maxlength="9" size="11" placeholder="000001001" aria-describedby="codeInverseMsg" style="background:var(--bg);color:var(--white);border:1px solid var(--line-strong);padding:6px;font:inherit;"> <button type="button" id="codeInverseBtn" class="site-nav-btn" style="padding:6px 12px;">Muster anzeigen</button> <span id="codeInverseMsg" role="status" style="color:var(--dim);"></span></div>
+    <div class="paved-box"><canvas id="pavedCanvas" role="img" aria-label="Parkettierung des ausgewählten Musters"></canvas></div>
+    <div class="paved-actions">
+      <button type="button" id="btnDlCellSvg">SVG der Zelle herunterladen</button>
+      <button type="button" id="btnDlPavedSvg">SVG der Parkettierung herunterladen</button>
+      <button type="button" id="btnDlGridPng">grille.png herunterladen</button>
+      <button type="button" id="btnDlGridJson">grille.json herunterladen</button>
+    </div>
+  </div>
+<!-- @citer:start — engendré par scripts/build-citer-galeries.js, ne pas éditer ici -->
+<div class="citer-bloc" style="max-width:64ch;margin:36px auto 0;padding:0 16px;color:var(--dim);font-size:calc(13px + var(--fs-bump));line-height:1.6;">
+<h2 id="citer">Citer cette galerie</h2>
+<p class="rs-meta">Cette galerie n'a pas de DOI propre. Elle cite le corpus de 256 grilles (paragraphe « Corpus citable » plus haut) : voici sa fiche Zenodo.</p>
+<p class="rs-citation">Amiot, Anibal Edelberto (2026). Corpus de 256 grilles unifiées 12×12 (tricolore et lecture binaire) — La Livrée d'Hermès  (version 1.0). Zenodo. https://doi.org/10.5281/zenodo.24396535</p>
+<dl class="rs-citer">
+<dt>Auteur</dt><dd>Anibal Edelberto Amiot</dd>
+<dt>Titre</dt><dd>Corpus de 256 grilles unifiées 12×12 (tricolore et lecture binaire) — La Livrée d'Hermès</dd>
+<dt>Version</dt><dd>1.0</dd>
+<dt>DOI de la version</dt><dd><a href="https://doi.org/10.5281/zenodo.24396535">doi:10.5281/zenodo.24396535</a></dd>
+<dt>Licence</dt><dd>CC BY-NC 4.0</dd>
+<dt>Date de dépôt</dt><dd><time datetime="2026-11-20">20 novembre 2026</time></dd>
+</dl>
+<details class="rs-export"><summary>Exporter la citation (BibTeX, RIS)</summary>
+<pre class="rs-bibtex" lang="en">@misc{amiot2026_zenodo24396535,
+  author = {Amiot, Anibal Edelberto},
+  title = {{Corpus de 256 grilles unifiées 12×12 (tricolore et lecture binaire) — La Livrée d'Hermès}},
+  year = {2026},
+  month = {11},
+  version = {1.0},
+  publisher = {Zenodo},
+  doi = {10.5281/zenodo.24396535},
+  url = {https://doi.org/10.5281/zenodo.24396535}
+}</pre>
+<pre class="rs-ris" lang="en">TY  - GEN
+AU  - Amiot, Anibal Edelberto
+TI  - Corpus de 256 grilles unifiées 12×12 (tricolore et lecture binaire) — La Livrée d'Hermès
+PY  - 2026
+DA  - 2026/11/20
+ET  - 1.0
+PB  - Zenodo
+DO  - 10.5281/zenodo.24396535
+UR  - https://doi.org/10.5281/zenodo.24396535
+ER  - </pre>
+</details>
+<p class="rs-meta">Données de la fiche Zenodo relevée le 18 décembre 2026.</p>
+</div>
+<!-- @citer:end -->
+
+  </main>
+<!-- @main:end -->
+<!-- @navtiles:start — engendré depuis scripts/nav-tiles.js, ne pas éditer ici (voir scripts/build-header.js) -->
+<div class="note">
+    <div class="nav-tiles nav-tiles-accueil nav-fixes">
+      <a class="nav-tile" href="../../de/"><img class="nav-tile-icon" src="../../assets/nav-icons/accueil.png" alt="" width="72" height="72" loading="lazy"><span class="nav-tile-body"><span class="nav-tile-label">Startseite</span><span class="nav-tile-excerpt">Das Buch, seine Tafeln und alle Werkzeuge.</span></span></a>
+      <a class="nav-tile" href="../../articles.html" hreflang="fr"><img class="nav-tile-icon" src="../../assets/nav-icons/articles.png" alt="" width="72" height="72" loading="lazy"><span class="nav-tile-body"><span class="nav-tile-label">Artikel <span class="lien-langue">(auf Französisch)</span></span><span class="nav-tile-excerpt">Überlegungen und Forschung rund um La Livrée d'Hermès.</span></span></a>
+    </div>
+
+    <div class="footer-caduceus">
+      <picture><source srcset="../../assets/logo-caducee-fixe.png" media="(prefers-reduced-motion: reduce)"><img src="../../assets/logo-caducee.gif" alt="La Livrée d'Hermès" width="420" height="594" loading="lazy"></picture>
+    </div>
+    <a class="site-nav-btn" href="https://anibal-amiot.com/de/support/" style="display:inline-block; margin:14px 0;" title="Unterstützen Sie La Livrée d'Hermès zu einem Preis Ihrer Wahl: Alles ist frei unter CC BY-NC 4.0; Ihre Unterstützung finanziert die Fortsetzung des Projekts.">Das Projekt unterstützen</a>
+
+    <nav class="nav-categories" aria-label="Seiten der Website">
+      <details class="nav-cat" open>
+        <summary><span class="nav-cat-titre">Galerien</span><span class="nav-cat-nombre">3</span></summary>
+        <ul>
+          <li><a href="../../de/animations/"><span class="nav-cat-label">Animationsgalerie</span><span class="nav-cat-texte">Die Animationen der Hintergrundkollektionen in sechs Gruppen: ansehen, in der Vorschau prüfen und als MP4 herunterladen.</span></a></li>
+          <li><a href="../../de/two-colour-gallery/"><span class="nav-cat-label">Zweifarbige Galerie</span><span class="nav-cat-texte">142 zweifarbige Muster, von den Achsen erzeugt und auf dem Würfel geschlossen — Lesekörnung, Parkettierung, Export.</span></a></li>
+          <li><a href="../../de/three-colour-gallery/" aria-current="page"><span class="nav-cat-label">Dreifarbige Galerie</span><span class="nav-cat-texte">Vereinheitlichte Muster, durch Mischen von Tönen erzeugt — wählen Sie ein Motiv, um seine Parkettierung zu sehen.</span></a></li>
+        </ul>
+      </details>
+      <details class="nav-cat">
+        <summary><span class="nav-cat-titre">Animationen</span><span class="nav-cat-nombre">3</span></summary>
+        <ul>
+          <li><a href="../../de/animations/"><span class="nav-cat-label">Animationsgalerie</span><span class="nav-cat-texte">Die Animationen der Hintergrundkollektionen in sechs Gruppen: ansehen, in der Vorschau prüfen und als MP4 herunterladen.</span></a></li>
+          <li><a href="../../de/wallpapers/"><span class="nav-cat-label">Umzug</span><span class="nav-cat-texte">Der Umzug reiht die Muster im Vollbild aneinander, im Rhythmus des Klangs oder mit einstellbarem Timer: Kategorie wählen, dann starten.</span></a></li>
+          <li><a href="../../de/see-your-music/"><span class="nav-cat-label">Die eigene Musik sehen</span><span class="nav-cat-texte">Wählen Sie ein Stück, eine Datei oder das Mikrofon: Die Seite sucht das Muster von La Livrée d’Hermès, dessen Spektrum dem des Klangs am nächsten kommt.</span></a></li>
+        </ul>
+      </details>
+      <details class="nav-cat">
+        <summary><span class="nav-cat-titre">Ziehungen und Drucke</span><span class="nav-cat-nombre">4</span></summary>
+        <ul>
+          <li><a href="../../de/i-ging-orakel/"><span class="nav-cat-label">Yijing-Ziehung</span><span class="nav-cat-texte">Ziehen Sie zufällig ein Hexagramm und entdecken Sie sein Quadrat, oder durchstöbern Sie das Schachbrett der 64 Wandlungen.</span></a></li>
+          <li><a href="../../de/360-layers/"><span class="nav-cat-label">360 Schichten</span><span class="nav-cat-texte">Ziehen Sie druckfertige Schichten und laden Sie sie herunter.</span></a></li>
+          <li><a href="../../de/downloads/"><span class="nav-cat-label">SVG-Muster</span><span class="nav-cat-texte">Laden Sie die Druckschichten in 4 Kategorien von Strichkombinationen als SVG herunter.</span></a></li>
+          <li><a href="../../de/hexagramme/"><span class="nav-cat-label">Hexagramme</span><span class="nav-cat-texte">Die 64 Hexagramme des Yijing: Urteil, Trigramme und magisches Quadrat zu jedem.</span></a></li>
+        </ul>
+      </details>
+      <details class="nav-cat">
+        <summary><span class="nav-cat-titre">Kreativwerkzeuge</span><span class="nav-cat-nombre">8</span></summary>
+        <ul>
+          <li><a href="../../de/create-a-pattern/"><span class="nav-cat-label">Ein Muster erstellen</span><span class="nav-cat-texte">Setzen Sie Ihre eigenen Textilmuster aus den 60 Bildern des Yijing zusammen.</span></a></li>
+          <li><a href="../../de/two-colour-patterns/"><span class="nav-cat-label">Zweifarbige Muster</span><span class="nav-cat-texte">Setzen Sie eine 12×12-Zelle zusammen, sechs Ebenen, jede mit eigener Familie und Tönung.</span></a></li>
+          <li><a href="../../creation-bicolore-v2.html" hreflang="fr"><span class="nav-cat-label">Zweifarbige Muster v2 <span class="lien-langue">(auf Französisch)</span></span><span class="nav-cat-texte">Die zweite Diagonalteilung (YA/AY), Vokabular und Halbverschiebungsstatus — neben dem Werkzeug v1.</span></a></li>
+          <li><a href="../../de/encoder/"><span class="nav-cat-label">Kodierer</span><span class="nav-cat-texte">Geometrische steganographische Kodierung mit doppeltem Referenten, Henkelkreuz und Jacquard.</span></a></li>
+          <li><a href="../../carter-demo.html" hreflang="fr"><span class="nav-cat-label">Carter Random <span class="lien-langue">(auf Französisch)</span></span><span class="nav-cat-texte">Interaktive Demo: das Gitter und die aus dem Schlüssel abgeleiteten Referenten.</span></a></li>
+          <li><a href="../../de/unified-patterns/"><span class="nav-cat-label">Unified Patterns</span><span class="nav-cat-texte">Die 64 Hexagramm-Muster, anpassbar und in hoher Auflösung herunterladbar.</span></a></li>
+          <li><a href="../../de/chladni/"><span class="nav-cat-label">Kymatik</span><span class="nav-cat-texte">Die Parkettierung, deren Raumfrequenz dem Klang, den Sie erzeugen, am nächsten kommt.</span></a></li>
+          <li><a href="../../de/tools/"><span class="nav-cat-label">Werkzeuge</span><span class="nav-cat-texte">Alle interaktiven Werkzeuge der Website an einem Ort.</span></a></li>
+        </ul>
+      </details>
+      <details class="nav-cat">
+        <summary><span class="nav-cat-titre">Über das Projekt</span><span class="nav-cat-nombre">8</span></summary>
+        <ul>
+          <li><a href="../../de/book/"><span class="nav-cat-label">Die Abhandlung</span><span class="nav-cat-texte">Die Abhandlung und ihre übersetzten Ausgaben, die Hexagramme und das Lexikon.</span></a></li>
+          <li><a href="../../a-propos.html" hreflang="fr"><span class="nav-cat-label">Über uns <span class="lien-langue">(auf Französisch)</span></span><span class="nav-cat-texte">Der Autor und sein Buch, an der Kreuzung von Philosophie, Mathematik und angewandter Wissenschaft.</span></a></li>
+          <li><a href="../../de/lexicon/"><span class="nav-cat-label">Lexikon</span><span class="nav-cat-texte">Zehn Schlüsselbegriffe zum Verständnis von La Livrée d'Hermès.</span></a></li>
+          <li><a href="../../de/documentary-profile/"><span class="nav-cat-label">Dokumentationsprofil</span><span class="nav-cat-texte">Patente und 63 beim INPI eingetragene Geschmacksmuster, die die Quadrate der Ordnung 12 abdecken.</span></a></li>
+          <li><a href="../../de/contact/"><span class="nav-cat-label">Kontakt</span><span class="nav-cat-texte">Kontaktieren Sie den Autor für ein Projekt oder einen Auftrag für Muster und Textildrucke.</span></a></li>
+          <li><a href="../../de/support/"><span class="nav-cat-label">Unterstützen</span><span class="nav-cat-texte">Unterstützen Sie La Livrée d'Hermès zu einem Preis Ihrer Wahl: Die Website und ihre Inhalte bleiben frei.</span></a></li>
+          <li><a href="../../de/figures-and-sources/"><span class="nav-cat-label">Zahlen und Quellen</span><span class="nav-cat-texte">Jede Zahl der Website, das Skript, das sie reproduziert, und die Zeile, die es ausgibt.</span></a></li>
+          <li><a href="../../de/works/"><span class="nav-cat-label">Arbeiten</span><span class="nav-cat-texte">Hinterlegungen, Code und eingereichte Beiträge, jeweils mit Zeitstempel und offen zugänglich.</span></a></li>
+        </ul>
+      </details>
+    </nav>
+
+    <div class="center-logo-slot center-logo-slot-bottom">
+      <picture><source srcset="../../assets/logo-static-fixe.png" media="(prefers-reduced-motion: reduce)"><img src="../../assets/logo-static.gif" alt="La Livrée d'Hermès" width="176" height="176" loading="lazy"></picture>
+    </div>
+
+    <div class="credit-line">
+      <span>© <span id="credit-year">2026</span> Anibal Edelberto Amiot — CC BY-NC 4.0</span>
+      <span class="credit-sep">·</span>
+      <span>In Zusammenarbeit mit Claude entstanden</span>
+    </div>
+
+    <div class="footer-title-logo">
+      <img src="../../assets/title-logo-footer.png" alt="La Livrée d'Hermès" width="264" height="65" loading="lazy">
+    </div>
+  </div>
+<!-- @navtiles:end -->
+
+</div>
+
+<script src="../../assets/calque-engine.js"></script>
+<script src="../../assets/familles-unifiees.js"></script>
+<script>
+let DATA = null;
+const DEFAULT_PALETTE = { V:'#662d91', M:'#ee2a7b', O:'#fbb040' };
+let PALETTE = Object.assign({}, DEFAULT_PALETTE);
+let colorMode = 'multi'; // 'multi' = palette d'origine à 3 teintes (défaut, inchangé) ; 'mono' = teinte médiane dérivée
+// Teinte médiane par défaut du mode Monochrome, calibrée sur mesure réelle des images
+// sources de la charte Unified Patterns (identique à fonds-ecran.html) — distincte de
+// DEFAULT_PALETTE.O, qui reste la teinte "O" du mode Multicolore d'origine.
+const DEFAULT_MONO_HUE = '#db694c';
+let LAYER_OF = null;
+
+// Fermeture sur le cube (Théorèmes 3 et 4 de la note « A Half-Shift
+// Criterion on Three-Colour 12×12 Grids... »), calculée à l'affichage — rien
+// n'est stocké par motif. TYPE_DE_FAMILLE est le type (yang/yang-mut) de
+// chacune des familles utilisées par cette galerie ; null = famille non
+// admissible (Théorème 2), pas de badge. Mêmes valeurs, mêmes clés que
+// data/paires_1770_v1.json (tools/generate_table_pavage.py), reformatées
+// dans la convention fam de cette page (sans le découpage par nature : les
+// deux couches d'une entrée de cette galerie viennent toujours de la même
+// famille, donc le type se lit une fois, pas par couche).
+const TYPE_DE_FAMILLE = {
+  'bases': null,                    // regroupe les 4 axes, pas une famille (voir note) — non utilisé par entries actuellement
+  'par2:yang+yang_mut': null,
+  'par2:yang+yin_mut': 'yang',
+  'par2:yin+yang': 'yang',
+  'par2:yin+yang_mut': 'yang-mut',
+  'par2:yin+yin_mut': null,
+  'par2:yin_mut+yang_mut': 'yang-mut',
+  'par3:sans_yang': 'yang-mut',
+  'par3:sans_yang_mut': 'yang',
+  'par3:sans_yin': null,
+  'par3:sans_yin_mut': null,
+  'par4': null,
+};
+function closingSet(typeA, typeB){
+  if(!typeA || !typeB) return null;
+  if(typeA === typeB) return typeA === 'yang' ? 'ALL' : 'NONE';
+  return typeA === 'yang-mut' ? [0,2,16,18] : [45,47,61,63];
+}
+function fermetureDe(fam, n){
+  // Les deux couches d'une entrée de cette galerie viennent toujours de la
+  // même famille : typeA = typeB = type(fam), donc le Théorème 3 s'applique
+  // (fermeture constante sur les 64 indices) — closingSet() est cependant la
+  // même fonction que pour la page de création (Théorème 4) ; si des entrées
+  // inter-familles s'ajoutent un jour à cette galerie, seul l'appel change.
+  const s = closingSet(TYPE_DE_FAMILLE[fam], TYPE_DE_FAMILLE[fam]);
+  if(s === null) return null;       // non défini : pas de badge, pas une absence de fermeture
+  if(s === 'ALL') return true;
+  if(s === 'NONE') return false;
+  return s.includes(n);
+}
+
+// ---------- dérivation des teintes (identique à fonds-ecran.html) ----------
+function hexToRgb(hex){
+  hex = hex.replace('#','');
+  return [parseInt(hex.substr(0,2),16), parseInt(hex.substr(2,2),16), parseInt(hex.substr(4,2),16)];
+}
+function rgbToHex(r,g,b){
+  const c = v => Math.max(0,Math.min(255,Math.round(v))).toString(16).padStart(2,'0');
+  return '#'+c(r)+c(g)+c(b);
+}
+function rgbToHsl(r,g,b){
+  r/=255; g/=255; b/=255;
+  const mx=Math.max(r,g,b), mn=Math.min(r,g,b);
+  let h,s,l=(mx+mn)/2;
+  if(mx===mn){ h=s=0; }
+  else{
+    const d=mx-mn;
+    s = l>0.5 ? d/(2-mx-mn) : d/(mx+mn);
+    switch(mx){
+      case r: h=(g-b)/d+(g<b?6:0); break;
+      case g: h=(b-r)/d+2; break;
+      case b: h=(r-g)/d+4; break;
+    }
+    h/=6;
+  }
+  return [h,s,l];
+}
+function hslToRgb(h,s,l){
+  let r,g,b;
+  if(s===0){ r=g=b=l; }
+  else{
+    const hue2rgb=(p,q,t)=>{
+      if(t<0) t+=1; if(t>1) t-=1;
+      if(t<1/6) return p+(q-p)*6*t;
+      if(t<1/2) return q;
+      if(t<2/3) return p+(q-p)*(2/3-t)*6;
+      return p;
+    };
+    const q = l<0.5 ? l*(1+s) : l+s-l*s;
+    const p = 2*l-q;
+    r=hue2rgb(p,q,h+1/3); g=hue2rgb(p,q,h); b=hue2rgb(p,q,h-1/3);
+  }
+  return [r*255,g*255,b*255];
+}
+function adjustLightness(hex, delta){
+  const [r,g,b] = hexToRgb(hex);
+  let [h,s,l] = rgbToHsl(r,g,b);
+  l = Math.max(0, Math.min(1, l+delta));
+  const [r2,g2,b2] = hslToRgb(h,s,l);
+  return rgbToHex(r2,g2,b2);
+}
+function hueOf(hex){
+  const [r,g,b] = hexToRgb(hex);
+  return rgbToHsl(r,g,b)[0];
+}
+function rotateHue(hex, deltaHue){
+  const [r,g,b] = hexToRgb(hex);
+  let [h,s,l] = rgbToHsl(r,g,b);
+  h = (h + deltaHue + 1) % 1;
+  const [r2,g2,b2] = hslToRgb(h,s,l);
+  return rgbToHex(r2,g2,b2);
+}
+function applySingleHue(pickedHex){
+  const mauve = adjustLightness(pickedHex, +0.20);
+  const rose  = adjustLightness(pickedHex, -0.20);
+  PALETTE = { V: mauve, M: rose, O: pickedHex };
+}
+function applyTintRotation(pickedHex){
+  const deltaHue = hueOf(pickedHex) - hueOf(DEFAULT_PALETTE.O);
+  PALETTE = {
+    V: rotateHue(DEFAULT_PALETTE.V, deltaHue),
+    M: rotateHue(DEFAULT_PALETTE.M, deltaHue),
+    O: rotateHue(DEFAULT_PALETTE.O, deltaHue),
+  };
+}
+function refreshPalette(){
+  const picked = document.getElementById('tintPicker').value;
+  if(colorMode==='multi') applyTintRotation(picked);
+  else applySingleHue(picked);
+}
+
+function traitsFromChrono(n){
+  const col = n % 8, row = Math.floor(n/8);
+  const bitsCol = [col&1,(col>>1)&1,(col>>2)&1];
+  const bitsRow = [row&1,(row>>1)&1,(row>>2)&1];
+  return bitsCol.concat(bitsRow);
+}
+function hexagramGrid(n, gridA, gridB){
+  const traits = traitsFromChrono(n);
+  const grid = [];
+  for(let r=0;r<12;r++){
+    const rowArr=[];
+    for(let c=0;c<12;c++){
+      const pos = LAYER_OF[r][c];
+      const bit = traits[pos-1];
+      rowArr.push(bit===1 ? gridA[r][c] : gridB[r][c]);
+    }
+    grid.push(rowArr);
+  }
+  return grid;
+}
+
+// C2 : orbites sous Γ = D4 (8 rotations/réflexions) × σ (demi-décalage, 2) × S3
+// (permutation des 3 teintes, 6) = 96 transformations. σ est le même demi-décalage que
+// celui de la note sous les stats ("grille et son décalé d'une demi-période") : sur les 512
+// grilles distinctes, il apparie chaque grille à une autre (512/2=256 pavages, déjà annoncé)
+// — ni D4 seul ni D4×S3 ne suffisent à retomber sur 128, il fallait bien σ en plus. Vérifié
+// hors-ligne sur les 512 grilles distinctes avant d'écrire ce code : exactement 128 orbites.
+function rot90(g){ const n=g.length, out=Array.from({length:n},()=>Array(n)); for(let r=0;r<n;r++) for(let c=0;c<n;c++) out[c][n-1-r]=g[r][c]; return out; }
+function flipH(g){ return g.map(row=>[...row].reverse()); }
+function shiftHalf(g){ const n=g.length, h=n/2, out=Array.from({length:n},()=>Array(n)); for(let r=0;r<n;r++) for(let c=0;c<n;c++) out[r][c]=g[(r+h)%n][(c+h)%n]; return out; }
+function permTint(g, perm){ return g.map(row=>row.map(v=>perm[v])); }
+const TINT_PERMS = [
+  {V:'V',M:'M',O:'O'}, {V:'V',M:'O',O:'M'}, {V:'M',M:'V',O:'O'},
+  {V:'M',M:'O',O:'V'}, {V:'O',M:'V',O:'M'}, {V:'O',M:'M',O:'V'},
+];
+function gridKey(g){ return g.map(r=>r.join('')).join(''); }
+function orbitTransforms(g){
+  const out = [];
+  for(const base of [g, shiftHalf(g)]){
+    let cur = base;
+    for(let i=0;i<4;i++){
+      out.push(cur, flipH(cur));
+      cur = rot90(cur);
+    }
+  }
+  const withTints = [];
+  for(const d of out) for(const p of TINT_PERMS) withTints.push(permTint(d, p));
+  return withTints; // 2*8*6 = 96
+}
+function canonicalKey(g){
+  let best = null;
+  for(const t of orbitTransforms(g)){
+    const k = gridKey(t);
+    if(best===null || k<best) best = k;
+  }
+  return best;
+}
+
+function drawTile(canvas, grid, size){
+  size = size || 96;
+  const ctx = canvas.getContext('2d');
+  canvas.width = size; canvas.height = size;
+  const cell = size/12;
+  for(let r=0;r<12;r++){
+    for(let c=0;c<12;c++){
+      ctx.fillStyle = PALETTE[grid[r][c]];
+      ctx.fillRect(c*cell, r*cell, cell+0.6, cell+0.6);
+    }
+  }
+}
+
+// Pavage : répète le motif (sans marge) plusieurs fois pour montrer l'effet tissé continu,
+// comme la tessellation de la page Unified Patterns.
+function drawPaved(canvas, grid, repeats){
+  repeats = repeats || 4;
+  const tileSize = 144;
+  const size = tileSize * repeats;
+  const ctx = canvas.getContext('2d');
+  canvas.width = size; canvas.height = size;
+  const cell = tileSize/12;
+  for(let ty=0; ty<repeats; ty++){
+    for(let tx=0; tx<repeats; tx++){
+      const ox = tx*tileSize, oy = ty*tileSize;
+      for(let r=0;r<12;r++){
+        for(let c=0;c<12;c++){
+          ctx.fillStyle = PALETTE[grid[r][c]];
+          ctx.fillRect(ox+c*cell, oy+r*cell, cell+0.6, cell+0.6);
+        }
+      }
+    }
+  }
+}
+
+const catLabel = {bases:'Basen', par2:'Je 2', par3:'Je 3', par4:'Je 4'};
+function famLabel(fam){
+  const parts = fam.split(':');
+  if(parts.length===1) return catLabel[parts[0]] || parts[0];
+  return catLabel[parts[0]] + ' — ' + parts[1].replace('sans_','Ohne ').replace('+',' + ').replace(/yang_mut/g,'Yang mut.').replace(/yin_mut/g,'Yin mut.').replace(/\byang\b/g,'Yang').replace(/\byin\b/g,'Yin');
+}
+function subLabel(s){
+  return {yang:'Yang', yang_mut:'Yang mut.', yin:'Yin', yin_mut:'Yin mut.'}[s] || s;
+}
+
+const cats = ['all','bases','par2','par3'];
+const controls = document.getElementById('controls');
+let currentFilterCat = 'all';
+function buildControls(){
+  cats.forEach(cat=>{
+    const btn = document.createElement('button');
+    btn.textContent = cat==='all' ? 'Alle (' + DATA.entries.length + ')' : catLabel[cat] + ' (' + DATA.entries.filter(e=>e[0].split(':')[0]===cat).length + ')';
+    btn.dataset.cat = cat;
+    if(cat==='all') btn.classList.add('active');
+    btn.onclick = ()=>{
+      document.querySelectorAll('#controls button').forEach(b=>b.classList.remove('active'));
+      btn.classList.add('active');
+      currentFilterCat = cat;
+      render(cat);
+    };
+    controls.appendChild(btn);
+  });
+}
+
+// C3 : filtre par k² (fréquence spatiale dominante), à côté du filtre par famille —
+// combinés (ET logique) dans render(). Les boutons sont construits une fois ENTRY_K2 connu.
+const k2Controls = document.getElementById('k2Controls');
+function buildK2Filter(){
+  const distinct = [...new Set(ENTRY_K2)].sort((a,b)=>a-b);
+  const allBtn = document.createElement('button');
+  allBtn.textContent = 'k²: alle';
+  allBtn.classList.add('active');
+  allBtn.onclick = ()=>{
+    document.querySelectorAll('#k2Controls button').forEach(b=>b.classList.remove('active'));
+    allBtn.classList.add('active');
+    filterK2 = 'all';
+    render(currentFilterCat);
+  };
+  k2Controls.appendChild(allBtn);
+  distinct.forEach(k2=>{
+    const count = ENTRY_K2.filter(v=>v===k2).length;
+    const btn = document.createElement('button');
+    btn.textContent = 'k²=' + k2 + ' (' + count + ')';
+    btn.onclick = ()=>{
+      document.querySelectorAll('#k2Controls button').forEach(b=>b.classList.remove('active'));
+      btn.classList.add('active');
+      filterK2 = k2;
+      render(currentFilterCat);
+    };
+    k2Controls.appendChild(btn);
+  });
+}
+
+const galleryEl = document.getElementById('gallery');
+const pavedCanvas = document.getElementById('pavedCanvas');
+const pavedInfo = document.getElementById('pavedInfo');
+let currentEntries = [];
+let currentEntriesOrigIdx = []; // même longueur que currentEntries : index d'origine dans DATA.entries, pour retrouver son k² dans ENTRY_K2 après filtrage
+let ENTRY_K2 = []; // C3 : k² par entrée de DATA.entries (même index), calculé une fois DATA chargé
+let ENTRY_ORBIT = []; // C2 : numéro d'orbite (1..128) par entrée de DATA.entries, même index
+let filterK2 = 'all';
+function k2AtPos(idx){ return ENTRY_K2[currentEntriesOrigIdx[idx]]; }
+function orbitAtPos(idx){ return ENTRY_ORBIT[currentEntriesOrigIdx[idx]]; }
+
+function entryLabel(fam, subA, subB, n){
+  return famLabel(fam) + ' · ' + subLabel(subA) + '/' + subLabel(subB) + ' · N°' + n;
+}
+
+let selectedIdx = 0;
+document.addEventListener('DOMContentLoaded', ()=>{
+  const champ = document.getElementById('codeInverse'), msg = document.getElementById('codeInverseMsg');
+  document.getElementById('codeInverseBtn').addEventListener('click', ()=>{
+    const code = champ.value.trim();
+    if(!/^[01]{9}$/.test(code)){ msg.textContent = 'Neun Ziffern 0 oder 1 erwartet.'; return; }
+    fiches().then(({F, parCode})=>{
+      const p = parCode.get(code);
+      const idx = p ? currentEntries.findIndex(([fam, sa, sb, n])=> F.galerie[fam+'|'+sa+'|'+n] === p.id) : -1;
+      if(idx < 0){ msg.textContent = 'Dieser Code ergibt in der angezeigten Auswahl kein Muster.'; return; }
+      msg.textContent = ''; selectEntry(idx);
+      const tuile = document.querySelector('.tile[data-idx="'+idx+'"]'); if(tuile) tuile.scrollIntoView({block:'nearest'});
+    });
+  });
+});
+// Les fiches calculées (data/patterns-unifies-fiches.json, tools/fiches_unifies.py) : hexagramme (les deux numéros), complément, code à 9 bits, forme. Chargées au premier motif choisi.
+let FICHES = null;
+function fiches(){
+  if(!FICHES) FICHES = fetch('../../data/patterns-unifies-fiches.json').then(r=>r.json()).then(F=>({F, parId:new Map(F.patterns.map(p=>[p.id,p])), parCode:new Map(F.patterns.map(p=>[p.code9,p]))}));
+  return FICHES;
+}
+function ficheDe(fam, subA, n){ return fiches().then(({F, parId})=> parId.get(F.galerie[fam+'|'+subA+'|'+n])); }
+function selectEntry(idx){
+  selectedIdx = idx;
+  document.querySelectorAll('.tile').forEach(t=> t.classList.toggle('selected', +t.dataset.idx===idx));
+  const [fam, subA, subB, n] = currentEntries[idx];
+  const gridA = DATA.families[fam][subA];
+  const gridB = DATA.families[fam][subB];
+  const grid = hexagramGrid(n, gridA, gridB);
+  drawPaved(pavedCanvas, grid);
+  const ferme = fermetureDe(fam, n);
+  const badge = ferme === null ? '' :
+    ferme ? ' — <span style="color:var(--gold);">schließt auf dem Würfel</span>'
+          : ' — <span style="color:var(--dim);">schließt nicht auf dem Würfel</span>';
+  const k2 = k2AtPos(idx);
+  const k2Badge = k2 === undefined ? '' : ' — k²=' + k2;
+  const orbit = orbitAtPos(idx);
+  const orbitBadge = orbit === undefined ? '' : ' — Bahn Nr. ' + orbit + '/128';
+  ficheDe(fam, subA, n).then(p=>{
+    if(!p || selectedIdx!==idx) return;
+    document.getElementById('pavedFiche').innerHTML = 'Hexagramm Nr. ' + p.n + ' (King Wen ' + p.king_wen + ') — ' + p.nom + ' · Komplement: Nr. ' + p.complement.n + ' (King Wen ' + p.complement.king_wen + '), dasselbe Muster, zwei vertauschte Farbtöne, das heißt um eine halbe Periode verschoben · Code ' + p.code9 + ' · Form ' + p.forme + '/128';
+  });
+  pavedInfo.innerHTML = '<b>' + famLabel(fam) + '</b>' + (window.FamillesUnifiees.uneSeuleBaseYang(fam) ? ' (nur eine Yang-Basis)' : '') + ' — ' + subLabel(subA) + ' / ' + subLabel(subB) + ' — Hexagramm Nr. ' + n + badge + k2Badge + orbitBadge;
+}
+
+// Redessine les canvases existants avec la PALETTE courante, sans reconstruire le DOM
+// ni perdre la sélection (contrairement à render(), qui reconstruit tout depuis zéro).
+function redrawAll(){
+  document.querySelectorAll('#gallery .tile').forEach(tile=>{
+    const idx = +tile.dataset.idx;
+    const [fam, subA, subB, n] = currentEntries[idx];
+    const grid = hexagramGrid(n, DATA.families[fam][subA], DATA.families[fam][subB]);
+    drawTile(tile.querySelector('canvas'), grid, 64);
+  });
+  if(currentEntries.length) selectEntry(selectedIdx);
+}
+
+function render(filterCat){
+  galleryEl.innerHTML = '';
+  currentEntries = [];
+  currentEntriesOrigIdx = [];
+  DATA.entries.forEach((entry, origIdx)=>{
+    const [fam] = entry;
+    if(filterCat!=='all' && fam.split(':')[0]!==filterCat) return;
+    if(filterK2!=='all' && ENTRY_K2[origIdx]!==filterK2) return;
+    currentEntries.push(entry);
+    currentEntriesOrigIdx.push(origIdx);
+  });
+  const frag = document.createDocumentFragment();
+  currentEntries.forEach(([fam, subA, subB, n], idx)=>{
+    const gridA = DATA.families[fam][subA];
+    const gridB = DATA.families[fam][subB];
+    const grid = hexagramGrid(n, gridA, gridB);
+    const ferme = fermetureDe(fam, n);
+    const tile = document.createElement('div');
+    tile.className = 'tile' + (ferme ? ' ferme' : '');
+    tile.dataset.idx = idx;
+    tile.title = entryLabel(fam, subA, subB, n) + (ferme === null ? '' : ferme ? ' — schließt auf dem Würfel' : ' — schließt nicht auf dem Würfel');
+    const canvas = document.createElement('canvas');
+    canvas.setAttribute('role', 'img');
+    canvas.setAttribute('aria-label', entryLabel(fam, subA, subB, n));
+    drawTile(canvas, grid, 64);
+    tile.appendChild(canvas);
+    tile.addEventListener('click', ()=> selectEntry(idx));
+    frag.appendChild(tile);
+  });
+  galleryEl.appendChild(frag);
+  if(currentEntries.length) selectEntry(0);
+}
+const btnColorMode = document.getElementById('btnColorMode');
+const tintPicker = document.getElementById('tintPicker');
+btnColorMode.onclick = ()=>{
+  colorMode = colorMode==='mono' ? 'multi' : 'mono';
+  btnColorMode.textContent = colorMode==='mono' ? 'Mehrfarbig' : 'Einfarbig';
+  btnColorMode.classList.toggle('active', colorMode==='mono');
+  refreshPalette();
+  redrawAll();
+};
+tintPicker.oninput = ()=>{ refreshPalette(); redrawAll(); };
+
+// ---------- export SVG (cellule seule / pavage complet), compatible Inkscape ----------
+// Contrairement aux motifs "ligne" d'unified-patterns.html, les patterns de cette galerie
+// sont de simples grilles 12x12 de couleurs (DATA.families) : le SVG le plus fidèle et le
+// plus propre à éditer sous Inkscape est donc généré directement depuis cette grille
+// (un <rect> par cellule), plutôt qu'en réutilisant l'extraction de tracés d'360-calques.html
+// (utile pour des motifs vectoriels complexes, pas pour une grille de couleurs plates).
+function slug(s){ return String(s).toLowerCase().replace(/[^a-z0-9]+/g,'-').replace(/^-+|-+$/g,''); }
+
+function motifSvgMarkup(grid, repeats){
+  repeats = repeats || 1;
+  const cell = 12, tile = cell*12, size = tile*repeats;
+  let rects = '';
+  for(let ty=0; ty<repeats; ty++){
+    for(let tx=0; tx<repeats; tx++){
+      const ox = tx*tile, oy = ty*tile;
+      for(let r=0;r<12;r++){
+        for(let c=0;c<12;c++){
+          rects += `<rect x="${(ox+c*cell).toFixed(2)}" y="${(oy+r*cell).toFixed(2)}" width="${(cell+0.5).toFixed(2)}" height="${(cell+0.5).toFixed(2)}" fill="${PALETTE[grid[r][c]]}"/>\n`;
+        }
+      }
+    }
+  }
+  return `<?xml version="1.0" encoding="UTF-8" standalone="no"?>\n<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="${size}" height="${size}" viewBox="0 0 ${size} ${size}" version="1.1">\n${rects}</svg>\n`;
+}
+
+function downloadSvgString(svgString, filename){
+  const blob = new Blob([svgString], { type: 'image/svg+xml' });
+  const url = URL.createObjectURL(blob);
+  const a = document.createElement('a');
+  a.href = url; a.download = filename;
+  document.body.appendChild(a); a.click(); document.body.removeChild(a);
+  URL.revokeObjectURL(url);
+}
+
+function currentSelection(){
+  const [fam, subA, subB, n] = currentEntries[selectedIdx];
+  const grid = hexagramGrid(n, DATA.families[fam][subA], DATA.families[fam][subB]);
+  return { grid, fam, subA, subB, n };
+}
+
+document.getElementById('btnDlCellSvg').addEventListener('click', ()=>{
+  const { grid, fam, subA, subB, n } = currentSelection();
+  downloadSvgString(motifSvgMarkup(grid, 1), `motif-${slug(fam)}-${slug(subA)}-${slug(subB)}-hex${n}.svg`);
+});
+document.getElementById('btnDlPavedSvg').addEventListener('click', ()=>{
+  const { grid, fam, subA, subB, n } = currentSelection();
+  downloadSvgString(motifSvgMarkup(grid, 4), `pavage-${slug(fam)}-${slug(subA)}-${slug(subB)}-hex${n}-x4.svg`);
+});
+
+// C4 : export grille.png/grille.json, même moteur qu'360-calques.html (A4) — grid est déjà
+// la grille 12x12 de lettres de teinte (V/M/O) reconstruite par hexagramGrid, jamais une
+// relecture du SVG.
+document.getElementById('btnDlGridPng').addEventListener('click', async ()=>{
+  const { grid, fam, subA, subB, n } = currentSelection();
+  const hexGrid = grid.map(row => row.map(letter => PALETTE[letter] || null));
+  const blob = await CalqueEngine.gridToPNG(hexGrid);
+  const url = URL.createObjectURL(blob);
+  const a = document.createElement('a');
+  a.href = url; a.download = `grille-${slug(fam)}-${slug(subA)}-${slug(subB)}-hex${n}.png`;
+  document.body.appendChild(a); a.click(); document.body.removeChild(a);
+  URL.revokeObjectURL(url);
+});
+document.getElementById('btnDlGridJson').addEventListener('click', ()=>{
+  const { grid, fam, subA, subB, n } = currentSelection();
+  const json = CalqueEngine.gridToJSON({
+    ordre: grid.length,
+    niveaux: traitsFromChrono(n).map(bit => bit ? 'yang' : 'yin'),
+    hexagramme: { chrono: n, famille: fam, natureA: subA, natureB: subB },
+    cases: grid,
+  });
+  const blob = new Blob([json], { type: 'application/json' });
+  const url = URL.createObjectURL(blob);
+  const a = document.createElement('a');
+  a.href = url; a.download = `grille-${slug(fam)}-${slug(subA)}-${slug(subB)}-hex${n}.json`;
+  document.body.appendChild(a); a.click(); document.body.removeChild(a);
+  URL.revokeObjectURL(url);
+});
+
+Promise.all([
+  fetch('../../data/fonds_ecran_v1.json').then(r => r.json()),
+  import('../../assets/spatial-k2.mjs'),
+]).then(([data, { k2OfLetterGrid }]) => {
+  DATA = data;
+  LAYER_OF = DATA.layerOf;
+  // Les 1 024 entrées ne dessinent que 512 grilles distinctes : k² et la clé canonique se
+  // calculent une fois par grille (mémo par gridKey), pas une fois par entrée.
+  const MEMO_K2 = new Map(), MEMO_CANON = new Map();
+  ENTRY_K2 = DATA.entries.map(([fam, subA, subB, n]) => {
+    const grid = hexagramGrid(n, DATA.families[fam][subA], DATA.families[fam][subB]);
+    const gk = gridKey(grid);
+    if(!MEMO_K2.has(gk)) MEMO_K2.set(gk, k2OfLetterGrid(grid));
+    return MEMO_K2.get(gk);
+  });
+
+  // C2 : numéro d'orbite (1..128) par entrée, par la clé canonique (forme minimale en
+  // ordre lexicographique parmi les 96 transformées). Autocontrôle : le nombre d'orbites
+  // distinctes doit valoir 128 (échiquier vérifié — voir chiffres-et-sources.html).
+  const orbitIdOfKey = new Map();
+  ENTRY_ORBIT = DATA.entries.map(([fam, subA, subB, n]) => {
+    const grid = hexagramGrid(n, DATA.families[fam][subA], DATA.families[fam][subB]);
+    const gk = gridKey(grid);
+    if(!MEMO_CANON.has(gk)) MEMO_CANON.set(gk, canonicalKey(grid));
+    const key = MEMO_CANON.get(gk);
+    if(!orbitIdOfKey.has(key)) orbitIdOfKey.set(key, orbitIdOfKey.size + 1);
+    return orbitIdOfKey.get(key);
+  });
+  if(orbitIdOfKey.size !== 128){
+    console.error('Orbites sous Γ : ' + orbitIdOfKey.size + ' trouvées, 128 attendues.');
+  }
+
+  buildControls();
+  buildK2Filter();
+  render('all');
+});
+document.getElementById('credit-year').textContent = new Date().getFullYear();
+</script>
+<script src="../../assets/soutien-gate.js"></script>
+<script src="../../assets/share-widget.js"></script>
+<script src="../../assets/liste-clavier.js"></script>
+
+<!-- @footer:start — engendré depuis includes/, ne pas éditer ici (voir scripts/build-header.js) -->
+<footer class="site-footer">
+  <nav class="site-footer-nav" aria-label="Fußzeile">
+    <a href="../../de/">Startseite</a>
+    <a href="../../de/book/">Die Abhandlung</a>
+    <a href="../../de/lexicon/">Lexikon</a>
+    <a href="../../de/works/">Arbeiten</a>
+    <a href="../../research/" hreflang="en">Stand der Arbeiten (auf Englisch)</a>
+    <a href="../../de/tools/">Werkzeuge</a>
+    <a href="../../de/hexagramme/">Hexagramme</a>
+    <a href="../../motifs/" hreflang="en">Muster (auf Englisch)</a>
+    <a href="../../de/documentary-profile/">Über den Autor</a>
+    <a href="../../de/contact/">Kontakt</a>
+    <a href="../../de/support/">Das Projekt unterstützen</a>
+  </nav>
+  <p class="site-footer-agents">
+    <a href="https://anibal-amiot.com/llms.txt">llms.txt</a>
+    · <a href="https://anibal-amiot.com/sitemap.xml">sitemap.xml</a>
+    · <a href="https://anibal-amiot.com/robots.txt">robots.txt</a>
+    · <a href="https://anibal-amiot.com/de/figures-and-sources/">de/figures-and-sources/</a>
+    · <a href="https://anibal-amiot.com/de/works/">de/works/</a>
+    · <a href="https://anibal-amiot.com/de/lexicon/">de/lexicon/</a>
+    · <a href="https://anibal-amiot.com/pour-les-agents.html" hreflang="fr">pour-les-agents.html</a> (FR)
+  </p>
+  <p class="site-footer-licence">
+    Inhalte unter <a href="https://creativecommons.org/licenses/by-nc/4.0/" rel="license noopener" target="_blank">CC BY-NC 4.0</a>
+    · Code unter AGPL v3, kommerzielle Lizenz auf Anfrage
+    · <a href="https://doi.org/10.5281/zenodo.22722485" rel="noopener" target="_blank">DOI 10.5281/zenodo.22722485</a>
+    · Übersetzung durch KI erstellt — Korrekturen bitte über die <a href="../../de/contact/">Kontaktseite</a> (auf Französisch) melden
+    · <a href="../../licences.html" hreflang="fr">Lizenzen (auf Französisch)</a>
+  </p>
+</footer>
+<!-- @footer:end -->
+</body>
+</html>

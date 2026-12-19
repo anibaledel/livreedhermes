@@ -1,0 +1,944 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Ein symmetrisches Muster auf einem 12×12-Raster erzeugen: die 64 vereinheitlichten Muster der Hexagramme</title>
+<meta name="description" content="Wie man aus einem 12×12-Raster ein symmetrisches Muster macht: das Halbverschiebungskriterium, die 64 Muster der I-Ging-Hexagramme (vierfarbig, Parkettierung), anpassbar und herunterladbar.">
+<meta property="og:title" content="Ein symmetrisches Muster auf einem 12×12-Raster erzeugen: die 64 vereinheitlichten Muster der Hexagramme">
+<meta property="og:description" content="Wie man aus einem 12×12-Raster ein symmetrisches Muster macht: das Halbverschiebungskriterium, die 64 Muster der I-Ging-Hexagramme (vierfarbig, Parkettierung), anpassbar und herunterladbar.">
+<meta property="og:image" content="https://anibal-amiot.com/assets/title-logo-footer-og.png">
+<meta property="og:url" content="https://anibal-amiot.com/de/unified-patterns/">
+<meta property="og:type" content="website">
+<link rel="canonical" href="https://anibal-amiot.com/de/unified-patterns/">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Ein symmetrisches Muster auf einem 12×12-Raster erzeugen: die 64 vereinheitlichten Muster der Hexagramme">
+<meta name="twitter:description" content="Wie man aus einem 12×12-Raster ein symmetrisches Muster macht: das Halbverschiebungskriterium, die 64 Muster der I-Ging-Hexagramme (vierfarbig, Parkettierung), anpassbar und herunterladbar.">
+<meta name="twitter:image" content="https://anibal-amiot.com/assets/title-logo-footer-og.png">
+<style>
+  /* ===== Repris tel quel de tirage-livree-hermes.html (charte graphique du site) ===== */
+  *{box-sizing:border-box;}
+  html{ overflow-x:hidden; }
+  body{
+    margin:0;
+    background:var(--bg);
+    color:var(--white);
+    min-height:100vh;
+    overflow-x:hidden;
+  }
+  img, canvas, svg{ max-width:100%; }
+  .wrap{ max-width:1280px; margin:0 auto; padding:32px 24px 64px; }
+  header{
+    text-align:center;
+    margin-bottom:28px;
+    border-bottom:1px solid var(--line);
+    padding-bottom:20px;
+  }
+  header .eyebrow{
+    letter-spacing:.35em;
+    font-size:calc(11px + var(--fs-bump));
+    color:var(--red);
+    text-transform:uppercase;
+    font-family:Helvetica,Arial,sans-serif;
+  }
+  header h1{ font-weight:400; font-size:calc(30px + var(--fs-bump)); letter-spacing:.06em; margin:16px 0 8px; }
+  .book-intro{
+    max-width:56ch; margin:16px auto 0; color:var(--dim);
+    font-family:Helvetica,Arial,sans-serif; font-size:calc(11.5px + var(--fs-bump)); line-height:1.7;
+  }
+
+  .book-bar{
+    display:flex; align-items:center; justify-content:center; gap:14px; flex-wrap:wrap;
+    margin-top:16px; padding-top:16px; border-top:1px solid var(--line);
+    font-family:Helvetica,Arial,sans-serif;
+  }
+  .book-bar .flags{ display:flex; flex-wrap:wrap; justify-content:center; gap:6px; align-items:center; max-width:100%; }
+  .book-bar .flag-btn{
+    border:1px solid var(--line-strong); background:transparent; border-radius:3px;
+    width:30px; height:22px; display:flex; align-items:center; justify-content:center;
+    font-size:calc(14px + var(--fs-bump)); cursor:pointer; text-decoration:none; opacity:.4; filter:grayscale(60%);
+    transition:opacity .12s ease, border-color .12s ease;
+    color:var(--dim); /* sans ceci, un <a> sans couleur explicite hérite du bleu de lien
+                          par défaut du navigateur (#0000EE, 2.23:1 sur --bg) quand
+                          l'emoji drapeau se replie sur son glyphe texte (FR/GB/ES/TH) —
+                          quasi illisible. --dim (8.91:1), comme le .dl-label voisin. */
+  }
+  .book-bar .flag-btn.ready{ opacity:1; filter:none; }
+  .book-bar .flag-btn.ready:hover{ border-color:var(--gold); }
+  .book-bar .flag-btn:not(.ready){ cursor:default; }
+  .book-bar .dl-btn{
+    border:1px solid var(--line-strong); background:transparent; color:var(--dim);
+    font-size:calc(10.5px + var(--fs-bump)); letter-spacing:.08em; text-transform:uppercase; padding:8px 14px;
+    cursor:pointer; text-decoration:none; transition:border-color .12s ease, color .12s ease;
+  }
+  .book-bar .dl-btn:hover{ border-color:var(--gold); color:var(--gold); }
+  .book-bar .dl-group{ flex-wrap:wrap; justify-content:center; max-width:100%; box-sizing:border-box;
+    display:flex; align-items:center; gap:8px; border:1px solid var(--line); padding:7px 12px;
+  }
+  .book-bar .dl-label{ font-size:calc(10.5px + var(--fs-bump)); letter-spacing:.06em; text-transform:uppercase; color:var(--dim); }
+  .book-bar .dl-group a.dl-label{ text-decoration:none; cursor:pointer; transition:color .12s ease; }
+  .book-bar .dl-group a.dl-label:hover{ color:var(--gold); }
+  .dl-btn{
+    border:1px solid var(--line-strong); background:transparent; color:var(--dim);
+    font-size:calc(10.5px + var(--fs-bump)); letter-spacing:.08em; text-transform:uppercase; padding:9px 16px;
+    cursor:pointer; text-decoration:none; transition:border-color .12s ease, color .12s ease; display:inline-block;
+  }
+  .dl-btn:hover{ border-color:var(--gold); color:var(--gold); }
+
+  .layout{ display:grid; grid-template-columns:300px 1fr; gap:28px; align-items:start; }
+  @media (max-width:980px){ .layout{grid-template-columns:1fr;} }
+
+  .grid-panel{ background:var(--panel); border:1px solid var(--line); padding:18px; position:sticky; top:24px; }
+  .grid-head{ display:flex; justify-content:space-between; align-items:center; margin-bottom:12px; }
+  .grid-head .label{ font-size:calc(10px + var(--fs-bump)); letter-spacing:.14em; color:var(--dim); text-transform:uppercase; }
+  .axis-note{ font-size:calc(9.5px + var(--fs-bump)); color:var(--dim); line-height:1.5; margin-bottom:10px; }
+  .axis-note b{ color:var(--red); font-weight:400; }
+
+  .hexgrid{ display:grid; grid-template-columns:repeat(8,1fr); gap:4px; }
+  .cell{
+    aspect-ratio:1; background:#050505; border:1px solid var(--line);
+    cursor:pointer; display:flex; align-items:center; justify-content:center;
+    padding:3px; position:relative; overflow:hidden;
+    transition:border-color .12s ease, transform .12s ease;
+  }
+  .cell:hover{ border-color:var(--red); transform:translateY(-2px); }
+  .cell.active{ border-color:var(--red); box-shadow:0 0 0 1px var(--red); }
+  .cell .num{ position:absolute; top:2px; left:3px; font-size:calc(7px + var(--fs-bump)); color:var(--dim); z-index:1; }
+  .cell img{ width:100%; height:100%; object-fit:cover; display:block; }
+
+  .detail-outer{ background:var(--panel); border:1px solid var(--line); min-height:560px; padding:32px 36px; }
+
+  .empty-state{
+    display:flex; flex-direction:column; align-items:center; justify-content:flex-start;
+    min-height:496px; gap:24px;
+    color:var(--dim); font-size:calc(13px + var(--fs-bump));
+    text-align:center; line-height:1.7;
+  }
+  .empty-state img.empty-caduceus{ width:auto; height:200px; max-width:90%; opacity:.95; margin-top:0; }
+  @media (max-width:600px){ .empty-state img.empty-caduceus{ height:140px; } }
+
+  /* ===== bloc motif : couleur, agrandissement, texte, tessellation ===== */
+  .liseret{ border:1px solid var(--gold); padding:6px; }
+  .motif-color-row{ display:flex; align-items:center; gap:12px; margin-bottom:16px; flex-wrap:wrap; }
+  .motif-color-label{ font-size:calc(10.5px + var(--fs-bump)); letter-spacing:.08em; text-transform:uppercase; color:var(--dim); }
+  #motifColorInput{ width:44px; height:28px; border:1px solid var(--line-strong); background:transparent; cursor:pointer; padding:0; }
+  .motif-swatches{ display:flex; gap:6px; align-items:center; }
+  .motif-swatch{ width:22px; height:22px; border-radius:50%; border:1px solid var(--line); display:inline-block; }
+  .motif-swatch-tag{ font-size:calc(9px + var(--fs-bump)); color:var(--dim); text-transform:uppercase; letter-spacing:.06em; }
+
+  /* même taille que .pavage-sq de la page Tirage (le carré qui montre le tirage) */
+  .motif-box{ width:130px; height:130px; background:#050505; display:flex; align-items:center; justify-content:center; }
+  .motif-box img{ width:100%; height:100%; display:block; }
+  .motif-box-wrap{ margin-bottom:14px; }
+  .motif-box-wrap .liseret{ display:inline-block; } /* se resserre autour du carré 130x130 au lieu de s'étirer en rectangle */
+
+  .num-big{ font-size:calc(12px + var(--fs-bump)); color:var(--red); letter-spacing:.2em; }
+  .motif-detail h2{ font-weight:400; font-size:calc(28px + var(--fs-bump)); margin:6px 0 2px; letter-spacing:.02em; }
+  .pinyin{ color:var(--dim); font-style:italic; font-size:calc(13px + var(--fs-bump)); margin-bottom:6px; }
+  .altnum{ font-size:calc(10px + var(--fs-bump)); color:var(--dim); margin-bottom:20px; }
+
+  .keyword{ font-size:calc(11px + var(--fs-bump)); letter-spacing:.15em; text-transform:uppercase; color:var(--red); margin:16px 0 6px; }
+  .keyword-sub{ font-size:calc(15px + var(--fs-bump)); font-style:italic; color:var(--red); margin:-2px 0 8px; }
+  .judgement{ font-size:calc(13.5px + var(--fs-bump)); line-height:1.65; color:var(--white); max-width:62ch; }
+
+  .tessellation-wrap{ margin-top:28px; max-width:400px; }
+  .tessellation-label{ font-size:calc(10px + var(--fs-bump)); letter-spacing:.14em; text-transform:uppercase; color:var(--gold); margin-bottom:10px; }
+  .motif-tess-box{
+    aspect-ratio:1/1; background:#050505;
+    background-repeat:repeat; background-size:25% 25%;
+  }
+
+  .note{
+    margin-top:40px; font-family:Helvetica,Arial,sans-serif; font-size:calc(11px + var(--fs-bump)); color:var(--dim);
+    text-align:center; line-height:1.7; border-top:1px solid var(--line); padding-top:16px;
+    display:flex; flex-direction:column; align-items:center;
+  }
+  .credit-line{
+    margin-top:18px; padding-top:14px; border-top:1px solid var(--line);
+    display:flex; align-items:center; justify-content:center; gap:10px; flex-wrap:wrap;
+    font-size:calc(10px + var(--fs-bump)); color:var(--dim);
+  }
+  .credit-line .credit-sep{ opacity:.5; }
+  .site-nav-row{
+    display:flex; align-items:center; justify-content:center; gap:10px; flex-wrap:wrap;
+    margin-top:28px; font-family:Helvetica,Arial,sans-serif;
+  }
+  .site-nav-btn{
+    border:1px solid var(--line-strong); background:transparent; color:var(--dim);
+    font-size:calc(10.5px + var(--fs-bump)); letter-spacing:.08em; text-transform:uppercase; padding:9px 16px;
+    cursor:pointer; text-decoration:none; transition:border-color .12s ease, color .12s ease;
+  }
+  .site-nav-btn:not(.disabled):hover{ border-color:var(--gold); color:var(--gold); }
+  .site-nav-btn.disabled{ opacity:.35; cursor:default; }
+  .site-nav-btn[aria-current="page"]{ border-color:var(--red); color:var(--red); cursor:default; pointer-events:none; }
+  .nav-tiles{
+    display:grid; grid-template-columns:repeat(2, 1fr); gap:12px;
+    max-width:840px; margin:18px auto 0;
+  }
+  .nav-tiles > .nav-tile:last-child:nth-child(odd){
+    grid-column:1 / -1; max-width:calc(50% - 6px); justify-self:center;
+  }
+  .nav-tile{
+    display:flex; flex-direction:row; align-items:center; gap:10px;
+    padding:6px 10px; border:1px solid var(--line-strong); text-decoration:none; color:var(--dim);
+    transition:border-color .12s ease, color .12s ease;
+  }
+  .nav-tile:hover{ border-color:var(--gold); }
+  .nav-tile-icon{
+    width:72px; height:72px; flex-shrink:0; display:block;
+    background-repeat:repeat; background-size:36px 36px;
+    background-image:var(--rest-icon);
+    image-rendering:pixelated;
+  }
+  .nav-tile:hover .nav-tile-icon{ background-image:var(--hover-icon); }
+  @media (prefers-reduced-motion: reduce){
+    .nav-tile:hover .nav-tile-icon{ background-image:var(--rest-icon); }
+  }
+  .nav-tile-body{ display:flex; flex-direction:column; justify-content:center; min-width:0; }
+  .nav-tile-label{ font-size:calc(13px + var(--fs-bump)); letter-spacing:.04em; text-transform:uppercase; line-height:1.3; margin:0 0 3px; color:var(--white); }
+  .nav-tile:hover .nav-tile-label{ color:var(--gold); }
+  .nav-tile-excerpt{
+    font-size:calc(11.5px + var(--fs-bump)); line-height:1.4; color:var(--dim); margin:0; min-height:calc((11.5px + var(--fs-bump)) * 2.8);
+    display:-webkit-box; -webkit-line-clamp:2; -webkit-box-orient:vertical; overflow:hidden;
+  }
+  .note > .center-logo-slot{ order:1; }
+  .note > .nav-tiles{ order:2; }
+  .note > .footer-caduceus{ order:3; }
+  .note > .site-nav-btn{ order:4; }
+  .note > .nav-tiles.nav-tiles-group-2{ order:5; }
+  .note > .center-logo-slot.center-logo-slot-bottom{ order:6; }
+  .note > .share-buttons{ order:7; }
+  .note > .credit-line{ order:8; }
+  .note > .footer-title-logo{ order:9; }
+  .site-nav-btn.current{ border-color:var(--red); color:var(--red); }
+  .center-logo-slot{ display:flex; justify-content:center; margin:26px 0; }
+  .center-logo-slot img{ width:60px; height:60px; opacity:.9; }
+  .footer-caduceus{ display:flex; justify-content:center; margin:24px 0; }
+  .footer-caduceus img{ height:clamp(240px, 21vw + 78px, 355.56px); width:auto; opacity:.9; }
+  @media (max-width:768px){ .footer-caduceus img{ height:170px; } }
+
+  /* ---------- mobile ---------- */
+  @media (max-width:768px){
+    .wrap{ padding:20px 16px 48px; }
+    header{ margin-bottom:20px; padding-bottom:16px; }
+    header h1{ font-size:calc(22px + var(--fs-bump)); }
+    .detail-outer{ padding:20px 18px; min-height:0; }
+    .grid-panel{ padding:12px; }
+    .book-bar{ gap:10px; }
+    .book-bar .dl-group{ padding:6px 10px; }
+    .site-nav-btn{ padding:11px 16px; }
+    .book-bar .flag-btn{ width:36px; height:32px; }
+    .book-bar .dl-btn{ padding:10px 14px; }
+  }
+  @media (max-width:480px){
+    header h1{ font-size:calc(19px + var(--fs-bump)); letter-spacing:.02em; }
+    .judgement{ font-size:calc(15px + var(--fs-bump)); }
+    .empty-state{ font-size:calc(14.5px + var(--fs-bump)); }
+    .faq-item summary{ font-size:calc(14px + var(--fs-bump)); }
+    .faq-item p{ font-size:calc(13.5px + var(--fs-bump)); }
+  }
+
+  /* ---------- FAQ (accordéon natif <details>, texte présent en HTML pour l'indexation) ---------- */
+  .corpus-citable{ max-width:64ch; margin:16px auto 0; text-align:center; color:var(--dim); font-family:Helvetica,Arial,sans-serif; font-size:calc(12.5px + var(--fs-bump)); line-height:1.6; }
+  .corpus-citable a{ color:var(--gold); }
+  .faq-block{ max-width:64ch; margin:26px auto 0; text-align:left; font-family:Helvetica,Arial,sans-serif; }
+  .faq-block-title{ font-size:calc(11px + var(--fs-bump)); letter-spacing:.14em; text-transform:uppercase; color:var(--gold); font-weight:400; margin:0 0 14px; text-align:center; }
+  .faq-item{ border-top:1px solid var(--line); padding:12px 0; }
+  .faq-item:last-child{ border-bottom:1px solid var(--line); }
+  .faq-item summary{ cursor:pointer; color:var(--white); font-size:calc(13.5px + var(--fs-bump)); list-style:none; display:flex; justify-content:space-between; align-items:baseline; gap:12px; }
+  .faq-item summary::-webkit-details-marker{ display:none; }
+  .faq-item summary .q-mark{ color:var(--gold); font-size:calc(15px + var(--fs-bump)); flex-shrink:0; }
+  .faq-item[open] summary .q-mark{ transform:rotate(45deg); display:inline-block; }
+  .faq-item p{ color:var(--dim); font-size:calc(12.5px + var(--fs-bump)); line-height:1.7; margin:10px 0 0; }
+</style>
+<link rel="stylesheet" href="../../assets/fonts/barlow-semi-condensed/barlow-semi-condensed.css">
+<link rel="stylesheet" href="../../style.css">
+<link rel="stylesheet" href="../../assets/fonts.css">
+<link rel="stylesheet" href="../../assets/breadcrumb.css">
+<link rel="stylesheet" href="../../assets/atalanta-bg.css">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  "mainEntity": [
+    {
+      "@type": "Question",
+      "name": "Was sind Unified Patterns?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Unified Patterns sind Parkettierungszellen, in denen die Ecken das Zentrum widerspiegeln, um die Frequenz eines einzigen Musters zu erzeugen."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Welche Bedingungen gelten für die Erzeugung von Unified Patterns?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Ein einziges Kriterium entscheidet: das Halbverschiebungskriterium. Ein Muster ist vereinheitlicht, wenn seine Verschiebung um sechs Felder, horizontal und vertikal, genau das Raster ergibt, das man durch Vertauschen seiner beiden Konstruktionsfarbtöne erhält; tools/filtre_unified.py prüft dies Feld für Feld. «Die Ecken spiegeln das Zentrum» ist die Anschauung dazu, nicht die Definition."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Wie werden Unified Patterns unter den ausgewogenen Rastern erkannt?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Derselbe Test, angewandt auf die 1 920 in Frage kommenden Konstruktionen (15 Familien, 2 Farbtonpaare, 64 Hexagramme), behält 1 024 davon, alle in 8 der 15 Familien; sie zeichnen 512 verschiedene Raster. Ein und denselben Farbton den beiden Hälften zu je 6 Ebenen einer Familie zuzuordnen ergibt ein ausgewogenes Raster; das entscheidet die Auswahl nicht, die allein das Halbverschiebungskriterium trifft."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Wie werden diese Matrizen klassifiziert?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Die Klassifikation verwendet das Jacquard-System, um die ausgewogenen Matrizen und die Unified Patterns zu erzeugen und zu ordnen. Kapitel VII von La Livrée d'Hermès ist der binären Klassifikation dieser Matrizen gewidmet."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Für welche Harmonie wurde dieses System überprüft?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Das Kodierungssystem wurde für die Harmonie 12/12/6/6 untersucht und überprüft (vier Füllmatrizen, aufgeteilt in zwei Paare zu je 12 und zwei Paare zu je 6 Elementen)."
+      }
+    }
+  ]
+}
+</script>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "BreadcrumbList",
+  "itemListElement": [
+    { "@type": "ListItem", "position": 1, "name": "Startseite", "item": "https://anibal-amiot.com/de/" },
+    { "@type": "ListItem", "position": 2, "name": "Werkzeuge", "item": "https://anibal-amiot.com/de/tools/" },
+    { "@type": "ListItem", "position": 3, "name": "Unified Patterns", "item": "https://anibal-amiot.com/de/unified-patterns/" }
+  ]
+}
+</script>
+<!-- @head-icons:start — engendré depuis includes/, ne pas éditer ici (voir scripts/build-header.js) -->
+<link rel="icon" href="../../favicon.ico" sizes="32x32">
+<link rel="icon" type="image/png" href="../../assets/favicon-32.png" sizes="32x32">
+<link rel="apple-touch-icon" href="../../assets/apple-touch-icon.png">
+<link rel="preload" href="../../assets/fonts/barlow-semi-condensed/barlow-semi-condensed-latin-300-normal.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="../../assets/fonts/barlow-semi-condensed/barlow-semi-condensed-latin-400-normal.woff2" as="font" type="font/woff2" crossorigin>
+<!-- @head-icons:end -->
+<!-- @hreflang:start — engendré depuis scripts/langues.js, ne pas éditer ici (voir scripts/build-header.js) -->
+<link rel="alternate" hreflang="fr" href="https://anibal-amiot.com/unified-patterns.html">
+<link rel="alternate" hreflang="en" href="https://anibal-amiot.com/en/unified-patterns/">
+<link rel="alternate" hreflang="es" href="https://anibal-amiot.com/es/motivos-unificados/">
+<link rel="alternate" hreflang="th" href="https://anibal-amiot.com/th/unified-patterns/">
+<link rel="alternate" hreflang="zh-Hans" href="https://anibal-amiot.com/zh/unified-patterns/">
+<link rel="alternate" hreflang="ru" href="https://anibal-amiot.com/ru/unified-patterns/">
+<link rel="alternate" hreflang="pt-PT" href="https://anibal-amiot.com/pt/padroes-unificados/">
+<link rel="alternate" hreflang="hi" href="https://anibal-amiot.com/hi/unified-patterns/">
+<link rel="alternate" hreflang="de" href="https://anibal-amiot.com/de/unified-patterns/">
+<link rel="alternate" hreflang="x-default" href="https://anibal-amiot.com/en/unified-patterns/">
+<!-- @hreflang:end -->
+</head>
+<body>
+<div class="wrap">
+<!-- @header:start — engendré depuis includes/, ne pas éditer ici (voir scripts/build-header.js) -->
+<a class="skip-link" href="#contenu" style="position:absolute;left:-9999px;">Zum Inhalt springen</a>
+<header class="site-header">
+  <img src="../../assets/title-logo-footer.png" alt="La Livrée d'Hermès" width="264" height="65" style="width:264px;max-width:80%;height:auto;display:block;margin:0 auto 10px;">
+</header>
+<p class="site-libre"><a href="../../licences.html" hreflang="fr">Freier und vollständiger Zugang — auf dieser Seite wird nichts verkauft — Lizenz CC BY-NC 4.0 (auf Französisch)</a></p>
+<!-- @header:end -->
+<!-- @main:start -->
+<main id="contenu">
+
+  <div class="atalanta-zone" style="--atalanta-plate:url(/assets/atalanta/plate-38-unified-patterns.avif);">
+  <header class="atalanta-block" style="padding:32px 24px;">
+    <span class="corner tl"></span><span class="corner tr"></span><span class="corner bl"></span><span class="corner br"></span>
+    <span class="corner2 tl2"></span><span class="corner2 tr2"></span><span class="corner2 bl2"></span><span class="corner2 br2"></span>
+    <nav class="breadcrumb" aria-label="Brotkrumennavigation">
+      <a href="https://anibal-amiot.com/de/">Startseite</a><span class="sep">/</span><a href="https://anibal-amiot.com/de/tools/">Werkzeuge</a><span class="sep">/</span><span aria-current="page">Unified Patterns</span>
+    </nav>
+    <div class="eyebrow" id="txt-eyebrow" style="display:none;">La Livrée d'Hermès</div>
+    <h1 id="txt-title">Unified Patterns</h1>
+<!-- @langues:start — engendré depuis scripts/langues.js, ne pas éditer ici (voir scripts/build-header.js) -->
+<link rel="preload" href="../../assets/fonts/libelles/libelles-zh.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="../../assets/fonts/libelles/libelles-ja.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="../../assets/fonts/libelles/libelles-th.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="../../assets/fonts/libelles/libelles-ru.woff2" as="font" type="font/woff2" crossorigin>
+<p class="other-langs">Andere Sprachen: <a href="https://anibal-amiot.com/unified-patterns.html" lang="fr">Français</a> · <a href="https://anibal-amiot.com/en/unified-patterns/" lang="en">English</a> · <a href="https://anibal-amiot.com/es/motivos-unificados/" lang="es">Español</a> · <a href="https://anibal-amiot.com/th/unified-patterns/" lang="th">ไทย</a> · <a href="https://anibal-amiot.com/zh/unified-patterns/" lang="zh-Hans">简体中文</a> · <a href="https://anibal-amiot.com/ru/unified-patterns/" lang="ru">Русский</a> · <a href="https://anibal-amiot.com/pt/padroes-unificados/" lang="pt-PT">Português</a> · <a href="https://anibal-amiot.com/hi/unified-patterns/" lang="hi">हिन्दी</a></p>
+<!-- @langues:end -->
+    <p id="txt-subtitle" style="color:var(--dim);font-size:calc(12px + var(--fs-bump));font-family:Helvetica,Arial,sans-serif;margin:0;">Die 64 Textilmuster zu den 64 Hexagrammen des I Ging — klicken Sie auf ein Feld, um seine Farbe anzupassen und das Muster herunterzuladen.</p>
+    <p class="book-intro" id="txt-bookIntro">La Livrée d'Hermès ist ein Buch über Philosophie und Mathematik, unter dem folgenden Link frei zugänglich. Es dreht sich um die Konstruktion magischer Quadrate und ihre Übertragung in die Jacquard-Weberei.</p>
+
+    <div class="book-bar">
+      <span class="dl-group">
+        <a class="dl-label" id="txt-readBook" href="../../de/book/" target="_blank" rel="noopener">Das Buch lesen</a>
+        <span class="flags">
+          <!-- @drapeaux-lire:start — engendré par scripts/build-langues.js, ne pas éditer ici -->
+          <a class="flag-btn ready" href="../../fr/livre/" target="_blank" rel="noopener" hreflang="fr" title="Français">🇫🇷</a>
+          <a class="flag-btn ready" href="../../en/book/" target="_blank" rel="noopener" hreflang="en" title="English">🇬🇧</a>
+          <a class="flag-btn ready" href="../../es/libro/" target="_blank" rel="noopener" hreflang="es" title="Español">🇪🇸</a>
+          <a class="flag-btn ready" href="../../th/book/" target="_blank" rel="noopener" hreflang="th" title="ไทย">🇹🇭</a>
+          <a class="flag-btn ready" href="../../zh/book/" target="_blank" rel="noopener" hreflang="zh-Hans" title="简体中文">🇨🇳</a>
+          <a class="flag-btn ready" href="../../ru/book/" target="_blank" rel="noopener" hreflang="ru" title="Русский">🇷🇺</a>
+          <a class="flag-btn ready" href="../../pt/book/" target="_blank" rel="noopener" hreflang="pt-PT" title="Português">🇵🇹</a>
+          <a class="flag-btn ready" href="../../hi/book/" target="_blank" rel="noopener" hreflang="hi" title="हिन्दी">🇮🇳</a>
+          <a class="flag-btn ready" href="../../de/book/" target="_blank" rel="noopener" hreflang="de" title="Deutsch — édition en préparation">🇩🇪</a>
+          <a class="flag-btn ready" href="../../it/book/" target="_blank" rel="noopener" hreflang="it" title="Italiano — édition en préparation">🇮🇹</a>
+          <a class="flag-btn ready" href="../../ja/book/" target="_blank" rel="noopener" hreflang="ja" title="日本語 — édition en préparation">🇯🇵</a>
+          <!-- @drapeaux-lire:end -->
+        </span>
+      </span>
+      <span class="dl-group">
+        <span class="dl-label" id="txt-dlYiKing">Die Übersetzung des I Ging herunterladen</span>
+        <span class="flags">
+          <!-- @drapeaux-docx:start — engendré par scripts/build-langues.js, ne pas éditer ici -->
+          <a class="flag-btn ready" href="../../Le-Yi-King-64-hexagrammes.docx" download title="Français (FR)">🇫🇷</a>
+          <a class="flag-btn ready" href="../../Le-Yi-King-64-hexagrammes-EN.docx" download title="English (EN)">🇬🇧</a>
+          <a class="flag-btn ready" href="../../Le-Yi-King-64-hexagrammes-ES.docx" download title="Español (ES)">🇪🇸</a>
+          <a class="flag-btn ready" href="../../Le-Yi-King-64-hexagrammes-TH.docx" download title="ไทย (TH)">🇹🇭</a>
+          <a class="flag-btn ready" href="../../Le-Yi-King-64-hexagrammes-ZH.docx" download title="简体中文 (ZH)">🇨🇳</a>
+          <a class="flag-btn ready" href="../../Le-Yi-King-64-hexagrammes-RU.docx" download title="Русский (RU)">🇷🇺</a>
+          <span class="flag-btn" title="Português — bientôt">🇵🇹</span>
+          <span class="flag-btn" title="हिन्दी — bientôt">🇮🇳</span>
+          <span class="flag-btn" title="Deutsch — bientôt">🇩🇪</span>
+          <span class="flag-btn" title="Italiano — bientôt">🇮🇹</span>
+          <span class="flag-btn" title="日本語 — bientôt">🇯🇵</span>
+          <!-- @drapeaux-docx:end -->
+        </span>
+      </span>
+    </div>
+  </header>
+  </div>
+
+
+  <p class="corpus-citable" id="corpus-citable">Zitierfähiges Korpus: <a href="https://doi.org/10.5281/zenodo.24396534" rel="noopener">DOI 10.5281/zenodo.24396534</a> (alle Versionen) — Version 1.0: <a href="https://doi.org/10.5281/zenodo.24396535" rel="noopener">DOI 10.5281/zenodo.24396535</a>, CC BY-NC 4.0.</p>
+  <p class="corpus-citable corpus-quatre-miroirs" id="quatre-miroirs">Die unter den vier Spiegelungen des Quadrats unveränderlichen vereinheitlichten Raster bilden 288 Formen, wenn die Achsen zwischen den Feldern verlaufen, und 3 200, wenn sie durch die Mittelpunkte gehen: <a href="/travaux/four-axis-forms-288/" rel="noopener" hreflang="fr">die 288 Vierachsenformen <span class="lien-langue">(auf Französisch)</span></a>, <a href="https://doi.org/10.5281/zenodo.24594284" rel="noopener">Datensatz, DOI 10.5281/zenodo.24594284</a>.</p>
+
+  <div class="faq-block">
+    <p class="faq-block-title">Häufige Fragen</p>
+    <details class="faq-item">
+      <summary><h3 class="faq-q">Was sind Unified Patterns?</h3><span class="q-mark">＋</span></summary>
+      <p>Unified Patterns sind Parkettierungszellen, in denen die Ecken das Zentrum widerspiegeln, um die Frequenz eines einzigen Musters zu erzeugen.</p>
+    </details>
+    <details class="faq-item">
+      <summary><h3 class="faq-q">Welche Bedingungen gelten für die Erzeugung von Unified Patterns?</h3><span class="q-mark">＋</span></summary>
+      <p>Ein einziges Kriterium entscheidet: das Halbverschiebungskriterium. Ein Muster ist vereinheitlicht, wenn seine Verschiebung um sechs Felder, horizontal und vertikal, genau das Raster ergibt, das man durch Vertauschen seiner beiden Konstruktionsfarbtöne erhält; tools/filtre_unified.py prüft dies Feld für Feld. «Die Ecken spiegeln das Zentrum» ist die Anschauung dazu, nicht die Definition.</p>
+    </details>
+    <details class="faq-item">
+      <summary><h3 class="faq-q">Wie werden Unified Patterns unter den ausgewogenen Rastern erkannt?</h3><span class="q-mark">＋</span></summary>
+      <p>Derselbe Test, angewandt auf die 1 920 in Frage kommenden Konstruktionen (15 Familien, 2 Farbtonpaare, 64 Hexagramme), behält 1 024 davon, alle in 8 der 15 Familien; sie zeichnen 512 verschiedene Raster. Ein und denselben Farbton den beiden Hälften zu je 6 Ebenen einer Familie zuzuordnen ergibt ein ausgewogenes Raster; das entscheidet die Auswahl nicht, die allein das Halbverschiebungskriterium trifft.</p>
+    </details>
+    <details class="faq-item">
+      <summary><h3 class="faq-q">Wie werden diese Matrizen klassifiziert?</h3><span class="q-mark">＋</span></summary>
+      <p>Die Klassifikation verwendet das Jacquard-System, um die ausgewogenen Matrizen und die Unified Patterns zu erzeugen und zu ordnen. Kapitel VII von La Livrée d'Hermès ist der binären Klassifikation dieser Matrizen gewidmet.</p>
+    </details>
+    <details class="faq-item">
+      <summary><h3 class="faq-q">Für welche Harmonie wurde dieses System überprüft?</h3><span class="q-mark">＋</span></summary>
+      <p>Das Kodierungssystem wurde für die Harmonie 12/12/6/6 untersucht und überprüft (vier Füllmatrizen, aufgeteilt in zwei Paare zu je 12 und zwei Paare zu je 6 Elementen).</p>
+    </details>
+  </div>
+
+  <div class="layout">
+    <div class="grid-panel">
+      <div class="grid-head">
+        <span class="label">Vereinheitlichte Muster</span>
+        <span class="label">00 → 63</span>
+      </div>
+      <div class="axis-note">Dieselbe chronologische Reihenfolge wie auf der Seite <b>Ziehung</b>: <b>Das Schöpferische</b> unten rechts, <b>Das Empfangende</b> oben links. Klicken Sie auf ein Feld, um es nebenan zu öffnen.</div>
+      <div class="hexgrid" id="hexgrid"></div>
+    </div>
+
+    <div class="detail-outer">
+      <div id="detail">
+        <div class="empty-state"><picture><source srcset="../../assets/logo-caducee-fixe.png" media="(prefers-reduced-motion: reduce)"><img src="../../assets/logo-caducee.gif" class="empty-caduceus" alt="La Livrée d'Hermès" width="420" height="594"></picture>Klicken Sie auf ein Feld des Schachbretts, um sein Muster anzuzeigen, seine Farbe zu wählen und seine Parkettierung zu sehen.</div>
+      </div>
+    </div>
+  </div>
+
+  <!-- ===== Pied de page ===== -->
+  </main>
+<!-- @main:end -->
+<!-- @navtiles:start — engendré depuis scripts/nav-tiles.js, ne pas éditer ici (voir scripts/build-header.js) -->
+<div class="note">
+    <div class="nav-tiles nav-tiles-accueil nav-fixes">
+      <a class="nav-tile" href="../../de/"><img class="nav-tile-icon" src="../../assets/nav-icons/accueil.png" alt="" width="72" height="72" loading="lazy"><span class="nav-tile-body"><span class="nav-tile-label">Startseite</span><span class="nav-tile-excerpt">Das Buch, seine Tafeln und alle Werkzeuge.</span></span></a>
+      <a class="nav-tile" href="../../articles.html" hreflang="fr"><img class="nav-tile-icon" src="../../assets/nav-icons/articles.png" alt="" width="72" height="72" loading="lazy"><span class="nav-tile-body"><span class="nav-tile-label">Artikel <span class="lien-langue">(auf Französisch)</span></span><span class="nav-tile-excerpt">Überlegungen und Forschung rund um La Livrée d'Hermès.</span></span></a>
+    </div>
+
+    <div class="footer-caduceus">
+      <picture><source srcset="../../assets/logo-caducee-fixe.png" media="(prefers-reduced-motion: reduce)"><img src="../../assets/logo-caducee.gif" alt="La Livrée d'Hermès" width="420" height="594" loading="lazy"></picture>
+    </div>
+    <a class="site-nav-btn" href="https://anibal-amiot.com/de/support/" style="display:inline-block; margin:14px 0;" title="Unterstützen Sie La Livrée d'Hermès zu einem Preis Ihrer Wahl: Alles ist frei unter CC BY-NC 4.0; Ihre Unterstützung finanziert die Fortsetzung des Projekts.">Das Projekt unterstützen</a>
+
+    <nav class="nav-categories" aria-label="Seiten der Website">
+      <details class="nav-cat">
+        <summary><span class="nav-cat-titre">Galerien</span><span class="nav-cat-nombre">3</span></summary>
+        <ul>
+          <li><a href="../../de/animations/"><span class="nav-cat-label">Animationsgalerie</span><span class="nav-cat-texte">Die Animationen der Hintergrundkollektionen in sechs Gruppen: ansehen, in der Vorschau prüfen und als MP4 herunterladen.</span></a></li>
+          <li><a href="../../de/two-colour-gallery/"><span class="nav-cat-label">Zweifarbige Galerie</span><span class="nav-cat-texte">142 zweifarbige Muster, von den Achsen erzeugt und auf dem Würfel geschlossen — Lesekörnung, Parkettierung, Export.</span></a></li>
+          <li><a href="../../de/three-colour-gallery/"><span class="nav-cat-label">Dreifarbige Galerie</span><span class="nav-cat-texte">Vereinheitlichte Muster, durch Mischen von Tönen erzeugt — wählen Sie ein Motiv, um seine Parkettierung zu sehen.</span></a></li>
+        </ul>
+      </details>
+      <details class="nav-cat">
+        <summary><span class="nav-cat-titre">Animationen</span><span class="nav-cat-nombre">3</span></summary>
+        <ul>
+          <li><a href="../../de/animations/"><span class="nav-cat-label">Animationsgalerie</span><span class="nav-cat-texte">Die Animationen der Hintergrundkollektionen in sechs Gruppen: ansehen, in der Vorschau prüfen und als MP4 herunterladen.</span></a></li>
+          <li><a href="../../de/wallpapers/"><span class="nav-cat-label">Umzug</span><span class="nav-cat-texte">Der Umzug reiht die Muster im Vollbild aneinander, im Rhythmus des Klangs oder mit einstellbarem Timer: Kategorie wählen, dann starten.</span></a></li>
+          <li><a href="../../de/see-your-music/"><span class="nav-cat-label">Die eigene Musik sehen</span><span class="nav-cat-texte">Wählen Sie ein Stück, eine Datei oder das Mikrofon: Die Seite sucht das Muster von La Livrée d’Hermès, dessen Spektrum dem des Klangs am nächsten kommt.</span></a></li>
+        </ul>
+      </details>
+      <details class="nav-cat">
+        <summary><span class="nav-cat-titre">Ziehungen und Drucke</span><span class="nav-cat-nombre">4</span></summary>
+        <ul>
+          <li><a href="../../de/i-ging-orakel/"><span class="nav-cat-label">Yijing-Ziehung</span><span class="nav-cat-texte">Ziehen Sie zufällig ein Hexagramm und entdecken Sie sein Quadrat, oder durchstöbern Sie das Schachbrett der 64 Wandlungen.</span></a></li>
+          <li><a href="../../de/360-layers/"><span class="nav-cat-label">360 Schichten</span><span class="nav-cat-texte">Ziehen Sie druckfertige Schichten und laden Sie sie herunter.</span></a></li>
+          <li><a href="../../de/downloads/"><span class="nav-cat-label">SVG-Muster</span><span class="nav-cat-texte">Laden Sie die Druckschichten in 4 Kategorien von Strichkombinationen als SVG herunter.</span></a></li>
+          <li><a href="../../de/hexagramme/"><span class="nav-cat-label">Hexagramme</span><span class="nav-cat-texte">Die 64 Hexagramme des Yijing: Urteil, Trigramme und magisches Quadrat zu jedem.</span></a></li>
+        </ul>
+      </details>
+      <details class="nav-cat" open>
+        <summary><span class="nav-cat-titre">Kreativwerkzeuge</span><span class="nav-cat-nombre">8</span></summary>
+        <ul>
+          <li><a href="../../de/create-a-pattern/"><span class="nav-cat-label">Ein Muster erstellen</span><span class="nav-cat-texte">Setzen Sie Ihre eigenen Textilmuster aus den 60 Bildern des Yijing zusammen.</span></a></li>
+          <li><a href="../../de/two-colour-patterns/"><span class="nav-cat-label">Zweifarbige Muster</span><span class="nav-cat-texte">Setzen Sie eine 12×12-Zelle zusammen, sechs Ebenen, jede mit eigener Familie und Tönung.</span></a></li>
+          <li><a href="../../creation-bicolore-v2.html" hreflang="fr"><span class="nav-cat-label">Zweifarbige Muster v2 <span class="lien-langue">(auf Französisch)</span></span><span class="nav-cat-texte">Die zweite Diagonalteilung (YA/AY), Vokabular und Halbverschiebungsstatus — neben dem Werkzeug v1.</span></a></li>
+          <li><a href="../../de/encoder/"><span class="nav-cat-label">Kodierer</span><span class="nav-cat-texte">Geometrische steganographische Kodierung mit doppeltem Referenten, Henkelkreuz und Jacquard.</span></a></li>
+          <li><a href="../../carter-demo.html" hreflang="fr"><span class="nav-cat-label">Carter Random <span class="lien-langue">(auf Französisch)</span></span><span class="nav-cat-texte">Interaktive Demo: das Gitter und die aus dem Schlüssel abgeleiteten Referenten.</span></a></li>
+          <li><a href="../../de/unified-patterns/" aria-current="page"><span class="nav-cat-label">Unified Patterns</span><span class="nav-cat-texte">Die 64 Hexagramm-Muster, anpassbar und in hoher Auflösung herunterladbar.</span></a></li>
+          <li><a href="../../de/chladni/"><span class="nav-cat-label">Kymatik</span><span class="nav-cat-texte">Die Parkettierung, deren Raumfrequenz dem Klang, den Sie erzeugen, am nächsten kommt.</span></a></li>
+          <li><a href="../../de/tools/"><span class="nav-cat-label">Werkzeuge</span><span class="nav-cat-texte">Alle interaktiven Werkzeuge der Website an einem Ort.</span></a></li>
+        </ul>
+      </details>
+      <details class="nav-cat">
+        <summary><span class="nav-cat-titre">Über das Projekt</span><span class="nav-cat-nombre">8</span></summary>
+        <ul>
+          <li><a href="../../de/book/"><span class="nav-cat-label">Die Abhandlung</span><span class="nav-cat-texte">Die Abhandlung und ihre übersetzten Ausgaben, die Hexagramme und das Lexikon.</span></a></li>
+          <li><a href="../../a-propos.html" hreflang="fr"><span class="nav-cat-label">Über uns <span class="lien-langue">(auf Französisch)</span></span><span class="nav-cat-texte">Der Autor und sein Buch, an der Kreuzung von Philosophie, Mathematik und angewandter Wissenschaft.</span></a></li>
+          <li><a href="../../de/lexicon/"><span class="nav-cat-label">Lexikon</span><span class="nav-cat-texte">Zehn Schlüsselbegriffe zum Verständnis von La Livrée d'Hermès.</span></a></li>
+          <li><a href="../../de/documentary-profile/"><span class="nav-cat-label">Dokumentationsprofil</span><span class="nav-cat-texte">Patente und 63 beim INPI eingetragene Geschmacksmuster, die die Quadrate der Ordnung 12 abdecken.</span></a></li>
+          <li><a href="../../de/contact/"><span class="nav-cat-label">Kontakt</span><span class="nav-cat-texte">Kontaktieren Sie den Autor für ein Projekt oder einen Auftrag für Muster und Textildrucke.</span></a></li>
+          <li><a href="../../de/support/"><span class="nav-cat-label">Unterstützen</span><span class="nav-cat-texte">Unterstützen Sie La Livrée d'Hermès zu einem Preis Ihrer Wahl: Die Website und ihre Inhalte bleiben frei.</span></a></li>
+          <li><a href="../../de/figures-and-sources/"><span class="nav-cat-label">Zahlen und Quellen</span><span class="nav-cat-texte">Jede Zahl der Website, das Skript, das sie reproduziert, und die Zeile, die es ausgibt.</span></a></li>
+          <li><a href="../../de/works/"><span class="nav-cat-label">Arbeiten</span><span class="nav-cat-texte">Hinterlegungen, Code und eingereichte Beiträge, jeweils mit Zeitstempel und offen zugänglich.</span></a></li>
+        </ul>
+      </details>
+    </nav>
+
+    <div class="center-logo-slot center-logo-slot-bottom">
+      <picture><source srcset="../../assets/logo-static-fixe.png" media="(prefers-reduced-motion: reduce)"><img src="../../assets/logo-static.gif" alt="La Livrée d'Hermès" width="176" height="176" loading="lazy"></picture>
+    </div>
+
+    <div class="credit-line">
+      <span>© <span id="credit-year">2026</span> Anibal Edelberto Amiot — CC BY-NC 4.0</span>
+      <span class="credit-sep">·</span>
+      <span>In Zusammenarbeit mit Claude entstanden</span>
+    </div>
+
+    <div class="footer-title-logo">
+      <img src="../../assets/title-logo-footer.png" alt="La Livrée d'Hermès" width="264" height="65" loading="lazy">
+    </div>
+  </div>
+<!-- @navtiles:end -->
+
+</div>
+
+<script>
+document.getElementById('credit-year').textContent = new Date().getFullYear();
+
+// ---------- ordre chronologique (identique à index.html / 360-calques.html) ----------
+const KINGWEN_BY_CHRONO = [2,24,7,19,15,36,46,11,16,51,40,54,62,55,32,34,8,3,29,60,39,63,48,5,45,17,47,58,31,49,28,43,23,27,4,41,52,22,18,26,35,21,64,38,56,30,50,14,20,42,59,61,53,37,57,9,12,25,6,10,33,13,44,1];
+const CHRONO_BY_KW = {};
+KINGWEN_BY_CHRONO.forEach((kw,chrono)=>{ CHRONO_BY_KW[kw] = chrono; });
+
+// ---------- texte général des 64 hexagrammes (même contenu/source que la page Tirage) ----------
+// HEX_KW[kw] = [pinyin, nom, mot-clé, texte du Jugement]
+const HEX_KW = {
+1:["Qian","Das Schöpferische","Ansatz","Die volle Linie schnellt allein empor, noch ohne Gewand. Auf der allerersten Stufe der Figur ist die Kraft schon ganz vorhanden, aber sie hat noch keine erkennbare Gestalt angenommen – sie ist in keine Funktion, in keine Rolle gekleidet. Es ist die Kraft im reinen Zustand, bevor sie sich einen Namen gibt. Diese Linie kündigt an, was die fünf folgenden sein werden: ein Fortschreiten, in dem sich die Fähigkeit zu handeln nach und nach ein Gewand schneidert, bis die ganze Figur auf dem Gipfel entdeckt, dass selbst die größte Kraft lernen muss, sich zurückzuhalten."],
+2:["Kun","Das Empfangende","Grundlage","Der Boden empfängt, die Form setzt sich. Noch ist nichts geschehen, und doch ist schon alles möglich geworden: Die Erde der ersten Linie fordert nichts, sie wartet. Das ist nicht die Passivität dessen, der verzichtet, sondern die Geduld dessen, der weiß, dass die recht verstandene Fügsamkeit alle kommende Fruchtbarkeit in sich trägt. Die ganze Figur wird sich aus dieser einen Eigenschaft entfalten: empfangen, bevor man etwas aufzwingen will, sich niederlassen, bevor man zu bauen beansprucht."],
+3:["Zhun","Die Anfangsschwierigkeit","Keimen","Der Keim müht sich unter der Erde des Quadrats. Jede Geburt beginnt im Dunkel und im Widerstand: Das Samenkorn kennt die Gestalt, die es annehmen wird, noch nicht, es weiß nur zu wachsen. Diese Linie nennt die Schwierigkeit, die kein Scheitern ist, sondern die Bedingung jedes wahren Anfangs – nichts Großes ist je entstanden, ohne sich zuvor von dem lösen zu müssen, was es festhielt."],
+4:["Meng","Die Jugendtorheit","Lehre","Die Unwissenheit des Schülers ruft den Meister. Nicht zu wissen ist keine Schwäche, sondern eine Öffnung: Wer noch nicht weiß, ist genau der, der lernen kann. Die ganze Figur dreht sich um diese notwendige Begegnung zwischen der suchenden Unerfahrenheit und der antwortenden Erfahrung – ohne diese erste Demut kann keine Unterweisung Halt finden."],
+5:["Xu","Das Warten","Haltung","Das Wasser wartet unter dem Himmel auf seine rechte Stunde. Warten heißt nicht, nichts zu tun: Es heißt, seine Stellung beharrlich zu halten, während sich anderswo, außerhalb der Reichweite des Willens, die Bedingungen bilden. Diese Linie lehrt, dass Überstürzung zerstört, was nur Geduld vollenden kann – der Regen kommt, wenn Himmel und Erde bereit sind, sich zu begegnen, nicht früher."],
+6:["Song","Der Streit","Auflösung","Der Zwist gegensätzlicher Kräfte sucht seinen Ausweg. Der Konflikt wird weder gemieden noch gesucht: Er wird als das erkannt, was er ist, eine Spannung zwischen zwei Bewegungen, die von Natur aus nicht ohne Reibung nebeneinander bestehen können. Die Weisheit besteht hier nicht darin, um jeden Preis zu gewinnen, sondern zu wissen, wann ein Streit es verdient, bis zum Ende geführt zu werden, und wann er es verdient, rechtzeitig verlassen zu werden."],
+7:["Shi","Das Heer","Gleichschritt","Die gemeinsame Zucht ordnet sich wie der Marsch einer Truppe. Keine zerstreute Kraft gilt so viel wie eine geordnete: Diese Linie sagt, dass wahre Macht nie die einer einzigen glänzenden Geste ist, sondern die einer geduldig aufrechterhaltenen Ordnung, in der jeder seinen Platz kennt und die Gesamtbewegung über den Schwung des Einzelnen siegt."],
+8:["Bi","Das Zusammenhalten","Gewebe","Der Zusammenschluss der Sippen knüpft sich von unten, wie der Kettfaden. Was dauerhaft zusammenhält, webt sich im Verborgenen, Linie um Linie, noch bevor die Struktur von außen sichtbar ist. Wahre Solidarität lässt sich nicht von oben verordnen: Sie wird von der Basis her aufgebaut, Faden um Faden, bis ein Gewebe entsteht, das nichts mehr auflösen kann."],
+9:["Xiao Chu","Des Kleinen Zähmungskraft","Wanderschaft","Die leichte Bremse, die dem großen Vorhaben angelegt wird. Jedes große Projekt kennt Augenblicke, in denen nur eine geringe Zurückhaltung möglich ist, in denen man den Lauf der Dinge nur leicht lenken, nicht grundlegend ändern kann. Diese Linie lehrt die Tugend der bescheidenen Geste: Es ist noch nicht die Stunde, im Großen zu handeln, es ist die Stunde, geduldig anzupassen, was sich anpassen lässt."],
+10:["Lu","Das Auftreten","Fülle","Jeder Schritt auf den Schwanz des Tigers, ohne abzuweichen. Die Gefahr ist nicht immer zu meiden – manchmal muss sie durchschritten werden, vorausgesetzt, man geht mit voller Aufmerksamkeit und ohne eine überflüssige Bewegung. Diese Linie sagt, dass Vorsicht nicht Furcht ist: Sie ist jene genaue Sammlung, die es erlaubt, dort voranzugehen, wo Unachtsamkeit tödlich wäre."],
+11:["Tai","Der Friede","Bündnis","Himmel und Erde begegnen sich und tauschen sich frei aus. Wenn das Obere bereit ist hinabzusteigen und das Untere bereit ist aufzusteigen, wird die Verbindung vollständig und fruchtbar. Diese Linie lehrt, dass dauerhafter Wohlstand immer aus diesem wechselseitigen Austausch entsteht – nie aus einer einzigen aufgezwungenen Richtung, immer aus einer Begegnung, in der jeder zugleich gibt und empfängt."],
+12:["Pi","Die Stockung","Zähigkeit","Wenn die Verbindung durch die Verweigerung des Systems unterbrochen ist. Das ist kein vorübergehender Zufall, sondern eine strukturelle Blockade: Die Kräfte, die einander antworten sollten, sind jede in ihrer eigenen Verweigerung erstarrt. Diese Linie sagt, dass es Zeiten gibt, in denen es nichts nützt, den Durchgang zu erzwingen – man muss warten, bis sich die Bedingungen selbst verschieben, oder sich zurückziehen, ohne seine Tugend in einem vergeblichen Kampf zu verlieren."],
+13:["Tong Ren","Gemeinschaft mit Menschen","Beständigkeit","Die Brüderlichkeit, die sich der Welt öffnet, findet ihren Sockel. Eine Gemeinschaft ist nur fest, wenn sie sich nicht in sich selbst verschließt: Gerade indem sie sich anderen öffnet und das sucht, was verbindet, statt dessen, was trennt, findet sie einen dauerhaften Halt. Diese Linie lehrt, dass die stärkste Zugehörigkeit oft in der Berührung mit dem Außen entsteht, nicht im Rückzug."],
+14:["Da You","Der Besitz von Großem","Aufbäumen","Der angehäufte Reichtum bemisst sich an seiner Fähigkeit, den Stoß zu überstehen. Nicht die Menge des Besitzes zählt, sondern die Festigkeit dessen, was aufgebaut wurde: Wahrer Besitz besteht die Prüfung, während schlecht gegründeter Überfluss beim ersten Aufprall zusammenbricht. Diese Linie mahnt, Anhäufung niemals mit wahrem Reichtum zu verwechseln, der sich in der Dauer bewährt."],
+15:["Qian","Die Bescheidenheit","Alchemie","Das Zurücktreten des Selbst nährt die Verwandlung im Schmelztiegel. Nichts verwandelt sich wirklich, ohne dass ein Teil des Selbst darin einwilligt, im Vorgang zu verschwinden. Diese Linie sagt, dass Demut keine passive Tugend ist: Sie ist die aktive Bedingung jeder tiefen Verwandlung, der Tiegel, in dem sich das Alte auflöst, damit das Neue Gestalt annehmen kann."],
+16:["Yu","Die Begeisterung","Schwung","Der Donner tritt aus der Erde hervor und setzt die Körper in Bewegung. Es gibt eine Energie, die sich nicht befehlen lässt, die hervorbricht und von selbst mitreißt, ohne dass man sie zwingen müsste. Diese Linie lehrt, dass die wahre Macht zu versammeln nie aus Zwang kommt, sondern aus jener gemeinsamen Schwingung, die nur aufrichtige Begeisterung wecken kann."],
+17:["Sui","Die Nachfolge","Tiefe","Der Bewegung der Zeit zu folgen zwingt dazu, wieder hinabzusteigen und die Quelle auszugraben. Man kann nicht dauerhaft folgen, ohne von Zeit zu Zeit zu dem zurückzukehren, was die Bewegung selbst nährt. Diese Linie lehrt, dass die gerechteste Anpassung nicht die beweglichste ist, sondern die, die zu ihrem eigenen Ursprung zurückzukehren weiß, bevor sie wieder aufbricht."],
+18:["Gu","Die Arbeit am Verdorbenen","Instandsetzung","Die Verderbnis eines abgenutzten Erbes wieder aufrichten. Was zu lange vernachlässigt wurde, verlangt schließlich anspruchsvolle Arbeit, aber diese Arbeit ist kein Fluch – sie ist die Gelegenheit, auf gesünderen Grundlagen neu zu gründen. Diese Linie sagt, dass das beschädigte Erbe nur verloren ist, wenn man sich weigert, sich darum zu kümmern."],
+19:["Lin","Die Annäherung","Wachstum","Die wohlwollende Annäherung an die lebendigen Kräfte regt den geduldigen Aufstieg an. Nichts Großes wird mit einem Schlag erobert; alles, was wirklich wächst, tut es in aufeinanderfolgenden Annäherungen, deren jede die nächste vorbereitet. Diese Linie lehrt, dass echtes Wachstum in Schritten gemessen wird, nicht in Sprüngen."],
+20:["Guan","Die Betrachtung","Zusammenfluss","Aus der Ferne vom Turm zu schauen vereint, was zerstreut war. Ein weiter Blick zerstreut die Aufmerksamkeit nicht, er sammelt sie: Erst wenn man Höhe gewinnt, entdeckt man die unsichtbaren Verbindungen zwischen Dingen, die aus der Nähe ohne Zusammenhang schienen. Diese Linie sagt, dass Verstehen der Fähigkeit, richtig zu handeln, immer vorausgeht."],
+21:["Shi He","Das Durchbeißen","Schärfe","Das Falsche durchtrennen, um das Rechte zu verbinden. Es gibt Hindernisse, die sich nicht umgehen lassen – sie müssen durchschritten, durchgebissen, durch eine klare Entscheidung überwunden werden. Diese Linie lehrt, dass Klarheit sich manchmal nur mit Härte durchsetzt und dass diese Härte, mit Bedacht eingesetzt, keine Gewalt ist, sondern Gerechtigkeit."],
+22:["Bi","Die Anmut","Läuterung","Schmuck und Schönheit der Form weichen im Äußersten der Entscheidung. Jede Schönheit hat ihre nützliche Grenze: Jenseits eines bestimmten Punktes muss der Schmuck vor der Notwendigkeit zu handeln zurücktreten. Diese Linie erinnert daran, dass die Form dem Gehalt dient und nicht umgekehrt – sobald das eine auf das andere übergreift, muss man zu vereinfachen wissen."],
+23:["Bo","Die Zersplitterung","Wandlung","Der Einsturz des alten Gebäudes setzt die Energie eines neuen Zuwachses frei. Was einstürzt, reißt nicht alles mit sich: Der Untergang einer erschöpften Form schafft den Raum und die Energie, die für das Folgende nötig sind. Diese Linie lehrt, das Aufbrechen hohl gewordener Strukturen nicht zu fürchten – es geht immer einer Erneuerung voraus."],
+24:["Fu","Die Wiederkehr","Wiedergeburt","Das Lebensprinzip kehrt im Herzen der dichtesten Nacht zurück. Nichts ist je endgültig verloren, solange irgendwo jener winzige Keim fortbesteht, der neu beginnt. Diese Linie sagt, dass der tiefste Punkt bereits im Keim die Bewegung der Wiederkehr enthält – gerade in der völligen Finsternis beginnt das Licht wieder zu wachsen."],
+25:["Wu Wang","Die Unschuld","Auflösung","Ohne Kunstgriff zu handeln löst die Knoten des Hindernisses von selbst. Die Verwicklung entsteht fast immer aus Berechnung; wahre Einfachheit entschärft die Hindernisse, noch bevor man ihnen begegnet. Diese Linie lehrt, dass spontane Geradheit oft löst, was die geschickteste List nur noch mehr verheddert."],
+26:["Da Chu","Des Großen Zähmungskraft","Zurückhaltung","Die innere Ansammlung von Kraft trifft auf die Härte des Geländes. Was im Inneren unsichtbar wächst, stößt am Ende immer auf einen äußeren Widerstand – und gerade diese Begegnung offenbart und verfeinert die angesammelte Kraft. Diese Linie sagt, dass das Hindernis nicht der Feind der Macht ist, sondern ihre notwendige Prüfung."],
+27:["Yi","Die Ernährung","Unterscheidung","Was den Geist nährt, steht dem entgegen, was die Ansichten spaltet. Nicht jede Nahrung erhebt gleichermaßen: Manche Worte, manche Gedanken stärken, andere zerstreuen und schwächen. Diese Linie lädt dazu ein, mit derselben Sorgfalt zu wählen, wovon man den Geist nährt, wie das, wovon man den Körper nährt."],
+28:["Da Guo","Des Großen Übergewicht","Tragwerk","Der Firstbalken, der unter seinem eigenen Gewicht durchhängt. Ein Tragwerk, das bis an die Grenze seiner Leistungsfähigkeit getrieben wird, kündigt durch sein Durchbiegen den Moment an, in dem es entweder brechen oder entlastet werden muss. Diese Linie lehrt, die Vorzeichen des Bruchs zu erkennen, bevor er eintritt."],
+29:["Kan","Das Abgründige","Prüfung","Im Wasser steuern, das sich nicht ausloten lässt. Manche Tiefen lassen sich nie im Voraus vollständig ermessen – man kann nur lernen, sich in ihnen mit den Mitteln zu bewegen, die man hat, ohne je zu beanspruchen, sie ganz zu beherrschen. Diese Linie sagt, dass die wahre Kompetenz angesichts der Gefahr nicht darin besteht, sie zu beseitigen, sondern in ihr schwimmen zu lernen."],
+30:["Li","Das Haftende","Ausstrahlung","Die Klarheit des Feuers haftet am Lebendigen, um ihren Glanz zu verbreiten. Nichts leuchtet im Leeren: Jede wahre Klarheit braucht einen Anker, eine Materie, an die sie sich bindet, um sich zu entfalten. Diese Linie lehrt, dass völlige Unabhängigkeit kein Ideal ist – selbst das reinste Licht braucht das, was es beleuchtet."],
+31:["Xian","Die Einwirkung","Resonanz","Die feine, kaum wahrnehmbare Regung gegenseitigen Einflusses. Die tiefsten Bindungen zwischen Wesen knüpfen sich oft, noch bevor ein Wort gesprochen wird, in diesem unaufdringlichen Bereich des geteilten Empfindens. Diese Linie sagt, dass der dauerhafteste Einfluss nie der ist, der sich lautstark aufdrängt, sondern der, der sich fast unmerklich zwischen zwei füreinander offene Gegenwarten schiebt."],
+32:["Heng","Die Dauer","Dauer","Die Beständigkeit in der Zeit besteht die Prüfung des Rückzugs. Was wirklich dauert, ist nicht das, was jede Veränderung verweigert, sondern das, was sich, wenn nötig, eine Zeitlang zurückzuziehen weiß, ohne seine eigene Richtung zu verlieren. Diese Linie lehrt, dass wahre Dauer ihre eigenen Pausen einschließt."],
+33:["Dun","Der Rückzug","Dauer","Die Dauer bewährt sich darin, sich zurücknehmen zu können, um besser zu dauern. Paradoxerweise ist das, was am längsten besteht, oft das, was im rechten Augenblick von der Bühne abzutreten wusste. Diese Linie lehrt, dass der strategische Rückzug die Kontinuität nicht unterbricht – er schützt sie."],
+34:["Da Zhuang","Des Großen Macht","Resonanz","Der Einfluss verstärkt sich, bis er zu einer Kraft wird, die sich nicht mehr zügeln lässt. Was als bloße Resonanz beginnt, kann, wenn nichts es einfasst, zu etwas anwachsen, das jeder Kontrolle entgleitet. Diese Linie warnt, dass Macht ohne Zucht sich früher oder später gegen den wendet, der sie entfaltet."],
+35:["Jin","Der Fortschritt","Ausstrahlung","Der Glanz steigt wie die Sonne der Anerkennung des Mittags entgegen. Jeder wahre Aufstieg folgt seinem eigenen Rhythmus, wie die Sonne, die nie direkt in ihren Zenit springt. Diese Linie sagt, dass verdiente Anerkennung immer zu ihrer Zeit kommt, nie früher, nie später."],
+36:["Ming Yi","Die Verfinsterung des Lichts","Prüfung","Unter bewusst verhülltem Licht voranschreiten. Es geht nicht darum, die eigene Klarheit auszulöschen, sondern sie zurückzuhalten, wenn die Umstände ihren vollen Glanz gefährlich machen. Diese Linie lehrt die Zucht dessen, der weiter recht handelt, auch wenn niemand es noch sehen kann."],
+37:["Jia Ren","Die Sippe","Gefüge","Die geordnete Strenge der Familienzelle. Keine größere Struktur hält, wenn nicht ihre innerste Zelle – die des Hauses – selbst geordnet und gerecht ist. Diese Linie sagt, dass die Ordnung der Welt immer mit der Ordnung des Hauses beginnt."],
+38:["Kui","Der Gegensatz","Unterscheidung","Die Auswahl trifft sich zwischen den Worten, die erheben, und denen, die trennen. Nicht jede Abweichung ist ein Bruch: Manche Gegensätze, recht verstanden, verfeinern das Denken, statt es zu zerbrechen. Diese Linie lehrt, den fruchtbaren Dissens vom unfruchtbaren Konflikt zu unterscheiden."],
+39:["Jian","Das Hemmnis","Zurückhaltung","Die Geduld wird selbst zum Schild gegenüber dem Gelände. Gegenüber dem, was sich nicht frontal überwinden lässt, ist Geduld keine Resignation, sondern ein aktiver Schutz – sie bewahrt die Energie für den Moment, in dem sich der Durchgang öffnet. Diese Linie sagt, dass jedes Hindernis im Hohlraum den Hinweis auf den rechten Umweg enthält."],
+40:["Jie","Die Befreiung","Auflösung","Die Knoten des Hindernisses lösen sich, der Durchgang öffnet sich. Was unentwirrbar schien, löst sich am Ende mit der Zeit und der rechten, im rechten Moment gelockerten Spannung von selbst. Diese Linie lehrt, dass die Befreiung selten durch Gewalt kommt – sie kommt, wenn der Druck endlich seinen rechten Ausgang findet."],
+41:["Sun","Die Minderung","Verzicht","Zur Mitte zurückzukehren verlangt, in den Verlust dessen einzuwilligen, was belastete. Man kehrt zum Wesentlichen nur zurück, indem man loslässt, was sich mit der Zeit als überflüssig erwiesen hat. Diese Linie sagt, dass nicht jeder Verlust eine Verarmung ist – manche Minderungen sind selbst die Bedingung der Rückkehr zu dem, was wirklich zählt."],
+42:["Yi","Die Mehrung","Wandlung","Die Energie eines neuen Zuwachses wird frei. Was wirklich wächst, tut es nie allein: Echtes Wachstum setzt eine Energie frei, die weiteren zugutekommt als dem, der sie trägt. Diese Linie lehrt, dass wahrer Zuwachs sich daran erkennt, was er teilt, nicht daran, was er anhäuft."],
+43:["Guai","Der Durchbruch","Läuterung","Die Entscheidung, die klar durchtrennt und das Überflüssige beseitigt. Es kommt ein Augenblick, in dem das Zögern selbst gefährlicher wird als die Schärfe der Entscheidung. Diese Linie sagt, dass der wahre Durchbruch nicht darin besteht, alles zu zerstören, sondern genau das zu entfernen, was im Übermaß das Ganze bedrohte."],
+44:["Gou","Das Entgegenkommen","Schärfe","Die unvorhergesehene Begegnung setzt dem Risiko ebenso aus wie der Verbindung. Alles, was sich ohne Vorwarnung zeigt, trägt eine Zweideutigkeit in sich: Verheißung einer Bindung oder Keim einer Gefahr, man weiß es nie von vornherein. Diese Linie lehrt die Wachsamkeit, die nicht Misstrauen ist, sondern Unterscheidungskraft im Augenblick der Begegnung."],
+45:["Cui","Die Sammlung","Zusammenfluss","Die Betrachtung ist bereits eine stille Sammlung. Noch bevor die Körper sich versammeln, sind die Geister, die denselben Blick teilen, in gewissem Sinn schon versammelt. Diese Linie sagt, dass wahre Vereinigung immer im Unsichtbaren beginnt, lange bevor sie sichtbar wird."],
+46:["Sheng","Das Empordringen","Wachstum","Sich nähern und wachsen sind eine einzige vertikale Geste. Es gibt keine wirkliche Trennung zwischen dem Sich-Annähern an sein Ziel und dem Wachsen auf es zu – beide Bewegungen sind eine, wie der wachsende Stängel bereits im Keim der künftige Baum ist. Diese Linie lehrt die Kontinuität zwischen der kleinen Geste von heute und dem großen künftigen Ergebnis."],
+47:["Kun","Die Bedrängnis","Instandsetzung","Man stellt nichts wieder her, ohne zuvor in den Mangel einzuwilligen. Es gibt keine wahre Wiedergeburt, ohne zuvor durch die wirkliche Erfahrung der Entbehrung gegangen zu sein. Diese Linie sagt, dass die Bedrängnis, gut durchschritten, nicht nur eine zu erleidende Prüfung ist, sondern eine Läuterung, die die Rückkehr der Fülle vorbereitet."],
+48:["Jing","Der Brunnen","Tiefe","Man folgt nur dem gut, was man zuerst aus der Tiefe geschöpft hat. Keine Ressource nützt dem, der an der Oberfläche bleibt: Man muss hinabsteigen, suchen, wirklich schöpfen, damit der Brunnen hergibt, was er enthält. Diese Linie lehrt, dass die Tiefe selbst die Bedingung des Nutzens ist."],
+49:["Ge","Die Umwälzung","Schwung","Das Feuer unter dem See löst die alte Haut auf. Jede tiefgreifende Veränderung verlangt zuerst, dass sich die alte Form auflöst, so unbequem dieser Übergang auch sei. Diese Linie sagt, dass die gerechteste Umwälzung nie umsonst ist – sie antwortet auf eine Notwendigkeit, die die alte Form nicht mehr fassen konnte."],
+50:["Ding","Der Tiegel","Alchemie","Die unauffälligste Form ist die, die das Wesen am besten aufnimmt. Nicht der äußere Glanz bestimmt den Wert eines Gefäßes, sondern seine Fähigkeit, zu bewahren und zu verwandeln, was es empfängt. Diese Linie lehrt, dass der wahre Wert sich oft in dem birgt, was dem Anschein nach am bescheidensten wirkt."],
+51:["Zhen","Das Erregende","Aufbäumen","Was nach dem Stoß aufrecht bleibt, ist das, was wirklich besessen war. Der Stoß schafft nichts, er offenbart: Was beim ersten Erschüttern einstürzt, war nie so fest, wie es schien. Diese Linie sagt, dass die Prüfung immer in gewisser Weise ein Offenbarer der Wahrheit ist."],
+52:["Gen","Das Stillehalten","Beständigkeit","Die Bewegung hält inne, damit das Wesentliche sichtbar wird. Erst in der Reglosigkeit werden manche Dinge, die von der ständigen Unruhe verdeckt sind, endlich sichtbar. Diese Linie lehrt, dass Innehalten-Können nicht heißt, auf das Handeln zu verzichten, sondern sich die Mittel zu geben zu sehen, wo man wirklich handeln soll."],
+53:["Jian","Die Entwicklung","Zähigkeit","Wurzel, Stamm, Zweig – ein Schritt nach dem anderen richtet die Achse auf. Kein echtes Wachstum überspringt eine Stufe: Jeder Grad bereitet den nächsten vor, in einer Ordnung, die nichts umkehren kann, ohne alles zu gefährden. Diese Linie sagt, dass die Geduld der allmählichen Entwicklung selbst eine Form von Stärke ist."],
+54:["Gui Mei","Das heiratende Mädchen","Bündnis","Die besiegelte Verbindung bindet zwei ungleiche Ordnungen in ein und dasselbe Gewebe. Nicht jede Verbindung entsteht in vollkommener Gleichheit; manche beginnen im Ungleichgewicht und müssen mit der Zeit ihre eigene Gerechtigkeit finden. Diese Linie lehrt, dass Treue in der Dauer wiedergutmachen kann, was die Anfangsbedingungen nicht gerecht gemacht hatten."],
+55:["Feng","Die Fülle","Fülle","Die Stunde des vollen Mittags, in der das Licht keinen Schatten mehr wirft. Es gibt einen Augenblick auf dem Gipfel jeder Fülle, in dem nichts mehr verborgen bleibt – doch dieser Augenblick kann danach von Natur aus nur schwinden. Diese Linie lehrt, den Überfluss zu genießen, ohne zu vergessen, dass er seine eigene Grenze in sich trägt."],
+56:["Lu","Der Wanderer","Wanderschaft","Ohne Feuer und Ort ersetzt das Gewand das Haus. Wo die Wohnstatt fehlt, müssen das Kleid, die Haltung, das Verhalten an ihre Stelle treten – eine Würde, die nicht mehr vom Ort abhängt, sondern von der Art zu sein. Diese Linie sagt, dass die festeste Identität die ist, die man bei sich trägt, unabhängig von jeder äußeren Verankerung."],
+57:["Xun","Das Sanfte","Gewebe","Der Wind dringt lautlos überall ein, wie der Schuss. Die unauffälligste Kraft ist zuweilen die wirksamste: Sie stößt auf keinen frontalen Widerstand, weil sie sich nie als Kraft ankündigt. Diese Linie lehrt die Macht des stetigen und stillen Einflusses."],
+58:["Dui","Das Heitere","Gleichschritt","Die Klarheit des Sees, die versammelt und gemeinsam macht. Was ohne Zwang versammelt, durch die bloße natürliche Anziehung dessen, was es bietet, schafft die dauerhaftesten Bindungen. Diese Linie sagt, dass sich wahre Gemeinschaft an der Leichtigkeit erkennen lässt, mit der sie sich bildet."],
+59:["Huan","Die Auflösung","Auflösung","Was einander gegenüberstand, zerstreut sich und wird wieder flüssig. Die starrsten Blockaden zerstreuen sich am Ende mit der Zeit und der rechten Bewegung von selbst. Diese Linie lehrt, dass die Auflösung kein Verlust ist, sondern die Rückkehr in den flüssigen Zustand, Voraussetzung jeder neuen Form."],
+60:["Jie","Die Beschränkung","Haltung","Der Bambus setzt seine Knoten, damit der Saft sich nicht zerstreut. Ohne die Grenzen, die es gliedern, würde das Wachstum selbst seine Kraft verlieren, indem es sich richtungslos verstreut. Diese Linie sagt, dass die recht gesetzte Beschränkung keine Bremse des Lebens ist, sondern die Bedingung seiner Kraft."],
+61:["Zhong Fu","Innere Wahrheit","Lehre","Die leere Mitte des Herzens wird zum Ort, an dem das Vertrauen wohnt. Gerade weil das Herz sich nicht in sich selbst verschließt, weil ein offener Raum bleibt, kann sich dort echtes Vertrauen niederlassen. Diese Linie lehrt, dass die tiefste Aufrichtigkeit aus einer aufnehmenden Leere entsteht, nicht aus einer verschlossenen Gewissheit."],
+62:["Xiao Guo","Des Kleinen Übergewicht","Keimen","Die kleine Linie tritt über ihren Rahmen. Es gibt Augenblicke, in denen nur das Detail, die gemessene Geste noch wirken kann – dann das große Handeln zu wollen wäre ein Fehlurteil. Diese Linie sagt, dass Richtigkeit unter bestimmten Umständen gerade in der angenommenen Kleinheit liegt."],
+63:["Ji Ji","Nach der Vollendung","Grundlage","Die Naht ist geschlossen, die Masche geknüpft. Was vollendet ist, trägt stets den Keim dessen in sich, was es wieder auflösen wird – nichts Beendetes ist ewig beendet. Diese Linie lehrt, dass wahre Vollendung das Bewusstsein ihrer eigenen Zerbrechlichkeit einschließt."],
+64:["Wei Ji","Vor der Vollendung","Ansatz","Der Durchgang ist offen, aber das Gewebe ist noch nicht gewoben. Noch ist nichts vollbracht, aber auch nichts unmöglich: Die Tür bleibt offen für das, was geduldig noch zu bauen bleibt. Diese Linie sagt, dass das Unvollendete kein Scheitern ist – es ist die Bedingung alles dessen, was noch kommt, der Punkt, von dem aus der ganze Kreis der 64 Figuren unermüdlich neu beginnt."]
+};
+
+const IMAGE_FR = {
+1:"Der Himmel bewegt sich unablässig über dem Himmel: zweimal die volle Linie, zweimal dieselbe Kraft, die eine trägt die andere, ohne je nachzugeben. Nichts begrenzt hier die Bewegung, nichts hält sie auf. Es ist das Bild reiner Stärke, die keine Ruhe kennt, weil sie noch nicht auf das gestoßen ist, was ihr widerstehen könnte. Der Weise, der diese Figur betrachtet, sieht darin keine Aufforderung zur Unruhe, sondern ein Vorbild: Wie der Himmel ohne Unterbrechung kreist, hört der Edle nicht auf, sich selbst zu festigen – nicht durch punktuelle Anstrengung, sondern durch eine Zucht, die so beständig ist wie die Bewegung der Gestirne.",
+2:"Die Erde trägt und nährt ohne Unterschied: Sie wählt nicht, was sie stützt, sie stützt alles. Zweimal die gebrochene Linie, zweimal dieselbe Öffnung, die eine nimmt die andere auf, ohne sich je zu verschließen. Es ist das Bild der reinen Aufnahmefähigkeit – nicht jener, die zuerst handelt, sondern jener, die das Handeln von allem möglich macht, was zu ihr kommt. Der Weise, der diese Figur betrachtet, begreift, dass Großmut keinen Glanz braucht: So nimmt der Edle die Wesen mit großzügiger Tugend auf, weit wie der Boden, der kein Samenkorn zurückweist.",
+3:"Die Wolke und der Donner: das Bild der ersten Schwierigkeit. Oben das Wasser, das noch kein Regen ist; unten die Erschütterung, die ihren Weg sucht und ihn noch nicht findet. Nichts fließt frei, alles tastet, alles zögert am Rand der eigenen Geburt. Es ist die Figur des beengten Anfangs, der sich einen Weg bahnen muss, noch bevor er weiß, wohin er führt. So erzwingt der Edle angesichts der anfänglichen Unordnung nichts: Er schafft Ordnung, indem er geduldig seine Fäden webt, Faden um Faden, ohne der Ungeduld nach dem Ergebnis nachzugeben.",
+4:"Am Fuß des Berges entspringt eine Quelle: das Bild der jugendlichen Torheit. Das Wasser ist da, lebendig, aber es weiß noch nicht, wohin es fließen soll; es hat die Kraft ohne die Richtung. Es ist das Porträt der Unerfahrenheit, die kein Mangel ist, sondern ein Zustand – der vor dem Lernen, wenn die Energie ohne Unterscheidung überströmt. So verachtet der Edle, der diese Figur in sich oder in einem anderen erkennt, die Unwissenheit nicht: Er nährt seinen Charakter durch entschlossenes Handeln und weiß, dass die Quelle, gut geleitet, zum Fluss wird.",
+5:"Die Wolken steigen über den Himmel: das Bild des Wartens. Alles ist bereit, damit der Regen fällt, und doch fällt er noch nicht – der Augenblick ist nicht reif. Es ist die Figur der stillen Vorbereitung, die die Stunde nicht erzwingt, sondern kommen lässt. So isst und trinkt der Edle heiter und gelassen, während er seine Stunde erwartet: Er erschöpft sich nicht darin, beschleunigen zu wollen, was seinen eigenen Rhythmus hat, er nährt seine Kraft für den Moment, in dem sie gebraucht wird.",
+6:"Der Himmel und das Wasser entfernen sich in entgegengesetzte Richtungen: das Bild des Streits. Das eine steigt, das andere sinkt; ihre Naturen trennen sie, und kein oberflächlicher Kompromiss kann sie vereinen. Es ist die Figur des grundlegenden Gegensatzes, der sich nicht durch guten Willen allein löst. So bedenkt der Edle zu Beginn jeder Angelegenheit ihr Ende: Er lässt sich auf keinen Streit ein, ohne vorher abgeschätzt zu haben, wohin dieser Weg ihn führen kann.",
+7:"Inmitten der Erde verbirgt sich das Wasser: das Bild des Heeres. Die Kraft ist da, aber sie stellt sich nicht zur Schau – sie hält sich bereit, unsichtbar, diszipliniert unter der ruhigen Oberfläche. Es ist die Figur der verhaltenen Macht, die sich nicht zeigen muss, um wirklich zu sein. So vermehrt der Edle sein Volk durch duldsame Großzügigkeit: Wahre Autorität setzt sich nicht durch zur Schau gestellte Gewalt durch, sondern baut sich in Beständigkeit und Zurückhaltung auf.",
+8:"Auf der Erde das Wasser: das Bild der Solidarität. Das Wasser schmiegt sich der Form des Bodens an, lagert sich in ihm, breitet sich aus, ohne ihn je zu bekämpfen – Vereinigung ohne Reibung, gegenseitige Stütze. Es ist die Figur des natürlichen Bündnisses, das sich nicht erzwingt, sondern erkannt wird. So versammelten die alten Könige die fernen Reiche und ehrten ihre Fürsten: Dauerhafte Solidarität entsteht nicht aus Zwang, sondern aus der gegenseitigen Anerkennung dessen, was jeder dem anderen bringt.",
+9:"Der Wind zieht über den Himmel: das Bild der gezähmten Kraft des Kleinen. Der Wind hat weder die Macht des Donners noch die Masse des Berges – er wirkt durch leichtes Beharren, durch wiederholtes Streicheln statt durch Stoß. Es ist die Figur des unaufdringlichen Einflusses, der zurückhält, ohne zu zwingen. So verfeinert der Edle die Züge seiner inneren Bildung: Wenn die große Kraft noch nicht am Platz ist, bereitet man durch die geduldige Verfeinerung des Details vor, was kommen wird.",
+10:"Oben der Himmel, unten der See: das Bild des Auftretens. Jedes Ding behält seinen eigenen Platz – der Himmel bleibt oben, der See unten – und diese gewahrte Ordnung macht den Gang ohne Gefahr möglich. Es ist die Figur des rechten Abstands, der es erlaubt voranzugehen, selbst neben dem, was beißen könnte. So unterscheidet der Edle Oben und Unten und festigt den Willen des Volkes: Jeder mit Unterscheidungskraft gesetzte Schritt, selbst auf dem Schwanz des Tigers, wird zum sicheren Schritt.",
+11:"Himmel und Erde vereinen sich: das Bild des Friedens. Was von Natur aus getrennt bleiben müsste – das Obere und das Untere – begegnet sich hier und verständigt sich frei, ohne Hindernis zwischen ihnen. Es ist die Figur vollendeter Harmonie, in der jede Kraft ihre Ergänzung statt ihres Gegners findet. So gestaltet der Herrscher den Weg von Himmel und Erde und kommt allen Wesen zu Hilfe: Frieden ist nicht die Abwesenheit von Bewegung, sondern der flüssig gewordene Austausch zwischen Kräften, die einander antworten.",
+12:"Himmel und Erde verständigen sich nicht: das Bild der Stockung. Das Obere bleibt oben, das Untere bleibt unten, und nichts zirkuliert mehr zwischen ihnen – jedes verschließt sich in seiner eigenen Natur. Es ist die Figur des unfruchtbaren Bruchs, in dem selbst die mächtigsten Kräfte mangels Austausch aufgezehrt werden. So zieht sich der Edle in seine Tugend zurück, um der Gefahr zu entgehen: Wenn die Zeit das fruchtbare Handeln nicht mehr erlaubt, besteht die Weisheit darin, das Wesentliche zu bewahren, statt sich an einer Mauer zu erschöpfen.",
+13:"Der Himmel und das Feuer verbinden sich: das Bild der Gemeinschaft mit Menschen. Die Flamme steigt zum Himmel empor und sucht ihre eigene Natur, und in dieser gemeinsamen Bewegung zeichnet sich eine Verwandtschaft zwischen Dingen ab, die dennoch verschieden bleiben. Es ist die Figur der Brüderlichkeit, die auf einer gemeinsamen Richtung statt auf Gleichförmigkeit beruht. So unterscheidet der Edle die Arten und ordnet die Kategorien: Wahre Gemeinschaft leugnet die Unterschiede nicht, sie erkennt sie an, um sie besser aufeinander abzustimmen.",
+14:"Das Feuer auf dem Gipfel des Himmels: das Bild des großen Besitzes. Das Licht, in die größte Höhe getragen, erhellt ausnahmslos alle Dinge – unter einer solchen Glut bleibt nichts im Schatten. Es ist die Figur sichtbarer Fülle, die so weit strahlt, dass sie zur Verantwortung verpflichtet. So hemmt der Edle das Böse und fördert das Gute, der himmlischen Gunst gehorchend: Viel zu besitzen ist nie neutral, es verpflichtet zu unterscheiden, was man nährt und was man beschneidet.",
+15:"Inmitten der Erde steht der Berg: das Bild der Bescheidenheit. Was am höchsten ist, lässt sich hier von dem enthalten, was es umgibt, ohne je die Landschaft durch bloße Höhe beherrschen zu wollen. Es ist die Figur der Größe, die sich freiwillig zurücknimmt. So verringert der Edle, was zu viel ist, und mehrt, was fehlt, und wägt die Dinge gleichmäßig ab: Bescheidenheit ist nicht Kleinheit, sie ist die Kraft, die ihrer selbst so sicher ist, dass sie sich nicht zeigen muss.",
+16:"Der Donner tritt mit Macht aus der Erde hervor: das Bild der Begeisterung. Die verhaltene Energie befreit sich plötzlich, und dieses Hervorbrechen setzt alles in Bewegung, was sie umgibt – nichts bleibt vor einem solchen Glanz unbewegt. Es ist die Figur des ansteckenden Schwungs, der mitreißt, ohne zwingen zu müssen. So ehrten die alten Könige das Verdienst durch Musik und Tugend: Gut gelenkte Begeisterung wird zur sanftesten und mächtigsten Kraft, die Willen zu versammeln.",
+17:"Inmitten des Sees der Donner: das Bild der Nachfolge. Die Bewegung, die in der Tiefe grollt, lässt sich von dem tragen, was sie umgibt, statt ihre eigene Bahn zu erzwingen – sie folgt dem Umriss des Sees, statt ihn zu brechen. Es ist die Figur der Anpassung an den Rhythmus anderer. So geht der Edle in der Dämmerung nach Hause, um sich auszuruhen: Folgen heißt nicht sich unterwerfen, es heißt den Augenblick erkennen, in dem das Handeln der Ruhe weichen muss, wie der Tag der Nacht weicht.",
+18:"Unter dem Berg der Wind: das Bild der Arbeit am Verdorbenen. Der Wind dringt in die Risse des Berges und offenbart, was mit der Zeit verdorben ist und darauf wartet, wieder aufgerichtet zu werden. Es ist die Figur der notwendigen Instandsetzung, die man nicht länger aufschieben kann. So regt der Edle das Volk an und nährt seine Tugend: Angesichts des Verdorbenen geht es nicht darum, die Vergangenheit zu verurteilen, sondern die Ärmel hochzukrempeln, um wiederherzustellen, was noch wiederherzustellen ist.",
+19:"Über dem See die Erde: das Bild der Annäherung. Die Erde neigt sich zum Wasser, nähert sich ihm, ohne es je völlig zu beherrschen – eine Bewegung fortschreitender Annäherung, nie grob. Es ist die Figur des Wohlwollens, das Schritt für Schritt voranschreitet. So lehrt der Edle unermüdlich und umfängt das Volk ohne Grenzen: Jemandem wirklich nahe zu kommen verlangt jene Geduld, die die Begegnung nie erzwingt.",
+20:"Der Wind streicht über die Erde: das Bild der Betrachtung. Der Wind berührt jeden Winkel des Bodens, ohne irgendwo lange zu verweilen – ein Blick, der weit umfasst, statt einer Geste, die sich aufhält. Es ist die Figur der Beobachtung, die dem Handeln vorausgeht. So besuchten die alten Könige die Gegenden, beobachteten das Volk und richteten die Unterweisung ein: Bevor man auf die Welt einwirkt, muss man zuerst lernen, sie zu sehen, wie sie ist, ohne Eile und ohne Voreingenommenheit.",
+21:"Donner und Blitz vereinen sich: das Bild des Durchbeißens. Stoß und Licht schlagen gemeinsam zu, das eine enthüllt, was das andere zerbricht – nichts kann sich unter einer solchen Verbindung von Kraft und Klarheit lange verbergen. Es ist die Figur der scharfen, von der Wahrheit erhellten Entscheidung. So machten die alten Könige die Strafen klar und die Gesetze wachsam: Gerecht zu entscheiden verlangt zuerst, gerecht zu sehen.",
+22:"Unter dem Berg das Feuer: das Bild der Anmut. Die Flamme erhellt die Flanken des Berges, ohne je beanspruchen zu wollen, ihm an Höhe gleichzukommen – eine Verschönerung, die respektiert, was sie enthüllt, statt es zu beherrschen. Es ist die Figur des Schmucks im Dienst des Gehalts. So erhellt der Edle die vielfältigen Angelegenheiten, ohne je anzumaßen, Streitfälle allein im Licht des Scheins zu entscheiden: Die Anmut dient dazu zu enthüllen, nie zu urteilen.",
+23:"Der Berg ruht auf der Erde: das Bild des Zersplitterns. Was am festesten schien – die Masse des Berges selbst – wird in Wahrheit nur von einer Basis getragen, die nachgeben kann. Es ist die Figur des Einsturzes, der dem auflauert, was seine Fundamente vernachlässigt. So festigen die Großen, was unten ist, um ihrer Wohnstatt Ruhe zu geben: Bevor man höher baut, muss man immer festigen, was trägt.",
+24:"Der Donner im Schoß der Erde: das Bild der Wiederkehr. Die Lebenskraft, tief im Winter vergraben, ist nicht verschwunden – sie wartet unsichtbar auf den Augenblick, wieder hervorzubrechen. Es ist die Figur der Erneuerung, die sich in scheinbarer Reglosigkeit verbirgt. So schlossen die alten Könige zur Sonnenwende die Durchgänge, Händler und Reisende zogen nicht mehr: Es gibt Augenblicke, in denen die größte Geste darin besteht, nichts zu überstürzen, damit sich die Wiederkehr von selbst vollziehen kann.",
+25:"Unter dem Himmel wandert der Donner: das Bild der Unschuld. Die Bewegung folgt ihrem Lauf unter der weiten Himmelsfläche, ohne Berechnung und ohne Umweg, mit der Schlichtheit dessen, der nichts zu verbergen hat. Es ist die Figur des geraden, spontanen, unverstellten Handelns. So nährten die alten Könige, reich an Tugend und der Zeit gemäß, die zehntausend Wesen: Unschuld ist nicht Naivität, sie ist die vollkommene Ausrichtung zwischen Absicht und Geste.",
+26:"Im Schoß des Himmels der Berg: das Bild der gezähmten Kraft des Großen. Eine beträchtliche Macht hält sich gebändigt, zurückgehalten von etwas, das ihr an Größe nicht gleichkommt, sie aber dennoch zu bremsen weiß. Es ist die Figur der großen Kraft, die sich zähmen lässt. So bewahrt der Edle die Worte und Taten der Alten in seinem Gedächtnis: Wahre Größe beweist sich nicht nur durch das, was sie entfaltet, sondern durch das, was sie zu bändigen bereit ist.",
+27:"Unter dem Berg der Donner: das Bild der Ernährung. Die Bewegung regt sich am Fuß dessen, was fest steht, wie sich der Kiefer unter dem reglosen Gesicht regt – eine Erinnerung daran, dass selbst die größte Festigkeit davon abhängt, was sich darunter nährt. So hütet der Edle seine Worte und bemisst sein Essen und Trinken: Was in uns eingeht, durch den Mund oder durch Worte, formt, was wir werden.",
+28:"Der See überflutet das Holz: das Bild des Übergewichts des Großen. Das Wasser steigt über das hinaus, was es normalerweise enthalten sollte – eine Last, zu schwer für das Gefüge, das sie trägt, bereit, unter ihrem eigenen Gewicht nachzugeben. Es ist die Figur der äußersten Bürde. So verlässt der Edle, allein und ohne Furcht, die Welt ohne Bitterkeit: Es gibt Augenblicke, in denen die Last übersteigt, was keine Stütze tragen kann, und in denen die einzig mögliche Würde darin besteht, sich ihr ohne Klage zu stellen.",
+29:"Das Wasser kommt und kehrt wieder: das Bild des verdoppelten Abgründigen. Die Gefahr wiederholt sich, Welle um Welle, ohne je vollständige Ruhe zu lassen – aber das Wasser selbst findet in seiner beständigen Bewegung immer sein Niveau. Es ist die Figur der wiederholten Prüfung, die Beständigkeit schmiedet. So übt der Edle beständig die Tugend und lehrt die Geschäfte: Angesichts der wiederkehrenden Gefahr baut auch nur die wiederholte Übung Meisterschaft auf.",
+30:"Klarheit und abermals Klarheit: das Bild des haftenden Feuers. Das Licht leuchtet nie allein – es braucht das, woran es sich hält, um weiter zu strahlen, wie die Flamme das Holz braucht. Es ist die Figur des Glanzes, der von einem Träger abhängt. So erhellt der große Mensch durch seinen fortwährenden Glanz die vier Himmelsrichtungen: Dauerhaft zu strahlen setzt voraus, mit dem verbunden zu bleiben, was das eigene Licht nährt.",
+31:"Auf dem Berg ein See: das Bild der Einwirkung. Das Wasser ruht auf der Höhe, schmiegt sich an sie, ohne sie zu bedrängen, und diese gegenseitige Empfänglichkeit lässt den Einfluss zwischen beiden zirkulieren. Es ist die Figur der geteilten Empfindsamkeit, noch bevor Worte eingreifen. So nimmt der Edle die Leere in sich auf, um die Menschen zu empfangen: Einwirken beginnt immer damit, sich berühren lassen zu können.",
+32:"Donner und Wind: das Bild der Dauer. Zwei von Natur verschiedene Bewegungen verbinden sich hier, ohne einander zu widersprechen, jede verstärkt die andere in geteilter Beständigkeit. Es ist die Figur der Ausdauer, die sich nicht verbraucht. So steht der Edle aufrecht, ohne seine Richtung zu ändern: Dauern heißt nicht, dem Stillstand zu widerstehen, sondern die Bewegung zu finden, die sich unbegrenzt wiederholen kann, ohne sich zu verraten.",
+33:"Unter dem Himmel der Berg: das Bild des Rückzugs. Der Himmel entfernt sich nach und nach vom Berg, hält Abstand ohne Feindseligkeit, einfach aus der Notwendigkeit, seine eigene Bewegung zu wahren. Es ist die Figur des würdigen Rückzugs, nie schimpfliche Flucht. So hält der Edle die Kleinlichen auf Abstand, nicht aus Hass, sondern aus Würde: Sich rechtzeitig zurückzuziehen ist keine Schwäche, es ist die Weisheit dessen, der den Moment erkennt, in dem Bleiben mehr kosten würde als Gehen.",
+34:"Der Donner über dem Himmel: das Bild der Macht des Großen. Eine beträchtliche Kraft erhebt sich in die größte Höhe, für alle sichtbar, fähig, zu erschüttern, was ihr im Weg steht. Es ist die Figur der Macht auf ihrem Höhepunkt, die gerade deshalb lernen muss, sich zu beherrschen, weil sie alles mit sich reißen kann. So betritt der Edle nur Wege, die der Sitte gemäß sind: Die große Kraft ohne das rechte Maß wird zu ihrem eigenen Ruin.",
+35:"Die Sonne geht über der Erde auf: das Bild des Fortschritts. Das Licht gewinnt Raum, Grad um Grad, ohne einen einzigen jähen Sprung – eine aufsteigende Bewegung, ebenso sicher wie natürlich. Es ist die Figur des verdienten Vorankommens. So bringt der Edle von sich aus seine klare Tugend ans Licht: Wahrer Fortschritt wird nicht eingefordert, er zeigt sich von selbst dem, der bis zum Anbruch des Tages zu warten versteht.",
+36:"Das Licht sinkt in den Schoß der Erde: das Bild der Verfinsterung. Was leuchten sollte, findet sich vergraben, gezwungen, den eigenen Glanz zu verhüllen, um weiterzuexistieren, ohne zerstört zu werden. Es ist die Figur der Klarheit, die sich eine Zeitlang verbergen muss, um zu überleben. So führt der Edle die Menge, indem er seine Klarheit verhüllt und doch hellsichtig bleibt: Es gibt Zeiten, in denen es ein Fehler wäre, sein volles Licht zu zeigen – die Weisheit besteht dann darin, im Stillen gerecht zu bleiben.",
+37:"Der Wind entsteht aus dem Feuer: das Bild der Sippe. Die innere Wärme erzeugt eine Bewegung, die sich nach außen ausbreitet – was am Herd beginnt, strahlt am Ende immer nach draußen. Es ist die Figur des häuslichen Einflusses, der die Welt formt. So gründet der Edle seine Worte auf Gehalt und sein Verhalten auf Beständigkeit: Was in der Vertrautheit des Hauses gelebt wird, wird früher oder später zu dem, was man überallhin trägt.",
+38:"Oben das Feuer, unten der See: das Bild des Gegensatzes. Das Feuer steigt, das Wasser sinkt – zwei Naturen, die nebeneinander bestehen, ohne sich je zu vermischen, jede ihrer eigenen Richtung treu. Es ist die Figur des angenommenen Unterschieds ohne völligen Bruch. So unterscheidet der Edle in der Einheit, was verschieden ist: Einen Gegensatz zu erkennen verpflichtet nicht, ihn zu zerstören; man kann mit dem leben, was uns widerspricht, ohne zu beanspruchen, es auszulöschen.",
+39:"Auf dem Berg das Wasser: das Bild des Hemmnisses. Das Wasser trifft auf das Gefälle und kann nicht direkt vorankommen – es muss umgehen, einen anderen Weg suchen, seinen natürlichen Lauf verlangsamen. Es ist die Figur der Schwierigkeit, die einen Umweg auferlegt. So wendet sich der Edle zu sich selbst und bildet seine eigene Tugend: Das äußere Hindernis, wo es nicht erzwungen werden kann, wird zur Gelegenheit, an dem zu arbeiten, was in einem selbst noch wachsen kann.",
+40:"Donner und Regen steigen auf: das Bild der Befreiung. Die in der Luft angesammelte Spannung entlädt sich endlich, das Gewitter bricht los und reinigt, was es durchzieht – eine Auflösung, die beruhigt, statt zu zerstören. Es ist die Figur der Erleichterung nach dem Zwang. So vergibt der Edle die Fehler und zeigt sich nachsichtig gegenüber Verfehlungen: Wahre Befreiung hört nicht bei einem selbst auf, sie erstreckt sich auch auf die, die man noch in ihren Irrtümern gefangen halten könnte.",
+41:"Unter dem Berg der See: das Bild der Minderung. Das Wasser unten verdunstet zur Höhe hin und scheint zu verarmen, um zu nähren, was über ihm ragt – ein Verlust, der in Wirklichkeit einem umfassenderen Gleichgewicht dient. Es ist die Figur des Verzichts, der einem Ganzen zugutekommt, das größer ist als man selbst. So zügelt der Edle seinen Zorn und hält seine Begierden im Zaum: Das zu mindern, was bei einem selbst zu viel ist, ist oft die Bedingung dafür, dass etwas anderes wachsen kann.",
+42:"Wind und Donner: das Bild der Mehrung. Zwei Kräfte verstärken einander, der Wind vergrößert den Donner und der Donner gibt dem Wind sein volles Maß – ein Wachstum, das sich aus der Begegnung nährt statt aus der Vereinzelung. So wendet sich der Edle, wenn er das Gute sieht, ihm zu; hat er einen Fehler, so bessert er ihn: Wahre Mehrung beschränkt sich nicht aufs Anhäufen, sie besteht darin, sich zu bessern und gemeinsam zu wachsen.",
+43:"Der See steigt über den Himmel: das Bild des Durchbruchs. Das Wasser, höher getragen, als es normalerweise gehalten werden sollte, droht überzulaufen – eine äußerste Spannung, die nach einer klaren, unumkehrbaren Entscheidung ruft. Es ist die Figur der Entschlossenheit, die nicht länger warten kann. So verteilt der Edle seine Gaben bis nach unten, ohne sich allein auf seine Tugend zu stützen: Kraftvoll zu entscheiden muss stets mit Großzügigkeit gegenüber denen einhergehen, die die Entscheidung trifft.",
+44:"Unter dem Himmel der Wind: das Bild des Entgegenkommens. Der Wind durchstreift den Raum, ohne gerufen worden zu sein, und berührt alles auf seinem Weg – eine Begegnung, die sich aufdrängt, statt geplant zu werden. Es ist die Figur des Unvorhergesehenen, das man mit Unterscheidung aufnehmen muss. So unterrichtet der Herrscher durch seine Erlasse die vier Himmelsrichtungen: Was uns ungebeten entgegenkommt, verdient, geprüft zu werden, bevor man es annimmt oder abweist.",
+45:"Der See steigt über die Erde: das Bild der Sammlung. Das Wasser sammelt sich und bildet eine gemeinsame Fläche, die an einem Ort vereint, was zerstreut weder Kraft noch Gesicht gehabt hätte. Es ist die Figur des Zusammenflusses, der dem Vielen Bestand gibt. So bessert der Edle seine Waffen aus, um Unvorhergesehenem zu begegnen: Versammeln genügt nicht, man muss sich auch darauf vorbereiten, das Versammelte zu schützen.",
+46:"Im Schoß der Erde wächst das Holz: das Bild des Emporsteigens. Das Samenkorn, unsichtbar unter der Oberfläche, drängt geduldig dem Licht entgegen, ohne je Stufen zu überspringen – ein langsames, aber unaufhaltsames Wachstum. Es ist die Figur des durch Beständigkeit verdienten Aufstiegs. So häuft der Edle, der Tugend gefügig, das Kleine an, um das Hohe und Große zu erreichen: Nichts, was wirklich wächst, überspringt eine Stufe, alles baut sich Schicht um Schicht auf.",
+47:"Der See ohne Wasser: das Bild der Bedrängnis. Was nähren und stützen sollte, ist ausgetrocknet und hinterlässt einen schreienden Mangel dort, wo man Fülle erwartete. Es ist die Figur der Erschöpfung, die die wahre Natur dessen prüft, der sie durchschreitet. So setzt der Edle sein Leben ein, um sein Vorhaben zu vollenden: Gerade im Mangel offenbart sich, woran man wirklich hängt, so sehr, dass man bereit ist, dafür alles zu riskieren.",
+48:"Über dem Holz das Wasser: das Bild des Brunnens. Das Wasser bleibt allen zugänglich, die es schöpfen kommen, unerschöpflich, solange man den Eimer an der rechten Stelle hinablässt – eine gemeinsame Ressource, die der Gebrauch nie wirklich versiegen lässt. Es ist die Figur des geteilten Gutes, das bleibt. So tröstet der Edle das Volk und mahnt es zu gegenseitiger Hilfe: Was eine Gemeinschaft wirklich nährt, gehört niemandem allein, es geht nur durch die Hände derer, die zu schöpfen verstehen.",
+49:"Im Schoß des Sees das Feuer: das Bild der Umwälzung. Die Flamme brennt unter der Wasseroberfläche, zwei Naturen, die nicht nebeneinander bestehen können, ohne dass die eine am Ende die andere verwandelt – ein Aufeinandertreffen, das notwendig in einen Wechsel des Zustands mündet. So ordnet der Edle den Kalender und macht die Zeiten klar: Die wahre Umwälzung zerstört nicht um des Zerstörens willen, sie ordnet neu, was die alte Zeit unklar zurückgelassen hatte.",
+50:"Auf dem Holz das Feuer: das Bild des Tiegels. Die Flamme verwandelt den rohen Stoff in etwas Nährendes, Verfeinertes, Brauchbares – ein Gefäß, das die Verwandlung enthält, ohne sich selbst verzehren zu lassen. Es ist die Figur der Kultur, die verfeinert, ohne zu zerstören. So festigt der Edle sein Geschick, indem er es aufrichtet: Wie der Tiegel dem, was er empfängt, Gestalt gibt, formt jeder sein eigenes Schicksal durch das, was er darin zu kochen wählt.",
+51:"Der verdoppelte Donner: das Bild der Erschütterung. Der Stoß schlägt zweimal zu, der eine wiederholt den anderen, und was nach einem solchen Beben aufrecht bleibt, offenbart endlich seine wahre Festigkeit. Es ist die Figur der Prüfung, die testet, ohne zu zerstören, was wirklich gegründet ist. So pflegt und prüft der Edle in Furcht und Zittern sein eigenes Verhalten: Der äußere Stoß, so jäh er sei, kann zur Gelegenheit einer heilsamen inneren Prüfung werden.",
+52:"Zwei Berge verbunden: das Bild des Stillehaltens. Zwei feste Massen legen sich übereinander, die eine verstärkt die Unbeweglichkeit der anderen – ein Halt, der keine Lähmung ist, sondern Fundament. Es ist die Figur der Ruhe, die Klarheit möglich macht. So lässt der Edle seine Gedanken nicht über den Platz hinausgehen, den er einnimmt: Am rechten Ort innezuhalten, ohne den Geist über die gegenwärtige Aufgabe hinaus schweifen zu lassen, ist die Bedingung jeder rechten Sicht.",
+53:"Auf dem Berg ein Baum: das Bild der allmählichen Entwicklung. Der Baum wächst langsam, Wurzel um Wurzel, Jahresring um Jahresring, ohne je eine einzige Stufe seines Wachstums zu überspringen – eine Geduld, die dem Holz selbst eingeschrieben ist. So hält der Edle in würdiger Tugend Stand und bessert die Sitten: Wahre Entwicklung, wie die des Baumes am Hang, bemisst sich in Jahren, nicht in Tagen.",
+54:"Oben der Donner, unten der See: das Bild des heiratenden Mädchens. Die Bewegung oben zieht das, was unten ruht, in eine Verbindung, die nicht immer von beiden Seiten gleichermaßen gewählt wird – ein Band, das trotz des anfänglichen Ungleichgewichts verpflichtet. So erkennt der Edle, auf das Dauernde bedacht, was diese Verbindung verdirbt: Jedes Bündnis verdient es, in seiner Dauer geprüft zu werden, nicht allein nach seinem Anfang beurteilt.",
+55:"Donner und Blitz vollenden sich gemeinsam: das Bild der Fülle. Bewegung und Licht erreichen gleichzeitig ihre volle Entfaltung – ein Augenblick völliger Fülle, selten und notwendig vergänglich. Es ist die Figur des Höhepunkts, der nie ewig währt. So entscheidet der Edle Streitfälle und vollzieht Strafen: Auf dem Gipfel der Fülle wird die Klarheit des Urteils notwendiger denn je, denn auch hier kann alles kippen.",
+56:"Auf dem Berg das Feuer: das Bild des Wanderers. Die Flamme wandert am Hang entlang, verweilt nirgends, verzehrt, was sich ihr bietet, ohne sich je an einem einzigen Ort zu verwurzeln. Es ist die Figur dessen, der weder Feuer noch festen Ort hat. So wendet der Edle die Strafe mit Klarheit und Bedacht an, ohne einen Prozess sich hinziehen zu lassen: Ohne dauerhafte Bindungen braucht es umso mehr Strenge, um sich nicht unterwegs zu verlieren.",
+57:"Winde, die einander folgen: das Bild des verdoppelten Sanften. Der Wind weht und weht abermals, beharrlich, ohne je zu schlagen – ein Einfluss, der durch Wiederholung eindringt statt durch Gewalt. So verbreitet der Edle seine Weisungen und setzt seine Geschäfte ins Werk: Was sich nicht auf einmal aufzwingen lässt, setzt sich oft durch die sanfte Beständigkeit geduldigen Beharrens durch.",
+58:"Seen, die sich vereinen: das Bild des verdoppelten Heiteren. Zwei Wasserflächen verbinden sich, nähren einander, jede steigert die Freude der anderen durch bloße Nähe. Es ist die Figur des Teilens, das vervielfacht, statt zu teilen. So diskutiert und übt der Edle mit seinen Freunden: Wahre Freude, wie das Wasser vereinter Seen, erschöpft sich nie am Geteiltwerden – sie wird im Gegenteil dadurch gestärkt.",
+59:"Der Wind bewegt sich über dem Wasser: das Bild der Auflösung. Der Wind trübt die Oberfläche, zerstreut, was erstarrt war, bricht das Eis in fließende Bewegung – eine Auflösung, die befreit, statt zu zerstören. So brachten die alten Könige dem Herrscher droben Opfer dar und stifteten Tempel: Wenn sich beginnt aufzulösen, was die Wesen trennte, ist es Zeit, ein gemeinsames Band, eine geteilte Mitte neu zu errichten.",
+60:"Über dem See das Wasser: das Bild der Beschränkung. Das Wasser des Sees bleibt von seinen Ufern gehalten, und gerade diese Grenze lässt es als See bestehen, statt sich in formlosem Sumpf zu verlieren. Es ist die Figur des Zwangs, der strukturiert, statt zu ersticken. So erarbeitet der Edle Zahl und Maß und bedenkt Tugend und Wandel: Die mit Bedacht gewählte Beschränkung gibt allem Gestalt, auch einem selbst.",
+61:"Über dem See der Wind: das Bild der inneren Wahrheit. Der Wind streift die Wasseroberfläche und lässt sie bis in ihre Mitte erzittern – ein Widerhall, der von außen ausgeht, aber das innerste Innere berührt. Es ist die Figur der Aufrichtigkeit, die sich ohne Kunstgriff mitteilt. So berät der Edle über die Prozesse und schiebt Todesstrafen hinaus: Die innere Wahrheit verlangt, dass man sich die nötige Zeit nimmt, bevor man über das entscheidet, was das Wesentliche berührt.",
+62:"Auf dem Berg der Donner: das Bild des Übergewichts des Kleinen. Die Bewegung regt sich auf dem Gipfel, von der Masse, die sie trägt, gebändigt, gezwungen, im Umfang bescheiden zu bleiben, obwohl intensiv in ihrer Energie. So neigt der Edle in seinem Verhalten zum Übermaß an Ehrerbietung, in der Trauer zum Übermaß an Schmerz, in seinen Ausgaben zum Übermaß an Sparsamkeit: Wenn die Umstände Zurückhaltung gebieten, ist es besser, aus Übermaß an Bescheidenheit zu fehlen als aus Übermaß an Ehrgeiz.",
+63:"Das Wasser über dem Feuer: das Bild der Vollendung. Jedes Element nimmt genau den ihm zukommenden Platz ein, das Wasser bändigt das Feuer, ohne es ganz zu löschen – ein so vollkommenes Gleichgewicht, dass es bereits im Keim sein eigenes künftiges Ungleichgewicht anruft. So bedenkt der Edle das Unheil und beugt ihm im Voraus vor: Die vollkommenste Vollendung ist nie ein endgültiger Zielpunkt, sie ist der genaue Augenblick, in dem die Wachsamkeit sich verdoppeln muss.",
+64:"Das Feuer über dem Wasser: das Bild des Unvollendeten. Jedes Element befindet sich am umgekehrten Platz dessen, der ihre volle Begegnung erlauben würde – das Feuer kann das Wasser nicht erwärmen, das ihm nach oben entgeht. Es ist die Figur der Unordnung, die der kommenden Ordnung noch vorausgeht. So unterscheidet der Edle die Wesen sorgfältig und stellt jedes an seinen Ort: Bevor alles seinen rechten Platz findet, muss man zuerst die Klarsicht der gegenwärtigen Unordnung annehmen, ohne an der entstehenden Ordnung zu verzweifeln."
+};
+
+// ---------- HSL (mêmes fonctions que creation-motifs-yi-king.html) ----------
+function hexToHsl(hex){
+  const r = parseInt(hex.slice(1,3),16)/255, g = parseInt(hex.slice(3,5),16)/255, b = parseInt(hex.slice(5,7),16)/255;
+  const max = Math.max(r,g,b), min = Math.min(r,g,b), l = (max+min)/2;
+  let h = 0, s = 0;
+  const d = max-min;
+  if(d!==0){
+    s = d / (1 - Math.abs(2*l-1));
+    switch(max){
+      case r: h = 60*(((g-b)/d)%6); break;
+      case g: h = 60*((b-r)/d+2); break;
+      default: h = 60*((r-g)/d+4);
+    }
+  }
+  if(h<0) h += 360;
+  return { h, s: s*100, l: l*100 };
+}
+function hslToHex(h,s,l){
+  s/=100; l/=100;
+  const c = (1-Math.abs(2*l-1))*s, x = c*(1-Math.abs((h/60)%2-1)), m = l-c/2;
+  let r=0,g=0,b=0;
+  if(h<60){r=c;g=x;b=0;} else if(h<120){r=x;g=c;b=0;} else if(h<180){r=0;g=c;b=x;}
+  else if(h<240){r=0;g=x;b=c;} else if(h<300){r=x;g=0;b=c;} else {r=c;g=0;b=x;}
+  const toHex = v => Math.round((v+m)*255).toString(16).padStart(2,'0');
+  return '#'+toHex(r)+toHex(g)+toHex(b);
+}
+function clampL(l){ return Math.max(0, Math.min(100, l)); }
+// Dérivation à partir de la structure à 3 classes de gris du gabarit ech_order_new_def_bw.svg :
+// cls-1 = zone neutre (couleur choisie telle quelle), cls-2 = zone foncée (-20% luminosité),
+// cls-3 = zone claire (+20% luminosité).
+function deriveShades(baseHex){
+  const {h,s,l} = hexToHsl(baseHex);
+  return {
+    neutral: baseHex,
+    dark: hslToHex(h, s, clampL(l-20)),
+    light: hslToHex(h, s, clampL(l+20)),
+  };
+}
+function recolorSvg(svgText, shades){
+  return svgText.replace(/<style>[\s\S]*?<\/style>/,
+    `<style>.cls-1{fill:${shades.neutral};}.cls-2{fill:${shades.dark};}.cls-3{fill:${shades.light};}</style>`);
+}
+// Le motif réel n'occupe qu'un petit carré centré (927.29–992.71, 507.26–572.74) au milieu
+// du canevas 1920x1080 du gabarit — le reste est vide. Recadrer sur ce carré pour que le
+// motif remplisse la vignette/l'agrandissement/la tessellation au lieu d'apparaître comme
+// un point minuscule.
+const MOTIF_CROP_VIEWBOX = '922 502 76 76'; // avec marge, pour la vignette/l'agrandissement isolés
+const MOTIF_TESS_VIEWBOX = '927.29 507.26 65.42 65.48'; // bbox exacte, sans marge, pour que les carrés du pavage se touchent
+function cropSvg(svgText, viewBox){
+  return svgText.replace(/viewBox="[^"]*"/, `viewBox="${viewBox}"`);
+}
+function prepareSvg(svgText, shades){
+  return cropSvg(recolorSvg(svgText, shades), MOTIF_CROP_VIEWBOX);
+}
+function prepareTessSvg(svgText, shades){
+  return cropSvg(recolorSvg(svgText, shades), MOTIF_TESS_VIEWBOX);
+}
+function svgDataUri(svgText){
+  return 'data:image/svg+xml;utf8,' + encodeURIComponent(svgText);
+}
+
+// ---------- chargement des 64 motifs ----------
+const MOTIF_RAW = {};
+async function loadAllMotifs(){
+  const kws = Array.from({length:64}, (_,i)=>i+1);
+  await Promise.all(kws.map(async kw=>{
+    const res = await fetch(`../../assets/unified-motifs/${kw}.svg`);
+    MOTIF_RAW[kw] = await res.text();
+  }));
+}
+
+const DEFAULT_COLOR = '#c9a15a';
+let currentColor = DEFAULT_COLOR;
+let currentKw = null;
+
+function buildGrid(){
+  const gridEl = document.getElementById('hexgrid');
+  gridEl.innerHTML = '';
+  const defaultShades = deriveShades(DEFAULT_COLOR);
+  for(let chrono=0; chrono<64; chrono++){
+    const kw = KINGWEN_BY_CHRONO[chrono];
+    const cell = document.createElement('div');
+    cell.className = 'cell';
+    cell.dataset.chrono = chrono;
+    cell.dataset.kw = kw;
+    const label = document.createElement('div'); label.className='num'; label.textContent = chrono;
+    cell.appendChild(label);
+    const img = document.createElement('img');
+    img.src = svgDataUri(prepareSvg(MOTIF_RAW[kw], defaultShades));
+    img.alt = HEX_KW[kw][1];
+    cell.appendChild(img);
+    cell.addEventListener('click', ()=> selectMotif(kw));
+    gridEl.appendChild(cell);
+  }
+}
+
+function selectMotif(kw){
+  currentKw = kw;
+  document.querySelectorAll('.cell').forEach(c=> c.classList.toggle('active', +c.dataset.kw===kw));
+  renderMotifDetail();
+}
+
+function renderMotifDetail(){
+  const kw = currentKw;
+  const info = HEX_KW[kw];
+  const chrono = CHRONO_BY_KW[kw];
+  const panel = document.getElementById('detail');
+  panel.innerHTML = '';
+
+  const wrap = document.createElement('div');
+  wrap.className = 'motif-detail';
+
+  // ---- sélecteur de couleur ----
+  const colorRow = document.createElement('div'); colorRow.className = 'motif-color-row';
+  const colorLabel = document.createElement('span'); colorLabel.className='motif-color-label'; colorLabel.textContent = 'Farbe';
+  const colorInput = document.createElement('input'); colorInput.type='color'; colorInput.id='motifColorInput'; colorInput.value = currentColor;
+  const swatches = document.createElement('div'); swatches.className='motif-swatches';
+  const swDark = document.createElement('span'); swDark.className='motif-swatch'; swDark.id='swatchDark'; swDark.title='Dunkle Zone (-20 % Helligkeit)';
+  const swNeutral = document.createElement('span'); swNeutral.className='motif-swatch'; swNeutral.id='swatchNeutral'; swNeutral.title='Neutrale Zone';
+  const swLight = document.createElement('span'); swLight.className='motif-swatch'; swLight.id='swatchLight'; swLight.title='Helle Zone (+20 % Helligkeit)';
+  swatches.appendChild(swDark); swatches.appendChild(swNeutral); swatches.appendChild(swLight);
+  const resetBtn = document.createElement('button'); resetBtn.type='button'; resetBtn.className='site-nav-btn'; resetBtn.id='btnResetMotifColor';
+  resetBtn.textContent = 'Farbe zurücksetzen';
+  colorRow.appendChild(colorLabel); colorRow.appendChild(colorInput); colorRow.appendChild(swatches); colorRow.appendChild(resetBtn);
+  wrap.appendChild(colorRow);
+
+  // ---- agrandissement ----
+  const boxWrap = document.createElement('div'); boxWrap.className='motif-box-wrap';
+  const liseret1 = document.createElement('div'); liseret1.className='liseret';
+  const box = document.createElement('div'); box.className='motif-box';
+  const enlargedImg = document.createElement('img'); enlargedImg.id='motifEnlargedImg'; enlargedImg.alt = info[1];
+  box.appendChild(enlargedImg);
+  liseret1.appendChild(box);
+  boxWrap.appendChild(liseret1);
+  const dlBtn = document.createElement('span'); dlBtn.className='dl-btn'; dlBtn.id='dlMotifPng'; dlBtn.style.marginTop='10px'; dlBtn.style.display='inline-block';
+  dlBtn.textContent = 'PNG in hoher Auflösung herunterladen';
+  boxWrap.appendChild(dlBtn);
+  wrap.appendChild(boxWrap);
+
+  // ---- texte général (même contenu/source que la page Tirage) ----
+  const numBig = document.createElement('div'); numBig.className='num-big';
+  numBig.textContent = 'N° ' + String(chrono).padStart(2,'0') + ' — CHRONOLOGISCHE REIHENFOLGE';
+  wrap.appendChild(numBig);
+  const h2 = document.createElement('h2'); h2.textContent = info[1]; wrap.appendChild(h2);
+  const pin = document.createElement('div'); pin.className='pinyin'; pin.textContent = info[0]; wrap.appendChild(pin);
+  const alt = document.createElement('div'); alt.className='altnum'; alt.textContent = 'King-Wen-Nr. (traditionell): ' + kw; wrap.appendChild(alt);
+
+  const imgTxt = IMAGE_FR[kw];
+  if(imgTxt){
+    const imgTag = document.createElement('div'); imgTag.className='keyword'; imgTag.textContent = 'Bild';
+    const imgName = document.createElement('div'); imgName.className='keyword-sub'; imgName.textContent = info[1];
+    const imgP = document.createElement('div'); imgP.className='judgement'; imgP.style.marginBottom='18px'; imgP.textContent = imgTxt;
+    wrap.appendChild(imgTag); wrap.appendChild(imgName); wrap.appendChild(imgP);
+  }
+  const jgTag = document.createElement('div'); jgTag.className='keyword'; jgTag.textContent = 'Urteil';
+  const kwEl = document.createElement('div'); kwEl.className='keyword-sub'; kwEl.textContent = info[2];
+  const judg = document.createElement('div'); judg.className='judgement'; judg.textContent = info[3];
+  wrap.appendChild(jgTag); wrap.appendChild(kwEl); wrap.appendChild(judg);
+
+  // ---- tessellation ----
+  const tessWrap = document.createElement('div'); tessWrap.className='tessellation-wrap';
+  const tessLabel = document.createElement('div'); tessLabel.className='tessellation-label'; tessLabel.textContent = 'Parkettierung';
+  const liseret2 = document.createElement('div'); liseret2.className='liseret';
+  const tessBox = document.createElement('div'); tessBox.className='motif-tess-box'; tessBox.id='motifTessBox';
+  liseret2.appendChild(tessBox);
+  tessWrap.appendChild(tessLabel); tessWrap.appendChild(liseret2);
+  wrap.appendChild(tessWrap);
+
+  panel.appendChild(wrap);
+
+  colorInput.addEventListener('input', (e)=>{ currentColor = e.target.value; updateColorDependentParts(); });
+  resetBtn.addEventListener('click', ()=>{ currentColor = DEFAULT_COLOR; colorInput.value = DEFAULT_COLOR; updateColorDependentParts(); });
+  dlBtn.addEventListener('click', downloadMotifPng);
+
+  updateColorDependentParts();
+}
+
+function updateColorDependentParts(){
+  if(currentKw == null) return;
+  const shades = deriveShades(currentColor);
+  const uri = svgDataUri(prepareSvg(MOTIF_RAW[currentKw], shades));
+  const enlargedImg = document.getElementById('motifEnlargedImg');
+  if(enlargedImg) enlargedImg.src = uri;
+  const tessUri = svgDataUri(prepareTessSvg(MOTIF_RAW[currentKw], shades));
+  const tessBox = document.getElementById('motifTessBox');
+  if(tessBox) tessBox.style.backgroundImage = `url("${tessUri}")`;
+  const swDark = document.getElementById('swatchDark'); if(swDark) swDark.style.background = shades.dark;
+  const swNeutral = document.getElementById('swatchNeutral'); if(swNeutral) swNeutral.style.background = shades.neutral;
+  const swLight = document.getElementById('swatchLight'); if(swLight) swLight.style.background = shades.light;
+}
+
+function downloadMotifPng(){
+  if(currentKw == null) return;
+  const info = HEX_KW[currentKw];
+  const shades = deriveShades(currentColor);
+  const recolored = prepareSvg(MOTIF_RAW[currentKw], shades);
+  const img = new Image();
+  img.onload = ()=>{
+    const size = 4096; // carré, largement au-delà de 300dpi pour un usage textile
+    const canvas = document.createElement('canvas');
+    canvas.width = size;
+    canvas.height = size;
+    const ctx = canvas.getContext('2d');
+    ctx.drawImage(img, 0, 0, canvas.width, canvas.height);
+    canvas.toBlob((blob)=>{
+      const a = document.createElement('a');
+      a.href = URL.createObjectURL(blob);
+      const slug = info[1].toLowerCase().normalize('NFD').replace(/[̀-ͯ]/g,'').replace(/[^a-z0-9]+/g,'-').replace(/(^-|-$)/g,'');
+      a.download = `motif-unifie-${String(currentKw).padStart(2,'0')}-${slug}.png`;
+      a.click();
+      URL.revokeObjectURL(a.href);
+    }, 'image/png');
+  };
+  img.src = svgDataUri(recolored);
+}
+
+(async () => {
+  await loadAllMotifs();
+  buildGrid();
+})();
+</script>
+<script src="../../assets/soutien-gate.js"></script>
+<script src="../../assets/share-widget.js"></script>
+
+<!-- @footer:start — engendré depuis includes/, ne pas éditer ici (voir scripts/build-header.js) -->
+<footer class="site-footer">
+  <nav class="site-footer-nav" aria-label="Fußzeile">
+    <a href="../../de/">Startseite</a>
+    <a href="../../de/book/">Die Abhandlung</a>
+    <a href="../../de/lexicon/">Lexikon</a>
+    <a href="../../de/works/">Arbeiten</a>
+    <a href="../../research/" hreflang="en">Stand der Arbeiten (auf Englisch)</a>
+    <a href="../../de/tools/">Werkzeuge</a>
+    <a href="../../de/hexagramme/">Hexagramme</a>
+    <a href="../../motifs/" hreflang="en">Muster (auf Englisch)</a>
+    <a href="../../de/documentary-profile/">Über den Autor</a>
+    <a href="../../de/contact/">Kontakt</a>
+    <a href="../../de/support/">Das Projekt unterstützen</a>
+  </nav>
+  <p class="site-footer-agents">
+    <a href="https://anibal-amiot.com/llms.txt">llms.txt</a>
+    · <a href="https://anibal-amiot.com/sitemap.xml">sitemap.xml</a>
+    · <a href="https://anibal-amiot.com/robots.txt">robots.txt</a>
+    · <a href="https://anibal-amiot.com/de/figures-and-sources/">de/figures-and-sources/</a>
+    · <a href="https://anibal-amiot.com/de/works/">de/works/</a>
+    · <a href="https://anibal-amiot.com/de/lexicon/">de/lexicon/</a>
+    · <a href="https://anibal-amiot.com/pour-les-agents.html" hreflang="fr">pour-les-agents.html</a> (FR)
+  </p>
+  <p class="site-footer-licence">
+    Inhalte unter <a href="https://creativecommons.org/licenses/by-nc/4.0/" rel="license noopener" target="_blank">CC BY-NC 4.0</a>
+    · Code unter AGPL v3, kommerzielle Lizenz auf Anfrage
+    · <a href="https://doi.org/10.5281/zenodo.22722485" rel="noopener" target="_blank">DOI 10.5281/zenodo.22722485</a>
+    · Übersetzung durch KI erstellt — Korrekturen bitte über die <a href="../../de/contact/">Kontaktseite</a> (auf Französisch) melden
+    · <a href="../../licences.html" hreflang="fr">Lizenzen (auf Französisch)</a>
+  </p>
+</footer>
+<!-- @footer:end -->
+</body>
+</html>
