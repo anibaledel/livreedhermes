@@ -1,0 +1,944 @@
+<!DOCTYPE html>
+<html lang="hi">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>12×12 ग्रिड पर सममित पैटर्न बनाना: हेक्साग्रामों के 64 एकीकृत पैटर्न</title>
+<meta name="description" content="12×12 ग्रिड से सममित पैटर्न कैसे बनाएँ: अर्ध-विस्थापन की कसौटी, ई चिंग के हेक्साग्रामों के 64 पैटर्न (चतुर्वर्णी, टाइलिंग), अनुकूलन और डाउनलोड के साथ।">
+<meta property="og:title" content="12×12 ग्रिड पर सममित पैटर्न बनाना: हेक्साग्रामों के 64 एकीकृत पैटर्न">
+<meta property="og:description" content="12×12 ग्रिड से सममित पैटर्न कैसे बनाएँ: अर्ध-विस्थापन की कसौटी, ई चिंग के हेक्साग्रामों के 64 पैटर्न (चतुर्वर्णी, टाइलिंग), अनुकूलन और डाउनलोड के साथ।">
+<meta property="og:image" content="https://anibal-amiot.com/assets/title-logo-footer-og.png">
+<meta property="og:url" content="https://anibal-amiot.com/hi/unified-patterns/">
+<meta property="og:type" content="website">
+<link rel="canonical" href="https://anibal-amiot.com/hi/unified-patterns/">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="12×12 ग्रिड पर सममित पैटर्न बनाना: हेक्साग्रामों के 64 एकीकृत पैटर्न">
+<meta name="twitter:description" content="12×12 ग्रिड से सममित पैटर्न कैसे बनाएँ: अर्ध-विस्थापन की कसौटी, ई चिंग के हेक्साग्रामों के 64 पैटर्न (चतुर्वर्णी, टाइलिंग), अनुकूलन और डाउनलोड के साथ।">
+<meta name="twitter:image" content="https://anibal-amiot.com/assets/title-logo-footer-og.png">
+<style>
+  /* ===== Repris tel quel de tirage-livree-hermes.html (charte graphique du site) ===== */
+  *{box-sizing:border-box;}
+  html{ overflow-x:hidden; }
+  body{
+    margin:0;
+    background:var(--bg);
+    color:var(--white);
+    min-height:100vh;
+    overflow-x:hidden;
+  }
+  img, canvas, svg{ max-width:100%; }
+  .wrap{ max-width:1280px; margin:0 auto; padding:32px 24px 64px; }
+  header{
+    text-align:center;
+    margin-bottom:28px;
+    border-bottom:1px solid var(--line);
+    padding-bottom:20px;
+  }
+  header .eyebrow{
+    letter-spacing:.35em;
+    font-size:calc(11px + var(--fs-bump));
+    color:var(--red);
+    text-transform:uppercase;
+    font-family:Helvetica,Arial,sans-serif;
+  }
+  header h1{ font-weight:400; font-size:calc(30px + var(--fs-bump)); letter-spacing:.06em; margin:16px 0 8px; }
+  .book-intro{
+    max-width:56ch; margin:16px auto 0; color:var(--dim);
+    font-family:Helvetica,Arial,sans-serif; font-size:calc(11.5px + var(--fs-bump)); line-height:1.7;
+  }
+
+  .book-bar{
+    display:flex; align-items:center; justify-content:center; gap:14px; flex-wrap:wrap;
+    margin-top:16px; padding-top:16px; border-top:1px solid var(--line);
+    font-family:Helvetica,Arial,sans-serif;
+  }
+  .book-bar .flags{ display:flex; flex-wrap:wrap; justify-content:center; gap:6px; align-items:center; max-width:100%; }
+  .book-bar .flag-btn{
+    border:1px solid var(--line-strong); background:transparent; border-radius:3px;
+    width:30px; height:22px; display:flex; align-items:center; justify-content:center;
+    font-size:calc(14px + var(--fs-bump)); cursor:pointer; text-decoration:none; opacity:.4; filter:grayscale(60%);
+    transition:opacity .12s ease, border-color .12s ease;
+    color:var(--dim); /* sans ceci, un <a> sans couleur explicite hérite du bleu de lien
+                          par défaut du navigateur (#0000EE, 2.23:1 sur --bg) quand
+                          l'emoji drapeau se replie sur son glyphe texte (FR/GB/ES/TH) —
+                          quasi illisible. --dim (8.91:1), comme le .dl-label voisin. */
+  }
+  .book-bar .flag-btn.ready{ opacity:1; filter:none; }
+  .book-bar .flag-btn.ready:hover{ border-color:var(--gold); }
+  .book-bar .flag-btn:not(.ready){ cursor:default; }
+  .book-bar .dl-btn{
+    border:1px solid var(--line-strong); background:transparent; color:var(--dim);
+    font-size:calc(10.5px + var(--fs-bump)); letter-spacing:.08em; text-transform:uppercase; padding:8px 14px;
+    cursor:pointer; text-decoration:none; transition:border-color .12s ease, color .12s ease;
+  }
+  .book-bar .dl-btn:hover{ border-color:var(--gold); color:var(--gold); }
+  .book-bar .dl-group{ flex-wrap:wrap; justify-content:center; max-width:100%; box-sizing:border-box;
+    display:flex; align-items:center; gap:8px; border:1px solid var(--line); padding:7px 12px;
+  }
+  .book-bar .dl-label{ font-size:calc(10.5px + var(--fs-bump)); letter-spacing:.06em; text-transform:uppercase; color:var(--dim); }
+  .book-bar .dl-group a.dl-label{ text-decoration:none; cursor:pointer; transition:color .12s ease; }
+  .book-bar .dl-group a.dl-label:hover{ color:var(--gold); }
+  .dl-btn{
+    border:1px solid var(--line-strong); background:transparent; color:var(--dim);
+    font-size:calc(10.5px + var(--fs-bump)); letter-spacing:.08em; text-transform:uppercase; padding:9px 16px;
+    cursor:pointer; text-decoration:none; transition:border-color .12s ease, color .12s ease; display:inline-block;
+  }
+  .dl-btn:hover{ border-color:var(--gold); color:var(--gold); }
+
+  .layout{ display:grid; grid-template-columns:300px 1fr; gap:28px; align-items:start; }
+  @media (max-width:980px){ .layout{grid-template-columns:1fr;} }
+
+  .grid-panel{ background:var(--panel); border:1px solid var(--line); padding:18px; position:sticky; top:24px; }
+  .grid-head{ display:flex; justify-content:space-between; align-items:center; margin-bottom:12px; }
+  .grid-head .label{ font-size:calc(10px + var(--fs-bump)); letter-spacing:.14em; color:var(--dim); text-transform:uppercase; }
+  .axis-note{ font-size:calc(9.5px + var(--fs-bump)); color:var(--dim); line-height:1.5; margin-bottom:10px; }
+  .axis-note b{ color:var(--red); font-weight:400; }
+
+  .hexgrid{ display:grid; grid-template-columns:repeat(8,1fr); gap:4px; }
+  .cell{
+    aspect-ratio:1; background:#050505; border:1px solid var(--line);
+    cursor:pointer; display:flex; align-items:center; justify-content:center;
+    padding:3px; position:relative; overflow:hidden;
+    transition:border-color .12s ease, transform .12s ease;
+  }
+  .cell:hover{ border-color:var(--red); transform:translateY(-2px); }
+  .cell.active{ border-color:var(--red); box-shadow:0 0 0 1px var(--red); }
+  .cell .num{ position:absolute; top:2px; left:3px; font-size:calc(7px + var(--fs-bump)); color:var(--dim); z-index:1; }
+  .cell img{ width:100%; height:100%; object-fit:cover; display:block; }
+
+  .detail-outer{ background:var(--panel); border:1px solid var(--line); min-height:560px; padding:32px 36px; }
+
+  .empty-state{
+    display:flex; flex-direction:column; align-items:center; justify-content:flex-start;
+    min-height:496px; gap:24px;
+    color:var(--dim); font-size:calc(13px + var(--fs-bump));
+    text-align:center; line-height:1.7;
+  }
+  .empty-state img.empty-caduceus{ width:auto; height:200px; max-width:90%; opacity:.95; margin-top:0; }
+  @media (max-width:600px){ .empty-state img.empty-caduceus{ height:140px; } }
+
+  /* ===== bloc motif : couleur, agrandissement, texte, tessellation ===== */
+  .liseret{ border:1px solid var(--gold); padding:6px; }
+  .motif-color-row{ display:flex; align-items:center; gap:12px; margin-bottom:16px; flex-wrap:wrap; }
+  .motif-color-label{ font-size:calc(10.5px + var(--fs-bump)); letter-spacing:.08em; text-transform:uppercase; color:var(--dim); }
+  #motifColorInput{ width:44px; height:28px; border:1px solid var(--line-strong); background:transparent; cursor:pointer; padding:0; }
+  .motif-swatches{ display:flex; gap:6px; align-items:center; }
+  .motif-swatch{ width:22px; height:22px; border-radius:50%; border:1px solid var(--line); display:inline-block; }
+  .motif-swatch-tag{ font-size:calc(9px + var(--fs-bump)); color:var(--dim); text-transform:uppercase; letter-spacing:.06em; }
+
+  /* même taille que .pavage-sq de la page Tirage (le carré qui montre le tirage) */
+  .motif-box{ width:130px; height:130px; background:#050505; display:flex; align-items:center; justify-content:center; }
+  .motif-box img{ width:100%; height:100%; display:block; }
+  .motif-box-wrap{ margin-bottom:14px; }
+  .motif-box-wrap .liseret{ display:inline-block; } /* se resserre autour du carré 130x130 au lieu de s'étirer en rectangle */
+
+  .num-big{ font-size:calc(12px + var(--fs-bump)); color:var(--red); letter-spacing:.2em; }
+  .motif-detail h2{ font-weight:400; font-size:calc(28px + var(--fs-bump)); margin:6px 0 2px; letter-spacing:.02em; }
+  .pinyin{ color:var(--dim); font-style:italic; font-size:calc(13px + var(--fs-bump)); margin-bottom:6px; }
+  .altnum{ font-size:calc(10px + var(--fs-bump)); color:var(--dim); margin-bottom:20px; }
+
+  .keyword{ font-size:calc(11px + var(--fs-bump)); letter-spacing:.15em; text-transform:uppercase; color:var(--red); margin:16px 0 6px; }
+  .keyword-sub{ font-size:calc(15px + var(--fs-bump)); font-style:italic; color:var(--red); margin:-2px 0 8px; }
+  .judgement{ font-size:calc(13.5px + var(--fs-bump)); line-height:1.65; color:var(--white); max-width:62ch; }
+
+  .tessellation-wrap{ margin-top:28px; max-width:400px; }
+  .tessellation-label{ font-size:calc(10px + var(--fs-bump)); letter-spacing:.14em; text-transform:uppercase; color:var(--gold); margin-bottom:10px; }
+  .motif-tess-box{
+    aspect-ratio:1/1; background:#050505;
+    background-repeat:repeat; background-size:25% 25%;
+  }
+
+  .note{
+    margin-top:40px; font-family:Helvetica,Arial,sans-serif; font-size:calc(11px + var(--fs-bump)); color:var(--dim);
+    text-align:center; line-height:1.7; border-top:1px solid var(--line); padding-top:16px;
+    display:flex; flex-direction:column; align-items:center;
+  }
+  .credit-line{
+    margin-top:18px; padding-top:14px; border-top:1px solid var(--line);
+    display:flex; align-items:center; justify-content:center; gap:10px; flex-wrap:wrap;
+    font-size:calc(10px + var(--fs-bump)); color:var(--dim);
+  }
+  .credit-line .credit-sep{ opacity:.5; }
+  .site-nav-row{
+    display:flex; align-items:center; justify-content:center; gap:10px; flex-wrap:wrap;
+    margin-top:28px; font-family:Helvetica,Arial,sans-serif;
+  }
+  .site-nav-btn{
+    border:1px solid var(--line-strong); background:transparent; color:var(--dim);
+    font-size:calc(10.5px + var(--fs-bump)); letter-spacing:.08em; text-transform:uppercase; padding:9px 16px;
+    cursor:pointer; text-decoration:none; transition:border-color .12s ease, color .12s ease;
+  }
+  .site-nav-btn:not(.disabled):hover{ border-color:var(--gold); color:var(--gold); }
+  .site-nav-btn.disabled{ opacity:.35; cursor:default; }
+  .site-nav-btn[aria-current="page"]{ border-color:var(--red); color:var(--red); cursor:default; pointer-events:none; }
+  .nav-tiles{
+    display:grid; grid-template-columns:repeat(2, 1fr); gap:12px;
+    max-width:840px; margin:18px auto 0;
+  }
+  .nav-tiles > .nav-tile:last-child:nth-child(odd){
+    grid-column:1 / -1; max-width:calc(50% - 6px); justify-self:center;
+  }
+  .nav-tile{
+    display:flex; flex-direction:row; align-items:center; gap:10px;
+    padding:6px 10px; border:1px solid var(--line-strong); text-decoration:none; color:var(--dim);
+    transition:border-color .12s ease, color .12s ease;
+  }
+  .nav-tile:hover{ border-color:var(--gold); }
+  .nav-tile-icon{
+    width:72px; height:72px; flex-shrink:0; display:block;
+    background-repeat:repeat; background-size:36px 36px;
+    background-image:var(--rest-icon);
+    image-rendering:pixelated;
+  }
+  .nav-tile:hover .nav-tile-icon{ background-image:var(--hover-icon); }
+  @media (prefers-reduced-motion: reduce){
+    .nav-tile:hover .nav-tile-icon{ background-image:var(--rest-icon); }
+  }
+  .nav-tile-body{ display:flex; flex-direction:column; justify-content:center; min-width:0; }
+  .nav-tile-label{ font-size:calc(13px + var(--fs-bump)); letter-spacing:.04em; text-transform:uppercase; line-height:1.3; margin:0 0 3px; color:var(--white); }
+  .nav-tile:hover .nav-tile-label{ color:var(--gold); }
+  .nav-tile-excerpt{
+    font-size:calc(11.5px + var(--fs-bump)); line-height:1.4; color:var(--dim); margin:0; min-height:calc((11.5px + var(--fs-bump)) * 2.8);
+    display:-webkit-box; -webkit-line-clamp:2; -webkit-box-orient:vertical; overflow:hidden;
+  }
+  .note > .center-logo-slot{ order:1; }
+  .note > .nav-tiles{ order:2; }
+  .note > .footer-caduceus{ order:3; }
+  .note > .site-nav-btn{ order:4; }
+  .note > .nav-tiles.nav-tiles-group-2{ order:5; }
+  .note > .center-logo-slot.center-logo-slot-bottom{ order:6; }
+  .note > .share-buttons{ order:7; }
+  .note > .credit-line{ order:8; }
+  .note > .footer-title-logo{ order:9; }
+  .site-nav-btn.current{ border-color:var(--red); color:var(--red); }
+  .center-logo-slot{ display:flex; justify-content:center; margin:26px 0; }
+  .center-logo-slot img{ width:60px; height:60px; opacity:.9; }
+  .footer-caduceus{ display:flex; justify-content:center; margin:24px 0; }
+  .footer-caduceus img{ height:clamp(240px, 21vw + 78px, 355.56px); width:auto; opacity:.9; }
+  @media (max-width:768px){ .footer-caduceus img{ height:170px; } }
+
+  /* ---------- mobile ---------- */
+  @media (max-width:768px){
+    .wrap{ padding:20px 16px 48px; }
+    header{ margin-bottom:20px; padding-bottom:16px; }
+    header h1{ font-size:calc(22px + var(--fs-bump)); }
+    .detail-outer{ padding:20px 18px; min-height:0; }
+    .grid-panel{ padding:12px; }
+    .book-bar{ gap:10px; }
+    .book-bar .dl-group{ padding:6px 10px; }
+    .site-nav-btn{ padding:11px 16px; }
+    .book-bar .flag-btn{ width:36px; height:32px; }
+    .book-bar .dl-btn{ padding:10px 14px; }
+  }
+  @media (max-width:480px){
+    header h1{ font-size:calc(19px + var(--fs-bump)); letter-spacing:.02em; }
+    .judgement{ font-size:calc(15px + var(--fs-bump)); }
+    .empty-state{ font-size:calc(14.5px + var(--fs-bump)); }
+    .faq-item summary{ font-size:calc(14px + var(--fs-bump)); }
+    .faq-item p{ font-size:calc(13.5px + var(--fs-bump)); }
+  }
+
+  /* ---------- FAQ (accordéon natif <details>, texte présent en HTML pour l'indexation) ---------- */
+  .corpus-citable{ max-width:64ch; margin:16px auto 0; text-align:center; color:var(--dim); font-family:Helvetica,Arial,sans-serif; font-size:calc(12.5px + var(--fs-bump)); line-height:1.6; }
+  .corpus-citable a{ color:var(--gold); }
+  .faq-block{ max-width:64ch; margin:26px auto 0; text-align:left; font-family:Helvetica,Arial,sans-serif; }
+  .faq-block-title{ font-size:calc(11px + var(--fs-bump)); letter-spacing:.14em; text-transform:uppercase; color:var(--gold); font-weight:400; margin:0 0 14px; text-align:center; }
+  .faq-item{ border-top:1px solid var(--line); padding:12px 0; }
+  .faq-item:last-child{ border-bottom:1px solid var(--line); }
+  .faq-item summary{ cursor:pointer; color:var(--white); font-size:calc(13.5px + var(--fs-bump)); list-style:none; display:flex; justify-content:space-between; align-items:baseline; gap:12px; }
+  .faq-item summary::-webkit-details-marker{ display:none; }
+  .faq-item summary .q-mark{ color:var(--gold); font-size:calc(15px + var(--fs-bump)); flex-shrink:0; }
+  .faq-item[open] summary .q-mark{ transform:rotate(45deg); display:inline-block; }
+  .faq-item p{ color:var(--dim); font-size:calc(12.5px + var(--fs-bump)); line-height:1.7; margin:10px 0 0; }
+</style>
+<link rel="stylesheet" href="../../assets/fonts/barlow-semi-condensed/barlow-semi-condensed.css">
+<link rel="stylesheet" href="../../style.css">
+<link rel="stylesheet" href="../../assets/fonts.css">
+<link rel="stylesheet" href="../../assets/breadcrumb.css">
+<link rel="stylesheet" href="../../assets/atalanta-bg.css">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  "mainEntity": [
+    {
+      "@type": "Question",
+      "name": "Unified Patterns क्या हैं?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Unified Patterns टेसेलेशन की वे कोशिकाएँ हैं जिनमें कोने केंद्र से प्रतिध्वनित होते हैं, ताकि एक ही पैटर्न की आवृत्ति उत्पन्न हो।"
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Unified Patterns के निर्माण पर क्या बंदिशें हैं?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "निर्णय एक ही कसौटी करती है: अर्ध-विस्थापन की कसौटी। कोई पैटर्न तब एकीकृत होता है जब उसका क्षैतिज और ऊर्ध्वाधर छह खानों का विस्थापन ठीक वही ग्रिड देता है जो उसकी निर्माण की दो रंगतों को अदला-बदली करने से मिलता है; tools/filtre_unified.py इसे खाना-दर-खाना जाँचता है। «कोने केंद्र से प्रतिध्वनित होते हैं» उसकी अंतर्दृष्टि है, परिभाषा नहीं।"
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "संतुलित ग्रिडों के बीच Unified Patterns की पहचान कैसे होती है?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "वही परीक्षण, 1 920 उम्मीदवार रचनाओं (15 परिवार, 2 रंगत-जोड़े, 64 हेक्साग्राम) पर लगाने से 1 024 बचते हैं, सभी 15 में से 8 परिवारों में; वे 512 भिन्न ग्रिड खींचते हैं। किसी परिवार के 6 स्तरों के दोनों आधों को एक ही रंगत देने से संतुलित ग्रिड बनता है; इससे चयन तय नहीं होता, जिसे अकेले अर्ध-विस्थापन की कसौटी तय करती है।"
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "इन आव्यूहों का वर्गीकरण कैसे होता है?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "वर्गीकरण संतुलित आव्यूहों और Unified Patterns को उत्पन्न और व्यवस्थित करने के लिए जैक्वार्ड प्रणाली का उपयोग करता है। La Livrée d'Hermès का अध्याय VII इन आव्यूहों के द्विआधारी वर्गीकरण को समर्पित है।"
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "यह प्रणाली किस सामंजस्य पर जाँची गई?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "कूटन प्रणाली का अध्ययन और सत्यापन 12/12/6/6 सामंजस्य के लिए किया गया (चार भराव-आव्यूह, 12 तत्त्वों के दो जोड़ों और 6 तत्त्वों के दो जोड़ों में बँटे)।"
+      }
+    }
+  ]
+}
+</script>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "BreadcrumbList",
+  "itemListElement": [
+    { "@type": "ListItem", "position": 1, "name": "मुखपृष्ठ", "item": "https://anibal-amiot.com/hi/" },
+    { "@type": "ListItem", "position": 2, "name": "उपकरण", "item": "https://anibal-amiot.com/hi/tools/" },
+    { "@type": "ListItem", "position": 3, "name": "Unified Patterns", "item": "https://anibal-amiot.com/hi/unified-patterns/" }
+  ]
+}
+</script>
+<!-- @head-icons:start — engendré depuis includes/, ne pas éditer ici (voir scripts/build-header.js) -->
+<link rel="icon" href="../../favicon.ico" sizes="32x32">
+<link rel="icon" type="image/png" href="../../assets/favicon-32.png" sizes="32x32">
+<link rel="apple-touch-icon" href="../../assets/apple-touch-icon.png">
+<link rel="preload" href="../../assets/fonts/barlow-semi-condensed/barlow-semi-condensed-latin-300-normal.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="../../assets/fonts/barlow-semi-condensed/barlow-semi-condensed-latin-400-normal.woff2" as="font" type="font/woff2" crossorigin>
+<!-- @head-icons:end -->
+<!-- @hreflang:start — engendré depuis scripts/langues.js, ne pas éditer ici (voir scripts/build-header.js) -->
+<link rel="alternate" hreflang="fr" href="https://anibal-amiot.com/unified-patterns.html">
+<link rel="alternate" hreflang="en" href="https://anibal-amiot.com/en/unified-patterns/">
+<link rel="alternate" hreflang="es" href="https://anibal-amiot.com/es/motivos-unificados/">
+<link rel="alternate" hreflang="th" href="https://anibal-amiot.com/th/unified-patterns/">
+<link rel="alternate" hreflang="zh-Hans" href="https://anibal-amiot.com/zh/unified-patterns/">
+<link rel="alternate" hreflang="ru" href="https://anibal-amiot.com/ru/unified-patterns/">
+<link rel="alternate" hreflang="pt-PT" href="https://anibal-amiot.com/pt/padroes-unificados/">
+<link rel="alternate" hreflang="hi" href="https://anibal-amiot.com/hi/unified-patterns/">
+<link rel="alternate" hreflang="x-default" href="https://anibal-amiot.com/en/unified-patterns/">
+<!-- @hreflang:end -->
+</head>
+<body>
+<div class="wrap">
+<!-- @header:start — engendré depuis includes/, ne pas éditer ici (voir scripts/build-header.js) -->
+<a class="skip-link" href="#contenu" style="position:absolute;left:-9999px;">सामग्री पर जाएँ</a>
+<header class="site-header">
+  <img src="../../assets/title-logo-footer.png" alt="La Livrée d'Hermès" width="264" height="65" style="width:264px;max-width:80%;height:auto;display:block;margin:0 auto 10px;">
+</header>
+<p class="site-libre"><a href="../../licences.html" hreflang="fr">मुक्त और पूर्ण पहुँच — इस साइट पर कुछ भी बेचा नहीं जाता — लाइसेंस CC BY-NC 4.0 (फ़्रेंच में)</a></p>
+<p class="other-langs trad-auto" lang="hi">मशीनी अनुवाद, समीक्षा जारी है।</p>
+<!-- @header:end -->
+<!-- @main:start -->
+<main id="contenu">
+
+  <div class="atalanta-zone" style="--atalanta-plate:url(/assets/atalanta/plate-38-unified-patterns.avif);">
+  <header class="atalanta-block" style="padding:32px 24px;">
+    <span class="corner tl"></span><span class="corner tr"></span><span class="corner bl"></span><span class="corner br"></span>
+    <span class="corner2 tl2"></span><span class="corner2 tr2"></span><span class="corner2 bl2"></span><span class="corner2 br2"></span>
+    <nav class="breadcrumb" aria-label="नेविगेशन पथ">
+      <a href="https://anibal-amiot.com/hi/">मुखपृष्ठ</a><span class="sep">/</span><a href="https://anibal-amiot.com/hi/tools/">उपकरण</a><span class="sep">/</span><span aria-current="page">Unified Patterns</span>
+    </nav>
+    <div class="eyebrow" id="txt-eyebrow" style="display:none;">La Livrée d'Hermès</div>
+    <h1 id="txt-title">Unified Patterns</h1>
+<!-- @langues:start — engendré depuis scripts/langues.js, ne pas éditer ici (voir scripts/build-header.js) -->
+<link rel="preload" href="../../assets/fonts/libelles/libelles-zh.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="../../assets/fonts/libelles/libelles-ja.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="../../assets/fonts/libelles/libelles-th.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="../../assets/fonts/libelles/libelles-ru.woff2" as="font" type="font/woff2" crossorigin>
+<p class="other-langs">अन्य भाषाएँ: <a href="https://anibal-amiot.com/unified-patterns.html" lang="fr">Français</a> · <a href="https://anibal-amiot.com/en/unified-patterns/" lang="en">English</a> · <a href="https://anibal-amiot.com/es/motivos-unificados/" lang="es">Español</a> · <a href="https://anibal-amiot.com/th/unified-patterns/" lang="th">ไทย</a> · <a href="https://anibal-amiot.com/zh/unified-patterns/" lang="zh-Hans">简体中文</a> · <a href="https://anibal-amiot.com/ru/unified-patterns/" lang="ru">Русский</a> · <a href="https://anibal-amiot.com/pt/padroes-unificados/" lang="pt-PT">Português</a></p>
+<!-- @langues:end -->
+    <p id="txt-subtitle" style="color:var(--dim);font-size:calc(12px + var(--fs-bump));font-family:Helvetica,Arial,sans-serif;margin:0;">ई चिंग के 64 हेक्साग्रामों से जुड़े 64 वस्त्र पैटर्न — रंग अनुकूलित करने और पैटर्न डाउनलोड करने के लिए किसी खाने पर क्लिक करें।</p>
+    <p class="book-intro" id="txt-bookIntro">La Livrée d'Hermès दर्शन और गणित की पुस्तक है, जो नीचे दिए लिंक पर मुक्त पहुँच में उपलब्ध है। इसका केंद्र जादुई वर्गों का निर्माण और उनका जैक्वार्ड बुनाई में प्रतिलेखन है।</p>
+
+    <div class="book-bar">
+      <span class="dl-group">
+        <a class="dl-label" id="txt-readBook" href="../../hi/book/" target="_blank" rel="noopener">पुस्तक पढ़ें</a>
+        <span class="flags">
+          <!-- @drapeaux-lire:start — engendré par scripts/build-langues.js, ne pas éditer ici -->
+          <a class="flag-btn ready" href="../../fr/livre/" target="_blank" rel="noopener" hreflang="fr" title="Français">🇫🇷</a>
+          <a class="flag-btn ready" href="../../en/book/" target="_blank" rel="noopener" hreflang="en" title="English">🇬🇧</a>
+          <a class="flag-btn ready" href="../../es/libro/" target="_blank" rel="noopener" hreflang="es" title="Español">🇪🇸</a>
+          <a class="flag-btn ready" href="../../th/book/" target="_blank" rel="noopener" hreflang="th" title="ไทย">🇹🇭</a>
+          <a class="flag-btn ready" href="../../zh/book/" target="_blank" rel="noopener" hreflang="zh-Hans" title="简体中文">🇨🇳</a>
+          <a class="flag-btn ready" href="../../ru/book/" target="_blank" rel="noopener" hreflang="ru" title="Русский">🇷🇺</a>
+          <a class="flag-btn ready" href="../../pt/book/" target="_blank" rel="noopener" hreflang="pt-PT" title="Português">🇵🇹</a>
+          <a class="flag-btn ready" href="../../hi/book/" target="_blank" rel="noopener" hreflang="hi" title="हिन्दी">🇮🇳</a>
+          <a class="flag-btn ready" href="../../de/book/" target="_blank" rel="noopener" hreflang="de" title="Deutsch — édition en préparation">🇩🇪</a>
+          <a class="flag-btn ready" href="../../it/book/" target="_blank" rel="noopener" hreflang="it" title="Italiano — édition en préparation">🇮🇹</a>
+          <a class="flag-btn ready" href="../../ja/book/" target="_blank" rel="noopener" hreflang="ja" title="日本語 — édition en préparation">🇯🇵</a>
+          <!-- @drapeaux-lire:end -->
+        </span>
+      </span>
+      <span class="dl-group">
+        <span class="dl-label" id="txt-dlYiKing">ई चिंग का अनुवाद डाउनलोड करें</span>
+        <span class="flags">
+          <!-- @drapeaux-docx:start — engendré par scripts/build-langues.js, ne pas éditer ici -->
+          <a class="flag-btn ready" href="../../Le-Yi-King-64-hexagrammes.docx" download title="Français (FR)">🇫🇷</a>
+          <a class="flag-btn ready" href="../../Le-Yi-King-64-hexagrammes-EN.docx" download title="English (EN)">🇬🇧</a>
+          <a class="flag-btn ready" href="../../Le-Yi-King-64-hexagrammes-ES.docx" download title="Español (ES)">🇪🇸</a>
+          <a class="flag-btn ready" href="../../Le-Yi-King-64-hexagrammes-TH.docx" download title="ไทย (TH)">🇹🇭</a>
+          <a class="flag-btn ready" href="../../Le-Yi-King-64-hexagrammes-ZH.docx" download title="简体中文 (ZH)">🇨🇳</a>
+          <a class="flag-btn ready" href="../../Le-Yi-King-64-hexagrammes-RU.docx" download title="Русский (RU)">🇷🇺</a>
+          <span class="flag-btn" title="Português — bientôt">🇵🇹</span>
+          <span class="flag-btn" title="हिन्दी — bientôt">🇮🇳</span>
+          <span class="flag-btn" title="Deutsch — bientôt">🇩🇪</span>
+          <span class="flag-btn" title="Italiano — bientôt">🇮🇹</span>
+          <span class="flag-btn" title="日本語 — bientôt">🇯🇵</span>
+          <!-- @drapeaux-docx:end -->
+        </span>
+      </span>
+    </div>
+  </header>
+  </div>
+
+
+  <p class="corpus-citable" id="corpus-citable">उद्धरण-योग्य संग्रह: <a href="https://doi.org/10.5281/zenodo.24396534" rel="noopener">DOI 10.5281/zenodo.24396534</a> (सभी संस्करण) — संस्करण 1.0: <a href="https://doi.org/10.5281/zenodo.24396535" rel="noopener">DOI 10.5281/zenodo.24396535</a>, CC BY-NC 4.0।</p>
+  <p class="corpus-citable corpus-quatre-miroirs" id="quatre-miroirs">वर्ग के चारों दर्पणों से अपरिवर्तित एकीकृत ग्रिड, जब अक्ष खानों के बीच से गुज़रते हैं तो 288 आकृतियाँ बनाते हैं, और जब केंद्रों से गुज़रते हैं तो 3 200: <a href="/travaux/four-axis-forms-288/" rel="noopener" hreflang="fr">288 चतुर्अक्षीय आकृतियाँ <span class="lien-langue">(फ़्रेंच में)</span></a>, <a href="https://doi.org/10.5281/zenodo.24594284" rel="noopener">डेटा-संच, DOI 10.5281/zenodo.24594284</a>।</p>
+
+  <div class="faq-block">
+    <p class="faq-block-title">अक्सर पूछे जाने वाले प्रश्न</p>
+    <details class="faq-item">
+      <summary><h3 class="faq-q">Unified Patterns क्या हैं?</h3><span class="q-mark">＋</span></summary>
+      <p>Unified Patterns टेसेलेशन की वे कोशिकाएँ हैं जिनमें कोने केंद्र से प्रतिध्वनित होते हैं, ताकि एक ही पैटर्न की आवृत्ति उत्पन्न हो।</p>
+    </details>
+    <details class="faq-item">
+      <summary><h3 class="faq-q">Unified Patterns के निर्माण पर क्या बंदिशें हैं?</h3><span class="q-mark">＋</span></summary>
+      <p>निर्णय एक ही कसौटी करती है: अर्ध-विस्थापन की कसौटी। कोई पैटर्न तब एकीकृत होता है जब उसका क्षैतिज और ऊर्ध्वाधर छह खानों का विस्थापन ठीक वही ग्रिड देता है जो उसकी निर्माण की दो रंगतों को अदला-बदली करने से मिलता है; tools/filtre_unified.py इसे खाना-दर-खाना जाँचता है। «कोने केंद्र से प्रतिध्वनित होते हैं» उसकी अंतर्दृष्टि है, परिभाषा नहीं।</p>
+    </details>
+    <details class="faq-item">
+      <summary><h3 class="faq-q">संतुलित ग्रिडों के बीच Unified Patterns की पहचान कैसे होती है?</h3><span class="q-mark">＋</span></summary>
+      <p>वही परीक्षण, 1 920 उम्मीदवार रचनाओं (15 परिवार, 2 रंगत-जोड़े, 64 हेक्साग्राम) पर लगाने से 1 024 बचते हैं, सभी 15 में से 8 परिवारों में; वे 512 भिन्न ग्रिड खींचते हैं। किसी परिवार के 6 स्तरों के दोनों आधों को एक ही रंगत देने से संतुलित ग्रिड बनता है; इससे चयन तय नहीं होता, जिसे अकेले अर्ध-विस्थापन की कसौटी तय करती है।</p>
+    </details>
+    <details class="faq-item">
+      <summary><h3 class="faq-q">इन आव्यूहों का वर्गीकरण कैसे होता है?</h3><span class="q-mark">＋</span></summary>
+      <p>वर्गीकरण संतुलित आव्यूहों और Unified Patterns को उत्पन्न और व्यवस्थित करने के लिए जैक्वार्ड प्रणाली का उपयोग करता है। La Livrée d'Hermès का अध्याय VII इन आव्यूहों के द्विआधारी वर्गीकरण को समर्पित है।</p>
+    </details>
+    <details class="faq-item">
+      <summary><h3 class="faq-q">यह प्रणाली किस सामंजस्य पर जाँची गई?</h3><span class="q-mark">＋</span></summary>
+      <p>कूटन प्रणाली का अध्ययन और सत्यापन 12/12/6/6 सामंजस्य के लिए किया गया (चार भराव-आव्यूह, 12 तत्त्वों के दो जोड़ों और 6 तत्त्वों के दो जोड़ों में बँटे)।</p>
+    </details>
+  </div>
+
+  <div class="layout">
+    <div class="grid-panel">
+      <div class="grid-head">
+        <span class="label">एकीकृत पैटर्न</span>
+        <span class="label">00 → 63</span>
+      </div>
+      <div class="axis-note"><b>निकासी</b> पृष्ठ के समान कालक्रमिक क्रम: <b>सृजनकर्ता</b> नीचे दाएँ, <b>ग्रहणशील</b> ऊपर बाएँ। किसी खाने को बगल में खोलने के लिए उस पर क्लिक करें।</div>
+      <div class="hexgrid" id="hexgrid"></div>
+    </div>
+
+    <div class="detail-outer">
+      <div id="detail">
+        <div class="empty-state"><picture><source srcset="../../assets/logo-caducee-fixe.png" media="(prefers-reduced-motion: reduce)"><img src="../../assets/logo-caducee.gif" class="empty-caduceus" alt="La Livrée d'Hermès" width="420" height="594"></picture>किसी खाने का पैटर्न दिखाने, उसका रंग चुनने और उसकी टाइलिंग देखने के लिए बिसात के उस खाने पर क्लिक करें।</div>
+      </div>
+    </div>
+  </div>
+
+  <!-- ===== Pied de page ===== -->
+  </main>
+<!-- @main:end -->
+<!-- @navtiles:start — engendré depuis scripts/nav-tiles.js, ne pas éditer ici (voir scripts/build-header.js) -->
+<div class="note">
+    <div class="nav-tiles nav-tiles-accueil nav-fixes">
+      <a class="nav-tile" href="../../hi/"><img class="nav-tile-icon" src="../../assets/nav-icons/accueil.png" alt="" width="72" height="72" loading="lazy"><span class="nav-tile-body"><span class="nav-tile-label">मुखपृष्ठ</span><span class="nav-tile-excerpt">पुस्तक, उसके चित्रफलक और सभी उपकरण।</span></span></a>
+      <a class="nav-tile" href="../../articles.html" hreflang="fr"><img class="nav-tile-icon" src="../../assets/nav-icons/articles.png" alt="" width="72" height="72" loading="lazy"><span class="nav-tile-body"><span class="nav-tile-label">लेख <span class="lien-langue">(फ़्रेंच में)</span></span><span class="nav-tile-excerpt">La Livrée d'Hermès से जुड़े चिंतन और शोध।</span></span></a>
+    </div>
+
+    <div class="footer-caduceus">
+      <picture><source srcset="../../assets/logo-caducee-fixe.png" media="(prefers-reduced-motion: reduce)"><img src="../../assets/logo-caducee.gif" alt="La Livrée d'Hermès" width="420" height="594" loading="lazy"></picture>
+    </div>
+    <a class="site-nav-btn" href="https://anibal-amiot.com/hi/support/" style="display:inline-block; margin:14px 0;" title="La Livrée d'Hermès को अपनी इच्छा से तय की गई राशि से सहयोग दें: सब कुछ निःशुल्क है, CC BY-NC 4.0 लाइसेंस के अंतर्गत; आपका सहयोग परियोजना को आगे बढ़ाता है।">परियोजना को सहयोग दें</a>
+
+    <nav class="nav-categories" aria-label="साइट के पृष्ठ">
+      <details class="nav-cat">
+        <summary><span class="nav-cat-titre">गैलरी</span><span class="nav-cat-nombre">3</span></summary>
+        <ul>
+          <li><a href="../../hi/animations/"><span class="nav-cat-label">एनिमेशन गैलरी</span><span class="nav-cat-texte">पृष्ठभूमि-संग्रहों के एनिमेशन, छह समूहों में: देखें, पूर्वावलोकन करें और MP4 में डाउनलोड करें।</span></a></li>
+          <li><a href="../../hi/two-colour-gallery/"><span class="nav-cat-label">द्विवर्णी दीर्घा</span><span class="nav-cat-texte">अक्षों से बने और घन पर बंद 142 द्विवर्णी पैटर्न: पठन-कण, टाइलिंग, निर्यात।</span></a></li>
+          <li><a href="../../hi/three-colour-gallery/"><span class="nav-cat-label">त्रिवर्णी दीर्घा</span><span class="nav-cat-texte">रंगों के मिश्रण से बने एकीकृत पैटर्न। उसकी टाइलिंग देखने के लिए एक पैटर्न चुनें।</span></a></li>
+        </ul>
+      </details>
+      <details class="nav-cat">
+        <summary><span class="nav-cat-titre">एनिमेशन</span><span class="nav-cat-nombre">3</span></summary>
+        <ul>
+          <li><a href="../../hi/animations/"><span class="nav-cat-label">एनिमेशन गैलरी</span><span class="nav-cat-texte">पृष्ठभूमि-संग्रहों के एनिमेशन, छह समूहों में: देखें, पूर्वावलोकन करें और MP4 में डाउनलोड करें।</span></a></li>
+          <li><a href="../../hi/wallpapers/"><span class="nav-cat-label">जुलूस</span><span class="nav-cat-texte">जुलूस पैटर्न को पूरी स्क्रीन पर क्रम से दिखाता है, ध्वनि की लय पर या समायोज्य टाइमर पर: एक श्रेणी चुनें, फिर शुरू करें।</span></a></li>
+          <li><a href="../../hi/see-your-music/"><span class="nav-cat-label">अपने संगीत को देखें</span><span class="nav-cat-texte">कोई रचना, फ़ाइल या माइक्रोफ़ोन चुनें: पृष्ठ La Livrée d’Hermès का वह पैटर्न खोजता है जिसका स्पेक्ट्रम ध्वनि के सबसे निकट हो।</span></a></li>
+        </ul>
+      </details>
+      <details class="nav-cat">
+        <summary><span class="nav-cat-titre">प्रश्न और मुद्रण</span><span class="nav-cat-nombre">4</span></summary>
+        <ul>
+          <li><a href="../../hi/yi-king-draw/"><span class="nav-cat-label">ई चिंग से प्रश्न</span><span class="nav-cat-texte">यादृच्छिक रूप से एक हेक्साग्राम निकालें और उसका वर्ग देखें, या 64 परिवर्तनों की बिसात देखें।</span></a></li>
+          <li><a href="../../hi/360-layers/"><span class="nav-cat-label">360 परतें</span><span class="nav-cat-texte">मुद्रण की परतें बनाएँ और डाउनलोड करें, छापने के लिए तैयार।</span></a></li>
+          <li><a href="../../hi/downloads/"><span class="nav-cat-label">SVG पैटर्न</span><span class="nav-cat-texte">रेखा-संयोजनों की 4 श्रेणियों में, मुद्रण की परतें SVG में डाउनलोड करें।</span></a></li>
+          <li><a href="../../hi/hexagrams/"><span class="nav-cat-label">हेक्साग्राम</span><span class="nav-cat-texte">ई चिंग के 64 हेक्साग्राम: प्रत्येक का निर्णय, त्रिग्राम और जादुई वर्ग।</span></a></li>
+        </ul>
+      </details>
+      <details class="nav-cat" open>
+        <summary><span class="nav-cat-titre">रचनात्मक उपकरण</span><span class="nav-cat-nombre">8</span></summary>
+        <ul>
+          <li><a href="../../hi/create-a-pattern/"><span class="nav-cat-label">पैटर्न बनाएँ</span><span class="nav-cat-texte">ई चिंग की 60 आकृतियों से अपने स्वयं के वस्त्र-पैटर्न रचें।</span></a></li>
+          <li><a href="../../hi/two-colour-patterns/"><span class="nav-cat-label">द्विवर्णी पैटर्न</span><span class="nav-cat-texte">एक 12×12 कोशिका रचें: छह स्तर, प्रत्येक का अपना परिवार और अपना रंग।</span></a></li>
+          <li><a href="../../creation-bicolore-v2.html" hreflang="fr"><span class="nav-cat-label">द्विवर्णी पैटर्न v2 <span class="lien-langue">(फ़्रेंच में)</span></span><span class="nav-cat-texte">विकर्णों का दूसरा विभाजन (YA/AY): शब्दावली और अर्ध-विस्थापन की अवस्थाएँ — उपकरण v1 के साथ।</span></a></li>
+          <li><a href="../../hi/encoder/"><span class="nav-cat-label">एनकोडर</span><span class="nav-cat-texte">दोहरे संदर्भ, अंख क्रॉस और जैक्वार्ड द्वारा ज्यामितीय स्टेग्नोग्राफ़िक एनकोडिंग।</span></a></li>
+          <li><a href="../../carter-demo.html" hreflang="fr"><span class="nav-cat-label">Carter Random <span class="lien-langue">(फ़्रेंच में)</span></span><span class="nav-cat-texte">संवादात्मक प्रदर्शन: ग्रिड और कुंजी से निकले संदर्भ।</span></a></li>
+          <li><a href="../../hi/unified-patterns/" aria-current="page"><span class="nav-cat-label">Unified Patterns</span><span class="nav-cat-texte">हेक्साग्रामों के 64 पैटर्न, अनुकूलन योग्य और उच्च रिज़ॉल्यूशन में डाउनलोड योग्य।</span></a></li>
+          <li><a href="../../hi/chladni/"><span class="nav-cat-label">साइमैटिक्स</span><span class="nav-cat-texte">वह टाइलिंग जिसकी स्थानिक आवृत्ति उसकी उत्सर्जित ध्वनि के सबसे निकट है।</span></a></li>
+          <li><a href="../../hi/tools/"><span class="nav-cat-label">उपकरण</span><span class="nav-cat-texte">साइट के सभी संवादात्मक उपकरण, एक ही स्थान पर।</span></a></li>
+        </ul>
+      </details>
+      <details class="nav-cat">
+        <summary><span class="nav-cat-titre">परियोजना के बारे में</span><span class="nav-cat-nombre">8</span></summary>
+        <ul>
+          <li><a href="../../hi/book/"><span class="nav-cat-label">ग्रंथ</span><span class="nav-cat-texte">ग्रंथ और उसके अनूदित संस्करण, हेक्साग्राम और शब्दावली।</span></a></li>
+          <li><a href="../../a-propos.html" hreflang="fr"><span class="nav-cat-label">लेखक के बारे में <span class="lien-langue">(फ़्रेंच में)</span></span><span class="nav-cat-texte">लेखक और उनकी पुस्तक — दर्शन, गणित और अनुप्रयुक्त विज्ञान के संगम पर।</span></a></li>
+          <li><a href="../../hi/lexicon/"><span class="nav-cat-label">शब्दावली</span><span class="nav-cat-texte">La Livrée d'Hermès को समझने के लिए दस मुख्य अवधारणाएँ।</span></a></li>
+          <li><a href="../../hi/documentary-profile/"><span class="nav-cat-label">दस्तावेज़ी परिचय</span><span class="nav-cat-texte">INPI में पंजीकृत पेटेंट और 63 डिज़ाइन, जो कोटि 12 के वर्गों को समेटते हैं।</span></a></li>
+          <li><a href="../../hi/contact/"><span class="nav-cat-label">संपर्क</span><span class="nav-cat-texte">किसी परियोजना, या पैटर्न और वस्त्र-मुद्रण के ऑर्डर के लिए लेखक से संपर्क करें।</span></a></li>
+          <li><a href="../../hi/support/"><span class="nav-cat-label">सहयोग दें</span><span class="nav-cat-texte">अपनी चुनी राशि से La Livrée d'Hermès को सहयोग दें: साइट और उसकी सामग्री निःशुल्क रहती है।</span></a></li>
+          <li><a href="../../hi/figures-and-sources/"><span class="nav-cat-label">आँकड़े और स्रोत</span><span class="nav-cat-texte">साइट का हर आँकड़ा, उसे दोहराने वाली स्क्रिप्ट और उसकी छापी हुई पंक्ति।</span></a></li>
+          <li><a href="../../hi/works/"><span class="nav-cat-label">कार्य</span><span class="nav-cat-texte">जमा किए गए अभिलेख, कोड और प्रस्तुत लेख, हर एक समय-मुहर के साथ और खुला।</span></a></li>
+        </ul>
+      </details>
+    </nav>
+
+    <div class="center-logo-slot center-logo-slot-bottom">
+      <picture><source srcset="../../assets/logo-static-fixe.png" media="(prefers-reduced-motion: reduce)"><img src="../../assets/logo-static.gif" alt="La Livrée d'Hermès" width="176" height="176" loading="lazy"></picture>
+    </div>
+
+    <div class="credit-line">
+      <span>© <span id="credit-year">2026</span> Anibal Edelberto Amiot — CC BY-NC 4.0</span>
+      <span class="credit-sep">·</span>
+      <span>Claude के सहयोग से निर्मित</span>
+    </div>
+
+    <div class="footer-title-logo">
+      <img src="../../assets/title-logo-footer.png" alt="La Livrée d'Hermès" width="264" height="65" loading="lazy">
+    </div>
+  </div>
+<!-- @navtiles:end -->
+
+</div>
+
+<script>
+document.getElementById('credit-year').textContent = new Date().getFullYear();
+
+// ---------- ordre chronologique (identique à index.html / 360-calques.html) ----------
+const KINGWEN_BY_CHRONO = [2,24,7,19,15,36,46,11,16,51,40,54,62,55,32,34,8,3,29,60,39,63,48,5,45,17,47,58,31,49,28,43,23,27,4,41,52,22,18,26,35,21,64,38,56,30,50,14,20,42,59,61,53,37,57,9,12,25,6,10,33,13,44,1];
+const CHRONO_BY_KW = {};
+KINGWEN_BY_CHRONO.forEach((kw,chrono)=>{ CHRONO_BY_KW[kw] = chrono; });
+
+// ---------- texte général des 64 hexagrammes (même contenu/source que la page Tirage) ----------
+// HEX_KW[kw] = [pinyin, nom, mot-clé, texte du Jugement]
+const HEX_KW = {
+1:["Qian","सृजनकर्ता","आरंभ","ठोस रेखा अकेली आगे लपकती है, अभी निर्वस्त्र। आकृति की सर्वप्रथम सीढ़ी पर शक्ति पूरी की पूरी विद्यमान है, पर उसने अभी कोई पहचाने जाने योग्य रूप नहीं लिया — उसने न कोई कार्य ओढ़ा है, न कोई भूमिका। यह शुद्ध अवस्था की शक्ति है, अपना नाम पाने से पहले की। यह रेखा बताती है कि आगे की पाँच कैसी होंगी: एक क्रम जिसमें कर्म की सामर्थ्य धीरे-धीरे अपना परिधान गढ़ती है, यहाँ तक कि शिखर पर पूरी आकृति यह जान लेती है कि सबसे बड़ी शक्ति को भी स्वयं को थामना सीखना पड़ता है।"],
+2:["Kun","ग्रहणशील","आधार","भूमि ग्रहण करती है, रूप टिकता है। अभी कुछ घटित नहीं हुआ, फिर भी सब कुछ संभव हो चुका है: पहली रेखा की धरती कुछ माँगती नहीं, प्रतीक्षा करती है। यह त्यागने वाले की निष्क्रियता नहीं, उसका धैर्य है जो जानता है कि भली-भाँति समझी गई विनम्रता में भावी उर्वरता समाई है। पूरी आकृति इसी एक गुण से खुलेगी: थोपने से पहले स्वीकारना, निर्माण का दावा करने से पहले टिकना।"],
+3:["Zhun","आरंभिक कठिनाई","अंकुरण","चौकोर की धरती के नीचे अंकुर संघर्ष करता है। हर जन्म अंधकार और प्रतिरोध में आरंभ होता है: बीज नहीं जानता कि वह कौन-सा रूप लेगा, वह बस बढ़ना जानता है। यह रेखा उस कठिनाई की बात करती है जो विफलता नहीं, हर सच्चे आरंभ की शर्त ही है — कोई बड़ी चीज़ कभी उभरी नहीं जब तक उसने पहले स्वयं को उस बंधन से छुड़ाया नहीं जो उसे रोके हुए था।"],
+4:["Meng","तरुण अबोधता","शिक्षुता","शिष्य की अज्ञानता गुरु को पुकारती है। न जानना दुर्बलता नहीं, एक खुलापन है: जो अभी नहीं जानता, वही सीख सकता है। पूरी आकृति खोजने वाली अनुभवहीनता और उत्तर देने वाले अनुभव की इस आवश्यक भेंट के गिर्द घूमती है — इस आरंभिक विनम्रता के बिना कोई शिक्षा टिक नहीं सकती।"],
+5:["Xu","प्रतीक्षा","संयम","जल आकाश के नीचे अपने उचित क्षण की प्रतीक्षा करता है। प्रतीक्षा कुछ न करना नहीं: यह अपनी जगह पर दृढ़ता से डटे रहना है, जबकि परिस्थितियाँ कहीं और बनती हैं, इच्छा की पहुँच से बाहर। यह रेखा सिखाती है कि हड़बड़ी वह नष्ट कर देती है जिसे केवल धैर्य पूरा कर सकता है — वर्षा तब आएगी जब आकाश और धरती मिलने को तैयार होंगे, उससे पहले नहीं।"],
+6:["Song","संघर्ष","निपटारा","विरोधी शक्तियों की कलह निकास खोजती है। संघर्ष न टाला जाता है, न खोजा जाता है: वह जो है उसी रूप में पहचाना जाता है — दो ऐसी गतियों के बीच तनाव जो स्वभाव से बिना घर्षण साथ नहीं रह सकतीं। यहाँ विवेक हर कीमत पर जीतने में नहीं, यह जानने में है कि कब कोई झगड़ा अंत तक चलाने योग्य है और कब समय रहते छोड़ देने योग्य।"],
+7:["Shi","सेना","लय","सामूहिक अनुशासन किसी टुकड़ी के कदम की तरह साधा जाता है। बिखरी शक्ति संगठित शक्ति के बराबर नहीं: यह रेखा कहती है कि सच्ची सामर्थ्य कभी किसी एक चमकदार कृत्य की नहीं, बल्कि धैर्य से बनाए रखी व्यवस्था की होती है, जहाँ हर कोई अपना स्थान जानता है और सामूहिक गति वैयक्तिक आवेग पर भारी पड़ती है।"],
+8:["Bi","एकजुटता","बुनाई","कुलों का मिलन नीचे से बँधता है, ताने के धागे की तरह। जो चीज़ देर तक साथ टिकती है वह चुपचाप बुनी जाती है, रेखा दर रेखा, इससे पहले कि ढाँचा बाहर से दिखे। सच्ची एकजुटता ऊपर से घोषित नहीं होती: वह नींव से बनती है, धागा-दर-धागा, जब तक ऐसा ताना-बाना न बन जाए जिसे कुछ भी उधेड़ न सके।"],
+9:["Xiao Chu","लघु की वशीभूत शक्ति","यायावरी","बड़ी योजना पर पड़ी हल्की लगाम। हर बड़ी परियोजना में ऐसे क्षण आते हैं जब केवल हल्का संयम ही संभव होता है, जब चीज़ों की दिशा को मूलतः बदले बिना बस थोड़ा मोड़ा जा सकता है। यह रेखा विनम्र कृत्य का गुण सिखाती है: अभी बड़े पैमाने पर कर्म का समय नहीं, जो ठीक किया जा सकता है उसे धैर्य से सुधारने का समय है।"],
+10:["Lu","पदचर्या","पूर्णता","हर कदम बाघ की पूँछ पर बिना डिगे रखा जाता है। ख़तरे से हमेशा बचना ज़रूरी नहीं — कभी उसे पार करना पड़ता है, बशर्ते पूरे ध्यान से, एक भी फ़ालतू हरकत के बिना चला जाए। यह रेखा कहती है कि सावधानी भय नहीं है: वह उस सटीक एकाग्रता का नाम है जो वहाँ आगे बढ़ने देती है जहाँ असावधानी घातक होती।"],
+11:["Tai","शांति","संधि","आकाश और धरती मिलते हैं और मुक्त भाव से आदान-प्रदान करते हैं। जब ऊपर वाला उतरने को राज़ी होता है और नीचे वाला चढ़ने को, तब संवाद पूर्ण और फलदायी हो जाता है। यह रेखा सिखाती है कि टिकाऊ समृद्धि हमेशा इसी पारस्परिक आदान-प्रदान से उपजती है — कभी एक ही दिशा के थोपे जाने से नहीं, सदा उस भेंट से जहाँ हर कोई एक साथ देता और पाता है।"],
+12:["Pi","गतिरोध","मंदता","जब व्यवस्था के इनकार से संवाद कट जाता है। यह कोई क्षणिक संयोग नहीं, ढाँचागत अवरोध है: जिन शक्तियों को एक-दूसरे को उत्तर देना चाहिए था, वे अपने-अपने इनकार में जम गई हैं। यह रेखा कहती है कि ऐसे क्षण होते हैं जब रास्ता ज़बरदस्ती खोलना व्यर्थ है — परिस्थितियों के स्वयं खिसकने की प्रतीक्षा करनी चाहिए, या व्यर्थ संघर्ष में अपना गुण गँवाए बिना हट जाना चाहिए।"],
+13:["Tong Ren","मनुष्यों के साथ समुदाय","स्थिरता","संसार के लिए खुलता भ्रातृत्व अपना आधार पाता है। कोई समुदाय तभी दृढ़ होता है जब वह स्वयं में बंद नहीं होता: दूसरों के लिए खुलकर, जो बाँटता है उसके बजाय जो जोड़ता है उसे खोजकर, वह टिकाऊ आधार पाता है। यह रेखा सिखाती है कि सबसे सशक्त अपनापन अक्सर बाहर के संपर्क में जन्म लेता है, सिमटने में नहीं।"],
+14:["Da You","विशाल स्वामित्व","झटका","संचित संपदा को इस पैमाने पर आँका जाता है कि वह आघात झेल सके। मायने यह नहीं रखता कि कितना अधिकार में है, बल्कि यह कि जो बनाया गया वह कितना मज़बूत है: सच्चा स्वामित्व परीक्षा झेलता है, जबकि बुरी नींव की प्रचुरता पहली टक्कर में ढह जाती है। यह रेखा आग्रह करती है कि संचय को कभी सच्ची संपदा न मान लिया जाए, जो समय में सिद्ध होती है।"],
+15:["Qian","विनम्रता","रसायन","स्वयं का विलोप मूषा में रूपांतरण को पोषित करता है। जब तक अपना कोई अंश प्रक्रिया में विलीन होने को राज़ी न हो, कुछ भी सचमुच रूपांतरित नहीं होता। यह रेखा कहती है कि विनम्रता निष्क्रिय गुण नहीं: वह हर गहरे रूपांतरण की सक्रिय शर्त है, वह मूषा जिसमें पुराना घुलता है ताकि नया रूप ले सके।"],
+16:["Yu","उत्साह","आवेग","गर्जन धरती से निकलकर देहों को गति में डालता है। एक ऐसी ऊर्जा है जिसे आदेश नहीं दिया जाता, जो फूटती है और स्वयं खींच ले जाती है, बिना किसी को विवश किए। यह रेखा सिखाती है कि लोगों को जोड़ने की सच्ची शक्ति कभी दबाव से नहीं आती, बल्कि उस साझा कंपन से आती है जिसे केवल सच्चा उत्साह जगा सकता है।"],
+17:["Sui","अनुगमन","गहराई","समय की गति का अनुसरण करने के लिए नीचे लौटकर स्रोत खोदना पड़ता है। कोई देर तक अनुसरण नहीं कर सकता जब तक वह समय-समय पर उसी चीज़ तक न लौटे जो स्वयं गति को पोषित करती है। यह रेखा सिखाती है कि सबसे उचित अनुकूलन सबसे गतिशील नहीं, बल्कि वह है जो दोबारा चलने से पहले अपने उद्गम तक लौटना जानता है।"],
+18:["Gu","बिगड़े हुए पर कार्य","मरम्मत","घिस चुकी विरासत की विकृति को सीधा करना। जिसकी बहुत देर तक उपेक्षा की गई, वह अंततः कठिन परिश्रम माँगता है, पर यह परिश्रम अभिशाप नहीं — यह अधिक स्वस्थ आधारों पर पुनर्निर्माण का अवसर है। यह रेखा कहती है कि बिगड़ी विरासत तभी खोती है जब उसकी देखभाल से इनकार किया जाए।"],
+19:["Lin","समीप आना","वृद्धि","जीवंत शक्तियों का सद्भावपूर्ण समीप आना धैर्यपूर्ण आरोहण को प्रोत्साहित करता है। कोई बड़ी चीज़ एक झटके में नहीं जीती जाती; जो सचमुच बढ़ता है वह क्रमिक समीपताओं से बढ़ता है, हर एक अगली की तैयारी करती हुई। यह रेखा सिखाती है कि सच्ची वृद्धि कदमों में नापी जाती है, छलाँगों में नहीं।"],
+20:["Guan","चिंतन","अभिसरण","मीनार से दूर तक देखना बिखरी चीज़ों को जोड़ता है। व्यापक दृष्टि ध्यान को बिखेरती नहीं, उसे इकट्ठा करती है: ऊँचाई लेने पर ही उन अदृश्य कड़ियों का पता चलता है जो निकट से असंबद्ध लगती चीज़ों के बीच होती हैं। यह रेखा कहती है कि समझना सदा सही ढंग से कर्म करने की सामर्थ्य से पहले आता है।"],
+21:["Shi He","चबाकर पार करना","धार","असत्य को काटकर जो न्यायसंगत है उसे जोड़ना। कुछ बाधाएँ ऐसी होती हैं जिनसे कतराया नहीं जाता — उन्हें पार करना, चबाना, स्पष्ट निर्णय से लाँघना पड़ता है। यह रेखा सिखाती है कि स्पष्टता को कभी-कभी स्थापित होने के लिए कठोरता चाहिए, और यह कठोरता, उचित ढंग से प्रयोग की जाए तो, हिंसा नहीं, न्याय है।"],
+22:["Bi","लालित्य","परिष्कार","अलंकरण और रूप का सौंदर्य, चरम पर, निर्णय के लिए जगह छोड़ देता है। हर सौंदर्य की एक उपयोगी सीमा होती है: एक बिंदु के बाद अलंकरण को कर्म की आवश्यकता के आगे हट जाना चाहिए। यह रेखा याद दिलाती है कि रूप सार की सेवा करता है, उलटा नहीं — जैसे ही एक दूसरे पर अतिक्रमण करे, सरल करना आना चाहिए।"],
+23:["Bo","विघटन","रूपांतरण","पुराने भवन का ढहना नई वृद्धि की ऊर्जा को मुक्त करता है। जो ढहता है वह सब कुछ अपने साथ नहीं ले जाता: थकी हुई रचना का नाश उस जगह और ऊर्जा को खाली करता है जो आगे आने वाले को चाहिए। यह रेखा खोखली हो चुकी संरचनाओं के बिखरने से न डरना सिखाती है — वह सदा नवीकरण से पहले आता है।"],
+24:["Fu","वापसी","पुनर्जन्म","जीवन-तत्त्व सबसे घनी रात के हृदय में लौट आता है। जब तक कहीं वह नन्हा बीज बचा है जो फिर शुरू करता है, तब तक कुछ भी सदा के लिए नहीं खोता। यह रेखा कहती है कि सबसे निचले बिंदु में ही लौटने की गति बीज रूप में समाई है — ठीक पूर्ण अंधकार में प्रकाश फिर बढ़ने लगता है।"],
+25:["Wu Wang","निर्दोषता","निपटारा","बिना छल के कर्म करना बाधा की गाँठों को अपने आप खोल देता है। जटिलता लगभग हमेशा गणना से जन्मती है; सच्ची सरलता बाधाओं का सामना करने से पहले ही उन्हें निष्क्रिय कर देती है। यह रेखा सिखाती है कि सहज सीधापन अक्सर वह सुलझा देता है जिसे सबसे चतुर चाल और उलझाती है।"],
+26:["Da Chu","विशाल की वशीभूत शक्ति","रोक","आंतरिक रूप से सामर्थ्य का संचय भू-आकृति की कठोरता से टकराता है। जो भीतर अदृश्य रूप से बढ़ता है, वह अंततः बाहरी प्रतिरोध से मिलता है — और यही मुठभेड़ संचित शक्ति को प्रकट और परिष्कृत करती है। यह रेखा कहती है कि बाधा सामर्थ्य की शत्रु नहीं, उसकी आवश्यक परीक्षा है।"],
+27:["Yi","पोषण","विभेद","जो मन को पोषित करता है वह उसके विपरीत है जो दृष्टियों को बाँटता है। हर भोजन समान रूप से ऊपर नहीं उठाता: कुछ शब्द, कुछ विचार दृढ़ करते हैं, अन्य बिखेरते और कमज़ोर करते हैं। यह रेखा आमंत्रित करती है कि मन के भोजन को उतनी ही सावधानी से चुना जाए जितना शरीर के भोजन को।"],
+28:["Da Guo","विशाल की प्रबलता","संरचना","शीर्ष की धरन अपने ही भार से झुक रही है। अपनी क्षमता की चरम सीमा तक धकेली गई संरचना अपने झुकाव से ही उस क्षण की घोषणा करती है जब उसे या तो टूटना होगा या हल्का किया जाना होगा। यह रेखा टूटने के घटित होने से पहले उसके पूर्व-संकेत पहचानना सिखाती है।"],
+29:["Kan","अथाह","परीक्षा","उस जल में चलना जिसकी थाह नहीं ली जा सकती। कुछ गहराइयाँ पहले से पूरी तरह नापी नहीं जा सकतीं — बस उपलब्ध साधनों से उनमें चलना सीखा जा सकता है, उन पर पूर्ण नियंत्रण का दावा किए बिना। यह रेखा कहती है कि ख़तरे के सामने सच्ची दक्षता उसे मिटाना नहीं, उसमें तैरना सीखना है।"],
+30:["Li","जो चिपकता है, अग्नि","दीप्ति","अग्नि की स्पष्टता जीवित वस्तु से चिपककर अपना तेज फैलाती है। शून्य में कुछ नहीं चमकता: हर सच्ची स्पष्टता को एक लंगर चाहिए, एक ऐसा पदार्थ जिससे जुड़कर वह फैल सके। यह रेखा सिखाती है कि पूर्ण स्वतंत्रता आदर्श नहीं — सबसे शुद्ध प्रकाश को भी उसकी ज़रूरत है जिसे वह आलोकित करता है।"],
+31:["Xian","प्रभाव","अनुनाद","पारस्परिक प्रभाव की सूक्ष्म अनुभूति, मुश्किल से पकड़ में आने वाली। प्राणियों के बीच सबसे गहरे बंधन अक्सर एक शब्द के बोले जाने से पहले ही बँध जाते हैं, साझा अनुभूति के उस विवेकपूर्ण दायरे में। यह रेखा कहती है कि सबसे टिकाऊ प्रभाव कभी शोर के साथ थोपा गया नहीं होता, बल्कि वह होता है जो एक-दूसरे के लिए खुले दो उपस्थितियों के बीच लगभग अगोचर रूप से सरक जाता है।"],
+32:["Heng","स्थायित्व","अचलता","समय में निरंतरता पीछे हटने की परीक्षा से गुज़रती है। जो सचमुच टिकता है वह वह नहीं जो हर परिवर्तन से इनकार करे, बल्कि वह है जो आवश्यकता पड़ने पर अपनी दिशा खोए बिना कुछ देर को पीछे हटना जानता है। यह रेखा सिखाती है कि सच्चे स्थायित्व में उसके अपने ठहराव भी शामिल हैं।"],
+33:["Dun","पीछे हटना","स्थायित्व","स्थायित्व ओझल होना जानकर स्थापित होता है ताकि और देर टिके। विरोधाभास यह है कि जो सबसे देर तक टिकता है वह अक्सर वही है जो सही समय पर मंच से हट जाना जानता था। यह रेखा सिखाती है कि रणनीतिक पीछे हटना निरंतरता को भंग नहीं करता — उसकी रक्षा करता है।"],
+34:["Da Zhuang","विशाल की सामर्थ्य","अनुनाद","प्रभाव तब तक बढ़ता है जब तक वह ऐसी शक्ति न बन जाए जो अब स्वयं को रोकती नहीं। जो एक सामान्य अनुनाद के रूप में शुरू होता है, वह, यदि कुछ उसे न बाँधे, इतना बढ़ सकता है कि हर नियंत्रण से निकल जाए। यह रेखा चेतावनी देती है कि अनुशासन-रहित सामर्थ्य देर-सबेर उसी के विरुद्ध मुड़ जाती है जो उसे प्रयोग में लाता है।"],
+35:["Jin","प्रगति","दीप्ति","आभा सूर्य की तरह ऊपर उठती है, मध्याह्न की मान्यता की ओर। हर सच्चा आरोहण अपनी लय का अनुसरण करता है, जैसे सूर्य कभी सीधे शिखर पर नहीं कूदता। यह रेखा कहती है कि अर्जित मान्यता हमेशा अपने समय पर आती है — न उससे पहले, न उसके बाद।"],
+36:["Ming Yi","प्रकाश का ग्रहण","परीक्षा","जानबूझकर आवृत प्रकाश के नीचे आगे बढ़ना। बात अपनी स्पष्टता बुझा देने की नहीं, बल्कि उसे थामना जानने की है जब परिस्थितियाँ उसके पूरे तेज को ख़तरनाक बना दें। यह रेखा उसका अनुशासन सिखाती है जो तब भी सही कर्म करता रहता है जब कोई अभी उसे देख नहीं सकता।"],
+37:["Jia Ren","घर के लोग","संरचना","पारिवारिक इकाई की क्रमबद्ध कठोरता। कोई व्यापक संरचना तब तक नहीं टिकती जब तक उसकी सबसे अंतरंग इकाई — चूल्हे की — स्वयं व्यवस्थित और न्यायसंगत न हो। यह रेखा कहती है कि संसार की व्यवस्था सदा घर की व्यवस्था से शुरू होती है।"],
+38:["Kui","विरोध","विभेद","छँटाई उन शब्दों के बीच होती है जो ऊपर उठाते हैं और जो अलग करते हैं। हर मतभेद कोई विच्छेद नहीं: कुछ विरोध, भली-भाँति समझे जाने पर, विचार को तोड़ने के बजाय निखारते हैं। यह रेखा फलदायी असहमति को बाँझ संघर्ष से अलग पहचानना सिखाती है।"],
+39:["Jian","बाधा","रोक","भू-आकृति के सामने धैर्य स्वयं ढाल बन जाता है। जिसे सीधे नहीं लाँघा जा सकता, उसके सामने धैर्य हार नहीं बल्कि सक्रिय रक्षा है — वह उस क्षण के लिए ऊर्जा बचाता है जब रास्ता खुलेगा। यह रेखा कहती है कि हर बाधा अपने खोखले में उचित चक्कर का संकेत समेटे होती है।"],
+40:["Jie","मुक्ति","निपटारा","बाधा की गाँठें ढीली पड़ती हैं, मार्ग खुलता है। जो अगम्य लगता था, वह समय के साथ और सही क्षण पर ढीले किए गए सही तनाव से अंततः अपने आप खुल जाता है। यह रेखा सिखाती है कि मुक्ति बल से कम ही आती है — वह तब आती है जब दबाव अंततः अपना सही निकास पा लेता है।"],
+41:["Sun","ह्रास","त्याग","केंद्र पर लौटने के लिए उसे गँवाना स्वीकारना पड़ता है जो बोझ था। मूल तक तभी लौटा जाता है जब उसे जाने दिया जाए जो समय के साथ अनावश्यक सिद्ध हुआ। यह रेखा कहती है कि हर हानि दरिद्रता नहीं — कुछ ह्रास स्वयं उसकी शर्त हैं जो वास्तव में मायने रखता है।"],
+42:["Yi","वृद्धि","रूपांतरण","नई वृद्धि की ऊर्जा मुक्त होती है। जो सचमुच बढ़ता है वह कभी अकेले नहीं बढ़ता: सच्ची वृद्धि ऐसी ऊर्जा मुक्त करती है जो उसे धारण करने वाले से व्यापक दायरे को लाभ देती है। यह रेखा सिखाती है कि वास्तविक वृद्धि इससे पहचानी जाती है कि वह क्या बाँटती है, इससे नहीं कि वह क्या जमा करती है।"],
+43:["Guai","सफ़ाई से भेदना","परिष्कार","वह निर्णय जो सीधा काटता और फ़ालतू को हटा देता है। एक क्षण आता है जब हिचक ही निर्णय की धार से ज़्यादा ख़तरनाक हो जाती है। यह रेखा कहती है कि सच्ची सफलता सब कुछ नष्ट करने में नहीं, ठीक उसे हटाने में है जो अति के कारण समग्र के लिए ख़तरा बन गया था।"],
+44:["Gou","मिलने आना","धार","अप्रत्याशित भेंट मिलन के साथ-साथ जोखिम से भी उजागर करती है। जो कुछ बिना सूचना प्रकट होता है, वह अपने भीतर संदिग्धता लिए होता है: संबंध का वादा या ख़तरे का बीज, पहले से कभी पता नहीं चलता। यह रेखा उस सतर्कता को सिखाती है जो संदेह नहीं, भेंट के क्षण में ही विवेक है।"],
+45:["Cui","सम्मेलन","अभिसरण","चिंतन पहले से ही एक मौन सम्मेलन है। शरीरों के इकट्ठे होने से पहले ही, एक ही दृष्टि साझा करने वाले मन किसी अर्थ में पहले से इकट्ठे हो चुके होते हैं। यह रेखा कहती है कि सच्चा मिलन सदा अदृश्य में शुरू होता है, दृश्य बनने से बहुत पहले।"],
+46:["Sheng","ऊपर की ओर धकेल","वृद्धि","निकट आना और बढ़ना एक ही ऊर्ध्वाधर कृत्य हैं। लक्ष्य के निकट पहुँचने और उसकी ओर बढ़ने के बीच कोई सच्चा विभाजन नहीं — दोनों गतियाँ एक हैं, जैसे उगता तना पहले से बीज रूप में भावी वृक्ष है। यह रेखा वर्तमान के छोटे कृत्य और भविष्य के बड़े परिणाम के बीच निरंतरता सिखाती है।"],
+47:["Kun","पस्ती","मरम्मत","कुछ भी बहाल नहीं होता जब तक पहले अभाव को स्वीकारा न जाए। अभाव का वास्तविक अनुभव पहले हुए बिना कोई सच्चा पुनर्जन्म नहीं होता। यह रेखा कहती है कि पस्ती, ठीक से पार की गई, केवल सहने की परीक्षा नहीं बल्कि वह शुद्धिकरण है जो प्रचुरता की वापसी की तैयारी करता है।"],
+48:["Jing","कुआँ","गहराई","जिसे पहले तल से नहीं खींचा गया हो, उसका अच्छी तरह अनुसरण नहीं हो सकता। कोई संसाधन सतह पर रुकने वाले को लाभ नहीं देता: कुएँ से जो उसमें है पाने के लिए नीचे उतरना, खोजना, सचमुच खींचना पड़ता है। यह रेखा सिखाती है कि गहराई ही उपयोगिता की शर्त है।"],
+49:["Ge","क्रांति","आवेग","सरोवर के नीचे अग्नि पुरानी खाल को गला देती है। हर गहरे परिवर्तन के लिए पहले ज़रूरी है कि पुराना रूप विलीन हो, चाहे संक्रमण का वह क्षण कितना भी असहज हो। यह रेखा कहती है कि सबसे न्यायसंगत क्रांति कभी बिना कारण की नहीं होती — वह उस आवश्यकता का उत्तर होती है जिसे पुराना रूप अब समा नहीं सकता था।"],
+50:["Ding","कड़ाह","रसायन","सबसे अप्रकट रूप ही सार को सबसे अच्छी तरह सँजोता है। पात्र का मूल्य बाहरी आभा से नहीं, बल्कि जो वह पाता है उसे सहेजने और रूपांतरित करने की उसकी क्षमता से तय होता है। यह रेखा सिखाती है कि सच्चा मूल्य अक्सर उसमें बसता है जो बाहर से सबसे विनम्र दिखता है।"],
+51:["Zhen","झटका","चौंक","आघात के बाद जो खड़ा रहता है वही सचमुच अपना था। आघात कुछ रचता नहीं, उजागर करता है: जो पहले झटके में ढह जाता है वह कभी उतना ठोस नहीं था जितना दिखता था। यह रेखा कहती है कि परीक्षा किसी अर्थ में सदा सत्य की अभिव्यक्ति करने वाली होती है।"],
+52:["Gen","अचलता","स्थिरता","गति रुकती है ताकि मूल दिखाई दे। केवल अचलता में ही कुछ चीज़ें, जो निरंतर आंदोलन से ढकी थीं, अंततः दृश्य हो जाती हैं। यह रेखा सिखाती है कि रुकना जानना कर्म का त्याग नहीं, बल्कि यह देखने का साधन जुटाना है कि वास्तव में कहाँ कर्म करना है।"],
+53:["Jian","क्रमिक विकास","मंदता","जड़, तना, शाखा — एक के बाद एक कदम धुरी को सीधा करता है। कोई सच्ची वृद्धि चरण नहीं लाँघती: हर पायदान अगले की तैयारी करता है, ऐसे क्रम में जिसे बदलना सब कुछ बिगाड़ देगा। यह रेखा कहती है कि क्रमिक विकास का धैर्य स्वयं शक्ति का एक रूप है।"],
+54:["Gui Mei","वधू","संधि","सील हुआ मिलन दो असमान क्रमों को एक ही ताने-बाने में बाँधता है। हर मिलन पूर्ण समानता में नहीं जन्मता; कुछ असंतुलन में शुरू होते हैं और समय के साथ अपना न्याय पाना होता है। यह रेखा सिखाती है कि काल में निष्ठा वह सुधार सकती है जो आरंभिक परिस्थितियों ने न्यायसंगत नहीं बनाया था।"],
+55:["Feng","प्रचुरता","पूर्णता","ठीक दोपहर की घड़ी, जब प्रकाश अब छाया नहीं डालता। हर पूर्णता के शिखर पर एक क्षण होता है जब कुछ भी छिपा नहीं रहता — पर वह क्षण स्वभाव से केवल घट ही सकता है। यह रेखा सिखाती है कि प्रचुरता का आनंद लें, यह भूले बिना कि वह अपने भीतर अपनी सीमा लिए है।"],
+56:["Lu","पथिक","यायावरी","न अग्नि, न स्थान — परिधान घर की जगह लेता है। जब निवास नहीं होता, तब वस्त्र, मुद्रा, आचरण को उसकी जगह लेनी पड़ती है — ऐसी गरिमा जो अब स्थान पर नहीं, होने के ढंग पर निर्भर है। यह रेखा कहती है कि सबसे ठोस पहचान वह है जो हम अपने साथ लिए चलते हैं, किसी बाहरी लंगर से स्वतंत्र।"],
+57:["Xun","मृदु, वायु","बुनाई","वायु बिना आवाज़ हर जगह घुसती है, बाने की तरह। सबसे अप्रकट शक्ति कभी सबसे प्रभावी होती है: उसे सीधा प्रतिरोध नहीं मिलता क्योंकि वह कभी स्वयं को शक्ति के रूप में घोषित नहीं करती। यह रेखा सतत और मौन प्रभाव की सामर्थ्य सिखाती है।"],
+58:["Dui","आनंदमय","लय","सरोवर की स्पष्टता जो इकट्ठा करती और साझा बनाती है। जो बिना दबाव के, केवल जो वह प्रदान करता है उसके स्वाभाविक आकर्षण से इकट्ठा करता है, वही सबसे टिकाऊ बंधन बनाता है। यह रेखा कहती है कि सच्चा समुदाय इस हल्केपन से पहचाना जाता है जिससे वह बनता है।"],
+59:["Huan","विलयन","निपटारा","जो टकरा रहा था वह बिखरकर फिर तरल हो जाता है। सबसे कठोर रुकावटें भी अंत में, समय और सही गति से, अपने आप बिखर जाती हैं। यह रेखा सिखाती है कि विलयन हानि नहीं, तरल अवस्था की वापसी है, हर नए रूप की पूर्व-शर्त।"],
+60:["Jie","सीमा","संयम","बाँस अपनी गाँठें इसलिए बाँधता है कि रस बिखर न जाए। उन सीमाओं के बिना जो उसे बिंदुवत बाँटती हैं, वृद्धि स्वयं दिशाहीन बिखरकर अपना बल खो देती। यह रेखा कहती है कि ठीक से लगाई गई सीमा जीवन पर लगाम नहीं, उसकी जीवंतता की शर्त है।"],
+61:["Zhong Fu","आंतरिक सत्य","शिक्षुता","हृदय का रिक्त केंद्र वह जगह बन जाता है जहाँ विश्वास बसता है। ठीक इसलिए कि हृदय स्वयं में बंद नहीं होता, खुली जगह बनी रहती है, सच्चा विश्वास वहाँ स्थापित हो सकता है। यह रेखा सिखाती है कि गहनतम निष्कपटता बंद निश्चितता से नहीं, स्वागतशील रिक्तता से जन्मती है।"],
+62:["Xiao Guo","लघु की प्रबलता","अंकुरण","छोटी रेखा अपनी चौखट से बाहर छलक जाती है। ऐसे क्षण होते हैं जब केवल विवरण, नपी-तुली चेष्टा ही अब भी कर्म कर सकती है — तब बड़ा कर्म चाहना निर्णय की भूल होगी। यह रेखा कहती है कि कुछ परिस्थितियों में औचित्य ठीक स्वीकारी गई लघुता में बसता है।"],
+63:["Ji Ji","पूर्ति के बाद","आधार","सिलाई बंद हो चुकी है, गाँठ बँध चुकी है। जो पूरा हुआ वह सदा अपने भीतर उसका बीज लिए है जो उसे खोलने आएगा — कुछ भी पूर्ण सदा के लिए पूर्ण नहीं। यह रेखा सिखाती है कि सच्ची पूर्ति में अपनी नाज़ुकता का बोध भी शामिल होता है।"],
+64:["Wei Ji","पूर्ति से पहले","आरंभ","मार्ग खुला है पर ताना-बाना अभी बुना नहीं गया। अभी कुछ पूरा नहीं हुआ, पर कुछ असंभव भी नहीं: जो धैर्य से बनना बाकी है उसके लिए द्वार खुला है। यह रेखा कहती है कि अधूरापन विफलता नहीं — यह उस सबकी शर्त है जो आना बाकी है, वह बिंदु जहाँ से 64 आकृतियों का पूरा चक्र अथक रूप से फिर आरंभ होता है।"]
+};
+
+const IMAGE_FR = {
+1:"आकाश के ऊपर आकाश निरंतर गतिमान है: दो बार ठोस रेखा, दो बार वही शक्ति, एक दूसरी को थामे हुए, कभी डगमगाए बिना। यहाँ कुछ भी गति को सीमित नहीं करता, कुछ भी उसे रोकता नहीं। यह शुद्ध ओज की छवि है, जो विश्राम नहीं जानता क्योंकि उसे अभी वह मिला ही नहीं जो उसका प्रतिरोध कर सके। इस आकृति पर चिंतन करने वाला ज्ञानी इसमें व्यग्रता का आमंत्रण नहीं, एक आदर्श देखता है: जैसे आकाश बिना रुके घूमता है, वैसे सज्जन पुरुष स्वयं को दृढ़ करता रहता है — किसी एक प्रयास से नहीं, बल्कि नक्षत्रों की गति जैसे अविराम अनुशासन से।",
+2:"पृथ्वी बिना भेद के धारण करती और पोषती है: वह चुनती नहीं कि क्या सँभाले, वह सब कुछ सँभालती है। दो बार टूटी रेखा, दो बार वही खुलापन, एक दूसरी को स्वीकारती हुई, कभी बंद हुए बिना। यह शुद्ध धारण-क्षमता की छवि है — वह नहीं जो पहले कर्म करे, बल्कि वह जो अपने पास आने वाली हर चीज़ के कर्म को संभव बनाए। इस आकृति पर चिंतन करने वाला ज्ञानी समझता है कि उदारता को चमक की ज़रूरत नहीं: इसी तरह सज्जन पुरुष प्राणियों को उदार गुण से अपनाता है, उस भूमि जितना विशाल जो किसी बीज को अस्वीकार नहीं करती।",
+3:"बादल और गर्जन: प्रथम कठिनाई की छवि। ऊपर वह जल है जो अभी वर्षा नहीं बना; नीचे वह कंपन है जो राह ढूँढ़ रहा है और अभी पा नहीं सका। कुछ भी मुक्त बहता नहीं, सब खोज रहा है, अपने ही जन्म की कगार पर हिचक रहा है। यह उस अवरुद्ध आरंभ की आकृति है जिसे यह जाने बिना पहले राह बनानी है कि वह कहाँ ले जाती है। इसी तरह सज्जन पुरुष आरंभिक अव्यवस्था के सामने कुछ ज़बरदस्ती नहीं करता: वह धैर्य से धागे-दर-धागा बुनते हुए व्यवस्था लाता है, परिणाम की अधीरता के आगे झुके बिना।",
+4:"पर्वत की तलहटी में एक सोता फूटता है: तरुण अबोधता की छवि। जल यहाँ है, सजीव, पर अभी नहीं जानता कि कहाँ बहे; उसके पास बल है, दिशा नहीं। यह उस अनुभवहीनता का चित्र है जो दोष नहीं, एक अवस्था है — सीखने से पहले की, जब ऊर्जा बिना विवेक के छलकती है। इसी तरह सज्जन पुरुष, इस आकृति को स्वयं में या किसी और में पहचानकर, अज्ञान का तिरस्कार नहीं करता: वह दृढ़ कर्म से अपने चरित्र को पोषता है, यह जानते हुए कि सोता, ठीक से निर्देशित होने पर, नदी बन जाएगा।",
+5:"आकाश के ऊपर बादल उठते हैं: प्रतीक्षा की छवि। वर्षा गिरने के लिए सब कुछ तैयार है, फिर भी वह अभी नहीं गिरती — क्षण पका नहीं। यह मौन तैयारी की आकृति है, जो घड़ी को खींचती नहीं, उसे आने देती है। इसी तरह सज्जन पुरुष अपने समय की प्रतीक्षा में हर्षित और शांत भाव से खाता-पीता है: जिस चीज़ की अपनी लय है उसे जल्दी कराने में वह स्वयं को नहीं थकाता, वह उस क्षण के लिए अपनी शक्ति को पोषता है जब उसकी माँग होगी।",
+6:"आकाश और जल विपरीत दिशाओं में दूर जाते हैं: संघर्ष की छवि। एक ऊपर चढ़ता है, दूसरा नीचे उतरता है; उनके स्वभाव ही उन्हें अलग करते हैं, और कोई ऊपरी समझौता उन्हें मिला नहीं सकता। यह मूलभूत विरोध की आकृति है, जो केवल सद्भावना से हल नहीं होता। इसी तरह सज्जन पुरुष हर काम के आरंभ में ही उसका अंत तौल लेता है: वह किसी विवाद में पड़ने से पहले पहले ही माप लेता है कि यह राह उसे कहाँ तक ले जा सकती है।",
+7:"पृथ्वी के बीच जल छिपा है: सेना की छवि। शक्ति है, पर प्रदर्शित नहीं — वह तैयार खड़ी है, अदृश्य, शांत सतह के नीचे अनुशासित। यह संयमित सत्ता की आकृति है, जिसे वास्तविक होने के लिए दिखना ज़रूरी नहीं। इसी तरह सज्जन पुरुष सहिष्णु उदारता से अपनी प्रजा बढ़ाता है: सच्चा अधिकार प्रदर्शित बल से नहीं थोपा जाता, वह निरंतरता और संयम में बनता है।",
+8:"पृथ्वी पर जल: एकजुटता की छवि। जल भूमि का आकार लेता है, उसमें दुबकता है, उस पर फैलता है, कभी उससे लड़ता नहीं — बिना घर्षण का मिलन, परस्पर सहारा। यह स्वाभाविक संधि की आकृति है, जो थोपी नहीं जाती, पहचानी जाती है। इसी तरह प्राचीन राजा दूर के राज्यों को जोड़ते और अपने सामंतों का सम्मान करते थे: टिकाऊ एकजुटता दबाव से नहीं, इस परस्पर स्वीकृति से उपजती है कि हर कोई दूसरे को क्या देता है।",
+9:"आकाश के ऊपर वायु चलती है: लघु की वशीभूत शक्ति की छवि। वायु में गर्जन की शक्ति या पर्वत का भार नहीं — वह टकराव से नहीं, हल्की दृढ़ता से, बार-बार सहलाने से कार्य करती है। यह अप्रकट प्रभाव की आकृति है, जो बिना बाध्य किए थामती है। इसी तरह सज्जन पुरुष अपनी आंतरिक संस्कृति की बारीकियाँ सँवारता है: जब बड़ी शक्ति का समय नहीं होता, तब विवरण को धैर्य से तराशकर ही आने वाले की तैयारी की जाती है।",
+10:"ऊपर आकाश, नीचे सरोवर: पदचर्या की छवि। हर वस्तु अपना उचित स्थान बनाए रखती है — आकाश ऊपर, सरोवर नीचे — और यही सम्मानित क्रम बिना ख़तरे के चलना संभव बनाता है। यह उचित दूरी की आकृति है, जो उसके निकट भी बढ़ने देती है जो काट सकता है। इसी तरह सज्जन पुरुष ऊँच-नीच का भेद करता और जनता का संकल्प दृढ़ करता है: हर विवेकपूर्ण कदम, बाघ की पूँछ पर भी, एक सुरक्षित कदम बन जाता है।",
+11:"आकाश और धरती एक होते हैं: शांति की छवि। जो स्वभाव से अलग रहना चाहिए — ऊपर और नीचे — यहाँ मिलता है और उनके बीच बिना बाधा के संवाद करता है। यह पूर्ण सामंजस्य की आकृति है, जहाँ हर शक्ति को प्रतिद्वंद्वी नहीं, पूरक मिलता है। इसी तरह शासक आकाश और धरती का मार्ग गढ़ता और सब प्राणियों की सहायता करता है: शांति गति का अभाव नहीं, एक-दूसरे को उत्तर देती शक्तियों के बीच प्रवाहमय हो गया आदान-प्रदान है।",
+12:"आकाश और धरती संवाद नहीं करते: गतिरोध की छवि। ऊपर वाला ऊपर रहता है, नीचे वाला नीचे, और उनके बीच कुछ नहीं बहता — हर कोई अपने स्वभाव में सिमट जाता है। यह बाँझ विच्छेद की आकृति है, जहाँ सबसे सशक्त शक्तियाँ भी आदान-प्रदान के अभाव में चुक जाती हैं। इसी तरह सज्जन पुरुष ख़तरे से बचने के लिए अपने गुण में सिमट जाता है: जब समय फलदायी कर्म की अनुमति नहीं देता, तब विवेक दीवार से टकराकर थकने के बजाय सार को बचाने में है।",
+13:"आकाश और अग्नि साथ होते हैं: मनुष्यों के साथ समुदाय की छवि। ज्वाला आकाश की ओर उठती है, अपने स्वभाव को खोजती हुई, और इस साझा गति में उन चीज़ों के बीच रिश्तेदारी उभरती है जो फिर भी अलग बनी रहती हैं। यह एकरूपता पर नहीं, साझा दिशा पर टिके भ्रातृत्व की आकृति है। इसी तरह सज्जन पुरुष जातियों को पहचानता और श्रेणियों को वर्गीकृत करता है: सच्चा समुदाय भेदों को नकारता नहीं, उन्हें पहचानता है ताकि उन्हें बेहतर ढंग से सुर में ला सके।",
+14:"आकाश के शिखर पर अग्नि: विशाल स्वामित्व की छवि। प्रकाश, सर्वोच्च ऊँचाई पर उठाया गया, बिना अपवाद सब कुछ आलोकित करता है — ऐसी दीप्ति के नीचे कुछ भी छाया में नहीं रहता। यह दृश्य प्रचुरता की आकृति है, जिसकी आभा इतनी तेज़ है कि वह उत्तरदायित्व के लिए बाध्य करती है। इसी तरह सज्जन पुरुष बुराई को दबाता और भलाई को ऊँचा उठाता है, आकाश की कृपा का पालन करते हुए: बहुत कुछ रखना कभी तटस्थ नहीं होता, यह इस विवेक के लिए बाध्य करता है कि हम क्या पोषते हैं और क्या छाँटते हैं।",
+15:"पृथ्वी के भीतर पर्वत खड़ा है: विनम्रता की छवि। जो सबसे ऊँचा है वह यहाँ अपने आसपास के द्वारा समा लिया जाता है, केवल ऊँचाई से परिदृश्य पर हावी होने की कोशिश किए बिना। यह स्वेच्छा से ओझल होती महानता की आकृति है। इसी तरह सज्जन पुरुष जो अधिक है उसे घटाता और जो कम है उसे बढ़ाता है, चीज़ों को समता से तौलता हुआ: विनम्रता क्षुद्रता नहीं, वह ऐसी शक्ति है जो स्वयं पर इतनी आश्वस्त है कि उसे दिखने की ज़रूरत नहीं।",
+16:"गर्जन ज़ोर से पृथ्वी से निकलता है: उत्साह की छवि। संचित ऊर्जा अचानक मुक्त होती है, और यह उभार उसके आसपास सब कुछ गति में ला देता है — ऐसे विस्फोट के सामने कुछ भी स्थिर नहीं रहता। यह संक्रामक आवेग की आकृति है, जो बिना विवश किए खींच ले जाता है। इसी तरह प्राचीन राजा संगीत और गुण से योग्यता का सम्मान करते थे: सही दिशा में लगाया गया उत्साह इच्छाओं को जोड़ने की सबसे कोमल और सबसे सशक्त शक्ति बन जाता है।",
+17:"सरोवर के बीच गर्जन: अनुगमन की छवि। जो गति गहराई में गरजती है, वह अपने पथ को बलपूर्वक मोड़ने के बजाय अपने आसपास की चीज़ों के द्वारा ढोई जाने देती है — वह सरोवर की रूपरेखा का अनुसरण करती है, उसे तोड़ती नहीं। यह दूसरे की लय के अनुकूल होने की आकृति है। इसी तरह सज्जन पुरुष सांध्य बेला में घर लौटकर विश्राम करता है: अनुसरण करना समर्पण नहीं, उस क्षण को पहचानना है जब कर्म को विश्राम के लिए जगह छोड़नी चाहिए, जैसे दिन रात के लिए छोड़ता है।",
+18:"पर्वत के नीचे वायु: बिगड़े हुए पर कार्य की छवि। वायु पर्वत की दरारों में घुसती है और वह उजागर करती है जो समय के साथ बिगड़ गया और सुधार की प्रतीक्षा में है। यह उस आवश्यक मरम्मत की आकृति है जिसे अब टाला नहीं जा सकता। इसी तरह सज्जन पुरुष जनता को प्रेरित करता और उसके गुण को पोषित करता है: जो बिगड़ा है उसके सामने काम अतीत की निंदा करना नहीं, आस्तीनें चढ़ाकर वह बहाल करना है जो अब भी बहाल हो सकता है।",
+19:"सरोवर के ऊपर पृथ्वी: समीप आने की छवि। पृथ्वी जल की ओर झुकती है, उसके निकट आती है, उसे कभी पूरी तरह दबाए बिना — धीरे-धीरे पास आती गति, कभी कठोर नहीं। यह कदम-दर-कदम बढ़ने वाली सद्भावना की आकृति है। इसी तरह सज्जन पुरुष बिना थके सिखाता और जनता को असीम अपनाता है: किसी के सचमुच निकट आने में वह धैर्य चाहिए जो भेंट को कभी ज़बरदस्ती नहीं कराता।",
+20:"वायु पृथ्वी पर विचरती है: चिंतन की छवि। वायु भूमि के हर कोने को छूती है, कहीं देर तक रुके बिना — एक व्यापक दृष्टि, किसी ठहरते हुए कर्म से अधिक। यह उस अवलोकन की आकृति है जो कर्म से पहले आता है। इसी तरह प्राचीन राजा क्षेत्रों का भ्रमण करते, जनता का अवलोकन करते और शिक्षा की स्थापना करते थे: संसार पर कर्म करने से पहले उसे वैसे ही देखना सीखना होता है जैसा वह है, बिना जल्दबाज़ी और पूर्वाग्रह के।",
+21:"गर्जन और बिजली एक होते हैं: चबाकर पार करने की छवि। आघात और प्रकाश साथ प्रहार करते हैं, एक वह उजागर करता है जो दूसरा तोड़ता है — शक्ति और स्पष्टता के ऐसे मेल के नीचे कुछ भी देर तक छिप नहीं सकता। यह सत्य से आलोकित निर्णायक फ़ैसले की आकृति है। इसी तरह प्राचीन राजा दंड स्पष्ट करते और कानूनों को सजग रखते थे: सही निर्णय देने के लिए पहले सही देखना ज़रूरी है।",
+22:"पर्वत के नीचे अग्नि: लालित्य की छवि। ज्वाला पर्वत की ढलानों को आलोकित करती है, ऊँचाई में उसकी बराबरी का दावा किए बिना — ऐसा अलंकरण जो उजागर करता है उसका आदर करता है, उस पर हावी नहीं होता। यह सार की सेवा में अलंकरण की आकृति है। इसी तरह सज्जन पुरुष अनेक कार्यों को आलोकित करता है, पर विवादों का फ़ैसला केवल दिखावट की रोशनी में करने का साहस नहीं करता: लालित्य प्रकट करने के काम आता है, कभी न्याय करने के नहीं।",
+23:"पर्वत पृथ्वी पर टिका है: विघटन की छवि। जो सबसे ठोस लगता था — पर्वत का वह भार — वास्तव में एक ऐसे आधार पर टिका है जो खिसक सकता है। यह उस ढहने की आकृति है जो अपनी नींव की उपेक्षा करने वाले की ताक में रहता है। इसी तरह महान लोग नीचे की चीज़ को दृढ़ करते हैं ताकि उनके निवास को विश्राम मिले: ऊँचा बनाने से पहले हमेशा उसे मज़बूत करना चाहिए जो भार उठाता है।",
+24:"पृथ्वी के भीतर गर्जन: वापसी की छवि। जीवन-शक्ति, शीत की गहराई में दबी हुई, लुप्त नहीं हुई — वह अदृश्य रहकर पुनः उभरने के क्षण की प्रतीक्षा करती है। यह प्रकट स्थिरता में छिपे नवीकरण की आकृति है। इसी तरह प्राचीन राजा अयनांत पर मार्ग बंद कर देते थे, व्यापारी और यात्री नहीं चलते थे: ऐसे क्षण होते हैं जब सबसे बड़ा कृत्य कुछ भी जल्दी न करना है, ताकि वापसी अपने आप पूरी हो।",
+25:"आकाश के नीचे गर्जन चलता है: निर्दोषता की छवि। गति विशाल आकाश के नीचे अपने मार्ग पर चलती है, बिना गणना या चक्कर के, उसकी सरलता के साथ जिसके पास छिपाने को कुछ नहीं। यह सीधे, सहज, अकृत्रिम कर्म की आकृति है। इसी तरह प्राचीन राजा, गुण से समृद्ध और समय के अनुरूप, दस हज़ार प्राणियों को पोषित करते थे: निर्दोषता भोलापन नहीं, इरादे और कृत्य का पूर्ण संरेखण है।",
+26:"आकाश के भीतर पर्वत: विशाल की वशीभूत शक्ति की छवि। एक भारी शक्ति थमी हुई है, किसी ऐसी चीज़ द्वारा रोकी हुई जो आकार में उसके बराबर न होकर भी उसे धीमा करना जानती है। यह अनुशासित होना स्वीकार करने वाली महान शक्ति की आकृति है। इसी तरह सज्जन पुरुष प्राचीन वचनों और कर्मों को अपनी स्मृति में रखता है: सच्ची महानता केवल उससे सिद्ध नहीं होती जो वह प्रकट करती है, बल्कि उससे भी जो वह अपने भीतर रोक रखना स्वीकार करती है।",
+27:"पर्वत के नीचे गर्जन: पोषण की छवि। जो स्थिर है उसके आधार पर गति हिलती है, जैसे अचल चेहरे के नीचे जबड़ा हिलता है — याद दिलाती हुई कि सबसे बड़ी स्थिरता भी उस पर निर्भर है जो नीचे पोषित होता है। इसी तरह सज्जन पुरुष अपने शब्दों पर पहरा रखता है और खान-पान को मापता है: जो हमारे भीतर जाता है, मुँह से या शब्दों से, वही गढ़ता है कि हम क्या बनते हैं।",
+28:"सरोवर लकड़ी को डुबो देता है: विशाल की प्रबलता की छवि। जल उस चीज़ के ऊपर चढ़ जाता है जो सामान्यतः उसे थामे रखती, — ऐसा बोझ जो उसे उठाने वाली संरचना के लिए बहुत भारी है, अपने ही भार से टूटने को तत्पर। यह अति-भार की आकृति है। इसी तरह सज्जन पुरुष, अकेला और निडर, बिना कड़वाहट के संसार छोड़ देता है: ऐसे क्षण होते हैं जब बोझ किसी भी सहारे की क्षमता से परे हो जाता है, और एकमात्र संभव गरिमा बिना शिकायत उसका सामना करना है।",
+29:"जल आता है और फिर आता है: दोहरे अथाह की छवि। ख़तरा दोहराता है, लहर पर लहर, कभी पूरी राहत दिए बिना — पर जल स्वयं, अपनी निरंतर गति में, सदा अपना स्तर पा लेता है। यह दोहराई गई परीक्षा की आकृति है जो दृढ़ता को गढ़ती है। इसी तरह सज्जन पुरुष निरंतर गुण का अभ्यास करता और कार्यों की शिक्षा देता है: लौटते ख़तरे के सामने केवल दोहराया गया अभ्यास ही निपुणता बनाता है।",
+30:"स्पष्टता और फिर स्पष्टता: चिपकने वाली अग्नि की छवि। प्रकाश कभी अकेला नहीं चमकता — उसे उस चीज़ की ज़रूरत है जिससे वह चिपका रहे और चमकता रहे, जैसे ज्वाला को लकड़ी चाहिए। यह आधार पर निर्भर दीप्ति की आकृति है। इसी तरह महापुरुष अपनी अविरत दीप्ति से चारों दिशाओं को आलोकित करता है: टिकाऊ रूप से चमकने के लिए उससे जुड़े रहना होता है जो अपने ही प्रकाश को पोषित करता है।",
+31:"पर्वत पर एक सरोवर: प्रभाव की छवि। जल ऊँचाई पर टिका है, उसे बलपूर्वक दबाए बिना उसमें दुबका है, और यही पारस्परिक ग्रहणशीलता प्रभाव को दोनों के बीच बहने देती है। यह शब्दों के हस्तक्षेप से पहले ही साझा संवेदना की आकृति है। इसी तरह सज्जन पुरुष लोगों को ग्रहण करने के लिए अपने भीतर रिक्तता को स्थान देता है: प्रभावित करना हमेशा स्वयं को छुए जाने देना जानने से शुरू होता है।",
+32:"गर्जन और वायु: स्थायित्व की छवि। दो स्वभाव से भिन्न गतियाँ यहाँ बिना विरोधाभास के जुड़ती हैं, हर एक साझा निरंतरता में दूसरी को पुष्ट करती है। यह उस दृढ़ता की आकृति है जो घिसती नहीं। इसी तरह सज्जन पुरुष दिशा बदले बिना खड़ा रहता है: टिकना अचल का प्रतिरोध करना नहीं, उस गति को खोजना है जो स्वयं को धोखा दिए बिना अनंत काल तक दोहराई जा सकती है।",
+33:"आकाश के नीचे पर्वत: पीछे हटने की छवि। आकाश धीरे-धीरे पर्वत से दूर होता जाता है, बिना शत्रुता के दूरी बनाकर, केवल अपनी गति बचाए रखने की आवश्यकता से। यह गरिमामय पीछे हटने की आकृति है, कभी लज्जाजनक पलायन नहीं। इसी तरह सज्जन पुरुष तुच्छ लोगों को दूर रखता है, घृणा से नहीं, गरिमा से: समय रहते हट जाना कमज़ोरी नहीं, उस क्षण को पहचानने वाले का विवेक है जब रुकना जाने से अधिक महँगा पड़ता।",
+34:"आकाश के ऊपर गर्जन: विशाल की सामर्थ्य की छवि। एक भारी शक्ति सर्वोच्च ऊँचाई पर उठती है, सबको दिखती हुई, अपने मार्ग में आने वाली हर चीज़ को हिला देने में सक्षम। यह शिखर पर पहुँची शक्ति की आकृति है, जिसे ठीक इसलिए स्वयं पर काबू पाना सीखना होता है कि वह सब कुछ बहा सकती है। इसी तरह सज्जन पुरुष केवल विधि के अनुकूल पथों पर चलता है: उचित मर्यादा के बिना बड़ी शक्ति स्वयं अपना विनाश बन जाती है।",
+35:"पृथ्वी के ऊपर सूर्य उदय होता है: प्रगति की छवि। प्रकाश सीढ़ी-दर-सीढ़ी भूमि जीतता है, एक भी अचानक छलाँग के बिना — उतनी ही निश्चित जितनी स्वाभाविक आरोही गति। यह अर्जित उन्नति की आकृति है। इसी तरह सज्जन पुरुष स्वयं अपने उज्ज्वल गुण को प्रकाश में लाता है: सच्ची प्रगति माँगी नहीं जाती, वह उसी के सामने प्रकट होती है जो भोर होने तक धैर्य रखना जानता है।",
+36:"प्रकाश पृथ्वी के भीतर उतरता है: ग्रहण की छवि। जिसे चमकना चाहिए वह दबा हुआ है, नष्ट हुए बिना अस्तित्व बनाए रखने के लिए अपनी ही दीप्ति को ढकने को बाध्य। यह उस स्पष्टता की आकृति है जिसे जीवित रहने के लिए कुछ समय छिपना पड़ता है। इसी तरह सज्जन पुरुष अपनी स्पष्टता को ढककर भी विवेकशील रहते हुए जनसमूह का नेतृत्व करता है: ऐसे युग होते हैं जब पूरा प्रकाश दिखाना भूल होती — तब विवेक चुपचाप न्यायसंगत बने रहना है।",
+37:"अग्नि से वायु जन्मती है: घर के लोगों की छवि। आंतरिक ऊष्मा एक ऐसी गति उत्पन्न करती है जो बाहर फैलती है — जो चूल्हे में शुरू होता है वह अंततः सदा बाहर आलोक फैलाता है। यह संसार को ढालने वाले घरेलू प्रभाव की आकृति है। इसी तरह सज्जन पुरुष अपने शब्द सार में और अपना आचरण निरंतरता में जमाता है: घर की अंतरंगता में जो जिया जाता है वह देर-सबेर वही बन जाता है जिसे हम हर जगह साथ ले जाते हैं।",
+38:"ऊपर अग्नि, नीचे सरोवर: विरोध की छवि। अग्नि ऊपर उठती है, जल नीचे उतरता है — दो स्वभाव जो साथ-साथ रहते हैं बिना कभी घुले, हर एक अपनी दिशा के प्रति वफ़ादार। यह पूर्ण विच्छेद के बिना स्वीकारे गए भेद की आकृति है। इसी तरह सज्जन पुरुष एकता में उसे अलग पहचानता है जो भिन्न है: किसी विरोध को पहचानने के लिए उसे नष्ट करना ज़रूरी नहीं, जो हमारा खंडन करता है उसके साथ उसे मिटाने का दावा किए बिना रहा जा सकता है।",
+39:"पर्वत के ऊपर जल: बाधा की छवि। जल ढलान से मिलता है और सीधे आगे नहीं बढ़ सकता — उसे कतराना, दूसरा रास्ता खोजना, अपना स्वाभाविक प्रवाह धीमा करना पड़ता है। यह उस कठिनाई की आकृति है जो चक्कर लगाने को बाध्य करती है। इसी तरह सज्जन पुरुष स्वयं की ओर मुड़ता और अपना गुण गढ़ता है: बाहरी बाधा, जब उसे बलपूर्वक नहीं तोड़ा जा सकता, उस पर काम करने का अवसर बन जाती है जो हमारे भीतर अब भी बढ़ सकता है।",
+40:"गर्जन और वर्षा उठते हैं: मुक्ति की छवि। हवा में जमा तनाव अंततः मुक्त होता है, तूफ़ान फटता है और जिसे पार करता है उसे शुद्ध करता है — ऐसा निपटारा जो नष्ट करने के बजाय शांत करता है। यह बंधन के बाद राहत की आकृति है। इसी तरह सज्जन पुरुष भूलों को क्षमा करता और दोषों के प्रति उदार रहता है: सच्ची मुक्ति स्वयं पर नहीं रुकती, वह उन तक भी फैलती है जिन्हें उनकी ग़लतियों का बंदी बनाए रखा जा सकता था।",
+41:"पर्वत के नीचे सरोवर: ह्रास की छवि। नीचे का जल ऊँचाई की ओर वाष्प बनता है, मानो अपने ऊपर टिके को पोषने के लिए स्वयं को निर्धन करता हुआ — ऐसी हानि जो वस्तुतः अधिक व्यापक संतुलन की सेवा करती है। यह उस त्याग की आकृति है जो स्वयं से बड़े समूह को लाभ देता है। इसी तरह सज्जन पुरुष अपने क्रोध को रोकता और इच्छाओं को थामता है: अपने भीतर जो अतिरिक्त है उसे घटाना अक्सर इसकी शर्त होती है कि कुछ और बढ़ सके।",
+42:"वायु और गर्जन: वृद्धि की छवि। दो शक्तियाँ एक-दूसरे को पुष्ट करती हैं, वायु गर्जन को बढ़ाती है और गर्जन वायु को पूरा माप देता है — मिलन से पोषित वृद्धि, एकाकीपन से नहीं। इसी तरह सज्जन पुरुष भलाई देखकर उसकी ओर बढ़ता है; दोष होने पर उसे सुधारता है: सच्ची वृद्धि केवल जमा करने तक सीमित नहीं, वह स्वयं को सुधारने और साथ बढ़ने में है।",
+43:"सरोवर आकाश के ऊपर उठता है: भेदने की छवि। जल, उस चीज़ से ऊँचा उठा जो सामान्यतः उसे थामे रखती, उफनने को है — चरम तनाव जो स्पष्ट और अपरिवर्तनीय निर्णय माँगता है। यह उस संकल्प की आकृति है जो अब प्रतीक्षा नहीं कर सकता। इसी तरह सज्जन पुरुष अपनी उदारता नीचे तक बहाता है, केवल अपने गुण पर टिके बिना: दृढ़ता से निर्णय लेना हमेशा उनके प्रति उदारता के साथ होना चाहिए जिन पर निर्णय का असर पड़ता है।",
+44:"आकाश के नीचे वायु: मिलने आने की छवि। वायु बिना बुलाए अंतरिक्ष में विचरती है, राह की हर चीज़ को छूती हुई — एक भेंट जो योजना से नहीं, स्वयं थोप दी जाती है। यह उस अप्रत्याशित की आकृति है जिसे विवेक से स्वीकार करना आना चाहिए। इसी तरह शासक अपने आदेशों से चारों दिशाओं को शिक्षित करता है: जो बिना निमंत्रण हमारे सामने आता है वह स्वीकारने या ठुकराने से पहले जाँचे जाने योग्य है।",
+45:"सरोवर पृथ्वी के ऊपर उठता है: सम्मेलन की छवि। जल जमा होता है और साझा विस्तार बनाता है, एक जगह वह जोड़ता हुआ जो बिखरा रहने पर न शक्ति रखता, न चेहरा। यह उस अभिसरण की आकृति है जो अनेक को ठोसपन देता है। इसी तरह सज्जन पुरुष अप्रत्याशित से निपटने के लिए अपने शस्त्र सुधारता है: इकट्ठा करना काफ़ी नहीं, जो इकट्ठा हुआ है उसकी रक्षा की तैयारी भी करनी होती है।",
+46:"पृथ्वी के भीतर लकड़ी उगती है: ऊपर की ओर धकेल की छवि। बीज, सतह के नीचे अदृश्य, प्रकाश की ओर धैर्य से बढ़ता है, चरणों को कभी जलाए बिना — धीमी पर अटल वृद्धि। यह निरंतरता से अर्जित आरोहण की आकृति है। इसी तरह सज्जन पुरुष, गुण के प्रति विनम्र रहकर, छोटे को जमा करके ऊँचे और महान तक पहुँचता है: जो सचमुच बढ़ता है वह कोई चरण नहीं लाँघता, सब कुछ परत-दर-परत बनता है।",
+47:"सरोवर में जल नहीं: पस्ती की छवि। जिसे पोषण और सहारा देना था वह सूख गया है, और जहाँ प्रचुरता की आशा थी वहाँ चुभता अभाव छोड़ गया है। यह उस थकावट की आकृति है जो उसकी सच्ची प्रकृति परखती है जो उससे गुज़रता है। इसी तरह सज्जन पुरुष अपना लक्ष्य पूरा करने के लिए अपना जीवन दाँव पर लगाता है: अभाव में ही प्रकट होता है कि हम वास्तव में किससे जुड़े हैं, इतना कि उसके लिए सब कुछ जोखिम में डालने को तैयार हों।",
+48:"लकड़ी के ऊपर जल: कुएँ की छवि। जल हर आने वाले के लिए सुलभ रहता है, तब तक अक्षय जब तक बाल्टी को सही जगह उतारना आता है — एक साझा संसाधन जिसे उपयोग कभी सचमुच नहीं सुखाता। यह टिकने वाले साझा हित की आकृति है। इसी तरह सज्जन पुरुष जनता को सांत्वना देता और परस्पर सहायता के लिए प्रेरित करता है: जो सचमुच किसी समुदाय को पोषित करता है वह किसी एक का नहीं, वह केवल उनके हाथों से गुज़रता है जो खींचना जानते हैं।",
+49:"सरोवर के भीतर अग्नि: क्रांति की छवि। ज्वाला जल की सतह के नीचे जलती है, दो स्वभाव जो साथ नहीं रह सकते जब तक एक अंत में दूसरे को रूपांतरित न कर दे — ऐसा टकराव जो अनिवार्यतः अवस्था-परिवर्तन में परिणत होता है। इसी तरह सज्जन पुरुष पंचांग को व्यवस्थित करता और ऋतुओं को स्पष्ट करता है: सच्ची क्रांति नष्ट करने के लिए नष्ट नहीं करती, वह पुनर्व्यवस्थित करती है जो पुराने समय ने अस्पष्ट छोड़ा था।",
+50:"लकड़ी के ऊपर अग्नि: कड़ाह की छवि। ज्वाला कच्चे पदार्थ को पोषक, परिष्कृत, उपयोगी चीज़ में बदलती है — ऐसा पात्र जो रूपांतरण को समाए रखता है, स्वयं भस्म हुए बिना। यह उस संस्कृति की आकृति है जो नष्ट किए बिना परिष्कृत करती है। इसी तरह सज्जन पुरुष अपने भाग्य को सीधा करके उसे दृढ़ करता है: जैसे कड़ाह जो पाता है उसे रूप देता है, वैसे हर कोई अपना भाग्य उससे गढ़ता है जिसे उसमें पकाने के लिए चुनता है।",
+51:"दोहरा गर्जन: झटके की छवि। आघात दो बार पड़ता है, एक दूसरे को दोहराता हुआ, और ऐसे कंपन के बाद जो खड़ा रहता है वह अंततः अपनी सच्ची दृढ़ता प्रकट करता है। यह उस परीक्षा की आकृति है जो जो वास्तव में आधारित है उसे परखती है, नष्ट नहीं करती। इसी तरह सज्जन पुरुष भय और कंपन में अपने आचरण को सँवारता और जाँचता है: बाहरी झटका, चाहे जितना कठोर हो, लाभकारी आंतरिक परीक्षण का अवसर बन सकता है।",
+52:"जुड़े हुए पर्वत: अचलता की छवि। दो स्थिर पुंज एक के ऊपर एक रखे हैं, हर एक दूसरे की अचलता को पुष्ट करता हुआ — ऐसा ठहराव जो पक्षाघात नहीं, नींव है। यह उस विश्राम की आकृति है जो स्पष्टता को संभव बनाता है। इसी तरह सज्जन पुरुष अपने विचारों को अपने स्थान से आगे नहीं बहकने देता: सही जगह रुकना, मन को वर्तमान कार्य से परे भटकने न देना, हर सही दृष्टि की शर्त है।",
+53:"पर्वत पर वृक्ष: क्रमिक विकास की छवि। वृक्ष धीरे-धीरे बढ़ता है, जड़-दर-जड़, वलय-दर-वलय, वृद्धि का कोई चरण कभी जलाए बिना — काष्ठ में ही अंकित धैर्य। इसी तरह सज्जन पुरुष गरिमामय गुण में स्थापित होता और रीति-रिवाज सुधारता है: सच्चा विकास, ढलान पर वृक्ष की तरह, वर्षों में नापा जाता है, दिनों में नहीं।",
+54:"ऊपर गर्जन, नीचे सरोवर: वधू की छवि। ऊपर की गति नीचे टिके को एक ऐसे मिलन में खींचती है जो दोनों पक्षों द्वारा सदा समान रूप से चुना नहीं गया — प्रारंभिक असंतुलन के बावजूद बाँधने वाला संबंध। इसी तरह सज्जन पुरुष, जो टिकता है उसका ध्यान रखते हुए, पहचानता है कि इस मिलन को क्या बिगाड़ता है: हर संधि को उसके स्थायित्व में परखा जाना चाहिए, केवल आरंभ से नहीं आँका जाना चाहिए।",
+55:"गर्जन और बिजली साथ पूर्ण होते हैं: प्रचुरता की छवि। गति और प्रकाश एक साथ अपने पूर्ण विस्तार पर पहुँचते हैं — पूर्ण परिपूर्णता का एक क्षण, दुर्लभ और अनिवार्यतः क्षणिक। यह उस शिखर की आकृति है जो कभी शाश्वत नहीं टिकता। इसी तरह सज्जन पुरुष विवादों का निपटारा करता और दंड लागू करता है: प्रचुरता के शिखर पर निर्णय की स्पष्टता पहले से अधिक आवश्यक है, क्योंकि यहीं सब कुछ पलट भी सकता है।",
+56:"पर्वत पर अग्नि: पथिक की छवि। ज्वाला ढलान पर चलती है, कहीं टिके बिना, जो मिलता है उसे भस्म करती, कहीं जड़ें जमाए बिना। यह उसकी आकृति है जिसके पास न चूल्हा है, न स्थायी ठिकाना। इसी तरह सज्जन पुरुष दंड स्पष्टता और विवेक से लागू करता है, मुक़दमे को खिंचने न देकर: स्थायी बंधनों के बिना राह में खो न जाने के लिए उतनी ही अधिक कठोरता चाहिए।",
+57:"एक के पीछे एक वायुएँ: दोहरे मृदु की छवि। वायु बहती है, फिर और बहती है, आग्रही पर कभी प्रहार न करती — ऐसा प्रभाव जो बल से नहीं, दोहराव से भेदता है। इसी तरह सज्जन पुरुष अपने आदेश प्रसारित करता और अपने कार्य चलाता है: जो एक बार में थोपा नहीं जा सकता वह अक्सर धैर्यपूर्ण आग्रह की कोमल निरंतरता से अंततः जम जाता है।",
+58:"आपस में मिलते सरोवर: दोहरे आनंदमय की छवि। जल के दो विस्तार संवाद करते हैं, एक-दूसरे को पोषित करते, हर एक केवल निकटता से दूसरे का हर्ष बढ़ाता। यह उस साझेदारी की आकृति है जो बाँटने के बजाय गुणा करती है। इसी तरह सज्जन पुरुष अपने मित्रों के साथ चर्चा और अभ्यास करता है: सच्चा आनंद, जुड़े सरोवरों के जल की तरह, बाँटने से कभी चुकता नहीं — उलटे उससे प्रबल होता है।",
+59:"जल के ऊपर वायु चलती है: विलयन की छवि। वायु सतह को हिलाती है, जो जमा था उसे बिखेरती, बर्फ़ को तरल गति में तोड़ती — ऐसा विलयन जो नष्ट करने के बजाय मुक्त करता है। इसी तरह प्राचीन राजा ऊपर के स्वामी को अर्पण करते और मंदिर बनाते थे: जब जो प्राणियों को अलग करता था वह घुलने लगे, तब साझा बंधन, साझा केंद्र फिर से बनाने का समय है।",
+60:"सरोवर पर जल: सीमा की छवि। सरोवर का जल अपने तटों से थमा रहता है, और यही सीमा उसे सरोवर के रूप में अस्तित्व में रहने देती है, आकारहीन दलदल में खोने से बचाती। यह उस बाध्यता की आकृति है जो गला नहीं घोंटती, ढाँचा देती है। इसी तरह सज्जन पुरुष गणना और माप तय करता और गुण तथा आचरण पर चिंतन करता है: उचित रूप से चुनी गई सीमा ही हर चीज़ को रूप देती है, स्वयं को भी।",
+61:"सरोवर पर वायु: आंतरिक सत्य की छवि। वायु जल की सतह को छूती है और उसे केंद्र तक कंपित कर देती है — ऐसी अनुगूँज जो बाहर से आती है पर सबसे गहरे भीतर को छूती है। यह छल-रहित संप्रेषित होने वाली निष्कपटता की आकृति है। इसी तरह सज्जन पुरुष मुक़दमों पर विचार करता और मृत्युदंड टालता है: आंतरिक सत्य माँगता है कि जो सार को छूता है उस पर निर्णय देने से पहले आवश्यक समय लिया जाए।",
+62:"पर्वत पर गर्जन: लघु की प्रबलता की छवि। गति शिखर पर हिलती है, उसे थामने वाले पुंज से रुकी हुई, ऊर्जा में तीव्र होकर भी विस्तार में विनम्र रहने को विवश। इसी तरह सज्जन पुरुष अपने आचरण में अतिशय श्रद्धा की ओर झुकता है; शोक में अतिशय दुःख की ओर; व्यय में अतिशय किफ़ायत की ओर: जब परिस्थितियाँ संयम थोपें तो महत्वाकांक्षा की अति से विनम्रता की अति में चूकना बेहतर है।",
+63:"अग्नि के ऊपर जल: पूर्ति की छवि। हर तत्त्व ठीक अपने उचित स्थान पर है, जल अग्नि को पूरी तरह बुझाए बिना उस पर नियंत्रण रखता है — ऐसा संतुलन इतना पूर्ण कि वह बीज रूप में अपने ही भावी असंतुलन को पहले से पुकारता है। इसी तरह सज्जन पुरुष विपत्ति पर विचार करता और पहले से उससे बचाव करता है: सबसे पूर्ण पूर्ति कभी अंतिम पड़ाव नहीं, ठीक वह क्षण है जब सतर्कता दुगुनी होनी चाहिए।",
+64:"जल के ऊपर अग्नि: अपूर्ण की छवि। हर तत्त्व उस स्थान पर है जो उनके पूर्ण मिलन के विपरीत है — अग्नि उस जल को गरम नहीं कर सकती जो ऊपर से उससे बच निकलता है। यह उस अव्यवस्था की आकृति है जो आने वाली व्यवस्था से पहले आती है। इसी तरह सज्जन पुरुष सावधानी से प्राणियों में भेद करता और हर एक को उसके स्थान पर रखता है: सब कुछ अपना उचित स्थान पाने से पहले, वर्तमान अव्यवस्था की स्पष्टता को स्वीकारना होगा, जन्म लेने वाली व्यवस्था से निराश हुए बिना।"
+};
+
+// ---------- HSL (mêmes fonctions que creation-motifs-yi-king.html) ----------
+function hexToHsl(hex){
+  const r = parseInt(hex.slice(1,3),16)/255, g = parseInt(hex.slice(3,5),16)/255, b = parseInt(hex.slice(5,7),16)/255;
+  const max = Math.max(r,g,b), min = Math.min(r,g,b), l = (max+min)/2;
+  let h = 0, s = 0;
+  const d = max-min;
+  if(d!==0){
+    s = d / (1 - Math.abs(2*l-1));
+    switch(max){
+      case r: h = 60*(((g-b)/d)%6); break;
+      case g: h = 60*((b-r)/d+2); break;
+      default: h = 60*((r-g)/d+4);
+    }
+  }
+  if(h<0) h += 360;
+  return { h, s: s*100, l: l*100 };
+}
+function hslToHex(h,s,l){
+  s/=100; l/=100;
+  const c = (1-Math.abs(2*l-1))*s, x = c*(1-Math.abs((h/60)%2-1)), m = l-c/2;
+  let r=0,g=0,b=0;
+  if(h<60){r=c;g=x;b=0;} else if(h<120){r=x;g=c;b=0;} else if(h<180){r=0;g=c;b=x;}
+  else if(h<240){r=0;g=x;b=c;} else if(h<300){r=x;g=0;b=c;} else {r=c;g=0;b=x;}
+  const toHex = v => Math.round((v+m)*255).toString(16).padStart(2,'0');
+  return '#'+toHex(r)+toHex(g)+toHex(b);
+}
+function clampL(l){ return Math.max(0, Math.min(100, l)); }
+// Dérivation à partir de la structure à 3 classes de gris du gabarit ech_order_new_def_bw.svg :
+// cls-1 = zone neutre (couleur choisie telle quelle), cls-2 = zone foncée (-20% luminosité),
+// cls-3 = zone claire (+20% luminosité).
+function deriveShades(baseHex){
+  const {h,s,l} = hexToHsl(baseHex);
+  return {
+    neutral: baseHex,
+    dark: hslToHex(h, s, clampL(l-20)),
+    light: hslToHex(h, s, clampL(l+20)),
+  };
+}
+function recolorSvg(svgText, shades){
+  return svgText.replace(/<style>[\s\S]*?<\/style>/,
+    `<style>.cls-1{fill:${shades.neutral};}.cls-2{fill:${shades.dark};}.cls-3{fill:${shades.light};}</style>`);
+}
+// Le motif réel n'occupe qu'un petit carré centré (927.29–992.71, 507.26–572.74) au milieu
+// du canevas 1920x1080 du gabarit — le reste est vide. Recadrer sur ce carré pour que le
+// motif remplisse la vignette/l'agrandissement/la tessellation au lieu d'apparaître comme
+// un point minuscule.
+const MOTIF_CROP_VIEWBOX = '922 502 76 76'; // avec marge, pour la vignette/l'agrandissement isolés
+const MOTIF_TESS_VIEWBOX = '927.29 507.26 65.42 65.48'; // bbox exacte, sans marge, pour que les carrés du pavage se touchent
+function cropSvg(svgText, viewBox){
+  return svgText.replace(/viewBox="[^"]*"/, `viewBox="${viewBox}"`);
+}
+function prepareSvg(svgText, shades){
+  return cropSvg(recolorSvg(svgText, shades), MOTIF_CROP_VIEWBOX);
+}
+function prepareTessSvg(svgText, shades){
+  return cropSvg(recolorSvg(svgText, shades), MOTIF_TESS_VIEWBOX);
+}
+function svgDataUri(svgText){
+  return 'data:image/svg+xml;utf8,' + encodeURIComponent(svgText);
+}
+
+// ---------- chargement des 64 motifs ----------
+const MOTIF_RAW = {};
+async function loadAllMotifs(){
+  const kws = Array.from({length:64}, (_,i)=>i+1);
+  await Promise.all(kws.map(async kw=>{
+    const res = await fetch(`../../assets/unified-motifs/${kw}.svg`);
+    MOTIF_RAW[kw] = await res.text();
+  }));
+}
+
+const DEFAULT_COLOR = '#c9a15a';
+let currentColor = DEFAULT_COLOR;
+let currentKw = null;
+
+function buildGrid(){
+  const gridEl = document.getElementById('hexgrid');
+  gridEl.innerHTML = '';
+  const defaultShades = deriveShades(DEFAULT_COLOR);
+  for(let chrono=0; chrono<64; chrono++){
+    const kw = KINGWEN_BY_CHRONO[chrono];
+    const cell = document.createElement('div');
+    cell.className = 'cell';
+    cell.dataset.chrono = chrono;
+    cell.dataset.kw = kw;
+    const label = document.createElement('div'); label.className='num'; label.textContent = chrono;
+    cell.appendChild(label);
+    const img = document.createElement('img');
+    img.src = svgDataUri(prepareSvg(MOTIF_RAW[kw], defaultShades));
+    img.alt = HEX_KW[kw][1];
+    cell.appendChild(img);
+    cell.addEventListener('click', ()=> selectMotif(kw));
+    gridEl.appendChild(cell);
+  }
+}
+
+function selectMotif(kw){
+  currentKw = kw;
+  document.querySelectorAll('.cell').forEach(c=> c.classList.toggle('active', +c.dataset.kw===kw));
+  renderMotifDetail();
+}
+
+function renderMotifDetail(){
+  const kw = currentKw;
+  const info = HEX_KW[kw];
+  const chrono = CHRONO_BY_KW[kw];
+  const panel = document.getElementById('detail');
+  panel.innerHTML = '';
+
+  const wrap = document.createElement('div');
+  wrap.className = 'motif-detail';
+
+  // ---- sélecteur de couleur ----
+  const colorRow = document.createElement('div'); colorRow.className = 'motif-color-row';
+  const colorLabel = document.createElement('span'); colorLabel.className='motif-color-label'; colorLabel.textContent = 'रंग';
+  const colorInput = document.createElement('input'); colorInput.type='color'; colorInput.id='motifColorInput'; colorInput.value = currentColor;
+  const swatches = document.createElement('div'); swatches.className='motif-swatches';
+  const swDark = document.createElement('span'); swDark.className='motif-swatch'; swDark.id='swatchDark'; swDark.title='गहरा क्षेत्र (−20% चमक)';
+  const swNeutral = document.createElement('span'); swNeutral.className='motif-swatch'; swNeutral.id='swatchNeutral'; swNeutral.title='तटस्थ क्षेत्र';
+  const swLight = document.createElement('span'); swLight.className='motif-swatch'; swLight.id='swatchLight'; swLight.title='हल्का क्षेत्र (+20% चमक)';
+  swatches.appendChild(swDark); swatches.appendChild(swNeutral); swatches.appendChild(swLight);
+  const resetBtn = document.createElement('button'); resetBtn.type='button'; resetBtn.className='site-nav-btn'; resetBtn.id='btnResetMotifColor';
+  resetBtn.textContent = 'रंग रीसेट करें';
+  colorRow.appendChild(colorLabel); colorRow.appendChild(colorInput); colorRow.appendChild(swatches); colorRow.appendChild(resetBtn);
+  wrap.appendChild(colorRow);
+
+  // ---- agrandissement ----
+  const boxWrap = document.createElement('div'); boxWrap.className='motif-box-wrap';
+  const liseret1 = document.createElement('div'); liseret1.className='liseret';
+  const box = document.createElement('div'); box.className='motif-box';
+  const enlargedImg = document.createElement('img'); enlargedImg.id='motifEnlargedImg'; enlargedImg.alt = info[1];
+  box.appendChild(enlargedImg);
+  liseret1.appendChild(box);
+  boxWrap.appendChild(liseret1);
+  const dlBtn = document.createElement('span'); dlBtn.className='dl-btn'; dlBtn.id='dlMotifPng'; dlBtn.style.marginTop='10px'; dlBtn.style.display='inline-block';
+  dlBtn.textContent = 'उच्च-रिज़ॉल्यूशन PNG डाउनलोड करें';
+  boxWrap.appendChild(dlBtn);
+  wrap.appendChild(boxWrap);
+
+  // ---- texte général (même contenu/source que la page Tirage) ----
+  const numBig = document.createElement('div'); numBig.className='num-big';
+  numBig.textContent = 'N° ' + String(chrono).padStart(2,'0') + ' — कालक्रमिक क्रम';
+  wrap.appendChild(numBig);
+  const h2 = document.createElement('h2'); h2.textContent = info[1]; wrap.appendChild(h2);
+  const pin = document.createElement('div'); pin.className='pinyin'; pin.textContent = info[0]; wrap.appendChild(pin);
+  const alt = document.createElement('div'); alt.className='altnum'; alt.textContent = 'King Wen क्र. (परंपरागत): ' + kw; wrap.appendChild(alt);
+
+  const imgTxt = IMAGE_FR[kw];
+  if(imgTxt){
+    const imgTag = document.createElement('div'); imgTag.className='keyword'; imgTag.textContent = 'छवि';
+    const imgName = document.createElement('div'); imgName.className='keyword-sub'; imgName.textContent = info[1];
+    const imgP = document.createElement('div'); imgP.className='judgement'; imgP.style.marginBottom='18px'; imgP.textContent = imgTxt;
+    wrap.appendChild(imgTag); wrap.appendChild(imgName); wrap.appendChild(imgP);
+  }
+  const jgTag = document.createElement('div'); jgTag.className='keyword'; jgTag.textContent = 'निर्णय';
+  const kwEl = document.createElement('div'); kwEl.className='keyword-sub'; kwEl.textContent = info[2];
+  const judg = document.createElement('div'); judg.className='judgement'; judg.textContent = info[3];
+  wrap.appendChild(jgTag); wrap.appendChild(kwEl); wrap.appendChild(judg);
+
+  // ---- tessellation ----
+  const tessWrap = document.createElement('div'); tessWrap.className='tessellation-wrap';
+  const tessLabel = document.createElement('div'); tessLabel.className='tessellation-label'; tessLabel.textContent = 'टेसेलेशन';
+  const liseret2 = document.createElement('div'); liseret2.className='liseret';
+  const tessBox = document.createElement('div'); tessBox.className='motif-tess-box'; tessBox.id='motifTessBox';
+  liseret2.appendChild(tessBox);
+  tessWrap.appendChild(tessLabel); tessWrap.appendChild(liseret2);
+  wrap.appendChild(tessWrap);
+
+  panel.appendChild(wrap);
+
+  colorInput.addEventListener('input', (e)=>{ currentColor = e.target.value; updateColorDependentParts(); });
+  resetBtn.addEventListener('click', ()=>{ currentColor = DEFAULT_COLOR; colorInput.value = DEFAULT_COLOR; updateColorDependentParts(); });
+  dlBtn.addEventListener('click', downloadMotifPng);
+
+  updateColorDependentParts();
+}
+
+function updateColorDependentParts(){
+  if(currentKw == null) return;
+  const shades = deriveShades(currentColor);
+  const uri = svgDataUri(prepareSvg(MOTIF_RAW[currentKw], shades));
+  const enlargedImg = document.getElementById('motifEnlargedImg');
+  if(enlargedImg) enlargedImg.src = uri;
+  const tessUri = svgDataUri(prepareTessSvg(MOTIF_RAW[currentKw], shades));
+  const tessBox = document.getElementById('motifTessBox');
+  if(tessBox) tessBox.style.backgroundImage = `url("${tessUri}")`;
+  const swDark = document.getElementById('swatchDark'); if(swDark) swDark.style.background = shades.dark;
+  const swNeutral = document.getElementById('swatchNeutral'); if(swNeutral) swNeutral.style.background = shades.neutral;
+  const swLight = document.getElementById('swatchLight'); if(swLight) swLight.style.background = shades.light;
+}
+
+function downloadMotifPng(){
+  if(currentKw == null) return;
+  const info = HEX_KW[currentKw];
+  const shades = deriveShades(currentColor);
+  const recolored = prepareSvg(MOTIF_RAW[currentKw], shades);
+  const img = new Image();
+  img.onload = ()=>{
+    const size = 4096; // carré, largement au-delà de 300dpi pour un usage textile
+    const canvas = document.createElement('canvas');
+    canvas.width = size;
+    canvas.height = size;
+    const ctx = canvas.getContext('2d');
+    ctx.drawImage(img, 0, 0, canvas.width, canvas.height);
+    canvas.toBlob((blob)=>{
+      const a = document.createElement('a');
+      a.href = URL.createObjectURL(blob);
+      const slug = info[1].toLowerCase().normalize('NFD').replace(/[̀-ͯ]/g,'').replace(/[^a-z0-9]+/g,'-').replace(/(^-|-$)/g,'');
+      a.download = `motif-unifie-${String(currentKw).padStart(2,'0')}-${slug}.png`;
+      a.click();
+      URL.revokeObjectURL(a.href);
+    }, 'image/png');
+  };
+  img.src = svgDataUri(recolored);
+}
+
+(async () => {
+  await loadAllMotifs();
+  buildGrid();
+})();
+</script>
+<script src="../../assets/soutien-gate.js"></script>
+<script src="../../assets/share-widget.js"></script>
+
+<!-- @footer:start — engendré depuis includes/, ne pas éditer ici (voir scripts/build-header.js) -->
+<footer class="site-footer">
+  <nav class="site-footer-nav" aria-label="पाद-सूची">
+    <a href="../../hi/">मुखपृष्ठ</a>
+    <a href="../../hi/book/">ग्रंथ</a>
+    <a href="../../hi/lexicon/">शब्दावली</a>
+    <a href="../../hi/works/">कृतियाँ</a>
+    <a href="../../research/" hreflang="en">Research state (अंग्रेज़ी में)</a>
+    <a href="../../hi/tools/">उपकरण</a>
+    <a href="../../hi/hexagrams/">हेक्साग्राम</a>
+    <a href="../../motifs/" hreflang="en">पैटर्न (अंग्रेज़ी में)</a>
+    <a href="../../hi/documentary-profile/">लेखक के बारे में</a>
+    <a href="../../hi/contact/">संपर्क</a>
+    <a href="../../hi/support/">परियोजना को सहयोग दें</a>
+  </nav>
+  <p class="site-footer-agents">
+    <a href="https://anibal-amiot.com/llms.txt">llms.txt</a>
+    · <a href="https://anibal-amiot.com/sitemap.xml">sitemap.xml</a>
+    · <a href="https://anibal-amiot.com/robots.txt">robots.txt</a>
+    · <a href="https://anibal-amiot.com/hi/figures-and-sources/">hi/figures-and-sources/</a>
+    · <a href="https://anibal-amiot.com/hi/works/">hi/works/</a>
+    · <a href="https://anibal-amiot.com/hi/lexicon/">hi/lexicon/</a>
+    · <a href="https://anibal-amiot.com/pour-les-agents.html" hreflang="fr">pour-les-agents.html</a> (FR)
+  </p>
+  <p class="site-footer-licence">
+    सामग्री <a href="https://creativecommons.org/licenses/by-nc/4.0/" rel="license noopener" target="_blank">CC BY-NC 4.0</a> के अंतर्गत
+    · कोड AGPL v3 के अंतर्गत, व्यावसायिक लाइसेंस अनुरोध पर
+    · <a href="https://doi.org/10.5281/zenodo.22722485" rel="noopener" target="_blank">DOI 10.5281/zenodo.22722485</a>
+    · अनुवाद AI द्वारा किया गया है — सुधार बताने के लिए <a href="../../hi/contact/">संपर्क पृष्ठ</a> (फ़्रेंच में) का उपयोग करें
+    · <a href="../../licences.html" hreflang="fr">लाइसेंस (फ़्रेंच में)</a>
+  </p>
+</footer>
+<!-- @footer:end -->
+</body>
+</html>

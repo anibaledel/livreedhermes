@@ -1,0 +1,604 @@
+<!DOCTYPE html>
+<html lang="hi">
+<head>
+<script>
+// L'outil « fond d'écran fixe » est sur galerie-bicolore.html depuis le
+// 2026-10-03. Une adresse qui le visait (elle porte ?motif=…, sans paramètre
+// de l'animation) y mène encore, avec la même chaîne de paramètres.
+(function(){ var q = new URLSearchParams(location.search);
+  if(q.has('motif') && !q.has('rendu') && !q.has('teinte') && !q.has('densite') && !q.has('rythme') && !q.has('bdensite') && !q.has('brythme'))
+    location.replace('../../galerie-bicolore.html' + location.search + '#fondFixe'); })();
+</script>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>जादुई वर्ग पैटर्न के वॉलपेपर: पूर्ण स्क्रीन पर वस्त्र «जुलूस» | La Livrée d'Hermès</title>
+<meta name="description" content="ध्वनि पर प्रतिक्रिया देने वाले एनिमेटेड वॉलपेपर: «जुलूस» पूर्ण स्क्रीन पर एकीकृत पैटर्न को ध्वनि की लय में, या समायोज्य टाइमर पर, रंग-अनुकूलन के साथ क्रम से चलाता है।">
+<meta property="og:title" content="Fonds d&#x27;écran de motifs de carrés magiques : le Défilé textile plein écran | La Livrée d&#x27;Hermès">
+<meta property="og:description" content="ध्वनि पर प्रतिक्रिया देने वाले एनिमेटेड वॉलपेपर: «जुलूस» पूर्ण स्क्रीन पर एकीकृत पैटर्न को ध्वनि की लय में, या समायोज्य टाइमर पर, रंग-अनुकूलन के साथ क्रम से चलाता है।">
+<meta property="og:image" content="https://anibal-amiot.com/assets/title-logo-footer-og.png">
+<meta property="og:url" content="https://anibal-amiot.com/hi/wallpapers/">
+<meta property="og:type" content="website">
+<link rel="canonical" href="https://anibal-amiot.com/hi/wallpapers/">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Fonds d&#x27;écran de motifs de carrés magiques : le Défilé textile plein écran | La Livrée d&#x27;Hermès">
+<meta name="twitter:description" content="ध्वनि पर प्रतिक्रिया देने वाले एनिमेटेड वॉलपेपर: «जुलूस» पूर्ण स्क्रीन पर एकीकृत पैटर्न को ध्वनि की लय में, या समायोज्य टाइमर पर, रंग-अनुकूलन के साथ क्रम से चलाता है।">
+<meta name="twitter:image" content="https://anibal-amiot.com/assets/title-logo-footer-og.png">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "WebApplication",
+  "name": "वॉलपेपर — La Livrée d'Hermès",
+  "description": "पूर्ण स्क्रीन पर वस्त्र वॉलपेपर, ध्वनि (माइक्रोफ़ोन या ऑडियो फ़ाइल) पर प्रतिक्रिया देने वाले या समायोज्य लय के ध्यान-मोड में, रंग-अनुकूलन के साथ।",
+  "url": "https://anibal-amiot.com/hi/wallpapers/",
+  "applicationCategory": "MultimediaApplication",
+  "operatingSystem": "Any (वेब ब्राउज़र)",
+  "isAccessibleForFree": true,
+  "author": {
+    "@type": "Person",
+    "name": "Anibal Edelberto Amiot",
+    "alternateName": ["Anibal Amiot", "Edelberto Amiot"]
+  }
+}
+</script>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "BreadcrumbList",
+  "itemListElement": [
+    { "@type": "ListItem", "position": 1, "name": "मुखपृष्ठ", "item": "https://anibal-amiot.com/hi/" },
+    { "@type": "ListItem", "position": 2, "name": "उपकरण", "item": "https://anibal-amiot.com/hi/tools/" },
+    { "@type": "ListItem", "position": 3, "name": "जुलूस", "item": "https://anibal-amiot.com/hi/wallpapers/" }
+  ]
+}
+</script>
+<style>
+  :root{
+    /* propres à cette page — les tokens communs viennent de style.css */
+    --V:#662d91;
+    --M:#ee2a7b;
+    --O:#fbb040;
+    --text:#f2f2f0;
+  }
+  *{box-sizing:border-box;}
+  html{ overflow-x:hidden; }
+  body{margin:0; background:var(--bg); color:var(--text); min-height:100vh; overflow-x:hidden;}
+  img, canvas, svg{ max-width:100%; }
+  .wrap{ max-width:1280px; margin:0 auto; padding:32px 24px 64px; }
+  header{ text-align:center; margin-bottom:28px; border-bottom:1px solid var(--line); padding-bottom:20px; }
+  header .eyebrow{ letter-spacing:.35em; font-size:calc(11px + var(--fs-bump)); color:var(--red); text-transform:uppercase; font-family:Helvetica,Arial,sans-serif; }
+  header h1{ font-weight:400; font-size:calc(30px + var(--fs-bump)); letter-spacing:.06em; margin:16px 0 8px; }
+  .book-intro{ max-width:56ch; margin:16px auto 0; color:var(--dim); font-family:Helvetica,Arial,sans-serif; font-size:calc(11.5px + var(--fs-bump)); line-height:1.7; }
+  .book-bar{
+    display:flex; align-items:center; justify-content:center; gap:14px; flex-wrap:wrap;
+    margin-top:16px; padding-top:16px; border-top:1px solid var(--line); font-family:Helvetica,Arial,sans-serif;
+  }
+  .book-bar .flags{ display:flex; flex-wrap:wrap; justify-content:center; gap:6px; align-items:center; max-width:100%; }
+  .book-bar .flag-btn{
+    border:1px solid var(--line-strong); background:transparent; border-radius:3px;
+    width:30px; height:22px; display:flex; align-items:center; justify-content:center;
+    font-size:calc(14px + var(--fs-bump)); cursor:pointer; text-decoration:none; opacity:.4; filter:grayscale(60%);
+    transition:opacity .12s ease, border-color .12s ease;
+    color:var(--dim); /* sans ceci, un <a> sans couleur explicite hérite du bleu de lien
+                          par défaut du navigateur (#0000EE, 2.23:1 sur --bg) quand
+                          l'emoji drapeau se replie sur son glyphe texte (FR/GB/ES/TH) —
+                          quasi illisible. --dim (8.91:1), comme le .dl-label voisin. */
+  }
+  .book-bar .flag-btn.ready{ opacity:1; filter:none; }
+  .book-bar .flag-btn.ready:hover{ border-color:var(--gold); }
+  .book-bar .flag-btn:not(.ready){ cursor:default; }
+  .book-bar .dl-group{ display:flex; flex-wrap:wrap; justify-content:center; max-width:100%; box-sizing:border-box; align-items:center; gap:8px; border:1px solid var(--line); padding:7px 12px; }
+  .book-bar .dl-label{ font-size:calc(10.5px + var(--fs-bump)); letter-spacing:.06em; text-transform:uppercase; color:var(--dim); }
+  .book-bar .dl-group a.dl-label{ text-decoration:none; cursor:pointer; transition:color .12s ease; }
+  .book-bar .dl-group a.dl-label:hover{ color:var(--gold); }
+
+  /* --- écran de sélection (intégré au flux normal de la page, header/pied compris) --- */
+  .fondecran-securite{ font-size:calc(12px + var(--fs-bump)) !important; line-height:1.5 !important; margin-bottom:16px !important; text-align:left !important; }
+  .fondecran-saut a{ display:inline-block; padding:12px 10px; color:var(--gold); }
+  .fondecran-autres{ max-width:56ch; margin:40px auto 0; padding:0 16px; }
+  .fondecran-autres h2{ font-size:calc(18px + var(--fs-bump)); font-weight:400; color:var(--gold); margin:0 0 14px; }
+  .fondecran-autres p.fondecran-intro{ font-family:Helvetica,Arial,sans-serif; font-size:calc(12px + var(--fs-bump)); color:var(--dim); text-align:left; margin:0 0 14px; line-height:1.6; }
+  .fondecran-autres .pv-lien a, .fondecran-saut{ }
+  #selectScreen p.fondecran-intro{font-family:Helvetica,Arial,sans-serif; font-size:calc(12px + var(--fs-bump)); color:var(--dim); max-width:56ch; text-align:center; margin:0 auto 28px; line-height:1.7;}
+  .mod-options{
+    max-width:560px; margin:32px auto 0; font-family:Helvetica,Arial,sans-serif; font-size:calc(12px + var(--fs-bump));
+    color:var(--dim); line-height:1.8; text-align:center; padding:20px 20px 0; border-top:1px solid var(--line);
+  }
+  .mod-options strong{ color:var(--gold); display:block; margin-bottom:8px; font-size:calc(11px + var(--fs-bump)); letter-spacing:.06em; text-transform:uppercase; font-weight:400; }
+  .mod-options b{ color:var(--text); font-weight:400; }
+  .cat-grid{display:flex; gap:18px; flex-wrap:wrap; justify-content:center;}
+  .cat-card{
+    width:150px; height:150px; border:1px solid var(--line);
+    background:var(--panel); display:flex; flex-direction:column; align-items:center; justify-content:center;
+    cursor:pointer; font-family:Helvetica,Arial,sans-serif; transition:transform .15s, border-color .15s;
+    position:relative; overflow:hidden;
+  }
+  .cat-card:hover{transform:translateY(-4px); border-color:var(--gold);}
+  .cat-card canvas{position:absolute; inset:0; width:100%; height:100%; opacity:.5;}
+  .cat-card .label{position:relative; z-index:2; background:rgba(0,0,0,.55); padding:6px 12px; font-size:calc(11px + var(--fs-bump)); letter-spacing:.06em; text-transform:uppercase;}
+  .cat-card .count{position:relative; z-index:2; font-size:calc(11px + var(--fs-bump)); color:var(--dim); margin-top:6px; background:rgba(0,0,0,.55); padding:2px 8px;}
+  .cat-card.disabled{opacity:.35; cursor:not-allowed;}
+
+  .note{
+    margin-top:40px; font-family:Helvetica,Arial,sans-serif; font-size:calc(11px + var(--fs-bump)); color:var(--dim);
+    text-align:center; line-height:1.7; border-top:1px solid var(--line); padding-top:16px;
+    display:flex; flex-direction:column; align-items:center;
+  }
+  .credit-line{
+    margin-top:18px; padding-top:14px; border-top:1px solid var(--line);
+    display:flex; align-items:center; justify-content:center; gap:10px; flex-wrap:wrap; font-size:calc(10px + var(--fs-bump)); color:var(--dim);
+  }
+  .credit-line .credit-sep{ opacity:.5; }
+  .site-nav-row{ display:flex; align-items:center; justify-content:center; gap:10px; flex-wrap:wrap; margin-top:28px; font-family:Helvetica,Arial,sans-serif; }
+  .site-nav-btn{
+    border:1px solid var(--line-strong); background:transparent; color:var(--dim);
+    font-size:calc(10.5px + var(--fs-bump)); letter-spacing:.08em; text-transform:uppercase; padding:9px 16px;
+    cursor:pointer; text-decoration:none; transition:border-color .12s ease, color .12s ease;
+  }
+  .site-nav-btn:not(.disabled):hover{ border-color:var(--gold); color:var(--gold); }
+  .site-nav-btn.current{ border-color:var(--red); color:var(--red); }
+  .site-nav-btn[aria-current="page"]{ border-color:var(--red); color:var(--red); cursor:default; pointer-events:none; }
+  .nav-tiles{
+    display:grid; grid-template-columns:repeat(2, 1fr); gap:12px;
+    max-width:840px; margin:18px auto 0;
+  }
+  .nav-tiles > .nav-tile:last-child:nth-child(odd){
+    grid-column:1 / -1; max-width:calc(50% - 6px); justify-self:center;
+  }
+  .nav-tile{
+    display:flex; flex-direction:row; align-items:center; gap:10px;
+    padding:6px 10px; border:1px solid var(--line-strong); text-decoration:none; color:var(--dim);
+    transition:border-color .12s ease, color .12s ease;
+  }
+  .nav-tile:hover{ border-color:var(--gold); }
+  .nav-tile-icon{
+    width:72px; height:72px; flex-shrink:0; display:block;
+    background-repeat:repeat; background-size:36px 36px;
+    background-image:var(--rest-icon);
+    image-rendering:pixelated;
+  }
+  .nav-tile:hover .nav-tile-icon{ background-image:var(--hover-icon); }
+  @media (prefers-reduced-motion: reduce){
+    .nav-tile:hover .nav-tile-icon{ background-image:var(--rest-icon); }
+  }
+  .nav-tile-body{ display:flex; flex-direction:column; justify-content:center; min-width:0; }
+  .nav-tile-label{ font-size:calc(13px + var(--fs-bump)); letter-spacing:.04em; text-transform:uppercase; line-height:1.3; margin:0 0 3px; color:var(--white); }
+  .nav-tile:hover .nav-tile-label{ color:var(--gold); }
+  .nav-tile-excerpt{
+    font-size:calc(11.5px + var(--fs-bump)); line-height:1.4; color:var(--dim); margin:0; min-height:calc((11.5px + var(--fs-bump)) * 2.8);
+    display:-webkit-box; -webkit-line-clamp:2; -webkit-box-orient:vertical; overflow:hidden;
+  }
+  .note > .center-logo-slot{ order:1; }
+  .note > .nav-tiles{ order:2; }
+  .note > .footer-caduceus{ order:3; }
+  .note > .site-nav-btn{ order:4; }
+  .note > .nav-tiles.nav-tiles-group-2{ order:5; }
+  .note > .center-logo-slot.center-logo-slot-bottom{ order:6; }
+  .note > .share-buttons{ order:7; }
+  .note > .credit-line{ order:8; }
+  .note > .footer-title-logo{ order:9; }
+  .center-logo-slot{ display:flex; justify-content:center; margin:26px 0; }
+  .center-logo-slot img{ width:60px; height:60px; opacity:.9; }
+  .footer-caduceus{ display:flex; justify-content:center; margin:24px 0; }
+  .footer-caduceus img{ height:clamp(240px, 21vw + 78px, 355.56px); width:auto; opacity:.9; }
+  @media (max-width:768px){ .footer-caduceus img{ height:170px; } }
+
+  /* --- écran plein écran (overlay indépendant du chrome du site) --- */
+  .fe-stage{display:none; position:fixed; inset:0; background:#000; z-index:100;}
+  .fe-stage canvas{width:100%; height:100%; display:block;}
+  .fe-pause{
+    position:fixed; top:50%; left:50%; transform:translate(-50%,-50%);
+    font-family:Arial,sans-serif; color:#fff; text-align:center; z-index:15;
+    background:rgba(0,0,0,.78); padding:22px 30px; border-radius:10px;
+    opacity:0; pointer-events:none; transition:opacity .35s;
+    max-width:min(90vw, 520px);
+  }
+  .fe-pause.visible{opacity:1;}
+  .fe-pause .hex{font-size:calc(13px + var(--fs-bump)); color:var(--dim); margin-bottom:6px;}
+  .fe-pause .keyword{font-size:calc(19px + var(--fs-bump)); color:var(--gold); margin-bottom:10px; letter-spacing:.03em;}
+  .fe-pause .text{font-size:calc(13px + var(--fs-bump)); color:#ddd; line-height:1.6; text-align:center;}
+  .fe-hud{
+    position:fixed; top:0; left:0; right:0; display:flex; flex-wrap:wrap; row-gap:8px;
+    justify-content:space-between; align-items:center;
+    padding:16px 20px; font-family:Helvetica,Arial,sans-serif; font-size:calc(12px + var(--fs-bump)); color:rgba(255,255,255,.55);
+    z-index:10; opacity:0; transition:opacity .3s; pointer-events:none;
+  }
+  .fe-stage:hover .fe-hud{opacity:1; pointer-events:auto;}
+  .fe-hud button{
+    background:rgba(0,0,0,.5); color:#fff; border:1px solid rgba(255,255,255,.25);
+    padding:7px 14px; font-size:calc(11px + var(--fs-bump)); cursor:pointer; margin-left:8px;
+  }
+  .fe-hud button:hover{border-color:var(--gold); color:var(--gold);}
+  .fe-hud button.active{background:var(--gold); color:#100; border-color:var(--gold);}
+  .fe-hud select{
+    background:rgba(0,0,0,.5); color:#fff; border:1px solid rgba(255,255,255,.25);
+    padding:6px 4px; font-size:calc(10.5px + var(--fs-bump)); cursor:pointer;
+  }
+  .fe-hud .left{display:flex; flex-wrap:wrap; row-gap:8px; align-items:center; gap:10px;}
+  .fe-level{width:80px; height:4px; background:rgba(255,255,255,.15); border-radius:2px; overflow:hidden;}
+  .fe-level-fill{height:100%; width:0%; background:var(--gold); transition:width .05s;}
+  .fe-file{display:none;}
+  .fe-hud [data-r=tintPicker]{width:28px; height:28px; border:1px solid rgba(255,255,255,.3); border-radius:50%; padding:0; background:none; cursor:pointer; overflow:hidden;}
+  .fe-hud [data-r=tintPicker]::-webkit-color-swatch-wrapper{padding:0;}
+  .fe-hud [data-r=tintPicker]::-webkit-color-swatch{border:none; border-radius:50%;}
+  .fe-notice{
+    position:fixed; bottom:24px; left:50%; transform:translateX(-50%); z-index:20;
+    background:rgba(0,0,0,.8); color:#fff; border:1px solid rgba(255,255,255,.25);
+    padding:10px 18px; font-family:Helvetica,Arial,sans-serif; font-size:calc(12px + var(--fs-bump)); max-width:80vw; text-align:center;
+    opacity:0; pointer-events:none; transition:opacity .3s;
+  }
+  .fe-notice.visible{ opacity:1; }
+
+  @media (max-width:768px){
+    .wrap{ padding:20px 16px 48px; }
+    header{ margin-bottom:20px; padding-bottom:16px; }
+    header h1{ font-size:calc(22px + var(--fs-bump)); }
+    .site-nav-btn{ padding:11px 16px; }
+    .book-bar .flag-btn{ width:36px; height:32px; }
+
+    /* pas de survol tactile fiable : le HUD reste visible en permanence sur mobile */
+    .fe-hud{ opacity:1; pointer-events:auto; padding:10px 12px; font-size:calc(11px + var(--fs-bump)); }
+    .fe-hud button{ padding:8px 10px; font-size:calc(10.5px + var(--fs-bump)); margin-left:6px; }
+    .fe-hud input[type=range]{ width:60px !important; }
+    .fe-level{ width:50px; }
+  }
+  @media (max-width:480px){
+    .cat-grid{ flex-direction:column; align-items:center; }
+    .cat-card{ width:100%; max-width:280px; height:130px; }
+    .fe-hud .left{ gap:6px; }
+    .fe-hud button{ padding:7px 8px; font-size:calc(10px + var(--fs-bump)); margin-left:4px; }
+    .fe-level{ display:none; } /* pas essentiel, laisse la place aux vrais contrôles */
+  }
+  .format-video{ font-size:calc(10px + var(--fs-bump)); color:rgba(255,255,255,.7); }
+  .format-video.indisponible{ color:var(--red); }
+  .anim-preset{ border:1px solid rgba(255,255,255,.35); background:transparent; color:rgba(255,255,255,.75); font-size:calc(10px + var(--fs-bump)); padding:5px 8px; cursor:pointer; }
+  .fe-hud input[type=color]{ width:28px; height:24px; border:1px solid rgba(255,255,255,.35); background:transparent; padding:1px; }
+  /* les deux outils, l'un sous l'autre */
+  .outil{ margin:0 auto 48px; }
+  .outil + .outil{ padding-top:32px; border-top:1px solid var(--line); }
+  .outil > h2{ text-align:center; color:var(--gold); font-weight:400; font-size:calc(18px + var(--fs-bump)); letter-spacing:.04em; margin:0 0 10px; }
+  .outil > .outil-intro{ font-family:Helvetica,Arial,sans-serif; font-size:calc(12px + var(--fs-bump)); color:var(--dim); max-width:56ch; text-align:center; margin:0 auto 22px; line-height:1.7; }
+  .outil .fond-fixe{ margin:0 auto 22px; padding-top:0; border-top:0; }
+  .outil .fond-fixe h3{ color:var(--gold); font-weight:400; font-size:calc(13px + var(--fs-bump)); letter-spacing:.04em; margin:0 0 10px; }
+  .lien-fixe{ text-align:center; font-family:Helvetica,Arial,sans-serif; font-size:calc(12px + var(--fs-bump)); margin:22px auto 0; }
+  .lien-fixe a{ color:var(--gold); }
+  .hud-label{ display:inline-flex; align-items:center; gap:4px; font-size:calc(10px + var(--fs-bump)); color:rgba(255,255,255,.6); }</style>
+<link rel="stylesheet" href="../../assets/fonts/barlow-semi-condensed/barlow-semi-condensed.css">
+<link rel="stylesheet" href="../../style.css">
+<link rel="stylesheet" href="../../assets/fonts.css">
+<link rel="stylesheet" href="../../assets/breadcrumb.css">
+<link rel="stylesheet" href="../../assets/trois-portes.css">
+<link rel="stylesheet" href="../../assets/fond-ecran-fixe.css">
+<link rel="stylesheet" href="../../assets/atalanta-bg.css">
+<!-- @head-icons:start — engendré depuis includes/, ne pas éditer ici (voir scripts/build-header.js) -->
+<link rel="icon" href="../../favicon.ico" sizes="32x32">
+<link rel="icon" type="image/png" href="../../assets/favicon-32.png" sizes="32x32">
+<link rel="apple-touch-icon" href="../../assets/apple-touch-icon.png">
+<link rel="preload" href="../../assets/fonts/barlow-semi-condensed/barlow-semi-condensed-latin-300-normal.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="../../assets/fonts/barlow-semi-condensed/barlow-semi-condensed-latin-400-normal.woff2" as="font" type="font/woff2" crossorigin>
+<!-- @head-icons:end -->
+<!-- @hreflang:start — engendré depuis scripts/langues.js, ne pas éditer ici (voir scripts/build-header.js) -->
+<link rel="alternate" hreflang="fr" href="https://anibal-amiot.com/fonds-ecran.html">
+<link rel="alternate" hreflang="en" href="https://anibal-amiot.com/en/wallpapers/">
+<link rel="alternate" hreflang="es" href="https://anibal-amiot.com/es/fondos-de-pantalla/">
+<link rel="alternate" hreflang="th" href="https://anibal-amiot.com/th/wallpapers/">
+<link rel="alternate" hreflang="zh-Hans" href="https://anibal-amiot.com/zh/wallpapers/">
+<link rel="alternate" hreflang="ru" href="https://anibal-amiot.com/ru/wallpapers/">
+<link rel="alternate" hreflang="pt-PT" href="https://anibal-amiot.com/pt/papeis-de-parede/">
+<link rel="alternate" hreflang="hi" href="https://anibal-amiot.com/hi/wallpapers/">
+<link rel="alternate" hreflang="x-default" href="https://anibal-amiot.com/en/wallpapers/">
+<!-- @hreflang:end -->
+</head>
+<body>
+
+<div id="selectScreen">
+<div class="wrap">
+<!-- @header:start — engendré depuis includes/, ne pas éditer ici (voir scripts/build-header.js) -->
+<a class="skip-link" href="#contenu" style="position:absolute;left:-9999px;">सामग्री पर जाएँ</a>
+<header class="site-header">
+  <img src="../../assets/title-logo-footer.png" alt="La Livrée d'Hermès" width="264" height="65" style="width:264px;max-width:80%;height:auto;display:block;margin:0 auto 10px;">
+</header>
+<p class="site-libre"><a href="../../licences.html" hreflang="fr">मुक्त और पूर्ण पहुँच — इस साइट पर कुछ भी बेचा नहीं जाता — लाइसेंस CC BY-NC 4.0 (फ़्रेंच में)</a></p>
+<p class="other-langs trad-auto" lang="hi">मशीनी अनुवाद, समीक्षा जारी है।</p>
+<!-- @header:end -->
+<!-- @main:start -->
+<main id="contenu">
+
+  <div class="atalanta-zone" style="--atalanta-plate:url(/assets/atalanta/plate-33-fonds-ecran.avif);">
+  <header class="atalanta-block" style="padding:32px 24px;">
+    <span class="corner tl"></span><span class="corner tr"></span><span class="corner bl"></span><span class="corner br"></span>
+    <span class="corner2 tl2"></span><span class="corner2 tr2"></span><span class="corner2 bl2"></span><span class="corner2 br2"></span>
+    <nav class="breadcrumb" aria-label="नेविगेशन पथ">
+      <a href="https://anibal-amiot.com/hi/">मुखपृष्ठ</a><span class="sep">/</span><a href="https://anibal-amiot.com/hi/tools/">उपकरण</a><span class="sep">/</span><span aria-current="page">जुलूस</span>
+    </nav>
+    <div class="eyebrow" style="display:none;">La Livrée d'Hermès</div>
+    <h1>जुलूस</h1>
+<!-- @langues:start — engendré depuis scripts/langues.js, ne pas éditer ici (voir scripts/build-header.js) -->
+<link rel="preload" href="../../assets/fonts/libelles/libelles-zh.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="../../assets/fonts/libelles/libelles-ja.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="../../assets/fonts/libelles/libelles-th.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="../../assets/fonts/libelles/libelles-ru.woff2" as="font" type="font/woff2" crossorigin>
+<p class="other-langs">अन्य भाषाएँ: <a href="https://anibal-amiot.com/fonds-ecran.html" lang="fr">Français</a> · <a href="https://anibal-amiot.com/en/wallpapers/" lang="en">English</a> · <a href="https://anibal-amiot.com/es/fondos-de-pantalla/" lang="es">Español</a> · <a href="https://anibal-amiot.com/th/wallpapers/" lang="th">ไทย</a> · <a href="https://anibal-amiot.com/zh/wallpapers/" lang="zh-Hans">简体中文</a> · <a href="https://anibal-amiot.com/ru/wallpapers/" lang="ru">Русский</a> · <a href="https://anibal-amiot.com/pt/papeis-de-parede/" lang="pt-PT">Português</a></p>
+<!-- @langues:end -->
+    <nav class="trois-portes" data-page="fonds" aria-label="Les trois pages sonores"></nav>
+  </header>
+  </div>
+
+
+
+  <p class="fondecran-intro fondecran-saut">दो उपकरण: <a href="#outilTricolore">त्रिवर्णी</a> · <a href="#outilBicolore">द्विवर्णी</a></p>
+
+  <p class="fondecran-intro fondecran-securite">प्रकाश-संवेदनशीलता को ध्यान में रखकर बनाया गया धीमा एनिमेशन: लय की सेटिंग चाहे जो हो, पैटर्न के दो बदलावों के बीच हमेशा कम से कम 0,8 सेकंड का अंतर रहता है; यदि आपका उपकरण कम गति माँगता है, तो कम से कम 3 सेकंड और बिना क्रॉस-फ़ेड के। आप इसे कभी भी रोक सकते हैं: «रोकें» या «बाहर निकलें» बटन, या Esc कुंजी।</p>
+
+  <!-- Un seul moteur, monté deux fois : assets/outil-fond-ecran.js. Chaque
+       section reçoit ses cartes, son aide et son écran plein ; leurs états sont
+       séparés. -->
+  <section class="outil" id="outilTricolore" aria-labelledby="titreTricolore">
+    <h2 id="titreTricolore">त्रिवर्णी</h2>
+    <p class="outil-intro">एक रंगत से व्युत्पन्न तीन रंग। हर संग्रह का स्थिर एनिमेशन <a href="../../hi/animations/" style="color:var(--gold);">एनिमेशन दीर्घा</a> में है।</p>
+  </section>
+
+  <section class="outil" id="outilBicolore" aria-labelledby="titreBicolore">
+    <h2 id="titreBicolore">द्विवर्णी</h2>
+    <p class="outil-intro">दो रंग, डिफ़ॉल्ट रूप से स्याही और क्रीम: हर पैटर्न की आकृति और पृष्ठभूमि, द्विआधारी में पढ़ी हुई, यहाँ चुने संग्रह के साथ।</p>
+    <!-- le sélecteur de collection et de couleurs : seul écrivain de l'état
+         partagé (assets/vue-fond-ecran.js, assets/etat-fond-ecran.js) -->
+    <div class="fond-fixe" id="fondFixe" role="group" aria-labelledby="ffTitre">
+      <h3 id="ffTitre">संग्रह और रंग</h3>
+      <div class="ff-choix">
+        <label>आकृति <input type="color" id="ffCouleur1"></label>
+        <label>पृष्ठभूमि <input type="color" id="ffCouleur2"></label>
+        <button type="button" class="ff-preset" data-palette="creme">क्रीम / स्याही</button>
+        <button type="button" class="ff-preset" data-palette="bicolore">लाल / सफ़ेद</button>
+        <button type="button" class="ff-preset" data-palette="monochrome">एकवर्णी</button>
+      </div>
+      <div class="ff-selecteur"><div class="ff-libelle">पृष्ठभूमि</div><div id="ffSelecteur"></div></div>
+      <p class="ff-erreur" id="ffErreur" hidden></p>
+    </div>
+    <div id="outilBicolorePlace"></div>
+    <p class="lien-fixe"><a id="lienFondFixe" href="../../hi/two-colour-gallery/#fondFixe">स्थिर वॉलपेपर, वेक्टर में — द्विवर्णी दीर्घा</a></p>
+  </section>
+  <section class="fondecran-autres" id="autres-chemins" aria-labelledby="titreAutres">
+    <h2 id="titreAutres">अन्य मार्ग और स्पष्टीकरण</h2>
+  <p class="fondecran-intro">दो उपकरण, एक के नीचे दूसरा: पहले त्रिवर्णी, फिर द्विवर्णी। एकीकृत पैटर्न की एक श्रेणी चुनें; शुरू करने पर टाइलिंग पूरी स्क्रीन भर देती है और ध्वनि की लय में बदलती है — आपकी अपनी (माइक्रोफ़ोन) या आपकी दी हुई फ़ाइल की।</p>
+  <p class="fondecran-intro">अपने संगीत को देखें: <a href="../../hi/see-your-music/" style="color:var(--gold);">«Voir sa musique» पृष्ठ</a> (फ़्रेंच में)।</p>
+  <p class="fondecran-intro pv-lien"><a href="../../hi/see-your-music/?mode=defile#nouvelle-interface" style="color:var(--gold);">दूसरा इंटरफ़ेस: «अपने संगीत को देखें» में जुलूस</a></p>
+  </section>
+<section class="livre-fond" id="livre" aria-labelledby="titreLivre">
+  <h2 id="titreLivre">Le livre et ses téléchargements</h2>
+    <p class="book-intro">La Livrée d'Hermès est un livre de philosophie et de mathématiques, disponible en accès libre ci-dessous. Il est centré sur la construction des carrés magiques et leur transcription en tissage Jacquard.</p>
+
+    <div class="book-bar">
+      <span class="dl-group">
+        <a class="dl-label" href="../../hi/book/" target="_blank" rel="noopener">पुस्तक पढ़ें</a>
+        <span class="flags">
+          <!-- @drapeaux-lire:start — engendré par scripts/build-langues.js, ne pas éditer ici -->
+          <a class="flag-btn ready" href="../../fr/livre/" target="_blank" rel="noopener" hreflang="fr" title="Français">🇫🇷</a>
+          <a class="flag-btn ready" href="../../en/book/" target="_blank" rel="noopener" hreflang="en" title="English">🇬🇧</a>
+          <a class="flag-btn ready" href="../../es/libro/" target="_blank" rel="noopener" hreflang="es" title="Español">🇪🇸</a>
+          <a class="flag-btn ready" href="../../th/book/" target="_blank" rel="noopener" hreflang="th" title="ไทย">🇹🇭</a>
+          <a class="flag-btn ready" href="../../zh/book/" target="_blank" rel="noopener" hreflang="zh-Hans" title="简体中文">🇨🇳</a>
+          <a class="flag-btn ready" href="../../ru/book/" target="_blank" rel="noopener" hreflang="ru" title="Русский">🇷🇺</a>
+          <a class="flag-btn ready" href="../../pt/book/" target="_blank" rel="noopener" hreflang="pt-PT" title="Português">🇵🇹</a>
+          <a class="flag-btn ready" href="../../hi/book/" target="_blank" rel="noopener" hreflang="hi" title="हिन्दी">🇮🇳</a>
+          <a class="flag-btn ready" href="../../de/book/" target="_blank" rel="noopener" hreflang="de" title="Deutsch — édition en préparation">🇩🇪</a>
+          <a class="flag-btn ready" href="../../it/book/" target="_blank" rel="noopener" hreflang="it" title="Italiano — édition en préparation">🇮🇹</a>
+          <a class="flag-btn ready" href="../../ja/book/" target="_blank" rel="noopener" hreflang="ja" title="日本語 — édition en préparation">🇯🇵</a>
+          <!-- @drapeaux-lire:end -->
+        </span>
+      </span>
+      <span class="dl-group">
+        <span class="dl-label">ई चिंग का अनुवाद डाउनलोड करें</span>
+        <span class="flags">
+          <!-- @drapeaux-docx:start — engendré par scripts/build-langues.js, ne pas éditer ici -->
+          <a class="flag-btn ready" href="../../Le-Yi-King-64-hexagrammes.docx" download title="Français (FR)">🇫🇷</a>
+          <a class="flag-btn ready" href="../../Le-Yi-King-64-hexagrammes-EN.docx" download title="English (EN)">🇬🇧</a>
+          <a class="flag-btn ready" href="../../Le-Yi-King-64-hexagrammes-ES.docx" download title="Español (ES)">🇪🇸</a>
+          <a class="flag-btn ready" href="../../Le-Yi-King-64-hexagrammes-TH.docx" download title="ไทย (TH)">🇹🇭</a>
+          <a class="flag-btn ready" href="../../Le-Yi-King-64-hexagrammes-ZH.docx" download title="简体中文 (ZH)">🇨🇳</a>
+          <a class="flag-btn ready" href="../../Le-Yi-King-64-hexagrammes-RU.docx" download title="Русский (RU)">🇷🇺</a>
+          <span class="flag-btn" title="Português — bientôt">🇵🇹</span>
+          <span class="flag-btn" title="हिन्दी — bientôt">🇮🇳</span>
+          <span class="flag-btn" title="Deutsch — bientôt">🇩🇪</span>
+          <span class="flag-btn" title="Italiano — bientôt">🇮🇹</span>
+          <span class="flag-btn" title="日本語 — bientôt">🇯🇵</span>
+          <!-- @drapeaux-docx:end -->
+        </span>
+      </span>
+    </div>
+</section>
+
+  </main>
+<!-- @main:end -->
+<!-- @navtiles:start — engendré depuis scripts/nav-tiles.js, ne pas éditer ici (voir scripts/build-header.js) -->
+<div class="note">
+    <div class="nav-tiles nav-tiles-accueil nav-fixes">
+      <a class="nav-tile" href="../../hi/"><img class="nav-tile-icon" src="../../assets/nav-icons/accueil.png" alt="" width="72" height="72" loading="lazy"><span class="nav-tile-body"><span class="nav-tile-label">मुखपृष्ठ</span><span class="nav-tile-excerpt">पुस्तक, उसके चित्रफलक और सभी उपकरण।</span></span></a>
+      <a class="nav-tile" href="../../articles.html" hreflang="fr"><img class="nav-tile-icon" src="../../assets/nav-icons/articles.png" alt="" width="72" height="72" loading="lazy"><span class="nav-tile-body"><span class="nav-tile-label">लेख <span class="lien-langue">(फ़्रेंच में)</span></span><span class="nav-tile-excerpt">La Livrée d'Hermès से जुड़े चिंतन और शोध।</span></span></a>
+    </div>
+
+    <div class="footer-caduceus">
+      <picture><source srcset="../../assets/logo-caducee-fixe.png" media="(prefers-reduced-motion: reduce)"><img src="../../assets/logo-caducee.gif" alt="La Livrée d'Hermès" width="420" height="594" loading="lazy"></picture>
+    </div>
+    <a class="site-nav-btn" href="https://anibal-amiot.com/hi/support/" style="display:inline-block; margin:14px 0;" title="La Livrée d'Hermès को अपनी इच्छा से तय की गई राशि से सहयोग दें: सब कुछ निःशुल्क है, CC BY-NC 4.0 लाइसेंस के अंतर्गत; आपका सहयोग परियोजना को आगे बढ़ाता है।">परियोजना को सहयोग दें</a>
+
+    <nav class="nav-categories" aria-label="साइट के पृष्ठ">
+      <details class="nav-cat">
+        <summary><span class="nav-cat-titre">गैलरी</span><span class="nav-cat-nombre">3</span></summary>
+        <ul>
+          <li><a href="../../hi/animations/"><span class="nav-cat-label">एनिमेशन गैलरी</span><span class="nav-cat-texte">पृष्ठभूमि-संग्रहों के एनिमेशन, छह समूहों में: देखें, पूर्वावलोकन करें और MP4 में डाउनलोड करें।</span></a></li>
+          <li><a href="../../hi/two-colour-gallery/"><span class="nav-cat-label">द्विवर्णी दीर्घा</span><span class="nav-cat-texte">अक्षों से बने और घन पर बंद 142 द्विवर्णी पैटर्न: पठन-कण, टाइलिंग, निर्यात।</span></a></li>
+          <li><a href="../../hi/three-colour-gallery/"><span class="nav-cat-label">त्रिवर्णी दीर्घा</span><span class="nav-cat-texte">रंगों के मिश्रण से बने एकीकृत पैटर्न। उसकी टाइलिंग देखने के लिए एक पैटर्न चुनें।</span></a></li>
+        </ul>
+      </details>
+      <details class="nav-cat" open>
+        <summary><span class="nav-cat-titre">एनिमेशन</span><span class="nav-cat-nombre">3</span></summary>
+        <ul>
+          <li><a href="../../hi/animations/"><span class="nav-cat-label">एनिमेशन गैलरी</span><span class="nav-cat-texte">पृष्ठभूमि-संग्रहों के एनिमेशन, छह समूहों में: देखें, पूर्वावलोकन करें और MP4 में डाउनलोड करें।</span></a></li>
+          <li><a href="../../hi/wallpapers/" aria-current="page"><span class="nav-cat-label">जुलूस</span><span class="nav-cat-texte">जुलूस पैटर्न को पूरी स्क्रीन पर क्रम से दिखाता है, ध्वनि की लय पर या समायोज्य टाइमर पर: एक श्रेणी चुनें, फिर शुरू करें।</span></a></li>
+          <li><a href="../../hi/see-your-music/"><span class="nav-cat-label">अपने संगीत को देखें</span><span class="nav-cat-texte">कोई रचना, फ़ाइल या माइक्रोफ़ोन चुनें: पृष्ठ La Livrée d’Hermès का वह पैटर्न खोजता है जिसका स्पेक्ट्रम ध्वनि के सबसे निकट हो।</span></a></li>
+        </ul>
+      </details>
+      <details class="nav-cat">
+        <summary><span class="nav-cat-titre">प्रश्न और मुद्रण</span><span class="nav-cat-nombre">4</span></summary>
+        <ul>
+          <li><a href="../../hi/yi-king-draw/"><span class="nav-cat-label">ई चिंग से प्रश्न</span><span class="nav-cat-texte">यादृच्छिक रूप से एक हेक्साग्राम निकालें और उसका वर्ग देखें, या 64 परिवर्तनों की बिसात देखें।</span></a></li>
+          <li><a href="../../hi/360-layers/"><span class="nav-cat-label">360 परतें</span><span class="nav-cat-texte">मुद्रण की परतें बनाएँ और डाउनलोड करें, छापने के लिए तैयार।</span></a></li>
+          <li><a href="../../hi/downloads/"><span class="nav-cat-label">SVG पैटर्न</span><span class="nav-cat-texte">रेखा-संयोजनों की 4 श्रेणियों में, मुद्रण की परतें SVG में डाउनलोड करें।</span></a></li>
+          <li><a href="../../hi/hexagrams/"><span class="nav-cat-label">हेक्साग्राम</span><span class="nav-cat-texte">ई चिंग के 64 हेक्साग्राम: प्रत्येक का निर्णय, त्रिग्राम और जादुई वर्ग।</span></a></li>
+        </ul>
+      </details>
+      <details class="nav-cat">
+        <summary><span class="nav-cat-titre">रचनात्मक उपकरण</span><span class="nav-cat-nombre">8</span></summary>
+        <ul>
+          <li><a href="../../hi/create-a-pattern/"><span class="nav-cat-label">पैटर्न बनाएँ</span><span class="nav-cat-texte">ई चिंग की 60 आकृतियों से अपने स्वयं के वस्त्र-पैटर्न रचें।</span></a></li>
+          <li><a href="../../hi/two-colour-patterns/"><span class="nav-cat-label">द्विवर्णी पैटर्न</span><span class="nav-cat-texte">एक 12×12 कोशिका रचें: छह स्तर, प्रत्येक का अपना परिवार और अपना रंग।</span></a></li>
+          <li><a href="../../creation-bicolore-v2.html" hreflang="fr"><span class="nav-cat-label">द्विवर्णी पैटर्न v2 <span class="lien-langue">(फ़्रेंच में)</span></span><span class="nav-cat-texte">विकर्णों का दूसरा विभाजन (YA/AY): शब्दावली और अर्ध-विस्थापन की अवस्थाएँ — उपकरण v1 के साथ।</span></a></li>
+          <li><a href="../../hi/encoder/"><span class="nav-cat-label">एनकोडर</span><span class="nav-cat-texte">दोहरे संदर्भ, अंख क्रॉस और जैक्वार्ड द्वारा ज्यामितीय स्टेग्नोग्राफ़िक एनकोडिंग।</span></a></li>
+          <li><a href="../../carter-demo.html" hreflang="fr"><span class="nav-cat-label">Carter Random <span class="lien-langue">(फ़्रेंच में)</span></span><span class="nav-cat-texte">संवादात्मक प्रदर्शन: ग्रिड और कुंजी से निकले संदर्भ।</span></a></li>
+          <li><a href="../../hi/unified-patterns/"><span class="nav-cat-label">Unified Patterns</span><span class="nav-cat-texte">हेक्साग्रामों के 64 पैटर्न, अनुकूलन योग्य और उच्च रिज़ॉल्यूशन में डाउनलोड योग्य।</span></a></li>
+          <li><a href="../../hi/chladni/"><span class="nav-cat-label">साइमैटिक्स</span><span class="nav-cat-texte">वह टाइलिंग जिसकी स्थानिक आवृत्ति उसकी उत्सर्जित ध्वनि के सबसे निकट है।</span></a></li>
+          <li><a href="../../hi/tools/"><span class="nav-cat-label">उपकरण</span><span class="nav-cat-texte">साइट के सभी संवादात्मक उपकरण, एक ही स्थान पर।</span></a></li>
+        </ul>
+      </details>
+      <details class="nav-cat">
+        <summary><span class="nav-cat-titre">परियोजना के बारे में</span><span class="nav-cat-nombre">8</span></summary>
+        <ul>
+          <li><a href="../../hi/book/"><span class="nav-cat-label">ग्रंथ</span><span class="nav-cat-texte">ग्रंथ और उसके अनूदित संस्करण, हेक्साग्राम और शब्दावली।</span></a></li>
+          <li><a href="../../a-propos.html" hreflang="fr"><span class="nav-cat-label">लेखक के बारे में <span class="lien-langue">(फ़्रेंच में)</span></span><span class="nav-cat-texte">लेखक और उनकी पुस्तक — दर्शन, गणित और अनुप्रयुक्त विज्ञान के संगम पर।</span></a></li>
+          <li><a href="../../hi/lexicon/"><span class="nav-cat-label">शब्दावली</span><span class="nav-cat-texte">La Livrée d'Hermès को समझने के लिए दस मुख्य अवधारणाएँ।</span></a></li>
+          <li><a href="../../hi/documentary-profile/"><span class="nav-cat-label">दस्तावेज़ी परिचय</span><span class="nav-cat-texte">INPI में पंजीकृत पेटेंट और 63 डिज़ाइन, जो कोटि 12 के वर्गों को समेटते हैं।</span></a></li>
+          <li><a href="../../hi/contact/"><span class="nav-cat-label">संपर्क</span><span class="nav-cat-texte">किसी परियोजना, या पैटर्न और वस्त्र-मुद्रण के ऑर्डर के लिए लेखक से संपर्क करें।</span></a></li>
+          <li><a href="../../hi/support/"><span class="nav-cat-label">सहयोग दें</span><span class="nav-cat-texte">अपनी चुनी राशि से La Livrée d'Hermès को सहयोग दें: साइट और उसकी सामग्री निःशुल्क रहती है।</span></a></li>
+          <li><a href="../../hi/figures-and-sources/"><span class="nav-cat-label">आँकड़े और स्रोत</span><span class="nav-cat-texte">साइट का हर आँकड़ा, उसे दोहराने वाली स्क्रिप्ट और उसकी छापी हुई पंक्ति।</span></a></li>
+          <li><a href="../../hi/works/"><span class="nav-cat-label">कार्य</span><span class="nav-cat-texte">जमा किए गए अभिलेख, कोड और प्रस्तुत लेख, हर एक समय-मुहर के साथ और खुला।</span></a></li>
+        </ul>
+      </details>
+    </nav>
+
+    <div class="center-logo-slot center-logo-slot-bottom">
+      <picture><source srcset="../../assets/logo-static-fixe.png" media="(prefers-reduced-motion: reduce)"><img src="../../assets/logo-static.gif" alt="La Livrée d'Hermès" width="176" height="176" loading="lazy"></picture>
+    </div>
+
+    <div class="credit-line">
+      <span>© <span id="credit-year">2026</span> Anibal Edelberto Amiot — CC BY-NC 4.0</span>
+      <span class="credit-sep">·</span>
+      <span>Claude के सहयोग से निर्मित</span>
+    </div>
+
+    <div class="footer-title-logo">
+      <img src="../../assets/title-logo-footer.png" alt="La Livrée d'Hermès" width="264" height="65" loading="lazy">
+    </div>
+  </div>
+<!-- @navtiles:end -->
+
+</div>
+</div>
+
+<script>
+const PAIRS32 = {"1":{"chronoA":1,"infoA":"Kun, Le Réceptif, KW2","chronoB":64,"infoB":"Qian, Le Créateur, KW1","keyword":"आधार","text":"किसी भी रूपित वस्तु से पहले मातृका और आवेग हैं: एक ग्रहण करती है, बिना माँगे, वफ़ादार घोड़ी की विनम्रता से वहन की गई; दूसरा लपकता है, अभी न जानते हुए कि क्या बनेगा, केवल दृढ़ता से वहन किया हुआ। दोनों निर्णय एक ही «उदात्त सफलता» का वचन देते हैं — जो वे पहले से पूरा कर चुके हैं उसके कारण नहीं, बल्कि उस मनोवृत्ति की शुद्धता के कारण जिसका वे उद्घाटन करते हैं।"},"2":{"chronoA":2,"infoA":"Fu, Le Retour, KW24","chronoB":63,"infoB":"Gou, Venir à la rencontre, KW44","keyword":"पलटाव","text":"पूरे भवन को घुमाने के लिए एक ही रेखा काफ़ी है: जाड़े के सबसे निचले बिंदु पर «निर्दोष» लौटने वाली यांग रेखा, और बाक़ी पाँच से मिलने बिना सूचना उभरने वाली यिन रेखा। दोनों निर्णय एक ही बात की चेतावनी देते हैं — एक संकोची, लगभग अदृश्य आरंभ भी, अच्छे या बुरे के लिए, आगे आने वाली हर चीज़ बीज रूप में लिए होता है।"},"3":{"chronoA":3,"infoA":"Shi, L'Armée, KW7","chronoB":62,"infoB":"Tong Ren, La Communauté avec les hommes, KW13","keyword":"संसक्ति","text":"दृढ़ नायक के मौन अनुशासन पर टिकी एक टुकड़ी, और खुले महासागर के प्रति अपनी खुलेपन पर टिका एक समुदाय: दोनों निर्णय सफलता का वचन देते हैं, इस शर्त पर कि मिलन थोड़े लोगों के हित से आगे जाए। जो सचमुच जोड़ता है वह कभी स्वयं में बंद नहीं होता — वह साझी परीक्षा में या महान जलों के पार जाने में सिद्ध होता है।"},"4":{"chronoA":4,"infoA":"Lin, L'Approche, KW19","chronoB":61,"infoB":"Dun, La Retraite, KW33","keyword":"ऋतु","text":"बढ़ता हुआ समीप आना स्वयं चेतावनी देता है कि आठवें महीने में विपत्ति आएगी; पीछे हटना, जो अभी छोटा ही पीछे हटता है, केवल इसी से सफलता का वचन देता है। दोनों निर्णय सिखाते हैं कि हर गति की अपनी ऋतु होती है — जब तक कृपा रहे आगे बढ़ना, जब तक बल बचा हो पीछे हटना।"},"5":{"chronoA":5,"infoA":"Qian, La Modestie, KW15","chronoB":60,"infoB":"Lu, La Marche, KW10","keyword":"मुद्रा","text":"बाघ की पूँछ पर चलना बिना उसके काटे, या विनम्रता का अभ्यास तब तक जब तक वह सज्जन को अंत तक ले जाए: दोनों निर्णयों में, रक्षा करने वाली कभी स्थिति नहीं, मुद्रा की उचितता होती है। ख़तरे और अति को उन्हें टालकर नहीं, बल्कि उनमें ऐसे आचरण के साथ टिककर विफल किया जाता है जो डिगता नहीं।"},"6":{"chronoA":6,"infoA":"Ming Yi, L'Obscurcissement de la lumière, KW36","chronoB":59,"infoB":"Song, Le Conflit, KW6","keyword":"संकोच","text":"जब जीवित रहने के लिए प्रकाश को मंद होना पड़ता है, और जब संघर्ष को अंत तक ले जाने से पहले रुकना पड़ता है, तब निर्णय एक ही विवेक की बात करता है: अंत तक पहुँचाई चमक या टकराव से भीतर की दृढ़ता बेहतर है। जो भीतर से सही रहता है, उसे काम करने के लिए दिखना ज़रूरी नहीं।"},"7":{"chronoA":7,"infoA":"Sheng, La Poussée vers le haut, KW46","chronoB":58,"infoB":"Wu Wang, L'Innocence, KW25","keyword":"स्वाभाविकता","text":"दक्षिण की ओर पौधे की तरह उठता आवेग, और निर्दोषता जो केवल वैसे ही कर्म करती है जैसी वह वास्तव में है: दोनों निर्णय बिना छल के बढ़ने या कर्म करने वाले को उदात्त सफलता का वचन देते हैं। जैसे ही कोई अपनी प्रकृति से हटता है, विपत्ति आती है — दोनों मामलों में।"},"8":{"chronoA":8,"infoA":"Tai, La Paix, KW11","chronoB":57,"infoB":"Pi, La Stagnation, KW12","keyword":"प्रवाह","text":"आकाश और धरती मिलते हैं, या नहीं मिलते: एक स्थिति में छोटा जाता है और बड़ा निकट आता है, दूसरी में उलटा, और ऊपर और नीचे के बीच कुछ नहीं बहता। शांति और जड़ता दो अलग शक्तियाँ नहीं, बल्कि दोनों छोरों से देखा गया एक ही अक्ष हैं।"},"9":{"chronoA":9,"infoA":"Yu, L'Enthousiasme, KW16","chronoB":56,"infoB":"Xiao Chu, La Force apprivoisée du petit, KW9","keyword":"संचय","text":"पूरी सेनाओं को जुटाने वाला उत्साह, और वह छोटी शक्ति जो अभी केवल बिना वर्षा के बादलों को थामे है: दोनों निर्णय एक ऐसी ऊर्जा का वर्णन करते हैं जो मुक्त होने से पहले इकट्ठा होती है, चाहे साझी गति की चमक में हो या उसके धैर्य में जो अभी कर्म के लिए पर्याप्त नहीं बढ़ा।"},"10":{"chronoA":10,"infoA":"Zhen, L'Ébranlement, KW51","chronoB":55,"infoB":"Xun, Le Doux, le Vent, KW57","keyword":"संयम","text":"वह आघात जो सौ कोस तक भयभीत करता है और बलि का पात्र नहीं गिराता, और वह वायु जो छोटे सतत स्पर्शों से हर जगह घुस जाती है: दोनों निर्णय स्वयं से बड़ी शक्ति के सामने एक ही बात माँगते हैं — कर्म को दृढ़ रखना, चाहे प्रभाव कठोर और अचानक हो या कोमल और सतत।"},"11":{"chronoA":11,"infoA":"Jie, La Délivrance, KW40","chronoB":54,"infoB":"Jia Ren, Les Gens de la maison, KW37","keyword":"पुनर्स्थापन","text":"जो खुलता है वह विश्राम में लौटता है जैसे ही कुछ जाने को नहीं कहता; जो घर में व्यवस्थित होता है वह चूल्हे की स्त्री की दृढ़ता से सीधेपन में लौटता है। मुक्ति और परिवार एक ही बात कहते हैं: उचित क्रम सदा अपने स्थान पर लौटने से पुनः स्थापित होता है, कभी आगे भागने से नहीं।"},"12":{"chronoA":12,"infoA":"Gui Mei, L'Épousée, KW54","chronoB":53,"infoB":"Jian, Le Développement, KW53","keyword":"विवाह","text":"एक उतावला मिलन, जहाँ कुछ भी उपक्रम के अनुकूल नहीं, और चरण-दर-चरण परिपक्व हुआ मिलन, जहाँ दृढ़ता सौभाग्य लाती है: दोनों निर्णय एक ही घटना — विवाह — की बात करते हैं, पर एक जल्दबाज़ी से सावधान करता है जबकि दूसरा उचित विकास के धैर्य को पुरस्कृत करता है।"},"13":{"chronoA":13,"infoA":"Xiao Guo, La Prépondérance du petit, KW62","chronoB":52,"infoB":"Zhong Fu, La Vérité intérieure, KW61","keyword":"माप","text":"केवल छोटी बातों का लक्ष्य रखना चाहिए, एक कहता है; सुअर और मछलियाँ भी सच्चाई का उत्तर देती हैं, दूसरा कहता है। दोनों निर्णय सफलता को कर्म की किफ़ायत में रखते हैं — ऊपर उठने के बजाय नीचे रहना, थोड़ा पर पूरे सच्चे हृदय से अर्पित करना।"},"14":{"chronoA":14,"infoA":"Feng, L'Abondance, KW55","chronoB":51,"infoB":"Huan, La Dissolution, KW59","keyword":"शिखर","text":"राजा समृद्धि पर पहुँचता है और उसे «मध्याह्न के सूर्य की तरह» होना चाहिए, बिना उदासी के; राजा अपने मंदिर के पास आता है कि बिखरा हुआ इकट्ठा हो। पूर्णता और विलयन एक ही शिखर के दो क्षण हैं: एक अभी-अभी पहुँचा है, दूसरा पहले से उसके बचे को पुनर्गठित करने को तैयार।"},"15":{"chronoA":15,"infoA":"Heng, La Durée, KW32","chronoB":50,"infoB":"Yi, L'Augmentation, KW42","keyword":"नवीकरण","text":"स्थायित्व जो «कहीं जाने के लिए» टिकता है, और वृद्धि जो उपक्रम करने और महान जलों को पार करने को बुलाती है: दोनों में से कोई स्थिरता को सफलता का वचन नहीं देता। जो सचमुच टिकता और बढ़ता है, वह निरंतर स्वयं को नया करके ही।"},"16":{"chronoA":16,"infoA":"Da Zhuang, La Puissance du grand, KW34","chronoB":49,"infoB":"Guan, La Contemplation, KW20","keyword":"गरिमा","text":"वह महान शक्ति जिसे स्थापित क्रम के विपरीत मार्गों पर नहीं चलना चाहिए, और वह चिंतन जो नैवेद्य से भी पहले केवल अपनी अचल गरिमा से विश्वास जगाता है: दोनों निर्णय सिखाते हैं कि सच्चा अधिकार दिखाने से अधिक कर्म से रुकता है।"},"17":{"chronoA":17,"infoA":"Bi, La Solidarité, KW8","chronoB":48,"infoB":"Da You, La Possession de grande envergure, KW14","keyword":"निष्ठा","text":"ओरेकल से फिर पूछना चाहिए कि क्या सचमुच उदात्तता और स्थिरता है, एक कहता है; बड़े पैमाने का स्वामित्व स्वयं सर्वोच्च सफलता पाता है, दूसरा कहता है। जो किसी समूह या संपदा को साथ रखता है वह कभी उनका आकार नहीं, बल्कि वह सच्ची और परखी हुई वफ़ादारी है जिस पर वे टिके हैं।"},"18":{"chronoA":18,"infoA":"Zhun, La Difficulté initiale, KW3","chronoB":47,"infoB":"Ding, Le Chaudron, KW50","keyword":"गर्भधारण","text":"आरंभ की कठिनाई में अभी कुछ नहीं करना चाहिए, सिवाय सहायक नियुक्त करने के; और कड़ाह उसे परम सौभाग्य का वचन देता है जो उसमें धीरे-धीरे रूपांतरित होता है। अभी निराकार अंकुर और अभी कच्ची सामग्री की एक ही आवश्यकता है: एक पात्र, एक आधार, रूप लेने का समय।"},"19":{"chronoA":19,"infoA":"Kan, L'Insondable, KW29","chronoB":46,"infoB":"Li, Ce qui s'attache, le Feu, KW30","keyword":"लंगर","text":"केवल हृदय की सच्चाई अथाह को पार करती है; केवल गाय की देखभाल — विनम्रता — अग्नि को चिपकने और दीप्त होने देती है। निगल जाने वाले जल के सामने भी, और जलने के लिए सहारा चाहने वाली अग्नि के सामने भी, मार्ग को सुरक्षित करती है कोई आंतरिक गुणवत्ता, कभी स्वयं स्थिति नहीं।"},"20":{"chronoA":20,"infoA":"Jie, La Limitation, KW60","chronoB":45,"infoB":"Lu, Le Voyageur, KW56","keyword":"सादगी","text":"अत्यधिक कठोर सीमा को दृढ़ता से बनाए रखना नहीं चाहिए, एक चेताती है; पथिक सफलता «केवल छोटे से» पाता है, दूसरी चेताती है। बंधन में रहना या बिना अग्नि और स्थान के रहना एक ही सादगी माँगते हैं — न कठोरता की अति, न आवश्यकता की अति।"},"21":{"chronoA":21,"infoA":"Jian, L'Obstacle, KW39","chronoB":44,"infoB":"Kui, L'Opposition, KW38","keyword":"चक्कर","text":"दक्षिण-पश्चिम अनुकूल है, उत्तर-पूर्व अनुकूल नहीं, बाधा कहती है; केवल छोटे कार्यों में, विरोध कहता है। जो प्रतिरोध करता या बाँटता है उसके सामने, दोनों निर्णय एक ही पार्श्व-मार्ग सुझाते हैं — महान पुरुष को खोजना, असहमति को सँभालना, मार्ग को बलपूर्वक खोलने के बजाय।"},"22":{"chronoA":22,"infoA":"Ji Ji, Après l'accomplissement, KW63","chronoB":43,"infoB":"Wei Ji, Avant l'accomplissement, KW64","keyword":"सतर्कता","text":"आरंभ में सौभाग्य, अंत में अव्यवस्था, पहले से प्राप्त पूर्ति कहती है; छोटी लोमड़ी पार उतरने से ठीक पहले अपनी पूँछ भिगोती है, निकट आती पूर्ति कहती है। एक ही देहरी के दोनों किनारे सिखाते हैं कि सबसे नाज़ुक क्षण न पहले है न बाद में, बल्कि वही, सदा निकट, जब लगता है कि पहुँच ही गए।"},"23":{"chronoA":23,"infoA":"Jing, Le Puits, KW48","chronoB":42,"infoB":"Shi He, Mordre au travers, KW21","keyword":"मुक्ति","text":"कुआँ न बदलता है न घटता है, पर उसमें से निरंतर खींचना पड़ता है ताकि वह अब भी काम आए; चबाकर पार करना उसे साफ़ करता है जो न्याय के मार्ग को रोकता था। स्थिर संसाधन हो या कोई एकबारगी बाधा, दोनों का मूल्य उसी कर्म में है जो उन्हें साफ़ रखता है।"},"24":{"chronoA":24,"infoA":"Xu, L'Attente, KW5","chronoB":41,"infoB":"Jin, Le Progrès, KW35","keyword":"भरोसा","text":"सच्चाई के साथ प्रतीक्षा अपना प्रकाश स्वयं लिए होती है; अनेक घोड़ों से सम्मानित राजकुमार एक ही दिन में तीन बार दर्शन पाता है। प्रतीक्षा जो चिंतित नहीं होती और मान्यता जो अंततः आती है, उचित क्षण पर रखे एक ही भरोसे के दो समय हैं।"},"25":{"chronoA":25,"infoA":"Cui, Le Rassemblement, KW45","chronoB":40,"infoB":"Da Chu, La Force apprivoisée du grand, KW26","keyword":"आह्वान","text":"राजा अपने मंदिर के पास आता है कि प्रजा इकट्ठा हो; जिसने बहुत संचित किया वह घर पर न खाकर, महान जलों को पार करके सौभाग्य पाता है। जो इकट्ठा होता और जो संचित होता है, वे अपना उचित उपयोग तभी पाते हैं जब स्वयं से बड़ी किसी चीज़ की ओर मुड़ें।"},"26":{"chronoA":26,"infoA":"Sui, La Suite, KW17","chronoB":39,"infoB":"Gu, Le Travail sur ce qui est gâté, KW18","keyword":"विरासत","text":"अपने समय का बिना दोष अनुसरण करने के लिए अपना पद छोड़ना आना चाहिए; बिगड़े हुए की मरम्मत के लिए प्रारंभ-बिंदु से तीन दिन पहले, तीन दिन बाद चाहिए। जो अतीत से मिलता है — चीज़ों की गति या उनकी संचित क्षति — उसे कभी हड़बड़ी में नहीं सँभाला जाता।"},"27":{"chronoA":27,"infoA":"Kun, L'Accablement, KW47","chronoB":38,"infoB":"Bi, La Grâce, KW22","keyword":"निरावरण","text":"थकावट में कही बात पर अब विश्वास नहीं होता, फिर भी महान पुरुष वहाँ केवल अपनी भीतरी दृढ़ता से सौभाग्य पाता है; शोभा केवल छोटे कार्यों के योग्य है। थकावट और अलंकरण एक-दूसरे के उलटे एक ही बात सिखाते हैं — रूप के उतर जाने पर जो बचता है वही सचमुच मायने रखता है।"},"28":{"chronoA":28,"infoA":"Dui, Le Joyeux, KW58","chronoB":37,"infoB":"Gen, L'Immobilisation, KW52","keyword":"शांति","text":"सरोवर का आनंद उस दृढ़ता से सफल होता है जो बिखरती नहीं; पर्वत की निश्चलता वहाँ तक जाती है कि अपना ही शरीर महसूस नहीं होता। आनंद और ठहराव अपने साथ एक ही उपस्थिति के दो पहलू हैं, न हलचल में बिखरे, न अलगाव में जमे।"},"29":{"chronoA":29,"infoA":"Xian, L'Influence, KW31","chronoB":36,"infoB":"Sun, La Diminution, KW41","keyword":"पारस्परिकता","text":"प्रभाव कहता है, पत्नी लाना केवल आपसी अनुनाद से सौभाग्य लाता है; ह्रास कहता है, बलि की दो छोटी कटोरियों को लगाना जानना सच्चाई के लिए पर्याप्त है। जो परस्पर खींचता है और जो दूसरे के लिए स्वयं को घटाना स्वीकारता है, वे दो ध्रुवों के बीच एक ही आदान-प्रदान का वर्णन करते हैं।"},"30":{"chronoA":30,"infoA":"Ge, La Révolution, KW49","chronoB":35,"infoB":"Meng, La Folie juvénile, KW4","keyword":"परिपक्वता","text":"क्रांति पर विश्वास केवल उसके अपने दिन होता है; शिक्षा तभी फलती है जब युवा अज्ञानी गुरु को खोजे, न कि उलटा। आमूल परिवर्तन और अभी निराकार ज्ञान की एक ही माँग है: दोनों पर समय की परीक्षा से पहले विश्वास नहीं होता।"},"31":{"chronoA":31,"infoA":"Da Guo, La Prépondérance du grand, KW28","chronoB":34,"infoB":"Yi, La Nourriture, KW27","keyword":"भार","text":"महान की प्रबलता में शीर्ष की धरन अपने भार से झुकती है; जो मुँह में डालना चाहते हैं उस पर ध्यान रखना पोषण का पूरा निर्णय है। जो संरचना सह सकती है और जो प्राणी पोषण के लिए ग्रहण करता है, दोनों एक ही प्रश्न से जुड़े हैं — टूटने या अति से पहले कितना लादा जा सकता है?"},"32":{"chronoA":32,"infoA":"Guai, La Percée, KW43","chronoB":33,"infoB":"Bo, L'Éclatement, KW23","keyword":"घिसाव","text":"राजा के दरबार में बिना शस्त्र के सत्य की घोषणा करनी चाहिए, भेदन कहता है; कहीं जाने का कोई लाभ नहीं, पहले से हो चुका ध्वंस कहता है। जो भ्रष्ट है उसे समय रहते हटाना, या घिसाव को उसके अंत तक जाने देना: दोनों निर्णय बताते हैं कि पुराना जगह कैसे छोड़ता है, निर्णय से या थकावट से।"}};
+// Copie intégrée PÉRIMÉE des données de motifs (768 entrées, aucune Bases) —
+// gardée (rien ne se supprime), mais PLUS LUE : les deux rendus de
+// l'animation lisent data/fonds_ecran_v1.json (SOURCE, ci-dessous).
+// tools/check_fonds_ecran_source.mjs échoue si un rendu revient la lire.
+const DONNEES_INTEGREES_PERIMEES = {"layerOf":[[1,1,3,4,6,6,6,6,4,3,1,1],[1,2,2,5,5,6,6,5,5,2,2,1],[3,2,3,4,5,4,4,5,4,3,2,3],[4,5,4,3,2,3,3,2,3,4,5,4],[6,5,5,2,2,1,1,2,2,5,5,6],[6,6,4,3,1,1,1,1,3,4,6,6],[6,6,4,3,1,1,1,1,3,4,6,6],[6,5,5,2,2,1,1,2,2,5,5,6],[4,5,4,3,2,3,3,2,3,4,5,4],[3,2,3,4,5,4,4,5,4,3,2,3],[1,2,2,5,5,6,6,5,5,2,2,1],[1,1,3,4,6,6,6,6,4,3,1,1]],"families":{"bases":{"yang":[["O","M","M","M","M","O","O","M","M","M","M","O"],["V","O","M","M","O","M","M","O","M","M","O","V"],["V","V","O","O","M","M","M","M","O","O","V","V"],["V","V","O","O","M","M","M","M","O","O","V","V"],["V","O","V","V","O","M","M","O","V","V","O","V"],["O","V","V","V","V","O","O","V","V","V","V","O"],["O","V","V","V","V","O","O","V","V","V","V","O"],["V","O","V","V","O","M","M","O","V","V","O","V"],["V","V","O","O","M","M","M","M","O","O","V","V"],["V","V","O","O","M","M","M","M","O","O","V","V"],["V","O","M","M","O","M","M","O","M","M","O","V"],["O","M","M","M","M","O","O","M","M","M","M","O"]],"yang_mut":[["O","M","M","M","M","O","O","M","M","M","M","O"],["M","O","M","M","O","V","V","O","M","M","O","M"],["M","M","O","O","V","V","V","V","O","O","M","M"],["M","M","O","O","V","V","V","V","O","O","M","M"],["M","O","V","V","O","V","V","O","V","V","O","M"],["O","V","V","V","V","O","O","V","V","V","V","O"],["O","V","V","V","V","O","O","V","V","V","V","O"],["M","O","V","V","O","V","V","O","V","V","O","M"],["M","M","O","O","V","V","V","V","O","O","M","M"],["M","M","O","O","V","V","V","V","O","O","M","M"],["M","O","M","M","O","V","V","O","M","M","O","M"],["O","M","M","M","M","O","O","M","M","M","M","O"]],"yin":[["M","O","O","O","O","M","M","V","V","V","V","M"],["O","M","O","O","M","O","V","M","V","V","M","V"],["O","O","M","M","O","O","V","V","M","M","V","V"],["O","O","M","M","O","O","V","V","M","M","V","V"],["O","M","O","O","M","O","V","M","V","V","M","V"],["M","O","O","O","O","M","M","V","V","V","V","M"],["M","V","V","V","V","M","M","O","O","O","O","M"],["V","M","V","V","M","V","O","M","O","O","M","O"],["V","V","M","M","V","V","O","O","M","M","O","O"],["V","V","M","M","V","V","O","O","M","M","O","O"],["V","M","V","V","M","V","O","M","O","O","M","O"],["M","V","V","V","V","M","M","O","O","O","O","M"]],"yin_mut":[["M","O","O","V","V","M","M","V","V","O","O","M"],["O","M","O","V","M","V","V","M","V","O","M","O"],["O","O","M","M","V","V","V","V","M","M","O","O"],["V","V","M","M","O","O","O","O","M","M","V","V"],["V","M","V","O","M","O","O","M","O","V","M","V"],["M","V","V","O","O","M","M","O","O","V","V","M"],["M","V","V","O","O","M","M","O","O","V","V","M"],["V","M","V","O","M","O","O","M","O","V","M","V"],["V","V","M","M","O","O","O","O","M","M","V","V"],["O","O","M","M","V","V","V","V","M","M","O","O"],["O","M","O","V","M","V","V","M","V","O","M","O"],["M","O","O","V","V","M","M","V","V","O","O","M"]]},"par2:yang+yang_mut":{"yang":[["O","M","M","M","M","O","O","M","M","M","M","O"],["V","O","M","M","O","V","V","O","M","M","O","V"],["V","V","O","O","V","V","V","V","O","O","V","V"],["V","V","O","O","V","V","V","V","O","O","V","V"],["V","O","M","M","O","V","V","O","M","M","O","V"],["O","M","M","M","M","O","O","M","M","M","M","O"],["O","M","M","M","M","O","O","M","M","M","M","O"],["V","O","M","M","O","V","V","O","M","M","O","V"],["V","V","O","O","V","V","V","V","O","O","V","V"],["V","V","O","O","V","V","V","V","O","O","V","V"],["V","O","M","M","O","V","V","O","M","M","O","V"],["O","M","M","M","M","O","O","M","M","M","M","O"]],"yang_mut":[["O","V","V","V","V","O","O","V","V","V","V","O"],["M","O","V","V","O","M","M","O","V","V","O","M"],["M","M","O","O","M","M","M","M","O","O","M","M"],["M","M","O","O","M","M","M","M","O","O","M","M"],["M","O","V","V","O","M","M","O","V","V","O","M"],["O","V","V","V","V","O","O","V","V","V","V","O"],["O","V","V","V","V","O","O","V","V","V","V","O"],["M","O","V","V","O","M","M","O","V","V","O","M"],["M","M","O","O","M","M","M","M","O","O","M","M"],["M","M","O","O","M","M","M","M","O","O","M","M"],["M","O","V","V","O","M","M","O","V","V","O","M"],["O","V","V","V","V","O","O","V","V","V","V","O"]],"yin":[["M","V","V","V","V","M","M","V","V","V","V","M"],["O","M","V","V","M","O","O","M","V","V","M","O"],["O","O","M","M","O","O","O","O","M","M","O","O"],["O","O","M","M","O","O","O","O","M","M","O","O"],["O","M","V","V","M","O","O","M","V","V","M","O"],["M","V","V","V","V","M","M","V","V","V","V","M"],["M","V","V","V","V","M","M","V","V","V","V","M"],["O","M","V","V","M","O","O","M","V","V","M","O"],["O","O","M","M","O","O","O","O","M","M","O","O"],["O","O","M","M","O","O","O","O","M","M","O","O"],["O","M","V","V","M","O","O","M","V","V","M","O"],["M","V","V","V","V","M","M","V","V","V","V","M"]],"yin_mut":[["M","O","O","O","O","M","M","O","O","O","O","M"],["V","M","O","O","M","V","V","M","O","O","M","V"],["V","V","M","M","V","V","V","V","M","M","V","V"],["V","V","M","M","V","V","V","V","M","M","V","V"],["V","M","O","O","M","V","V","M","O","O","M","V"],["M","O","O","O","O","M","M","O","O","O","O","M"],["M","O","O","O","O","M","M","O","O","O","O","M"],["V","M","O","O","M","V","V","M","O","O","M","V"],["V","V","M","M","V","V","V","V","M","M","V","V"],["V","V","M","M","V","V","V","V","M","M","V","V"],["V","M","O","O","M","V","V","M","O","O","M","V"],["M","O","O","O","O","M","M","O","O","O","O","M"]]},"par2:yang+yin_mut":{"yang":[["O","M","M","V","V","O","O","V","V","M","M","O"],["V","O","M","V","O","V","V","O","V","M","O","V"],["V","V","O","O","V","V","V","V","O","O","V","V"],["M","M","O","O","M","M","M","M","O","O","M","M"],["M","O","M","V","O","M","M","O","V","M","O","M"],["O","M","M","V","V","O","O","V","V","M","M","O"],["O","M","M","V","V","O","O","V","V","M","M","O"],["M","O","M","V","O","M","M","O","V","M","O","M"],["M","M","O","O","M","M","M","M","O","O","M","M"],["V","V","O","O","V","V","V","V","O","O","V","V"],["V","O","M","V","O","V","V","O","V","M","O","V"],["O","M","M","V","V","O","O","V","V","M","M","O"]],"yang_mut":[["O","V","V","M","M","O","O","M","M","V","V","O"],["M","O","V","M","O","M","M","O","M","V","O","M"],["M","M","O","O","M","M","M","M","O","O","M","M"],["V","V","O","O","V","V","V","V","O","O","V","V"],["V","O","V","M","O","V","V","O","M","V","O","V"],["O","V","V","M","M","O","O","M","M","V","V","O"],["O","V","V","M","M","O","O","M","M","V","V","O"],["V","O","V","M","O","V","V","O","M","V","O","V"],["V","V","O","O","V","V","V","V","O","O","V","V"],["M","M","O","O","M","M","M","M","O","O","M","M"],["M","O","V","M","O","M","M","O","M","V","O","M"],["O","V","V","M","M","O","O","M","M","V","V","O"]],"yin":[["M","V","V","O","O","M","M","O","O","V","V","M"],["O","M","V","O","M","O","O","M","O","V","M","O"],["O","O","M","M","O","O","O","O","M","M","O","O"],["V","V","M","M","V","V","V","V","M","M","V","V"],["V","M","V","O","M","V","V","M","O","V","M","V"],["M","V","V","O","O","M","M","O","O","V","V","M"],["M","V","V","O","O","M","M","O","O","V","V","M"],["V","M","V","O","M","V","V","M","O","V","M","V"],["V","V","M","M","V","V","V","V","M","M","V","V"],["O","O","M","M","O","O","O","O","M","M","O","O"],["O","M","V","O","M","O","O","M","O","V","M","O"],["M","V","V","O","O","M","M","O","O","V","V","M"]],"yin_mut":[["M","O","O","V","V","M","M","V","V","O","O","M"],["V","M","O","V","M","V","V","M","V","O","M","V"],["V","V","M","M","V","V","V","V","M","M","V","V"],["O","O","M","M","O","O","O","O","M","M","O","O"],["O","M","O","V","M","O","O","M","V","O","M","O"],["M","O","O","V","V","M","M","V","V","O","O","M"],["M","O","O","V","V","M","M","V","V","O","O","M"],["O","M","O","V","M","O","O","M","V","O","M","O"],["O","O","M","M","O","O","O","O","M","M","O","O"],["V","V","M","M","V","V","V","V","M","M","V","V"],["V","M","O","V","M","V","V","M","V","O","M","V"],["M","O","O","V","V","M","M","V","V","O","O","M"]]},"par2:yin+yang":{"yang":[["O","M","M","M","M","O","O","V","V","V","V","O"],["V","O","M","M","O","M","V","O","V","V","O","M"],["V","V","O","O","M","M","V","V","O","O","M","M"],["V","V","O","O","M","M","V","V","O","O","M","M"],["V","O","V","V","O","M","V","O","M","M","O","M"],["O","V","V","V","V","O","O","M","M","M","M","O"],["O","M","M","M","M","O","O","V","V","V","V","O"],["M","O","M","M","O","V","M","O","V","V","O","V"],["M","M","O","O","V","V","M","M","O","O","V","V"],["M","M","O","O","V","V","M","M","O","O","V","V"],["M","O","V","V","O","V","M","O","M","M","O","V"],["O","V","V","V","V","O","O","M","M","M","M","O"]],"yang_mut":[["O","V","V","V","V","O","O","M","M","M","M","O"],["M","O","V","V","O","V","M","O","M","M","O","V"],["M","M","O","O","V","V","M","M","O","O","V","V"],["M","M","O","O","V","V","M","M","O","O","V","V"],["M","O","M","M","O","V","M","O","V","V","O","V"],["O","M","M","M","M","O","O","V","V","V","V","O"],["O","V","V","V","V","O","O","M","M","M","M","O"],["V","O","V","V","O","M","V","O","M","M","O","M"],["V","V","O","O","M","M","V","V","O","O","M","M"],["V","V","O","O","M","M","V","V","O","O","M","M"],["V","O","M","M","O","M","V","O","V","V","O","M"],["O","M","M","M","M","O","O","V","V","V","V","O"]],"yin":[["M","V","V","V","V","M","M","O","O","O","O","M"],["O","M","V","V","M","V","O","M","O","O","M","V"],["O","O","M","M","V","V","O","O","M","M","V","V"],["O","O","M","M","V","V","O","O","M","M","V","V"],["O","M","O","O","M","V","O","M","V","V","M","V"],["M","O","O","O","O","M","M","V","V","V","V","M"],["M","V","V","V","V","M","M","O","O","O","O","M"],["V","M","V","V","M","O","V","M","O","O","M","O"],["V","V","M","M","O","O","V","V","M","M","O","O"],["V","V","M","M","O","O","V","V","M","M","O","O"],["V","M","O","O","M","O","V","M","V","V","M","O"],["M","O","O","O","O","M","M","V","V","V","V","M"]],"yin_mut":[["M","O","O","O","O","M","M","V","V","V","V","M"],["V","M","O","O","M","O","V","M","V","V","M","O"],["V","V","M","M","O","O","V","V","M","M","O","O"],["V","V","M","M","O","O","V","V","M","M","O","O"],["V","M","V","V","M","O","V","M","O","O","M","O"],["M","V","V","V","V","M","M","O","O","O","O","M"],["M","O","O","O","O","M","M","V","V","V","V","M"],["O","M","O","O","M","V","O","M","V","V","M","V"],["O","O","M","M","V","V","O","O","M","M","V","V"],["O","O","M","M","V","V","O","O","M","M","V","V"],["O","M","V","V","M","V","O","M","O","O","M","V"],["M","V","V","V","V","M","M","O","O","O","O","M"]]},"par2:yin+yang_mut":{"yang":[["O","V","V","V","V","O","O","M","M","M","M","O"],["V","O","V","V","O","M","V","O","M","M","O","M"],["V","V","O","O","M","M","V","V","O","O","M","M"],["V","V","O","O","M","M","V","V","O","O","M","M"],["V","O","M","M","O","M","V","O","V","V","O","M"],["O","M","M","M","M","O","O","V","V","V","V","O"],["O","V","V","V","V","O","O","M","M","M","M","O"],["M","O","V","V","O","V","M","O","M","M","O","V"],["M","M","O","O","V","V","M","M","O","O","V","V"],["M","M","O","O","V","V","M","M","O","O","V","V"],["M","O","M","M","O","V","M","O","V","V","O","V"],["O","M","M","M","M","O","O","V","V","V","V","O"]],"yang_mut":[["O","M","M","M","M","O","O","V","V","V","V","O"],["M","O","M","M","O","V","M","O","V","V","O","V"],["M","M","O","O","V","V","M","M","O","O","V","V"],["M","M","O","O","V","V","M","M","O","O","V","V"],["M","O","V","V","O","V","M","O","M","M","O","V"],["O","V","V","V","V","O","O","M","M","M","M","O"],["O","M","M","M","M","O","O","V","V","V","V","O"],["V","O","M","M","O","M","V","O","V","V","O","M"],["V","V","O","O","M","M","V","V","O","O","M","M"],["V","V","O","O","M","M","V","V","O","O","M","M"],["V","O","V","V","O","M","V","O","M","M","O","M"],["O","V","V","V","V","O","O","M","M","M","M","O"]],"yin":[["M","O","O","O","O","M","M","V","V","V","V","M"],["O","M","O","O","M","V","O","M","V","V","M","V"],["O","O","M","M","V","V","O","O","M","M","V","V"],["O","O","M","M","V","V","O","O","M","M","V","V"],["O","M","V","V","M","V","O","M","O","O","M","V"],["M","V","V","V","V","M","M","O","O","O","O","M"],["M","O","O","O","O","M","M","V","V","V","V","M"],["V","M","O","O","M","O","V","M","V","V","M","O"],["V","V","M","M","O","O","V","V","M","M","O","O"],["V","V","M","M","O","O","V","V","M","M","O","O"],["V","M","V","V","M","O","V","M","O","O","M","O"],["M","V","V","V","V","M","M","O","O","O","O","M"]],"yin_mut":[["M","V","V","V","V","M","M","O","O","O","O","M"],["V","M","V","V","M","O","V","M","O","O","M","O"],["V","V","M","M","O","O","V","V","M","M","O","O"],["V","V","M","M","O","O","V","V","M","M","O","O"],["V","M","O","O","M","O","V","M","V","V","M","O"],["M","O","O","O","O","M","M","V","V","V","V","M"],["M","V","V","V","V","M","M","O","O","O","O","M"],["O","M","V","V","M","V","O","M","O","O","M","V"],["O","O","M","M","V","V","O","O","M","M","V","V"],["O","O","M","M","V","V","O","O","M","M","V","V"],["O","M","O","O","M","V","O","M","V","V","M","V"],["M","O","O","O","O","M","M","V","V","V","V","M"]]},"par2:yin+yin_mut":{"yang":[["O","M","M","V","V","O","O","M","M","V","V","O"],["M","O","M","V","O","V","M","O","M","V","O","V"],["M","M","O","O","V","V","M","M","O","O","V","V"],["V","V","O","O","M","M","V","V","O","O","M","M"],["V","O","V","M","O","M","V","O","V","M","O","M"],["O","V","V","M","M","O","O","V","V","M","M","O"],["O","M","M","V","V","O","O","M","M","V","V","O"],["M","O","M","V","O","V","M","O","M","V","O","V"],["M","M","O","O","V","V","M","M","O","O","V","V"],["V","V","O","O","M","M","V","V","O","O","M","M"],["V","O","V","M","O","M","V","O","V","M","O","M"],["O","V","V","M","M","O","O","V","V","M","M","O"]],"yang_mut":[["O","V","V","M","M","O","O","V","V","M","M","O"],["V","O","V","M","O","M","V","O","V","M","O","M"],["V","V","O","O","M","M","V","V","O","O","M","M"],["M","M","O","O","V","V","M","M","O","O","V","V"],["M","O","M","V","O","V","M","O","M","V","O","V"],["O","M","M","V","V","O","O","M","M","V","V","O"],["O","V","V","M","M","O","O","V","V","M","M","O"],["V","O","V","M","O","M","V","O","V","M","O","M"],["V","V","O","O","M","M","V","V","O","O","M","M"],["M","M","O","O","V","V","M","M","O","O","V","V"],["M","O","M","V","O","V","M","O","M","V","O","V"],["O","M","M","V","V","O","O","M","M","V","V","O"]],"yin":[["M","V","V","O","O","M","M","V","V","O","O","M"],["V","M","V","O","M","O","V","M","V","O","M","O"],["V","V","M","M","O","O","V","V","M","M","O","O"],["O","O","M","M","V","V","O","O","M","M","V","V"],["O","M","O","V","M","V","O","M","O","V","M","V"],["M","O","O","V","V","M","M","O","O","V","V","M"],["M","V","V","O","O","M","M","V","V","O","O","M"],["V","M","V","O","M","O","V","M","V","O","M","O"],["V","V","M","M","O","O","V","V","M","M","O","O"],["O","O","M","M","V","V","O","O","M","M","V","V"],["O","M","O","V","M","V","O","M","O","V","M","V"],["M","O","O","V","V","M","M","O","O","V","V","M"]],"yin_mut":[["M","O","O","V","V","M","M","O","O","V","V","M"],["O","M","O","V","M","V","O","M","O","V","M","V"],["O","O","M","M","V","V","O","O","M","M","V","V"],["V","V","M","M","O","O","V","V","M","M","O","O"],["V","M","V","O","M","O","V","M","V","O","M","O"],["M","V","V","O","O","M","M","V","V","O","O","M"],["M","O","O","V","V","M","M","O","O","V","V","M"],["O","M","O","V","M","V","O","M","O","V","M","V"],["O","O","M","M","V","V","O","O","M","M","V","V"],["V","V","M","M","O","O","V","V","M","M","O","O"],["V","M","V","O","M","O","V","M","V","O","M","O"],["M","V","V","O","O","M","M","V","V","O","O","M"]]},"par2:yin_mut+yang_mut":{"yang":[["O","V","V","M","M","O","O","M","M","V","V","O"],["V","O","V","M","O","V","V","O","M","V","O","V"],["V","V","O","O","V","V","V","V","O","O","V","V"],["M","M","O","O","M","M","M","M","O","O","M","M"],["M","O","V","M","O","M","M","O","M","V","O","M"],["O","V","V","M","M","O","O","M","M","V","V","O"],["O","V","V","M","M","O","O","M","M","V","V","O"],["M","O","V","M","O","M","M","O","M","V","O","M"],["M","M","O","O","M","M","M","M","O","O","M","M"],["V","V","O","O","V","V","V","V","O","O","V","V"],["V","O","V","M","O","V","V","O","M","V","O","V"],["O","V","V","M","M","O","O","M","M","V","V","O"]],"yang_mut":[["O","M","M","V","V","O","O","V","V","M","M","O"],["M","O","M","V","O","M","M","O","V","M","O","M"],["M","M","O","O","M","M","M","M","O","O","M","M"],["V","V","O","O","V","V","V","V","O","O","V","V"],["V","O","M","V","O","V","V","O","V","M","O","V"],["O","M","M","V","V","O","O","V","V","M","M","O"],["O","M","M","V","V","O","O","V","V","M","M","O"],["V","O","M","V","O","V","V","O","V","M","O","V"],["V","V","O","O","V","V","V","V","O","O","V","V"],["M","M","O","O","M","M","M","M","O","O","M","M"],["M","O","M","V","O","M","M","O","V","M","O","M"],["O","M","M","V","V","O","O","V","V","M","M","O"]],"yin":[["M","O","O","V","V","M","M","V","V","O","O","M"],["O","M","O","V","M","O","O","M","V","O","M","O"],["O","O","M","M","O","O","O","O","M","M","O","O"],["V","V","M","M","V","V","V","V","M","M","V","V"],["V","M","O","V","M","V","V","M","V","O","M","V"],["M","O","O","V","V","M","M","V","V","O","O","M"],["M","O","O","V","V","M","M","V","V","O","O","M"],["V","M","O","V","M","V","V","M","V","O","M","V"],["V","V","M","M","V","V","V","V","M","M","V","V"],["O","O","M","M","O","O","O","O","M","M","O","O"],["O","M","O","V","M","O","O","M","V","O","M","O"],["M","O","O","V","V","M","M","V","V","O","O","M"]],"yin_mut":[["M","V","V","O","O","M","M","O","O","V","V","M"],["V","M","V","O","M","V","V","M","O","V","M","V"],["V","V","M","M","V","V","V","V","M","M","V","V"],["O","O","M","M","O","O","O","O","M","M","O","O"],["O","M","V","O","M","O","O","M","O","V","M","O"],["M","V","V","O","O","M","M","O","O","V","V","M"],["M","V","V","O","O","M","M","O","O","V","V","M"],["O","M","V","O","M","O","O","M","O","V","M","O"],["O","O","M","M","O","O","O","O","M","M","O","O"],["V","V","M","M","V","V","V","V","M","M","V","V"],["V","M","V","O","M","V","V","M","O","V","M","V"],["M","V","V","O","O","M","M","O","O","V","V","M"]]},"par3:sans_yang":{"yang":[["O","V","V","M","M","O","O","V","V","M","M","O"],["V","O","V","M","O","V","M","O","V","M","O","M"],["V","V","O","O","V","V","M","M","O","O","M","M"],["M","M","O","O","M","M","V","V","O","O","V","V"],["M","O","V","M","O","M","V","O","V","M","O","V"],["O","V","V","M","M","O","O","V","V","M","M","O"],["O","M","M","V","V","O","O","M","M","V","V","O"],["V","O","M","V","O","V","M","O","M","V","O","M"],["V","V","O","O","V","V","M","M","O","O","M","M"],["M","M","O","O","M","M","V","V","O","O","V","V"],["M","O","M","V","O","M","V","O","M","V","O","V"],["O","M","M","V","V","O","O","M","M","V","V","O"]],"yang_mut":[["O","M","M","V","V","O","O","M","M","V","V","O"],["M","O","M","V","O","M","V","O","M","V","O","V"],["M","M","O","O","M","M","V","V","O","O","V","V"],["V","V","O","O","V","V","M","M","O","O","M","M"],["V","O","M","V","O","V","M","O","M","V","O","M"],["O","M","M","V","V","O","O","M","M","V","V","O"],["O","V","V","M","M","O","O","V","V","M","M","O"],["M","O","V","M","O","M","V","O","V","M","O","V"],["M","M","O","O","M","M","V","V","O","O","V","V"],["V","V","O","O","V","V","M","M","O","O","M","M"],["V","O","V","M","O","V","M","O","V","M","O","M"],["O","V","V","M","M","O","O","V","V","M","M","O"]],"yin":[["M","O","O","V","V","M","M","O","O","V","V","M"],["O","M","O","V","M","O","V","M","O","V","M","V"],["O","O","M","M","O","O","V","V","M","M","V","V"],["V","V","M","M","V","V","O","O","M","M","O","O"],["V","M","O","V","M","V","O","M","O","V","M","O"],["M","O","O","V","V","M","M","O","O","V","V","M"],["M","V","V","O","O","M","M","V","V","O","O","M"],["O","M","V","O","M","O","V","M","V","O","M","V"],["O","O","M","M","O","O","V","V","M","M","V","V"],["V","V","M","M","V","V","O","O","M","M","O","O"],["V","M","V","O","M","V","O","M","V","O","M","O"],["M","V","V","O","O","M","M","V","V","O","O","M"]],"yin_mut":[["M","V","V","O","O","M","M","V","V","O","O","M"],["V","M","V","O","M","V","O","M","V","O","M","O"],["V","V","M","M","V","V","O","O","M","M","O","O"],["O","O","M","M","O","O","V","V","M","M","V","V"],["O","M","V","O","M","O","V","M","V","O","M","V"],["M","V","V","O","O","M","M","V","V","O","O","M"],["M","O","O","V","V","M","M","O","O","V","V","M"],["V","M","O","V","M","V","O","M","O","V","M","O"],["V","V","M","M","V","V","O","O","M","M","O","O"],["O","O","M","M","O","O","V","V","M","M","V","V"],["O","M","O","V","M","O","V","M","O","V","M","V"],["M","O","O","V","V","M","M","O","O","V","V","M"]]},"par3:sans_yang_mut":{"yang":[["O","V","V","M","M","O","O","V","V","M","M","O"],["M","O","V","M","O","M","V","O","V","M","O","V"],["M","M","O","O","M","M","V","V","O","O","V","V"],["V","V","O","O","V","V","M","M","O","O","M","M"],["V","O","V","M","O","V","M","O","V","M","O","M"],["O","V","V","M","M","O","O","V","V","M","M","O"],["O","M","M","V","V","O","O","M","M","V","V","O"],["M","O","M","V","O","M","V","O","M","V","O","V"],["M","M","O","O","M","M","V","V","O","O","V","V"],["V","V","O","O","V","V","M","M","O","O","M","M"],["V","O","M","V","O","V","M","O","M","V","O","M"],["O","M","M","V","V","O","O","M","M","V","V","O"]],"yang_mut":[["O","M","M","V","V","O","O","M","M","V","V","O"],["V","O","M","V","O","V","M","O","M","V","O","M"],["V","V","O","O","V","V","M","M","O","O","M","M"],["M","M","O","O","M","M","V","V","O","O","V","V"],["M","O","M","V","O","M","V","O","M","V","O","V"],["O","M","M","V","V","O","O","M","M","V","V","O"],["O","V","V","M","M","O","O","V","V","M","M","O"],["V","O","V","M","O","V","M","O","V","M","O","M"],["V","V","O","O","V","V","M","M","O","O","M","M"],["M","M","O","O","M","M","V","V","O","O","V","V"],["M","O","V","M","O","M","V","O","V","M","O","V"],["O","V","V","M","M","O","O","V","V","M","M","O"]],"yin":[["M","O","O","V","V","M","M","O","O","V","V","M"],["V","M","O","V","M","V","O","M","O","V","M","O"],["V","V","M","M","V","V","O","O","M","M","O","O"],["O","O","M","M","O","O","V","V","M","M","V","V"],["O","M","O","V","M","O","V","M","O","V","M","V"],["M","O","O","V","V","M","M","O","O","V","V","M"],["M","V","V","O","O","M","M","V","V","O","O","M"],["V","M","V","O","M","V","O","M","V","O","M","O"],["V","V","M","M","V","V","O","O","M","M","O","O"],["O","O","M","M","O","O","V","V","M","M","V","V"],["O","M","V","O","M","O","V","M","V","O","M","V"],["M","V","V","O","O","M","M","V","V","O","O","M"]],"yin_mut":[["M","V","V","O","O","M","M","V","V","O","O","M"],["O","M","V","O","M","O","V","M","V","O","M","V"],["O","O","M","M","O","O","V","V","M","M","V","V"],["V","V","M","M","V","V","O","O","M","M","O","O"],["V","M","V","O","M","V","O","M","V","O","M","O"],["M","V","V","O","O","M","M","V","V","O","O","M"],["M","O","O","V","V","M","M","O","O","V","V","M"],["O","M","O","V","M","O","V","M","O","V","M","V"],["O","O","M","M","O","O","V","V","M","M","V","V"],["V","V","M","M","V","V","O","O","M","M","O","O"],["V","M","O","V","M","V","O","M","O","V","M","O"],["M","O","O","V","V","M","M","O","O","V","V","M"]]},"par3:sans_yin":{"yang":[["O","M","M","V","V","O","O","V","V","M","M","O"],["V","O","M","V","O","M","M","O","V","M","O","V"],["V","V","O","O","M","M","M","M","O","O","V","V"],["M","M","O","O","V","V","V","V","O","O","M","M"],["M","O","V","M","O","V","V","O","M","V","O","M"],["O","V","V","M","M","O","O","M","M","V","V","O"],["O","V","V","M","M","O","O","M","M","V","V","O"],["M","O","V","M","O","V","V","O","M","V","O","M"],["M","M","O","O","V","V","V","V","O","O","M","M"],["V","V","O","O","M","M","M","M","O","O","V","V"],["V","O","M","V","O","M","M","O","V","M","O","V"],["O","M","M","V","V","O","O","V","V","M","M","O"]],"yang_mut":[["O","V","V","M","M","O","O","M","M","V","V","O"],["M","O","V","M","O","V","V","O","M","V","O","M"],["M","M","O","O","V","V","V","V","O","O","M","M"],["V","V","O","O","M","M","M","M","O","O","V","V"],["V","O","M","V","O","M","M","O","V","M","O","V"],["O","M","M","V","V","O","O","V","V","M","M","O"],["O","M","M","V","V","O","O","V","V","M","M","O"],["V","O","M","V","O","M","M","O","V","M","O","V"],["V","V","O","O","M","M","M","M","O","O","V","V"],["M","M","O","O","V","V","V","V","O","O","M","M"],["M","O","V","M","O","V","V","O","M","V","O","M"],["O","V","V","M","M","O","O","M","M","V","V","O"]],"yin":[["M","V","V","O","O","M","M","O","O","V","V","M"],["O","M","V","O","M","V","V","M","O","V","M","O"],["O","O","M","M","V","V","V","V","M","M","O","O"],["V","V","M","M","O","O","O","O","M","M","V","V"],["V","M","O","V","M","O","O","M","V","O","M","V"],["M","O","O","V","V","M","M","V","V","O","O","M"],["M","O","O","V","V","M","M","V","V","O","O","M"],["V","M","O","V","M","O","O","M","V","O","M","V"],["V","V","M","M","O","O","O","O","M","M","V","V"],["O","O","M","M","V","V","V","V","M","M","O","O"],["O","M","V","O","M","V","V","M","O","V","M","O"],["M","V","V","O","O","M","M","O","O","V","V","M"]],"yin_mut":[["M","O","O","V","V","M","M","V","V","O","O","M"],["V","M","O","V","M","O","O","M","V","O","M","V"],["V","V","M","M","O","O","O","O","M","M","V","V"],["O","O","M","M","V","V","V","V","M","M","O","O"],["O","M","V","O","M","V","V","M","O","V","M","O"],["M","V","V","O","O","M","M","O","O","V","V","M"],["M","V","V","O","O","M","M","O","O","V","V","M"],["O","M","V","O","M","V","V","M","O","V","M","O"],["O","O","M","M","V","V","V","V","M","M","O","O"],["V","V","M","M","O","O","O","O","M","M","V","V"],["V","M","O","V","M","O","O","M","V","O","M","V"],["M","O","O","V","V","M","M","V","V","O","O","M"]]},"par3:sans_yin_mut":{"yang":[["O","M","M","M","M","O","O","V","V","V","V","O"],["V","O","M","M","O","V","M","O","V","V","O","M"],["V","V","O","O","V","V","M","M","O","O","M","M"],["V","V","O","O","V","V","M","M","O","O","M","M"],["V","O","M","M","O","V","M","O","V","V","O","M"],["O","M","M","M","M","O","O","V","V","V","V","O"],["O","V","V","V","V","O","O","M","M","M","M","O"],["M","O","V","V","O","M","V","O","M","M","O","V"],["M","M","O","O","M","M","V","V","O","O","V","V"],["M","M","O","O","M","M","V","V","O","O","V","V"],["M","O","V","V","O","M","V","O","M","M","O","V"],["O","V","V","V","V","O","O","M","M","M","M","O"]],"yang_mut":[["O","V","V","V","V","O","O","M","M","M","M","O"],["M","O","V","V","O","M","V","O","M","M","O","V"],["M","M","O","O","M","M","V","V","O","O","V","V"],["M","M","O","O","M","M","V","V","O","O","V","V"],["M","O","V","V","O","M","V","O","M","M","O","V"],["O","V","V","V","V","O","O","M","M","M","M","O"],["O","M","M","M","M","O","O","V","V","V","V","O"],["V","O","M","M","O","V","M","O","V","V","O","M"],["V","V","O","O","V","V","M","M","O","O","M","M"],["V","V","O","O","V","V","M","M","O","O","M","M"],["V","O","M","M","O","V","M","O","V","V","O","M"],["O","M","M","M","M","O","O","V","V","V","V","O"]],"yin":[["M","V","V","V","V","M","M","O","O","O","O","M"],["O","M","V","V","M","O","V","M","O","O","M","V"],["O","O","M","M","O","O","V","V","M","M","V","V"],["O","O","M","M","O","O","V","V","M","M","V","V"],["O","M","V","V","M","O","V","M","O","O","M","V"],["M","V","V","V","V","M","M","O","O","O","O","M"],["M","O","O","O","O","M","M","V","V","V","V","M"],["V","M","O","O","M","V","O","M","V","V","M","O"],["V","V","M","M","V","V","O","O","M","M","O","O"],["V","V","M","M","V","V","O","O","M","M","O","O"],["V","M","O","O","M","V","O","M","V","V","M","O"],["M","O","O","O","O","M","M","V","V","V","V","M"]],"yin_mut":[["M","O","O","O","O","M","M","V","V","V","V","M"],["V","M","O","O","M","V","O","M","V","V","M","O"],["V","V","M","M","V","V","O","O","M","M","O","O"],["V","V","M","M","V","V","O","O","M","M","O","O"],["V","M","O","O","M","V","O","M","V","V","M","O"],["M","O","O","O","O","M","M","V","V","V","V","M"],["M","V","V","V","V","M","M","O","O","O","O","M"],["O","M","V","V","M","O","V","M","O","O","M","V"],["O","O","M","M","O","O","V","V","M","M","V","V"],["O","O","M","M","O","O","V","V","M","M","V","V"],["O","M","V","V","M","O","V","M","O","O","M","V"],["M","V","V","V","V","M","M","O","O","O","O","M"]]},"par4":{"yang":[["O","V","V","M","M","O","O","V","V","M","M","O"],["M","O","V","M","O","V","M","O","V","M","O","V"],["M","M","O","O","V","V","M","M","O","O","V","V"],["V","V","O","O","M","M","V","V","O","O","M","M"],["V","O","M","V","O","M","V","O","M","V","O","M"],["O","M","M","V","V","O","O","M","M","V","V","O"],["O","V","V","M","M","O","O","V","V","M","M","O"],["M","O","V","M","O","V","M","O","V","M","O","V"],["M","M","O","O","V","V","M","M","O","O","V","V"],["V","V","O","O","M","M","V","V","O","O","M","M"],["V","O","M","V","O","M","V","O","M","V","O","M"],["O","M","M","V","V","O","O","M","M","V","V","O"]],"yang_mut":[["O","M","M","V","V","O","O","M","M","V","V","O"],["V","O","M","V","O","M","V","O","M","V","O","M"],["V","V","O","O","M","M","V","V","O","O","M","M"],["M","M","O","O","V","V","M","M","O","O","V","V"],["M","O","V","M","O","V","M","O","V","M","O","V"],["O","V","V","M","M","O","O","V","V","M","M","O"],["O","M","M","V","V","O","O","M","M","V","V","O"],["V","O","M","V","O","M","V","O","M","V","O","M"],["V","V","O","O","M","M","V","V","O","O","M","M"],["M","M","O","O","V","V","M","M","O","O","V","V"],["M","O","V","M","O","V","M","O","V","M","O","V"],["O","V","V","M","M","O","O","V","V","M","M","O"]],"yin":[["M","O","O","V","V","M","M","O","O","V","V","M"],["V","M","O","V","M","O","V","M","O","V","M","O"],["V","V","M","M","O","O","V","V","M","M","O","O"],["O","O","M","M","V","V","O","O","M","M","V","V"],["O","M","V","O","M","V","O","M","V","O","M","V"],["M","V","V","O","O","M","M","V","V","O","O","M"],["M","O","O","V","V","M","M","O","O","V","V","M"],["V","M","O","V","M","O","V","M","O","V","M","O"],["V","V","M","M","O","O","V","V","M","M","O","O"],["O","O","M","M","V","V","O","O","M","M","V","V"],["O","M","V","O","M","V","O","M","V","O","M","V"],["M","V","V","O","O","M","M","V","V","O","O","M"]],"yin_mut":[["M","V","V","O","O","M","M","V","V","O","O","M"],["O","M","V","O","M","V","O","M","V","O","M","V"],["O","O","M","M","V","V","O","O","M","M","V","V"],["V","V","M","M","O","O","V","V","M","M","O","O"],["V","M","O","V","M","O","V","M","O","V","M","O"],["M","O","O","V","V","M","M","O","O","V","V","M"],["M","V","V","O","O","M","M","V","V","O","O","M"],["O","M","V","O","M","V","O","M","V","O","M","V"],["O","O","M","M","V","V","O","O","M","M","V","V"],["V","V","M","M","O","O","V","V","M","M","O","O"],["V","M","O","V","M","O","V","M","O","V","M","O"],["M","O","O","V","V","M","M","O","O","V","V","M"]]}},"entries":[["par2:yang+yin_mut","yang","yang_mut",0],["par2:yang+yin_mut","yang","yang_mut",1],["par2:yang+yin_mut","yang","yang_mut",2],["par2:yang+yin_mut","yang","yang_mut",3],["par2:yang+yin_mut","yang","yang_mut",4],["par2:yang+yin_mut","yang","yang_mut",5],["par2:yang+yin_mut","yang","yang_mut",6],["par2:yang+yin_mut","yang","yang_mut",7],["par2:yang+yin_mut","yang","yang_mut",8],["par2:yang+yin_mut","yang","yang_mut",9],["par2:yang+yin_mut","yang","yang_mut",10],["par2:yang+yin_mut","yang","yang_mut",11],["par2:yang+yin_mut","yang","yang_mut",12],["par2:yang+yin_mut","yang","yang_mut",13],["par2:yang+yin_mut","yang","yang_mut",14],["par2:yang+yin_mut","yang","yang_mut",15],["par2:yang+yin_mut","yang","yang_mut",16],["par2:yang+yin_mut","yang","yang_mut",17],["par2:yang+yin_mut","yang","yang_mut",18],["par2:yang+yin_mut","yang","yang_mut",19],["par2:yang+yin_mut","yang","yang_mut",20],["par2:yang+yin_mut","yang","yang_mut",21],["par2:yang+yin_mut","yang","yang_mut",22],["par2:yang+yin_mut","yang","yang_mut",23],["par2:yang+yin_mut","yang","yang_mut",24],["par2:yang+yin_mut","yang","yang_mut",25],["par2:yang+yin_mut","yang","yang_mut",26],["par2:yang+yin_mut","yang","yang_mut",27],["par2:yang+yin_mut","yang","yang_mut",28],["par2:yang+yin_mut","yang","yang_mut",29],["par2:yang+yin_mut","yang","yang_mut",30],["par2:yang+yin_mut","yang","yang_mut",31],["par2:yang+yin_mut","yang","yang_mut",32],["par2:yang+yin_mut","yang","yang_mut",33],["par2:yang+yin_mut","yang","yang_mut",34],["par2:yang+yin_mut","yang","yang_mut",35],["par2:yang+yin_mut","yang","yang_mut",36],["par2:yang+yin_mut","yang","yang_mut",37],["par2:yang+yin_mut","yang","yang_mut",38],["par2:yang+yin_mut","yang","yang_mut",39],["par2:yang+yin_mut","yang","yang_mut",40],["par2:yang+yin_mut","yang","yang_mut",41],["par2:yang+yin_mut","yang","yang_mut",42],["par2:yang+yin_mut","yang","yang_mut",43],["par2:yang+yin_mut","yang","yang_mut",44],["par2:yang+yin_mut","yang","yang_mut",45],["par2:yang+yin_mut","yang","yang_mut",46],["par2:yang+yin_mut","yang","yang_mut",47],["par2:yang+yin_mut","yang","yang_mut",48],["par2:yang+yin_mut","yang","yang_mut",49],["par2:yang+yin_mut","yang","yang_mut",50],["par2:yang+yin_mut","yang","yang_mut",51],["par2:yang+yin_mut","yang","yang_mut",52],["par2:yang+yin_mut","yang","yang_mut",53],["par2:yang+yin_mut","yang","yang_mut",54],["par2:yang+yin_mut","yang","yang_mut",55],["par2:yang+yin_mut","yang","yang_mut",56],["par2:yang+yin_mut","yang","yang_mut",57],["par2:yang+yin_mut","yang","yang_mut",58],["par2:yang+yin_mut","yang","yang_mut",59],["par2:yang+yin_mut","yang","yang_mut",60],["par2:yang+yin_mut","yang","yang_mut",61],["par2:yang+yin_mut","yang","yang_mut",62],["par2:yang+yin_mut","yang","yang_mut",63],["par2:yang+yin_mut","yin","yin_mut",0],["par2:yang+yin_mut","yin","yin_mut",1],["par2:yang+yin_mut","yin","yin_mut",2],["par2:yang+yin_mut","yin","yin_mut",3],["par2:yang+yin_mut","yin","yin_mut",4],["par2:yang+yin_mut","yin","yin_mut",5],["par2:yang+yin_mut","yin","yin_mut",6],["par2:yang+yin_mut","yin","yin_mut",7],["par2:yang+yin_mut","yin","yin_mut",8],["par2:yang+yin_mut","yin","yin_mut",9],["par2:yang+yin_mut","yin","yin_mut",10],["par2:yang+yin_mut","yin","yin_mut",11],["par2:yang+yin_mut","yin","yin_mut",12],["par2:yang+yin_mut","yin","yin_mut",13],["par2:yang+yin_mut","yin","yin_mut",14],["par2:yang+yin_mut","yin","yin_mut",15],["par2:yang+yin_mut","yin","yin_mut",16],["par2:yang+yin_mut","yin","yin_mut",17],["par2:yang+yin_mut","yin","yin_mut",18],["par2:yang+yin_mut","yin","yin_mut",19],["par2:yang+yin_mut","yin","yin_mut",20],["par2:yang+yin_mut","yin","yin_mut",21],["par2:yang+yin_mut","yin","yin_mut",22],["par2:yang+yin_mut","yin","yin_mut",23],["par2:yang+yin_mut","yin","yin_mut",24],["par2:yang+yin_mut","yin","yin_mut",25],["par2:yang+yin_mut","yin","yin_mut",26],["par2:yang+yin_mut","yin","yin_mut",27],["par2:yang+yin_mut","yin","yin_mut",28],["par2:yang+yin_mut","yin","yin_mut",29],["par2:yang+yin_mut","yin","yin_mut",30],["par2:yang+yin_mut","yin","yin_mut",31],["par2:yang+yin_mut","yin","yin_mut",32],["par2:yang+yin_mut","yin","yin_mut",33],["par2:yang+yin_mut","yin","yin_mut",34],["par2:yang+yin_mut","yin","yin_mut",35],["par2:yang+yin_mut","yin","yin_mut",36],["par2:yang+yin_mut","yin","yin_mut",37],["par2:yang+yin_mut","yin","yin_mut",38],["par2:yang+yin_mut","yin","yin_mut",39],["par2:yang+yin_mut","yin","yin_mut",40],["par2:yang+yin_mut","yin","yin_mut",41],["par2:yang+yin_mut","yin","yin_mut",42],["par2:yang+yin_mut","yin","yin_mut",43],["par2:yang+yin_mut","yin","yin_mut",44],["par2:yang+yin_mut","yin","yin_mut",45],["par2:yang+yin_mut","yin","yin_mut",46],["par2:yang+yin_mut","yin","yin_mut",47],["par2:yang+yin_mut","yin","yin_mut",48],["par2:yang+yin_mut","yin","yin_mut",49],["par2:yang+yin_mut","yin","yin_mut",50],["par2:yang+yin_mut","yin","yin_mut",51],["par2:yang+yin_mut","yin","yin_mut",52],["par2:yang+yin_mut","yin","yin_mut",53],["par2:yang+yin_mut","yin","yin_mut",54],["par2:yang+yin_mut","yin","yin_mut",55],["par2:yang+yin_mut","yin","yin_mut",56],["par2:yang+yin_mut","yin","yin_mut",57],["par2:yang+yin_mut","yin","yin_mut",58],["par2:yang+yin_mut","yin","yin_mut",59],["par2:yang+yin_mut","yin","yin_mut",60],["par2:yang+yin_mut","yin","yin_mut",61],["par2:yang+yin_mut","yin","yin_mut",62],["par2:yang+yin_mut","yin","yin_mut",63],["par2:yin+yang","yang","yang_mut",0],["par2:yin+yang","yang","yang_mut",1],["par2:yin+yang","yang","yang_mut",2],["par2:yin+yang","yang","yang_mut",3],["par2:yin+yang","yang","yang_mut",4],["par2:yin+yang","yang","yang_mut",5],["par2:yin+yang","yang","yang_mut",6],["par2:yin+yang","yang","yang_mut",7],["par2:yin+yang","yang","yang_mut",8],["par2:yin+yang","yang","yang_mut",9],["par2:yin+yang","yang","yang_mut",10],["par2:yin+yang","yang","yang_mut",11],["par2:yin+yang","yang","yang_mut",12],["par2:yin+yang","yang","yang_mut",13],["par2:yin+yang","yang","yang_mut",14],["par2:yin+yang","yang","yang_mut",15],["par2:yin+yang","yang","yang_mut",16],["par2:yin+yang","yang","yang_mut",17],["par2:yin+yang","yang","yang_mut",18],["par2:yin+yang","yang","yang_mut",19],["par2:yin+yang","yang","yang_mut",20],["par2:yin+yang","yang","yang_mut",21],["par2:yin+yang","yang","yang_mut",22],["par2:yin+yang","yang","yang_mut",23],["par2:yin+yang","yang","yang_mut",24],["par2:yin+yang","yang","yang_mut",25],["par2:yin+yang","yang","yang_mut",26],["par2:yin+yang","yang","yang_mut",27],["par2:yin+yang","yang","yang_mut",28],["par2:yin+yang","yang","yang_mut",29],["par2:yin+yang","yang","yang_mut",30],["par2:yin+yang","yang","yang_mut",31],["par2:yin+yang","yang","yang_mut",32],["par2:yin+yang","yang","yang_mut",33],["par2:yin+yang","yang","yang_mut",34],["par2:yin+yang","yang","yang_mut",35],["par2:yin+yang","yang","yang_mut",36],["par2:yin+yang","yang","yang_mut",37],["par2:yin+yang","yang","yang_mut",38],["par2:yin+yang","yang","yang_mut",39],["par2:yin+yang","yang","yang_mut",40],["par2:yin+yang","yang","yang_mut",41],["par2:yin+yang","yang","yang_mut",42],["par2:yin+yang","yang","yang_mut",43],["par2:yin+yang","yang","yang_mut",44],["par2:yin+yang","yang","yang_mut",45],["par2:yin+yang","yang","yang_mut",46],["par2:yin+yang","yang","yang_mut",47],["par2:yin+yang","yang","yang_mut",48],["par2:yin+yang","yang","yang_mut",49],["par2:yin+yang","yang","yang_mut",50],["par2:yin+yang","yang","yang_mut",51],["par2:yin+yang","yang","yang_mut",52],["par2:yin+yang","yang","yang_mut",53],["par2:yin+yang","yang","yang_mut",54],["par2:yin+yang","yang","yang_mut",55],["par2:yin+yang","yang","yang_mut",56],["par2:yin+yang","yang","yang_mut",57],["par2:yin+yang","yang","yang_mut",58],["par2:yin+yang","yang","yang_mut",59],["par2:yin+yang","yang","yang_mut",60],["par2:yin+yang","yang","yang_mut",61],["par2:yin+yang","yang","yang_mut",62],["par2:yin+yang","yang","yang_mut",63],["par2:yin+yang","yin","yin_mut",0],["par2:yin+yang","yin","yin_mut",1],["par2:yin+yang","yin","yin_mut",2],["par2:yin+yang","yin","yin_mut",3],["par2:yin+yang","yin","yin_mut",4],["par2:yin+yang","yin","yin_mut",5],["par2:yin+yang","yin","yin_mut",6],["par2:yin+yang","yin","yin_mut",7],["par2:yin+yang","yin","yin_mut",8],["par2:yin+yang","yin","yin_mut",9],["par2:yin+yang","yin","yin_mut",10],["par2:yin+yang","yin","yin_mut",11],["par2:yin+yang","yin","yin_mut",12],["par2:yin+yang","yin","yin_mut",13],["par2:yin+yang","yin","yin_mut",14],["par2:yin+yang","yin","yin_mut",15],["par2:yin+yang","yin","yin_mut",16],["par2:yin+yang","yin","yin_mut",17],["par2:yin+yang","yin","yin_mut",18],["par2:yin+yang","yin","yin_mut",19],["par2:yin+yang","yin","yin_mut",20],["par2:yin+yang","yin","yin_mut",21],["par2:yin+yang","yin","yin_mut",22],["par2:yin+yang","yin","yin_mut",23],["par2:yin+yang","yin","yin_mut",24],["par2:yin+yang","yin","yin_mut",25],["par2:yin+yang","yin","yin_mut",26],["par2:yin+yang","yin","yin_mut",27],["par2:yin+yang","yin","yin_mut",28],["par2:yin+yang","yin","yin_mut",29],["par2:yin+yang","yin","yin_mut",30],["par2:yin+yang","yin","yin_mut",31],["par2:yin+yang","yin","yin_mut",32],["par2:yin+yang","yin","yin_mut",33],["par2:yin+yang","yin","yin_mut",34],["par2:yin+yang","yin","yin_mut",35],["par2:yin+yang","yin","yin_mut",36],["par2:yin+yang","yin","yin_mut",37],["par2:yin+yang","yin","yin_mut",38],["par2:yin+yang","yin","yin_mut",39],["par2:yin+yang","yin","yin_mut",40],["par2:yin+yang","yin","yin_mut",41],["par2:yin+yang","yin","yin_mut",42],["par2:yin+yang","yin","yin_mut",43],["par2:yin+yang","yin","yin_mut",44],["par2:yin+yang","yin","yin_mut",45],["par2:yin+yang","yin","yin_mut",46],["par2:yin+yang","yin","yin_mut",47],["par2:yin+yang","yin","yin_mut",48],["par2:yin+yang","yin","yin_mut",49],["par2:yin+yang","yin","yin_mut",50],["par2:yin+yang","yin","yin_mut",51],["par2:yin+yang","yin","yin_mut",52],["par2:yin+yang","yin","yin_mut",53],["par2:yin+yang","yin","yin_mut",54],["par2:yin+yang","yin","yin_mut",55],["par2:yin+yang","yin","yin_mut",56],["par2:yin+yang","yin","yin_mut",57],["par2:yin+yang","yin","yin_mut",58],["par2:yin+yang","yin","yin_mut",59],["par2:yin+yang","yin","yin_mut",60],["par2:yin+yang","yin","yin_mut",61],["par2:yin+yang","yin","yin_mut",62],["par2:yin+yang","yin","yin_mut",63],["par2:yin+yang_mut","yang","yang_mut",0],["par2:yin+yang_mut","yang","yang_mut",1],["par2:yin+yang_mut","yang","yang_mut",2],["par2:yin+yang_mut","yang","yang_mut",3],["par2:yin+yang_mut","yang","yang_mut",4],["par2:yin+yang_mut","yang","yang_mut",5],["par2:yin+yang_mut","yang","yang_mut",6],["par2:yin+yang_mut","yang","yang_mut",7],["par2:yin+yang_mut","yang","yang_mut",8],["par2:yin+yang_mut","yang","yang_mut",9],["par2:yin+yang_mut","yang","yang_mut",10],["par2:yin+yang_mut","yang","yang_mut",11],["par2:yin+yang_mut","yang","yang_mut",12],["par2:yin+yang_mut","yang","yang_mut",13],["par2:yin+yang_mut","yang","yang_mut",14],["par2:yin+yang_mut","yang","yang_mut",15],["par2:yin+yang_mut","yang","yang_mut",16],["par2:yin+yang_mut","yang","yang_mut",17],["par2:yin+yang_mut","yang","yang_mut",18],["par2:yin+yang_mut","yang","yang_mut",19],["par2:yin+yang_mut","yang","yang_mut",20],["par2:yin+yang_mut","yang","yang_mut",21],["par2:yin+yang_mut","yang","yang_mut",22],["par2:yin+yang_mut","yang","yang_mut",23],["par2:yin+yang_mut","yang","yang_mut",24],["par2:yin+yang_mut","yang","yang_mut",25],["par2:yin+yang_mut","yang","yang_mut",26],["par2:yin+yang_mut","yang","yang_mut",27],["par2:yin+yang_mut","yang","yang_mut",28],["par2:yin+yang_mut","yang","yang_mut",29],["par2:yin+yang_mut","yang","yang_mut",30],["par2:yin+yang_mut","yang","yang_mut",31],["par2:yin+yang_mut","yang","yang_mut",32],["par2:yin+yang_mut","yang","yang_mut",33],["par2:yin+yang_mut","yang","yang_mut",34],["par2:yin+yang_mut","yang","yang_mut",35],["par2:yin+yang_mut","yang","yang_mut",36],["par2:yin+yang_mut","yang","yang_mut",37],["par2:yin+yang_mut","yang","yang_mut",38],["par2:yin+yang_mut","yang","yang_mut",39],["par2:yin+yang_mut","yang","yang_mut",40],["par2:yin+yang_mut","yang","yang_mut",41],["par2:yin+yang_mut","yang","yang_mut",42],["par2:yin+yang_mut","yang","yang_mut",43],["par2:yin+yang_mut","yang","yang_mut",44],["par2:yin+yang_mut","yang","yang_mut",45],["par2:yin+yang_mut","yang","yang_mut",46],["par2:yin+yang_mut","yang","yang_mut",47],["par2:yin+yang_mut","yang","yang_mut",48],["par2:yin+yang_mut","yang","yang_mut",49],["par2:yin+yang_mut","yang","yang_mut",50],["par2:yin+yang_mut","yang","yang_mut",51],["par2:yin+yang_mut","yang","yang_mut",52],["par2:yin+yang_mut","yang","yang_mut",53],["par2:yin+yang_mut","yang","yang_mut",54],["par2:yin+yang_mut","yang","yang_mut",55],["par2:yin+yang_mut","yang","yang_mut",56],["par2:yin+yang_mut","yang","yang_mut",57],["par2:yin+yang_mut","yang","yang_mut",58],["par2:yin+yang_mut","yang","yang_mut",59],["par2:yin+yang_mut","yang","yang_mut",60],["par2:yin+yang_mut","yang","yang_mut",61],["par2:yin+yang_mut","yang","yang_mut",62],["par2:yin+yang_mut","yang","yang_mut",63],["par2:yin+yang_mut","yin","yin_mut",0],["par2:yin+yang_mut","yin","yin_mut",1],["par2:yin+yang_mut","yin","yin_mut",2],["par2:yin+yang_mut","yin","yin_mut",3],["par2:yin+yang_mut","yin","yin_mut",4],["par2:yin+yang_mut","yin","yin_mut",5],["par2:yin+yang_mut","yin","yin_mut",6],["par2:yin+yang_mut","yin","yin_mut",7],["par2:yin+yang_mut","yin","yin_mut",8],["par2:yin+yang_mut","yin","yin_mut",9],["par2:yin+yang_mut","yin","yin_mut",10],["par2:yin+yang_mut","yin","yin_mut",11],["par2:yin+yang_mut","yin","yin_mut",12],["par2:yin+yang_mut","yin","yin_mut",13],["par2:yin+yang_mut","yin","yin_mut",14],["par2:yin+yang_mut","yin","yin_mut",15],["par2:yin+yang_mut","yin","yin_mut",16],["par2:yin+yang_mut","yin","yin_mut",17],["par2:yin+yang_mut","yin","yin_mut",18],["par2:yin+yang_mut","yin","yin_mut",19],["par2:yin+yang_mut","yin","yin_mut",20],["par2:yin+yang_mut","yin","yin_mut",21],["par2:yin+yang_mut","yin","yin_mut",22],["par2:yin+yang_mut","yin","yin_mut",23],["par2:yin+yang_mut","yin","yin_mut",24],["par2:yin+yang_mut","yin","yin_mut",25],["par2:yin+yang_mut","yin","yin_mut",26],["par2:yin+yang_mut","yin","yin_mut",27],["par2:yin+yang_mut","yin","yin_mut",28],["par2:yin+yang_mut","yin","yin_mut",29],["par2:yin+yang_mut","yin","yin_mut",30],["par2:yin+yang_mut","yin","yin_mut",31],["par2:yin+yang_mut","yin","yin_mut",32],["par2:yin+yang_mut","yin","yin_mut",33],["par2:yin+yang_mut","yin","yin_mut",34],["par2:yin+yang_mut","yin","yin_mut",35],["par2:yin+yang_mut","yin","yin_mut",36],["par2:yin+yang_mut","yin","yin_mut",37],["par2:yin+yang_mut","yin","yin_mut",38],["par2:yin+yang_mut","yin","yin_mut",39],["par2:yin+yang_mut","yin","yin_mut",40],["par2:yin+yang_mut","yin","yin_mut",41],["par2:yin+yang_mut","yin","yin_mut",42],["par2:yin+yang_mut","yin","yin_mut",43],["par2:yin+yang_mut","yin","yin_mut",44],["par2:yin+yang_mut","yin","yin_mut",45],["par2:yin+yang_mut","yin","yin_mut",46],["par2:yin+yang_mut","yin","yin_mut",47],["par2:yin+yang_mut","yin","yin_mut",48],["par2:yin+yang_mut","yin","yin_mut",49],["par2:yin+yang_mut","yin","yin_mut",50],["par2:yin+yang_mut","yin","yin_mut",51],["par2:yin+yang_mut","yin","yin_mut",52],["par2:yin+yang_mut","yin","yin_mut",53],["par2:yin+yang_mut","yin","yin_mut",54],["par2:yin+yang_mut","yin","yin_mut",55],["par2:yin+yang_mut","yin","yin_mut",56],["par2:yin+yang_mut","yin","yin_mut",57],["par2:yin+yang_mut","yin","yin_mut",58],["par2:yin+yang_mut","yin","yin_mut",59],["par2:yin+yang_mut","yin","yin_mut",60],["par2:yin+yang_mut","yin","yin_mut",61],["par2:yin+yang_mut","yin","yin_mut",62],["par2:yin+yang_mut","yin","yin_mut",63],["par2:yin_mut+yang_mut","yang","yang_mut",0],["par2:yin_mut+yang_mut","yang","yang_mut",1],["par2:yin_mut+yang_mut","yang","yang_mut",2],["par2:yin_mut+yang_mut","yang","yang_mut",3],["par2:yin_mut+yang_mut","yang","yang_mut",4],["par2:yin_mut+yang_mut","yang","yang_mut",5],["par2:yin_mut+yang_mut","yang","yang_mut",6],["par2:yin_mut+yang_mut","yang","yang_mut",7],["par2:yin_mut+yang_mut","yang","yang_mut",8],["par2:yin_mut+yang_mut","yang","yang_mut",9],["par2:yin_mut+yang_mut","yang","yang_mut",10],["par2:yin_mut+yang_mut","yang","yang_mut",11],["par2:yin_mut+yang_mut","yang","yang_mut",12],["par2:yin_mut+yang_mut","yang","yang_mut",13],["par2:yin_mut+yang_mut","yang","yang_mut",14],["par2:yin_mut+yang_mut","yang","yang_mut",15],["par2:yin_mut+yang_mut","yang","yang_mut",16],["par2:yin_mut+yang_mut","yang","yang_mut",17],["par2:yin_mut+yang_mut","yang","yang_mut",18],["par2:yin_mut+yang_mut","yang","yang_mut",19],["par2:yin_mut+yang_mut","yang","yang_mut",20],["par2:yin_mut+yang_mut","yang","yang_mut",21],["par2:yin_mut+yang_mut","yang","yang_mut",22],["par2:yin_mut+yang_mut","yang","yang_mut",23],["par2:yin_mut+yang_mut","yang","yang_mut",24],["par2:yin_mut+yang_mut","yang","yang_mut",25],["par2:yin_mut+yang_mut","yang","yang_mut",26],["par2:yin_mut+yang_mut","yang","yang_mut",27],["par2:yin_mut+yang_mut","yang","yang_mut",28],["par2:yin_mut+yang_mut","yang","yang_mut",29],["par2:yin_mut+yang_mut","yang","yang_mut",30],["par2:yin_mut+yang_mut","yang","yang_mut",31],["par2:yin_mut+yang_mut","yang","yang_mut",32],["par2:yin_mut+yang_mut","yang","yang_mut",33],["par2:yin_mut+yang_mut","yang","yang_mut",34],["par2:yin_mut+yang_mut","yang","yang_mut",35],["par2:yin_mut+yang_mut","yang","yang_mut",36],["par2:yin_mut+yang_mut","yang","yang_mut",37],["par2:yin_mut+yang_mut","yang","yang_mut",38],["par2:yin_mut+yang_mut","yang","yang_mut",39],["par2:yin_mut+yang_mut","yang","yang_mut",40],["par2:yin_mut+yang_mut","yang","yang_mut",41],["par2:yin_mut+yang_mut","yang","yang_mut",42],["par2:yin_mut+yang_mut","yang","yang_mut",43],["par2:yin_mut+yang_mut","yang","yang_mut",44],["par2:yin_mut+yang_mut","yang","yang_mut",45],["par2:yin_mut+yang_mut","yang","yang_mut",46],["par2:yin_mut+yang_mut","yang","yang_mut",47],["par2:yin_mut+yang_mut","yang","yang_mut",48],["par2:yin_mut+yang_mut","yang","yang_mut",49],["par2:yin_mut+yang_mut","yang","yang_mut",50],["par2:yin_mut+yang_mut","yang","yang_mut",51],["par2:yin_mut+yang_mut","yang","yang_mut",52],["par2:yin_mut+yang_mut","yang","yang_mut",53],["par2:yin_mut+yang_mut","yang","yang_mut",54],["par2:yin_mut+yang_mut","yang","yang_mut",55],["par2:yin_mut+yang_mut","yang","yang_mut",56],["par2:yin_mut+yang_mut","yang","yang_mut",57],["par2:yin_mut+yang_mut","yang","yang_mut",58],["par2:yin_mut+yang_mut","yang","yang_mut",59],["par2:yin_mut+yang_mut","yang","yang_mut",60],["par2:yin_mut+yang_mut","yang","yang_mut",61],["par2:yin_mut+yang_mut","yang","yang_mut",62],["par2:yin_mut+yang_mut","yang","yang_mut",63],["par2:yin_mut+yang_mut","yin","yin_mut",0],["par2:yin_mut+yang_mut","yin","yin_mut",1],["par2:yin_mut+yang_mut","yin","yin_mut",2],["par2:yin_mut+yang_mut","yin","yin_mut",3],["par2:yin_mut+yang_mut","yin","yin_mut",4],["par2:yin_mut+yang_mut","yin","yin_mut",5],["par2:yin_mut+yang_mut","yin","yin_mut",6],["par2:yin_mut+yang_mut","yin","yin_mut",7],["par2:yin_mut+yang_mut","yin","yin_mut",8],["par2:yin_mut+yang_mut","yin","yin_mut",9],["par2:yin_mut+yang_mut","yin","yin_mut",10],["par2:yin_mut+yang_mut","yin","yin_mut",11],["par2:yin_mut+yang_mut","yin","yin_mut",12],["par2:yin_mut+yang_mut","yin","yin_mut",13],["par2:yin_mut+yang_mut","yin","yin_mut",14],["par2:yin_mut+yang_mut","yin","yin_mut",15],["par2:yin_mut+yang_mut","yin","yin_mut",16],["par2:yin_mut+yang_mut","yin","yin_mut",17],["par2:yin_mut+yang_mut","yin","yin_mut",18],["par2:yin_mut+yang_mut","yin","yin_mut",19],["par2:yin_mut+yang_mut","yin","yin_mut",20],["par2:yin_mut+yang_mut","yin","yin_mut",21],["par2:yin_mut+yang_mut","yin","yin_mut",22],["par2:yin_mut+yang_mut","yin","yin_mut",23],["par2:yin_mut+yang_mut","yin","yin_mut",24],["par2:yin_mut+yang_mut","yin","yin_mut",25],["par2:yin_mut+yang_mut","yin","yin_mut",26],["par2:yin_mut+yang_mut","yin","yin_mut",27],["par2:yin_mut+yang_mut","yin","yin_mut",28],["par2:yin_mut+yang_mut","yin","yin_mut",29],["par2:yin_mut+yang_mut","yin","yin_mut",30],["par2:yin_mut+yang_mut","yin","yin_mut",31],["par2:yin_mut+yang_mut","yin","yin_mut",32],["par2:yin_mut+yang_mut","yin","yin_mut",33],["par2:yin_mut+yang_mut","yin","yin_mut",34],["par2:yin_mut+yang_mut","yin","yin_mut",35],["par2:yin_mut+yang_mut","yin","yin_mut",36],["par2:yin_mut+yang_mut","yin","yin_mut",37],["par2:yin_mut+yang_mut","yin","yin_mut",38],["par2:yin_mut+yang_mut","yin","yin_mut",39],["par2:yin_mut+yang_mut","yin","yin_mut",40],["par2:yin_mut+yang_mut","yin","yin_mut",41],["par2:yin_mut+yang_mut","yin","yin_mut",42],["par2:yin_mut+yang_mut","yin","yin_mut",43],["par2:yin_mut+yang_mut","yin","yin_mut",44],["par2:yin_mut+yang_mut","yin","yin_mut",45],["par2:yin_mut+yang_mut","yin","yin_mut",46],["par2:yin_mut+yang_mut","yin","yin_mut",47],["par2:yin_mut+yang_mut","yin","yin_mut",48],["par2:yin_mut+yang_mut","yin","yin_mut",49],["par2:yin_mut+yang_mut","yin","yin_mut",50],["par2:yin_mut+yang_mut","yin","yin_mut",51],["par2:yin_mut+yang_mut","yin","yin_mut",52],["par2:yin_mut+yang_mut","yin","yin_mut",53],["par2:yin_mut+yang_mut","yin","yin_mut",54],["par2:yin_mut+yang_mut","yin","yin_mut",55],["par2:yin_mut+yang_mut","yin","yin_mut",56],["par2:yin_mut+yang_mut","yin","yin_mut",57],["par2:yin_mut+yang_mut","yin","yin_mut",58],["par2:yin_mut+yang_mut","yin","yin_mut",59],["par2:yin_mut+yang_mut","yin","yin_mut",60],["par2:yin_mut+yang_mut","yin","yin_mut",61],["par2:yin_mut+yang_mut","yin","yin_mut",62],["par2:yin_mut+yang_mut","yin","yin_mut",63],["par3:sans_yang","yang","yang_mut",0],["par3:sans_yang","yang","yang_mut",1],["par3:sans_yang","yang","yang_mut",2],["par3:sans_yang","yang","yang_mut",3],["par3:sans_yang","yang","yang_mut",4],["par3:sans_yang","yang","yang_mut",5],["par3:sans_yang","yang","yang_mut",6],["par3:sans_yang","yang","yang_mut",7],["par3:sans_yang","yang","yang_mut",8],["par3:sans_yang","yang","yang_mut",9],["par3:sans_yang","yang","yang_mut",10],["par3:sans_yang","yang","yang_mut",11],["par3:sans_yang","yang","yang_mut",12],["par3:sans_yang","yang","yang_mut",13],["par3:sans_yang","yang","yang_mut",14],["par3:sans_yang","yang","yang_mut",15],["par3:sans_yang","yang","yang_mut",16],["par3:sans_yang","yang","yang_mut",17],["par3:sans_yang","yang","yang_mut",18],["par3:sans_yang","yang","yang_mut",19],["par3:sans_yang","yang","yang_mut",20],["par3:sans_yang","yang","yang_mut",21],["par3:sans_yang","yang","yang_mut",22],["par3:sans_yang","yang","yang_mut",23],["par3:sans_yang","yang","yang_mut",24],["par3:sans_yang","yang","yang_mut",25],["par3:sans_yang","yang","yang_mut",26],["par3:sans_yang","yang","yang_mut",27],["par3:sans_yang","yang","yang_mut",28],["par3:sans_yang","yang","yang_mut",29],["par3:sans_yang","yang","yang_mut",30],["par3:sans_yang","yang","yang_mut",31],["par3:sans_yang","yang","yang_mut",32],["par3:sans_yang","yang","yang_mut",33],["par3:sans_yang","yang","yang_mut",34],["par3:sans_yang","yang","yang_mut",35],["par3:sans_yang","yang","yang_mut",36],["par3:sans_yang","yang","yang_mut",37],["par3:sans_yang","yang","yang_mut",38],["par3:sans_yang","yang","yang_mut",39],["par3:sans_yang","yang","yang_mut",40],["par3:sans_yang","yang","yang_mut",41],["par3:sans_yang","yang","yang_mut",42],["par3:sans_yang","yang","yang_mut",43],["par3:sans_yang","yang","yang_mut",44],["par3:sans_yang","yang","yang_mut",45],["par3:sans_yang","yang","yang_mut",46],["par3:sans_yang","yang","yang_mut",47],["par3:sans_yang","yang","yang_mut",48],["par3:sans_yang","yang","yang_mut",49],["par3:sans_yang","yang","yang_mut",50],["par3:sans_yang","yang","yang_mut",51],["par3:sans_yang","yang","yang_mut",52],["par3:sans_yang","yang","yang_mut",53],["par3:sans_yang","yang","yang_mut",54],["par3:sans_yang","yang","yang_mut",55],["par3:sans_yang","yang","yang_mut",56],["par3:sans_yang","yang","yang_mut",57],["par3:sans_yang","yang","yang_mut",58],["par3:sans_yang","yang","yang_mut",59],["par3:sans_yang","yang","yang_mut",60],["par3:sans_yang","yang","yang_mut",61],["par3:sans_yang","yang","yang_mut",62],["par3:sans_yang","yang","yang_mut",63],["par3:sans_yang","yin","yin_mut",0],["par3:sans_yang","yin","yin_mut",1],["par3:sans_yang","yin","yin_mut",2],["par3:sans_yang","yin","yin_mut",3],["par3:sans_yang","yin","yin_mut",4],["par3:sans_yang","yin","yin_mut",5],["par3:sans_yang","yin","yin_mut",6],["par3:sans_yang","yin","yin_mut",7],["par3:sans_yang","yin","yin_mut",8],["par3:sans_yang","yin","yin_mut",9],["par3:sans_yang","yin","yin_mut",10],["par3:sans_yang","yin","yin_mut",11],["par3:sans_yang","yin","yin_mut",12],["par3:sans_yang","yin","yin_mut",13],["par3:sans_yang","yin","yin_mut",14],["par3:sans_yang","yin","yin_mut",15],["par3:sans_yang","yin","yin_mut",16],["par3:sans_yang","yin","yin_mut",17],["par3:sans_yang","yin","yin_mut",18],["par3:sans_yang","yin","yin_mut",19],["par3:sans_yang","yin","yin_mut",20],["par3:sans_yang","yin","yin_mut",21],["par3:sans_yang","yin","yin_mut",22],["par3:sans_yang","yin","yin_mut",23],["par3:sans_yang","yin","yin_mut",24],["par3:sans_yang","yin","yin_mut",25],["par3:sans_yang","yin","yin_mut",26],["par3:sans_yang","yin","yin_mut",27],["par3:sans_yang","yin","yin_mut",28],["par3:sans_yang","yin","yin_mut",29],["par3:sans_yang","yin","yin_mut",30],["par3:sans_yang","yin","yin_mut",31],["par3:sans_yang","yin","yin_mut",32],["par3:sans_yang","yin","yin_mut",33],["par3:sans_yang","yin","yin_mut",34],["par3:sans_yang","yin","yin_mut",35],["par3:sans_yang","yin","yin_mut",36],["par3:sans_yang","yin","yin_mut",37],["par3:sans_yang","yin","yin_mut",38],["par3:sans_yang","yin","yin_mut",39],["par3:sans_yang","yin","yin_mut",40],["par3:sans_yang","yin","yin_mut",41],["par3:sans_yang","yin","yin_mut",42],["par3:sans_yang","yin","yin_mut",43],["par3:sans_yang","yin","yin_mut",44],["par3:sans_yang","yin","yin_mut",45],["par3:sans_yang","yin","yin_mut",46],["par3:sans_yang","yin","yin_mut",47],["par3:sans_yang","yin","yin_mut",48],["par3:sans_yang","yin","yin_mut",49],["par3:sans_yang","yin","yin_mut",50],["par3:sans_yang","yin","yin_mut",51],["par3:sans_yang","yin","yin_mut",52],["par3:sans_yang","yin","yin_mut",53],["par3:sans_yang","yin","yin_mut",54],["par3:sans_yang","yin","yin_mut",55],["par3:sans_yang","yin","yin_mut",56],["par3:sans_yang","yin","yin_mut",57],["par3:sans_yang","yin","yin_mut",58],["par3:sans_yang","yin","yin_mut",59],["par3:sans_yang","yin","yin_mut",60],["par3:sans_yang","yin","yin_mut",61],["par3:sans_yang","yin","yin_mut",62],["par3:sans_yang","yin","yin_mut",63],["par3:sans_yang_mut","yang","yang_mut",0],["par3:sans_yang_mut","yang","yang_mut",1],["par3:sans_yang_mut","yang","yang_mut",2],["par3:sans_yang_mut","yang","yang_mut",3],["par3:sans_yang_mut","yang","yang_mut",4],["par3:sans_yang_mut","yang","yang_mut",5],["par3:sans_yang_mut","yang","yang_mut",6],["par3:sans_yang_mut","yang","yang_mut",7],["par3:sans_yang_mut","yang","yang_mut",8],["par3:sans_yang_mut","yang","yang_mut",9],["par3:sans_yang_mut","yang","yang_mut",10],["par3:sans_yang_mut","yang","yang_mut",11],["par3:sans_yang_mut","yang","yang_mut",12],["par3:sans_yang_mut","yang","yang_mut",13],["par3:sans_yang_mut","yang","yang_mut",14],["par3:sans_yang_mut","yang","yang_mut",15],["par3:sans_yang_mut","yang","yang_mut",16],["par3:sans_yang_mut","yang","yang_mut",17],["par3:sans_yang_mut","yang","yang_mut",18],["par3:sans_yang_mut","yang","yang_mut",19],["par3:sans_yang_mut","yang","yang_mut",20],["par3:sans_yang_mut","yang","yang_mut",21],["par3:sans_yang_mut","yang","yang_mut",22],["par3:sans_yang_mut","yang","yang_mut",23],["par3:sans_yang_mut","yang","yang_mut",24],["par3:sans_yang_mut","yang","yang_mut",25],["par3:sans_yang_mut","yang","yang_mut",26],["par3:sans_yang_mut","yang","yang_mut",27],["par3:sans_yang_mut","yang","yang_mut",28],["par3:sans_yang_mut","yang","yang_mut",29],["par3:sans_yang_mut","yang","yang_mut",30],["par3:sans_yang_mut","yang","yang_mut",31],["par3:sans_yang_mut","yang","yang_mut",32],["par3:sans_yang_mut","yang","yang_mut",33],["par3:sans_yang_mut","yang","yang_mut",34],["par3:sans_yang_mut","yang","yang_mut",35],["par3:sans_yang_mut","yang","yang_mut",36],["par3:sans_yang_mut","yang","yang_mut",37],["par3:sans_yang_mut","yang","yang_mut",38],["par3:sans_yang_mut","yang","yang_mut",39],["par3:sans_yang_mut","yang","yang_mut",40],["par3:sans_yang_mut","yang","yang_mut",41],["par3:sans_yang_mut","yang","yang_mut",42],["par3:sans_yang_mut","yang","yang_mut",43],["par3:sans_yang_mut","yang","yang_mut",44],["par3:sans_yang_mut","yang","yang_mut",45],["par3:sans_yang_mut","yang","yang_mut",46],["par3:sans_yang_mut","yang","yang_mut",47],["par3:sans_yang_mut","yang","yang_mut",48],["par3:sans_yang_mut","yang","yang_mut",49],["par3:sans_yang_mut","yang","yang_mut",50],["par3:sans_yang_mut","yang","yang_mut",51],["par3:sans_yang_mut","yang","yang_mut",52],["par3:sans_yang_mut","yang","yang_mut",53],["par3:sans_yang_mut","yang","yang_mut",54],["par3:sans_yang_mut","yang","yang_mut",55],["par3:sans_yang_mut","yang","yang_mut",56],["par3:sans_yang_mut","yang","yang_mut",57],["par3:sans_yang_mut","yang","yang_mut",58],["par3:sans_yang_mut","yang","yang_mut",59],["par3:sans_yang_mut","yang","yang_mut",60],["par3:sans_yang_mut","yang","yang_mut",61],["par3:sans_yang_mut","yang","yang_mut",62],["par3:sans_yang_mut","yang","yang_mut",63],["par3:sans_yang_mut","yin","yin_mut",0],["par3:sans_yang_mut","yin","yin_mut",1],["par3:sans_yang_mut","yin","yin_mut",2],["par3:sans_yang_mut","yin","yin_mut",3],["par3:sans_yang_mut","yin","yin_mut",4],["par3:sans_yang_mut","yin","yin_mut",5],["par3:sans_yang_mut","yin","yin_mut",6],["par3:sans_yang_mut","yin","yin_mut",7],["par3:sans_yang_mut","yin","yin_mut",8],["par3:sans_yang_mut","yin","yin_mut",9],["par3:sans_yang_mut","yin","yin_mut",10],["par3:sans_yang_mut","yin","yin_mut",11],["par3:sans_yang_mut","yin","yin_mut",12],["par3:sans_yang_mut","yin","yin_mut",13],["par3:sans_yang_mut","yin","yin_mut",14],["par3:sans_yang_mut","yin","yin_mut",15],["par3:sans_yang_mut","yin","yin_mut",16],["par3:sans_yang_mut","yin","yin_mut",17],["par3:sans_yang_mut","yin","yin_mut",18],["par3:sans_yang_mut","yin","yin_mut",19],["par3:sans_yang_mut","yin","yin_mut",20],["par3:sans_yang_mut","yin","yin_mut",21],["par3:sans_yang_mut","yin","yin_mut",22],["par3:sans_yang_mut","yin","yin_mut",23],["par3:sans_yang_mut","yin","yin_mut",24],["par3:sans_yang_mut","yin","yin_mut",25],["par3:sans_yang_mut","yin","yin_mut",26],["par3:sans_yang_mut","yin","yin_mut",27],["par3:sans_yang_mut","yin","yin_mut",28],["par3:sans_yang_mut","yin","yin_mut",29],["par3:sans_yang_mut","yin","yin_mut",30],["par3:sans_yang_mut","yin","yin_mut",31],["par3:sans_yang_mut","yin","yin_mut",32],["par3:sans_yang_mut","yin","yin_mut",33],["par3:sans_yang_mut","yin","yin_mut",34],["par3:sans_yang_mut","yin","yin_mut",35],["par3:sans_yang_mut","yin","yin_mut",36],["par3:sans_yang_mut","yin","yin_mut",37],["par3:sans_yang_mut","yin","yin_mut",38],["par3:sans_yang_mut","yin","yin_mut",39],["par3:sans_yang_mut","yin","yin_mut",40],["par3:sans_yang_mut","yin","yin_mut",41],["par3:sans_yang_mut","yin","yin_mut",42],["par3:sans_yang_mut","yin","yin_mut",43],["par3:sans_yang_mut","yin","yin_mut",44],["par3:sans_yang_mut","yin","yin_mut",45],["par3:sans_yang_mut","yin","yin_mut",46],["par3:sans_yang_mut","yin","yin_mut",47],["par3:sans_yang_mut","yin","yin_mut",48],["par3:sans_yang_mut","yin","yin_mut",49],["par3:sans_yang_mut","yin","yin_mut",50],["par3:sans_yang_mut","yin","yin_mut",51],["par3:sans_yang_mut","yin","yin_mut",52],["par3:sans_yang_mut","yin","yin_mut",53],["par3:sans_yang_mut","yin","yin_mut",54],["par3:sans_yang_mut","yin","yin_mut",55],["par3:sans_yang_mut","yin","yin_mut",56],["par3:sans_yang_mut","yin","yin_mut",57],["par3:sans_yang_mut","yin","yin_mut",58],["par3:sans_yang_mut","yin","yin_mut",59],["par3:sans_yang_mut","yin","yin_mut",60],["par3:sans_yang_mut","yin","yin_mut",61],["par3:sans_yang_mut","yin","yin_mut",62],["par3:sans_yang_mut","yin","yin_mut",63]]};
+document.getElementById('credit-year').textContent = new Date().getFullYear();
+</script>
+<script src="../../assets/familles-unifiees.js"></script>
+<script type="module">
+// Les deux outils de la page : UN moteur (assets/outil-fond-ecran.js), monté
+// deux fois, sur UNE source (data/fonds_ecran_v1.json). Le bicolore lit la
+// collection et les couleurs dans l'état partagé, dont le sélecteur #fondFixe
+// est le seul écrivain.
+import { monterOutilFondEcran } from '../../assets/outil-fond-ecran.js';
+import { monterPiloteBicolore } from '../../assets/vue-fond-ecran.js';
+import { monterAnimationBicolore } from '../../assets/animation-bicolore.js';
+import { abonner } from '../../assets/etat-fond-ecran.js';
+import { PALETTES } from '../../assets/couleurs.js';
+
+// une ancienne adresse de l'animation bicolore (?rendu=bicolore&densite=…&rythme=…)
+// mène à l'outil bicolore, avec ses réglages
+{
+  const q = new URLSearchParams(location.search);
+  if (q.get('rendu') === 'bicolore') {
+    for (const [a, b] of [['densite', 'bdensite'], ['rythme', 'brythme']]) if (q.has(a)) { q.set(b, q.get(a)); q.delete(a); }
+    q.delete('rendu');
+    history.replaceState(null, '', (q.toString() ? '?' + q : location.pathname) + (location.hash || '#outilBicolore'));
+  }
+}
+const source = fetch('../../data/fonds_ecran_v1.json').then((r) => r.json());
+const page = document.getElementById('selectScreen');
+// « Figer » : le motif passe au fond d'écran fixe, sur la galerie bicolore. Un motif
+// du corpus part par son adresse (?motif=…) ; une grille hors corpus, par sessionStorage.
+const figer = (m) => {
+  const q = new URLSearchParams(location.search);
+  for (const k of ['rendu', 'teinte', 'densite', 'rythme', 'bdensite', 'brythme']) q.delete(k);
+  if (m.subA === 'yang' && m.subB === 'yang_mut' && m.n < 32) q.set('motif', m.fam.replace(/[:+_]/g, '-') + '-h' + m.n);
+  else { q.delete('motif'); try { sessionStorage.setItem('motif-fige', JSON.stringify(m.grid)); } catch { /* sans stockage */ } }
+  location.href = '../../galerie-bicolore.html' + (q.toString() ? '?' + q : '') + '#fondFixe';
+};
+const tricolore = monterOutilFondEcran(document.getElementById('outilTricolore'), { rendu: 'tricolore', source, paires: PAIRS32, page, figer });
+window.outilsFondEcran = { tricolore };
+
+monterPiloteBicolore(document.getElementById('fondFixe')).then(() => {
+  let bicolore = null;
+  const api = monterAnimationBicolore({
+    bascule: () => bicolore && bicolore.construireCartes(),
+    onTuile: (grille) => bicolore && bicolore.tuilePrete(grille),
+  });
+  bicolore = monterOutilFondEcran(document.getElementById('outilBicolorePlace'), { rendu: 'bicolore', source, paires: PAIRS32, bicolore: api, palettes: PALETTES, page, figer });
+  window.outilsFondEcran.bicolore = bicolore;
+  if (location.hash === '#outilBicolore') document.getElementById('outilBicolore').scrollIntoView();
+  // les couleurs de la barre suivent l'état ; le lien vers le fond fixe porte la collection et les couleurs
+  const lien = document.getElementById('lienFondFixe');
+  const c0 = bicolore.stage.querySelector('[data-r="c0"]'), c1 = bicolore.stage.querySelector('[data-r="c1"]');
+  abonner((e) => {
+    [c0.value, c1.value] = e.palette;
+    const q = new URLSearchParams(location.search);
+    const garde = new URLSearchParams();
+    for (const k of ['fond', 'sup', 'c0', 'c1']) if (q.has(k)) garde.set(k, q.get(k));
+    lien.href = '../../galerie-bicolore.html' + (garde.toString() ? '?' + garde : '') + '#fondFixe';
+  });
+}).catch((e) => {
+  document.getElementById('ffErreur').hidden = false;
+  document.getElementById('ffErreur').textContent = 'लोड करने में त्रुटि: ' + e.message;
+});
+</script>
+<script src="../../assets/soutien-gate.js"></script>
+<script type="module" src="../../assets/trois-portes.js"></script>
+<script src="../../assets/share-widget.js"></script>
+
+<!-- @footer:start — engendré depuis includes/, ne pas éditer ici (voir scripts/build-header.js) -->
+<footer class="site-footer">
+  <nav class="site-footer-nav" aria-label="पाद-सूची">
+    <a href="../../hi/">मुखपृष्ठ</a>
+    <a href="../../hi/book/">ग्रंथ</a>
+    <a href="../../hi/lexicon/">शब्दावली</a>
+    <a href="../../hi/works/">कृतियाँ</a>
+    <a href="../../research/" hreflang="en">Research state (अंग्रेज़ी में)</a>
+    <a href="../../hi/tools/">उपकरण</a>
+    <a href="../../hi/hexagrams/">हेक्साग्राम</a>
+    <a href="../../motifs/" hreflang="en">पैटर्न (अंग्रेज़ी में)</a>
+    <a href="../../hi/documentary-profile/">लेखक के बारे में</a>
+    <a href="../../hi/contact/">संपर्क</a>
+    <a href="../../hi/support/">परियोजना को सहयोग दें</a>
+  </nav>
+  <p class="site-footer-agents">
+    <a href="https://anibal-amiot.com/llms.txt">llms.txt</a>
+    · <a href="https://anibal-amiot.com/sitemap.xml">sitemap.xml</a>
+    · <a href="https://anibal-amiot.com/robots.txt">robots.txt</a>
+    · <a href="https://anibal-amiot.com/hi/figures-and-sources/">hi/figures-and-sources/</a>
+    · <a href="https://anibal-amiot.com/hi/works/">hi/works/</a>
+    · <a href="https://anibal-amiot.com/hi/lexicon/">hi/lexicon/</a>
+    · <a href="https://anibal-amiot.com/pour-les-agents.html" hreflang="fr">pour-les-agents.html</a> (FR)
+  </p>
+  <p class="site-footer-licence">
+    सामग्री <a href="https://creativecommons.org/licenses/by-nc/4.0/" rel="license noopener" target="_blank">CC BY-NC 4.0</a> के अंतर्गत
+    · कोड AGPL v3 के अंतर्गत, व्यावसायिक लाइसेंस अनुरोध पर
+    · <a href="https://doi.org/10.5281/zenodo.22722485" rel="noopener" target="_blank">DOI 10.5281/zenodo.22722485</a>
+    · अनुवाद AI द्वारा किया गया है — सुधार बताने के लिए <a href="../../hi/contact/">संपर्क पृष्ठ</a> (फ़्रेंच में) का उपयोग करें
+    · <a href="../../licences.html" hreflang="fr">लाइसेंस (फ़्रेंच में)</a>
+  </p>
+</footer>
+<!-- @footer:end -->
+</body>
+</html>

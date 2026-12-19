@@ -1,0 +1,2259 @@
+<!DOCTYPE html>
+<html lang="hi">
+<head>
+<meta charset="UTF-8">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'sha256-0YWuIfEIbXWFRhakm7JsYV1bSFmf6Xafqxk4Fi8Y9TY=' 'sha256-9ZEAt27zgb02YL4/qvIQGl4B4ARCBitedG2lJshtSCg=' 'sha256-waM/36PtudNQJLo5CK4ggHrwa684SnzxzZIp1vlYdo4=' 'sha256-i2UtbkZsC/YS675rGfmOGdSZB1R6xS8Jjp2cESk73qI='; style-src 'self' 'unsafe-inline'; img-src 'self' data: blob:; font-src 'self'; connect-src 'self' https://livreedhermes-soutien.anibalamiot.workers.dev; worker-src 'self'; manifest-src 'self'; object-src 'none'; base-uri 'self'; form-action 'self'">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>स्टेग्नोग्राफ़िक एनकोडर — La Livrée d'Hermès</title>
+<meta name="description" content="ज्यामितीय पैटर्नों द्वारा स्टेग्नोग्राफ़ी: दोहरे संदर्भ (अंख क्रॉस + जैक्वार्ड) पर आधारित ज्यामितीय एन्कोडिंग का उपकरण, La Livrée d'Hermès पर मुक्त पहुँच में।">
+<meta name="author" content="Anibal Edelberto Amiot">
+<link rel="canonical" href="https://anibal-amiot.com/hi/encoder/">
+<meta property="og:title" content="स्टेग्नोग्राफ़िक एनकोडर — La Livrée d'Hermès">
+<meta property="og:description" content="ज्यामितीय पैटर्नों द्वारा स्टेग्नोग्राफ़ी: दोहरे संदर्भ (अंख क्रॉस + जैक्वार्ड) पर आधारित ज्यामितीय एन्कोडिंग का उपकरण, La Livrée d'Hermès पर मुक्त पहुँच में।">
+<meta property="og:image" content="https://anibal-amiot.com/assets/og_image_anibal_amiot.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:url" content="https://anibal-amiot.com/hi/encoder/">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="La Livrée d'Hermès">
+<meta property="og:locale" content="hi_IN">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="स्टेग्नोग्राफ़िक एनकोडर — La Livrée d'Hermès">
+<meta name="twitter:description" content="ज्यामितीय पैटर्नों द्वारा स्टेग्नोग्राफ़ी: दोहरे संदर्भ (अंख क्रॉस + जैक्वार्ड) पर आधारित ज्यामितीय एन्कोडिंग का उपकरण, La Livrée d'Hermès पर मुक्त पहुँच में।">
+<meta name="twitter:image" content="https://anibal-amiot.com/assets/og_image_anibal_amiot.png">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "Person",
+      "@id": "https://anibal-amiot.com/a-propos.html#anibal-amiot",
+      "name": "Anibal Edelberto Amiot",
+      "sameAs": ["https://www.wikidata.org/wiki/Q141191562", "https://orcid.org/0009-0002-6414-9448"]
+    },
+    {
+      "@type": "Book",
+      "@id": "https://anibal-amiot.com/a-propos.html#la-livree-dhermes",
+      "name": "La Livrée d'Hermès",
+      "author": { "@id": "https://anibal-amiot.com/a-propos.html#anibal-amiot" },
+      "identifier": { "@type": "PropertyValue", "propertyID": "DOI", "value": "10.5281/zenodo.22722485" },
+      "sameAs": "https://zenodo.org/records/22722485",
+      "license": "https://creativecommons.org/licenses/by-nc/4.0/"
+    },
+    {
+      "@type": "WebSite",
+      "@id": "https://anibal-amiot.com/#website",
+      "name": "La Livrée d'Hermès",
+      "url": "https://anibal-amiot.com/"
+    },
+    {
+      "@type": "WebApplication",
+      "@id": "https://anibal-amiot.com/hi/encoder/#app",
+      "name": "स्टेग्नोग्राफ़िक एनकोडर",
+      "url": "https://anibal-amiot.com/hi/encoder/",
+      "description": "ज्यामितीय पैटर्नों द्वारा स्टेग्नोग्राफ़ी: दोहरे संदर्भ (अंख क्रॉस + जैक्वार्ड) पर आधारित ज्यामितीय एन्कोडिंग का उपकरण, La Livrée d'Hermès पर मुक्त पहुँच में।",
+      "applicationCategory": "SecurityApplication",
+      "isAccessibleForFree": true,
+      "author": { "@id": "https://anibal-amiot.com/a-propos.html#anibal-amiot" },
+      "isPartOf": { "@id": "https://anibal-amiot.com/#website" },
+      "about": { "@id": "https://anibal-amiot.com/a-propos.html#la-livree-dhermes" }
+    }
+  ]
+}
+</script>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "BreadcrumbList",
+  "itemListElement": [
+    { "@type": "ListItem", "position": 1, "name": "मुखपृष्ठ", "item": "https://anibal-amiot.com/hi/" },
+    { "@type": "ListItem", "position": 2, "name": "उपकरण", "item": "https://anibal-amiot.com/hi/tools/" },
+    { "@type": "ListItem", "position": 3, "name": "एनकोडर", "item": "https://anibal-amiot.com/hi/encoder/" }
+  ]
+}
+</script>
+<style>
+  *{box-sizing:border-box;}
+  html{ overflow-x:hidden; }
+  body{ margin:0; background:var(--bg); color:var(--white); min-height:100vh; overflow-x:hidden; }
+  img, canvas, svg{ max-width:100%; }
+  [hidden]{ display:none !important; }
+  .wrap{ max-width:1120px; margin:0 auto; padding:32px 24px 64px; }
+  header{ text-align:center; margin-bottom:28px; border-bottom:1px solid var(--line); padding-bottom:20px; }
+  header h1{ font-weight:400; font-size:26px; letter-spacing:.04em; margin:8px 0 4px; }
+  header p{ color:var(--dim); font-size:13.5px; margin:0; }
+
+  .pro-body{ padding:24px 0 8px; }
+  .pro-title{ font-size:26px; font-weight:400; margin:0 0 26px; text-align:center; }
+  .pro-locked-box{ max-width:64ch; margin:0 auto; border:1px solid var(--gold); padding:28px 24px; color:var(--dim); font-size:14.5px; line-height:1.8; text-align:center; }
+  .pro-locked-box ul{ text-align:left; max-width:46ch; margin:16px auto 0; padding-left:20px; }
+  .pro-locked-box li{ margin-bottom:8px; }
+  .pro-locked-box button{
+    display:inline-block; margin-top:18px; border:1px solid var(--red); color:var(--red);
+    background:transparent; font-size:12px; letter-spacing:.08em; text-transform:uppercase;
+    padding:13px 24px; cursor:pointer; transition:border-color .12s ease, color .12s ease; min-height:44px;
+  }
+  .pro-locked-box button:hover{ border-color:var(--gold); color:var(--gold); }
+  .pro-locked-box .back-link{ display:inline-block; margin-top:14px; color:var(--dim); font-size:11.5px; text-decoration:underline; }
+  .pro-locked-box .back-link:hover{ color:var(--gold); }
+
+  #encLoading{ text-align:center; color:var(--dim); font-size:13.5px; font-style:italic; padding:30px 0; }
+
+  /* ---------- interface encodeur ---------- */
+  .enc-nav{ display:flex; flex-wrap:wrap; justify-content:center; gap:8px; margin:0 0 24px; border-bottom:1px solid var(--line); padding-bottom:16px; }
+  .enc-nav button{
+    border:1px solid var(--line-strong); background:transparent; color:var(--dim);
+    font-size:10.5px; letter-spacing:.06em; text-transform:uppercase; padding:11px 16px;
+    cursor:pointer; font-family:inherit; transition:border-color .12s ease, color .12s ease; min-height:44px;
+  }
+  .enc-nav button.active, .enc-nav button:hover{ border-color:var(--gold); color:var(--gold); }
+  .enc-tab{ display:none; text-align:left; }
+  .enc-tab.active{ display:block; }
+  .enc-card{ max-width:760px; margin:0 auto 20px; border:1px solid var(--line); padding:24px 22px; }
+  .enc-card h2{ color:var(--gold); font-size:14.5px; font-weight:400; letter-spacing:.02em; margin:0 0 16px; }
+  .enc-label{ display:block; font-size:10.5px; letter-spacing:.06em; text-transform:uppercase; color:var(--dim); opacity:.85; margin:16px 0 6px; }
+  .enc-label:first-of-type{ margin-top:0; }
+  .enc-input, .enc-textarea, .enc-select{
+    width:100%; padding:11px 12px; border:1px solid var(--line-strong); background:var(--panel);
+    color:var(--white); font-family:inherit; font-size:13.5px;
+  }
+  .enc-textarea{ min-height:110px; resize:vertical; font-family:monospace; font-size:13px; }
+  .enc-row{ display:grid; grid-template-columns:1fr 1fr; gap:14px; }
+  @media (max-width:600px){ .enc-row{ grid-template-columns:1fr; } }
+  .enc-btn{
+    display:inline-block; border:1px solid var(--red); color:var(--red); background:transparent;
+    font-size:11px; letter-spacing:.08em; text-transform:uppercase; padding:12px 20px;
+    cursor:pointer; margin:16px 8px 0 0; transition:border-color .12s ease, color .12s ease;
+    min-height:44px; font-family:inherit;
+  }
+  .enc-btn:hover{ border-color:var(--gold); color:var(--gold); }
+  .enc-btn.secondary{ border-color:var(--line-strong); color:var(--dim); }
+  .enc-btn.secondary:hover{ border-color:var(--gold); color:var(--gold); }
+  .enc-info-box{ border-left:3px solid var(--gold); background:var(--panel); padding:12px 16px; font-size:14px; line-height:1.7; margin-top:16px; color:var(--dim); }
+  .enc-info-box b{ color:var(--gold); font-weight:400; }
+  .enc-result-box{ border-left:3px solid var(--red); background:var(--panel); padding:12px 16px; font-size:13px; margin-top:16px; }
+  .enc-result-box .enc-msg{ font-size:19px; color:var(--gold); letter-spacing:.03em; }
+  #grid-canvas-wrap{ overflow:auto; margin-top:16px; border:1px solid var(--line); }
+  canvas{ display:block; }
+  .ref-note{ font-size:14px; color:var(--dim); opacity:.85; line-height:1.6; margin:0 0 14px; }
+  .ref-grid{ display:grid; gap:3px; margin-top:6px; }
+  .ref256-grid{ grid-template-columns:repeat(16, 1fr); }
+  .ref-cell{ aspect-ratio:1; background:var(--panel); border:1px solid var(--line); cursor:pointer; }
+  .ref-cell:hover{ border-color:var(--gold); }
+  .ref360-type-label{ font-size:11px; color:var(--dim); opacity:.8; margin:14px 0 6px; text-transform:uppercase; letter-spacing:.04em; }
+  .ref360-grid{ display:grid; grid-template-columns:repeat(24, 1fr); gap:3px; margin-bottom:6px; }
+  .ref360-cell{ aspect-ratio:1; background:var(--panel); border:1px solid var(--line); cursor:pointer; }
+  .ref360-cell:hover{ border-color:var(--gold); }
+  .keyspace-bar{ height:28px; border:1px solid var(--gold); margin-top:10px; display:flex; align-items:center; padding:0 12px; color:var(--gold); font-size:11px; letter-spacing:.02em; }
+  .enc-about p{ font-size:13.5px; line-height:1.8; margin:0 0 14px; color:var(--dim); }
+  .enc-about a{ color:var(--gold); text-decoration:underline; text-decoration-color:rgba(201,161,90,.45); text-underline-offset:3px; }
+  .enc-about a:hover{ text-decoration-color:currentColor; }
+
+  /* ---------- onglet Chiffrement ---------- */
+  .disk-status{ text-align:center; color:var(--dim); font-size:13px; font-style:italic; padding:16px 0; }
+  .disk-file-info{ font-size:13px; color:var(--dim); opacity:.85; margin-top:8px; }
+  .enc-progress{ height:8px; border:1px solid var(--line); margin-top:14px; overflow:hidden; display:none; }
+  .enc-progress.active{ display:block; }
+  .enc-progress-bar{ height:100%; width:0%; background:var(--gold); transition:width .15s linear; }
+  .disk-stats div{ margin-bottom:6px; }
+  .disk-stats div:last-child{ margin-bottom:0; }
+  .disk-stats b{ color:var(--gold); font-weight:400; }
+  .license-box{ border-top:1px solid var(--line); margin-top:24px; padding-top:18px; font-size:13.5px; color:var(--dim); line-height:1.7; }
+  .license-box h4{ color:var(--gold); font-weight:400; font-size:11px; text-transform:uppercase; letter-spacing:.06em; margin:0 0 10px; }
+  .license-box p{ margin:0 0 10px; }
+  .license-box p:last-child{ margin-bottom:0; opacity:.75; font-size:11px; }
+  .license-box a{ color:var(--gold); text-decoration:underline; text-decoration-color:rgba(201,161,90,.45); text-underline-offset:3px; }
+  .license-box a:hover{ text-decoration-color:currentColor; }
+  .license-footer{ text-align:center; font-size:11px; color:var(--dim); opacity:.75; line-height:1.8; margin-top:24px; padding-top:18px; border-top:1px solid var(--line); }
+  .license-footer a{ color:var(--gold); text-decoration:underline; text-decoration-color:rgba(201,161,90,.45); text-underline-offset:3px; }
+  .license-footer a:hover{ text-decoration-color:currentColor; }
+  .iacr-mention{ max-width:64ch; margin:30px auto 0; text-align:center; font-size:11px; color:var(--dim); opacity:.8; line-height:1.7; border-top:1px solid var(--line); padding-top:18px; }
+  .iacr-mention a{ color:var(--gold); text-decoration:underline; text-decoration-color:rgba(201,161,90,.45); text-underline-offset:3px; }
+  .iacr-mention a:hover{ text-decoration-color:currentColor; }
+
+  /* ---------- pied de page (identique aux autres pages) ---------- */
+  .note{ margin-top:60px; padding-top:24px; border-top:1px solid var(--line); text-align:center; }
+  .credit-line{ display:flex; align-items:center; justify-content:center; gap:10px; flex-wrap:wrap; font-size:10px; color:var(--dim); margin-top:10px; }
+  .credit-line .credit-sep{ opacity:.5; }
+  .credit-line-secondary{ margin-top:6px; display:flex; align-items:center; justify-content:center; font-size:10px; color:var(--dim); }
+  .credit-line-secondary a{ color:var(--dim); text-decoration:underline; }
+  .credit-line-secondary a:hover{ color:var(--gold); }
+  .site-nav-row{ display:flex; align-items:center; justify-content:center; gap:10px; flex-wrap:wrap; margin-top:6px; }
+  .site-nav-btn{ border:1px solid var(--line-strong); background:transparent; color:var(--dim); font-size:10.5px; letter-spacing:.08em; text-transform:uppercase; padding:9px 16px; cursor:pointer; text-decoration:none; transition:border-color .12s ease, color .12s ease; }
+  .site-nav-btn:hover{ border-color:var(--gold); color:var(--gold); }
+  .site-nav-btn[aria-current="page"]{ border-color:var(--red); color:var(--red); cursor:default; pointer-events:none; }
+  .center-logo-slot{ display:flex; justify-content:center; margin:26px 0; }
+  .center-logo-slot img{ width:60px; height:60px; opacity:.9; }
+  .footer-title-logo{ display:flex; justify-content:center; margin:22px 0 4px; }
+  .footer-title-logo img{ width:220px; max-width:70%; height:auto; opacity:.85; }
+
+  @media (max-width:768px){
+    .wrap{ padding:20px 16px 48px; }
+    header h1{ font-size:21px; }
+    .enc-nav button{ padding:11px 12px; font-size:10px; }
+  }
+</style>
+<link rel="stylesheet" href="../../assets/fonts/barlow-semi-condensed/barlow-semi-condensed.css">
+<link rel="stylesheet" href="../../style.css">
+<link rel="stylesheet" href="../../assets/fonts.css">
+<link rel="stylesheet" href="../../assets/breadcrumb.css">
+<link rel="stylesheet" href="../../assets/atalanta-bg.css">
+<!-- @head-icons:start — engendré depuis includes/, ne pas éditer ici (voir scripts/build-header.js) -->
+<link rel="icon" href="../../favicon.ico" sizes="32x32">
+<link rel="icon" type="image/png" href="../../assets/favicon-32.png" sizes="32x32">
+<link rel="apple-touch-icon" href="../../assets/apple-touch-icon.png">
+<link rel="preload" href="../../assets/fonts/barlow-semi-condensed/barlow-semi-condensed-latin-300-normal.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="../../assets/fonts/barlow-semi-condensed/barlow-semi-condensed-latin-400-normal.woff2" as="font" type="font/woff2" crossorigin>
+<!-- @head-icons:end -->
+<!-- D6 : appli installable, propre à cette page (pas dans le bloc @head-icons généré) -->
+<link rel="manifest" href="../../encodeur.webmanifest">
+<meta name="theme-color" content="#0a0a0a">
+<script>
+// Hors ligne : encodeur-sw.js ne sert que la page française (encodeur.html, portée « ./encodeur »).
+</script>
+<!-- @hreflang:start — engendré depuis scripts/langues.js, ne pas éditer ici (voir scripts/build-header.js) -->
+<link rel="alternate" hreflang="fr" href="https://anibal-amiot.com/encodeur.html">
+<link rel="alternate" hreflang="en" href="https://anibal-amiot.com/en/encoder/">
+<link rel="alternate" hreflang="es" href="https://anibal-amiot.com/es/codificador/">
+<link rel="alternate" hreflang="th" href="https://anibal-amiot.com/th/encoder/">
+<link rel="alternate" hreflang="zh-Hans" href="https://anibal-amiot.com/zh/encoder/">
+<link rel="alternate" hreflang="ru" href="https://anibal-amiot.com/ru/encoder/">
+<link rel="alternate" hreflang="pt-PT" href="https://anibal-amiot.com/pt/codificador/">
+<link rel="alternate" hreflang="hi" href="https://anibal-amiot.com/hi/encoder/">
+<link rel="alternate" hreflang="x-default" href="https://anibal-amiot.com/en/encoder/">
+<!-- @hreflang:end -->
+</head>
+<body>
+<div class="wrap">
+<!-- @header:start — engendré depuis includes/, ne pas éditer ici (voir scripts/build-header.js) -->
+<a class="skip-link" href="#contenu" style="position:absolute;left:-9999px;">सामग्री पर जाएँ</a>
+<header class="site-header">
+  <img src="../../assets/title-logo-footer.png" alt="La Livrée d'Hermès" width="264" height="65" style="width:264px;max-width:80%;height:auto;display:block;margin:0 auto 10px;">
+</header>
+<p class="site-libre"><a href="../../licences.html" hreflang="fr">मुक्त और पूर्ण पहुँच — इस साइट पर कुछ भी बेचा नहीं जाता — लाइसेंस CC BY-NC 4.0 (फ़्रेंच में)</a></p>
+<p class="other-langs trad-auto" lang="hi">मशीनी अनुवाद, समीक्षा जारी है।</p>
+<!-- @header:end -->
+<!-- @main:start -->
+<main id="contenu">
+  <div class="atalanta-zone" style="--atalanta-plate:url(/assets/atalanta/plate-44-encodeur.avif);">
+  <header class="atalanta-block" style="padding:32px 24px;">
+    <span class="corner tl"></span><span class="corner tr"></span><span class="corner bl"></span><span class="corner br"></span>
+    <span class="corner2 tl2"></span><span class="corner2 tr2"></span><span class="corner2 bl2"></span><span class="corner2 br2"></span>
+    <nav class="breadcrumb" aria-label="नेविगेशन पथ">
+      <a href="https://anibal-amiot.com/hi/">मुखपृष्ठ</a><span class="sep">/</span><a href="https://anibal-amiot.com/hi/tools/">उपकरण</a><span class="sep">/</span><span aria-current="page">एनकोडर</span>
+    </nav>
+    <h1>स्टेग्नोग्राफ़िक एनकोडर</h1>
+<!-- @langues:start — engendré depuis scripts/langues.js, ne pas éditer ici (voir scripts/build-header.js) -->
+<link rel="preload" href="../../assets/fonts/libelles/libelles-zh.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="../../assets/fonts/libelles/libelles-ja.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="../../assets/fonts/libelles/libelles-th.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="../../assets/fonts/libelles/libelles-ru.woff2" as="font" type="font/woff2" crossorigin>
+<p class="other-langs">अन्य भाषाएँ: <a href="https://anibal-amiot.com/encodeur.html" lang="fr">Français</a> · <a href="https://anibal-amiot.com/en/encoder/" lang="en">English</a> · <a href="https://anibal-amiot.com/es/codificador/" lang="es">Español</a> · <a href="https://anibal-amiot.com/th/encoder/" lang="th">ไทย</a> · <a href="https://anibal-amiot.com/zh/encoder/" lang="zh-Hans">简体中文</a> · <a href="https://anibal-amiot.com/ru/encoder/" lang="ru">Русский</a> · <a href="https://anibal-amiot.com/pt/codificador/" lang="pt-PT">Português</a></p>
+<!-- @langues:end -->
+    <p>संख्याओं के ग्रिड में संदेश छिपाएँ — दोहरा संदर्भ: अंख क्रॉस + जैक्वार्ड</p>
+    <p style="font-size:0.85rem;margin-top:6px;"><a href="../../carter-demo.html" style="color:var(--gold);text-decoration-color:rgba(201,161,90,.45);text-underline-offset:3px;" hreflang="fr">Carter Random का संवादात्मक डेमो देखें <span class="lien-langue">(फ़्रेंच में)</span></a> — ग्रिड का दृश्यांकन (कुंजी से व्युत्पन्न संदर्भ), मुक्त पहुँच में</p>
+  </header>
+  </div>
+
+
+  <div class="pro-body">
+    <div id="encProOnly">
+      <p id="encLoading">संदर्भ लोड हो रहे हैं…</p>
+
+      <div id="encApp" hidden>
+        <nav class="enc-nav" aria-label="एनकोडर के भाग">
+          <button type="button" class="active" data-tab="demo">⚡ डेमो</button>
+          <button type="button" data-tab="exchange">🔑 Exchange</button>
+          <button type="button" data-tab="encoder">📨 संदेश</button>
+          <button type="button" data-tab="decoder">🔓 डिक्रिप्ट</button>
+          <button type="button" data-tab="vault">💾 Vault</button>
+          <button type="button" data-tab="disk">🔒 एन्क्रिप्शन</button>
+          <button type="button" data-tab="referents">📐 संदर्भ</button>
+          <button type="button" data-tab="about">📖 परिचय</button>
+        </nav>
+
+        <!-- DÉMO -->
+        <div id="tab-demo" class="enc-tab active">
+          <div class="enc-card">
+            <h2>प्रदर्शन: संदेश ANIBALAMIOTX</h2>
+            <p class="enc-info-box"><b>ANIBALAMIOTX</b> को पहले XChaCha20-Poly1305 (256-बिट मास्टर कुंजी) से एन्क्रिप्ट किया जाता है, फिर सिफ़रटेक्स्ट को उन ब्लॉकों में बाँटा जाता है जिन्हें एक ही कुंजी 90×90 ग्रिड में «संदेश» ठहराती है — शेष अप्रभेद्य शोर है, उन «संरचित» ब्लॉकों समेत जो कुंजी के बिना «संदेश» ब्लॉकों से सांख्यिकीय रूप से समान हैं। गोपनीयता एन्क्रिप्शन से आती है; ज्यामिति केवल यह छिपाती है कि सिफ़रटेक्स्ट कहाँ है।</p>
+            <button type="button" class="enc-btn" id="btnRunDemo">प्रदर्शन चलाएँ</button>
+            <div id="demo-result" hidden>
+              <div class="enc-result-box" id="demo-msg"></div>
+              <div class="enc-info-box" id="demo-ks"></div>
+              <div id="grid-canvas-wrap"><canvas id="demo-canvas" role="img" aria-label="एन्कोडिंग ग्रिड"></canvas></div>
+            </div>
+          </div>
+        </div>
+
+        <!-- EXCHANGE -->
+        <div id="tab-exchange" class="enc-tab">
+          <div class="enc-card">
+            <h2>कुंजी विनिमय — प्रमाणित X25519 (तिहरा DH)</h2>
+            <p class="ref-note">दो संवादी बिना कोई रहस्य भेजे एक ही सत्र व्युत्पन्न करते हैं। व्युत्पत्ति में तीन Diffie-Hellman आते हैं: forward secrecy के लिए अस्थायी × अस्थायी, फिर हर ओर से अस्थायी × पहचान, जो दीर्घकालिक पहचानों को सत्र से बाँधता है। जो रिले अपनी अस्थायी कुंजियाँ बदल दे उसके पास दोनों निजी पहचानों में से कोई नहीं होती: वह कुंजी की गणना नहीं कर सकता। Python CLI वाला ही प्रोटोकॉल — यहाँ व्युत्पन्न सत्र और <code>secu-box exchange</code> से व्युत्पन्न सत्र एक ही कुंजी पर पहुँचते हैं।</p>
+            <div class="enc-info-box">
+              <b>आपकी रक्षा क्या करता है:</b> अलग माध्यम (वॉइस कॉल, भेंट) से उस पहचान-फ़िंगरप्रिंट का सत्यापन जिसे आपके संवादी का offer घोषित करता है। उसके बिना, आपके संवादी को ऐसे रिले से अलग करने वाला कुछ नहीं जो अपनी पहचान के साथ प्रस्तुत हो। व्युत्पत्ति के बाद दिखाई गई प्रमाणन-शृंखला, यदि फ़िंगरप्रिंट पहले नहीं मिलाया जा सका, तो सहायक के रूप में उपलब्ध रहती है।<br><br>
+              <b>आपकी पहचान के बारे में:</b> उसकी निजी कुंजी इस ब्राउज़र में उस रूप में रखी जाती है जिसे पृष्ठ का कोड पढ़ नहीं सकता — वह केवल उसका उपयोग व्युत्पत्ति के लिए कर सकता है। बदले में: उसका न बैकअप लिया जा सकता है, न किसी अन्य ब्राउज़र में ले जाया जा सकता है। साइट-डेटा मिटाने से वह, आपके संवादियों के जाने फ़िंगरप्रिंट सहित, सदा के लिए नष्ट हो जाती है। Python CLI की पहचान भी यहाँ आयात नहीं की जा सकती: हर पक्ष अपनी रखता है, जो दोनों के संवाद में बाधा नहीं।
+            </div>
+          </div>
+
+          <div class="enc-card">
+            <h2>चरण 0 — आपकी पहचान</h2>
+            <div id="sc-identity-box" class="enc-info-box">लोड हो रहा है…</div>
+            <button type="button" class="enc-btn" id="btnScCreateIdentity" hidden>मेरी पहचान बनाएँ</button>
+          </div>
+
+          <div class="enc-card">
+            <h2>चरण 1 — आपका offer</h2>
+            <button type="button" class="enc-btn" id="btnScGenerate">मेरा offer बनाएँ</button>
+            <div id="sc-my-key" hidden style="margin-top:12px">
+              <label class="enc-label" for="sc-my-pub">मेरा offer — पहचान ‖ अस्थायी, 128 hex अक्षर (अपने संवादी को भेजें)</label>
+              <textarea class="enc-textarea" id="sc-my-pub" readonly style="min-height:50px"></textarea>
+              <button type="button" class="enc-btn secondary" id="btnScCopyPub">कॉपी करें</button>
+            </div>
+          </div>
+
+          <div class="enc-card">
+            <h2>चरण 2 — आपके संवादी का offer</h2>
+            <label class="enc-label" for="sc-their-pub">प्राप्त offer (128 hex अक्षर)</label>
+            <input type="text" class="enc-input" id="sc-their-pub" placeholder="संवादी का offer चिपकाएँ">
+            <button type="button" class="enc-btn" id="btnScDerive">सत्र व्युत्पन्न करें</button>
+            <div id="sc-session-result" hidden style="margin-top:14px">
+              <div class="enc-result-box" id="sc-session-info"></div>
+              <p class="ref-note" style="margin-top:8px">सत्र-कुंजियाँ आपके ब्राउज़र (localStorage) में रखी जाती हैं। इतिहास मिटाना या निजी ब्राउज़िंग उन्हें हटा देता है। सर्वर को कोई डेटा नहीं भेजा जाता।</p>
+            </div>
+          </div>
+
+          <div class="enc-card">
+            <h2>सक्रिय सत्र</h2>
+            <div id="sc-active-session" class="enc-info-box">कोई सक्रिय सत्र नहीं। ऊपर सत्र व्युत्पन्न करें, या स्वतंत्र रूप से बनी कुंजियों के साथ «संदेश/डिक्रिप्ट» टैब का उपयोग करें।</div>
+            <button type="button" class="enc-btn secondary" id="btnScClearSession" hidden>सत्र मिटाएँ</button>
+          </div>
+        </div>
+
+        <!-- ENCODER -->
+        <div id="tab-encoder" class="enc-tab">
+          <div class="enc-card">
+            <h2>सक्रिय सत्र के साथ भेजें</h2>
+            <div id="enc-session-status" class="enc-info-box">कोई सक्रिय सत्र नहीं (Exchange टैब) — नीचे स्वतंत्र रूप से बनी कुंजियों के साथ एन्कोड करें।</div>
+            <label class="enc-label" for="enc-session-message">भेजने का संदेश</label>
+            <input type="text" class="enc-input" id="enc-session-message" placeholder="आपका संदेश यहाँ" maxlength="200">
+            <button type="button" class="enc-btn" id="btnEncodeSession">ग्रिड एन्कोड करें और डाउनलोड करें</button>
+            <div id="enc-session-result" hidden>
+              <div class="enc-info-box" id="enc-session-info"></div>
+            </div>
+          </div>
+          <div class="enc-card">
+            <h2>संदेश एन्कोड करें (स्वतंत्र कुंजी)</h2>
+            <label class="enc-label" for="enc-message">एन्कोड करने का संदेश</label>
+            <input type="text" class="enc-input" id="enc-message" placeholder="आपका संदेश यहाँ" maxlength="200">
+            <label class="enc-label" for="enc-variant">प्रकार</label>
+            <select class="enc-select" id="enc-variant"></select>
+            <button type="button" class="enc-btn" id="btnEncode">एन्कोड करें</button>
+            <div id="enc-result" hidden>
+              <div class="enc-info-box" id="enc-info"></div>
+              <div class="enc-row" style="margin-top:14px">
+                <div>
+                  <label class="enc-label" for="enc-key1">Carter मास्टर कुंजी</label>
+                  <textarea class="enc-textarea" id="enc-key1" readonly></textarea>
+                </div>
+                <div>
+                  <label class="enc-label" for="enc-grid-out">एन्कोड किया ग्रिड (CSV, पूर्वावलोकन)</label>
+                  <textarea class="enc-textarea" id="enc-grid-out" readonly></textarea>
+                </div>
+              </div>
+              <!-- Hors soutien-gate.js, volontairement (voir la même note sur
+                   btnVaultExport plus bas) : cette grille encode le message
+                   que LE VISITEUR a saisi ci-dessus, pas un motif que le site
+                   fabrique pour lui — la règle du soutien porte sur les
+                   sorties du système (SVG, broderie...), pas sur ce que le
+                   visiteur y dépose. Ne pas ajouter à GATED_BUTTON_IDS par
+                   souci d'uniformité sans repasser par cette distinction. -->
+              <button type="button" class="enc-btn" id="btnDownloadGrid">⬇ CSV ग्रिड डाउनलोड करें</button>
+            </div>
+          </div>
+
+          <div class="enc-card">
+            <h2>Carter ग्रिड (कुंजी से व्युत्पन्न व्याकरण)</h2>
+            <p class="ref-note">एक ही पासफ़्रेज़ HKDF-SHA256 से एन्क्रिप्शन-कुंजी और ग्रिड का व्याकरण (भूमिका — शुद्ध / संरचित / संदेश — और उसके हर ब्लॉक का रूप) व्युत्पन्न करता है — कुंजी के बाहर कोई स्थापन संग्रहीत नहीं होता। «संरचित» और «संदेश» ब्लॉक उसके बिना सांख्यिकीय रूप से अप्रभेद्य हैं। हर एन्कोडिंग एक यादृच्छिक <b>नमक</b> निकालती है, जो बाद में दिखाया जाता है: उसे पासफ़्रेज़ के साथ भेजें। वह रहस्य नहीं है और CSV में नहीं आता, पर उसके बिना ग्रिड बंद रहता है — और वही रोकता है कि सामान्य पासफ़्रेज़ों पर पहले से परिकलित तालिका सब उपयोगकर्ताओं के ग्रिड एक साथ खोल दे।</p>
+            <label class="enc-label" for="carter-passphrase">Carter पासफ़्रेज़</label>
+            <input type="password" class="enc-input" id="carter-passphrase" placeholder="Carter पासफ़्रेज़" autocomplete="off">
+            <label class="enc-label" for="carter-message">एन्कोड करने का संदेश</label>
+            <input type="text" class="enc-input" id="carter-message" placeholder="आपका संदेश यहाँ" maxlength="200">
+            <label class="enc-label" for="carter-variant">प्रकार</label>
+            <select class="enc-select" id="carter-variant"></select>
+            <button type="button" class="enc-btn" id="btnCarterEncode">एन्कोड करें और grille_carter.csv डाउनलोड करें</button>
+            <div id="carter-encode-result" hidden>
+              <div class="enc-info-box" id="carter-encode-info"></div>
+            </div>
+          </div>
+        </div>
+
+        <!-- DECODER -->
+        <div id="tab-decoder" class="enc-tab">
+          <div class="enc-card">
+            <h2>सक्रिय सत्र से डिक्रिप्ट करें</h2>
+            <div id="dec-session-status" class="enc-info-box">कोई सक्रिय सत्र नहीं (Exchange टैब)।</div>
+            <label class="enc-label" for="dec-session-grid">CSV ग्रिड (चिपकाएँ या लोड करें)</label>
+            <textarea class="enc-textarea" id="dec-session-grid" placeholder="1,23,5,14,2,..."></textarea>
+            <input type="file" class="enc-input" id="dec-session-file-grid" aria-label="फ़ाइल से CSV ग्रिड लोड करें" accept=".csv">
+            <button type="button" class="enc-btn" id="btnDecodeSession">डिक्रिप्ट करें</button>
+            <div id="dec-session-result" hidden>
+              <div class="enc-result-box" id="dec-session-msg"></div>
+            </div>
+          </div>
+          <div class="enc-card">
+            <h2>मैन्युअल कुंजी से डिकोड करें</h2>
+            <label class="enc-label" for="dec-grid">CSV ग्रिड (चिपकाएँ या लोड करें)</label>
+            <textarea class="enc-textarea" id="dec-grid" placeholder="1,23,5,14,2,..."></textarea>
+            <label class="enc-label" for="dec-masterkey">Carter मास्टर कुंजी (hex)</label>
+            <input type="text" class="enc-input" id="dec-masterkey" placeholder="मास्टर कुंजी (hex, 64 अक्षर)" autocomplete="off">
+            <label class="enc-label" for="dec-variant">प्रकार</label>
+            <select class="enc-select" id="dec-variant"></select>
+            <button type="button" class="enc-btn" id="btnDecode">डिकोड करें</button>
+            <div id="dec-result" hidden>
+              <div class="enc-result-box" id="dec-msg"></div>
+            </div>
+          </div>
+          <div class="enc-card">
+            <h2>फ़ाइल से लोड करें</h2>
+            <label class="enc-label" for="dec-file-grid">CSV ग्रिड फ़ाइल</label>
+            <input type="file" class="enc-input" id="dec-file-grid" accept=".csv">
+          </div>
+
+          <div class="enc-card">
+            <h2>Carter ग्रिड डिकोड करें</h2>
+            <label class="enc-label" for="carter-dec-passphrase">Carter पासफ़्रेज़</label>
+            <input type="password" class="enc-input" id="carter-dec-passphrase" placeholder="Carter पासफ़्रेज़" autocomplete="off">
+            <label class="enc-label" for="carter-dec-salt">ग्रिड का नमक (32 hex अक्षर, पासफ़्रेज़ के साथ भेजा गया)</label>
+            <input type="text" class="enc-input" id="carter-dec-salt" placeholder="सितंबर 2026 से पहले बने ग्रिड के लिए खाली छोड़ें" autocomplete="off">
+            <label class="enc-label" for="carter-dec-grid">CSV ग्रिड (चिपकाएँ या लोड करें)</label>
+            <textarea class="enc-textarea" id="carter-dec-grid" placeholder="1,23,5,14,2,..."></textarea>
+            <input type="file" class="enc-input" id="carter-dec-file-grid" aria-label="फ़ाइल से CSV ग्रिड लोड करें" accept=".csv">
+            <label class="enc-label" for="carter-dec-variant">प्रकार</label>
+            <select class="enc-select" id="carter-dec-variant"></select>
+            <button type="button" class="enc-btn" id="btnCarterDecode">डिकोड करें</button>
+            <div id="carter-dec-result" hidden>
+              <div class="enc-result-box" id="carter-dec-msg"></div>
+            </div>
+          </div>
+        </div>
+
+        <!-- VAULT -->
+        <div id="tab-vault" class="enc-tab">
+          <div class="enc-card">
+            <h2>एन्क्रिप्टेड vault — फ़ाइलें</h2>
+            <p class="ref-note">आपकी फ़ाइलें ब्राउज़र में एन्क्रिप्ट करता है (प्रति प्रविष्टि AES-256-GCM, एन्क्रिप्टेड मैनिफ़ेस्ट, वैश्विक HMAC-SHA256 — <code>vault_lib.py</code> से प्रेरित प्रारूप)। कोई फ़ाइल या पासफ़्रेज़ सर्वर को नहीं भेजा जाता।</p>
+            <div class="enc-info-box"><b>चेतावनी:</b> आपकी फ़ाइलें स्थानीय रूप से एन्क्रिप्ट होती हैं। अपना पासफ़्रेज़ सँभालकर रखें — उसके बिना फ़ाइलें अप्राप्य हैं। कुंजी-व्युत्पत्ति: PBKDF2-SHA256 (300 000 पुनरावृत्तियाँ), जो Python CLI के Argon2id से GPU/ASIC ब्रूट-फ़ोर्स के प्रति कम प्रतिरोधी है — उत्पादन में संवेदनशील उपयोग के लिए <code>secu-box vault</code> को प्राथमिकता दें (देखें परिचय)।</div>
+            <label class="enc-label" for="vault-passphrase">Vault का पासफ़्रेज़</label>
+            <input type="password" class="enc-input" id="vault-passphrase" placeholder="Vault का पासफ़्रेज़" autocomplete="off">
+            <div class="enc-row">
+              <button type="button" class="enc-btn" id="btnVaultNew">नया vault बनाएँ</button>
+              <button type="button" class="enc-btn secondary" id="btnVaultOpenPrompt">एक .sbvault फ़ाइल खोलें</button>
+            </div>
+            <input type="file" class="enc-input" id="vault-file-open" aria-label="खोलने की .sbvault फ़ाइल" accept=".sbvault" hidden>
+            <div id="vault-status" class="enc-info-box" style="margin-top:12px">कोई vault खुला नहीं।</div>
+          </div>
+
+          <div id="vault-app" hidden>
+            <div class="enc-card">
+              <h2>फ़ाइल जोड़ें</h2>
+              <input type="file" class="enc-input" id="vault-file-add" aria-label="vault में जोड़ने की फ़ाइल">
+              <button type="button" class="enc-btn" id="btnVaultAdd">एन्क्रिप्ट करें और जोड़ें</button>
+              <div class="disk-file-info" id="vault-add-info"></div>
+            </div>
+            <div class="enc-card">
+              <h2>Vault की सामग्री</h2>
+              <div id="vault-list"></div>
+            </div>
+            <div class="enc-card">
+              <h2>निर्यात</h2>
+              <!-- Hors soutien-gate.js, volontairement : ce fichier est le
+                   coffre chiffré du visiteur, avec SON mot de passe et SON
+                   contenu — pas une sortie que le système génère pour lui. La
+                   règle posée par Anibal : le soutien porte sur ce que
+                   l'outil fabrique (SVG, broderie...), pas sur ce que le
+                   visiteur y a déposé. Ne pas ajouter à GATED_BUTTON_IDS par
+                   souci d'uniformité sans repasser par cette distinction —
+                   même note sur btnDownloadGrid plus haut. -->
+              <button type="button" class="enc-btn" id="btnVaultExport">⬇ vault.sbvault डाउनलोड करें</button>
+            </div>
+          </div>
+        </div>
+
+        <!-- RÉFÉRENTS -->
+        <div id="tab-referents" class="enc-tab">
+          <div class="enc-card">
+            <h2>संदर्भ 256 — अंख क्रॉस की आकृतियों की तालिका</h2>
+            <p class="ref-note">256 भिन्न ज्यामितीय विन्यास: घूर्णन नहीं, बल्कि वे सभी रंगाइयाँ जो अंख क्रॉस की कसौटियाँ I से IV पूरी करती हैं (संपूर्ण गणना, हस्तता EGO/ALTER के अनुसार प्रति 128 — देखें लेख <i>The Ansate Cross</i>)। किसी खाने के स्थान देखने के लिए उस पर कर्सर ले जाएँ। ×2 रंग = 512 उपयोग-योग्य आकृतियाँ।</p>
+            <div class="ref-grid ref256-grid" id="ref256-display"></div>
+          </div>
+          <div class="enc-card">
+            <h2>संदर्भ 360 — जैक्वार्ड परतें</h2>
+            <p class="ref-note">60 छवियाँ × 6 स्तर = 360 परतें (15 परिवार × 4 प्रकृतियाँ)। हर परत एक 12×12 ब्लॉक में 8 पठन-स्थान चुनती है। (स्रोत SVG फ़ाइलों से <span id="ref360-count">—</span> आकृतियाँ निकाली गईं।)</p>
+            <div id="ref360-groups"></div>
+          </div>
+        </div>
+
+        <!-- À PROPOS -->
+        <div id="tab-about" class="enc-tab">
+          <div class="enc-card enc-about">
+            <h2>ज्यामितीय स्टेग्नोग्राफ़ी — पहले एन्क्रिप्ट, फिर छिपाएँ</h2>
+            <p>यह प्रणाली <i>La Livrée d'Hermès</i> (Anibal Edelberto Amiot, 2026) में विकसित अंकज्यामितीय रचनाओं का क्रिप्टोग्राफ़िक अनुप्रयोग है। बाह्य क्रिप्टोलॉजिकल ऑडिट (2026-09-10) के बाद वास्तुकला संशोधित की गई।</p>
+            <div class="enc-info-box">
+              <b>सिद्धांत:</b> संदेश पहले एन्क्रिप्ट होता है (XChaCha20-Poly1305), फिर सिफ़रटेक्स्ट संख्याओं के ग्रिड के ब्लॉकों में बाँटा जाता है — शेष एकसमान शोर है। गोपनीयता एन्क्रिप्शन से आती है; ज्यामिति केवल यह छिपाती है कि सिफ़रटेक्स्ट कहाँ है। कुंजी के बिना ग्रिड यादृच्छिक शोर से सांख्यिकीय रूप से अप्रभेद्य है: इसकी जाँच «डेमो» टैब में दिखाया χ² करता है, कोई दावा नहीं।<br><br>
+              <b>मास्टर कुंजी:</b> 256 बिट, यादृच्छिक रूप से बनी (या पासफ़्रेज़ या किसी Exchange सत्र से व्युत्पन्न)। एक ही कुंजी, HKDF-SHA256 से एन्क्रिप्शन-कुंजी और व्याकरण-कुंजी में व्युत्पन्न — ये दोनों उपयोग कभी एक ही कुंजी-सामग्री साझा नहीं करते।<br><br>
+              <b>व्याकरण:</b> व्याकरण-कुंजी ग्रिड के हर ब्लॉक को एक भूमिका (शुद्ध / संरचित / संदेश) और एक रूप देती है, जो संदर्भ 256 (अंख क्रॉस) या Carter-Random के लिए पुनः उत्पन्न 6×6 संदर्भ से लिए जाते हैं। «संरचित» और «संदेश» ब्लॉक कुंजी के बिना एक-दूसरे से सांख्यिकीय रूप से अप्रभेद्य हैं — वे ठीक इसी कारण से हैं, सामग्री ढोने के लिए नहीं।<br><br>
+              <b>प्रमाणन:</b> ग़लत कुंजी या डेटा प्रमाणन (Poly1305) पर स्पष्ट रूप से विफल होता है, कभी विश्वसनीय झूठे पठन के रूप में नहीं लौटाया जाता।<br><br>
+              <b>प्रकार:</b> Carter-256 (स्थिर अंख क्रॉस संदर्भ) और Carter-Random (कुंजी से पुनः उत्पन्न 6×6 संदर्भ) JavaScript में पोर्ट हैं और Python कोड के वेक्टरों के सामने सत्यापित हैं। उसी प्रणाली के अन्य प्रकार (Deniable, Carter-360, Carter-Mix, Carter-18, Carter-Hybrid) Python की ओर हैं पर अभी ब्राउज़र में पोर्ट नहीं हैं।
+            </div>
+            <div class="enc-info-box">
+              <b>Kerckhoffs:</b> प्रणाली Kerckhoffs के सिद्धांत (1883) का पालन करती है — एल्गोरिदम पूरी तरह सार्वजनिक है, रहस्य केवल कुंजियों पर और, वैकल्पिक रूप से, अनुकूलित संदर्भों पर टिका है।<br><br>
+              <b>पूर्ववर्ती पेटेंट:</b> <a href="https://patents.google.com/patent/FR2865054A1/fr" target="_blank" rel="noopener">FR2865054</a> (2004) — गणितीय संबंध से प्रतीकात्मक पैटर्न की स्वचालित रचना।<br><br>
+              <b>संपर्क:</b> anibaledel@gmail.com · <a href="https://anibal-amiot.com" target="_blank" rel="noopener">anibal-amiot.com</a> · Wikidata <a href="https://www.wikidata.org/wiki/Q141191562" target="_blank" rel="noopener">Q141191562</a>
+            </div>
+          </div>
+
+          <div class="enc-card enc-about">
+            <h2>SecuBox की वास्तुकला</h2>
+            <p>SecuBox पाँच स्वतंत्र घटकों को जोड़ता है, हर एक अपने टैबों में अलग से प्रलेखित और सत्यापित:</p>
+            <div class="enc-info-box">
+              <b>1. Exchange (X25519)</b> — Curve25519 वक्र पर तिहरे Diffie-Hellman से प्रमाणित कुंजी-विनिमय (इस ब्राउज़र की Web Crypto API में मूल रूप से उपलब्ध): forward secrecy के लिए अस्थायी × अस्थायी, फिर हर ओर से अस्थायी × पहचान, जो दीर्घकालिक पहचानों को सत्र से बाँधता है। पूरी प्रतिलिपि — चारों सार्वजनिक कुंजियों — पर HKDF-SHA256 सत्र-कुंजी व्युत्पन्न करता है। जो रिले अपनी अस्थायी कुंजियाँ बदले उसके पास दोनों निजी पहचानों में से कोई नहीं होती, अतः वह कुंजी की गणना नहीं कर सकता; प्रमाणन offer द्वारा घोषित पहचान-फ़िंगरप्रिंट के बाह्य-बैंड सत्यापन पर टिका है। अस्थायी निजी कुंजी व्युत्पत्ति के बाद नष्ट होती है। <b>Python CLI वाला ही प्रोटोकॉल</b>: यहाँ व्युत्पन्न सत्र और <code>secu-box exchange</code> से व्युत्पन्न सत्र एक ही कुंजी पर पहुँचते हैं — दोनों कार्यान्वयनों की क्रॉस-व्युत्पत्ति से सत्यापित। केवल पहचान स्वयं एक ओर से दूसरी ओर ले जाने योग्य नहीं है: CLI अपनी पहचान Argon2id से बचाता है, जो Web Crypto में नहीं है, और ब्राउज़र की पहचान निर्माण से ही निष्कर्षण-रहित है। इसलिए हर पक्ष अपनी रखता है।<br><br>
+              <b>2. संदेश / डिक्रिप्ट</b> — Carter ज्यामितीय स्टेग्नोग्राफ़ी (ऊपर देखें), जो सक्रिय Exchange सत्र से व्युत्पन्न मास्टर कुंजी, पासफ़्रेज़, या सीधे भरी कुंजी का उपयोग करती है।<br><br>
+              <b>3. Vault</b> — स्थानीय फ़ाइल एन्क्रिप्शन, प्रति प्रविष्टि AES-256-GCM, एन्क्रिप्टेड मैनिफ़ेस्ट, वैश्विक HMAC-SHA256 (<code>vault_lib.py</code> से प्रेरित वास्तुकला)।<br><br>
+              <b>4. फ़ाइल एन्क्रिप्शन</b> — कुंजी-विविधीकरण परत के रूप में ज्यामितीय SPN (Ref256+Ref360), प्रमाणित एन्क्रिप्शन परत के रूप में AES-256-GCM (देखें एन्क्रिप्शन टैब)।<br><br>
+              <b>5. संदर्भ 256 और 360</b> — ज्यामितीय आकृतियों की तालिकाएँ (अंख क्रॉस, जैक्वार्ड) जो ऊपर के घटकों को पोषित करती हैं।<br><br>
+              <b>एन्क्रिप्शन प्रतिस्थापनों पर टिप्पणी:</b> संदेश/डिक्रिप्ट घटक (2) शुद्ध JavaScript में XChaCha20-Poly1305 का उपयोग करता है, जो Python संदर्भ (<code>stegano/carter.py</code>, <code>stegano/carter_random.py</code>) के समान है और उसके वेक्टरों के सामने सत्यापित है — यहाँ अब कोई प्रतिस्थापन नहीं। Vault (3) और फ़ाइल एन्क्रिप्शन (4) ब्राउज़र के मूल AES-256-GCM पर रहते हैं, क्योंकि इन दोनों घटकों के लिए Web Crypto API XChaCha20-Poly1305 नहीं देती; गारंटी की वही श्रेणी (AEAD, 256 बिट, परखा हुआ मानक)। X25519 मूल रूप से और दोनों ओर समान रूप से कार्यान्वित है।<br><br>
+              <b>ज्ञात अंतर — Vault की कुंजी-व्युत्पत्ति:</b> संस्करण 1.2 से <code>vault_lib.py</code> अपनी आंतरिक कुंजी-व्युत्पत्ति के लिए PBKDF2 की जगह Argon2id (मेमोरी-कठिन, GPU/ASIC-प्रतिरोधी) का उपयोग करता है। ब्राउज़रों में Argon2id या scrypt मूल रूप से नहीं हैं — ऊपर के मामलों के विपरीत, बाह्य निर्भरता जोड़े बिना बदलने योग्य कोई Web Crypto समतुल्य नहीं। इसलिए इस पृष्ठ का Vault PBKDF2 (300 000 पुनरावृत्तियाँ) पर रहता है और इस कारण अपने Python समकक्ष से GPU/ASIC ब्रूट-फ़ोर्स के प्रति कम प्रतिरोधी है। उत्पादन में संवेदनशील उपयोग के लिए Python CLI (<code>secu-box vault</code>) को प्राथमिकता दें।<br><br>
+              <b>सामान्य चेतावनी:</b> SecuBox मौलिक ज्यामितीय रचनाओं पर आधारित एक प्रायोगिक प्रणाली है। क्रिप्टोग्राफ़िक परत (AES-256-GCM, X25519, HKDF, PBKDF2) मानक और परखी हुई है। ज्यामितीय परत (La Livrée d'Hermès) औपचारिक मूल्यांकन में है — एन्क्रिप्शन और डिक्रिप्ट टैबों में उल्लिखित 2026-09-10 का बाह्य क्रिप्टोलॉजिकल ऑडिट देखें।
+            </div>
+          </div>
+
+          <div class="license-footer">
+            SecuBox — स्रोत कोड: <a href="https://github.com/anibaledel/livreedhermes" target="_blank" rel="noopener">AGPL v3, व्यावसायिक लाइसेंस अनुरोध पर</a> ·
+            व्यावसायिक उपयोग: <a href="mailto:anibaledel@gmail.com">anibaledel@gmail.com</a> ·
+            एल्गोरिदम लेखक की एक तकनीकी टिप्पणी में वर्णित (पांडुलिपि, अप्रकाशित, DOI नहीं) ·
+            पेटेंट FR2865054 · Wikidata <a href="https://www.wikidata.org/wiki/Q141191562" target="_blank" rel="noopener">Q141191562</a>
+          </div>
+        </div>
+
+        <!-- CHIFFREMENT (Référent 256) -->
+        <div id="tab-disk" class="enc-tab">
+          <div id="disk-init-status" class="disk-status">क्रमचय-तालिका आरंभ हो रही है…</div>
+
+          <div id="disk-app" hidden>
+            <div class="enc-card">
+              <h2>संकर एन्क्रिप्शन — ज्यामितीय + AES-256-GCM</h2>
+              <p class="ref-note">बाह्य क्रिप्टोलॉजिकल ऑडिट के बाद दो परतों की वास्तुकला: एक ज्यामितीय परत (SPN Ref256+Ref360, GF(2⁸) S-बॉक्स, 4 चक्र) प्रति सेक्टर एक अद्वितीय सत्र-कुंजी व्युत्पन्न करती है — कुंजी-विविधीकरण, एन्क्रिप्शन स्वयं नहीं — फिर AES-256-GCM हर सेक्टर को अलग-अलग एन्क्रिप्ट और प्रमाणित करता है, और ऊपर से वैश्विक HMAC-SHA256 प्रमाणन। ग़लत पासफ़्रेज़ या बदली गई फ़ाइल पकड़ी जाती है, कभी मौन शोर के रूप में नहीं लौटाई जाती। ऊपर के स्टेग्नोग्राफ़ी उपकरण से भिन्न। पूरी तरह क्लाइंट-पक्ष में: पासफ़्रेज़ और फ़ाइलें ब्राउज़र से कभी बाहर नहीं जातीं।</p>
+              <label class="enc-label" for="disk-passphrase">पासफ़्रेज़</label>
+              <input type="password" class="enc-input" id="disk-passphrase" placeholder="आपका पासफ़्रेज़" autocomplete="off">
+              <p class="ref-note" style="margin-top:8px">एक बार दर्ज करें, नीचे के एन्क्रिप्ट और डिक्रिप्ट बटन सीधे उसका उपयोग करते हैं।</p>
+            </div>
+
+            <div class="enc-card">
+              <h2>फ़ाइल एन्क्रिप्ट करें</h2>
+              <label class="enc-label" for="disk-file-encrypt">एन्क्रिप्ट करने की फ़ाइल</label>
+              <input type="file" class="enc-input" id="disk-file-encrypt">
+              <div class="disk-file-info" id="disk-encrypt-info"></div>
+              <button type="button" class="enc-btn" id="btnDiskEncrypt">एन्क्रिप्ट करें →</button>
+              <div class="enc-progress" id="disk-encrypt-progress"><div class="enc-progress-bar" id="disk-encrypt-progress-bar"></div></div>
+            </div>
+
+            <div class="enc-card">
+              <h2>फ़ाइल डिक्रिप्ट करें</h2>
+              <label class="enc-label" for="disk-file-decrypt">डिक्रिप्ट करने की .lldh फ़ाइल</label>
+              <input type="file" class="enc-input" id="disk-file-decrypt" accept=".lldh">
+              <div class="disk-file-info" id="disk-decrypt-info"></div>
+              <button type="button" class="enc-btn" id="btnDiskDecrypt">डिक्रिप्ट करें →</button>
+              <div class="enc-progress" id="disk-decrypt-progress"><div class="enc-progress-bar" id="disk-decrypt-progress-bar"></div></div>
+              <p class="ref-note" style="margin-top:12px">ग़लत पासफ़्रेज़ या बदली गई फ़ाइल स्पष्ट त्रुटि (HMAC-SHA256 सत्यापन) उत्पन्न करती है, मौन शोर नहीं।</p>
+            </div>
+
+            <div class="enc-card">
+              <h2>सुरक्षा आँकड़े</h2>
+              <div class="disk-stats enc-info-box">
+                <div><b>ज्यामितीय परत (कुंजी-विविधीकरण)</b>: SPN Ref256+Ref360 — GF(2⁸) S-बॉक्स (max_DDT ≤ 4 सिद्ध, Nyberg 1994), Ref256 क्रमचय (12 288 विन्यास), MixBlock MDS (AES का ShiftRows+MixColumns, branch number ≥4), Ref360 क्रमचय (342 विन्यास), 4 चक्र — प्रति सेक्टर 256-बिट सत्र-कुंजी व्युत्पन्न करती है, स्वतंत्र एन्क्रिप्शन के रूप में दावा नहीं किया गया</div>
+                <div><b>मानक परत (गोपनीयता + अखंडता)</b>: प्रति सेक्टर AES-256-GCM, 128-बिट प्रमाणन-टैग — Python संदर्भ XChaCha20-Poly1305 (ब्राउज़रों की Web Crypto API में अनुपस्थित) का उपयोग करता है; यहाँ उसके स्थान पर AES-256-GCM, ब्राउज़र के मूल और परखे कार्यान्वयन के माध्यम से गारंटी की वही श्रेणी</div>
+                <div><b>कुंजी-व्युत्पत्ति</b>: PBKDF2-SHA256, 300 000 पुनरावृत्तियाँ — एक बार पासफ़्रेज़ → मास्टर कुंजी (पृष्ठ द्वारा प्रबंधित 128-बिट नमक), दूसरी बार मास्टर कुंजी → ज्यामितीय कुंजी (हर फ़ाइल का अपना 256-बिट नमक)</div>
+                <div><b>Nonce</b>: 192 बिट (प्रति फ़ाइल यादृच्छिक), HKDF-SHA256 से व्युत्पन्न प्रति सेक्टर भिन्न nonce</div>
+                <div><b>अखंडता</b>: प्रति सेक्टर AES-GCM टैग + वैश्विक HMAC-SHA256 (256 बिट) — किसी भी बदलाव या ग़लत पासफ़्रेज़ को पकड़ता है, कभी मौन शोर के रूप में नहीं लौटाता</div>
+              </div>
+            </div>
+
+            <div class="license-box">
+              <h4>लाइसेंस</h4>
+              <p>यह सॉफ़्टवेयर <a href="https://github.com/anibaledel/livreedhermes/blob/main/LICENSE" target="_blank" rel="noopener">GNU AGPL v3</a> के अंतर्गत वितरित है।</p>
+              <p>AGPL के दायित्वों के बिना उपयोग (उत्पाद में एकीकरण, रक्षा अनुप्रयोग, सशुल्क सेवा) के लिए व्यावसायिक लाइसेंस अनुरोध पर: <a href="mailto:anibaledel@gmail.com">anibaledel@gmail.com</a> — <a href="https://github.com/anibaledel/livreedhermes/blob/main/LICENSE-COMMERCIAL" target="_blank" rel="noopener">व्यावसायिक लाइसेंस</a> भी देखें।</p>
+              <p>एल्गोरिदम लेखक की एक तकनीकी टिप्पणी में वर्णित (पांडुलिपि, अप्रकाशित, DOI नहीं) · पूर्ववर्ती पेटेंट: <a href="https://patents.google.com/patent/FR2865054A1/fr" target="_blank" rel="noopener">FR2865054</a> · Wikidata <a href="https://www.wikidata.org/wiki/Q141191562" target="_blank" rel="noopener">Q141191562</a></p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <div class="iacr-mention">
+      <a href="https://anibal-amiot.com" target="_blank" rel="noopener">anibal-amiot.com</a> · Wikidata <a href="https://www.wikidata.org/wiki/Q141191562" target="_blank" rel="noopener">Q141191562</a> · पेटेंट FR2865054
+    </div>
+  </div>
+
+  </main>
+<!-- @main:end -->
+</div>
+
+<script src="../../assets/soutien-gate.js"></script>
+<script>
+(function(){
+  var b = document.getElementById('btnSoutienFooter');
+  if(b) b.addEventListener('click', function(){ if(window.SoutienGate) window.SoutienGate.showModal(); });
+})();
+</script>
+
+
+<!-- ============================================================
+     Encodeur stéganographique — la stéganographie Carter (js/carter-core.js)
+     est un port JS de stegano/carter.py et stegano/carter_random.py, vérifié
+     contre les vecteurs produits par le code Python (vectors/carter_v3.json).
+     Vault, Exchange et Chiffrement fichier restent des implémentations
+     indépendantes, propres à cette page. En accès libre : charge les
+     référents dès le chargement de la page.
+     ============================================================ -->
+<script type="module">
+import {
+  encode_carter, decode_carter, encode_carter_random, decode_carter_random,
+  carter256_find_grammar, carter_random_find_grammar, carter_random_positions,
+  carter256_positions, get_referent6x6, derive_sweep_index,
+  ROLE_PURE, ROLE_STRUCTURED, ROLE_MESSAGE, RANDOM_STEGANO_COLORS,
+  ALPHA_LEN, hexToBytes as carterHexToBytes,
+  bytesToHex as carterBytesToHex, hkdf_sha256, carter256_split,
+  CARTER_GRID, CARTER_BLOCK, CARTER_SIDE,
+} from '../../js/carter-core.js';
+
+  let REF256 = null, REF360 = null, REF256_V3 = null;
+
+  // Variantes Carter exposées dans l'interface — seules carter256 et
+  // carterrandom sont portées en JS (voir js/carter-core.js). Les six autres
+  // (Deniable, Carter-360, Carter-Mix, Carter-18, Carter-Hybrid) existent côté
+  // Python mais ne sont pas portées dans le navigateur (D4) : retirées d'ici,
+  // mentionnées une seule fois dans l'onglet À propos plutôt que rappelées à
+  // chaque entrée du sélecteur.
+  const CARTER_VARIANTS = [
+    { id: 'carter256',    label: 'Carter-256 — अंख क्रॉस संदर्भ (डिफ़ॉल्ट)' },
+    { id: 'carterrandom', label: 'Carter-Random — कुंजी से व्युत्पन्न यादृच्छिक संदर्भ' },
+  ];
+
+  async function carterEncodeByVariant(variant, message, masterKey){
+    if(variant === 'carter256') return encode_carter(message, masterKey, REF256_V3);
+    if(variant === 'carterrandom'){ const { grid } = await encode_carter_random(message, masterKey); return grid; }
+    throw new Error(`ब्राउज़र में प्रकार उपलब्ध नहीं: ${variant}।`);
+  }
+  async function carterDecodeByVariant(variant, grid, masterKey){
+    if(variant === 'carter256') return decode_carter(grid, masterKey, REF256_V3);
+    if(variant === 'carterrandom') return decode_carter_random(grid, masterKey);
+    throw new Error(`ब्राउज़र में प्रकार उपलब्ध नहीं: ${variant}।`);
+  }
+  function populateVariantSelect(selectEl){
+    selectEl.innerHTML = CARTER_VARIANTS.map(v => `<option value="${v.id}">${v.label}</option>`).join('');
+  }
+
+  function showTab(name, btnEl){
+    document.querySelectorAll('.enc-tab').forEach(t=>t.classList.remove('active'));
+    document.querySelectorAll('.enc-nav button').forEach(b=>b.classList.remove('active'));
+    document.getElementById('tab-'+name).classList.add('active');
+    if(btnEl) btnEl.classList.add('active');
+    if(name==='referents') renderReferents();
+  }
+
+  // ============================================================
+  // Stéganographie géométrique Carter — chiffrer puis dissimuler
+  // (stegano/carter.py, stegano/carter_random.py, portés en JS dans
+  // js/carter-core.js et vérifiés octet pour octet contre les vecteurs
+  // produits par le code Python — vectors/carter_v3.json). Une seule clé
+  // maître de 256 bits dérive, par HKDF-SHA256, la clé de chiffrement
+  // (XChaCha20-Poly1305) et la grammaire (rôle — pur / structuré / message —
+  // et forme de chacun des blocs de la grille) : aucune métadonnée de
+  // placement n'existe en dehors de la clé, et un bloc structuré est
+  // statistiquement indiscernable d'un bloc message sans elle.
+  // ============================================================
+
+  // Rôles par cellule — pour la seule visualisation (coloration de la
+  // grille) ; encode/decode réels passent entièrement par
+  // carterEncodeByVariant()/carterDecodeByVariant() ci-dessus, qui
+  // appellent directement js/carter-core.js. Aucune logique dupliquée ici :
+  // carter256_find_grammar()/carter_random_find_grammar() délèguent à la
+  // même recherche de grammaire que l'encodage réel.
+  async function computeCarterRoles(variant, masterKey){
+    if(variant === 'carter256'){
+      const { grammar_key } = await carter256_split(masterKey);
+      const { gkCtr, grammar } = await carter256_find_grammar(grammar_key, REF256_V3);
+      const roles = new Uint8Array(CARTER_GRID*CARTER_GRID).fill(ROLE_PURE);
+      grammar.blocks.forEach((g, i) => {
+        if(g.role === ROLE_PURE) return;
+        const br = Math.floor(i/CARTER_SIDE), bc = i%CARTER_SIDE;
+        for(const [gr, gc] of carter256_positions(br, bc, g, REF256_V3)) roles[gr*CARTER_GRID+gc] = g.role;
+      });
+      return roles;
+    }
+    if(variant === 'carterrandom'){
+      const { grammar_key } = await carter256_split(masterKey);
+      const { gkCtr, refIdx, metaMode, grammar } = await carter_random_find_grammar(grammar_key, CARTER_GRID);
+      if(metaMode) throw new Error('यह कुंजी मेटा (संकेंद्रित) मोड में व्याकरण व्युत्पन्न करती है, जो अभी JS में पोर्ट नहीं हुआ — दूसरी कुंजी से पुनः प्रयास करें।');
+      const ref = await get_referent6x6(refIdx);
+      const sweepOfColor = {};
+      for(const c of RANDOM_STEGANO_COLORS) sweepOfColor[c] = await derive_sweep_index(gkCtr, c);
+      const roles = new Uint8Array(CARTER_GRID*CARTER_GRID).fill(ROLE_PURE);
+      const nSide = CARTER_GRID/CARTER_BLOCK;
+      grammar.forEach((g, i) => {
+        if(g.role === ROLE_PURE) return;
+        const br = Math.floor(i/nSide), bc = i%nSide;
+        const form = ref[g.form_id];
+        const r0 = br*CARTER_BLOCK, c0 = bc*CARTER_BLOCK;
+        for(const [pr, pc] of carter_random_positions(form, sweepOfColor)){
+          const gr = r0+pr, gc = c0+pc;
+          if(gr<CARTER_GRID && gc<CARTER_GRID) roles[gr*CARTER_GRID+gc] = g.role;
+        }
+      });
+      return roles;
+    }
+    return null; // variante non visualisée (rôle par cellule non applicable/non porté)
+  }
+
+  function drawCarterGrid(grid, roles, canvasId){
+    const N = grid.length, cs = 8;
+    const canvas = document.getElementById(canvasId);
+    canvas.width = N*cs; canvas.height = N*cs;
+    const ctx = canvas.getContext('2d');
+    ctx.fillStyle = '#0a0a0a'; ctx.fillRect(0, 0, N*cs, N*cs);
+    for(let r=0;r<N;r++) for(let c=0;c<N;c++){
+      const role = roles ? roles[r*N+c] : ROLE_PURE;
+      if(role === ROLE_MESSAGE) ctx.fillStyle = 'rgba(224,38,27,0.85)';
+      else if(role === ROLE_STRUCTURED) ctx.fillStyle = 'rgba(201,161,90,0.65)';
+      else { const v = grid[r][c]; const g = Math.floor(40+v*1.4); ctx.fillStyle = `rgb(${g},${g},${g-6})`; }
+      ctx.fillRect(c*cs, r*cs, cs-1, cs-1);
+    }
+    ctx.strokeStyle = 'rgba(242,242,240,0.15)'; ctx.lineWidth = 0.5;
+    for(let b=0; b<=CARTER_SIDE; b++){
+      ctx.beginPath(); ctx.moveTo(b*CARTER_BLOCK*cs, 0); ctx.lineTo(b*CARTER_BLOCK*cs, N*cs); ctx.stroke();
+      ctx.beginPath(); ctx.moveTo(0, b*CARTER_BLOCK*cs); ctx.lineTo(N*cs, b*CARTER_BLOCK*cs); ctx.stroke();
+    }
+  }
+
+  // χ² des 44 symboles sur l'ensemble de la grille — le contrôle promis par
+  // l'article (« cherchez les cases, vous ne les trouverez pas ») : sous
+  // l'hypothèse nulle (grille indiscernable du bruit uniforme), la
+  // statistique suit une loi du χ² à 43 degrés de liberté. Pas un argument
+  // marketing : un χ² anormalement élevé indique un biais réel, à corriger.
+  function chiSquareUniform(grid){
+    const counts = new Array(ALPHA_LEN).fill(0);
+    let total = 0;
+    for(const row of grid) for(const v of row){ counts[v]++; total++; }
+    const expected = total/ALPHA_LEN;
+    let chi2 = 0;
+    for(const n of counts) chi2 += (n-expected)*(n-expected)/expected;
+    return { chi2, df: ALPHA_LEN-1, n: total };
+  }
+
+  let _lastGrid = null, _lastMasterKey = null, _lastVariant = null;
+
+  async function runDemo(){
+    if(!REF256_V3) return;
+    const msg = 'ANIBALAMIOTX';
+    const masterKey = crypto.getRandomValues(new Uint8Array(32));
+    const variant = 'carter256';
+    const grid = await carterEncodeByVariant(variant, msg, masterKey);
+    const decoded = await carterDecodeByVariant(variant, grid, masterKey);
+    const roles = await computeCarterRoles(variant, masterKey);
+    const nMsgCells = roles ? roles.reduce((s,r)=>s+(r===ROLE_MESSAGE?1:0),0) : 0;
+    const { chi2, df } = chiSquareUniform(grid);
+    _lastGrid = grid; _lastMasterKey = masterKey; _lastVariant = variant;
+    document.getElementById('demo-result').hidden = false;
+    document.getElementById('demo-msg').innerHTML =
+      `<div>एन्कोड किया संदेश: <span class="enc-msg">${msg}</span></div>
+       <div style="margin-top:6px">डिकोड: <span class="enc-msg">${decoded}</span> — समान: ${decoded===msg}</div>`;
+    document.getElementById('demo-ks').innerHTML =
+      `<b>Carter-256</b>, ग्रिड 90×90 (8 100 खाने) — एक ही 256-बिट मास्टर कुंजी एन्क्रिप्शन (XChaCha20-Poly1305) और ग्रिड का व्याकरण व्युत्पन्न करती है · 8 100 में से ${nMsgCells} खाने संदेश वहन करते हैं<br>
+       पूरे ग्रिड पर 44 प्रतीकों का χ²: <b>${chi2.toFixed(1)}</b> (${df} स्वातंत्र्य-कोटि) — एकसमान शोर से अप्रभेद्य ग्रिड ${df} के निकट χ² देता है।`;
+    drawCarterGrid(grid, roles, 'demo-canvas');
+  }
+
+  async function encodeMessage(){
+    if(!REF256_V3) return;
+    const infoEl = document.getElementById('enc-info');
+    const resultEl = document.getElementById('enc-result');
+    const msg = document.getElementById('enc-message').value.trim().toUpperCase();
+    if(!msg){ resultEl.hidden=false; infoEl.textContent='एक संदेश दर्ज करें।'; return; }
+    const variant = document.getElementById('enc-variant').value;
+    const masterKey = crypto.getRandomValues(new Uint8Array(32));
+    let grid;
+    try{
+      grid = await carterEncodeByVariant(variant, msg, masterKey);
+    }catch(e){
+      resultEl.hidden=false;
+      infoEl.textContent = 'त्रुटि: ' + e.message;
+      return;
+    }
+    _lastGrid = grid; _lastMasterKey = masterKey; _lastVariant = variant;
+    document.getElementById('enc-result').hidden=false;
+    document.getElementById('enc-info').innerHTML =
+      `संदेश «${msg}» एन्कोड हुआ — ग्रिड 90×90, प्रकार ${variant}।`;
+    document.getElementById('enc-key1').value = 'Carter मास्टर कुंजी (hex): ' + carterBytesToHex(masterKey);
+    const csvLines = grid.slice(0,5).map(r=>r.join(',')).join('\n')+'\n...';
+    document.getElementById('enc-grid-out').value = csvLines;
+  }
+  function gridToCsv(grid){ return grid.map(r=>r.join(',')).join('\n'); }
+  function downloadGrid(){
+    if(!_lastGrid) return;
+    const blob = new Blob([gridToCsv(_lastGrid)], {type:'text/csv'});
+    const a = document.createElement('a'); a.href = URL.createObjectURL(blob);
+    a.download = 'grille_steganographique.csv'; a.click();
+  }
+
+  async function decodeMessage(){
+    if(!REF256_V3) return;
+    const resultEl = document.getElementById('dec-msg');
+    const csvStr = document.getElementById('dec-grid').value.trim();
+    const keyHex = document.getElementById('dec-masterkey').value.trim();
+    const variant = document.getElementById('dec-variant').value;
+    if(!csvStr || !keyHex){ resultEl.textContent='ग्रिड और मास्टर कुंजी भरें।'; document.getElementById('dec-result').hidden=false; return; }
+    try{
+      const grid = csvStr.split('\n').map(r=>r.split(',').map(Number));
+      const masterKey = carterHexToBytes(keyHex);
+      const msg = await carterDecodeByVariant(variant, grid, masterKey);
+      document.getElementById('dec-result').hidden=false;
+      resultEl.innerHTML = `डिकोड किया संदेश: <span class="enc-msg">${msg}</span>`;
+    } catch(e){
+      document.getElementById('dec-result').hidden=false;
+      resultEl.textContent = 'त्रुटि: '+e.message;
+    }
+  }
+  function loadGridFile(input){
+    if(!input.files[0]) return;
+    const fr=new FileReader();
+    fr.onload=e=>{ document.getElementById('dec-grid').value=e.target.result; };
+    fr.readAsText(input.files[0]);
+  }
+
+  // ============================================================
+  // Exchange — échange de clés X25519 authentifié par triple DH, identique
+  // au protocole de secu_box.py. Une session dérivée ici et une session
+  // dérivée par la CLI Python aboutissent à la même clé.
+  //
+  // Un portage antérieur s'en tenait à un échange éphémère authentifié par
+  // comparaison vocale d'une chaîne (SAS), au motif que la CLI protège son
+  // identité exportée par Argon2id, absent de l'API Web Crypto. Ce motif
+  // confondait deux choses : Argon2id empêche de TRANSPORTER une identité
+  // entre la CLI et le navigateur, il n'empêche pas les deux implémentations
+  // de PARLER ensemble. Le protocole ne demande que X25519 et HKDF-SHA256,
+  // tous deux natifs ici. Chaque côté garde donc son identité propre, et
+  // l'échange fonctionne entre eux.
+  //
+  // La clé privée d'identité est un CryptoKey non extractible conservé dans
+  // IndexedDB : le code de la page ne peut pas la lire, seulement s'en
+  // servir pour dériver. Contrepartie assumée — elle ne peut pas être
+  // sauvegardée ni déplacée vers un autre navigateur ; perdre les données du
+  // site, c'est perdre l'identité et son fingerprint.
+
+  const SC_IDB_NAME = 'secubox-identity', SC_IDB_STORE = 'keys';
+  const SC_SESSION_INFO = 'SecuBox-Session-v2-3dh';
+  const SC_OFFER_SIZE = 64;   // 32 octets d'identité publique + 32 d'éphémère
+
+  function scIdbOpen(){
+    return new Promise((res, rej) => {
+      const r = indexedDB.open(SC_IDB_NAME, 1);
+      r.onupgradeneeded = () => r.result.createObjectStore(SC_IDB_STORE);
+      r.onsuccess = () => res(r.result);
+      r.onerror   = () => rej(r.error);
+    });
+  }
+  function scIdbTx(mode, fn){
+    return scIdbOpen().then(db => new Promise((res, rej) => {
+      const tx = db.transaction(SC_IDB_STORE, mode);
+      const rq = fn(tx.objectStore(SC_IDB_STORE));
+      rq.onsuccess = () => res(rq.result);
+      rq.onerror   = () => rej(rq.error);
+    }));
+  }
+
+  // Identité long terme : paire X25519 dont la privée n'est pas extractible.
+  async function scLoadIdentity(){
+    try { return await scIdbTx('readonly', st => st.get('identity')); }
+    catch(e){ return null; }
+  }
+  async function scCreateIdentity(){
+    const kp = await crypto.subtle.generateKey({name:'X25519'}, false, ['deriveBits']);
+    await scIdbTx('readwrite', st => st.put(kp, 'identity'));
+    return kp;
+  }
+  async function scIdentityPub(kp){
+    return new Uint8Array(await crypto.subtle.exportKey('raw', kp.publicKey));
+  }
+  async function scFingerprintOf(pubRaw){
+    const h = new Uint8Array(await crypto.subtle.digest('SHA-256', pubRaw));
+    return Array.from(h.slice(0,6)).map(b=>b.toString(16).padStart(2,'0')).join(':');
+  }
+
+  function scSplitOffer(raw){
+    if(raw.length !== SC_OFFER_SIZE)
+      throw new Error(`अमान्य offer: ${raw.length} बाइट, ${SC_OFFER_SIZE} अपेक्षित (पहचान ‖ अस्थायी)।`);
+    return [raw.slice(0,32), raw.slice(32)];
+  }
+  async function scOfferFingerprint(raw){
+    return scFingerprintOf(scSplitOffer(raw)[0]);
+  }
+
+  async function scDh(privKey, peerPubRaw){
+    const pub = await crypto.subtle.importKey('raw', peerPubRaw, {name:'X25519'}, false, []);
+    return new Uint8Array(await crypto.subtle.deriveBits({name:'X25519', public: pub}, privKey, 256));
+  }
+  function scConcat(...arrs){
+    const n = arrs.reduce((a,b)=>a+b.length, 0);
+    const out = new Uint8Array(n);
+    let o = 0;
+    for(const a of arrs){ out.set(a, o); o += a.length; }
+    return out;
+  }
+  async function scHkdf(ikm, saltStr, infoBytes, bits){
+    const k = await crypto.subtle.importKey('raw', ikm, 'HKDF', false, ['deriveBits']);
+    return new Uint8Array(await crypto.subtle.deriveBits(
+      {name:'HKDF', hash:'SHA-256',
+       salt: new TextEncoder().encode(saltStr), info: infoBytes}, k, bits));
+  }
+  // X25519 est nativement supporté par l'API Web Crypto de ce navigateur
+  // (vérifié) — pas de substitution nécessaire, contrairement à AES-256-GCM
+  // pour XChaCha20-Poly1305 ailleurs sur cette page.
+  // ============================================================
+  let scEphemeralKeyPair = null, scMyPubHex = null, scSession = null;
+
+  function scBytesToHex(bytes){ return Array.from(bytes).map(b=>b.toString(16).padStart(2,'0')).join(''); }
+  function scHexToBytes(hex){ const a = new Uint8Array(hex.length/2); for(let i=0;i<a.length;i++) a[i]=parseInt(hex.substr(i*2,2),16); return a; }
+  function scCompareBytes(a,b){ for(let i=0;i<a.length;i++){ if(a[i]!==b[i]) return a[i]-b[i]; } return 0; }
+
+  async function scGenerateEphemeralKeyPair(){
+    // extractable=false : ne s'applique qu'a la cle PRIVEE (la publique reste
+    // exportable par specification). La cle privee ephemere ne doit jamais
+    // pouvoir etre extraite par du code de la page.
+    const kp = await crypto.subtle.generateKey({name:'X25519'}, false, ['deriveBits']);
+    const pubRaw = await crypto.subtle.exportKey('raw', kp.publicKey);
+    return { keyPair: kp, publicHex: scBytesToHex(new Uint8Array(pubRaw)) };
+  }
+
+  // Dérivation de session — triple DH, port exact de secu_box.py::Session.derive.
+  //
+  //   DH_ee = ECDH(éphémère moi, éphémère pair)   → forward secrecy
+  //   DH_es = ECDH(éphémère moi, identité pair)   → authentifie le pair
+  //   DH_se = ECDH(identité moi, éphémère pair)   → m'authentifie auprès de lui
+  //
+  // Un relais qui substitue les clés éphémères ne possède aucune des deux
+  // identités privées : il ne peut calculer ni DH_es ni DH_se, donc pas la
+  // clé de session. L'authentification tient à la vérification hors bande du
+  // fingerprint d'identité annoncé par l'offer.
+  async function scDeriveSession(identityKp, myEphKp, theirOfferRaw){
+    const [theirId, theirEph] = scSplitOffer(theirOfferRaw);
+    const myId  = await scIdentityPub(identityKp);
+    const myEph = new Uint8Array(await crypto.subtle.exportKey('raw', myEphKp.publicKey));
+
+    if(scCompareBytes(myId, theirId) === 0)
+      throw new Error("Offer आपकी अपनी पहचान घोषित करता है: संदेश का प्रतिबिंब, या संवादी का ग़लत चयन।");
+
+    const dhEe = await scDh(myEphKp.privateKey,     theirEph);
+    const dhEs = await scDh(myEphKp.privateKey,     theirId);
+    const dhSe = await scDh(identityKp.privateKey,  theirEph);
+
+    // Ordre canonique dérivé des deux identités publiques : chez le pair,
+    // notre DH_es est son DH_se, et l'ordre les range identiquement.
+    const avant = scCompareBytes(myId, theirId) < 0;
+    const cross = avant ? scConcat(dhEs, dhSe) : scConcat(dhSe, dhEs);
+    const ids   = avant ? scConcat(myId, theirId) : scConcat(theirId, myId);
+    const ephs  = avant ? scConcat(myEph, theirEph) : scConcat(theirEph, myEph);
+
+    // Transcript complet dans info : les quatre clés publiques sont
+    // authentifiées par la clé dérivée. Les 32 premiers octets deviennent
+    // directement la clé maître Carter (masterKey) — plus de dérivation
+    // géométrique séparée (Clé B/C/2) : la grammaire de la grille est
+    // elle-même dérivée de cette clé maître par carter-core.js.
+    const km = await scHkdf(scConcat(dhEe, cross), SC_SESSION_INFO, scConcat(ids, ephs), 512);
+    const masterKey = km.slice(0,32);
+
+    // Dérivés du matériel HKDF, sous des libellés propres — jamais du secret
+    // ECDH brut, qui ne doit pas se retrouver engagé dans une valeur publiée.
+    const sessionId  = scBytesToHex(await scHkdf(km, SC_SESSION_INFO, new TextEncoder().encode('session-id'), 64));
+    const authString = Array.from(await scHkdf(km, SC_SESSION_INFO, new TextEncoder().encode('session-auth-string'), 128))
+      .map(b=>b.toString(16).padStart(2,'0')).join(':');
+
+    return { masterKeyHex: scBytesToHex(masterKey), sessionId, authString };
+  }
+
+  const SC_SESSION_KEY = 'secubox_session_v1';
+
+  function scSaveSession(session){
+    localStorage.setItem(SC_SESSION_KEY, JSON.stringify(session));
+    scSession = session;
+  }
+  function scLoadSession(){
+    try{
+      const raw = localStorage.getItem(SC_SESSION_KEY);
+      scSession = raw ? JSON.parse(raw) : null;
+    }catch(e){ scSession = null; }
+    return scSession;
+  }
+  function scClearSession(){
+    localStorage.removeItem(SC_SESSION_KEY);
+    scSession = null;
+  }
+
+  function scRefreshActiveSessionUI(){
+    const el = document.getElementById('sc-active-session');
+    const clearBtn = document.getElementById('btnScClearSession');
+    if(!el) return;
+    if(scSession){
+      el.innerHTML = `सक्रिय सत्र: <b>${scSession.sessionId}</b> (Carter-256, ग्रिड 90×90)`;
+      clearBtn.hidden = false;
+    }else{
+      el.textContent = 'कोई सक्रिय सत्र नहीं। ऊपर सत्र व्युत्पन्न करें, या स्वतंत्र रूप से बनी कुंजियों के साथ «संदेश/डिक्रिप्ट» टैब का उपयोग करें।';
+      clearBtn.hidden = true;
+    }
+    const decStatus = document.getElementById('dec-session-status');
+    if(decStatus){
+      decStatus.textContent = scSession
+        ? `सक्रिय सत्र: ${scSession.sessionId}`
+        : 'कोई सक्रिय सत्र नहीं (Exchange टैब)।';
+    }
+    const encStatus = document.getElementById('enc-session-status');
+    if(encStatus){
+      encStatus.textContent = scSession
+        ? `सक्रिय सत्र: ${scSession.sessionId} (Carter-256, ग्रिड 90×90)`
+        : 'कोई सक्रिय सत्र नहीं (Exchange टैब) — नीचे स्वतंत्र रूप से बनी कुंजियों के साथ एन्कोड करें।';
+    }
+  }
+
+  async function onEncodeSession(){
+    const infoEl = document.getElementById('enc-session-info');
+    const resultBox = document.getElementById('enc-session-result');
+    if(!REF256_V3) return;
+    if(!scSession){ resultBox.hidden=false; infoEl.textContent = 'पहले एक सत्र व्युत्पन्न करें (Exchange टैब)।'; return; }
+    const msg = document.getElementById('enc-session-message').value.trim().toUpperCase();
+    if(!msg){ resultBox.hidden=false; infoEl.textContent = 'एक संदेश दर्ज करें।'; return; }
+    try{
+      const masterKey = carterHexToBytes(scSession.masterKeyHex);
+      const grid = await carterEncodeByVariant('carter256', msg, masterKey);
+      const blob = new Blob([gridToCsv(grid)], {type:'text/csv'});
+      const a = document.createElement('a');
+      a.href = URL.createObjectURL(blob);
+      a.download = `grille_${scSession.sessionId.slice(0,8)}.csv`;
+      a.click();
+      resultBox.hidden = false;
+      infoEl.innerHTML = `«${msg}» एन्कोड और डाउनलोड हुआ — grille_${scSession.sessionId.slice(0,8)}.csv`;
+    }catch(e){
+      resultBox.hidden = false;
+      infoEl.textContent = 'त्रुटि: ' + e.message;
+    }
+  }
+
+  let scIdentity = null;
+
+  async function scEnsureIdentity(){
+    if(scIdentity) return scIdentity;
+    scIdentity = await scLoadIdentity();
+    return scIdentity;
+  }
+
+  async function scRefreshIdentityUI(){
+    const box = document.getElementById('sc-identity-box');
+    const btn = document.getElementById('btnScCreateIdentity');
+    const kp  = await scEnsureIdentity();
+    if(!kp){
+      box.innerHTML = "इस ब्राउज़र में कोई पहचान नहीं। किसी भी विनिमय से पहले एक बनाएँ: वही आपके सत्रों को प्रमाणित करती है।";
+      btn.hidden = false;
+      return null;
+    }
+    const pub = await scIdentityPub(kp);
+    box.innerHTML = `आपकी पहचान का फ़िंगरप्रिंट: <b>${await scFingerprintOf(pub)}</b><br>`
+      + `सार्वजनिक कुंजी: <span style="word-break:break-all">${scBytesToHex(pub)}</span><br>`
+      + `इसे अपने संवादियों को सुरक्षित माध्यम से दें — वे इसे उस offer से मिलाएँगे जो आप उन्हें भेजेंगे।`;
+    btn.hidden = true;
+    return kp;
+  }
+
+  async function onScCreateIdentity(){
+    if(await scEnsureIdentity()) return;
+    scIdentity = await scCreateIdentity();
+    await scRefreshIdentityUI();
+  }
+
+  async function onScGenerate(){
+    const idKp = await scRefreshIdentityUI();
+    if(!idKp){
+      document.getElementById('sc-my-key').hidden = true;
+      return;
+    }
+    const kp = await scGenerateEphemeralKeyPair();
+    scEphemeralKeyPair = kp.keyPair;
+    const offer = scConcat(await scIdentityPub(idKp), scHexToBytes(kp.publicHex));
+    scMyPubHex = scBytesToHex(offer);
+    document.getElementById('sc-my-key').hidden = false;
+    document.getElementById('sc-my-pub').value = scMyPubHex;
+  }
+
+  async function onScCopyPub(){
+    if(!scMyPubHex) return;
+    try{ await navigator.clipboard.writeText(scMyPubHex); }catch(e){}
+  }
+
+  async function onScDerive(){
+    const resultEl = document.getElementById('sc-session-info');
+    const resultBox = document.getElementById('sc-session-result');
+    if(!REF256) return;
+    const idKp = await scEnsureIdentity();
+    if(!idKp){ resultBox.hidden=false; resultEl.textContent = "पहले अपनी पहचान बनाएँ (चरण 0)।"; return; }
+    if(!scEphemeralKeyPair){ resultBox.hidden=false; resultEl.textContent = 'व्युत्पन्न करने से पहले अपना offer बनाएँ (चरण 1)।'; return; }
+    const theirOfferHex = document.getElementById('sc-their-pub').value.trim().toLowerCase();
+    if(!/^[0-9a-f]{128}$/.test(theirOfferHex)){ resultBox.hidden=false; resultEl.textContent = "अमान्य offer: 128 हेक्साडेसिमल अक्षर अपेक्षित (पहचान ‖ अस्थायी)।"; return; }
+    try{
+      const theirOffer = scHexToBytes(theirOfferHex);
+      const fp = await scOfferFingerprint(theirOffer);
+      if(!confirm(`Offer फ़िंगरप्रिंट घोषित करता है:\n\n${fp}\n\nइसे उससे मिलाएँ जो आपके संवादी ने आपको दूसरे माध्यम से दिया। यदि भिन्न हों, तो कोई बीच में घुस रहा है।\n\nक्या मेल खाता है?`)){
+        resultBox.hidden = false;
+        resultEl.textContent = 'विनिमय बाधित — सत्र व्युत्पन्न नहीं हुआ।';
+        return;
+      }
+      const session = await scDeriveSession(idKp, scEphemeralKeyPair, theirOffer);
+      scSaveSession(session);
+      resultBox.hidden = false;
+      resultEl.innerHTML = `सत्र व्युत्पन्न ✓<br>सत्र ID: <b>${session.sessionId}</b><br>`
+        + `तिहरे DH से प्रमाणित — पहचान <b>${fp}</b> इस सत्र से बँधी है।<br>`
+        + `प्रमाणन-शृंखला (सहायक, यदि फ़िंगरप्रिंट पहले सत्यापित न हो सका):<br>`
+        + `<b style="word-break:break-all">${session.authString}</b><br>`
+        + `Forward secrecy: अस्थायी कुंजी नष्ट ✓`;
+      scEphemeralKeyPair = null; scMyPubHex = null;
+      document.getElementById('sc-my-key').hidden = true;
+      scRefreshActiveSessionUI();
+    }catch(e){
+      resultBox.hidden = false;
+      resultEl.textContent = 'त्रुटि: ' + e.message;
+    }
+  }
+
+  function onScClearSession(){
+    scClearSession();
+    scRefreshActiveSessionUI();
+  }
+
+  async function onDecodeSession(){
+    const statusEl = document.getElementById('dec-session-status');
+    const resultEl = document.getElementById('dec-session-msg');
+    const resultBox = document.getElementById('dec-session-result');
+    if(!REF256_V3) return;
+    if(!scSession){ statusEl.textContent = 'कोई सक्रिय सत्र नहीं (Exchange टैब)।'; return; }
+    const csvStr = document.getElementById('dec-session-grid').value.trim();
+    if(!csvStr){ resultBox.hidden=false; resultEl.textContent = 'CSV ग्रिड चिपकाएँ या लोड करें।'; return; }
+    try{
+      const grid = csvStr.split('\n').map(r=>r.split(',').map(Number));
+      const masterKey = carterHexToBytes(scSession.masterKeyHex);
+      const msg = await carterDecodeByVariant('carter256', grid, masterKey);
+      resultBox.hidden = false;
+      resultEl.innerHTML = `डिकोड किया संदेश: <span class="enc-msg">${msg}</span>`;
+    }catch(e){
+      resultBox.hidden = false;
+      resultEl.textContent = 'ग़लत कुंजी या दूषित ग्रिड: ' + e.message;
+    }
+  }
+
+  // Couche de confort passphrase → clé maître (PBKDF2-SHA256, 300 000
+  // itérations), indépendante de la variante Carter choisie ci-dessous —
+  // voir la note d'audit 2026-09-10 sur le sel : tiré au hasard à chaque
+  // encodage, transmis avec la passphrase, jamais écrit dans le CSV.
+  const CARTER_SALT_BYTES = 16;
+  const CARTER_LEGACY_SALT = 'SecuBox-Carter-KDF-v1';
+  async function carterDeriveMasterKey(passphrase, salt){
+    const saltBytes = salt && salt.length ? salt : new TextEncoder().encode(CARTER_LEGACY_SALT);
+    const keyMat = await crypto.subtle.importKey('raw', new TextEncoder().encode(passphrase), {name:'PBKDF2'}, false, ['deriveBits']);
+    const bits = await crypto.subtle.deriveBits({name:'PBKDF2', salt: saltBytes, iterations:300000, hash:'SHA-256'}, keyMat, 256);
+    return new Uint8Array(bits);
+  }
+  function carterNewSalt(){ return crypto.getRandomValues(new Uint8Array(CARTER_SALT_BYTES)); }
+  function carterSaltToHex(b){ return Array.from(b).map(x=>x.toString(16).padStart(2,'0')).join(''); }
+  function carterSaltFromHex(hex){
+    const h = hex.trim().toLowerCase().replace(/[^0-9a-f]/g,'');
+    if(!h) return null;
+    if(h.length !== CARTER_SALT_BYTES*2) throw new Error(`अमान्य नमक: ${CARTER_SALT_BYTES*2} हेक्साडेसिमल अक्षर अपेक्षित।`);
+    const a = new Uint8Array(CARTER_SALT_BYTES);
+    for(let i=0;i<a.length;i++) a[i] = parseInt(h.substr(i*2,2),16);
+    return a;
+  }
+
+  async function onCarterEncode(){
+    const infoEl = document.getElementById('carter-encode-info');
+    const resultBox = document.getElementById('carter-encode-result');
+    if(!REF256_V3) return;
+    const pass = document.getElementById('carter-passphrase').value;
+    if(!pass){ resultBox.hidden=false; infoEl.textContent = 'Carter पासफ़्रेज़ दर्ज करें।'; return; }
+    const msg = document.getElementById('carter-message').value.trim().toUpperCase();
+    if(!msg){ resultBox.hidden=false; infoEl.textContent = 'एक संदेश दर्ज करें।'; return; }
+    const variant = document.getElementById('carter-variant').value;
+    try{
+      const salt = carterNewSalt();
+      const saltHex = carterSaltToHex(salt);
+      const masterKey = await carterDeriveMasterKey(pass, salt);
+      const grid = await carterEncodeByVariant(variant, msg, masterKey);
+      const blob = new Blob([gridToCsv(grid)], {type:'text/csv'});
+      const a = document.createElement('a');
+      a.href = URL.createObjectURL(blob);
+      a.download = 'grille_carter.csv';
+      a.click();
+      resultBox.hidden = false;
+      infoEl.innerHTML = `«${msg}» एन्कोड और डाउनलोड हुआ — grille_carter.csv (प्रकार ${variant})।<br><br><b>इस ग्रिड का नमक:</b><br><b style="word-break:break-all">${saltHex}</b><br>इसे प्राप्तकर्ता को <b>पासफ़्रेज़ के साथ</b>, उसी बाह्य-बैंड माध्यम से भेजें। वह रहस्य नहीं है और CSV में नहीं आता — उसे वहाँ लिखना एन्क्रिप्टेड सामग्री का संकेत देगा। उसके बिना ग्रिड अपठनीय है; वह इसी ग्रिड का है और हर एन्कोडिंग पर बदलता है।`;
+    }catch(e){
+      resultBox.hidden = false;
+      infoEl.textContent = 'त्रुटि: ' + e.message;
+    }
+  }
+
+  async function onCarterDecode(){
+    const resultEl = document.getElementById('carter-dec-msg');
+    const resultBox = document.getElementById('carter-dec-result');
+    if(!REF256_V3) return;
+    const pass = document.getElementById('carter-dec-passphrase').value;
+    if(!pass){ resultBox.hidden=false; resultEl.textContent = 'Carter पासफ़्रेज़ दर्ज करें।'; return; }
+    const csvStr = document.getElementById('carter-dec-grid').value.trim();
+    if(!csvStr){ resultBox.hidden=false; resultEl.textContent = 'CSV ग्रिड चिपकाएँ या लोड करें।'; return; }
+    const variant = document.getElementById('carter-dec-variant').value;
+    try{
+      const grid = csvStr.split('\n').map(r=>r.split(',').map(Number));
+      const salt = carterSaltFromHex(document.getElementById('carter-dec-salt').value);
+      const masterKey = await carterDeriveMasterKey(pass, salt);
+      const msg = await carterDecodeByVariant(variant, grid, masterKey);
+      resultBox.hidden = false;
+      resultEl.innerHTML = `डिकोड किया संदेश: <span class="enc-msg">${msg}</span>`;
+    }catch(e){
+      resultBox.hidden = false;
+      resultEl.textContent = 'ग़लत कुंजी या दूषित ग्रिड: ' + e.message;
+    }
+  }
+
+  // ============================================================
+  // Vault v1.1 — coffre de fichiers chiffrés (vault_lib.py porté en JS)
+  // Corrections d'audit portées depuis vault_lib.py v1.1 (2026-09-10) :
+  //   [A1] Taille manifest bornée (MAX_MANIFEST_SIZE) avant déchiffrement.
+  //   [A2] Taille et nombre d'entrées bornés (MAX_ENTRY_SIZE/MAX_ENTRIES).
+  //   [A4] Clé MAC dédiée dérivée par HKDF — master_key jamais réutilisée
+  //        directement pour l'intégrité (séparation des usages de clé).
+  //   [A5] En-tête versionné : magic "SBVT" + version + identifiant d'algo.
+  // [A3] (XChaCha20 réel à nonce 24 octets) ne s'applique pas ici : cette
+  // page utilise déjà AES-256-GCM (nonce 12 octets, natif Web Crypto) à la
+  // place de XChaCha20-Poly1305, substitution indépendante de la taille de
+  // nonce choisie côté Python — voir la note en tête de page.
+  // Format .sbvault : [4B magic "SBVT"][1B version][1B algo][2B réservés]
+  // [32B salt][4B taille manifest][manifest chiffré][entrées chiffrées,
+  // chacune [4B taille][données]][32B HMAC-SHA256 (clé dédiée)].
+  // Clé maître : PBKDF2-SHA256(passphrase, 'SecuBox-Vault-KDF-v1', 300000,
+  // 32) — sel fixe applicatif (pas aléatoire) : même mécanisme que
+  // secu_box_cli.py::_vault_key(), qui permet de rouvrir le même vault avec
+  // la seule passphrase, sans avoir à conserver un sel séparé. Manifest,
+  // entrées et MAC ont chacun leur propre clé dérivée par HKDF-SHA256
+  // depuis le sel interne du vault (aléatoire, embarqué dans le fichier).
+  //
+  // KDF : PBKDF2-SHA256 (300 000 itérations) — WebCrypto natif.
+  // Note : vault_lib.py v1.2 utilise Argon2id (memory-hard, GPU-resistant).
+  // WebCrypto n'expose pas d'équivalent natif Argon2id ou scrypt.
+  // Pour une utilisation sensible en production, préférer la CLI Python.
+  // ============================================================
+  const VAULT_MAGIC = new Uint8Array([0x53,0x42,0x56,0x54]); // "SBVT"
+  const VAULT_VERSION = 2;        // v2 : PBKDF2 salé par le sel du vault
+  const VAULT_VERSION_LEGACY = 1; // v1 : lecture seule (sel applicatif fixe)
+  const VAULT_ALG_AESGCM = 2; // convention propre à cette page (1 = xchacha20 côté Python, non utilisé ici)
+  const VAULT_HEADER_SIZE = 4+1+1+2+32; // magic+version+algo+réservés+salt
+  const VAULT_MAX_MANIFEST_SIZE = 64*1024*1024;   // 64 Mo
+  const VAULT_MAX_ENTRY_SIZE    = 512*1024*1024;  // 512 Mo
+  const VAULT_MAX_ENTRIES       = 65536;
+
+  // CORRECTIF AUDIT : la v1 dérivait la clé maître avec un libellé applicatif
+  // FIXE, identique pour tous les vaults et tous les utilisateurs. Les 300 000
+  // itérations ne coûtaient donc qu'une fois à un attaquant : une seule table
+  // précalculée passphrase -> clé maître ouvrait n'importe quel vault. Le
+  // format embarquait pourtant déjà un sel aléatoire de 32 octets dans son
+  // en-tête (offset 8), utilisé pour les sous-clés HKDF ; la v2 s'en sert
+  // aussi pour PBKDF2, ce qui rend tout précalcul propre à un seul fichier.
+  // Aucun sel à conserver à part : il reste lu dans l'en-tête du vault.
+  async function vaultDeriveMasterKey(passphrase, salt){
+    if(!(salt instanceof Uint8Array) || salt.length !== 32){
+      throw new Error('अमान्य vault नमक।');
+    }
+    const keyMat = await crypto.subtle.importKey('raw', new TextEncoder().encode(passphrase), {name:'PBKDF2'}, false, ['deriveBits']);
+    const bits = await crypto.subtle.deriveBits({name:'PBKDF2', salt, iterations:300000, hash:'SHA-256'}, keyMat, 256);
+    return new Uint8Array(bits);
+  }
+  // Vaults v1 déjà créés : même dérivation qu'avant, en lecture seule. Un
+  // vault v1 rouvert est ré-exporté en v2 (donc salé) au prochain export.
+  async function vaultDeriveMasterKeyLegacy(passphrase){
+    const keyMat = await crypto.subtle.importKey('raw', new TextEncoder().encode(passphrase), {name:'PBKDF2'}, false, ['deriveBits']);
+    const bits = await crypto.subtle.deriveBits({name:'PBKDF2', salt: new TextEncoder().encode('SecuBox-Vault-KDF-v1'), iterations:300000, hash:'SHA-256'}, keyMat, 256);
+    return new Uint8Array(bits);
+  }
+  // Sel d'un vault existant, lu avant toute dérivation.
+  function vaultReadHeader(bytes){
+    if(bytes.length < VAULT_HEADER_SIZE + 4 + 32) throw new Error('Vault बहुत छोटा या दूषित।');
+    for(let i=0;i<4;i++){ if(bytes[i] !== VAULT_MAGIC[i]) throw new Error('फ़ाइल पहचानी नहीं गई (अमान्य magic)।'); }
+    const version = bytes[4];
+    if(version !== VAULT_VERSION && version !== VAULT_VERSION_LEGACY){
+      throw new Error(`संस्करण ${version} समर्थित नहीं (अपेक्षित ${VAULT_VERSION_LEGACY} या ${VAULT_VERSION})।`);
+    }
+    return { version, algo: bytes[5], salt: bytes.slice(8, 8+32) };
+  }
+  async function vaultDeriveSubKey(masterKey, salt, infoStr){
+    const keyMaterial = await crypto.subtle.importKey('raw', masterKey, 'HKDF', false, ['deriveBits']);
+    const bits = await crypto.subtle.deriveBits({name:'HKDF', hash:'SHA-256', salt, info: new TextEncoder().encode(infoStr)}, keyMaterial, 256);
+    return new Uint8Array(bits);
+  }
+  function vaultEntryKey(masterKey, entryName, salt){ return vaultDeriveSubKey(masterKey, salt, `SecuBox-Vault-Entry-v1:${entryName}`); }
+  function vaultManifestKey(masterKey, salt){ return vaultDeriveSubKey(masterKey, salt, 'SecuBox-Vault-Manifest-v1'); }
+  function vaultMacKey(masterKey, salt){ return vaultDeriveSubKey(masterKey, salt, 'SecuBox-Vault-MAC-v1'); }
+
+  async function vaultEnc(data, keyBytes, aad){
+    const key = await crypto.subtle.importKey('raw', keyBytes, {name:'AES-GCM'}, false, ['encrypt']);
+    const nonce = crypto.getRandomValues(new Uint8Array(12));
+    const ctBuf = await crypto.subtle.encrypt({name:'AES-GCM', iv:nonce, additionalData:aad, tagLength:128}, key, data);
+    const out = new Uint8Array(12+ctBuf.byteLength);
+    out.set(nonce,0); out.set(new Uint8Array(ctBuf),12);
+    return out;
+  }
+  async function vaultDec(data, keyBytes, aad){
+    const nonce = data.slice(0,12);
+    const ct = data.slice(12);
+    const key = await crypto.subtle.importKey('raw', keyBytes, {name:'AES-GCM'}, false, ['decrypt']);
+    const ptBuf = await crypto.subtle.decrypt({name:'AES-GCM', iv:nonce, additionalData:aad, tagLength:128}, key, ct);
+    return new Uint8Array(ptBuf);
+  }
+  async function vaultHmac(key, data){
+    const k = await crypto.subtle.importKey('raw', key, {name:'HMAC', hash:'SHA-256'}, false, ['sign']);
+    return new Uint8Array(await crypto.subtle.sign('HMAC', k, data));
+  }
+  function vaultTimingSafeEqual(a,b){
+    if(a.length!==b.length) return false;
+    let d=0; for(let i=0;i<a.length;i++) d|=a[i]^b[i];
+    return d===0;
+  }
+  async function vaultSha256Hex(data){
+    const h = new Uint8Array(await crypto.subtle.digest('SHA-256', data));
+    return Array.from(h).map(b=>b.toString(16).padStart(2,'0')).join('');
+  }
+
+  class Vault{
+    constructor(masterKey, salt, entries){
+      this.masterKey = masterKey;
+      this.salt = salt;
+      this.entries = entries; // Map<name, {data:Uint8Array, sha256:hex, size:number}>
+    }
+    static create(masterKey, salt){
+      // Le sel doit être celui qui a servi à dériver masterKey (cf. onVaultNew).
+      return new Vault(masterKey, salt || crypto.getRandomValues(new Uint8Array(32)), new Map());
+    }
+    static async open(bytes, masterKey){
+      if(bytes.length < VAULT_HEADER_SIZE + 4 + 32) throw new Error('Vault बहुत छोटा या दूषित।');
+      for(let i=0;i<4;i++){ if(bytes[i] !== VAULT_MAGIC[i]) throw new Error('फ़ाइल पहचानी नहीं गई (अमान्य magic)।'); }
+      const { algo, salt } = vaultReadHeader(bytes);
+      if(algo !== VAULT_ALG_AESGCM) throw new Error(`एल्गोरिदम ${algo} इस पृष्ठ पर समर्थित नहीं (अपेक्षित AES-256-GCM)।`);
+      const macKey = await vaultMacKey(masterKey, salt);
+      const macRecv = bytes.slice(bytes.length-32);
+      const payload = bytes.slice(0, bytes.length-32);
+      const macCalc = await vaultHmac(macKey, payload);
+      if(!vaultTimingSafeEqual(macRecv, macCalc)) throw new Error('Vault दूषित या पासफ़्रेज़ ग़लत।');
+
+      const rest = payload.slice(VAULT_HEADER_SIZE);
+      if(rest.length < 4) throw new Error('Vault कटा हुआ (मैनिफ़ेस्ट हेडर अनुपस्थित)।');
+      const mkey = await vaultManifestKey(masterKey, salt);
+      const manifestSize = new DataView(rest.buffer, rest.byteOffset, 4).getUint32(0, false);
+      if(manifestSize > VAULT_MAX_MANIFEST_SIZE) throw new Error(`मैनिफ़ेस्ट बहुत बड़ा: ${manifestSize} > ${VAULT_MAX_MANIFEST_SIZE} — vault जाली या दूषित।`);
+      if(rest.length < 4+manifestSize) throw new Error('मैनिफ़ेस्ट कटा हुआ।');
+      const manifestEnc = rest.slice(4, 4+manifestSize);
+      const manifestRaw = await vaultDec(manifestEnc, mkey, new TextEncoder().encode('manifest'));
+      const manifest = JSON.parse(new TextDecoder().decode(manifestRaw));
+      const names = Object.keys(manifest);
+      if(names.length > VAULT_MAX_ENTRIES) throw new Error(`बहुत अधिक प्रविष्टियाँ: ${names.length} > ${VAULT_MAX_ENTRIES}।`);
+
+      let cursor = 4+manifestSize;
+      const entries = new Map();
+      for(const name of names){
+        const meta = manifest[name];
+        if(cursor + 4 > rest.length) throw new Error(`प्रविष्टि '${name}' कटी हुई (हेडर)।`);
+        const entrySize = new DataView(rest.buffer, rest.byteOffset+cursor, 4).getUint32(0,false);
+        cursor += 4;
+        if(entrySize > VAULT_MAX_ENTRY_SIZE) throw new Error(`प्रविष्टि '${name}' बहुत बड़ी: ${entrySize} > ${VAULT_MAX_ENTRY_SIZE}।`);
+        if(cursor + entrySize > rest.length) throw new Error(`प्रविष्टि '${name}' कटी हुई (डेटा)।`);
+        const entryEnc = rest.slice(cursor, cursor+entrySize);
+        cursor += entrySize;
+        const ekey = await vaultEntryKey(masterKey, name, salt);
+        const data = await vaultDec(entryEnc, ekey, new TextEncoder().encode(name));
+        const h = await vaultSha256Hex(data);
+        if(h !== meta.sha256) throw new Error(`'${name}' के लिए अमान्य हैश।`);
+        entries.set(name, {data, sha256:h, size:data.length});
+      }
+      return new Vault(masterKey, salt, entries);
+    }
+    async add(name, data){
+      const h = await vaultSha256Hex(data);
+      this.entries.set(name, {data, sha256:h, size:data.length});
+    }
+    get(name){
+      if(!this.entries.has(name)) throw new Error(`'${name}' vault में नहीं है।`);
+      return this.entries.get(name).data;
+    }
+    remove(name){
+      if(!this.entries.has(name)) throw new Error(`'${name}' vault में नहीं है।`);
+      this.entries.delete(name);
+    }
+    list(){
+      return Array.from(this.entries.entries()).map(([name,m])=>({name, size:m.size, sha256:m.sha256}));
+    }
+    async save(){
+      const mkey = await vaultManifestKey(this.masterKey, this.salt);
+      const macKey = await vaultMacKey(this.masterKey, this.salt);
+      const manifest = {};
+      for(const [name,m] of this.entries) manifest[name] = {sha256:m.sha256, size:m.size};
+      const manifestRaw = new TextEncoder().encode(JSON.stringify(manifest));
+      const manifestEnc = await vaultEnc(manifestRaw, mkey, new TextEncoder().encode('manifest'));
+
+      const parts = [];
+      for(const [name,m] of this.entries){
+        const ekey = await vaultEntryKey(this.masterKey, name, this.salt);
+        const entryEnc = await vaultEnc(m.data, ekey, new TextEncoder().encode(name));
+        const sizeBuf = new Uint8Array(4);
+        new DataView(sizeBuf.buffer).setUint32(0, entryEnc.length, false);
+        parts.push(sizeBuf, entryEnc);
+      }
+      const entriesLen = parts.reduce((s,p)=>s+p.length,0);
+      const entriesBlob = new Uint8Array(entriesLen);
+      let off=0; for(const p of parts){ entriesBlob.set(p, off); off+=p.length; }
+
+      const manifestSizeBuf = new Uint8Array(4);
+      new DataView(manifestSizeBuf.buffer).setUint32(0, manifestEnc.length, false);
+
+      const header = new Uint8Array(VAULT_HEADER_SIZE);
+      header.set(VAULT_MAGIC, 0);
+      header[4] = VAULT_VERSION;
+      header[5] = VAULT_ALG_AESGCM;
+      header[6] = 0; header[7] = 0; // réservés
+      header.set(this.salt, 8);
+
+      const payload = new Uint8Array(header.length + 4 + manifestEnc.length + entriesBlob.length);
+      let p2 = 0;
+      payload.set(header, p2); p2 += header.length;
+      payload.set(manifestSizeBuf, p2); p2 += 4;
+      payload.set(manifestEnc, p2); p2 += manifestEnc.length;
+      payload.set(entriesBlob, p2);
+
+      const mac = await vaultHmac(macKey, payload);
+      const out = new Uint8Array(payload.length+32);
+      out.set(payload,0); out.set(mac,payload.length);
+      return out;
+    }
+  }
+
+  let currentVault = null;
+
+  function vaultRenderList(){
+    const el = document.getElementById('vault-list');
+    const entries = currentVault ? currentVault.list() : [];
+    if(!entries.length){ el.innerHTML = '<p class="ref-note">Vault खाली है।</p>'; return; }
+    el.innerHTML = entries.map(e =>
+      `<div class="disk-file-info" style="display:flex;align-items:center;justify-content:space-between;gap:8px;margin-bottom:6px">
+        <span>${e.name} — ${e.size.toLocaleString('hi-IN')} बाइट — sha256:${e.sha256.slice(0,12)}…</span>
+        <span>
+          <button type="button" class="enc-btn secondary" style="padding:6px 10px" data-vault-get="${e.name}">⬇</button>
+          <button type="button" class="enc-btn secondary" style="padding:6px 10px" data-vault-rm="${e.name}">✕</button>
+        </span>
+      </div>`
+    ).join('');
+    el.querySelectorAll('[data-vault-get]').forEach(btn=>{
+      btn.addEventListener('click', ()=>{
+        const name = btn.getAttribute('data-vault-get');
+        const data = currentVault.get(name);
+        const blob = new Blob([data]);
+        const a = document.createElement('a');
+        a.href = URL.createObjectURL(blob); a.download = name; a.click();
+      });
+    });
+    el.querySelectorAll('[data-vault-rm]').forEach(btn=>{
+      btn.addEventListener('click', ()=>{
+        currentVault.remove(btn.getAttribute('data-vault-rm'));
+        vaultRenderList();
+      });
+    });
+  }
+
+  async function onVaultNew(){
+    const statusEl = document.getElementById('vault-status');
+    const pass = document.getElementById('vault-passphrase').value;
+    if(!pass){ statusEl.textContent = 'एक पासफ़्रेज़ दर्ज करें।'; return; }
+    const salt = crypto.getRandomValues(new Uint8Array(32));
+    const masterKey = await vaultDeriveMasterKey(pass, salt);
+    currentVault = Vault.create(masterKey, salt);
+    document.getElementById('vault-app').hidden = false;
+    statusEl.textContent = 'नया vault बना (खाली, मेमोरी में) — फ़ाइलें जोड़ें, फिर निर्यात करें।';
+    vaultRenderList();
+  }
+
+  function onVaultOpenPrompt(){
+    document.getElementById('vault-file-open').click();
+  }
+
+  async function onVaultFileOpen(input){
+    const statusEl = document.getElementById('vault-status');
+    if(!input.files[0]) return;
+    const pass = document.getElementById('vault-passphrase').value;
+    if(!pass){ statusEl.textContent = 'Vault खोलने से पहले उसका पासफ़्रेज़ दर्ज करें।'; return; }
+    const bytes = new Uint8Array(await input.files[0].arrayBuffer());
+    try{
+      // Le sel se lit dans l'en-tête AVANT la dérivation (v2) ; les vaults v1
+      // gardent leur dérivation d'origine le temps d'être ré-exportés.
+      const head = vaultReadHeader(bytes);
+      const masterKey = head.version === VAULT_VERSION_LEGACY
+        ? await vaultDeriveMasterKeyLegacy(pass)
+        : await vaultDeriveMasterKey(pass, head.salt);
+      currentVault = await Vault.open(bytes, masterKey);
+      document.getElementById('vault-app').hidden = false;
+      statusEl.textContent = `Vault खुला: ${input.files[0].name} (${currentVault.list().length} फ़ाइल)।`;
+      vaultRenderList();
+    }catch(e){
+      statusEl.textContent = 'त्रुटि: ' + e.message;
+    }
+  }
+
+  async function onVaultAdd(){
+    const infoEl = document.getElementById('vault-add-info');
+    const input = document.getElementById('vault-file-add');
+    if(!currentVault){ infoEl.textContent = 'पहले एक vault बनाएँ या खोलें।'; return; }
+    if(!input.files[0]){ infoEl.textContent = 'एक फ़ाइल चुनें।'; return; }
+    const file = input.files[0];
+    const data = new Uint8Array(await file.arrayBuffer());
+    await currentVault.add(file.name, data);
+    infoEl.textContent = `'${file.name}' जोड़ी गई (${data.length.toLocaleString('hi-IN')} बाइट) — सहेजने के लिए निर्यात करें।`;
+    vaultRenderList();
+  }
+
+  async function onVaultExport(){
+    if(!currentVault) return;
+    const bytes = await currentVault.save();
+    const blob = new Blob([bytes], {type:'application/octet-stream'});
+    const a = document.createElement('a');
+    a.href = URL.createObjectURL(blob);
+    a.download = 'vault.sbvault';
+    a.click();
+  }
+
+  function renderReferents(){
+    if(!REF256_V3||!REF360) return;
+    const g256=document.getElementById('ref256-display');
+    if(g256.childElementCount===0){
+      // D3 : affiche REF256_V3 (celui que l'encodage emploie réellement), pas REF256 (l'ancien
+      // fichier, encore chargé pour diskBuildTables mais plus pour cet affichage) — les
+      // positions survolées ici sont désormais celles qui gouvernent l'encodage.
+      REF256_V3.forms.forEach(f=>{
+        const cell=document.createElement('div');
+        cell.className='ref-cell';
+        cell.title=`आकृति #${f.id} (${f.row},${f.col}) — ${f.chiralite}\nनीला: ${JSON.stringify(f.bleu_positions)}\nलाल: ${JSON.stringify(f.rouge_positions)}`;
+        const cv=document.createElement('canvas');
+        cv.width=cv.height=30;
+        const ctx=cv.getContext('2d');
+        ctx.fillStyle='#0a0a0a'; ctx.fillRect(0,0,30,30);
+        const cs=4;
+        f.bleu_positions.forEach(([r,c])=>{ ctx.fillStyle='#c9a15a'; ctx.fillRect(c*cs+1,r*cs+1,cs-1,cs-1); });
+        f.rouge_positions.forEach(([r,c])=>{ ctx.fillStyle=getComputedStyle(document.documentElement).getPropertyValue('--red').trim(); ctx.fillRect(c*cs+1,r*cs+1,cs-1,cs-1); });
+        cell.appendChild(cv);
+        g256.appendChild(cell);
+      });
+    }
+    document.getElementById('ref360-count').textContent=REF360.length;
+    const g360=document.getElementById('ref360-groups');
+    if(g360.childElementCount===0){
+      const byType={};
+      REF360.forEach(f=>{ if(!byType[f.type]) byType[f.type]=[]; byType[f.type].push(f); });
+      const cols={'C1':'#c9a15a','C2':getComputedStyle(document.documentElement).getPropertyValue('--red').trim(),'C3':'#f2f2f0','C4':'#7a6244'};
+      for(const[type,forms] of Object.entries(byType)){
+        const label=document.createElement('p');
+        label.className='ref360-type-label';
+        label.textContent=type+' — '+forms.length+' आकृतियाँ';
+        g360.appendChild(label);
+        const grid=document.createElement('div');
+        grid.className='ref360-grid';
+        forms.slice(0,48).forEach(f=>{
+          const cell=document.createElement('div');
+          cell.className='ref360-cell';
+          cell.title=`#${f.id} ${f.subtype}\nरंग: ${(f.available_colors||[]).join(', ')}`;
+          const cv=document.createElement('canvas');
+          cv.width=cv.height=24;
+          const ctx=cv.getContext('2d');
+          ctx.fillStyle='#0a0a0a'; ctx.fillRect(0,0,24,24);
+          const cs=2;
+          Object.entries(f.positions||{}).forEach(([col,pos])=>{
+            ctx.fillStyle=cols[col]||'#999';
+            pos.forEach(([r,c])=>ctx.fillRect(c*cs,r*cs,cs,cs));
+          });
+          cell.appendChild(cv); grid.appendChild(cell);
+        });
+        g360.appendChild(grid);
+      }
+    }
+  }
+
+  async function loadReferents(){
+    try{
+      const [r256, r360, r256v3] = await Promise.all([
+        fetch('../../data/referent_256.json').then(r => r.json()),
+        fetch('../../data/referent_360.json').then(r => r.json()),
+        fetch('../../data/referent_256_v3.json').then(r => r.json()),
+      ]);
+      REF256 = r256;
+      REF360 = r360;
+      REF256_V3 = r256v3;
+      document.getElementById('encLoading').hidden = true;
+      document.getElementById('encApp').hidden = false;
+      // Tables de permutation du chiffrement disque (Ref256 + Ref360) :
+      // précalculées une seule fois ici, juste après le chargement des référents.
+      diskTables = diskBuildTables(REF256, REF360);
+      document.getElementById('disk-init-status').hidden = true;
+      document.getElementById('disk-app').hidden = false;
+    }catch(e){
+      document.getElementById('encLoading').textContent = "संदर्भ लोड करने में त्रुटि — पृष्ठ फिर से लोड करके देखें।";
+    }
+  }
+
+  // ============================================================
+  // Chiffrement de fichiers — architecture hybride (disk_lib.py porté en JS) :
+  //   Couche géométrique (SPN Ref256+Ref360, S-box GF(2^8), 4 tours, MixBlock)
+  //     → diversification de clé de session par secteur, PAS le chiffrement
+  //       lui-même (suite à audit cryptologique externe du 2026-09-10).
+  //   Couche standard → AES-256-GCM par secteur (authentifié individuellement)
+  //     + HMAC-SHA256 global. La référence Python utilise XChaCha20-Poly1305
+  //     (absent de l'API Web Crypto native) ; AES-256-GCM est substitué ici —
+  //     même classe de garantie (AEAD, 256 bits, standard audité) via
+  //     crypto.subtle plutôt qu'une implémentation ChaCha20 maison. Décision
+  //     validée explicitement : pas d'interopérabilité binaire avec le
+  //     fichier .lldh produit par le script Python (déjà le cas par ailleurs).
+  // ============================================================
+  let diskTables = null;
+
+  const DISK_SECTOR_SIZE  = 512;
+  const DISK_TAG_SIZE     = 16;   // tag AES-GCM (128 bits)
+  const DISK_N_ROUNDS     = 4;
+  const DISK_INNER_NONCE_SIZE = 24; // nonce global GeoSPN (HKDF dérive le nonce par secteur)
+  const DISK_INNER_SALT_SIZE  = 32; // sel PBKDF2 pour master_key -> geo_key (interne à GeoSPN)
+  const DISK_OUTER_SALT_SIZE  = 16; // sel PBKDF2 pour passphrase -> master_key (géré par la page)
+  const DISK_MAC_SIZE     = 32;
+
+  // Génère les 24 permutations de [0,1,2,3] en ordre lexicographique, pour
+  // correspondre exactement à itertools.permutations(range(4)) côté Python —
+  // requis depuis que build_perm_table_256 applique réellement le décalage
+  // géométrique (dr,dc) par sous-bloc (voir plus bas), ce qui rend l'ordre
+  // d'énumération significatif pour la permutation résultante.
+  const DISK_ALL_ORDERS = (() => {
+    const perms = [];
+    const a = [0,1,2,3];
+    function permute(arr, l=0){
+      if(l === arr.length){ perms.push([...arr]); return; }
+      for(let i=l;i<arr.length;i++){
+        [arr[l],arr[i]]=[arr[i],arr[l]];
+        permute(arr,l+1);
+        [arr[l],arr[i]]=[arr[i],arr[l]];
+      }
+    }
+    permute(a);
+    perms.sort((x,y)=>{
+      for(let i=0;i<x.length;i++){ if(x[i]!==y[i]) return x[i]-y[i]; }
+      return 0;
+    });
+    return perms;
+  })();
+  const DISK_OFFSETS_12 = [[0,0],[0,6],[6,0],[6,6]];
+  const DISK_COLOR_ORDERS = [
+    ['C1','C2','C3'],['C1','C3','C2'],['C2','C1','C3'],
+    ['C2','C3','C1'],['C3','C1','C2'],['C3','C2','C1']
+  ];
+
+  async function diskSha256(bytes){
+    const digest = await crypto.subtle.digest('SHA-256', bytes);
+    return new Uint8Array(digest);
+  }
+
+  // ── GF(2^8) — polynôme irréductible d'AES : x^8+x^4+x^3+x+1 ────────────────
+  function diskGfMul(a, b){
+    let r = 0;
+    for(let i=0;i<8;i++){
+      if(b & 1) r ^= a;
+      const hi = a & 0x80; a = (a << 1) & 0xff;
+      if(hi) a ^= 0x1b;
+      b >>= 1;
+    }
+    return r;
+  }
+  const DISK_GF_INV = (() => {
+    const inv = new Array(256).fill(0);
+    for(let x=1;x<256;x++){
+      for(let y=1;y<256;y++){ if(diskGfMul(x,y) === 1){ inv[x] = y; break; } }
+    }
+    return inv;
+  })();
+  function diskPopcount8(v){
+    v = v & 0xff; let c = 0;
+    while(v){ c += v & 1; v >>= 1; }
+    return c;
+  }
+  function diskGf2MatVec(M, x){
+    let r = 0;
+    for(let i=0;i<M.length;i++) r |= (diskPopcount8(M[i] & x) % 2) << i;
+    return r;
+  }
+  function diskGf2MatInv(M){
+    const n = 8;
+    const rows = new Array(n);
+    for(let i=0;i<n;i++) rows[i] = (M[i] & 0xff) | (256 << i);
+    for(let col=0; col<n; col++){
+      let pivot = -1;
+      for(let r=col;r<n;r++){ if((rows[r]>>col)&1){ pivot=r; break; } }
+      if(pivot < 0) return null;
+      [rows[col], rows[pivot]] = [rows[pivot], rows[col]];
+      for(let r=0;r<n;r++){
+        if(r!==col && ((rows[r]>>col)&1)) rows[r] ^= rows[col];
+      }
+    }
+    const result = new Array(n);
+    for(let i=0;i<n;i++) result[i] = (rows[i] >> n) & 0xff;
+    return result;
+  }
+
+  // S-box géométrique GF(2^8) : S(x) = M·GF_INV(x) ⊕ c, avec M dérivée du seed
+  // (qui intègre le config_id géométrique). max_DDT ≤ 4 [Nyberg 1994], niveau
+  // AES. Porté depuis disk_lib.py::_make_sbox_gf.
+  async function diskMakeSboxGf(seed){
+    const h1 = await diskSha256(seed);
+    const seedX = new Uint8Array(seed.length + 1);
+    seedX.set(seed, 0);
+    seedX[seed.length] = 0x78; // 'x'
+    const h2 = await diskSha256(seedX);
+    const rng = new Uint8Array(64);
+    rng.set(h1, 0);
+    rng.set(h2, 32);
+    const M = new Array(8);
+    for(let i=0;i<8;i++){
+      M[i] = 1 << i;
+      for(let j=i+1;j<8;j++){
+        if((rng[i] >> (j-i-1)) & 1) M[i] |= (1 << j);
+      }
+    }
+    const constVal = rng[8];
+    const Mi = diskGf2MatInv(M);
+    const sbox = new Array(256);
+    const sboxInv = new Array(256);
+    for(let x=0;x<256;x++) sbox[x] = diskGf2MatVec(M, DISK_GF_INV[x]) ^ constVal;
+    for(let y=0;y<256;y++) sboxInv[y] = DISK_GF_INV[diskGf2MatVec(Mi, y ^ constVal)];
+    return [sbox, sboxInv];
+  }
+
+  // MixBlock MDS géométrique : ShiftRows + MixColumns AES sur GF(2^8), la
+  // matrice 24 octets étant vue comme 4 lignes × 6 colonnes. Remplace l'ancien
+  // MixBlock triangulaire — un audit (test_avalanche.py, 2026-09-10) a mesuré
+  // sa faiblesse structurelle (branch number 2, certains octets sans
+  // contribution croisée) contre le branch number ≥4 prouvé de cette matrice
+  // MDS [Daemen & Rijmen 2002]. Porté depuis disk_lib.py::_mix/_unmix (v11).
+  const DISK_MDS = [[2,3,1,1],[1,2,3,1],[1,1,2,3],[3,1,1,2]];
+  const DISK_MDS_INV = [[14,11,13,9],[9,14,11,13],[13,9,14,11],[11,13,9,14]];
+  function diskShiftRows(data){
+    const r = new Uint8Array(24);
+    for(let row=0; row<4; row++){
+      for(let col=0; col<6; col++) r[row*6+col] = data[row*6 + (col+row)%6];
+    }
+    return r;
+  }
+  function diskUnshiftRows(data){
+    const r = new Uint8Array(24);
+    for(let row=0; row<4; row++){
+      for(let col=0; col<6; col++) r[row*6 + (col+row)%6] = data[row*6+col];
+    }
+    return r;
+  }
+  function diskMixCols(data, matrix){
+    const r = new Uint8Array(24);
+    for(let col=0; col<6; col++){
+      const v = [data[0*6+col], data[1*6+col], data[2*6+col], data[3*6+col]];
+      for(let row=0; row<4; row++){
+        let x = 0;
+        for(let k=0;k<4;k++) x ^= diskGfMul(matrix[row][k], v[k]);
+        r[row*6+col] = x;
+      }
+    }
+    return r;
+  }
+  function diskMix(data){ return diskMixCols(diskShiftRows(data), DISK_MDS); }
+  function diskUnmix(data){ return diskUnshiftRows(diskMixCols(data, DISK_MDS_INV)); }
+
+  // ── Tables de permutation géométrique (Ref256 + Ref360) ────────────────────
+  function diskPermFromSeq(seq){
+    const P = Array.from({length:24},(_,i)=>i).sort((a,b)=>seq[a]-seq[b]);
+    const Pinv = new Array(24);
+    P.forEach((p,i)=>{ Pinv[p]=i; });
+    return [P, Pinv];
+  }
+  function diskFilterRef360(ref360){
+    return ref360.filter(f => {
+      let total = 0;
+      for(const k in f.positions) total += f.positions[k].length;
+      return total === 24;
+    });
+  }
+  function diskBuildTables(ref256, ref360Raw){
+    const pt256 = new Map();
+    for(const form of ref256){
+      for(let oi=0; oi<DISK_ALL_ORDERS.length; oi++){
+        for(const [col, ck] of [[0,'blue'],[1,'orange']]){
+          const seqAbs = [];
+          for(const slot of DISK_ALL_ORDERS[oi]){
+            const [dr,dc] = DISK_OFFSETS_12[slot];
+            for(const [r,c] of form[ck]) seqAbs.push((r+dr)*12+(c+dc));
+          }
+          pt256.set(`${form.id},${oi},${col}`, diskPermFromSeq(seqAbs));
+        }
+      }
+    }
+    const ref360 = diskFilterRef360(ref360Raw);
+    const pt360 = new Map();
+    for(let i=0;i<ref360.length;i++){
+      const form = ref360[i];
+      for(let oi=0; oi<DISK_COLOR_ORDERS.length; oi++){
+        const seq = [];
+        for(const col of DISK_COLOR_ORDERS[oi]){
+          const positions = form.positions[col] || [];
+          for(const [r,c] of positions) seq.push(r*12+c);
+        }
+        if(seq.length === 24) pt360.set(`${i},${oi}`, diskPermFromSeq(seq));
+      }
+    }
+    const pt360Keys = Array.from(pt360.keys())
+      .map(k=>k.split(',').map(Number))
+      .sort((a,b)=> a[0]-b[0] || a[1]-b[1]);
+    return { pt256, pt360, pt360Keys, n360: ref360.length };
+  }
+
+  function diskResolve360Key(tables, idx360, oi360){
+    let key = `${idx360},${oi360}`;
+    if(!tables.pt360.has(key)){
+      const fb = tables.pt360Keys[idx360 % tables.pt360Keys.length];
+      key = `${fb[0]},${fb[1]}`;
+    }
+    return key;
+  }
+
+  // Diversification de clé de session (32B) par secteur, via le SPN
+  // géométrique — PAS un chiffrement en soi, juste block = master_key XOR
+  // SHA256(nonce+secteur), puis 2 chunks de 24B passés chacun par 4 tours de
+  // (S-box GF → Perm Ref256 → MixBlock → Perm Ref360), dont les 16 premiers
+  // octets de sortie forment une moitié de la clé de session. Porté depuis
+  // disk_lib.py::_geo_derive — vérifié octet pour octet contre la référence
+  // Python (seule la couche AEAD qui suit diverge, voir plus haut).
+  async function diskGeoDerive(masterKey, nonce, sn, tables, nRounds){
+    const seedMaterial = new Uint8Array(nonce.length + 8);
+    seedMaterial.set(nonce, 0);
+    new DataView(seedMaterial.buffer, nonce.length, 8).setBigUint64(0, BigInt(sn), false);
+    const h = await diskSha256(seedMaterial);
+    const block = new Uint8Array(32);
+    for(let i=0;i<32;i++) block[i] = masterKey[i] ^ h[i];
+
+    const result = new Uint8Array(32);
+    for(let chunkI=0; chunkI<2; chunkI++){
+      const chunk = new Uint8Array(24);
+      const start = chunkI*12;
+      for(let i=0;i<24;i++){ const srcIdx = start+i; if(srcIdx < block.length) chunk[i] = block[srcIdx]; }
+      let data = chunk;
+      for(let rnd=0; rnd<nRounds; rnd++){
+        const salt = new Uint8Array(24);
+        const sv = new DataView(salt.buffer, 0, 16);
+        sv.setBigUint64(0, BigInt(sn), false);
+        sv.setUint32(8, chunkI, false);
+        sv.setUint32(12, rnd, false);
+        salt.set(nonce.slice(0,8), 16);
+        const dkInput = new Uint8Array(masterKey.length + salt.length);
+        dkInput.set(masterKey, 0); dkInput.set(salt, masterKey.length);
+        const dk = await diskSha256(dkInput);
+        const cfg = dk[0] % 256;
+        const oi = ((dk[1]<<8)|dk[2]) % 24;
+        const col = dk[3] & 1;
+        const idx360 = dk[4] % tables.n360;
+        const oi360 = dk[5] % 6;
+        const seedInput = new Uint8Array(masterKey.length + salt.length + 1);
+        seedInput.set(masterKey, 0); seedInput.set(salt, masterKey.length); seedInput[masterKey.length+salt.length] = cfg;
+        const seed = await diskSha256(seedInput);
+        const [sbox] = await diskMakeSboxGf(seed);
+        const [P256] = tables.pt256.get(`${cfg},${oi},${col}`);
+        const [P360] = tables.pt360.get(diskResolve360Key(tables, idx360, oi360));
+        const sub = new Uint8Array(24);
+        for(let i=0;i<24;i++) sub[i] = sbox[data[i]];
+        const p256 = new Uint8Array(24);
+        for(let i=0;i<24;i++) p256[i] = sub[P256[i]];
+        const mx = diskMix(p256);
+        const next = new Uint8Array(24);
+        for(let i=0;i<24;i++) next[i] = mx[P360[i]];
+        data = next;
+      }
+      result.set(data.slice(0,16), chunkI*16);
+    }
+    return result;
+  }
+
+  // Nonce unique par secteur, dérivé du nonce global via HKDF-SHA256 —
+  // vérifié octet pour octet contre cryptography.hazmat...HKDF côté Python.
+  async function diskSectorNonce(globalNonce, sectorNum){
+    const salt = new Uint8Array(8);
+    new DataView(salt.buffer).setBigUint64(0, BigInt(sectorNum), false);
+    const info = new TextEncoder().encode('GeoSPN-sector-nonce');
+    const keyMaterial = await crypto.subtle.importKey('raw', globalNonce, 'HKDF', false, ['deriveBits']);
+    const bits = await crypto.subtle.deriveBits({name:'HKDF', hash:'SHA-256', salt, info}, keyMaterial, DISK_INNER_NONCE_SIZE*8);
+    return new Uint8Array(bits);
+  }
+
+  function diskTimingSafeEqual(a, b){
+    if(a.length !== b.length) return false;
+    let diff = 0;
+    for(let i=0;i<a.length;i++) diff |= a[i]^b[i];
+    return diff === 0;
+  }
+
+  async function diskHmacSha256(key, data){
+    const k = await crypto.subtle.importKey('raw', key, {name:'HMAC', hash:'SHA-256'}, false, ['sign']);
+    const sig = await crypto.subtle.sign('HMAC', k, data);
+    return new Uint8Array(sig);
+  }
+
+  async function diskPbkdf2(secret, salt, iterations, dklenBytes){
+    const km = await crypto.subtle.importKey('raw', secret, {name:'PBKDF2'}, false, ['deriveBits']);
+    const bits = await crypto.subtle.deriveBits({name:'PBKDF2', salt, iterations, hash:'SHA-256'}, km, dklenBytes*8);
+    return new Uint8Array(bits);
+  }
+
+  // Format : [32B sel interne][24B nonce global][secteurs, chacun 512B+16B de
+  // tag AES-GCM][32B HMAC-SHA256 global]. Chaque secteur a sa propre clé de
+  // session (diskGeoDerive) et son propre nonce (HKDF du nonce global) — une
+  // passphrase incorrecte ou un fichier altéré échouent au tag AES-GCM et/ou
+  // au HMAC global plutôt que de produire du bruit silencieux.
+  async function diskEncrypt(fileData, masterKey, tables, onProgress){
+    const innerSalt = crypto.getRandomValues(new Uint8Array(DISK_INNER_SALT_SIZE));
+    const globalNonce = crypto.getRandomValues(new Uint8Array(DISK_INNER_NONCE_SIZE));
+    const geoKey = await diskPbkdf2(masterKey, innerSalt, 300000, 32);
+
+    const olen = fileData.byteLength;
+    const unpadded = new Uint8Array(8+olen);
+    new DataView(unpadded.buffer).setBigUint64(0, BigInt(olen), false);
+    unpadded.set(new Uint8Array(fileData), 8);
+    const pad = (DISK_SECTOR_SIZE - unpadded.length % DISK_SECTOR_SIZE) % DISK_SECTOR_SIZE;
+    const padded = new Uint8Array(unpadded.length+pad);
+    padded.set(unpadded, 0);
+
+    const nSectors = padded.length/DISK_SECTOR_SIZE;
+    const ciphertext = new Uint8Array(nSectors*(DISK_SECTOR_SIZE+DISK_TAG_SIZE));
+    for(let s=0; s<nSectors; s++){
+      const sector = padded.slice(s*DISK_SECTOR_SIZE, (s+1)*DISK_SECTOR_SIZE);
+      const sessionKey = await diskGeoDerive(geoKey, globalNonce, s, tables, DISK_N_ROUNDS);
+      const sectorNonce = (await diskSectorNonce(globalNonce, s)).slice(0, 12);
+      const aad = new Uint8Array(8+globalNonce.length);
+      new DataView(aad.buffer, 0, 8).setBigUint64(0, BigInt(s), false);
+      aad.set(globalNonce, 8);
+      const key = await crypto.subtle.importKey('raw', sessionKey, {name:'AES-GCM'}, false, ['encrypt']);
+      const encBuf = await crypto.subtle.encrypt({name:'AES-GCM', iv:sectorNonce, additionalData:aad, tagLength:128}, key, sector);
+      ciphertext.set(new Uint8Array(encBuf), s*(DISK_SECTOR_SIZE+DISK_TAG_SIZE));
+      if(onProgress) onProgress(Math.round((s+1)/nSectors*100));
+    }
+    const payload = new Uint8Array(innerSalt.length+globalNonce.length+ciphertext.length);
+    payload.set(innerSalt, 0); payload.set(globalNonce, innerSalt.length); payload.set(ciphertext, innerSalt.length+globalNonce.length);
+    const mac = await diskHmacSha256(masterKey, payload);
+    const out = new Uint8Array(payload.length+DISK_MAC_SIZE);
+    out.set(payload, 0); out.set(mac, payload.length);
+    return out;
+  }
+
+  async function diskDecrypt(data, masterKey, tables, onProgress){
+    if(data.length < DISK_INNER_SALT_SIZE+DISK_INNER_NONCE_SIZE+DISK_MAC_SIZE) throw new Error('डेटा बहुत छोटा।');
+    const macRecv = data.slice(data.length-DISK_MAC_SIZE);
+    const payload = data.slice(0, data.length-DISK_MAC_SIZE);
+    const macCalc = await diskHmacSha256(masterKey, payload);
+    if(!diskTimingSafeEqual(macRecv, macCalc)) throw new Error('वैश्विक MAC अमान्य — फ़ाइल बदली गई या पासफ़्रेज़ ग़लत।');
+    const innerSalt = payload.slice(0, DISK_INNER_SALT_SIZE);
+    const globalNonce = payload.slice(DISK_INNER_SALT_SIZE, DISK_INNER_SALT_SIZE+DISK_INNER_NONCE_SIZE);
+    const ciphertext = payload.slice(DISK_INNER_SALT_SIZE+DISK_INNER_NONCE_SIZE);
+    const sectorEncSize = DISK_SECTOR_SIZE+DISK_TAG_SIZE;
+    if(ciphertext.length % sectorEncSize !== 0) throw new Error('एन्क्रिप्टेड लंबाई अमान्य।');
+    const geoKey = await diskPbkdf2(masterKey, innerSalt, 300000, 32);
+    const nSectors = ciphertext.length/sectorEncSize;
+    const plaintext = new Uint8Array(nSectors*DISK_SECTOR_SIZE);
+    for(let s=0; s<nSectors; s++){
+      const encSector = ciphertext.slice(s*sectorEncSize, (s+1)*sectorEncSize);
+      const sessionKey = await diskGeoDerive(geoKey, globalNonce, s, tables, DISK_N_ROUNDS);
+      const sectorNonce = (await diskSectorNonce(globalNonce, s)).slice(0, 12);
+      const aad = new Uint8Array(8+globalNonce.length);
+      new DataView(aad.buffer, 0, 8).setBigUint64(0, BigInt(s), false);
+      aad.set(globalNonce, 8);
+      const key = await crypto.subtle.importKey('raw', sessionKey, {name:'AES-GCM'}, false, ['decrypt']);
+      let decBuf;
+      try{
+        decBuf = await crypto.subtle.decrypt({name:'AES-GCM', iv:sectorNonce, additionalData:aad, tagLength:128}, key, encSector);
+      }catch(e){
+        throw new Error(`सेक्टर ${s} में AES-GCM टैग अमान्य — फ़ाइल बदली गई या पासफ़्रेज़ ग़लत।`);
+      }
+      plaintext.set(new Uint8Array(decBuf), s*DISK_SECTOR_SIZE);
+      if(onProgress) onProgress(Math.round((s+1)/nSectors*100));
+    }
+    const olen = Number(new DataView(plaintext.buffer).getBigUint64(0, false));
+    return plaintext.slice(8, 8+olen);
+  }
+
+  // Dérive la clé maître depuis la passphrase avec un sel — sel aléatoire et
+  // propre à chaque fichier au chiffrement (embarqué en tête de sortie), sel
+  // lu depuis le fichier au déchiffrement : la passphrase seule ne suffit
+  // jamais à reproduire la clé sans connaître ce sel.
+  async function diskPassphraseToKey(passphrase, salt){
+    const keyMat = await crypto.subtle.importKey('raw', new TextEncoder().encode(passphrase), {name:'PBKDF2'}, false, ['deriveBits']);
+    const bits = await crypto.subtle.deriveBits({name:'PBKDF2', salt, iterations:300000, hash:'SHA-256'}, keyMat, 256);
+    return new Uint8Array(bits);
+  }
+
+  function diskSetProgress(barId, wrapId, pct){
+    const wrap = document.getElementById(wrapId);
+    wrap.classList.add('active');
+    document.getElementById(barId).style.width = pct + '%';
+  }
+
+  async function onDiskEncrypt(){
+    const infoEl = document.getElementById('disk-encrypt-info');
+    if(!diskTables){ infoEl.textContent = 'क्रमचय-तालिकाएँ आरंभ हो रही हैं, थोड़ी देर में फिर प्रयास करें।'; return; }
+    const pass = document.getElementById('disk-passphrase').value;
+    if(!pass){ infoEl.textContent = 'एक पासफ़्रेज़ दर्ज करें।'; return; }
+    const input = document.getElementById('disk-file-encrypt');
+    if(!input.files[0]){ infoEl.textContent = 'एक फ़ाइल चुनें।'; return; }
+    const file = input.files[0];
+    const buf = new Uint8Array(await file.arrayBuffer());
+    diskSetProgress('disk-encrypt-progress-bar','disk-encrypt-progress',0);
+    const salt = crypto.getRandomValues(new Uint8Array(DISK_OUTER_SALT_SIZE));
+    const masterKey = await diskPassphraseToKey(pass, salt);
+    const encBody = await diskEncrypt(buf, masterKey, diskTables, pct=>diskSetProgress('disk-encrypt-progress-bar','disk-encrypt-progress',pct));
+    const out = new Uint8Array(DISK_OUTER_SALT_SIZE + encBody.length);
+    out.set(salt, 0);
+    out.set(encBody, DISK_OUTER_SALT_SIZE);
+    const blob = new Blob([out], {type:'application/octet-stream'});
+    const a = document.createElement('a');
+    a.href = URL.createObjectURL(blob);
+    a.download = file.name + '.lldh';
+    a.click();
+    infoEl.textContent = file.name + ' — ' + file.size.toLocaleString('hi-IN') + ' बाइट — एन्क्रिप्टेड ✓';
+  }
+
+  async function onDiskDecrypt(){
+    const infoEl = document.getElementById('disk-decrypt-info');
+    if(!diskTables){ infoEl.textContent = 'क्रमचय-तालिकाएँ आरंभ हो रही हैं, थोड़ी देर में फिर प्रयास करें।'; return; }
+    const pass = document.getElementById('disk-passphrase').value;
+    if(!pass){ infoEl.textContent = 'एक पासफ़्रेज़ दर्ज करें।'; return; }
+    const input = document.getElementById('disk-file-decrypt');
+    if(!input.files[0]){ infoEl.textContent = 'एक .lldh फ़ाइल चुनें।'; return; }
+    const file = input.files[0];
+    const buf = new Uint8Array(await file.arrayBuffer());
+    if(buf.length < DISK_OUTER_SALT_SIZE){ infoEl.textContent = 'फ़ाइल बहुत छोटी।'; return; }
+    diskSetProgress('disk-decrypt-progress-bar','disk-decrypt-progress',0);
+    let out;
+    try{
+      const salt = buf.slice(0, DISK_OUTER_SALT_SIZE);
+      const masterKey = await diskPassphraseToKey(pass, salt);
+      out = await diskDecrypt(buf.slice(DISK_OUTER_SALT_SIZE), masterKey, diskTables, pct=>diskSetProgress('disk-decrypt-progress-bar','disk-decrypt-progress',pct));
+    }catch(e){
+      infoEl.textContent = 'डिक्रिप्शन त्रुटि: ' + e.message;
+      return;
+    }
+    const blob = new Blob([out], {type:'application/octet-stream'});
+    const a = document.createElement('a');
+    a.href = URL.createObjectURL(blob);
+    a.download = file.name.replace(/\.lldh$/i, '') || 'fichier_dechiffre';
+    a.click();
+    infoEl.textContent = file.name + ' — ' + file.size.toLocaleString('hi-IN') + ' बाइट — डिक्रिप्टेड ✓';
+  }
+
+  function wireUI(){
+    document.querySelectorAll('.enc-nav button[data-tab]').forEach(btn=>{
+      btn.addEventListener('click', function(){ showTab(this.getAttribute('data-tab'), this); });
+    });
+    populateVariantSelect(document.getElementById('enc-variant'));
+    populateVariantSelect(document.getElementById('carter-variant'));
+    populateVariantSelect(document.getElementById('dec-variant'));
+    populateVariantSelect(document.getElementById('carter-dec-variant'));
+    document.getElementById('btnRunDemo').addEventListener('click', runDemo);
+    document.getElementById('btnEncode').addEventListener('click', encodeMessage);
+    document.getElementById('btnDecode').addEventListener('click', decodeMessage);
+    document.getElementById('btnDownloadGrid').addEventListener('click', downloadGrid);
+    document.getElementById('dec-file-grid').addEventListener('change', function(){ loadGridFile(this); });
+
+    document.getElementById('btnDiskEncrypt').addEventListener('click', onDiskEncrypt);
+    document.getElementById('btnDiskDecrypt').addEventListener('click', onDiskDecrypt);
+    document.getElementById('disk-file-encrypt').addEventListener('change', function(){
+      const f = this.files[0];
+      document.getElementById('disk-encrypt-info').textContent = f ? (f.name + ' — ' + f.size.toLocaleString('hi-IN') + ' बाइट') : '';
+    });
+    document.getElementById('disk-file-decrypt').addEventListener('change', function(){
+      const f = this.files[0];
+      document.getElementById('disk-decrypt-info').textContent = f ? (f.name + ' — ' + f.size.toLocaleString('hi-IN') + ' बाइट') : '';
+    });
+
+    document.getElementById('btnScCreateIdentity').addEventListener('click', onScCreateIdentity);
+    scRefreshIdentityUI();
+    document.getElementById('btnScGenerate').addEventListener('click', onScGenerate);
+    document.getElementById('btnScCopyPub').addEventListener('click', onScCopyPub);
+    document.getElementById('btnScDerive').addEventListener('click', onScDerive);
+    document.getElementById('btnScClearSession').addEventListener('click', onScClearSession);
+    document.getElementById('btnEncodeSession').addEventListener('click', onEncodeSession);
+    document.getElementById('btnDecodeSession').addEventListener('click', onDecodeSession);
+    document.getElementById('dec-session-file-grid').addEventListener('change', function(){
+      if(!this.files[0]) return;
+      const fr = new FileReader();
+      fr.onload = e => { document.getElementById('dec-session-grid').value = e.target.result; };
+      fr.readAsText(this.files[0]);
+    });
+
+    document.getElementById('btnVaultNew').addEventListener('click', onVaultNew);
+    document.getElementById('btnVaultOpenPrompt').addEventListener('click', onVaultOpenPrompt);
+    document.getElementById('vault-file-open').addEventListener('change', function(){ onVaultFileOpen(this); });
+    document.getElementById('btnVaultAdd').addEventListener('click', onVaultAdd);
+    document.getElementById('btnVaultExport').addEventListener('click', onVaultExport);
+
+    document.getElementById('btnCarterEncode').addEventListener('click', onCarterEncode);
+    document.getElementById('btnCarterDecode').addEventListener('click', onCarterDecode);
+    document.getElementById('carter-dec-file-grid').addEventListener('change', function(){
+      if(!this.files[0]) return;
+      const fr = new FileReader();
+      fr.onload = e => { document.getElementById('carter-dec-grid').value = e.target.result; };
+      fr.readAsText(this.files[0]);
+    });
+  }
+
+  document.addEventListener('DOMContentLoaded', function(){
+    wireUI();
+    scLoadSession();
+    scRefreshActiveSessionUI();
+    const proOnlyEl = document.getElementById('encProOnly');
+    function tryInit(){
+      if(!proOnlyEl.hidden && !REF256){ loadReferents(); }
+    }
+    new MutationObserver(tryInit).observe(proOnlyEl, {attributes:true, attributeFilter:['hidden']});
+    tryInit();
+  });
+</script>
+
+<!-- @navtiles:start — engendré depuis scripts/nav-tiles.js, ne pas éditer ici (voir scripts/build-header.js) -->
+<div class="note">
+    <div class="nav-tiles nav-tiles-accueil nav-fixes">
+      <a class="nav-tile" href="../../hi/"><img class="nav-tile-icon" src="../../assets/nav-icons/accueil.png" alt="" width="72" height="72" loading="lazy"><span class="nav-tile-body"><span class="nav-tile-label">मुखपृष्ठ</span><span class="nav-tile-excerpt">पुस्तक, उसके चित्रफलक और सभी उपकरण।</span></span></a>
+      <a class="nav-tile" href="../../articles.html" hreflang="fr"><img class="nav-tile-icon" src="../../assets/nav-icons/articles.png" alt="" width="72" height="72" loading="lazy"><span class="nav-tile-body"><span class="nav-tile-label">लेख <span class="lien-langue">(फ़्रेंच में)</span></span><span class="nav-tile-excerpt">La Livrée d'Hermès से जुड़े चिंतन और शोध।</span></span></a>
+    </div>
+
+    <div class="footer-caduceus">
+      <picture><source srcset="../../assets/logo-caducee-fixe.png" media="(prefers-reduced-motion: reduce)"><img src="../../assets/logo-caducee.gif" alt="La Livrée d'Hermès" width="420" height="594" loading="lazy"></picture>
+    </div>
+    <a class="site-nav-btn" href="https://anibal-amiot.com/hi/support/" style="display:inline-block; margin:14px 0;" title="La Livrée d'Hermès को अपनी इच्छा से तय की गई राशि से सहयोग दें: सब कुछ निःशुल्क है, CC BY-NC 4.0 लाइसेंस के अंतर्गत; आपका सहयोग परियोजना को आगे बढ़ाता है।">परियोजना को सहयोग दें</a>
+
+    <nav class="nav-categories" aria-label="साइट के पृष्ठ">
+      <details class="nav-cat">
+        <summary><span class="nav-cat-titre">गैलरी</span><span class="nav-cat-nombre">3</span></summary>
+        <ul>
+          <li><a href="../../hi/animations/"><span class="nav-cat-label">एनिमेशन गैलरी</span><span class="nav-cat-texte">पृष्ठभूमि-संग्रहों के एनिमेशन, छह समूहों में: देखें, पूर्वावलोकन करें और MP4 में डाउनलोड करें।</span></a></li>
+          <li><a href="../../hi/two-colour-gallery/"><span class="nav-cat-label">द्विवर्णी दीर्घा</span><span class="nav-cat-texte">अक्षों से बने और घन पर बंद 142 द्विवर्णी पैटर्न: पठन-कण, टाइलिंग, निर्यात।</span></a></li>
+          <li><a href="../../hi/three-colour-gallery/"><span class="nav-cat-label">त्रिवर्णी दीर्घा</span><span class="nav-cat-texte">रंगों के मिश्रण से बने एकीकृत पैटर्न। उसकी टाइलिंग देखने के लिए एक पैटर्न चुनें।</span></a></li>
+        </ul>
+      </details>
+      <details class="nav-cat">
+        <summary><span class="nav-cat-titre">एनिमेशन</span><span class="nav-cat-nombre">3</span></summary>
+        <ul>
+          <li><a href="../../hi/animations/"><span class="nav-cat-label">एनिमेशन गैलरी</span><span class="nav-cat-texte">पृष्ठभूमि-संग्रहों के एनिमेशन, छह समूहों में: देखें, पूर्वावलोकन करें और MP4 में डाउनलोड करें।</span></a></li>
+          <li><a href="../../hi/wallpapers/"><span class="nav-cat-label">जुलूस</span><span class="nav-cat-texte">जुलूस पैटर्न को पूरी स्क्रीन पर क्रम से दिखाता है, ध्वनि की लय पर या समायोज्य टाइमर पर: एक श्रेणी चुनें, फिर शुरू करें।</span></a></li>
+          <li><a href="../../hi/see-your-music/"><span class="nav-cat-label">अपने संगीत को देखें</span><span class="nav-cat-texte">कोई रचना, फ़ाइल या माइक्रोफ़ोन चुनें: पृष्ठ La Livrée d’Hermès का वह पैटर्न खोजता है जिसका स्पेक्ट्रम ध्वनि के सबसे निकट हो।</span></a></li>
+        </ul>
+      </details>
+      <details class="nav-cat">
+        <summary><span class="nav-cat-titre">प्रश्न और मुद्रण</span><span class="nav-cat-nombre">4</span></summary>
+        <ul>
+          <li><a href="../../hi/yi-king-draw/"><span class="nav-cat-label">ई चिंग से प्रश्न</span><span class="nav-cat-texte">यादृच्छिक रूप से एक हेक्साग्राम निकालें और उसका वर्ग देखें, या 64 परिवर्तनों की बिसात देखें।</span></a></li>
+          <li><a href="../../hi/360-layers/"><span class="nav-cat-label">360 परतें</span><span class="nav-cat-texte">मुद्रण की परतें बनाएँ और डाउनलोड करें, छापने के लिए तैयार।</span></a></li>
+          <li><a href="../../hi/downloads/"><span class="nav-cat-label">SVG पैटर्न</span><span class="nav-cat-texte">रेखा-संयोजनों की 4 श्रेणियों में, मुद्रण की परतें SVG में डाउनलोड करें।</span></a></li>
+          <li><a href="../../hi/hexagrams/"><span class="nav-cat-label">हेक्साग्राम</span><span class="nav-cat-texte">ई चिंग के 64 हेक्साग्राम: प्रत्येक का निर्णय, त्रिग्राम और जादुई वर्ग।</span></a></li>
+        </ul>
+      </details>
+      <details class="nav-cat" open>
+        <summary><span class="nav-cat-titre">रचनात्मक उपकरण</span><span class="nav-cat-nombre">8</span></summary>
+        <ul>
+          <li><a href="../../hi/create-a-pattern/"><span class="nav-cat-label">पैटर्न बनाएँ</span><span class="nav-cat-texte">ई चिंग की 60 आकृतियों से अपने स्वयं के वस्त्र-पैटर्न रचें।</span></a></li>
+          <li><a href="../../hi/two-colour-patterns/"><span class="nav-cat-label">द्विवर्णी पैटर्न</span><span class="nav-cat-texte">एक 12×12 कोशिका रचें: छह स्तर, प्रत्येक का अपना परिवार और अपना रंग।</span></a></li>
+          <li><a href="../../creation-bicolore-v2.html" hreflang="fr"><span class="nav-cat-label">द्विवर्णी पैटर्न v2 <span class="lien-langue">(फ़्रेंच में)</span></span><span class="nav-cat-texte">विकर्णों का दूसरा विभाजन (YA/AY): शब्दावली और अर्ध-विस्थापन की अवस्थाएँ — उपकरण v1 के साथ।</span></a></li>
+          <li><a href="../../hi/encoder/" aria-current="page"><span class="nav-cat-label">एनकोडर</span><span class="nav-cat-texte">दोहरे संदर्भ, अंख क्रॉस और जैक्वार्ड द्वारा ज्यामितीय स्टेग्नोग्राफ़िक एनकोडिंग।</span></a></li>
+          <li><a href="../../carter-demo.html" hreflang="fr"><span class="nav-cat-label">Carter Random <span class="lien-langue">(फ़्रेंच में)</span></span><span class="nav-cat-texte">संवादात्मक प्रदर्शन: ग्रिड और कुंजी से निकले संदर्भ।</span></a></li>
+          <li><a href="../../hi/unified-patterns/"><span class="nav-cat-label">Unified Patterns</span><span class="nav-cat-texte">हेक्साग्रामों के 64 पैटर्न, अनुकूलन योग्य और उच्च रिज़ॉल्यूशन में डाउनलोड योग्य।</span></a></li>
+          <li><a href="../../hi/chladni/"><span class="nav-cat-label">साइमैटिक्स</span><span class="nav-cat-texte">वह टाइलिंग जिसकी स्थानिक आवृत्ति उसकी उत्सर्जित ध्वनि के सबसे निकट है।</span></a></li>
+          <li><a href="../../hi/tools/"><span class="nav-cat-label">उपकरण</span><span class="nav-cat-texte">साइट के सभी संवादात्मक उपकरण, एक ही स्थान पर।</span></a></li>
+        </ul>
+      </details>
+      <details class="nav-cat">
+        <summary><span class="nav-cat-titre">परियोजना के बारे में</span><span class="nav-cat-nombre">8</span></summary>
+        <ul>
+          <li><a href="../../hi/book/"><span class="nav-cat-label">ग्रंथ</span><span class="nav-cat-texte">ग्रंथ और उसके अनूदित संस्करण, हेक्साग्राम और शब्दावली।</span></a></li>
+          <li><a href="../../a-propos.html" hreflang="fr"><span class="nav-cat-label">लेखक के बारे में <span class="lien-langue">(फ़्रेंच में)</span></span><span class="nav-cat-texte">लेखक और उनकी पुस्तक — दर्शन, गणित और अनुप्रयुक्त विज्ञान के संगम पर।</span></a></li>
+          <li><a href="../../hi/lexicon/"><span class="nav-cat-label">शब्दावली</span><span class="nav-cat-texte">La Livrée d'Hermès को समझने के लिए दस मुख्य अवधारणाएँ।</span></a></li>
+          <li><a href="../../hi/documentary-profile/"><span class="nav-cat-label">दस्तावेज़ी परिचय</span><span class="nav-cat-texte">INPI में पंजीकृत पेटेंट और 63 डिज़ाइन, जो कोटि 12 के वर्गों को समेटते हैं।</span></a></li>
+          <li><a href="../../hi/contact/"><span class="nav-cat-label">संपर्क</span><span class="nav-cat-texte">किसी परियोजना, या पैटर्न और वस्त्र-मुद्रण के ऑर्डर के लिए लेखक से संपर्क करें।</span></a></li>
+          <li><a href="../../hi/support/"><span class="nav-cat-label">सहयोग दें</span><span class="nav-cat-texte">अपनी चुनी राशि से La Livrée d'Hermès को सहयोग दें: साइट और उसकी सामग्री निःशुल्क रहती है।</span></a></li>
+          <li><a href="../../hi/figures-and-sources/"><span class="nav-cat-label">आँकड़े और स्रोत</span><span class="nav-cat-texte">साइट का हर आँकड़ा, उसे दोहराने वाली स्क्रिप्ट और उसकी छापी हुई पंक्ति।</span></a></li>
+          <li><a href="../../hi/works/"><span class="nav-cat-label">कार्य</span><span class="nav-cat-texte">जमा किए गए अभिलेख, कोड और प्रस्तुत लेख, हर एक समय-मुहर के साथ और खुला।</span></a></li>
+        </ul>
+      </details>
+    </nav>
+
+    <div class="center-logo-slot center-logo-slot-bottom">
+      <picture><source srcset="../../assets/logo-static-fixe.png" media="(prefers-reduced-motion: reduce)"><img src="../../assets/logo-static.gif" alt="La Livrée d'Hermès" width="176" height="176" loading="lazy"></picture>
+    </div>
+
+    <div class="credit-line">
+      <span>© <span id="credit-year">2026</span> Anibal Edelberto Amiot — CC BY-NC 4.0</span>
+      <span class="credit-sep">·</span>
+      <span>Claude के सहयोग से निर्मित</span>
+    </div>
+
+    <div class="footer-title-logo">
+      <img src="../../assets/title-logo-footer.png" alt="La Livrée d'Hermès" width="264" height="65" loading="lazy">
+    </div>
+  </div>
+<!-- @navtiles:end -->
+<!-- @footer:start — engendré depuis includes/, ne pas éditer ici (voir scripts/build-header.js) -->
+<footer class="site-footer">
+  <nav class="site-footer-nav" aria-label="पाद-सूची">
+    <a href="../../hi/">मुखपृष्ठ</a>
+    <a href="../../hi/book/">ग्रंथ</a>
+    <a href="../../hi/lexicon/">शब्दावली</a>
+    <a href="../../hi/works/">कृतियाँ</a>
+    <a href="../../research/" hreflang="en">Research state (अंग्रेज़ी में)</a>
+    <a href="../../hi/tools/">उपकरण</a>
+    <a href="../../hi/hexagrams/">हेक्साग्राम</a>
+    <a href="../../motifs/" hreflang="en">पैटर्न (अंग्रेज़ी में)</a>
+    <a href="../../hi/documentary-profile/">लेखक के बारे में</a>
+    <a href="../../hi/contact/">संपर्क</a>
+    <a href="../../hi/support/">परियोजना को सहयोग दें</a>
+  </nav>
+  <p class="site-footer-agents">
+    <a href="https://anibal-amiot.com/llms.txt">llms.txt</a>
+    · <a href="https://anibal-amiot.com/sitemap.xml">sitemap.xml</a>
+    · <a href="https://anibal-amiot.com/robots.txt">robots.txt</a>
+    · <a href="https://anibal-amiot.com/hi/figures-and-sources/">hi/figures-and-sources/</a>
+    · <a href="https://anibal-amiot.com/hi/works/">hi/works/</a>
+    · <a href="https://anibal-amiot.com/hi/lexicon/">hi/lexicon/</a>
+    · <a href="https://anibal-amiot.com/pour-les-agents.html" hreflang="fr">pour-les-agents.html</a> (FR)
+  </p>
+  <p class="site-footer-licence">
+    सामग्री <a href="https://creativecommons.org/licenses/by-nc/4.0/" rel="license noopener" target="_blank">CC BY-NC 4.0</a> के अंतर्गत
+    · कोड AGPL v3 के अंतर्गत, व्यावसायिक लाइसेंस अनुरोध पर
+    · <a href="https://doi.org/10.5281/zenodo.22722485" rel="noopener" target="_blank">DOI 10.5281/zenodo.22722485</a>
+    · अनुवाद AI द्वारा किया गया है — सुधार बताने के लिए <a href="../../hi/contact/">संपर्क पृष्ठ</a> (फ़्रेंच में) का उपयोग करें
+    · <a href="../../licences.html" hreflang="fr">लाइसेंस (फ़्रेंच में)</a>
+  </p>
+</footer>
+<!-- @footer:end -->
+<script>
+  document.getElementById('credit-year').textContent = new Date().getFullYear();
+</script>
+</body>
+</html>
