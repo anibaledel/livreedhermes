@@ -1524,3 +1524,12 @@ Textes nouveaux, traduction automatique du français, **à relire par un lecteur
 - Sources : `data/outils-langues/*.json` (clé `zh` de chaque texte, dont `paires-32.json`, `creation-motifs-yi-king-textes.json`, `telechargements.json` zone `zh`), `data/outils-langues.json` (entrées `zh`, blocs éditoriaux, fil d'Ariane `communs`), dictionnaires `UI.zh` de `chladni.html` et `360-calques.html`.
 - Glossaire retenu : 幻方, 数形学, 半周期平移, 图层, 图案, 铺排, 色调, 层级, 族 ; les noms d'applications sont ceux des tuiles de navigation (游行, 壁纸, 数字与出处, 文献档案…).
 - Le courriel de l'auteur figure, comme dans les pages fr, en, es, th et pt, dans la page du Codificador : à retirer de toutes les langues à la fois si Anibal le décide.
+
+## 19 décembre 2026 : russe, les 13 outils (lot 2c)
+
+Textes nouveaux, traduction automatique du français, **à relire par un lecteur natif** :
+
+- Les 13 outils à quatre langues, en russe : `ru/chladni/`, `ru/360-layers/`, `ru/two-colour-patterns/`, `ru/three-colour-gallery/`, `ru/two-colour-gallery/`, `ru/wallpapers/`, `ru/downloads/`, `ru/encoder/`, `ru/contact/`, `ru/documentary-profile/`, `ru/figures-and-sources/`, `ru/unified-patterns/`, `ru/create-a-pattern/`.
+- Sources : `data/outils-langues/*.json` (clé `ru` de chaque texte, dont `paires-32.json`, `creation-motifs-yi-king-textes.json`, `telechargements.json` zone `ru`), `data/outils-langues.json` (entrées `ru`, blocs éditoriaux, fil d'Ariane `communs`), dictionnaires `UI.ru` de `chladni.html` et `360-calques.html`.
+- Glossaire retenu : магический квадрат, арифмогеометрия, полусдвиг, слой, узор, замощение, оттенок, уровень, семейство ; les noms d'applications sont ceux des tuiles de navigation (Шествие, Обои, Числа и источники, Документальный профиль…).
+- Le courriel de l'auteur figure, comme dans les pages fr, en, es, th, pt et zh, dans la page du Codificador : à retirer de toutes les langues à la fois si Anibal le décide.

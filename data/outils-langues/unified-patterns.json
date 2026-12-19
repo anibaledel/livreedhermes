@@ -8,6 +8,7 @@
    "th": "ลวดลายผ้า 64 แบบที่ผูกกับฉักลักษณ์ 64 ตัวของอี้จิง ปรับสีได้ และดาวน์โหลดได้ในความละเอียดสูงสำหรับพิมพ์ลงผ้า",
    "pt": "Como fazer um padrão simétrico a partir de uma grelha 12×12: o critério do meio-deslocamento, os 64 padrões dos hexagramas do I Ching (quadricolor, ladrilhamento), para personalizar e descarregar.",
    "zh": "如何在 12×12 网格上做出对称图案：半周期平移准则，易经 64 卦的 64 个图案（四色、铺排），可自定义并下载。",
+   "ru": "Как сделать симметричный узор на сетке 12×12: критерий полусдвига, 64 узора гексаграмм И цзин (четырёхцветный, замощение), с настройкой и скачиванием.",
    "source": "SANS SOURCE ; pt : traduction IA 2026-12-18, à relire (TODO-RELECTURE.md)"
   },
   {
@@ -17,6 +18,7 @@
    "th": "Unified Patterns — ลวดลาย 64 แบบของฉักลักษณ์ — La Livrée d'Hermès",
    "pt": "Fazer um padrão simétrico numa grelha 12×12: os 64 padrões unificados dos hexagramas",
    "zh": "在 12×12 网格上做出对称图案：64 卦的 64 个统一图案",
+   "ru": "Сделать симметричный узор на сетке 12×12: 64 унифицированных узора гексаграмм",
    "source": "FR : nom du menu (« Magic quadricolore ») ; en, es, th : traduction par IA (Claude), à relire — docs/i18n/i18n_todo_unified-patterns.md ; pt : traduction IA 2026-12-18, à relire (TODO-RELECTURE.md)"
   },
   {
@@ -26,6 +28,7 @@
    "th": "<p class=\"faq-block-title\">คำถามที่พบบ่อย</p>",
    "pt": "<p class=\"faq-block-title\">Perguntas frequentes</p>",
    "zh": "<p class=\"faq-block-title\">常见问题</p>",
+   "ru": "<p class=\"faq-block-title\">Частые вопросы</p>",
    "source": "SANS SOURCE ; pt : traduction IA 2026-12-18, à relire (TODO-RELECTURE.md)"
   },
   {
@@ -35,6 +38,7 @@
    "th": "Unified Patterns คืออะไร",
    "pt": "O que são os Unified Patterns?",
    "zh": "什么是 Unified Patterns？",
+   "ru": "Что такое Unified Patterns?",
    "source": "SANS SOURCE ; pt : traduction IA 2026-12-18, à relire (TODO-RELECTURE.md)"
   },
   {
@@ -44,6 +48,7 @@
    "th": "Unified Patterns คือเซลล์ปูลายที่มุมทั้งสี่สะท้อนจุดกึ่งกลาง เพื่อสร้างความถี่ของลวดลายเพียงแบบเดียว",
    "pt": "Os Unified Patterns são células de tesselação em que os cantos fazem eco ao centro, de modo a gerar a frequência de um único padrão.",
    "zh": "Unified Patterns 是镶嵌单元，其角与中心相呼应，从而生成单一图案的频率。",
+   "ru": "Unified Patterns — это ячейки мозаики, в которых углы перекликаются с центром, чтобы порождать частоту единственного узора.",
    "source": "SANS SOURCE ; pt : traduction IA 2026-12-18, à relire (TODO-RELECTURE.md)"
   },
   {
@@ -53,6 +58,7 @@
    "th": "ข้อกำหนดในการสร้าง Unified Patterns มีอะไรบ้าง",
    "pt": "Quais são as restrições de criação dos Unified Patterns?",
    "zh": "创建 Unified Patterns 有哪些限制？",
+   "ru": "Каковы ограничения при создании Unified Patterns?",
    "source": "SANS SOURCE ; pt : traduction IA 2026-12-18, à relire (TODO-RELECTURE.md)"
   },
   {
@@ -62,6 +68,7 @@
    "th": "เกณฑ์เดียวเป็นตัวตัดสิน คือเกณฑ์การเลื่อนครึ่งคาบ ลวดลายหนึ่งเป็นลวดลายรวมเป็นหนึ่งเมื่อการเลื่อนหกช่องทั้งในแนวนอนและแนวตั้งให้ตารางที่ตรงกับตารางที่ได้จากการสลับโทนสีสองสีที่ใช้สร้างลวดลายนั้นทุกประการ tools/filtre_unified.py ตรวจสอบทีละช่อง “มุมสะท้อนจุดศูนย์กลาง” เป็นเพียงสัญชาตญาณ ไม่ใช่นิยาม",
    "pt": "Um só critério decide: o critério do meio-deslocamento. Um padrão é unificado quando o seu deslocamento de seis casas, na horizontal e na vertical, produz exatamente a grelha obtida trocando os seus dois matizes de construção; tools/filtre_unified.py verifica-o casa a casa. «Os cantos fazem eco ao centro» é a sua intuição, não a definição.",
    "zh": "只有一个准则起决定作用：半周期平移准则。当一个图案水平和垂直平移六格后，恰好得到交换其两种构造色调所得的网格时，该图案即是统一的；tools/filtre_unified.py 逐格验证这一点。“角与中心相呼应”是它的直觉，而不是定义。",
+   "ru": "Решает один критерий: критерий полусдвига. Узор унифицирован, когда его сдвиг на шесть клеток по горизонтали и по вертикали даёт в точности сетку, получаемую обменом двух его оттенков построения; tools/filtre_unified.py проверяет это клетка за клеткой. «Углы перекликаются с центром» — это интуиция, а не определение.",
    "source": "critère du demi-décalage, tools/filtre_unified.py (prompt 208 B, galerie des Patterns Unifiés) ; pt : traduction IA 2026-12-18, à relire (TODO-RELECTURE.md)"
   },
   {
@@ -71,6 +78,7 @@
    "th": "Unified Patterns ถูกระบุอย่างไรจากตารางที่สมดุลทั้งหมด",
    "pt": "Como são identificados os Unified Patterns entre as grelhas equilibradas?",
    "zh": "如何在平衡网格中识别出 Unified Patterns？",
+   "ru": "Как Unified Patterns выделяются среди сбалансированных сеток?",
    "source": "SANS SOURCE ; pt : traduction IA 2026-12-18, à relire (TODO-RELECTURE.md)"
   },
   {
@@ -80,6 +88,7 @@
    "th": "การทดสอบเดียวกันนี้ เมื่อใช้กับการสร้างที่เป็นตัวเลือกทั้งหมด 1,920 แบบ (15 ตระกูล 2 คู่โทนสี 64 ฉักลักษณ์) คัดไว้ 1,024 แบบ ทั้งหมดอยู่ใน 8 จาก 15 ตระกูล และให้ตารางที่ต่างกัน 512 แบบ การกำหนดโทนสีเดียวกันให้แก่ทั้งสองครึ่งของตระกูล ซึ่งมีครึ่งละ 6 ระดับ จะได้ตารางที่สมดุล แต่ไม่ได้เป็นตัวกำหนดการคัดเลือก ซึ่งเกณฑ์การเลื่อนครึ่งคาบเป็นตัวกำหนดเพียงอย่างเดียว",
    "pt": "O mesmo teste, aplicado às 1 920 construções candidatas (15 famílias, 2 pares de matizes, 64 hexagramas), retém 1 024, todas em 8 das 15 famílias; desenham 512 grelhas distintas. Associar um único e mesmo matiz às duas metades de 6 níveis de uma família produz uma grelha equilibrada; isso não decide a escolha, que o critério do meio-deslocamento decide sozinho.",
    "zh": "同一检验应用于 1 920 个候选构造（15 个族、2 个色调对、64 个卦），保留 1 024 个，全部来自 15 个族中的 8 个；它们画出 512 个互不相同的网格。将同一种色调赋予某个族 6 个层级的两个半部会产生平衡网格；但这并不决定取舍，取舍仅由半周期平移准则决定。",
+   "ru": "Тот же тест, применённый к 1 920 кандидатам на построение (15 семейств, 2 пары оттенков, 64 гексаграммы), оставляет 1 024, все — в 8 из 15 семейств; они рисуют 512 различных сеток. Сопоставление одного и того же оттенка двум половинам из 6 уровней семейства даёт сбалансированную сетку; это не определяет выбор, который решается одним лишь критерием полусдвига.",
    "source": "critère du demi-décalage, tools/filtre_unified.py (prompt 208 B, galerie des Patterns Unifiés) ; pt : traduction IA 2026-12-18, à relire (TODO-RELECTURE.md)"
   },
   {
@@ -89,6 +98,7 @@
    "th": "เมทริกซ์เหล่านี้ถูกจัดประเภทอย่างไร",
    "pt": "Como são classificadas estas matrizes?",
    "zh": "这些矩阵如何分类？",
+   "ru": "Как классифицируются эти матрицы?",
    "source": "SANS SOURCE ; pt : traduction IA 2026-12-18, à relire (TODO-RELECTURE.md)"
   },
   {
@@ -98,6 +108,7 @@
    "th": "การจัดประเภทใช้ระบบฌักการ์เพื่อสร้างและจัดระเบียบเมทริกซ์ที่สมดุลและ Unified Patterns บทที่ VII ของ La Livrée d'Hermès ว่าด้วยการจัดประเภทเมทริกซ์เหล่านี้แบบเลขฐานสอง",
    "pt": "A classificação usa o sistema Jacquard para gerar e organizar as matrizes equilibradas e os Unified Patterns. O capítulo VII de La Livrée d'Hermès é dedicado à classificação binária destas matrizes.",
    "zh": "分类利用提花系统来生成并组织平衡矩阵与 Unified Patterns。La Livrée d'Hermès 的第七章专门讨论这些矩阵的二进制分类。",
+   "ru": "Классификация использует систему Жаккарда для порождения и упорядочения сбалансированных матриц и Unified Patterns. Глава VII La Livrée d'Hermès посвящена двоичной классификации этих матриц.",
    "source": "SANS SOURCE ; pt : traduction IA 2026-12-18, à relire (TODO-RELECTURE.md)"
   },
   {
@@ -107,6 +118,7 @@
    "th": "ระบบนี้ได้รับการตรวจสอบกับฮาร์โมนีใด",
    "pt": "Sobre que harmonia foi verificado este sistema?",
    "zh": "该系统在哪种和谐下得到了验证？",
+   "ru": "На какой гармонии проверена эта система?",
    "source": "SANS SOURCE ; pt : traduction IA 2026-12-18, à relire (TODO-RELECTURE.md)"
   },
   {
@@ -116,6 +128,7 @@
    "th": "ระบบการเข้ารหัสได้รับการศึกษาและตรวจสอบสำหรับฮาร์โมนี 12/12/6/6 (เมทริกซ์เติมสี่ชุด แบ่งเป็นสองคู่ของ 12 และสองคู่ของ 6 องค์ประกอบ)",
    "pt": "O sistema de codificação foi estudado e verificado para a harmonia 12/12/6/6 (quatro matrizes de preenchimento repartidas em dois pares de 12 e dois pares de 6 elementos).",
    "zh": "编码系统已就 12/12/6/6 的和谐进行了研究与验证（四个填充矩阵，分成两对 12 元素和两对 6 元素）。",
+   "ru": "Система кодирования изучена и проверена для гармонии 12/12/6/6 (четыре заполняющие матрицы, разделённые на две пары по 12 и две пары по 6 элементов).",
    "source": "SANS SOURCE ; pt : traduction IA 2026-12-18, à relire (TODO-RELECTURE.md)"
   },
   {
@@ -125,6 +138,7 @@
    "th": "ลวดลายผ้า 64 แบบที่ผูกกับฉักลักษณ์ 64 ตัวของอี้จิง — คลิกช่องเพื่อปรับสีและดาวน์โหลดลวดลาย",
    "pt": "Os 64 padrões têxteis associados aos 64 hexagramas do I Ching — clique numa casa para personalizar a sua cor e descarregar o padrão.",
    "zh": "与易经 64 卦对应的 64 个纺织图案 — 点击一格即可自定义其颜色并下载图案。",
+   "ru": "64 текстильных узора, соответствующих 64 гексаграммам И цзин — щёлкните клетку, чтобы настроить её цвет и скачать узор.",
    "source": "SANS SOURCE ; pt : traduction IA 2026-12-18, à relire (TODO-RELECTURE.md)"
   },
   {
@@ -134,6 +148,7 @@
    "th": "<a class=\"dl-label\" id=\"txt-readBook\" href=\"th/book/\" target=\"_blank\" rel=\"noopener\">อ่านหนังสือ</a>",
    "pt": "<a class=\"dl-label\" id=\"txt-readBook\" href=\"pt/book/\" target=\"_blank\" rel=\"noopener\">Ler o livro</a>",
    "zh": "<a class=\"dl-label\" id=\"txt-readBook\" href=\"zh/book/\" target=\"_blank\" rel=\"noopener\">阅读本书</a>",
+   "ru": "<a class=\"dl-label\" id=\"txt-readBook\" href=\"ru/book/\" target=\"_blank\" rel=\"noopener\">Читать книгу</a>",
    "source": "360-calques.html, UI.<langue>.readBook ; pt : traduction IA 2026-12-18, à relire (TODO-RELECTURE.md)"
   },
   {
@@ -143,6 +158,7 @@
    "th": "<span class=\"dl-label\" id=\"txt-dlYiKing\">ดาวน์โหลดคำแปลอี้จิง</span>",
    "pt": "<span class=\"dl-label\" id=\"txt-dlYiKing\">Descarregar a tradução do I Ching</span>",
    "zh": "<span class=\"dl-label\" id=\"txt-dlYiKing\">下载易经译文</span>",
+   "ru": "<span class=\"dl-label\" id=\"txt-dlYiKing\">Скачать перевод И цзин</span>",
    "source": "360-calques.html, UI.<langue>.dlYiKing ; pt : traduction IA 2026-12-18, à relire (TODO-RELECTURE.md)"
   },
   {
@@ -152,6 +168,7 @@
    "th": "<span class=\"label\">ลวดลายรวมเป็นหนึ่ง</span>",
    "pt": "<span class=\"label\">Padrões unificados</span>",
    "zh": "<span class=\"label\">统一图案</span>",
+   "ru": "<span class=\"label\">Унифицированные узоры</span>",
    "source": "glossaire (motif unifié) ; pt : traduction IA 2026-12-18, à relire (TODO-RELECTURE.md)"
   },
   {
@@ -161,6 +178,7 @@
    "th": "ลำดับตามเวลาเดียวกับหน้า <b>การเสี่ยงทายอี้จิง</b>: <b>ผู้สร้างสรรค์</b> อยู่มุมล่างขวา <b>ผู้รับ</b> อยู่มุมบนซ้าย คลิกช่องเพื่อเปิดดูข้าง ๆ",
    "pt": "Mesma ordem cronológica que a página <b>Tiragem do I Ching</b>: <b>O Criativo</b> em baixo à direita, <b>O Receptivo</b> em cima à esquerda. Clique numa casa para a abrir ao lado.",
    "zh": "与<b>易经起卦</b>页面相同的时间顺序：<b>创造者</b>在右下，<b>承受者</b>在左上。点击一格即可在旁边打开。",
+   "ru": "Тот же хронологический порядок, что и на странице <b>Гадание по И цзин</b>: <b>Созидающее</b> внизу справа, <b>Принимающее</b> вверху слева. Щёлкните клетку, чтобы открыть её рядом.",
    "source": "SANS SOURCE (noms des hexagrammes 1 et 2 et de la page du tirage : pages traduites et tuiles) ; pt : traduction IA 2026-12-18, à relire (TODO-RELECTURE.md)"
   },
   {
@@ -170,6 +188,7 @@
    "th": "คลิกช่องบนกระดานเพื่อแสดงลวดลาย เลือกสี และดูการปูลาย",
    "pt": "Clique numa casa do tabuleiro para mostrar o seu padrão, escolher a sua cor e ver a sua tesselação.",
    "zh": "点击棋盘上的一格，即可显示其图案、选择其颜色并查看其镶嵌。",
+   "ru": "Щёлкните клетку доски, чтобы показать её узор, выбрать цвет и увидеть её замощение.",
    "source": "SANS SOURCE ; pt : traduction IA 2026-12-18, à relire (TODO-RELECTURE.md)"
   },
   {
@@ -179,6 +198,7 @@
    "th": "colorLabel.textContent = 'สี';",
    "pt": "colorLabel.textContent = 'Cor';",
    "zh": "colorLabel.textContent = '颜色';",
+   "ru": "colorLabel.textContent = 'Цвет';",
    "source": "SANS SOURCE ; pt : traduction IA 2026-12-18, à relire (TODO-RELECTURE.md)"
   },
   {
@@ -188,6 +208,7 @@
    "th": "swDark.title='โซนเข้ม (ความสว่าง -20%)';",
    "pt": "swDark.title='Zona escura (-20% de luminosidade)';",
    "zh": "swDark.title='深色区（亮度 −20%）';",
+   "ru": "swDark.title='Тёмная зона (−20% яркости)';",
    "source": "SANS SOURCE ; pt : traduction IA 2026-12-18, à relire (TODO-RELECTURE.md)"
   },
   {
@@ -197,6 +218,7 @@
    "th": "swNeutral.title='โซนกลาง';",
    "pt": "swNeutral.title='Zona neutra';",
    "zh": "swNeutral.title='中性区';",
+   "ru": "swNeutral.title='Нейтральная зона';",
    "source": "SANS SOURCE ; pt : traduction IA 2026-12-18, à relire (TODO-RELECTURE.md)"
   },
   {
@@ -206,6 +228,7 @@
    "th": "swLight.title='โซนอ่อน (ความสว่าง +20%)';",
    "pt": "swLight.title='Zona clara (+20% de luminosidade)';",
    "zh": "swLight.title='浅色区（亮度 +20%）';",
+   "ru": "swLight.title='Светлая зона (+20% яркости)';",
    "source": "SANS SOURCE ; pt : traduction IA 2026-12-18, à relire (TODO-RELECTURE.md)"
   },
   {
@@ -215,6 +238,7 @@
    "th": "resetBtn.textContent = 'คืนค่าสี';",
    "pt": "resetBtn.textContent = 'Repor a cor';",
    "zh": "resetBtn.textContent = '重置颜色';",
+   "ru": "resetBtn.textContent = 'Сбросить цвет';",
    "source": "SANS SOURCE ; pt : traduction IA 2026-12-18, à relire (TODO-RELECTURE.md)"
   },
   {
@@ -224,6 +248,7 @@
    "th": "dlBtn.textContent = 'ดาวน์โหลด PNG ความละเอียดสูง';",
    "pt": "dlBtn.textContent = 'Descarregar PNG de alta resolução';",
    "zh": "dlBtn.textContent = '下载高分辨率 PNG';",
+   "ru": "dlBtn.textContent = 'Скачать PNG высокого разрешения';",
    "source": "SANS SOURCE ; pt : traduction IA 2026-12-18, à relire (TODO-RELECTURE.md)"
   },
   {
@@ -233,6 +258,7 @@
    "th": "' — ลำดับตามเวลา'",
    "pt": "' — ORDEM CRONOLÓGICA'",
    "zh": "' — 时间顺序'",
+   "ru": "' — ХРОНОЛОГИЧЕСКИЙ ПОРЯДОК'",
    "source": "tirage-livree-hermes.html, UI.en.chronoLabel ; es, th : pages d'hexagrammes ; pt : traduction IA 2026-12-18, à relire (TODO-RELECTURE.md)"
   },
   {
@@ -242,6 +268,7 @@
    "th": "'ลำดับ King Wen (ดั้งเดิม): '",
    "pt": "'n.º King Wen (tradicional): '",
    "zh": "'King Wen 编号（传统）：'",
+   "ru": "'№ King Wen (традиционный): '",
    "source": "tirage-livree-hermes.html, UI.en.kingWenLabel ; es, th : pages d'hexagrammes ; pt : traduction IA 2026-12-18, à relire (TODO-RELECTURE.md)"
   },
   {
@@ -251,6 +278,7 @@
    "th": "imgTag.textContent = 'ภาพลักษณ์';",
    "pt": "imgTag.textContent = 'Imagem';",
    "zh": "imgTag.textContent = '象';",
+   "ru": "imgTag.textContent = 'Образ';",
    "source": "pages d'hexagrammes en, es, th ; pt : traduction IA 2026-12-18, à relire (TODO-RELECTURE.md)"
   },
   {
@@ -260,6 +288,7 @@
    "th": "jgTag.textContent = 'คำตัดสิน';",
    "pt": "jgTag.textContent = 'Julgamento';",
    "zh": "jgTag.textContent = '卦辞';",
+   "ru": "jgTag.textContent = 'Суждение';",
    "source": "pages d'hexagrammes en, es, th ; pt : traduction IA 2026-12-18, à relire (TODO-RELECTURE.md)"
   },
   {
@@ -269,6 +298,7 @@
    "th": "tessLabel.textContent = 'การปูลาย';",
    "pt": "tessLabel.textContent = 'Tesselação';",
    "zh": "tessLabel.textContent = '镶嵌';",
+   "ru": "tessLabel.textContent = 'Замощение';",
    "source": "SANS SOURCE ; pt : traduction IA 2026-12-18, à relire (TODO-RELECTURE.md)"
   },
   {
@@ -278,6 +308,7 @@
    "th": "<p class=\"corpus-citable\" id=\"corpus-citable\">คลังตารางที่อ้างอิงได้: <a href=\"https://doi.org/10.5281/zenodo.24396534\" rel=\"noopener\">DOI 10.5281/zenodo.24396534</a> (ทุกเวอร์ชัน) — เวอร์ชัน 1.0: <a href=\"https://doi.org/10.5281/zenodo.24396535\" rel=\"noopener\">DOI 10.5281/zenodo.24396535</a>, CC BY-NC 4.0</p>",
    "pt": "<p class=\"corpus-citable\" id=\"corpus-citable\">Corpus citável: <a href=\"https://doi.org/10.5281/zenodo.24396534\" rel=\"noopener\">DOI 10.5281/zenodo.24396534</a> (todas as versões) — versão 1.0: <a href=\"https://doi.org/10.5281/zenodo.24396535\" rel=\"noopener\">DOI 10.5281/zenodo.24396535</a>, CC BY-NC 4.0.</p>",
    "zh": "<p class=\"corpus-citable\" id=\"corpus-citable\">可引用语料：<a href=\"https://doi.org/10.5281/zenodo.24396534\" rel=\"noopener\">DOI 10.5281/zenodo.24396534</a>（全部版本） — 1.0 版：<a href=\"https://doi.org/10.5281/zenodo.24396535\" rel=\"noopener\">DOI 10.5281/zenodo.24396535</a>，CC BY-NC 4.0。</p>",
+   "ru": "<p class=\"corpus-citable\" id=\"corpus-citable\">Цитируемый корпус: <a href=\"https://doi.org/10.5281/zenodo.24396534\" rel=\"noopener\">DOI 10.5281/zenodo.24396534</a> (все версии) — версия 1.0: <a href=\"https://doi.org/10.5281/zenodo.24396535\" rel=\"noopener\">DOI 10.5281/zenodo.24396535</a>, CC BY-NC 4.0.</p>",
    "source": "dépôt Zenodo du corpus (prompt 182) ; EN/ES de la main de CC, TH traduit depuis le français, à relire ; pt : traduction IA 2026-12-18, à relire (TODO-RELECTURE.md)"
   },
   {
@@ -287,6 +318,7 @@
    "th": "<p class=\"corpus-citable corpus-quatre-miroirs\" id=\"quatre-miroirs\">ตารางรวมที่ไม่เปลี่ยนภายใต้กระจกสี่บานของสี่เหลี่ยมจัตุรัสมี 288 รูปเมื่อแกนผ่านระหว่างช่อง และ 3,200 รูปเมื่อแกนผ่านศูนย์กลางช่อง: <a href=\"/travaux/four-axis-forms-288/\" rel=\"noopener\">288 รูปสี่แกน</a>, <a href=\"https://doi.org/10.5281/zenodo.24594284\" rel=\"noopener\">ชุดข้อมูล DOI 10.5281/zenodo.24594284</a></p>",
    "pt": "<p class=\"corpus-citable corpus-quatre-miroirs\" id=\"quatre-miroirs\">As grelhas unificadas invariantes pelos quatro espelhos do quadrado formam 288 formas quando os eixos passam entre as casas e 3 200 quando passam pelos centros: <a href=\"/travaux/four-axis-forms-288/\" rel=\"noopener\">as 288 formas de quatro eixos</a>, <a href=\"https://doi.org/10.5281/zenodo.24594284\" rel=\"noopener\">conjunto de dados, DOI 10.5281/zenodo.24594284</a>.</p>",
    "zh": "<p class=\"corpus-citable corpus-quatre-miroirs\" id=\"quatre-miroirs\">在方阵四面镜像下保持不变的统一网格，当轴线从格子之间穿过时形成 288 种形状，当轴线穿过格子中心时形成 3 200 种：<a href=\"/travaux/four-axis-forms-288/\" rel=\"noopener\">288 种四轴形状</a>，<a href=\"https://doi.org/10.5281/zenodo.24594284\" rel=\"noopener\">数据集，DOI 10.5281/zenodo.24594284</a>。</p>",
+   "ru": "<p class=\"corpus-citable corpus-quatre-miroirs\" id=\"quatre-miroirs\">Унифицированные сетки, инвариантные относительно четырёх зеркал квадрата, образуют 288 форм, когда оси проходят между клетками, и 3 200, когда они проходят через центры: <a href=\"/travaux/four-axis-forms-288/\" rel=\"noopener\">288 четырёхосных форм</a>, <a href=\"https://doi.org/10.5281/zenodo.24594284\" rel=\"noopener\">набор данных, DOI 10.5281/zenodo.24594284</a>.</p>",
    "source": "ajout du prompt 321 ; EN/ES/TH traduits depuis le français, à relire ; pt : traduction IA 2026-12-18, à relire (TODO-RELECTURE.md)"
   }
  ]

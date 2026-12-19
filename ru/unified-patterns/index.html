@@ -1,0 +1,943 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Сделать симметричный узор на сетке 12×12: 64 унифицированных узора гексаграмм</title>
+<meta name="description" content="Как сделать симметричный узор на сетке 12×12: критерий полусдвига, 64 узора гексаграмм И цзин (четырёхцветный, замощение), с настройкой и скачиванием.">
+<meta property="og:title" content="Сделать симметричный узор на сетке 12×12: 64 унифицированных узора гексаграмм">
+<meta property="og:description" content="Как сделать симметричный узор на сетке 12×12: критерий полусдвига, 64 узора гексаграмм И цзин (четырёхцветный, замощение), с настройкой и скачиванием.">
+<meta property="og:image" content="https://anibal-amiot.com/assets/title-logo-footer-og.png">
+<meta property="og:url" content="https://anibal-amiot.com/ru/unified-patterns/">
+<meta property="og:type" content="website">
+<link rel="canonical" href="https://anibal-amiot.com/ru/unified-patterns/">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Сделать симметричный узор на сетке 12×12: 64 унифицированных узора гексаграмм">
+<meta name="twitter:description" content="Как сделать симметричный узор на сетке 12×12: критерий полусдвига, 64 узора гексаграмм И цзин (четырёхцветный, замощение), с настройкой и скачиванием.">
+<meta name="twitter:image" content="https://anibal-amiot.com/assets/title-logo-footer-og.png">
+<style>
+  /* ===== Repris tel quel de tirage-livree-hermes.html (charte graphique du site) ===== */
+  *{box-sizing:border-box;}
+  html{ overflow-x:hidden; }
+  body{
+    margin:0;
+    background:var(--bg);
+    color:var(--white);
+    min-height:100vh;
+    overflow-x:hidden;
+  }
+  img, canvas, svg{ max-width:100%; }
+  .wrap{ max-width:1280px; margin:0 auto; padding:32px 24px 64px; }
+  header{
+    text-align:center;
+    margin-bottom:28px;
+    border-bottom:1px solid var(--line);
+    padding-bottom:20px;
+  }
+  header .eyebrow{
+    letter-spacing:.35em;
+    font-size:calc(11px + var(--fs-bump));
+    color:var(--red);
+    text-transform:uppercase;
+    font-family:Helvetica,Arial,sans-serif;
+  }
+  header h1{ font-weight:400; font-size:calc(30px + var(--fs-bump)); letter-spacing:.06em; margin:16px 0 8px; }
+  .book-intro{
+    max-width:56ch; margin:16px auto 0; color:var(--dim);
+    font-family:Helvetica,Arial,sans-serif; font-size:calc(11.5px + var(--fs-bump)); line-height:1.7;
+  }
+
+  .book-bar{
+    display:flex; align-items:center; justify-content:center; gap:14px; flex-wrap:wrap;
+    margin-top:16px; padding-top:16px; border-top:1px solid var(--line);
+    font-family:Helvetica,Arial,sans-serif;
+  }
+  .book-bar .flags{ display:flex; flex-wrap:wrap; justify-content:center; gap:6px; align-items:center; max-width:100%; }
+  .book-bar .flag-btn{
+    border:1px solid var(--line-strong); background:transparent; border-radius:3px;
+    width:30px; height:22px; display:flex; align-items:center; justify-content:center;
+    font-size:calc(14px + var(--fs-bump)); cursor:pointer; text-decoration:none; opacity:.4; filter:grayscale(60%);
+    transition:opacity .12s ease, border-color .12s ease;
+    color:var(--dim); /* sans ceci, un <a> sans couleur explicite hérite du bleu de lien
+                          par défaut du navigateur (#0000EE, 2.23:1 sur --bg) quand
+                          l'emoji drapeau se replie sur son glyphe texte (FR/GB/ES/TH) —
+                          quasi illisible. --dim (8.91:1), comme le .dl-label voisin. */
+  }
+  .book-bar .flag-btn.ready{ opacity:1; filter:none; }
+  .book-bar .flag-btn.ready:hover{ border-color:var(--gold); }
+  .book-bar .flag-btn:not(.ready){ cursor:default; }
+  .book-bar .dl-btn{
+    border:1px solid var(--line-strong); background:transparent; color:var(--dim);
+    font-size:calc(10.5px + var(--fs-bump)); letter-spacing:.08em; text-transform:uppercase; padding:8px 14px;
+    cursor:pointer; text-decoration:none; transition:border-color .12s ease, color .12s ease;
+  }
+  .book-bar .dl-btn:hover{ border-color:var(--gold); color:var(--gold); }
+  .book-bar .dl-group{ flex-wrap:wrap; justify-content:center; max-width:100%; box-sizing:border-box;
+    display:flex; align-items:center; gap:8px; border:1px solid var(--line); padding:7px 12px;
+  }
+  .book-bar .dl-label{ font-size:calc(10.5px + var(--fs-bump)); letter-spacing:.06em; text-transform:uppercase; color:var(--dim); }
+  .book-bar .dl-group a.dl-label{ text-decoration:none; cursor:pointer; transition:color .12s ease; }
+  .book-bar .dl-group a.dl-label:hover{ color:var(--gold); }
+  .dl-btn{
+    border:1px solid var(--line-strong); background:transparent; color:var(--dim);
+    font-size:calc(10.5px + var(--fs-bump)); letter-spacing:.08em; text-transform:uppercase; padding:9px 16px;
+    cursor:pointer; text-decoration:none; transition:border-color .12s ease, color .12s ease; display:inline-block;
+  }
+  .dl-btn:hover{ border-color:var(--gold); color:var(--gold); }
+
+  .layout{ display:grid; grid-template-columns:300px 1fr; gap:28px; align-items:start; }
+  @media (max-width:980px){ .layout{grid-template-columns:1fr;} }
+
+  .grid-panel{ background:var(--panel); border:1px solid var(--line); padding:18px; position:sticky; top:24px; }
+  .grid-head{ display:flex; justify-content:space-between; align-items:center; margin-bottom:12px; }
+  .grid-head .label{ font-size:calc(10px + var(--fs-bump)); letter-spacing:.14em; color:var(--dim); text-transform:uppercase; }
+  .axis-note{ font-size:calc(9.5px + var(--fs-bump)); color:var(--dim); line-height:1.5; margin-bottom:10px; }
+  .axis-note b{ color:var(--red); font-weight:400; }
+
+  .hexgrid{ display:grid; grid-template-columns:repeat(8,1fr); gap:4px; }
+  .cell{
+    aspect-ratio:1; background:#050505; border:1px solid var(--line);
+    cursor:pointer; display:flex; align-items:center; justify-content:center;
+    padding:3px; position:relative; overflow:hidden;
+    transition:border-color .12s ease, transform .12s ease;
+  }
+  .cell:hover{ border-color:var(--red); transform:translateY(-2px); }
+  .cell.active{ border-color:var(--red); box-shadow:0 0 0 1px var(--red); }
+  .cell .num{ position:absolute; top:2px; left:3px; font-size:calc(7px + var(--fs-bump)); color:var(--dim); z-index:1; }
+  .cell img{ width:100%; height:100%; object-fit:cover; display:block; }
+
+  .detail-outer{ background:var(--panel); border:1px solid var(--line); min-height:560px; padding:32px 36px; }
+
+  .empty-state{
+    display:flex; flex-direction:column; align-items:center; justify-content:flex-start;
+    min-height:496px; gap:24px;
+    color:var(--dim); font-size:calc(13px + var(--fs-bump));
+    text-align:center; line-height:1.7;
+  }
+  .empty-state img.empty-caduceus{ width:auto; height:200px; max-width:90%; opacity:.95; margin-top:0; }
+  @media (max-width:600px){ .empty-state img.empty-caduceus{ height:140px; } }
+
+  /* ===== bloc motif : couleur, agrandissement, texte, tessellation ===== */
+  .liseret{ border:1px solid var(--gold); padding:6px; }
+  .motif-color-row{ display:flex; align-items:center; gap:12px; margin-bottom:16px; flex-wrap:wrap; }
+  .motif-color-label{ font-size:calc(10.5px + var(--fs-bump)); letter-spacing:.08em; text-transform:uppercase; color:var(--dim); }
+  #motifColorInput{ width:44px; height:28px; border:1px solid var(--line-strong); background:transparent; cursor:pointer; padding:0; }
+  .motif-swatches{ display:flex; gap:6px; align-items:center; }
+  .motif-swatch{ width:22px; height:22px; border-radius:50%; border:1px solid var(--line); display:inline-block; }
+  .motif-swatch-tag{ font-size:calc(9px + var(--fs-bump)); color:var(--dim); text-transform:uppercase; letter-spacing:.06em; }
+
+  /* même taille que .pavage-sq de la page Tirage (le carré qui montre le tirage) */
+  .motif-box{ width:130px; height:130px; background:#050505; display:flex; align-items:center; justify-content:center; }
+  .motif-box img{ width:100%; height:100%; display:block; }
+  .motif-box-wrap{ margin-bottom:14px; }
+  .motif-box-wrap .liseret{ display:inline-block; } /* se resserre autour du carré 130x130 au lieu de s'étirer en rectangle */
+
+  .num-big{ font-size:calc(12px + var(--fs-bump)); color:var(--red); letter-spacing:.2em; }
+  .motif-detail h2{ font-weight:400; font-size:calc(28px + var(--fs-bump)); margin:6px 0 2px; letter-spacing:.02em; }
+  .pinyin{ color:var(--dim); font-style:italic; font-size:calc(13px + var(--fs-bump)); margin-bottom:6px; }
+  .altnum{ font-size:calc(10px + var(--fs-bump)); color:var(--dim); margin-bottom:20px; }
+
+  .keyword{ font-size:calc(11px + var(--fs-bump)); letter-spacing:.15em; text-transform:uppercase; color:var(--red); margin:16px 0 6px; }
+  .keyword-sub{ font-size:calc(15px + var(--fs-bump)); font-style:italic; color:var(--red); margin:-2px 0 8px; }
+  .judgement{ font-size:calc(13.5px + var(--fs-bump)); line-height:1.65; color:var(--white); max-width:62ch; }
+
+  .tessellation-wrap{ margin-top:28px; max-width:400px; }
+  .tessellation-label{ font-size:calc(10px + var(--fs-bump)); letter-spacing:.14em; text-transform:uppercase; color:var(--gold); margin-bottom:10px; }
+  .motif-tess-box{
+    aspect-ratio:1/1; background:#050505;
+    background-repeat:repeat; background-size:25% 25%;
+  }
+
+  .note{
+    margin-top:40px; font-family:Helvetica,Arial,sans-serif; font-size:calc(11px + var(--fs-bump)); color:var(--dim);
+    text-align:center; line-height:1.7; border-top:1px solid var(--line); padding-top:16px;
+    display:flex; flex-direction:column; align-items:center;
+  }
+  .credit-line{
+    margin-top:18px; padding-top:14px; border-top:1px solid var(--line);
+    display:flex; align-items:center; justify-content:center; gap:10px; flex-wrap:wrap;
+    font-size:calc(10px + var(--fs-bump)); color:var(--dim);
+  }
+  .credit-line .credit-sep{ opacity:.5; }
+  .site-nav-row{
+    display:flex; align-items:center; justify-content:center; gap:10px; flex-wrap:wrap;
+    margin-top:28px; font-family:Helvetica,Arial,sans-serif;
+  }
+  .site-nav-btn{
+    border:1px solid var(--line-strong); background:transparent; color:var(--dim);
+    font-size:calc(10.5px + var(--fs-bump)); letter-spacing:.08em; text-transform:uppercase; padding:9px 16px;
+    cursor:pointer; text-decoration:none; transition:border-color .12s ease, color .12s ease;
+  }
+  .site-nav-btn:not(.disabled):hover{ border-color:var(--gold); color:var(--gold); }
+  .site-nav-btn.disabled{ opacity:.35; cursor:default; }
+  .site-nav-btn[aria-current="page"]{ border-color:var(--red); color:var(--red); cursor:default; pointer-events:none; }
+  .nav-tiles{
+    display:grid; grid-template-columns:repeat(2, 1fr); gap:12px;
+    max-width:840px; margin:18px auto 0;
+  }
+  .nav-tiles > .nav-tile:last-child:nth-child(odd){
+    grid-column:1 / -1; max-width:calc(50% - 6px); justify-self:center;
+  }
+  .nav-tile{
+    display:flex; flex-direction:row; align-items:center; gap:10px;
+    padding:6px 10px; border:1px solid var(--line-strong); text-decoration:none; color:var(--dim);
+    transition:border-color .12s ease, color .12s ease;
+  }
+  .nav-tile:hover{ border-color:var(--gold); }
+  .nav-tile-icon{
+    width:72px; height:72px; flex-shrink:0; display:block;
+    background-repeat:repeat; background-size:36px 36px;
+    background-image:var(--rest-icon);
+    image-rendering:pixelated;
+  }
+  .nav-tile:hover .nav-tile-icon{ background-image:var(--hover-icon); }
+  @media (prefers-reduced-motion: reduce){
+    .nav-tile:hover .nav-tile-icon{ background-image:var(--rest-icon); }
+  }
+  .nav-tile-body{ display:flex; flex-direction:column; justify-content:center; min-width:0; }
+  .nav-tile-label{ font-size:calc(13px + var(--fs-bump)); letter-spacing:.04em; text-transform:uppercase; line-height:1.3; margin:0 0 3px; color:var(--white); }
+  .nav-tile:hover .nav-tile-label{ color:var(--gold); }
+  .nav-tile-excerpt{
+    font-size:calc(11.5px + var(--fs-bump)); line-height:1.4; color:var(--dim); margin:0; min-height:calc((11.5px + var(--fs-bump)) * 2.8);
+    display:-webkit-box; -webkit-line-clamp:2; -webkit-box-orient:vertical; overflow:hidden;
+  }
+  .note > .center-logo-slot{ order:1; }
+  .note > .nav-tiles{ order:2; }
+  .note > .footer-caduceus{ order:3; }
+  .note > .site-nav-btn{ order:4; }
+  .note > .nav-tiles.nav-tiles-group-2{ order:5; }
+  .note > .center-logo-slot.center-logo-slot-bottom{ order:6; }
+  .note > .share-buttons{ order:7; }
+  .note > .credit-line{ order:8; }
+  .note > .footer-title-logo{ order:9; }
+  .site-nav-btn.current{ border-color:var(--red); color:var(--red); }
+  .center-logo-slot{ display:flex; justify-content:center; margin:26px 0; }
+  .center-logo-slot img{ width:60px; height:60px; opacity:.9; }
+  .footer-caduceus{ display:flex; justify-content:center; margin:24px 0; }
+  .footer-caduceus img{ height:clamp(240px, 21vw + 78px, 355.56px); width:auto; opacity:.9; }
+  @media (max-width:768px){ .footer-caduceus img{ height:170px; } }
+
+  /* ---------- mobile ---------- */
+  @media (max-width:768px){
+    .wrap{ padding:20px 16px 48px; }
+    header{ margin-bottom:20px; padding-bottom:16px; }
+    header h1{ font-size:calc(22px + var(--fs-bump)); }
+    .detail-outer{ padding:20px 18px; min-height:0; }
+    .grid-panel{ padding:12px; }
+    .book-bar{ gap:10px; }
+    .book-bar .dl-group{ padding:6px 10px; }
+    .site-nav-btn{ padding:11px 16px; }
+    .book-bar .flag-btn{ width:36px; height:32px; }
+    .book-bar .dl-btn{ padding:10px 14px; }
+  }
+  @media (max-width:480px){
+    header h1{ font-size:calc(19px + var(--fs-bump)); letter-spacing:.02em; }
+    .judgement{ font-size:calc(15px + var(--fs-bump)); }
+    .empty-state{ font-size:calc(14.5px + var(--fs-bump)); }
+    .faq-item summary{ font-size:calc(14px + var(--fs-bump)); }
+    .faq-item p{ font-size:calc(13.5px + var(--fs-bump)); }
+  }
+
+  /* ---------- FAQ (accordéon natif <details>, texte présent en HTML pour l'indexation) ---------- */
+  .corpus-citable{ max-width:64ch; margin:16px auto 0; text-align:center; color:var(--dim); font-family:Helvetica,Arial,sans-serif; font-size:calc(12.5px + var(--fs-bump)); line-height:1.6; }
+  .corpus-citable a{ color:var(--gold); }
+  .faq-block{ max-width:64ch; margin:26px auto 0; text-align:left; font-family:Helvetica,Arial,sans-serif; }
+  .faq-block-title{ font-size:calc(11px + var(--fs-bump)); letter-spacing:.14em; text-transform:uppercase; color:var(--gold); font-weight:400; margin:0 0 14px; text-align:center; }
+  .faq-item{ border-top:1px solid var(--line); padding:12px 0; }
+  .faq-item:last-child{ border-bottom:1px solid var(--line); }
+  .faq-item summary{ cursor:pointer; color:var(--white); font-size:calc(13.5px + var(--fs-bump)); list-style:none; display:flex; justify-content:space-between; align-items:baseline; gap:12px; }
+  .faq-item summary::-webkit-details-marker{ display:none; }
+  .faq-item summary .q-mark{ color:var(--gold); font-size:calc(15px + var(--fs-bump)); flex-shrink:0; }
+  .faq-item[open] summary .q-mark{ transform:rotate(45deg); display:inline-block; }
+  .faq-item p{ color:var(--dim); font-size:calc(12.5px + var(--fs-bump)); line-height:1.7; margin:10px 0 0; }
+</style>
+<link rel="stylesheet" href="../../assets/fonts/barlow-semi-condensed/barlow-semi-condensed.css">
+<link rel="stylesheet" href="../../style.css">
+<link rel="stylesheet" href="../../assets/fonts.css">
+<link rel="stylesheet" href="../../assets/breadcrumb.css">
+<link rel="stylesheet" href="../../assets/atalanta-bg.css">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  "mainEntity": [
+    {
+      "@type": "Question",
+      "name": "Что такое Unified Patterns?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Unified Patterns — это ячейки мозаики, в которых углы перекликаются с центром, чтобы порождать частоту единственного узора."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Каковы ограничения при создании Unified Patterns?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Решает один критерий: критерий полусдвига. Узор унифицирован, когда его сдвиг на шесть клеток по горизонтали и по вертикали даёт в точности сетку, получаемую обменом двух его оттенков построения; tools/filtre_unified.py проверяет это клетка за клеткой. «Углы перекликаются с центром» — это интуиция, а не определение."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Как Unified Patterns выделяются среди сбалансированных сеток?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Тот же тест, применённый к 1 920 кандидатам на построение (15 семейств, 2 пары оттенков, 64 гексаграммы), оставляет 1 024, все — в 8 из 15 семейств; они рисуют 512 различных сеток. Сопоставление одного и того же оттенка двум половинам из 6 уровней семейства даёт сбалансированную сетку; это не определяет выбор, который решается одним лишь критерием полусдвига."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Как классифицируются эти матрицы?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Классификация использует систему Жаккарда для порождения и упорядочения сбалансированных матриц и Unified Patterns. Глава VII La Livrée d'Hermès посвящена двоичной классификации этих матриц."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "На какой гармонии проверена эта система?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Система кодирования изучена и проверена для гармонии 12/12/6/6 (четыре заполняющие матрицы, разделённые на две пары по 12 и две пары по 6 элементов)."
+      }
+    }
+  ]
+}
+</script>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "BreadcrumbList",
+  "itemListElement": [
+    { "@type": "ListItem", "position": 1, "name": "Главная", "item": "https://anibal-amiot.com/ru/" },
+    { "@type": "ListItem", "position": 2, "name": "Инструменты", "item": "https://anibal-amiot.com/ru/tools/" },
+    { "@type": "ListItem", "position": 3, "name": "Unified Patterns", "item": "https://anibal-amiot.com/ru/unified-patterns/" }
+  ]
+}
+</script>
+<!-- @head-icons:start — engendré depuis includes/, ne pas éditer ici (voir scripts/build-header.js) -->
+<link rel="icon" href="../../favicon.ico" sizes="32x32">
+<link rel="icon" type="image/png" href="../../assets/favicon-32.png" sizes="32x32">
+<link rel="apple-touch-icon" href="../../assets/apple-touch-icon.png">
+<link rel="preload" href="../../assets/fonts/barlow-semi-condensed/barlow-semi-condensed-latin-300-normal.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="../../assets/fonts/barlow-semi-condensed/barlow-semi-condensed-latin-400-normal.woff2" as="font" type="font/woff2" crossorigin>
+<!-- @head-icons:end -->
+<!-- @hreflang:start — engendré depuis scripts/langues.js, ne pas éditer ici (voir scripts/build-header.js) -->
+<link rel="alternate" hreflang="fr" href="https://anibal-amiot.com/unified-patterns.html">
+<link rel="alternate" hreflang="en" href="https://anibal-amiot.com/en/unified-patterns/">
+<link rel="alternate" hreflang="es" href="https://anibal-amiot.com/es/motivos-unificados/">
+<link rel="alternate" hreflang="th" href="https://anibal-amiot.com/th/unified-patterns/">
+<link rel="alternate" hreflang="zh-Hans" href="https://anibal-amiot.com/zh/unified-patterns/">
+<link rel="alternate" hreflang="ru" href="https://anibal-amiot.com/ru/unified-patterns/">
+<link rel="alternate" hreflang="pt-PT" href="https://anibal-amiot.com/pt/padroes-unificados/">
+<link rel="alternate" hreflang="x-default" href="https://anibal-amiot.com/en/unified-patterns/">
+<!-- @hreflang:end -->
+</head>
+<body>
+<div class="wrap">
+<!-- @header:start — engendré depuis includes/, ne pas éditer ici (voir scripts/build-header.js) -->
+<a class="skip-link" href="#contenu" style="position:absolute;left:-9999px;">Перейти к содержанию</a>
+<header class="site-header">
+  <img src="../../assets/title-logo-footer.png" alt="La Livrée d'Hermès" width="264" height="65" style="width:264px;max-width:80%;height:auto;display:block;margin:0 auto 10px;">
+</header>
+<p class="site-libre"><a href="../../licences.html" hreflang="fr">Свободный и полный доступ — на этом сайте ничего не продаётся — лицензия CC BY-NC 4.0 (на французском)</a></p>
+<p class="other-langs trad-auto" lang="ru">Машинный перевод, вычитка продолжается.</p>
+<!-- @header:end -->
+<!-- @main:start -->
+<main id="contenu">
+
+  <div class="atalanta-zone" style="--atalanta-plate:url(/assets/atalanta/plate-38-unified-patterns.avif);">
+  <header class="atalanta-block" style="padding:32px 24px;">
+    <span class="corner tl"></span><span class="corner tr"></span><span class="corner bl"></span><span class="corner br"></span>
+    <span class="corner2 tl2"></span><span class="corner2 tr2"></span><span class="corner2 bl2"></span><span class="corner2 br2"></span>
+    <nav class="breadcrumb" aria-label="Навигационная цепочка">
+      <a href="https://anibal-amiot.com/ru/">Главная</a><span class="sep">/</span><a href="https://anibal-amiot.com/ru/tools/">Инструменты</a><span class="sep">/</span><span aria-current="page">Unified Patterns</span>
+    </nav>
+    <div class="eyebrow" id="txt-eyebrow" style="display:none;">La Livrée d'Hermès</div>
+    <h1 id="txt-title">Unified Patterns</h1>
+<!-- @langues:start — engendré depuis scripts/langues.js, ne pas éditer ici (voir scripts/build-header.js) -->
+<link rel="preload" href="../../assets/fonts/libelles/libelles-zh.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="../../assets/fonts/libelles/libelles-ja.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="../../assets/fonts/libelles/libelles-th.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="../../assets/fonts/libelles/libelles-ru.woff2" as="font" type="font/woff2" crossorigin>
+<p class="other-langs">Другие языки: <a href="https://anibal-amiot.com/unified-patterns.html" lang="fr">Français</a> · <a href="https://anibal-amiot.com/en/unified-patterns/" lang="en">English</a> · <a href="https://anibal-amiot.com/es/motivos-unificados/" lang="es">Español</a> · <a href="https://anibal-amiot.com/th/unified-patterns/" lang="th">ไทย</a> · <a href="https://anibal-amiot.com/zh/unified-patterns/" lang="zh-Hans">简体中文</a> · <a href="https://anibal-amiot.com/pt/padroes-unificados/" lang="pt-PT">Português</a></p>
+<!-- @langues:end -->
+    <p id="txt-subtitle" style="color:var(--dim);font-size:calc(12px + var(--fs-bump));font-family:Helvetica,Arial,sans-serif;margin:0;">64 текстильных узора, соответствующих 64 гексаграммам И цзин — щёлкните клетку, чтобы настроить её цвет и скачать узор.</p>
+    <p class="book-intro" id="txt-bookIntro">La Livrée d'Hermès — книга по философии и математике, доступная в свободном доступе по ссылке ниже. В её центре — построение магических квадратов и их запись в жаккардовой ткани.</p>
+
+    <div class="book-bar">
+      <span class="dl-group">
+        <a class="dl-label" id="txt-readBook" href="../../ru/book/" target="_blank" rel="noopener">Читать книгу</a>
+        <span class="flags">
+          <!-- @drapeaux-lire:start — engendré par scripts/build-langues.js, ne pas éditer ici -->
+          <a class="flag-btn ready" href="../../fr/livre/" target="_blank" rel="noopener" hreflang="fr" title="Français">🇫🇷</a>
+          <a class="flag-btn ready" href="../../en/book/" target="_blank" rel="noopener" hreflang="en" title="English">🇬🇧</a>
+          <a class="flag-btn ready" href="../../es/libro/" target="_blank" rel="noopener" hreflang="es" title="Español">🇪🇸</a>
+          <a class="flag-btn ready" href="../../th/book/" target="_blank" rel="noopener" hreflang="th" title="ไทย">🇹🇭</a>
+          <a class="flag-btn ready" href="../../zh/book/" target="_blank" rel="noopener" hreflang="zh-Hans" title="简体中文">🇨🇳</a>
+          <a class="flag-btn ready" href="../../ru/book/" target="_blank" rel="noopener" hreflang="ru" title="Русский">🇷🇺</a>
+          <a class="flag-btn ready" href="../../pt/book/" target="_blank" rel="noopener" hreflang="pt-PT" title="Português">🇵🇹</a>
+          <a class="flag-btn ready" href="../../hi/book/" target="_blank" rel="noopener" hreflang="hi" title="हिन्दी">🇮🇳</a>
+          <a class="flag-btn ready" href="../../de/book/" target="_blank" rel="noopener" hreflang="de" title="Deutsch — édition en préparation">🇩🇪</a>
+          <a class="flag-btn ready" href="../../it/book/" target="_blank" rel="noopener" hreflang="it" title="Italiano — édition en préparation">🇮🇹</a>
+          <a class="flag-btn ready" href="../../ja/book/" target="_blank" rel="noopener" hreflang="ja" title="日本語 — édition en préparation">🇯🇵</a>
+          <!-- @drapeaux-lire:end -->
+        </span>
+      </span>
+      <span class="dl-group">
+        <span class="dl-label" id="txt-dlYiKing">Скачать перевод И цзин</span>
+        <span class="flags">
+          <!-- @drapeaux-docx:start — engendré par scripts/build-langues.js, ne pas éditer ici -->
+          <a class="flag-btn ready" href="../../Le-Yi-King-64-hexagrammes.docx" download title="Français (FR)">🇫🇷</a>
+          <a class="flag-btn ready" href="../../Le-Yi-King-64-hexagrammes-EN.docx" download title="English (EN)">🇬🇧</a>
+          <a class="flag-btn ready" href="../../Le-Yi-King-64-hexagrammes-ES.docx" download title="Español (ES)">🇪🇸</a>
+          <a class="flag-btn ready" href="../../Le-Yi-King-64-hexagrammes-TH.docx" download title="ไทย (TH)">🇹🇭</a>
+          <a class="flag-btn ready" href="../../Le-Yi-King-64-hexagrammes-ZH.docx" download title="简体中文 (ZH)">🇨🇳</a>
+          <a class="flag-btn ready" href="../../Le-Yi-King-64-hexagrammes-RU.docx" download title="Русский (RU)">🇷🇺</a>
+          <span class="flag-btn" title="Português — bientôt">🇵🇹</span>
+          <span class="flag-btn" title="हिन्दी — bientôt">🇮🇳</span>
+          <span class="flag-btn" title="Deutsch — bientôt">🇩🇪</span>
+          <span class="flag-btn" title="Italiano — bientôt">🇮🇹</span>
+          <span class="flag-btn" title="日本語 — bientôt">🇯🇵</span>
+          <!-- @drapeaux-docx:end -->
+        </span>
+      </span>
+    </div>
+  </header>
+  </div>
+
+
+  <p class="corpus-citable" id="corpus-citable">Цитируемый корпус: <a href="https://doi.org/10.5281/zenodo.24396534" rel="noopener">DOI 10.5281/zenodo.24396534</a> (все версии) — версия 1.0: <a href="https://doi.org/10.5281/zenodo.24396535" rel="noopener">DOI 10.5281/zenodo.24396535</a>, CC BY-NC 4.0.</p>
+  <p class="corpus-citable corpus-quatre-miroirs" id="quatre-miroirs">Унифицированные сетки, инвариантные относительно четырёх зеркал квадрата, образуют 288 форм, когда оси проходят между клетками, и 3 200, когда они проходят через центры: <a href="/travaux/four-axis-forms-288/" rel="noopener" hreflang="fr">288 четырёхосных форм <span class="lien-langue">(на французском)</span></a>, <a href="https://doi.org/10.5281/zenodo.24594284" rel="noopener">набор данных, DOI 10.5281/zenodo.24594284</a>.</p>
+
+  <div class="faq-block">
+    <p class="faq-block-title">Частые вопросы</p>
+    <details class="faq-item">
+      <summary><h3 class="faq-q">Что такое Unified Patterns?</h3><span class="q-mark">＋</span></summary>
+      <p>Unified Patterns — это ячейки мозаики, в которых углы перекликаются с центром, чтобы порождать частоту единственного узора.</p>
+    </details>
+    <details class="faq-item">
+      <summary><h3 class="faq-q">Каковы ограничения при создании Unified Patterns?</h3><span class="q-mark">＋</span></summary>
+      <p>Решает один критерий: критерий полусдвига. Узор унифицирован, когда его сдвиг на шесть клеток по горизонтали и по вертикали даёт в точности сетку, получаемую обменом двух его оттенков построения; tools/filtre_unified.py проверяет это клетка за клеткой. «Углы перекликаются с центром» — это интуиция, а не определение.</p>
+    </details>
+    <details class="faq-item">
+      <summary><h3 class="faq-q">Как Unified Patterns выделяются среди сбалансированных сеток?</h3><span class="q-mark">＋</span></summary>
+      <p>Тот же тест, применённый к 1 920 кандидатам на построение (15 семейств, 2 пары оттенков, 64 гексаграммы), оставляет 1 024, все — в 8 из 15 семейств; они рисуют 512 различных сеток. Сопоставление одного и того же оттенка двум половинам из 6 уровней семейства даёт сбалансированную сетку; это не определяет выбор, который решается одним лишь критерием полусдвига.</p>
+    </details>
+    <details class="faq-item">
+      <summary><h3 class="faq-q">Как классифицируются эти матрицы?</h3><span class="q-mark">＋</span></summary>
+      <p>Классификация использует систему Жаккарда для порождения и упорядочения сбалансированных матриц и Unified Patterns. Глава VII La Livrée d'Hermès посвящена двоичной классификации этих матриц.</p>
+    </details>
+    <details class="faq-item">
+      <summary><h3 class="faq-q">На какой гармонии проверена эта система?</h3><span class="q-mark">＋</span></summary>
+      <p>Система кодирования изучена и проверена для гармонии 12/12/6/6 (четыре заполняющие матрицы, разделённые на две пары по 12 и две пары по 6 элементов).</p>
+    </details>
+  </div>
+
+  <div class="layout">
+    <div class="grid-panel">
+      <div class="grid-head">
+        <span class="label">Унифицированные узоры</span>
+        <span class="label">00 → 63</span>
+      </div>
+      <div class="axis-note">Тот же хронологический порядок, что и на странице <b>Гадание по И цзин</b>: <b>Созидающее</b> внизу справа, <b>Принимающее</b> вверху слева. Щёлкните клетку, чтобы открыть её рядом.</div>
+      <div class="hexgrid" id="hexgrid"></div>
+    </div>
+
+    <div class="detail-outer">
+      <div id="detail">
+        <div class="empty-state"><picture><source srcset="../../assets/logo-caducee-fixe.png" media="(prefers-reduced-motion: reduce)"><img src="../../assets/logo-caducee.gif" class="empty-caduceus" alt="La Livrée d'Hermès" width="420" height="594"></picture>Щёлкните клетку доски, чтобы показать её узор, выбрать цвет и увидеть её замощение.</div>
+      </div>
+    </div>
+  </div>
+
+  <!-- ===== Pied de page ===== -->
+  </main>
+<!-- @main:end -->
+<!-- @navtiles:start — engendré depuis scripts/nav-tiles.js, ne pas éditer ici (voir scripts/build-header.js) -->
+<div class="note">
+    <div class="nav-tiles nav-tiles-accueil nav-fixes">
+      <a class="nav-tile" href="../../ru/"><img class="nav-tile-icon" src="../../assets/nav-icons/accueil.png" alt="" width="72" height="72" loading="lazy"><span class="nav-tile-body"><span class="nav-tile-label">Главная</span><span class="nav-tile-excerpt">Книга, её таблицы и все инструменты.</span></span></a>
+      <a class="nav-tile" href="../../articles.html" hreflang="fr"><img class="nav-tile-icon" src="../../assets/nav-icons/articles.png" alt="" width="72" height="72" loading="lazy"><span class="nav-tile-body"><span class="nav-tile-label">Статьи <span class="lien-langue">(на французском)</span></span><span class="nav-tile-excerpt">Размышления и исследования вокруг La Livrée d'Hermès.</span></span></a>
+    </div>
+
+    <div class="footer-caduceus">
+      <picture><source srcset="../../assets/logo-caducee-fixe.png" media="(prefers-reduced-motion: reduce)"><img src="../../assets/logo-caducee.gif" alt="La Livrée d'Hermès" width="420" height="594" loading="lazy"></picture>
+    </div>
+    <a class="site-nav-btn" href="https://anibal-amiot.com/ru/support/" style="display:inline-block; margin:14px 0;" title="Поддержите La Livrée d'Hermès по свободной цене: всё доступно бесплатно по лицензии CC BY-NC 4.0; ваша поддержка финансирует продолжение проекта.">Поддержать проект</a>
+
+    <nav class="nav-categories" aria-label="Страницы сайта">
+      <details class="nav-cat">
+        <summary><span class="nav-cat-titre">Галереи</span><span class="nav-cat-nombre">3</span></summary>
+        <ul>
+          <li><a href="../../ru/animations/"><span class="nav-cat-label">Галерея анимаций</span><span class="nav-cat-texte">Анимации коллекций фонов в шести группах: смотреть, просматривать и скачивать в MP4.</span></a></li>
+          <li><a href="../../ru/two-colour-gallery/"><span class="nav-cat-label">Двухцветная галерея</span><span class="nav-cat-texte">142 двухцветных узора, порождённые осями и замыкающиеся на кубе: зерно чтения, замощение, экспорт.</span></a></li>
+          <li><a href="../../ru/three-colour-gallery/"><span class="nav-cat-label">Трёхцветная галерея</span><span class="nav-cat-texte">Унифицированные узоры, порождённые смешением оттенков. Выберите узор, чтобы увидеть его замощение.</span></a></li>
+        </ul>
+      </details>
+      <details class="nav-cat">
+        <summary><span class="nav-cat-titre">Анимации</span><span class="nav-cat-nombre">3</span></summary>
+        <ul>
+          <li><a href="../../ru/animations/"><span class="nav-cat-label">Галерея анимаций</span><span class="nav-cat-texte">Анимации коллекций фонов в шести группах: смотреть, просматривать и скачивать в MP4.</span></a></li>
+          <li><a href="../../ru/wallpapers/"><span class="nav-cat-label">Шествие</span><span class="nav-cat-texte">Шествие последовательно показывает узоры на весь экран в ритме звука или по настраиваемому таймеру: выберите категорию и запустите.</span></a></li>
+          <li><a href="../../ru/see-your-music/"><span class="nav-cat-label">Увидеть свою музыку</span><span class="nav-cat-texte">Выберите композицию, файл или микрофон: страница найдёт узор La Livrée d’Hermès, спектр которого ближе всего к спектру звука.</span></a></li>
+        </ul>
+      </details>
+      <details class="nav-cat">
+        <summary><span class="nav-cat-titre">Гадание и печать</span><span class="nav-cat-nombre">4</span></summary>
+        <ul>
+          <li><a href="../../ru/yi-king-draw/"><span class="nav-cat-label">Гадание по И цзин</span><span class="nav-cat-texte">Вытяните гексаграмму наугад и откройте её квадрат или пройдите по доске 64 перемен.</span></a></li>
+          <li><a href="../../ru/360-layers/"><span class="nav-cat-label">360 слоёв</span><span class="nav-cat-texte">Создавайте и скачивайте слои для печати, готовые к выводу на принтер.</span></a></li>
+          <li><a href="../../ru/downloads/"><span class="nav-cat-label">Узоры SVG</span><span class="nav-cat-texte">Скачайте слои для печати в формате SVG, в 4 категориях сочетаний черт.</span></a></li>
+          <li><a href="../../ru/hexagrams/"><span class="nav-cat-label">Гексаграммы</span><span class="nav-cat-texte">64 гексаграммы И цзин: суждение, триграммы и магический квадрат для каждой.</span></a></li>
+        </ul>
+      </details>
+      <details class="nav-cat" open>
+        <summary><span class="nav-cat-titre">Творческие инструменты</span><span class="nav-cat-nombre">8</span></summary>
+        <ul>
+          <li><a href="../../ru/create-a-pattern/"><span class="nav-cat-label">Создать узор</span><span class="nav-cat-texte">Составляйте собственные текстильные узоры из 60 образов И цзин.</span></a></li>
+          <li><a href="../../ru/two-colour-patterns/"><span class="nav-cat-label">Двухцветные узоры</span><span class="nav-cat-texte">Составьте ячейку 12×12: шесть уровней, у каждого своё семейство и свой оттенок.</span></a></li>
+          <li><a href="../../creation-bicolore-v2.html" hreflang="fr"><span class="nav-cat-label">Двухцветные узоры v2 <span class="lien-langue">(на французском)</span></span><span class="nav-cat-texte">Второе разбиение диагоналей (YA/AY): словарь и статусы полусдвига — рядом с инструментом v1.</span></a></li>
+          <li><a href="../../ru/encoder/"><span class="nav-cat-label">Кодировщик</span><span class="nav-cat-texte">Геометрическое стеганографическое кодирование с двойным референтом, крестом с петлёй и жаккардом.</span></a></li>
+          <li><a href="../../carter-demo.html" hreflang="fr"><span class="nav-cat-label">Carter Random <span class="lien-langue">(на французском)</span></span><span class="nav-cat-texte">Интерактивная демонстрация: сетка и референты, выведенные из ключа.</span></a></li>
+          <li><a href="../../ru/unified-patterns/" aria-current="page"><span class="nav-cat-label">Unified Patterns</span><span class="nav-cat-texte">64 узора гексаграмм: их можно настроить и скачать в высоком разрешении.</span></a></li>
+          <li><a href="../../ru/chladni/"><span class="nav-cat-label">Киматика</span><span class="nav-cat-texte">Замощение, пространственная частота которого ближе всего к звуку, который вы издаёте.</span></a></li>
+          <li><a href="../../ru/tools/"><span class="nav-cat-label">Инструменты</span><span class="nav-cat-texte">Все интерактивные инструменты сайта, собранные в одном месте.</span></a></li>
+        </ul>
+      </details>
+      <details class="nav-cat">
+        <summary><span class="nav-cat-titre">О проекте</span><span class="nav-cat-nombre">8</span></summary>
+        <ul>
+          <li><a href="../../ru/book/"><span class="nav-cat-label">Трактат</span><span class="nav-cat-texte">Трактат и его переводные издания, гексаграммы и глоссарий.</span></a></li>
+          <li><a href="../../a-propos.html" hreflang="fr"><span class="nav-cat-label">Об авторе <span class="lien-langue">(на французском)</span></span><span class="nav-cat-texte">Автор и его книга — на пересечении философии, математики и прикладных наук.</span></a></li>
+          <li><a href="../../ru/lexicon/"><span class="nav-cat-label">Глоссарий</span><span class="nav-cat-texte">Десять ключевых понятий для понимания La Livrée d'Hermès.</span></a></li>
+          <li><a href="../../ru/documentary-profile/"><span class="nav-cat-label">Документальный профиль</span><span class="nav-cat-texte">Патенты и 63 промышленных образца, зарегистрированные в INPI, охватывающие квадраты 12-го порядка.</span></a></li>
+          <li><a href="../../ru/contact/"><span class="nav-cat-label">Контакты</span><span class="nav-cat-texte">Свяжитесь с автором по поводу проекта или заказа узоров и текстильных отпечатков.</span></a></li>
+          <li><a href="../../ru/support/"><span class="nav-cat-label">Поддержать</span><span class="nav-cat-texte">Поддержите La Livrée d'Hermès по свободной цене: сайт и его содержание остаются бесплатными.</span></a></li>
+          <li><a href="../../ru/figures-and-sources/"><span class="nav-cat-label">Числа и источники</span><span class="nav-cat-texte">Каждое число сайта, скрипт, который его воспроизводит, и строка, которую он печатает.</span></a></li>
+          <li><a href="../../ru/works/"><span class="nav-cat-label">Работы</span><span class="nav-cat-texte">Публикации, код и поданные статьи — каждый с отметкой времени и в открытом доступе.</span></a></li>
+        </ul>
+      </details>
+    </nav>
+
+    <div class="center-logo-slot center-logo-slot-bottom">
+      <picture><source srcset="../../assets/logo-static-fixe.png" media="(prefers-reduced-motion: reduce)"><img src="../../assets/logo-static.gif" alt="La Livrée d'Hermès" width="176" height="176" loading="lazy"></picture>
+    </div>
+
+    <div class="credit-line">
+      <span>© <span id="credit-year">2026</span> Anibal Edelberto Amiot — CC BY-NC 4.0</span>
+      <span class="credit-sep">·</span>
+      <span>Создано в сотрудничестве с Claude</span>
+    </div>
+
+    <div class="footer-title-logo">
+      <img src="../../assets/title-logo-footer.png" alt="La Livrée d'Hermès" width="264" height="65" loading="lazy">
+    </div>
+  </div>
+<!-- @navtiles:end -->
+
+</div>
+
+<script>
+document.getElementById('credit-year').textContent = new Date().getFullYear();
+
+// ---------- ordre chronologique (identique à index.html / 360-calques.html) ----------
+const KINGWEN_BY_CHRONO = [2,24,7,19,15,36,46,11,16,51,40,54,62,55,32,34,8,3,29,60,39,63,48,5,45,17,47,58,31,49,28,43,23,27,4,41,52,22,18,26,35,21,64,38,56,30,50,14,20,42,59,61,53,37,57,9,12,25,6,10,33,13,44,1];
+const CHRONO_BY_KW = {};
+KINGWEN_BY_CHRONO.forEach((kw,chrono)=>{ CHRONO_BY_KW[kw] = chrono; });
+
+// ---------- texte général des 64 hexagrammes (même contenu/source que la page Tirage) ----------
+// HEX_KW[kw] = [pinyin, nom, mot-clé, texte du Jugement]
+const HEX_KW = {
+1:["Qian","Созидающее","Зачин","Сплошная черта рвётся вперёд одна, ещё не одетая. На самой первой ступени фигуры сила уже существует целиком, но ещё не приняла никакой узнаваемой формы — она не облечена ни функцией, ни ролью. Это сила в чистом виде, до того как она даст себе имя. Эта черта возвещает, какими будут следующие пять: движение, где способность действовать мало-помалу кроит себе одеяние, пока вся фигура на вершине не обнаружит, что даже величайшая сила должна научиться сдерживаться."],
+2:["Kun","Принимающее","Опора","Земля принимает, форма ложится. Ещё ничего не случилось, а всё уже стало возможным: земля первой черты ничего не требует, она ждёт. Это не пассивность отказавшегося, а терпение того, кто знает, что покорность, правильно понятая, несёт в себе всю будущую плодородность. Вся фигура развернётся из этого единственного качества: принимать, прежде чем навязывать; опускаться, прежде чем строить."],
+3:["Zhun","Начальная трудность","Прорастание","Росток бьётся под землёй квадрата. Всякое рождение начинается во мраке и сопротивлении: семя ещё не знает, какую форму примет, оно знает лишь, что нужно расти. Эта черта говорит о трудности, которая не есть неудача, а само условие всякого подлинного начала: ничто великое не возникало, не высвободившись прежде из того, что его удерживало."],
+4:["Meng","Юношеское неразумие","Ученичество","Невежество ученика взывает к учителю. Не знать — не слабость, а открытость: тот, кто ещё не знает, и есть тот, кто может научиться. Вся фигура вращается вокруг этой необходимой встречи между неопытностью, которая ищет, и опытом, который отвечает: без этого первого смирения никакое обучение не может ухватиться."],
+5:["Xu","Ожидание","Сдержанность","Вода ждёт под небом своего часа. Ждать — не значит ничего не делать: это постоянно удерживать своё место, пока условия складываются где-то в другом месте, вне досягаемости воли. Эта черта учит, что поспешность разрушает то, что способно совершить лишь терпение: дождь придёт, когда небо и земля будут готовы встретиться, и не раньше."],
+6:["Song","Конфликт","Развязка","Раздор противоположных сил ищет выхода. Конфликт не избегается и не ищется: он признаётся тем, что он есть, — напряжением между двумя движениями, которые по природе не могут сосуществовать без трения. Мудрость здесь не в том, чтобы победить любой ценой, а в том, чтобы знать, когда ссору стоит довести до конца, а когда вовремя её оставить."],
+7:["Shi","Войско","Ритм","Коллективная дисциплина выверяется, как шаг войска. Рассеянная сила не стоит силы организованной: эта черта говорит, что подлинная мощь — никогда не мощь одного блестящего жеста, а мощь терпеливо поддерживаемого порядка, где каждый знает своё место, а общее движение превосходит порыв отдельного."],
+8:["Bi","Солидарность","Ткачество","Союз родов завязывается снизу, как нить основы. То, что держится вместе надолго, ткётся скромно, черта за чертой, прежде чем структура станет видна снаружи. Подлинная солидарность не декретируется сверху: она строится от основания, нить за нитью, пока не сложится ткань, которую ничто уже не сможет распустить."],
+9:["Xiao Chu","Укрощённая сила малого","Странствие","Лёгкая узда, наложенная на великий замысел. В каждом большом деле бывают моменты, когда возможна лишь малая сдержанность, когда можно лишь слегка изменить ход вещей, не меняя его радикально. Эта черта учит добродетели скромного жеста: ещё не время действовать широко, пора терпеливо подправлять то, что можно подправить."],
+10:["Lu","Поступь","Полнота","Каждый шаг ставится на хвост тигра без отклонения. Опасность не всегда нужно обходить — иногда её надо пройти, лишь бы идти со всем вниманием, без лишнего движения. Эта черта говорит, что осторожность — не страх: это та точная сосредоточенность, что позволяет идти там, где невнимательность была бы роковой."],
+11:["Tai","Мир","Союз","Небо и Земля встречаются и свободно обмениваются. Когда высшее соглашается спуститься, а низшее — подняться, общение становится полным и плодотворным. Эта черта учит, что прочное процветание всегда рождается из такого взаимного обмена — никогда из навязанного одного направления, всегда из встречи, где каждый одновременно даёт и получает."],
+12:["Pi","Застой","Медлительность","Когда общение прервано отказом системы. Это не случайность, а структурная закупорка: силы, которым надлежало бы отзываться друг другу, застыли каждая в своём отказе. Эта черта говорит, что бывают моменты, когда силой прорываться бесполезно: нужно ждать, пока сдвинутся сами условия, или отойти, не растрачивая добродетели в напрасной борьбе."],
+13:["Tong Ren","Единение с людьми","Устойчивость","Братство, открывающееся миру, обретает основание. Община прочна лишь тогда, когда не замыкается на себе: открываясь другим, ища то, что связывает, а не то, что разделяет, она находит долговечную опору. Эта черта учит, что самая крепкая принадлежность часто рождается от соприкосновения с внешним, а не в замкнутости."],
+14:["Da You","Великое обладание","Рывок","Накопленное богатство измеряется способностью пережить удар. Важно не количество обладаемого, а прочность построенного: подлинное владение выдерживает испытание, тогда как плохо обоснованное изобилие рушится при первом столкновении. Эта черта побуждает никогда не путать накопление с истинным богатством, которое доказывается временем."],
+15:["Qian","Скромность","Алхимия","Самоустранение питает превращение в тигле. Ничто по-настоящему не преображается, если часть себя не соглашается исчезнуть в процессе. Эта черта говорит, что смирение — не пассивная добродетель: оно активное условие всякого глубокого преображения, тигель, где старое растворяется, чтобы новое могло принять форму."],
+16:["Yu","Воодушевление","Порыв","Гром выходит из земли и приводит тела в движение. Есть энергия, которой не приказывают: она бьёт ключом и увлекает сама, без нужды её принуждать. Эта черта учит, что подлинная власть собирать людей никогда не идёт от принуждения, а от того общего трепета, который способно пробудить лишь искреннее воодушевление."],
+17:["Sui","Следование","Глубина","Следовать движению времени — значит спуститься вниз и докопаться до источника. Нельзя долго следовать, не возвращаясь время от времени к тому, что питает само движение. Эта черта учит, что вернейшее приспособление — не самое подвижное, а то, что умеет вернуться к своему истоку, прежде чем снова двинуться в путь."],
+18:["Gu","Работа над испорченным","Починка","Выправить порчу изношенного наследия. То, чем слишком долго пренебрегали, в конце концов требует тяжёлого труда, но этот труд — не проклятие, а случай перестроить всё на более здоровых основаниях. Эта черта говорит, что повреждённое наследие потеряно лишь для того, кто отказывается им заниматься."],
+19:["Lin","Приближение","Рост","Доброжелательное приближение живых сил побуждает к терпеливому восхождению. Ничто великое не завоёвывается разом; всё, что действительно растёт, растёт последовательными приближениями, каждое готовит следующее. Эта черта учит, что подлинный рост измеряется шагами, а не скачками."],
+20:["Guan","Созерцание","Сближение","Взгляд издалека с башни объединяет рассеянное. Широкое видение не рассеивает внимание, а собирает его: поднявшись на высоту, обнаруживаешь невидимые связи между вещами, которые вблизи казались несвязанными. Эта черта говорит, что понимание всегда предшествует умению действовать верно."],
+21:["Shi He","Прогрызание","Решимость","Рассечь ложное, чтобы спаять справедливое. Бывают препятствия, которые нельзя обойти — их нужно пройти насквозь, прогрызть, преодолеть чётким решением. Эта черта учит, что ясность порой нуждается в жёсткости, чтобы утвердиться, и что эта жёсткость, уместно применённая, не насилие, а справедливость."],
+22:["Bi","Изящество","Очищение","Украшение и красота формы на пределе уступают место решению. У всякой красоты есть полезный предел: за определённой точкой убранство должно отступить перед необходимостью действовать. Эта черта напоминает, что форма служит содержанию, а не наоборот: как только одно вторгается в другое, надо уметь упростить."],
+23:["Bo","Распад","Превращение","Обрушение старого здания высвобождает энергию нового роста. Рухнувшее не уносит с собой всё: гибель исчерпанной формы освобождает место и энергию для того, что последует. Эта черта учит не бояться распада опустевших структур — он всегда предшествует обновлению."],
+24:["Fu","Возвращение","Возрождение","Жизненное начало возвращается в сердце самой густой ночи. Ничто никогда не потеряно окончательно, пока где-то остаётся крошечный росток, начинающий заново. Эта черта говорит, что самая нижняя точка уже содержит в зародыше движение возвращения — именно в полнейшей тьме свет начинает расти вновь."],
+25:["Wu Wang","Невинность","Развязка","Действие без хитрости само развязывает узлы препятствия. Сложность почти всегда рождается из расчёта; подлинная простота обезвреживает препятствия ещё до встречи с ними. Эта черта учит, что непосредственная прямота часто разрешает то, что самая искусная уловка лишь больше запутывает."],
+26:["Da Chu","Укрощённая сила великого","Сдерживание","Внутреннее накопление мощи встречает суровость рельефа. То, что растёт внутри, невидимое, неизбежно встречает внешнее сопротивление — и именно эта встреча обнаруживает и оттачивает накопленную силу. Эта черта говорит, что препятствие — не враг мощи, а её необходимое испытание."],
+27:["Yi","Питание","Различение","То, что питает дух, противоположно тому, что разделяет взгляды. Не всякая пища возвышает одинаково: одни слова, одни мысли укрепляют, другие рассеивают и ослабляют. Эта черта призывает выбирать пищу духа с той же заботой, что и пищу тела."],
+28:["Da Guo","Перевес великого","Строение","Коньковая балка прогибается под собственным весом. Конструкция, доведённая до предела возможностей, самим прогибом возвещает миг, когда ей придётся либо сломаться, либо быть разгруженной. Эта черта учит распознавать предвестия разрыва прежде, чем он наступит."],
+29:["Kan","Бездонное","Испытание","Плыть в воде, которую нельзя измерить. Некоторые глубины невозможно измерить полностью заранее — можно лишь учиться двигаться в них подручными средствами, не претендуя на полное овладение. Эта черта говорит, что подлинное умение перед лицом опасности — не устранить её, а научиться в ней плавать."],
+30:["Li","Прилепляющееся, Огонь","Сияние","Свет огня прилепляется к живому, чтобы распространить свой блеск. Ничто не светит в пустоте: всякий подлинный свет нуждается в якоре, в материи, к которой можно привязаться, чтобы развернуться. Эта черта учит, что полная независимость — не идеал: даже чистейшему свету нужно то, что он озаряет."],
+31:["Xian","Влияние","Отклик","Тонкое волнение взаимного влияния, едва уловимое. Самые глубокие связи между существами часто завязываются ещё до того, как произнесено слово, в этом скромном регистре общего чувства. Эта черта говорит, что самое долговечное влияние — никогда не то, что навязывается шумно, а то, что почти неощутимо скользит между двумя присутствиями, открытыми друг другу."],
+32:["Heng","Длительность","Постоянство","Постоянство во времени проходит испытание отступлением. Подлинно долговечно не то, что отвергает любую перемену, а то, что умеет, когда нужно, на время отойти, не теряя собственного направления. Эта черта учит, что настоящая длительность включает в себя собственные паузы."],
+33:["Dun","Отступление","Постоянство","Длительность утверждается умением стушеваться, чтобы длиться дольше. Парадоксально, дольше всего длится часто то, что вовремя сумело уйти со сцены. Эта черта учит, что стратегическое отступление не прерывает непрерывности — оно её защищает."],
+34:["Da Zhuang","Могущество великого","Отклик","Влияние усиливается, пока не становится силой, которая больше себя не сдерживает. То, что начинается как простой отклик, может, если ничто его не ограничит, вырасти до утраты всякого контроля. Эта черта предупреждает, что мощь без дисциплины рано или поздно обращается против того, кто её развёртывает."],
+35:["Jin","Продвижение","Сияние","Блеск восходит, как солнце, к признанию полудня. Всякое подлинное восхождение следует своему ритму, как солнце, которое никогда не прыгает прямо в зенит. Эта черта говорит, что заслуженное признание приходит всегда в свой срок — не раньше и не позже."],
+36:["Ming Yi","Затмение света","Испытание","Идти под намеренно прикрытым светом. Речь не о том, чтобы погасить собственную ясность, а о том, чтобы уметь сдерживать её, когда обстоятельства делают её полный блеск опасным. Эта черта учит дисциплине того, кто продолжает действовать правильно, даже когда никто ещё не может этого увидеть."],
+37:["Jia Ren","Домочадцы","Строение","Упорядоченная строгость семейной ячейки. Никакая более широкая структура не держится, если её самая сокровенная ячейка — очаг — сама не упорядочена и не справедлива. Эта черта говорит, что порядок мира всегда начинается с порядка дома."],
+38:["Kui","Противостояние","Различение","Отбор производится между словами, которые возвышают, и теми, которые разделяют. Не всякое расхождение — разрыв: иные противоположности, хорошо понятые, оттачивают мысль, а не ломают её. Эта черта учит отличать плодотворное несогласие от бесплодного конфликта."],
+39:["Jian","Препятствие","Сдерживание","Терпение само становится щитом перед рельефом. Перед тем, что нельзя преодолеть в лоб, терпение — не смирение, а активная защита: оно бережёт энергию до момента, когда откроется проход. Эта черта говорит, что всякое препятствие содержит, в виде пустоты, указание на верный обход."],
+40:["Jie","Освобождение","Развязка","Узлы препятствия ослабевают, проход открывается. То, что казалось неразрешимым, со временем и при верно ослабленном в нужный момент напряжении в конце концов само развязывается. Эта черта учит, что освобождение редко приходит силой — оно приходит, когда давление наконец находит свой верный выход."],
+41:["Sun","Убывание","Отказ","Вернуться к центру значит согласиться потерять то, что загромождало. К главному возвращаются, лишь позволив уйти тому, что со временем оказалось лишним. Эта черта говорит, что не всякая потеря — обеднение: некоторые убыли — само условие возвращения к тому, что действительно важно."],
+42:["Yi","Прибывание","Превращение","Высвобождается энергия нового роста. То, что действительно растёт, никогда не растёт в одиночку: подлинный рост высвобождает энергию, которая приносит пользу шире, чем тому, кто её несёт. Эта черта учит, что настоящее приращение узнаётся по тому, чем оно делится, а не по тому, что накапливает."],
+43:["Guai","Прорыв","Очищение","Решение, режущее начисто и устраняющее лишнее. Приходит момент, когда само колебание становится опаснее лезвия решения. Эта черта говорит, что подлинный прорыв состоит не в том, чтобы всё разрушить, а в том, чтобы убрать именно то, что чрезмерно угрожало целому."],
+44:["Gou","Встреча","Решимость","Нежданная встреча подвергает риску не меньше, чем соединению. Всё, что является без предупреждения, несёт в себе двусмысленность: обещание связи или зародыш опасности — сразу никогда не узнаешь. Эта черта учит бдительности, которая не недоверие, а различение в самый миг встречи."],
+45:["Cui","Собрание","Сближение","Созерцание — уже молчаливое собрание. Ещё до того как тела соберутся, умы, разделяющие один взгляд, в некотором смысле уже собраны. Эта черта говорит, что подлинное единение всегда начинается в невидимом, задолго до того как становится видимым."],
+46:["Sheng","Подъём","Рост","Приближаться и расти — один вертикальный жест. Между приближением к цели и ростом к ней нет подлинного разделения — два движения суть одно, как растущий стебель уже в зародыше есть будущее дерево. Эта черта учит непрерывности между малым нынешним жестом и великим будущим результатом."],
+47:["Kun","Истощение","Починка","Ничего не восстановить, не согласившись сперва на нехватку. Нет подлинного возрождения, не пройдя прежде через реальный опыт лишения. Эта черта говорит, что истощение, хорошо пережитое, — не только испытание, которое нужно вытерпеть, но очищение, готовящее возвращение изобилия."],
+48:["Jing","Колодец","Глубина","Хорошо следовать можно лишь тому, что сперва вычерпано со дна. Никакой ресурс не приносит пользы тому, кто остаётся на поверхности: нужно спуститься, искать, по-настоящему черпать, чтобы колодец отдал то, что в нём есть. Эта черта учит, что глубина — само условие полезности."],
+49:["Ge","Революция","Порыв","Огонь под озером растворяет прежнюю кожу. Всякая глубокая перемена требует прежде всего растворения прежней формы, сколь бы неуютным ни был этот миг перехода. Эта черта говорит, что справедливейшая революция никогда не бывает беспричинной — она отвечает необходимости, которую прежняя форма уже не могла вместить."],
+50:["Ding","Котёл","Алхимия","Самая скромная форма лучше всего вбирает суть. Ценность сосуда определяет не внешний блеск, а его способность хранить и преображать то, что он принимает. Эта черта учит, что подлинная ценность часто скрыта в том, что с виду кажется самым скромным."],
+51:["Zhen","Сотрясение","Рывок","Остаётся стоять после удара то, чем по-настоящему обладали. Удар ничего не создаёт, он обнажает: то, что рушится при первом сотрясении, никогда не было так прочно, как казалось. Эта черта говорит, что испытание всегда, в некотором смысле, проявитель истины."],
+52:["Gen","Неподвижность","Устойчивость","Движение останавливается, чтобы стало видно главное. Лишь в неподвижности иные вещи, заслонённые постоянным волнением, наконец становятся видимыми. Эта черта учит, что уметь остановиться — не отказ от действия, а средство увидеть, где действовать по-настоящему."],
+53:["Jian","Постепенное развитие","Медлительность","Корень, ствол, ветвь — шаг за шагом выпрямляет ось. Никакой подлинный рост не перескакивает ступеней: каждая ступень готовит следующую, в порядке, который ничто не может перевернуть, не подорвав всё. Эта черта говорит, что терпение постепенного развития — само по себе форма силы."],
+54:["Gui Mei","Невеста","Союз","Скреплённый союз связывает два неравных порядка в одну ткань. Не всякий союз рождается в полном равенстве; иные начинаются в неравновесии и должны со временем обрести собственную справедливость. Эта черта учит, что верность на протяжении времени способна исправить то, что исходные условия не сделали справедливым."],
+55:["Feng","Изобилие","Полнота","Час полного полудня, когда свет уже не отбрасывает тени. Есть мгновение на вершине всякой полноты, когда больше ничто не остаётся скрытым, — но это мгновение по природе может лишь идти на убыль. Эта черта учит наслаждаться изобилием, не забывая, что оно несёт в себе собственный предел."],
+56:["Lu","Странник","Странствие","Без огня и без места, ливрея заменяет дом. Когда жилища нет, его должны заменить одежда, осанка, поведение — достоинство, зависящее уже не от места, а от манеры быть. Эта черта говорит, что прочнейшая идентичность — та, которую носят с собой, независимая от всякой внешней опоры."],
+57:["Xun","Кроткое, Ветер","Ткачество","Ветер проникает повсюду без шума, как уток. Самая неприметная сила порой самая действенная: она не встречает лобового сопротивления, потому что никогда не объявляет себя силой. Эта черта учит мощи непрерывного и безмолвного влияния."],
+58:["Dui","Радостное","Ритм","Ясность озера, которое собирает и делает общим. То, что собирает без принуждения, одним лишь естественным притяжением того, что предлагает, создаёт самые долговечные связи. Эта черта говорит, что подлинная община узнаётся по лёгкости, с которой она образуется."],
+59:["Huan","Растворение","Развязка","Противоборствовавшее рассеивается и снова становится текучим. Самые жёсткие закупорки в конце концов, со временем и верным движением, рассеиваются сами. Эта черта учит, что растворение — не потеря, а возвращение к текучему состоянию, предваряющему всякую новую форму."],
+60:["Jie","Ограничение","Сдержанность","Бамбук ставит свои узлы, чтобы сок не рассеивался. Без пределов, что его размечают, сам рост потерял бы силу, рассеиваясь без направления. Эта черта говорит, что ограничение, верно поставленное, — не тормоз жизни, а условие её мощи."],
+61:["Zhong Fu","Внутренняя правда","Ученичество","Пустой центр сердца становится местом, где обитает доверие. Именно потому, что сердце не замыкается на себе, остаётся открытым пространством, там может утвердиться подлинное доверие. Эта черта учит, что глубочайшая искренность рождается из гостеприимной пустоты, а не из замкнутой уверенности."],
+62:["Xiao Guo","Перевес малого","Прорастание","Малая черта выходит за свою рамку. Бывают моменты, когда ещё способны действовать лишь деталь, взвешенный жест, — желать тогда великого действия было бы ошибкой суждения. Эта черта говорит, что верность, при некоторых обстоятельствах, лежит именно в принятой малости."],
+63:["Ji Ji","После завершения","Опора","Шов закрыт, петля завязана. Завершённое всегда несёт в себе зародыш того, что придёт его распустить, — ничто законченное не закончено навечно. Эта черта учит, что подлинное завершение включает осознание собственной хрупкости."],
+64:["Wei Ji","До завершения","Зачин","Проход открыт, но ткань ещё не соткана. Ничто ещё не совершено, но и ничто не невозможно: дверь остаётся открытой для того, что терпеливо ещё предстоит построить. Эта черта говорит, что незавершённость — не неудача, а само условие всего грядущего, точка, откуда неустанно начинается весь цикл 64 фигур."]
+};
+
+const IMAGE_FR = {
+1:"Небо неустанно движется над Небом: дважды сплошная черта, дважды одна и та же сила, одна несёт другую, ни разу не дрогнув. Ничто здесь не ограничивает движения, ничто его не останавливает. Это образ чистой мощи, не знающей покоя, потому что она ещё не встретила того, что могло бы ей противостоять. Мудрец, созерцающий эту фигуру, видит в ней не приглашение к суете, а образец: как Небо вращается без перерыва, так благородный муж не перестаёт укреплять себя — не разовым усилием, а дисциплиной, непрерывной, как движение светил.",
+2:"Земля носит и питает без различия: она не выбирает, что поддерживать, она поддерживает всё. Дважды прерванная черта, дважды одна и та же открытость, одна принимает другую и никогда не смыкается. Это образ чистой ёмкости — не той, что действует первой, а той, что делает возможным действие всего, что к ней приходит. Мудрец, созерцающий эту фигуру, понимает, что щедрости не нужен блеск: так благородный муж принимает существа великодушной добродетелью, широкой, как земля, не отвергающая ни одного зерна.",
+3:"Облако и Гром: образ первой трудности. Вверху вода, ещё не ставшая дождём; внизу сотрясение, ищущее путь и ещё не нашедшее. Ничто не течёт свободно, всё ищет, всё колеблется на краю собственного рождения. Это фигура загромождённого начала, которое должно проложить дорогу, ещё не зная, куда она ведёт. Так благородный муж перед первоначальным беспорядком ничего не форсирует: он наводит порядок, терпеливо сплетая нити одну за другой и не уступая нетерпению результата.",
+4:"У подножия горы бьёт источник: образ юношеского неразумия. Вода здесь, живая, но ещё не знает, куда течь; у неё есть сила без направления. Это портрет неопытности, которая не порок, а состояние — состояние до ученичества, когда энергия переливается через край без разбора. Так благородный муж, узнавая эту фигуру в себе или в другом, не презирает невежества: он питает свой характер решительным действием, зная, что источник, хорошо направленный, станет рекой.",
+5:"Облака поднимаются над Небом: образ ожидания. Всё готово к тому, чтобы пошёл дождь, а он ещё не идёт — момент не созрел. Это фигура молчаливой подготовки, которая не торопит час, а даёт ему прийти. Так благородный муж ест и пьёт, радостный и безмятежный, в ожидании своего часа: он не изнуряет себя желанием ускорить то, у чего свой ритм, он питает силу к тому мигу, когда она понадобится.",
+6:"Небо и Вода расходятся в противоположные стороны: образ конфликта. Одно поднимается, другая опускается; сами их природы разделяют их, и никакой поверхностный компромисс не способен их соединить. Это фигура коренного противостояния, которое не разрешается одной лишь доброй волей. Так благородный муж в начале всякого дела обдумывает его конец: он не вступает в тяжбу, заранее не измерив, куда может завести этот путь.",
+7:"Посреди Земли скрыта Вода: образ войска. Сила существует, но не выставляется — она наготове, невидимая, дисциплинированная под спокойной поверхностью. Это фигура сдержанной власти, которой не нужно показываться, чтобы быть реальной. Так благородный муж умножает свой народ терпимой щедростью: подлинная власть не навязывается выставленной силой, а строится на постоянстве и сдержанности.",
+8:"На Земле — Вода: образ солидарности. Вода повторяет форму почвы, льнёт к ней, растекается по ней, никогда с ней не борясь — союз без трения, взаимная опора. Это фигура естественного союза, который не навязывается, а узнаётся. Так древние цари объединяли дальние царства и жаловали своих князей: прочная солидарность рождается не из принуждения, а из взаимного признания того, что каждый приносит другому.",
+9:"Ветер движется над Небом: образ укрощённой силы малого. У ветра нет мощи грома и массы горы — он действует лёгкой настойчивостью, повторным касанием, а не ударом. Это фигура ненавязчивого влияния, которое удерживает, не принуждая. Так благородный муж оттачивает черты своей внутренней культуры: когда большая сила ещё не к месту, терпеливой шлифовкой деталей готовят то, что придёт.",
+10:"Вверху Небо, внизу Озеро: образ поступи. Каждая вещь сохраняет своё место — небо остаётся наверху, озеро внизу, — и именно этот соблюдённый порядок делает ходьбу безопасной. Это фигура верной дистанции, позволяющей идти даже рядом с тем, что может укусить. Так благородный муж различает высокое и низкое и укрепляет волю народа: каждый шаг, поставленный с рассуждением, даже на самый хвост тигра, становится верным шагом.",
+11:"Небо и Земля соединяются: образ мира. То, что по природе должно оставаться разделённым, — верх и низ, — здесь встречается и свободно общается, без препятствий между ними. Это фигура совершенной гармонии, где каждая сила находит своё дополнение, а не противника. Так государь устраивает путь Неба и Земли и помогает всем существам: мир — не отсутствие движения, а обмен, ставший текучим между силами, откликающимися друг другу.",
+12:"Небо и Земля не общаются: образ застоя. Верх остаётся вверху, низ внизу, и между ними ничто больше не циркулирует — каждый замыкается на своей природе. Это фигура бесплодного разрыва, где даже могущественнейшие силы истощаются за отсутствием обмена. Так благородный муж уходит в свою добродетель, чтобы избежать опасности: когда время больше не допускает плодотворного действия, мудрость в том, чтобы сберечь главное, а не изнурять себя о стену.",
+13:"Небо и Огонь сближаются: образ единения с людьми. Пламя тянется к небу, ища свою природу, и в этом общем движении проступает родство между вещами, остающимися, однако, различными. Это фигура братства, основанного на общем направлении, а не на единообразии. Так благородный муж различает роды и классифицирует вещи: подлинная община не отрицает различий, а признаёт их, чтобы лучше согласовать.",
+14:"Огонь на вершине Неба: образ великого обладания. Свет, вознесённый на самую высоту, озаряет всё без исключения — ничто не остаётся в тени под таким пожаром. Это фигура зримого изобилия, чьё сияние столь велико, что обязывает к ответственности. Так благородный муж подавляет зло и возвышает добро, повинуясь милости неба: много обладать никогда не нейтрально, это обязывает различать, что мы питаем и что отсекаем.",
+15:"В недрах Земли стоит гора: образ скромности. Самое высокое здесь позволяет себя вместить окружающему, не пытаясь господствовать над пейзажем одной лишь высотой. Это фигура величия, добровольно отступающего. Так благородный муж убавляет избыточное и прибавляет недостающее, взвешивая вещи равно: скромность — не мелкость, а сила, настолько уверенная в себе, что ей не нужно показываться.",
+16:"Гром выходит из Земли с силой: образ воодушевления. Сдерживаемая энергия внезапно высвобождается, и этот прорыв приводит в движение всё вокруг — ничто не остаётся неподвижным перед таким блеском. Это фигура заразительного порыва, увлекающего без принуждения. Так древние цари чтили заслугу музыкой и добродетелью: хорошо направленное воодушевление становится самой мягкой и самой мощной силой для собирания воль.",
+17:"Посреди Озера — Гром: образ следования. Движение, гремящее в глубине, позволяет нести себя окружающему, вместо того чтобы насиловать собственную траекторию: оно следует контуру озера, а не разбивает его. Это фигура приспособления к ритму другого. Так благородный муж на закате возвращается домой отдохнуть: следовать — не значит подчиняться, а значит узнавать момент, когда действие должно уступить место покою, как день уступает ночи.",
+18:"Под горой — Ветер: образ работы над испорченным. Ветер врывается в трещины горы, обнажая то, что со временем испортилось и ждёт исправления. Это фигура необходимого ремонта, который уже нельзя откладывать. Так благородный муж пробуждает народ и питает его добродетель: перед лицом испорченного дело не в том, чтобы осуждать прошлое, а в том, чтобы засучить рукава и восстановить то, что ещё можно восстановить.",
+19:"Над Озером — Земля: образ приближения. Земля склоняется к воде, приближается к ней, никогда не подчиняя её целиком, — постепенное, никогда не грубое сближение. Это фигура доброжелательности, идущей шаг за шагом. Так благородный муж учит без устали и объемлет народ без предела: по-настоящему приблизиться к кому-то требует терпения, никогда не форсирующего встречу.",
+20:"Ветер обходит Землю: образ созерцания. Ветер касается каждого уголка почвы, нигде не задерживаясь надолго, — взгляд, охватывающий широко, а не жест, который медлит. Это фигура наблюдения, предшествующего действию. Так древние цари обходили области, наблюдали народ и устанавливали наставление: прежде чем действовать в мире, надо научиться видеть его таким, каков он есть, без спешки и предвзятости.",
+21:"Гром и Молния соединяются: образ прогрызания. Удар и свет бьют вместе, одно обнажает то, что другое разбивает, — ничто не может долго прятаться под таким союзом силы и ясности. Это фигура решительного приговора, озарённого истиной. Так древние цари делали наказания ясными и законы строгими: судить верно значит прежде всего верно видеть.",
+22:"Под горой — Огонь: образ изящества. Пламя освещает склоны горы, не претендуя сравняться с ней высотой, — украшение, которое уважает то, что раскрывает, а не господствует над ним. Это фигура убранства на службе у существа дела. Так благородный муж освещает многие дела, но не берётся решать тяжбы одним лишь светом видимости: изящество служит раскрытию, а не суду.",
+23:"Гора покоится на Земле: образ распада. То, что казалось самым прочным, — сама масса горы — на деле поддерживается лишь основанием, которое может уступить. Это фигура обрушения, подстерегающего того, кто пренебрегает своим фундаментом. Так великие укрепляют низ, чтобы дать покой своему жилищу: прежде чем строить выше, всегда надо укрепить то, что несёт.",
+24:"Гром в недрах Земли: образ возвращения. Жизненная сила, зарытая в глубине зимы, не исчезла — она ждёт, невидимая, мига нового прорыва. Это фигура обновления, скрытого в кажущейся неподвижности. Так древние цари в день солнцестояния закрывали заставы, и купцы с путниками не двигались: бывают моменты, когда величайший жест — ничего не торопить, чтобы возвращение совершилось само.",
+25:"Под Небом движется Гром: образ невинности. Движение следует своему ходу под необъятным небесным сводом, без расчёта и обходов, с простотой того, кому нечего скрывать. Это фигура прямого, непосредственного, нелицемерного действия. Так древние цари, богатые добродетелью и сообразные времени, питали десять тысяч существ: невинность — не наивность, а совершенное согласие между намерением и жестом.",
+26:"В недрах Неба — гора: образ укрощённой силы великого. Значительная мощь удерживается, сдерживается чем-то, что не равно ей по размеру, но умеет её тормозить. Это фигура великой силы, соглашающейся на дисциплину. Так благородный муж хранит в памяти слова и дела древних: подлинное величие доказывается не только тем, что оно развёртывает, но и тем, что оно соглашается удержать.",
+27:"Под горой — Гром: образ питания. Движение волнуется в основании устойчивого, как челюсть двигается под неподвижным лицом, — напоминание о том, что даже величайшая устойчивость зависит от того, что питается внизу. Так благородный муж следит за словами и мерит еду и питьё: то, что входит в нас, ртом или словами, формирует то, чем мы становимся.",
+28:"Озеро поглощает дерево: образ перевеса великого. Вода поднимается выше того, что обычно должно её сдерживать, — груз, слишком тяжёлый для несущей его конструкции, готовой уступить под собственным весом. Это фигура чрезмерного бремени. Так благородный муж, один и без страха, покидает мир без горечи: бывают моменты, когда груз превышает то, что способна вынести любая опора, и единственное возможное достоинство — встретить его без жалоб.",
+29:"Вода приходит и приходит вновь: образ удвоенного бездонного. Опасность повторяется, волна за волной, никогда не давая полной передышки, — но сама вода в своём постоянном движении всегда находит свой уровень. Это фигура повторяющегося испытания, которое куёт постоянство. Так благородный муж постоянно упражняется в добродетели и наставляет в делах: перед возвращающейся опасностью лишь повторяемая практика строит мастерство.",
+30:"Ясность и вновь ясность: образ Огня, который прилепляется. Свет никогда не светит один — ему нужно то, за что зацепиться, чтобы продолжать сиять, как пламени нужны дрова. Это фигура блеска, зависящего от опоры. Так великий человек своим непрерывным сиянием озаряет четыре стороны света: сиять долго значит оставаться привязанным к тому, что питает твой собственный свет.",
+31:"На горе — Озеро: образ влияния. Вода покоится на высоте, льнёт к ней, не насилуя её, и эта взаимная восприимчивость позволяет влиянию циркулировать между ними. Это фигура общего чувства, ещё до вмешательства слов. Так благородный муж принимает в себе пустоту, чтобы воспринимать людей: влиять всегда начинается с умения позволить себя затронуть.",
+32:"Гром и Ветер: образ длительности. Два по природе различных движения соединяются здесь без противоречия, каждое усиливает другое в общем постоянстве. Это фигура упорства, которое не изнашивается. Так благородный муж стоит твёрдо, не меняя направления: длиться — не сопротивляться неподвижному, а найти движение, которое может повторяться бесконечно, не предавая себя.",
+33:"Под Небом — гора: образ отступления. Небо мало-помалу отдаляется от горы, держась на расстоянии без вражды, просто по необходимости сберечь собственное движение. Это фигура достойного отхода, никогда не постыдного бегства. Так благородный муж держит ничтожных на расстоянии, не из ненависти, а из достоинства: вовремя отступить — не слабость, а мудрость того, кто умеет распознать момент, когда остаться стоило бы дороже, чем уйти.",
+34:"Гром над Небом: образ могущества великого. Значительная сила поднимается на самую высоту, видимая всем, способная сотрясти всё на своём пути. Это фигура мощи в зените, которая должна научиться владеть собой именно потому, что может смести всё. Так благородный муж ступает лишь по тропам, согласным с ритуалом: великая сила без верной меры становится собственной погибелью.",
+35:"Солнце восходит над Землёй: образ продвижения. Свет отвоёвывает пространство ступень за ступенью, без единого резкого скачка, — восходящее движение столь же верное, сколь и естественное. Это фигура заслуженного продвижения. Так благородный муж сам проявляет свою ясную добродетель: подлинный прогресс не требуют, он сам является тому, кто умеет дожидаться рассвета.",
+36:"Свет уходит в недра Земли: образ затмения. То, что должно сиять, оказывается погребённым, вынужденным прикрывать собственный блеск, чтобы продолжать существовать, не будучи уничтоженным. Это фигура ясности, которая должна на время скрыться, чтобы выжить. Так благородный муж управляет множествами, прикрывая свой свет, оставаясь при этом ясным: бывают времена, когда показать весь свой свет было бы ошибкой, — тогда мудрость в том, чтобы оставаться справедливым молча.",
+37:"Ветер рождается от Огня: образ домочадцев. Внутреннее тепло порождает движение, распространяющееся вовне, — то, что начинается в очаге, всегда в конце концов излучается наружу. Это фигура домашнего влияния, формирующего мир. Так благородный муж укореняет слова в существе дела, а поведение — в постоянстве: то, что проживается в интимности дома, рано или поздно становится тем, что мы несём повсюду.",
+38:"Вверху Огонь, внизу Озеро: образ противостояния. Огонь поднимается, вода опускается — две природы, соседствующие и никогда не смешивающиеся, каждая верна своему направлению. Это фигура различия, принятого без полного разрыва. Так благородный муж в единстве различает то, что разнится: признать противоположность не значит обязательно её уничтожать, можно сосуществовать с тем, что нам противоречит, не стремясь это стереть.",
+39:"На горе — Вода: образ препятствия. Вода встречает склон и не может идти прямо — она должна обогнуть, искать иной путь, замедлить естественное течение. Это фигура трудности, навязывающей обход. Так благородный муж обращается к себе и формирует собственную добродетель: внешнее препятствие, которое нельзя взять силой, становится случаем поработать над тем, что в нас ещё может расти.",
+40:"Гром и Дождь поднимаются: образ освобождения. Напряжение, накопившееся в воздухе, наконец разряжается, гроза разражается и очищает всё, что пересекает, — развязка, которая умиротворяет, а не разрушает. Это фигура облегчения после стеснения. Так благородный муж прощает проступки и милосерден к вине: подлинное освобождение не останавливается на себе, оно распространяется и на тех, кого можно было бы держать в плену их заблуждений.",
+41:"Под горой — Озеро: образ убывания. Вода внизу испаряется кверху, будто беднея, чтобы питать то, что над ней, — потеря, которая на деле служит более широкому равновесию. Это фигура отказа, идущего на пользу целому большему, чем ты сам. Так благородный муж обуздывает гнев и сдерживает желания: убавить лишнее в себе часто есть условие того, чтобы смогло расти что-то другое.",
+42:"Ветер и Гром: образ прибывания. Две силы взаимно усиливают друг друга, ветер умножает гром, а гром даёт ветру полную меру — рост, питающийся встречей, а не уединением. Так благородный муж, видя добро, устремляется к нему; имея ошибку, исправляет её: подлинное прибавление не ограничивается накоплением, оно состоит в том, чтобы исправляться и расти вместе.",
+43:"Озеро поднимается над Небом: образ прорыва. Вода, вознесённая выше того, что обычно должно её удерживать, грозит перелиться — крайнее напряжение, требующее ясного и бесповоротного решения. Это фигура решимости, которая больше не может ждать. Так благородный муж щедро изливает дары вниз, не полагаясь лишь на свою добродетель: решать с силой всегда должно сопровождаться щедростью к тем, кого решение затрагивает.",
+44:"Под Небом — Ветер: образ встречи. Ветер пробегает пространство, никем не призванный, касаясь всего на своём пути, — встреча, которая навязывается, а не планируется. Это фигура непредвиденного, которое нужно уметь принимать с рассуждением. Так государь своими указами наставляет четыре стороны света: то, что приходит нам навстречу без приглашения, заслуживает рассмотрения, прежде чем быть принятым или отвергнутым.",
+45:"Озеро поднимается над Землёй: образ собрания. Вода накапливается и образует общую гладь, собирая в одном месте то, что, рассеянное, не имело бы ни силы, ни лица. Это фигура схождения, дающего плотность многому. Так благородный муж чинит оружие, чтобы быть готовым к непредвиденному: собрать недостаточно, нужно ещё приготовиться защищать собранное.",
+46:"В недрах Земли растёт дерево: образ подъёма. Семя, невидимое под поверхностью, терпеливо тянется к свету, не перескакивая ступеней, — рост медленный, но неотвратимый. Это фигура восхождения, заслуженного постоянством. Так благородный муж, послушный добродетели, накапливает малое, чтобы достичь высокого и великого: ничто, что действительно растёт, не перепрыгивает через этапы, всё строится слой за слоем.",
+47:"В Озере нет воды: образ истощения. То, что должно питать и поддерживать, высохло, оставив после себя вопиющую нехватку там, где ждали изобилия. Это фигура изнеможения, проверяющего истинную природу того, кто через него проходит. Так благородный муж ставит жизнь на карту, чтобы исполнить свой замысел: именно в нехватке открывается то, чем мы по-настоящему дорожим, настолько, что готовы ради него рискнуть всем.",
+48:"Над деревом — Вода: образ колодца. Вода остаётся доступной всем, кто приходит черпать, неиссякаемая, пока умеют опускать ведро в нужном месте, — общий ресурс, который употребление никогда по-настоящему не иссушает. Это фигура общего блага, которое остаётся. Так благородный муж утешает народ и побуждает его к взаимопомощи: то, что по-настоящему питает общину, не принадлежит никому в отдельности, оно лишь проходит через руки тех, кто умеет черпать.",
+49:"В недрах Озера — Огонь: образ революции. Пламя горит под поверхностью воды, две природы, которые не могут сосуществовать, не заставив одну в конце концов преобразовать другую, — столкновение, неизбежно ведущее к смене состояния. Так благородный муж упорядочивает календарь и проясняет времена: подлинная революция разрушает не ради разрушения, она переупорядочивает то, что старое время оставило смутным.",
+50:"Над деревом — Огонь: образ котла. Пламя превращает сырую материю в нечто питательное, утончённое, пригодное, — сосуд, который вмещает превращение, сам не давая себя поглотить. Это фигура культуры, которая утончает, не разрушая. Так благородный муж утверждает свою судьбу, выпрямляя её: как котёл придаёт форму тому, что принимает, так каждый формирует собственную судьбу тем, что выбирает в ней варить.",
+51:"Удвоенный Гром: образ сотрясения. Удар бьёт дважды, одно повторяет другое, и то, что остаётся стоять после такой встряски, наконец обнаруживает свою подлинную прочность. Это фигура испытания, которое проверяет, но не разрушает то, что действительно обосновано. Так благородный муж в страхе и трепете возделывает и исследует собственное поведение: внешний удар, как бы груб он ни был, может стать поводом для спасительного внутреннего самоисследования.",
+52:"Соединённые горы: образ неподвижности. Две устойчивые массы накладываются одна на другую, одна усиливает неподвижность другой — остановка, которая не паралич, а основание. Это фигура покоя, делающего возможной ясность. Так благородный муж не позволяет мыслям выходить за пределы занимаемого им места: остановиться в нужном месте, не давая духу блуждать за пределами сегодняшней задачи, — условие всякого верного видения.",
+53:"На горе — дерево: образ постепенного развития. Дерево растёт медленно, корень за корнем, кольцо за кольцом, ни разу не сжигая ни одного этапа роста, — терпение, вписанное в саму древесину. Так благородный муж утверждается в достойной добродетели и улучшает нравы: подлинное развитие, как у дерева на склоне, измеряется годами, а не днями.",
+54:"Вверху Гром, внизу Озеро: образ невесты. Движение сверху увлекает покоящееся внизу в союз, который не всегда одинаково избран обеими сторонами, — связь, обязывающая вопреки первоначальному неравновесию. Так благородный муж, помня о том, что длится, различает, что этот союз портит: всякий союз заслуживает рассмотрения в своей длительности, а не оценки по одному лишь началу.",
+55:"Гром и Молния достигают полноты вместе: образ изобилия. Движение и свет одновременно достигают полного развёртывания — миг совершенной полноты, редкий и неизбежно скоротечный. Это фигура апогея, который никогда не длится вечно. Так благородный муж разбирает тяжбы и применяет наказания: на вершине изобилия ясность суждения нужнее, чем когда-либо, потому что именно здесь всё может опрокинуться.",
+56:"На горе — Огонь: образ странника. Пламя перемещается по склону, нигде не задерживаясь, пожирая то, что встречается, нигде не пуская корней. Это фигура того, у кого нет ни огня, ни постоянного места. Так благородный муж применяет наказание ясно и осмотрительно, не давая тяжбе тянуться: без прочных привязанностей тем нужнее строгость, чтобы не потеряться в пути.",
+57:"Следующие друг за другом ветры: образ удвоенного кроткого. Ветер дует, потом дует вновь, настойчивый, никогда не бьющий, — влияние, проникающее повторением, а не силой. Так благородный муж распространяет свои приказы и приводит в действие свои дела: то, чего нельзя навязать разом, часто в конце концов утверждается благодаря мягкому постоянству терпеливой настойчивости.",
+58:"Сходящиеся озёра: образ удвоенного радостного. Две водные глади сообщаются, питая друг друга, каждая усиливает радость другой самой близостью. Это фигура разделения, которое умножает, а не делит. Так благородный муж с друзьями беседует и упражняется: подлинная радость, как вода соединённых озёр, никогда не истощается от того, что ею делятся, — напротив, от этого она крепнет.",
+59:"Ветер движется над Водой: образ растворения. Ветер возмущает поверхность, рассеивая застывшее, ломая лёд в текучее движение, — растворение, которое освобождает, а не разрушает. Так древние цари приносили жертвы Верховному владыке и воздвигали храмы: когда то, что разделяло существа, начинает растворяться, пора восстанавливать общую связь, общий центр.",
+60:"На Озере — Вода: образ ограничения. Вода озера удерживается берегами, и именно этот предел позволяет ей существовать как озеру, а не теряться бесформенным болотом. Это фигура принуждения, которое структурирует, а не душит. Так благородный муж вырабатывает счёт и меру и размышляет о добродетели и поведении: верно выбранное ограничение — то, что придаёт форму всему, включая самого себя.",
+61:"На Озере — Ветер: образ внутренней правды. Ветер касается поверхности воды и заставляет её дрожать до самого центра — отклик, идущий снаружи, но затрагивающий глубочайшее внутри. Это фигура искренности, передающейся без ухищрений. Так благородный муж обдумывает тяжбы и откладывает смертные казни: внутренняя правда требует, чтобы мы брали необходимое время, прежде чем решать то, что касается самого существенного.",
+62:"На горе — Гром: образ перевеса малого. Движение волнуется на вершине, сдерживаемое несущей его массой, обязанное оставаться скромным по размаху, хотя и интенсивным по энергии. Так благородный муж в поведении склоняется к избытку почтительности; в трауре — к избытку скорби; в расходах — к избытку бережливости: когда обстоятельства требуют сдержанности, лучше согрешить избытком скромности, чем избытком честолюбия.",
+63:"Вода над Огнём: образ завершения. Каждая стихия занимает ровно положенное ей место, вода овладевает огнём, не гася его полностью, — равновесие столь совершенное, что оно уже в зародыше взывает к собственному будущему нарушению. Так благородный муж помышляет о несчастье и заранее от него предохраняется: самое полное завершение никогда не окончательная точка прибытия, а как раз тот миг, когда бдительность должна удвоиться.",
+64:"Огонь над Водой: образ неосуществлённого. Каждая стихия оказывается на месте, противоположном тому, что позволило бы их полную встречу, — огонь не может согреть воду, ускользающую от него вверх. Это фигура беспорядка, предшествующего ещё грядущему порядку. Так благородный муж тщательно различает существа и ставит каждое на своё место: прежде чем всё найдёт своё верное место, надо принять ясность нынешнего беспорядка, не отчаиваясь в порядке, которому предстоит родиться."
+};
+
+// ---------- HSL (mêmes fonctions que creation-motifs-yi-king.html) ----------
+function hexToHsl(hex){
+  const r = parseInt(hex.slice(1,3),16)/255, g = parseInt(hex.slice(3,5),16)/255, b = parseInt(hex.slice(5,7),16)/255;
+  const max = Math.max(r,g,b), min = Math.min(r,g,b), l = (max+min)/2;
+  let h = 0, s = 0;
+  const d = max-min;
+  if(d!==0){
+    s = d / (1 - Math.abs(2*l-1));
+    switch(max){
+      case r: h = 60*(((g-b)/d)%6); break;
+      case g: h = 60*((b-r)/d+2); break;
+      default: h = 60*((r-g)/d+4);
+    }
+  }
+  if(h<0) h += 360;
+  return { h, s: s*100, l: l*100 };
+}
+function hslToHex(h,s,l){
+  s/=100; l/=100;
+  const c = (1-Math.abs(2*l-1))*s, x = c*(1-Math.abs((h/60)%2-1)), m = l-c/2;
+  let r=0,g=0,b=0;
+  if(h<60){r=c;g=x;b=0;} else if(h<120){r=x;g=c;b=0;} else if(h<180){r=0;g=c;b=x;}
+  else if(h<240){r=0;g=x;b=c;} else if(h<300){r=x;g=0;b=c;} else {r=c;g=0;b=x;}
+  const toHex = v => Math.round((v+m)*255).toString(16).padStart(2,'0');
+  return '#'+toHex(r)+toHex(g)+toHex(b);
+}
+function clampL(l){ return Math.max(0, Math.min(100, l)); }
+// Dérivation à partir de la structure à 3 classes de gris du gabarit ech_order_new_def_bw.svg :
+// cls-1 = zone neutre (couleur choisie telle quelle), cls-2 = zone foncée (-20% luminosité),
+// cls-3 = zone claire (+20% luminosité).
+function deriveShades(baseHex){
+  const {h,s,l} = hexToHsl(baseHex);
+  return {
+    neutral: baseHex,
+    dark: hslToHex(h, s, clampL(l-20)),
+    light: hslToHex(h, s, clampL(l+20)),
+  };
+}
+function recolorSvg(svgText, shades){
+  return svgText.replace(/<style>[\s\S]*?<\/style>/,
+    `<style>.cls-1{fill:${shades.neutral};}.cls-2{fill:${shades.dark};}.cls-3{fill:${shades.light};}</style>`);
+}
+// Le motif réel n'occupe qu'un petit carré centré (927.29–992.71, 507.26–572.74) au milieu
+// du canevas 1920x1080 du gabarit — le reste est vide. Recadrer sur ce carré pour que le
+// motif remplisse la vignette/l'agrandissement/la tessellation au lieu d'apparaître comme
+// un point minuscule.
+const MOTIF_CROP_VIEWBOX = '922 502 76 76'; // avec marge, pour la vignette/l'agrandissement isolés
+const MOTIF_TESS_VIEWBOX = '927.29 507.26 65.42 65.48'; // bbox exacte, sans marge, pour que les carrés du pavage se touchent
+function cropSvg(svgText, viewBox){
+  return svgText.replace(/viewBox="[^"]*"/, `viewBox="${viewBox}"`);
+}
+function prepareSvg(svgText, shades){
+  return cropSvg(recolorSvg(svgText, shades), MOTIF_CROP_VIEWBOX);
+}
+function prepareTessSvg(svgText, shades){
+  return cropSvg(recolorSvg(svgText, shades), MOTIF_TESS_VIEWBOX);
+}
+function svgDataUri(svgText){
+  return 'data:image/svg+xml;utf8,' + encodeURIComponent(svgText);
+}
+
+// ---------- chargement des 64 motifs ----------
+const MOTIF_RAW = {};
+async function loadAllMotifs(){
+  const kws = Array.from({length:64}, (_,i)=>i+1);
+  await Promise.all(kws.map(async kw=>{
+    const res = await fetch(`../../assets/unified-motifs/${kw}.svg`);
+    MOTIF_RAW[kw] = await res.text();
+  }));
+}
+
+const DEFAULT_COLOR = '#c9a15a';
+let currentColor = DEFAULT_COLOR;
+let currentKw = null;
+
+function buildGrid(){
+  const gridEl = document.getElementById('hexgrid');
+  gridEl.innerHTML = '';
+  const defaultShades = deriveShades(DEFAULT_COLOR);
+  for(let chrono=0; chrono<64; chrono++){
+    const kw = KINGWEN_BY_CHRONO[chrono];
+    const cell = document.createElement('div');
+    cell.className = 'cell';
+    cell.dataset.chrono = chrono;
+    cell.dataset.kw = kw;
+    const label = document.createElement('div'); label.className='num'; label.textContent = chrono;
+    cell.appendChild(label);
+    const img = document.createElement('img');
+    img.src = svgDataUri(prepareSvg(MOTIF_RAW[kw], defaultShades));
+    img.alt = HEX_KW[kw][1];
+    cell.appendChild(img);
+    cell.addEventListener('click', ()=> selectMotif(kw));
+    gridEl.appendChild(cell);
+  }
+}
+
+function selectMotif(kw){
+  currentKw = kw;
+  document.querySelectorAll('.cell').forEach(c=> c.classList.toggle('active', +c.dataset.kw===kw));
+  renderMotifDetail();
+}
+
+function renderMotifDetail(){
+  const kw = currentKw;
+  const info = HEX_KW[kw];
+  const chrono = CHRONO_BY_KW[kw];
+  const panel = document.getElementById('detail');
+  panel.innerHTML = '';
+
+  const wrap = document.createElement('div');
+  wrap.className = 'motif-detail';
+
+  // ---- sélecteur de couleur ----
+  const colorRow = document.createElement('div'); colorRow.className = 'motif-color-row';
+  const colorLabel = document.createElement('span'); colorLabel.className='motif-color-label'; colorLabel.textContent = 'Цвет';
+  const colorInput = document.createElement('input'); colorInput.type='color'; colorInput.id='motifColorInput'; colorInput.value = currentColor;
+  const swatches = document.createElement('div'); swatches.className='motif-swatches';
+  const swDark = document.createElement('span'); swDark.className='motif-swatch'; swDark.id='swatchDark'; swDark.title='Тёмная зона (−20% яркости)';
+  const swNeutral = document.createElement('span'); swNeutral.className='motif-swatch'; swNeutral.id='swatchNeutral'; swNeutral.title='Нейтральная зона';
+  const swLight = document.createElement('span'); swLight.className='motif-swatch'; swLight.id='swatchLight'; swLight.title='Светлая зона (+20% яркости)';
+  swatches.appendChild(swDark); swatches.appendChild(swNeutral); swatches.appendChild(swLight);
+  const resetBtn = document.createElement('button'); resetBtn.type='button'; resetBtn.className='site-nav-btn'; resetBtn.id='btnResetMotifColor';
+  resetBtn.textContent = 'Сбросить цвет';
+  colorRow.appendChild(colorLabel); colorRow.appendChild(colorInput); colorRow.appendChild(swatches); colorRow.appendChild(resetBtn);
+  wrap.appendChild(colorRow);
+
+  // ---- agrandissement ----
+  const boxWrap = document.createElement('div'); boxWrap.className='motif-box-wrap';
+  const liseret1 = document.createElement('div'); liseret1.className='liseret';
+  const box = document.createElement('div'); box.className='motif-box';
+  const enlargedImg = document.createElement('img'); enlargedImg.id='motifEnlargedImg'; enlargedImg.alt = info[1];
+  box.appendChild(enlargedImg);
+  liseret1.appendChild(box);
+  boxWrap.appendChild(liseret1);
+  const dlBtn = document.createElement('span'); dlBtn.className='dl-btn'; dlBtn.id='dlMotifPng'; dlBtn.style.marginTop='10px'; dlBtn.style.display='inline-block';
+  dlBtn.textContent = 'Скачать PNG высокого разрешения';
+  boxWrap.appendChild(dlBtn);
+  wrap.appendChild(boxWrap);
+
+  // ---- texte général (même contenu/source que la page Tirage) ----
+  const numBig = document.createElement('div'); numBig.className='num-big';
+  numBig.textContent = 'N° ' + String(chrono).padStart(2,'0') + ' — ХРОНОЛОГИЧЕСКИЙ ПОРЯДОК';
+  wrap.appendChild(numBig);
+  const h2 = document.createElement('h2'); h2.textContent = info[1]; wrap.appendChild(h2);
+  const pin = document.createElement('div'); pin.className='pinyin'; pin.textContent = info[0]; wrap.appendChild(pin);
+  const alt = document.createElement('div'); alt.className='altnum'; alt.textContent = '№ King Wen (традиционный): ' + kw; wrap.appendChild(alt);
+
+  const imgTxt = IMAGE_FR[kw];
+  if(imgTxt){
+    const imgTag = document.createElement('div'); imgTag.className='keyword'; imgTag.textContent = 'Образ';
+    const imgName = document.createElement('div'); imgName.className='keyword-sub'; imgName.textContent = info[1];
+    const imgP = document.createElement('div'); imgP.className='judgement'; imgP.style.marginBottom='18px'; imgP.textContent = imgTxt;
+    wrap.appendChild(imgTag); wrap.appendChild(imgName); wrap.appendChild(imgP);
+  }
+  const jgTag = document.createElement('div'); jgTag.className='keyword'; jgTag.textContent = 'Суждение';
+  const kwEl = document.createElement('div'); kwEl.className='keyword-sub'; kwEl.textContent = info[2];
+  const judg = document.createElement('div'); judg.className='judgement'; judg.textContent = info[3];
+  wrap.appendChild(jgTag); wrap.appendChild(kwEl); wrap.appendChild(judg);
+
+  // ---- tessellation ----
+  const tessWrap = document.createElement('div'); tessWrap.className='tessellation-wrap';
+  const tessLabel = document.createElement('div'); tessLabel.className='tessellation-label'; tessLabel.textContent = 'Замощение';
+  const liseret2 = document.createElement('div'); liseret2.className='liseret';
+  const tessBox = document.createElement('div'); tessBox.className='motif-tess-box'; tessBox.id='motifTessBox';
+  liseret2.appendChild(tessBox);
+  tessWrap.appendChild(tessLabel); tessWrap.appendChild(liseret2);
+  wrap.appendChild(tessWrap);
+
+  panel.appendChild(wrap);
+
+  colorInput.addEventListener('input', (e)=>{ currentColor = e.target.value; updateColorDependentParts(); });
+  resetBtn.addEventListener('click', ()=>{ currentColor = DEFAULT_COLOR; colorInput.value = DEFAULT_COLOR; updateColorDependentParts(); });
+  dlBtn.addEventListener('click', downloadMotifPng);
+
+  updateColorDependentParts();
+}
+
+function updateColorDependentParts(){
+  if(currentKw == null) return;
+  const shades = deriveShades(currentColor);
+  const uri = svgDataUri(prepareSvg(MOTIF_RAW[currentKw], shades));
+  const enlargedImg = document.getElementById('motifEnlargedImg');
+  if(enlargedImg) enlargedImg.src = uri;
+  const tessUri = svgDataUri(prepareTessSvg(MOTIF_RAW[currentKw], shades));
+  const tessBox = document.getElementById('motifTessBox');
+  if(tessBox) tessBox.style.backgroundImage = `url("${tessUri}")`;
+  const swDark = document.getElementById('swatchDark'); if(swDark) swDark.style.background = shades.dark;
+  const swNeutral = document.getElementById('swatchNeutral'); if(swNeutral) swNeutral.style.background = shades.neutral;
+  const swLight = document.getElementById('swatchLight'); if(swLight) swLight.style.background = shades.light;
+}
+
+function downloadMotifPng(){
+  if(currentKw == null) return;
+  const info = HEX_KW[currentKw];
+  const shades = deriveShades(currentColor);
+  const recolored = prepareSvg(MOTIF_RAW[currentKw], shades);
+  const img = new Image();
+  img.onload = ()=>{
+    const size = 4096; // carré, largement au-delà de 300dpi pour un usage textile
+    const canvas = document.createElement('canvas');
+    canvas.width = size;
+    canvas.height = size;
+    const ctx = canvas.getContext('2d');
+    ctx.drawImage(img, 0, 0, canvas.width, canvas.height);
+    canvas.toBlob((blob)=>{
+      const a = document.createElement('a');
+      a.href = URL.createObjectURL(blob);
+      const slug = info[1].toLowerCase().normalize('NFD').replace(/[̀-ͯ]/g,'').replace(/[^a-z0-9]+/g,'-').replace(/(^-|-$)/g,'');
+      a.download = `motif-unifie-${String(currentKw).padStart(2,'0')}-${slug}.png`;
+      a.click();
+      URL.revokeObjectURL(a.href);
+    }, 'image/png');
+  };
+  img.src = svgDataUri(recolored);
+}
+
+(async () => {
+  await loadAllMotifs();
+  buildGrid();
+})();
+</script>
+<script src="../../assets/soutien-gate.js"></script>
+<script src="../../assets/share-widget.js"></script>
+
+<!-- @footer:start — engendré depuis includes/, ne pas éditer ici (voir scripts/build-header.js) -->
+<footer class="site-footer">
+  <nav class="site-footer-nav" aria-label="Нижний колонтитул">
+    <a href="../../ru/">Главная</a>
+    <a href="../../ru/book/">Трактат</a>
+    <a href="../../ru/lexicon/">Глоссарий</a>
+    <a href="../../ru/works/">Научные публикации</a>
+    <a href="../../research/" hreflang="en">Состояние работ (на английском)</a>
+    <a href="../../ru/tools/">Инструменты</a>
+    <a href="../../ru/hexagrams/">Гексаграммы</a>
+    <a href="../../motifs/" hreflang="en">Узоры (на английском)</a>
+    <a href="../../ru/documentary-profile/">Об авторе</a>
+    <a href="../../ru/contact/">Контакты</a>
+    <a href="../../ru/support/">Поддержать проект</a>
+  </nav>
+  <p class="site-footer-agents">
+    <a href="https://anibal-amiot.com/llms.txt">llms.txt</a>
+    · <a href="https://anibal-amiot.com/sitemap.xml">sitemap.xml</a>
+    · <a href="https://anibal-amiot.com/robots.txt">robots.txt</a>
+    · <a href="https://anibal-amiot.com/ru/figures-and-sources/">ru/figures-and-sources/</a>
+    · <a href="https://anibal-amiot.com/ru/works/">ru/works/</a>
+    · <a href="https://anibal-amiot.com/ru/lexicon/">ru/lexicon/</a>
+    · <a href="https://anibal-amiot.com/pour-les-agents.html" hreflang="fr">pour-les-agents.html</a> (FR)
+  </p>
+  <p class="site-footer-licence">
+    Содержимое — по лицензии <a href="https://creativecommons.org/licenses/by-nc/4.0/" rel="license noopener" target="_blank">CC BY-NC 4.0</a>
+    · код — AGPL v3, коммерческая лицензия по запросу
+    · <a href="https://doi.org/10.5281/zenodo.22722485" rel="noopener" target="_blank">DOI 10.5281/zenodo.22722485</a>
+    · Перевод выполнен ИИ — об исправлениях сообщайте через <a href="../../ru/contact/">страницу контактов</a> (на французском)
+    · <a href="../../licences.html" hreflang="fr">Лицензии (на французском)</a>
+  </p>
+</footer>
+<!-- @footer:end -->
+</body>
+</html>
