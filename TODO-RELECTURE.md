@@ -1561,3 +1561,12 @@ Textes nouveaux, traduction automatique du français, **à relire par un lecteur
 - Sources : `data/outils-langues/*.json` (clé `it` de chaque texte, dont `paires-32.json`, `creation-motifs-yi-king-textes.json`, `telechargements.json` zone `it`), `data/outils-langues.json` (entrées `it`, blocs éditoriaux, fil d'Ariane `communs`), dictionnaires `UI.it` de `chladni.html` et `360-calques.html`.
 - Glossaire retenu : quadrato magico, aritmogeometria, semi-spostamento, strato, motivo, pavimentazione, tinta, livello, famiglia, croce ansata ; les noms d'applications sont ceux des tuiles de navigation (Sfilata, Sfondo, Cifre e fonti, Profilo documentale, Cimatica…). La page tirage (lot 1) emploie « 360 lucidi » pour le lien vers les 360 calques : à harmoniser en « 360 strati » à la relecture.
 - Le courriel de l'auteur figure, comme dans les pages des autres langues, dans la page du Codificatore : à retirer de toutes les langues à la fois si Anibal le décide.
+
+## 19 décembre 2026 : japonais, les 13 outils (lot 2g)
+
+Textes nouveaux, traduction automatique du français, **à relire par un lecteur natif** :
+
+- Les 13 outils à quatre langues, en japonais : `ja/chladni/`, `ja/360-layers/`, `ja/two-colour-patterns/`, `ja/three-colour-gallery/`, `ja/two-colour-gallery/`, `ja/wallpapers/`, `ja/downloads/`, `ja/encoder/`, `ja/contact/`, `ja/documentary-profile/`, `ja/figures-and-sources/`, `ja/unified-patterns/`, `ja/create-a-pattern/`.
+- Sources : `data/outils-langues/*.json` (clé `ja` de chaque texte, dont `paires-32.json`, `creation-motifs-yi-king-textes.json`, `telechargements.json` zone `ja`), `data/outils-langues.json` (entrées `ja`, blocs éditoriaux, fil d'Ariane `communs`), dictionnaires `UI.ja` de `chladni.html` et `360-calques.html`.
+- Glossaire retenu : 魔方陣, 太陽方陣, 取っ手付き十字, 半周期ずらし, 層, 紋様, 敷き詰め, 色合い, 階層, 族, グリッド ; les noms d'applications sont ceux des tuiles de navigation (パレード, 壁紙, 数値と出典, 資料プロフィール, キマティクス…). La page tirage (lot 1) emploie « 360のトレース » pour le lien vers les 360 calques : à harmoniser en « 360 層 » à la relecture. Les 32 mots-clés et les noms de hexagrammes cités dans les textes des paires (咸, 損, 夬, 剝…) sont des choix de traduction à vérifier.
+- Le courriel de l'auteur figure, comme dans les pages des autres langues, dans la page du 符号化器 : à retirer de toutes les langues à la fois si Anibal le décide.

@@ -1,0 +1,695 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>二色の 12×12 セルを構成する — La Livrée d'Hermès</title>
+<meta name="description" content="幾何学紋様のジェネレーター：卦の爻ごとに一つ、六つの二色の階層を重ねて 12×12 のセルを構成し、その URL で構成を共有できます。">
+<meta property="og:title" content="Composer une cellule bicolore 12×12 — La Livrée d'Hermès">
+<meta property="og:description" content="幾何学紋様のジェネレーター：卦の爻ごとに一つ、六つの二色の階層を重ねて 12×12 のセルを構成し、その URL で構成を共有できます。">
+<meta property="og:url" content="https://anibal-amiot.com/ja/two-colour-patterns/">
+<meta property="og:type" content="website">
+<meta property="og:image" content="https://anibal-amiot.com/assets/og_image_anibal_amiot.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="La Livrée d'Hermès — traité d'arithmogéométrie, par Anibal Edelberto Amiot">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Composer une cellule bicolore 12×12 — La Livrée d'Hermès">
+<meta name="twitter:description" content="幾何学紋様のジェネレーター：卦の爻ごとに一つ、六つの二色の階層を重ねて 12×12 のセルを構成し、その URL で構成を共有できます。">
+<meta name="twitter:image" content="https://anibal-amiot.com/assets/og_image_anibal_amiot.png">
+<meta name="author" content="Anibal Edelberto Amiot">
+<link rel="canonical" href="https://anibal-amiot.com/ja/two-colour-patterns/">
+<link rel="stylesheet" href="../../assets/fonts/barlow-semi-condensed/barlow-semi-condensed.css">
+<link rel="stylesheet" href="../../style.css">
+<link rel="stylesheet" href="../../assets/fonts.css">
+<link rel="stylesheet" href="../../assets/breadcrumb.css">
+<style>
+  *{box-sizing:border-box;}
+  html{ overflow-x:hidden; }
+  body{ margin:0; background:var(--bg); color:var(--white); min-height:100vh; overflow-x:hidden; }
+  img, canvas, svg{ max-width:100%; }
+  .wrap{ max-width:1120px; margin:0 auto; padding:32px 24px 64px; }
+  header{ text-align:center; margin-bottom:28px; border-bottom:1px solid var(--line); padding-bottom:20px; }
+  header h1{ font-weight:400; font-size:calc(28px + var(--fs-bump)); letter-spacing:.05em; margin:8px 0 4px; }
+  header p{ color:var(--dim); font-size:calc(12px + var(--fs-bump)); margin:0 0 20px; }
+
+  .composer{ display:flex; gap:28px; align-items:flex-start; justify-content:center; flex-wrap:wrap; }
+
+  .hexselect{ display:flex; flex-direction:column-reverse; gap:8px; padding:16px 10px; border:1px solid var(--line-strong); background:var(--panel); }
+  .hexselect button{
+    all:unset; cursor:pointer; width:88px; height:22px; display:flex; align-items:center; justify-content:center;
+    position:relative;
+  }
+  .hexselect button .bar{ display:flex; gap:10%; width:100%; height:9px; }
+  .hexselect button .bar span{ flex:1; background:var(--white); }
+  .hexselect button.gap .bar{ gap:14%; }
+  .hexselect button.gap .bar span{ background:var(--red); }
+  .hexselect button[aria-pressed="true"]{ outline:2px solid var(--gold); outline-offset:4px; }
+  .hexselect button .num{
+    position:absolute; left:-22px; font-size:11px; color:var(--dim); opacity:.6;
+  }
+  .hexselect button.all-toggle{
+    margin-top:8px; padding-top:10px; border-top:1px solid var(--line-strong);
+    font-size:11px; letter-spacing:.08em; text-transform:uppercase; color:var(--dim); height:auto;
+  }
+  .hexselect button.all-toggle[aria-pressed="true"]{ color:var(--gold); }
+
+  .hextabs{ display:flex; gap:6px; margin-bottom:10px; }
+  .hextabs button{
+    all:unset; cursor:pointer; flex:1; text-align:center; padding:6px 4px; font-size:11px;
+    letter-spacing:.06em; text-transform:uppercase; color:var(--dim); border:1px solid var(--line-strong);
+  }
+  .hextabs button[aria-pressed="true"]{ color:var(--gold); border-color:var(--gold); }
+
+  .ctl-toggle{ display:flex; gap:8px; }
+  .ctl-toggle button{
+    all:unset; cursor:pointer; flex:1; text-align:center; padding:8px 4px; font-size:12px;
+    color:var(--dim); border:1px solid var(--line-strong); background:var(--bg);
+  }
+  .ctl-toggle button[aria-pressed="true"]{ color:var(--gold); border-color:var(--gold); }
+
+  .famille-picker{ display:flex; gap:10px; margin-top:8px; }
+  .famille-list{
+    flex:1; max-height:160px; overflow-y:auto; border:1px solid var(--line-strong); background:var(--bg);
+  }
+  .famille-list button{
+    all:unset; cursor:pointer; display:block; width:100%; padding:5px 8px; font-size:11.5px; color:var(--white);
+    box-sizing:border-box;
+  }
+  .famille-list button:hover, .famille-list button:focus-visible{ background:var(--panel); color:var(--gold); }
+  .famille-list button[aria-selected="true"]{ color:var(--gold); }
+  .famille-preview{
+    flex:0 0 70px; width:70px; height:70px; border:1px solid var(--line-strong); background:var(--bg);
+  }
+
+  .preview{ border:1px solid var(--line); padding:18px; text-align:center; }
+  .preview svg{ display:block; width:340px; max-width:70vw; height:auto; border:1px solid var(--line); }
+  .preview p{ margin:10px 0 0; font-size:12px; color:var(--dim); opacity:.7; }
+
+  .controls{ width:300px; max-width:100%; border:1px solid var(--line); padding:18px; background:var(--panel); }
+  .controls h2{ font-size:calc(11px + var(--fs-bump)); letter-spacing:.14em; text-transform:uppercase; color:var(--gold); font-weight:400; margin:0 0 14px; }
+  .ctl-colors{ display:flex; gap:16px; margin-bottom:20px; padding-bottom:18px; border-bottom:1px solid var(--line); }
+  .ctl-colors label{ display:flex; flex-direction:column; gap:6px; font-size:12px; color:var(--dim); flex:1; }
+  .ctl-colors input[type="color"]{ width:100%; height:32px; border:1px solid var(--line-strong); background:none; padding:2px; }
+  .ctl-level label{ display:block; font-size:12px; color:var(--dim); margin:12px 0 4px; }
+  .ctl-level select{
+    width:100%; padding:8px; background:var(--bg); color:var(--white); border:1px solid var(--line-strong); font-family:inherit; font-size:13px;
+  }
+
+  .share{ max-width:1120px; margin:32px auto 0; padding:0 24px; }
+  .share label{ display:block; font-size:12px; color:var(--dim); opacity:.7; margin-bottom:6px; }
+  .share input{ width:100%; padding:10px; background:var(--panel); color:var(--white); border:1px solid var(--line-strong); font-family:inherit; font-size:12px; }
+
+  @media (max-width:768px){
+    .wrap{ padding:20px 16px 48px; } header h1{ font-size:calc(22px + var(--fs-bump)); }
+    .composer{ flex-direction:column; align-items:center; }
+    .hexselect{ flex-direction:row; }
+  }
+</style>
+<!-- @head-icons:start — engendré depuis includes/, ne pas éditer ici (voir scripts/build-header.js) -->
+<link rel="icon" href="../../favicon.ico" sizes="32x32">
+<link rel="icon" type="image/png" href="../../assets/favicon-32.png" sizes="32x32">
+<link rel="apple-touch-icon" href="../../assets/apple-touch-icon.png">
+<link rel="preload" href="../../assets/fonts/barlow-semi-condensed/barlow-semi-condensed-latin-300-normal.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="../../assets/fonts/barlow-semi-condensed/barlow-semi-condensed-latin-400-normal.woff2" as="font" type="font/woff2" crossorigin>
+<!-- @head-icons:end -->
+<!-- @hreflang:start — engendré depuis scripts/langues.js, ne pas éditer ici (voir scripts/build-header.js) -->
+<link rel="alternate" hreflang="fr" href="https://anibal-amiot.com/bicolore.html">
+<link rel="alternate" hreflang="en" href="https://anibal-amiot.com/en/two-colour-patterns/">
+<link rel="alternate" hreflang="es" href="https://anibal-amiot.com/es/motivos-bicolores/">
+<link rel="alternate" hreflang="th" href="https://anibal-amiot.com/th/two-colour-patterns/">
+<link rel="alternate" hreflang="zh-Hans" href="https://anibal-amiot.com/zh/two-colour-patterns/">
+<link rel="alternate" hreflang="ru" href="https://anibal-amiot.com/ru/two-colour-patterns/">
+<link rel="alternate" hreflang="pt-PT" href="https://anibal-amiot.com/pt/padroes-bicolores/">
+<link rel="alternate" hreflang="hi" href="https://anibal-amiot.com/hi/two-colour-patterns/">
+<link rel="alternate" hreflang="de" href="https://anibal-amiot.com/de/two-colour-patterns/">
+<link rel="alternate" hreflang="it" href="https://anibal-amiot.com/it/two-colour-patterns/">
+<link rel="alternate" hreflang="ja" href="https://anibal-amiot.com/ja/two-colour-patterns/">
+<link rel="alternate" hreflang="x-default" href="https://anibal-amiot.com/en/two-colour-patterns/">
+<!-- @hreflang:end -->
+<!-- @jsonld-page:start — engendré par scripts/build-jsonld-pages.js, ne pas éditer ici -->
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "WebPage",
+  "@id": "https://anibal-amiot.com/ja/two-colour-patterns/#page",
+  "url": "https://anibal-amiot.com/ja/two-colour-patterns/",
+  "name": "Composer une cellule bicolore 12×12 — La Livrée d'Hermès",
+  "description": "幾何学紋様のジェネレーター：卦の爻ごとに一つ、六つの二色の階層を重ねて 12×12 のセルを構成し、その URL で構成を共有できます。",
+  "inLanguage": "ja",
+  "isPartOf": {
+    "@id": "https://anibal-amiot.com/#website"
+  },
+  "author": {
+    "@type": "Person",
+    "@id": "https://anibal-amiot.com/a-propos.html#anibal-amiot",
+    "name": "Anibal Edelberto Amiot",
+    "sameAs": [
+      "https://www.wikidata.org/wiki/Q141191562",
+      "https://orcid.org/0009-0002-6414-9448"
+    ]
+  },
+  "license": "https://creativecommons.org/licenses/by-nc/4.0/",
+  "isAccessibleForFree": true,
+  "copyrightHolder": {
+    "@type": "Person",
+    "name": "Anibal Edelberto Amiot"
+  },
+  "copyrightYear": 2026,
+  "creditText": "Anibal Edelberto Amiot, Composer une cellule bicolore 12×12 — La Livrée d'Hermès, 2026"
+}
+</script>
+<!-- @jsonld-page:end -->
+</head>
+<body>
+<div class="wrap">
+<!-- @header:start — engendré depuis includes/, ne pas éditer ici (voir scripts/build-header.js) -->
+<a class="skip-link" href="#contenu" style="position:absolute;left:-9999px;">本文へ移動</a>
+<header class="site-header">
+  <img src="../../assets/title-logo-footer.png" alt="La Livrée d'Hermès" width="264" height="65" style="width:264px;max-width:80%;height:auto;display:block;margin:0 auto 10px;">
+</header>
+<p class="site-libre"><a href="../../licences.html" hreflang="fr">自由で完全なアクセス — このサイトに有料のものはありません — ライセンス CC BY-NC 4.0（フランス語）</a></p>
+<!-- @header:end -->
+<!-- @main:start -->
+<main id="contenu">
+  <header>
+    <nav class="breadcrumb" aria-label="パンくずリスト">
+      <a href="https://anibal-amiot.com/ja/">トップ</a><span class="sep">/</span><a href="https://anibal-amiot.com/ja/tools/">ツール</a><span class="sep">/</span><span aria-current="page">二色紋様</span>
+    </nav>
+    <h1>二色紋様</h1>
+<!-- @langues:start — engendré depuis scripts/langues.js, ne pas éditer ici (voir scripts/build-header.js) -->
+<link rel="preload" href="../../assets/fonts/libelles/libelles-zh.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="../../assets/fonts/libelles/libelles-ja.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="../../assets/fonts/libelles/libelles-th.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="../../assets/fonts/libelles/libelles-ru.woff2" as="font" type="font/woff2" crossorigin>
+<p class="other-langs">他の言語：<a href="https://anibal-amiot.com/bicolore.html" lang="fr">Français</a> · <a href="https://anibal-amiot.com/en/two-colour-patterns/" lang="en">English</a> · <a href="https://anibal-amiot.com/es/motivos-bicolores/" lang="es">Español</a> · <a href="https://anibal-amiot.com/th/two-colour-patterns/" lang="th">ไทย</a> · <a href="https://anibal-amiot.com/zh/two-colour-patterns/" lang="zh-Hans">简体中文</a> · <a href="https://anibal-amiot.com/ru/two-colour-patterns/" lang="ru">Русский</a> · <a href="https://anibal-amiot.com/pt/padroes-bicolores/" lang="pt-PT">Português</a> · <a href="https://anibal-amiot.com/hi/two-colour-patterns/" lang="hi">हिन्दी</a> · <a href="https://anibal-amiot.com/de/two-colour-patterns/" lang="de">Deutsch</a> · <a href="https://anibal-amiot.com/it/two-colour-patterns/" lang="it">Italiano</a></p>
+<!-- @langues:end -->
+    <p class="page-explication" lang="ja">このページは、重ねた二つの卦（それぞれ六つの階層）から、二色の 12 × 12 のセルを構成します：卦を選び、爻をクリックして調整すると、層の組み合わせ（排他的論理和）がセルを与え、それを格子として繰り返せます。色合い A と B は自由に調整でき、ページのアドレスが構成を保存するので、共有できます。本の二色紋様を調べ、<a href="https://anibal-amiot.com/ja/lexicon/">半周期ずらし</a>と比べるために使います。作られた画像は、非商用の利用であれば自由にダウンロードできます（CC BY-NC 4.0）。商用利用は著者にお尋ねください。Anibal Edelberto Amiot、2026。</p>
+    <p>重ねた二つの卦、それぞれ六つの階層 — 卦を選び、爻をクリックして調整します。</p>
+  </header>
+
+  <div class="composer">
+    <div>
+      <div class="hextabs" id="hexTabs" role="group" aria-label="編集中の卦"></div>
+      <div class="hexselect" id="hexSelect" role="group" aria-label="階層の選択（爻 1 が下、爻 6 が上）"></div>
+    </div>
+
+    <div class="preview">
+      <div id="paneMotif"></div>
+      <p>12×12 のセル — <span id="previewLevelNum">階層 1 を選択中</span></p>
+    </div>
+
+    <div class="controls">
+      <h2>格子</h2>
+      <div class="ctl-level" style="margin-bottom:20px; padding-bottom:18px; border-bottom:1px solid var(--line);">
+        <label for="trameSelect">セル · ブロック</label>
+        <select id="trameSelect"></select>
+      </div>
+      <h2>組み合わせ</h2>
+      <div class="ctl-level" style="margin-bottom:20px; padding-bottom:18px; border-bottom:1px solid var(--line);">
+        <div class="ctl-toggle" id="combineToggle" role="group" aria-label="二つの卦の組み合わせ方">
+          <button type="button" data-mode="calque">層</button>
+          <button type="button" data-mode="xor">排他的論理和</button>
+        </div>
+      </div>
+      <h2>色</h2>
+      <div class="ctl-colors">
+        <label>色合い A <input type="color" id="colorA"></label>
+        <label>色合い B <input type="color" id="colorB"></label>
+      </div>
+      <h2 id="levelHeading">階層 1</h2>
+      <div class="ctl-level">
+        <label for="familleSelect">族</label>
+        <select id="familleSelect"></select>
+        <div class="famille-picker">
+          <div class="famille-list" id="familleList" role="listbox" aria-label="ホバーでプレビュー — クリックして選択"></div>
+          <canvas class="famille-preview" id="famillePreview" width="70" height="70" aria-hidden="true"></canvas>
+        </div>
+        <label for="etatSelect">状態</label>
+        <select id="etatSelect">
+          <option value="yang">陽の色合い</option>
+          <option value="yin">陰の色合い</option>
+        </select>
+      </div>
+    </div>
+  </div>
+
+  <div class="share">
+    <label for="shareUrl">この構成の URL</label>
+    <input type="text" id="shareUrl" readonly onclick="this.select()">
+  </div>
+
+<script type="module">
+import { composeNiveauxMask, maskToPavageSvg, combineMasks, hexToBits } from '../../assets/bicolore-render.js';
+// Couleurs par défaut : le jeu de constantes unique (crème et encre).
+import { PALETTE_DEFAUT } from '../../assets/couleurs.js';
+
+const N_LEVELS = 6;
+
+// Une trame = un fichier de données au même format (grid/parts/per_cell/
+// layers/familles) ; le rendu (composeNiveauxMask, maskToPavageSvg) ne
+// change pas d'une trame à l'autre, seule la source chargée change.
+const TRAMES = {
+  C8B3: { file: '../../data/referent_bicolore_v1.json', label: 'C8·B3 — 起源' },
+  C8B2: { file: '../../data/referent_bicolore_c8b2_v1.json', label: 'C8·B2 — 起源 T2' },
+  C16B1: { file: '../../data/referent_bicolore_c16b1_v1.json', label: 'C16·B1 — 派生（相似 + グノモン）' },
+  C4B3: { file: '../../data/referent_bicolore_c4b3_v1.json', label: 'C4·B3 — 起源 6' },
+};
+const DEFAULT_TRAME = 'C8B3';
+
+function familleLabel(key) {
+  const terms = key.split('+');
+  const used = new Set();
+  const parts = [];
+  for (const pole of ['YIN', 'YANG']) {
+    const mut = pole + '-MUT';
+    if (terms.includes(pole) && terms.includes(mut)) {
+      parts.push(pole[0] + pole.slice(1).toLowerCase() + ' 純');
+      used.add(pole); used.add(mut);
+    }
+  }
+  for (const t of terms) {
+    if (used.has(t)) continue;
+    if (t.endsWith('-MUT')) {
+      const base = t.slice(0, -4);
+      parts.push(base[0] + base.slice(1).toLowerCase() + '（変爻）');
+    } else {
+      parts.push(t[0] + t.slice(1).toLowerCase());
+    }
+  }
+  return parts.join(' + ');
+}
+
+async function main() {
+  const params = new URLSearchParams(location.search);
+  const trame = TRAMES[params.get('t')] ? params.get('t') : DEFAULT_TRAME;
+
+  const trameSelect = document.getElementById('trameSelect');
+  Object.entries(TRAMES).forEach(([key, { label }]) => {
+    const opt = document.createElement('option');
+    opt.value = key;
+    opt.textContent = label;
+    trameSelect.appendChild(opt);
+  });
+  trameSelect.value = trame;
+  trameSelect.addEventListener('change', () => {
+    const p = new URLSearchParams(location.search);
+    p.set('t', trameSelect.value);
+    location.href = '?' + p.toString();
+  });
+
+  const res = await fetch(TRAMES[trame].file);
+  const data = await res.json();
+
+  const familleKeys = Object.keys(data.familles).sort((a, b) => {
+    const na = a.split('+').length, nb = b.split('+').length;
+    return na - nb || a.localeCompare(b);
+  });
+
+  // Deux hexagrammes indépendants, superposés — le droit (2) au-dessus.
+  // Un seul jeu de contrôles (hexSelect, familleSelect, etatSelect) : la
+  // sélection de trait (`selected`) est partagée, seul `activeHex` dit
+  // vers lequel des deux tableaux `hexagrams[1]`/`hexagrams[2]` les
+  // clics et les changements sont dirigés.
+  function readLevels(prefix, fallbackKey) {
+    const levels = [];
+    for (let n = 1; n <= N_LEVELS; n++) {
+      const raw = params.get(prefix + n);
+      let name = fallbackKey, teinte = 'yang';
+      if (raw) {
+        const [rn, rt] = raw.split('.');
+        if (data.familles[rn] && (rt === 'yang' || rt === 'yin')) { name = rn; teinte = rt; }
+      }
+      levels.push({ name, teinte });
+    }
+    return levels;
+  }
+  const hexagrams = {
+    1: readLevels('l', familleKeys[0]),
+    2: readLevels('r', familleKeys[1] || familleKeys[0]),
+  };
+  let activeHex = 1;
+
+  const combineMode = (params.get('m') === 'xor') ? 'xor' : 'calque';
+
+  const colorA = /^#[0-9a-f]{6}$/i.test(params.get('c0') || '') ? '#' + params.get('c0').replace('#', '') : PALETTE_DEFAUT[1];
+  const colorB = /^#[0-9a-f]{6}$/i.test(params.get('c1') || '') ? '#' + params.get('c1').replace('#', '') : PALETTE_DEFAUT[0];
+  document.getElementById('colorA').value = colorA;
+  document.getElementById('colorB').value = colorB;
+
+  const combineToggle = document.getElementById('combineToggle');
+  const combineBtns = [...combineToggle.querySelectorAll('button')];
+  function renderCombineToggle() {
+    combineBtns.forEach(b => b.setAttribute('aria-pressed', b.dataset.mode === state.combineMode ? 'true' : 'false'));
+  }
+  const state = { combineMode };
+  combineBtns.forEach(b => b.addEventListener('click', () => {
+    state.combineMode = b.dataset.mode;
+    renderCombineToggle();
+    render();
+  }));
+  renderCombineToggle();
+
+  const hexTabs = document.getElementById('hexTabs');
+  const tabBtns = [1, 2].map(h => {
+    const b = document.createElement('button');
+    b.type = 'button';
+    b.textContent = '卦 ' + h;
+    b.addEventListener('click', () => {
+      activeHex = h;
+      renderTabs();
+      syncControls();
+      renderBars();
+    });
+    hexTabs.appendChild(b);
+    return b;
+  });
+  function renderTabs() {
+    tabBtns.forEach((b, i) => b.setAttribute('aria-pressed', (i + 1) === activeHex ? 'true' : 'false'));
+  }
+  renderTabs();
+
+  let selected = new Set([1]);
+
+  const familleSelect = document.getElementById('familleSelect');
+  familleKeys.forEach(k => {
+    const opt = document.createElement('option');
+    opt.value = k;
+    opt.textContent = familleLabel(k);
+    familleSelect.appendChild(opt);
+  });
+  const etatSelect = document.getElementById('etatSelect');
+
+  // Aperçu au survol : un select natif ne déclenche pas d'événement de
+  // survol fiable sur ses <option> (rendues par le système, hors DOM) —
+  // la liste ci-dessous est donc un second contrôle, cliquable comme le
+  // select (même valeur, même événement), qui existe pour le survol.
+  // Rendu réduit exprès : mesuré, le rendu triangle par triangle coûte
+  // ~22ms en C8 et ~55ms en C16 par aperçu (trop pour rester fluide sous
+  // un survol rapide) contre <1ms pour 144 cases pleines au pixel près —
+  // un aperçu par case, pas par triangle.
+  const GRID = 12;
+  const famillePreviewCanvas = document.getElementById('famillePreview');
+  const previewCtx = famillePreviewCanvas.getContext('2d');
+  function drawCoarsePreview(name, teinte) {
+    const perCellNow = data.per_cell;
+    const bitArr = hexToBits(data.familles[name][teinte], GRID * GRID * perCellNow);
+    const size = famillePreviewCanvas.width;
+    const cellPx = size / GRID;
+    const colorA = document.getElementById('colorA').value;
+    const colorB = document.getElementById('colorB').value;
+    for (let row = 0; row < GRID; row++) {
+      for (let col = 0; col < GRID; col++) {
+        const cell = row * GRID + col;
+        let dark = 0;
+        for (let s = 0; s < perCellNow; s++) dark += bitArr[cell * perCellNow + s];
+        previewCtx.fillStyle = (dark >= perCellNow / 2) ? colorA : colorB;
+        previewCtx.fillRect(col * cellPx, row * cellPx, cellPx + 0.5, cellPx + 0.5);
+      }
+    }
+  }
+
+  const familleList = document.getElementById('familleList');
+  const familleItems = familleKeys.map(k => {
+    const b = document.createElement('button');
+    b.type = 'button';
+    b.role = 'option';
+    b.dataset.key = k;
+    b.textContent = familleLabel(k);
+    b.addEventListener('mouseenter', () => drawCoarsePreview(k, etatSelect.value));
+    b.addEventListener('focus', () => drawCoarsePreview(k, etatSelect.value));
+    b.addEventListener('click', () => {
+      familleSelect.value = k;
+      familleSelect.dispatchEvent(new Event('change'));
+    });
+    familleList.appendChild(b);
+    return b;
+  });
+  familleList.addEventListener('mouseleave', () => drawCoarsePreview(familleSelect.value, etatSelect.value));
+  function renderFamilleList() {
+    familleItems.forEach(b => b.setAttribute('aria-selected', b.dataset.key === familleSelect.value ? 'true' : 'false'));
+    drawCoarsePreview(familleSelect.value, etatSelect.value);
+  }
+
+  const hexSelect = document.getElementById('hexSelect');
+  const bars = [];
+
+  // Placé en premier dans le DOM : comme .hexselect est en
+  // column-reverse (trait 1 en bas, trait 6 en haut), le premier enfant
+  // du DOM est celui qui s'affiche le plus bas — donc sous le trait 1,
+  // sous tout l'hexagramme.
+  const allBtn = document.createElement('button');
+  allBtn.type = 'button';
+  allBtn.className = 'all-toggle';
+  allBtn.textContent = 'すべて';
+  allBtn.addEventListener('click', toggleAll);
+  hexSelect.appendChild(allBtn);
+
+  for (let n = 1; n <= N_LEVELS; n++) {
+    const btn = document.createElement('button');
+    btn.type = 'button';
+    btn.dataset.level = String(n);
+    btn.innerHTML = '<span class="num">' + n + '</span><span class="bar"></span>';
+    btn.addEventListener('click', () => selectLevel(n));
+    hexSelect.appendChild(btn);
+    bars.push(btn);
+  }
+
+  function renderBars() {
+    const levels = hexagrams[activeHex];
+    bars.forEach((btn, i) => {
+      const n = i + 1;
+      const lvl = levels[n - 1];
+      const bar = btn.querySelector('.bar');
+      btn.classList.toggle('gap', lvl.teinte === 'yin');
+      bar.innerHTML = lvl.teinte === 'yin' ? '<span></span><span></span>' : '<span></span>';
+      btn.setAttribute('aria-pressed', selected.has(n) ? 'true' : 'false');
+    });
+    allBtn.setAttribute('aria-pressed', selected.size === N_LEVELS ? 'true' : 'false');
+  }
+
+  function syncControls() {
+    const heading = document.getElementById('levelHeading');
+    const previewNum = document.getElementById('previewLevelNum');
+    const prefix = '卦 ' + activeHex + ' — ';
+    if (selected.size === 0) {
+      familleSelect.disabled = true;
+      etatSelect.disabled = true;
+      heading.textContent = prefix + '選択された階層なし';
+      previewNum.textContent = '選択された階層なし';
+      renderFamilleList();
+      return;
+    }
+    familleSelect.disabled = false;
+    etatSelect.disabled = false;
+    const levels = hexagrams[activeHex];
+    const nums = [...selected].sort((a, b) => a - b);
+    const lvl = levels[nums[0] - 1];
+    familleSelect.value = lvl.name;
+    etatSelect.value = lvl.teinte;
+    if (nums.length === 1) {
+      heading.textContent = prefix + '階層 ' + nums[0];
+      previewNum.textContent = '階層 ' + nums[0] + ' を選択中';
+    } else {
+      heading.textContent = prefix + nums.length + ' 階層';
+      previewNum.textContent = '階層 ' + nums.join(', ') + ' を選択中';
+    }
+    renderFamilleList();
+  }
+
+  function selectLevel(n) {
+    selected = new Set([n]);
+    syncControls();
+    renderBars();
+  }
+
+  function toggleAll() {
+    selected = selected.size === N_LEVELS ? new Set() : new Set([1, 2, 3, 4, 5, 6]);
+    syncControls();
+    renderBars();
+  }
+
+  function updateUrl() {
+    const p = new URLSearchParams();
+    p.set('t', trame);
+    hexagrams[1].forEach((lvl, i) => p.set('l' + (i + 1), lvl.name + '.' + lvl.teinte));
+    hexagrams[2].forEach((lvl, i) => p.set('r' + (i + 1), lvl.name + '.' + lvl.teinte));
+    p.set('m', state.combineMode);
+    p.set('c0', document.getElementById('colorA').value.replace('#', ''));
+    p.set('c1', document.getElementById('colorB').value.replace('#', ''));
+    const url = location.origin + location.pathname + '?' + p.toString();
+    history.replaceState(null, '', '?' + p.toString());
+    document.getElementById('shareUrl').value = url;
+  }
+
+  function render() {
+    const palette = [document.getElementById('colorA').value, document.getElementById('colorB').value];
+    const perCell = data.per_cell;
+    // La combinaison s'applique aux deux masques une fois produits,
+    // jamais avant : composeNiveauxMask ne sait rien de calque/xor, et
+    // combineMasks ne sait rien de la cellule ni du bloc.
+    const mask1 = composeNiveauxMask(data.familles, data.layers, hexagrams[1], { perCell });
+    const mask2 = composeNiveauxMask(data.familles, data.layers, hexagrams[2], { perCell });
+    const mask = combineMasks(mask1, mask2, state.combineMode);
+    document.getElementById('paneMotif').innerHTML = maskToPavageSvg(mask, palette, 1, 1, { size: 500, perCell });
+    updateUrl();
+  }
+
+  familleSelect.addEventListener('change', () => {
+    const levels = hexagrams[activeHex];
+    for (const n of selected) levels[n - 1].name = familleSelect.value;
+    renderBars();
+    renderFamilleList();
+    render();
+  });
+  etatSelect.addEventListener('change', () => {
+    const levels = hexagrams[activeHex];
+    for (const n of selected) levels[n - 1].teinte = etatSelect.value;
+    renderBars();
+    renderFamilleList();
+    render();
+  });
+  document.getElementById('colorA').addEventListener('input', () => { renderFamilleList(); render(); });
+  document.getElementById('colorB').addEventListener('input', () => { renderFamilleList(); render(); });
+
+  selectLevel(1);
+  render();
+}
+
+main().catch(err => {
+  console.error(err);
+  document.querySelector('.composer').innerHTML = `<p style="color:var(--red);">読み込みエラー：${err.message}</p>`;
+});
+</script>
+
+<!-- @editorial:start — bloc éditorial de l'outil (prompt 457), écrit à la main -->
+<section class="profile-section editorial-outil" id="a-propos-de-l-outil">
+<h2>二色のセルの作り方</h2>
+<p>このページは、重ねた二つの卦（それぞれ六つの階層）から、二つの色合いで 12 × 12 のセルを構成します。層の組み合わせ（排他的論理和）がセルを与え、それを格子として繰り返せます。ページのアドレスが構成を保存するので、共有できます。</p>
+<h3>三つのステップ</h3>
+<ol><li>卦と、調整する階層を選びます。</li><li>爻をクリックして、階層ごとに調整します。</li><li>色合い A と B を調整し、構成のアドレスをコピーします。</li></ol>
+<h3>システムのほかの部分とのつながり</h3>
+<p>層はシステムのもの（<a href="https://anibal-amiot.com/ja/360-layers/">360 層</a>）で、12 次の二色紋様のギャラリーは<a href="https://anibal-amiot.com/ja/two-colour-gallery/">二色ギャラリー</a>です。これらの紋様を比較する半周期ずらしの基準は、<a href="https://anibal-amiot.com/ja/lexicon/">用語集</a>で定義され、<a href="https://anibal-amiot.com/ja/unified-patterns/">Unified Patterns</a>で適用されます。作られた画像は、非商用の利用であれば自由です（CC BY-NC 4.0）。</p>
+<p>文章、図版、データ：CC BY-NC 4.0；コード：AGPL-3.0-only。このページは、登録なしで自由に利用できます。</p>
+<p class="editorial-trad" lang="ja">機械翻訳です。校正中です。</p>
+</section>
+<!-- @editorial:end -->
+</main>
+<!-- @main:end -->
+</div>
+<!-- @navtiles:start — engendré depuis scripts/nav-tiles.js, ne pas éditer ici (voir scripts/build-header.js) -->
+<div class="note">
+    <div class="nav-tiles nav-tiles-accueil nav-fixes">
+      <a class="nav-tile" href="../../ja/"><img class="nav-tile-icon" src="../../assets/nav-icons/accueil.png" alt="" width="72" height="72" loading="lazy"><span class="nav-tile-body"><span class="nav-tile-label">トップ</span><span class="nav-tile-excerpt">本、その図版、すべてのツール。</span></span></a>
+      <a class="nav-tile" href="../../articles.html" hreflang="fr"><img class="nav-tile-icon" src="../../assets/nav-icons/articles.png" alt="" width="72" height="72" loading="lazy"><span class="nav-tile-body"><span class="nav-tile-label">記事<span class="lien-langue">（フランス語）</span></span><span class="nav-tile-excerpt">La Livrée d'Hermès をめぐる考察と研究。</span></span></a>
+    </div>
+
+    <div class="footer-caduceus">
+      <picture><source srcset="../../assets/logo-caducee-fixe.png" media="(prefers-reduced-motion: reduce)"><img src="../../assets/logo-caducee.gif" alt="La Livrée d'Hermès" width="420" height="594" loading="lazy"></picture>
+    </div>
+    <a class="site-nav-btn" href="https://anibal-amiot.com/ja/support/" style="display:inline-block; margin:14px 0;" title="La Livrée d'Hermès を好きな金額で支援できます。すべて CC BY-NC 4.0 で自由に使え、支援はプロジェクトの継続に充てられます。">プロジェクトを支援する</a>
+
+    <nav class="nav-categories" aria-label="サイトのページ">
+      <details class="nav-cat">
+        <summary><span class="nav-cat-titre">ギャラリー</span><span class="nav-cat-nombre">3</span></summary>
+        <ul>
+          <li><a href="../../ja/animations/"><span class="nav-cat-label">アニメーションギャラリー</span><span class="nav-cat-texte">背景コレクションのアニメーションを6つのグループで：視聴、プレビュー、MP4 でのダウンロードができます。</span></a></li>
+          <li><a href="../../ja/two-colour-gallery/"><span class="nav-cat-label">二色ギャラリー</span><span class="nav-cat-texte">軸から生まれ、立方体上で閉じる142の二色紋様。読み取り粒度、敷き詰め、書き出し。</span></a></li>
+          <li><a href="../../ja/three-colour-gallery/"><span class="nav-cat-label">三色ギャラリー</span><span class="nav-cat-texte">色合いの混合から生まれた統一紋様。紋様を選ぶと、その敷き詰めを見られます。</span></a></li>
+        </ul>
+      </details>
+      <details class="nav-cat">
+        <summary><span class="nav-cat-titre">アニメーション</span><span class="nav-cat-nombre">3</span></summary>
+        <ul>
+          <li><a href="../../ja/animations/"><span class="nav-cat-label">アニメーションギャラリー</span><span class="nav-cat-texte">背景コレクションのアニメーションを6つのグループで：視聴、プレビュー、MP4 でのダウンロードができます。</span></a></li>
+          <li><a href="../../ja/wallpapers/"><span class="nav-cat-label">パレード</span><span class="nav-cat-texte">パレードは紋様を全画面で次々に見せます。音のリズム、または調整できるタイマーで切り替わります。カテゴリーを選んで始めてください。</span></a></li>
+          <li><a href="../../ja/see-your-music/"><span class="nav-cat-label">自分の音楽を見る</span><span class="nav-cat-texte">曲、ファイル、またはマイクを選ぶと、スペクトルが音に最も近い La Livrée d’Hermès の紋様をページが探します。</span></a></li>
+        </ul>
+      </details>
+      <details class="nav-cat">
+        <summary><span class="nav-cat-titre">占いと印刷</span><span class="nav-cat-nombre">4</span></summary>
+        <ul>
+          <li><a href="../../ja/yi-king-draw/"><span class="nav-cat-label">易経の占い</span><span class="nav-cat-texte">卦をランダムに引いてその方陣を見るか、64の変化の盤を見て回れます。</span></a></li>
+          <li><a href="../../ja/360-layers/"><span class="nav-cat-label">360層</span><span class="nav-cat-texte">印刷用のレイヤーを抽出してダウンロードします。</span></a></li>
+          <li><a href="../../ja/downloads/"><span class="nav-cat-label">SVG 紋様</span><span class="nav-cat-texte">線の組み合わせ4分類の印刷用レイヤーを SVG でダウンロードします。</span></a></li>
+          <li><a href="../../ja/hexagrams/"><span class="nav-cat-label">六十四卦</span><span class="nav-cat-texte">易経の64卦：それぞれの卦辞、八卦、魔方陣。</span></a></li>
+        </ul>
+      </details>
+      <details class="nav-cat" open>
+        <summary><span class="nav-cat-titre">創作ツール</span><span class="nav-cat-nombre">8</span></summary>
+        <ul>
+          <li><a href="../../ja/create-a-pattern/"><span class="nav-cat-label">紋様をつくる</span><span class="nav-cat-texte">易経の60の像から、自分だけの織物紋様を組み立てます。</span></a></li>
+          <li><a href="../../ja/two-colour-patterns/" aria-current="page"><span class="nav-cat-label">二色紋様</span><span class="nav-cat-texte">12×12 のセルを組み立てます。6つの階層に、それぞれの族と色合いがあります。</span></a></li>
+          <li><a href="../../creation-bicolore-v2.html" hreflang="fr"><span class="nav-cat-label">二色紋様 v2<span class="lien-langue">（フランス語）</span></span><span class="nav-cat-texte">対角線の第二の分割（YA/AY）、語彙、半周期ずらしの状態。v1 のツールと並びます。</span></a></li>
+          <li><a href="../../ja/encoder/"><span class="nav-cat-label">符号化器</span><span class="nav-cat-texte">二重の参照、取っ手付き十字、ジャカードによる幾何学的ステガノグラフィ符号化。</span></a></li>
+          <li><a href="../../carter-demo.html" hreflang="fr"><span class="nav-cat-label">Carter Random<span class="lien-langue">（フランス語）</span></span><span class="nav-cat-texte">インタラクティブなデモ：鍵から導かれるグリッドと参照。</span></a></li>
+          <li><a href="../../ja/unified-patterns/"><span class="nav-cat-label">Unified Patterns</span><span class="nav-cat-texte">64卦の紋様。カスタマイズでき、高解像度でダウンロードできます。</span></a></li>
+          <li><a href="../../ja/chladni/"><span class="nav-cat-label">キマティクス</span><span class="nav-cat-texte">空間周波数があなたの出す音に最も近い敷き詰め。</span></a></li>
+          <li><a href="../../ja/tools/"><span class="nav-cat-label">ツール</span><span class="nav-cat-texte">サイトのすべてのインタラクティブなツールを一か所に。</span></a></li>
+        </ul>
+      </details>
+      <details class="nav-cat">
+        <summary><span class="nav-cat-titre">プロジェクトについて</span><span class="nav-cat-nombre">8</span></summary>
+        <ul>
+          <li><a href="../../ja/book/"><span class="nav-cat-label">論考</span><span class="nav-cat-texte">論考と各言語の翻訳版、六十四卦、用語集。</span></a></li>
+          <li><a href="../../a-propos.html" hreflang="fr"><span class="nav-cat-label">著者について<span class="lien-langue">（フランス語）</span></span><span class="nav-cat-texte">哲学・数学・応用科学の交点にある、著者とその本。</span></a></li>
+          <li><a href="../../ja/lexicon/"><span class="nav-cat-label">用語集</span><span class="nav-cat-texte">La Livrée d'Hermès を理解するための10の鍵となる概念。</span></a></li>
+          <li><a href="../../ja/documentary-profile/"><span class="nav-cat-label">資料プロフィール</span><span class="nav-cat-texte">INPI に登録された特許と63の意匠。12次方陣を対象としています。</span></a></li>
+          <li><a href="../../ja/contact/"><span class="nav-cat-label">連絡先</span><span class="nav-cat-texte">紋様や織物プリントのプロジェクト・ご依頼は著者までご連絡ください。</span></a></li>
+          <li><a href="../../ja/support/"><span class="nav-cat-label">支援する</span><span class="nav-cat-texte">La Livrée d'Hermès を好きな金額で支援できます。サイトと内容は引き続き無料です。</span></a></li>
+          <li><a href="../../ja/figures-and-sources/"><span class="nav-cat-label">数値と出典</span><span class="nav-cat-texte">サイトのすべての数値、それを再現するスクリプト、そして出力される行。</span></a></li>
+          <li><a href="../../ja/works/"><span class="nav-cat-label">研究成果</span><span class="nav-cat-texte">寄託、コード、投稿論文。いずれも日付入りで公開されています。</span></a></li>
+        </ul>
+      </details>
+    </nav>
+
+    <div class="center-logo-slot center-logo-slot-bottom">
+      <picture><source srcset="../../assets/logo-static-fixe.png" media="(prefers-reduced-motion: reduce)"><img src="../../assets/logo-static.gif" alt="La Livrée d'Hermès" width="176" height="176" loading="lazy"></picture>
+    </div>
+
+    <div class="credit-line">
+      <span>© <span id="credit-year">2026</span> Anibal Edelberto Amiot — CC BY-NC 4.0</span>
+      <span class="credit-sep">·</span>
+      <span>Claude との協働で制作</span>
+    </div>
+
+    <div class="footer-title-logo">
+      <img src="../../assets/title-logo-footer.png" alt="La Livrée d'Hermès" width="264" height="65" loading="lazy">
+    </div>
+  </div>
+<!-- @navtiles:end -->
+<!-- @footer:start — engendré depuis includes/, ne pas éditer ici (voir scripts/build-header.js) -->
+<footer class="site-footer">
+  <nav class="site-footer-nav" aria-label="フッター">
+    <a href="../../ja/">トップ</a>
+    <a href="../../ja/book/">論考</a>
+    <a href="../../ja/lexicon/">用語集</a>
+    <a href="../../ja/works/">研究成果</a>
+    <a href="../../research/" hreflang="en">研究の進捗（英語）</a>
+    <a href="../../ja/tools/">ツール</a>
+    <a href="../../ja/hexagrams/">六十四卦</a>
+    <a href="../../motifs/" hreflang="en">パターン（英語）</a>
+    <a href="../../ja/documentary-profile/">著者について</a>
+    <a href="../../ja/contact/">連絡先</a>
+    <a href="../../ja/support/">プロジェクトを支援する</a>
+  </nav>
+  <p class="site-footer-agents">
+    <a href="https://anibal-amiot.com/llms.txt">llms.txt</a>
+    · <a href="https://anibal-amiot.com/sitemap.xml">sitemap.xml</a>
+    · <a href="https://anibal-amiot.com/robots.txt">robots.txt</a>
+    · <a href="https://anibal-amiot.com/ja/figures-and-sources/">ja/figures-and-sources/</a>
+    · <a href="https://anibal-amiot.com/ja/works/">ja/works/</a>
+    · <a href="https://anibal-amiot.com/ja/lexicon/">ja/lexicon/</a>
+    · <a href="https://anibal-amiot.com/pour-les-agents.html" hreflang="fr">pour-les-agents.html</a> (FR)
+  </p>
+  <p class="site-footer-licence">
+    内容は <a href="https://creativecommons.org/licenses/by-nc/4.0/" rel="license noopener" target="_blank">CC BY-NC 4.0</a> です
+    · コードは AGPL v3、商用ライセンスは要相談
+    · <a href="https://doi.org/10.5281/zenodo.22722485" rel="noopener" target="_blank">DOI 10.5281/zenodo.22722485</a>
+    · 翻訳は AI によるものです — 訂正の連絡は<a href="../../ja/contact/">連絡先ページ</a>（フランス語）から
+    · <a href="../../licences.html" hreflang="fr">ライセンス（フランス語）</a>
+  </p>
+</footer>
+<!-- @footer:end -->
+</body>
+</html>

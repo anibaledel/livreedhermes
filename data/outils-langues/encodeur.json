@@ -12,6 +12,7 @@
    "hi": "स्टेग्नोग्राफ़िक एनकोडर — La Livrée d'Hermès",
    "de": "Steganografischer Kodierer — La Livrée d'Hermès",
    "it": "Codificatore steganografico — La Livrée d'Hermès",
+   "ja": "ステガノグラフィ符号化器 — La Livrée d'Hermès",
    "source": "SANS SOURCE ; pt : traduction IA 2026-12-18, à relire (TODO-RELECTURE.md)"
   },
   {
@@ -25,6 +26,7 @@
    "hi": "ज्यामितीय पैटर्नों द्वारा स्टेग्नोग्राफ़ी: दोहरे संदर्भ (अंख क्रॉस + जैक्वार्ड) पर आधारित ज्यामितीय एन्कोडिंग का उपकरण, La Livrée d'Hermès पर मुक्त पहुँच में।",
    "de": "Steganografie durch geometrische Muster: Werkzeug zur geometrischen Kodierung mit doppeltem Referenten (Henkelkreuz + Jacquard), frei zugänglich auf La Livrée d'Hermès.",
    "it": "Steganografia tramite motivi geometrici: strumento di codifica geometrica a doppio referente (croce ansata + Jacquard), ad accesso libero su La Livrée d'Hermès.",
+   "ja": "幾何学紋様によるステガノグラフィ：二重の参照（取っ手付き十字 + Jacquard）による幾何学的符号化の道具。La Livrée d'Hermès で自由に使えます。",
    "source": "SANS SOURCE ; pt : traduction IA 2026-12-18, à relire (TODO-RELECTURE.md)"
   },
   {
@@ -38,6 +40,7 @@
    "hi": "\"name\": \"स्टेग्नोग्राफ़िक एनकोडर\",",
    "de": "\"name\": \"Steganografischer Kodierer\",",
    "it": "\"name\": \"Codificatore steganografico\",",
+   "ja": "\"name\": \"ステガノグラフィ符号化器\",",
    "source": "SANS SOURCE ; pt : traduction IA 2026-12-18, à relire (TODO-RELECTURE.md)"
   },
   {
@@ -51,6 +54,7 @@
    "hi": "\"name\": \"एनकोडर\", \"item\"",
    "de": "\"name\": \"Kodierer\", \"item\"",
    "it": "\"name\": \"Codificatore\", \"item\"",
+   "ja": "\"name\": \"符号化器\", \"item\"",
    "source": "nav-tiles (encodeur, label) : scripts/nav-tiles.js pour en, nav-tiles-libelles.js pour es et th ; pt : traduction IA 2026-12-18, à relire (TODO-RELECTURE.md)"
   },
   {
@@ -64,6 +68,7 @@
    "hi": "<span aria-current=\"page\">एनकोडर</span>",
    "de": "<span aria-current=\"page\">Kodierer</span>",
    "it": "<span aria-current=\"page\">Codificatore</span>",
+   "ja": "<span aria-current=\"page\">符号化器</span>",
    "source": "nav-tiles (encodeur, label) : scripts/nav-tiles.js pour en, nav-tiles-libelles.js pour es et th ; pt : traduction IA 2026-12-18, à relire (TODO-RELECTURE.md)"
   },
   {
@@ -77,6 +82,7 @@
    "hi": "<h1>स्टेग्नोग्राफ़िक एनकोडर</h1>",
    "de": "<h1>Steganografischer Kodierer</h1>",
    "it": "<h1>Codificatore steganografico</h1>",
+   "ja": "<h1>ステガノグラフィ符号化器</h1>",
    "source": "SANS SOURCE ; pt : traduction IA 2026-12-18, à relire (TODO-RELECTURE.md)"
   },
   {
@@ -90,6 +96,7 @@
    "hi": "संख्याओं के ग्रिड में संदेश छिपाएँ — दोहरा संदर्भ: अंख क्रॉस + जैक्वार्ड",
    "de": "Verstecken Sie eine Nachricht in einem Zahlenraster — doppelter Referent Henkelkreuz + Jacquard",
    "it": "Nascondi un messaggio in una griglia di numeri — doppio referente croce ansata + Jacquard",
+   "ja": "数の格子にメッセージを隠す — 二重の参照：取っ手付き十字 + Jacquard",
    "source": "SANS SOURCE ; pt : traduction IA 2026-12-18, à relire (TODO-RELECTURE.md)"
   },
   {
@@ -103,6 +110,7 @@
    "hi": "<a href=\"carter-demo.html\" style=\"color:var(--gold);text-decoration-color:rgba(201,161,90,.45);text-underline-offset:3px;\">Carter Random का संवादात्मक डेमो देखें</a> — ग्रिड का दृश्यांकन (कुंजी से व्युत्पन्न संदर्भ), मुक्त पहुँच में",
    "de": "<a href=\"carter-demo.html\" style=\"color:var(--gold);text-decoration-color:rgba(201,161,90,.45);text-underline-offset:3px;\">Die interaktive Carter-Random-Demo ansehen</a> — Visualisierung des Rasters (aus dem Schlüssel abgeleitete Referenten), frei zugänglich",
    "it": "<a href=\"carter-demo.html\" style=\"color:var(--gold);text-decoration-color:rgba(201,161,90,.45);text-underline-offset:3px;\">Vedi la demo interattiva Carter Random</a> — visualizzazione della griglia (referenti derivati dalla chiave), ad accesso libero",
+   "ja": "<a href=\"carter-demo.html\" style=\"color:var(--gold);text-decoration-color:rgba(201,161,90,.45);text-underline-offset:3px;\">Carter Random のインタラクティブなデモを見る</a> — 格子の可視化（鍵から導かれる参照）、自由に利用可能",
    "source": "SANS SOURCE ; pt : traduction IA 2026-12-18, à relire (TODO-RELECTURE.md)"
   },
   {
@@ -116,6 +124,7 @@
    "hi": "<p id=\"encLoading\">संदर्भ लोड हो रहे हैं…</p>",
    "de": "<p id=\"encLoading\">Referenten werden geladen…</p>",
    "it": "<p id=\"encLoading\">Caricamento dei referenti…</p>",
+   "ja": "<p id=\"encLoading\">参照を読み込み中…</p>",
    "source": "SANS SOURCE ; pt : traduction IA 2026-12-18, à relire (TODO-RELECTURE.md)"
   },
   {
@@ -129,6 +138,7 @@
    "hi": "<button type=\"button\" class=\"active\" data-tab=\"demo\">⚡ डेमो</button>",
    "de": "<button type=\"button\" class=\"active\" data-tab=\"demo\">⚡ Demo</button>",
    "it": "<button type=\"button\" class=\"active\" data-tab=\"demo\">⚡ Demo</button>",
+   "ja": "<button type=\"button\" class=\"active\" data-tab=\"demo\">⚡ デモ</button>",
    "source": "SANS SOURCE ; pt : traduction IA 2026-12-18, à relire (TODO-RELECTURE.md)"
   },
   {
@@ -142,6 +152,7 @@
    "hi": "<button type=\"button\" data-tab=\"exchange\">🔑 Exchange</button>",
    "de": "<button type=\"button\" data-tab=\"exchange\">🔑 Exchange</button>",
    "it": "<button type=\"button\" data-tab=\"exchange\">🔑 Exchange</button>",
+   "ja": "<button type=\"button\" data-tab=\"exchange\">🔑 Exchange</button>",
    "source": "SANS SOURCE ; pt : traduction IA 2026-12-18, à relire (TODO-RELECTURE.md)"
   },
   {
@@ -155,6 +166,7 @@
    "hi": "<button type=\"button\" data-tab=\"encoder\">📨 संदेश</button>",
    "de": "<button type=\"button\" data-tab=\"encoder\">📨 Nachricht</button>",
    "it": "<button type=\"button\" data-tab=\"encoder\">📨 Messaggio</button>",
+   "ja": "<button type=\"button\" data-tab=\"encoder\">📨 メッセージ</button>",
    "source": "SANS SOURCE ; pt : traduction IA 2026-12-18, à relire (TODO-RELECTURE.md)"
   },
   {
@@ -168,6 +180,7 @@
    "hi": "<button type=\"button\" data-tab=\"decoder\">🔓 डिक्रिप्ट</button>",
    "de": "<button type=\"button\" data-tab=\"decoder\">🔓 Entschlüsseln</button>",
    "it": "<button type=\"button\" data-tab=\"decoder\">🔓 Decifra</button>",
+   "ja": "<button type=\"button\" data-tab=\"decoder\">🔓 復号</button>",
    "source": "SANS SOURCE ; pt : traduction IA 2026-12-18, à relire (TODO-RELECTURE.md)"
   },
   {
@@ -181,6 +194,7 @@
    "hi": "<button type=\"button\" data-tab=\"vault\">💾 Vault</button>",
    "de": "<button type=\"button\" data-tab=\"vault\">💾 Vault</button>",
    "it": "<button type=\"button\" data-tab=\"vault\">💾 Vault</button>",
+   "ja": "<button type=\"button\" data-tab=\"vault\">💾 Vault</button>",
    "source": "SANS SOURCE ; pt : traduction IA 2026-12-18, à relire (TODO-RELECTURE.md)"
   },
   {
@@ -194,6 +208,7 @@
    "hi": "<button type=\"button\" data-tab=\"disk\">🔒 एन्क्रिप्शन</button>",
    "de": "<button type=\"button\" data-tab=\"disk\">🔒 Verschlüsselung</button>",
    "it": "<button type=\"button\" data-tab=\"disk\">🔒 Cifratura</button>",
+   "ja": "<button type=\"button\" data-tab=\"disk\">🔒 暗号化</button>",
    "source": "SANS SOURCE ; pt : traduction IA 2026-12-18, à relire (TODO-RELECTURE.md)"
   },
   {
@@ -207,6 +222,7 @@
    "hi": "<button type=\"button\" data-tab=\"referents\">📐 संदर्भ</button>",
    "de": "<button type=\"button\" data-tab=\"referents\">📐 Referenten</button>",
    "it": "<button type=\"button\" data-tab=\"referents\">📐 Referenti</button>",
+   "ja": "<button type=\"button\" data-tab=\"referents\">📐 参照</button>",
    "source": "SANS SOURCE ; pt : traduction IA 2026-12-18, à relire (TODO-RELECTURE.md)"
   },
   {
@@ -220,6 +236,7 @@
    "hi": "<button type=\"button\" data-tab=\"about\">📖 परिचय</button>",
    "de": "<button type=\"button\" data-tab=\"about\">📖 Über</button>",
    "it": "<button type=\"button\" data-tab=\"about\">📖 Informazioni</button>",
+   "ja": "<button type=\"button\" data-tab=\"about\">📖 概要</button>",
    "source": "SANS SOURCE ; pt : traduction IA 2026-12-18, à relire (TODO-RELECTURE.md)"
   },
   {
@@ -233,6 +250,7 @@
    "hi": "प्रदर्शन: संदेश ANIBALAMIOTX",
    "de": "Demonstration: Nachricht ANIBALAMIOTX",
    "it": "Dimostrazione: messaggio ANIBALAMIOTX",
+   "ja": "デモ：メッセージ ANIBALAMIOTX",
    "source": "SANS SOURCE ; pt : traduction IA 2026-12-18, à relire (TODO-RELECTURE.md)"
   },
   {
@@ -246,6 +264,7 @@
    "hi": "<b>ANIBALAMIOTX</b> को पहले XChaCha20-Poly1305 (256-बिट मास्टर कुंजी) से एन्क्रिप्ट किया जाता है, फिर सिफ़रटेक्स्ट को उन ब्लॉकों में बाँटा जाता है जिन्हें एक ही कुंजी 90×90 ग्रिड में «संदेश» ठहराती है — शेष अप्रभेद्य शोर है, उन «संरचित» ब्लॉकों समेत जो कुंजी के बिना «संदेश» ब्लॉकों से सांख्यिकीय रूप से समान हैं। गोपनीयता एन्क्रिप्शन से आती है; ज्यामिति केवल यह छिपाती है कि सिफ़रटेक्स्ट कहाँ है।",
    "de": "<b>ANIBALAMIOTX</b> wird zunächst mit XChaCha20-Poly1305 (256-Bit-Hauptschlüssel) verschlüsselt, dann wird der Geheimtext auf die Blöcke verteilt, die ein und derselbe Schlüssel in einem 90×90-Raster als «Nachricht» bestimmt — der Rest ist ununterscheidbares Rauschen, auch die «strukturierten» Blöcke, die ohne den Schlüssel statistisch mit den «Nachrichten»-Blöcken identisch sind. Die Vertraulichkeit kommt von der Verschlüsselung, die Geometrie verbirgt nur, wo der Geheimtext liegt.",
    "it": "<b>ANIBALAMIOTX</b> viene dapprima cifrato con XChaCha20-Poly1305 (chiave maestra a 256 bit), poi il testo cifrato è ripartito sui blocchi che una sola e stessa chiave designa come «messaggio» in una griglia 90×90 — il resto è rumore indistinguibile, compresi i blocchi «strutturati», statisticamente identici ai blocchi «messaggio» senza la chiave. La riservatezza viene dalla cifratura, la geometria si limita a nascondere dove si trova il testo cifrato.",
+   "ja": "<b>ANIBALAMIOTX</b> はまず XChaCha20-Poly1305（256 ビットのマスター鍵）で暗号化され、その暗号文は、一つの同じ鍵が 90×90 の格子で「メッセージ」と指定するブロックに分配されます — 残りは区別のつかないノイズで、鍵がなければ「メッセージ」ブロックと統計的に同一の「構造化」ブロックも含みます。機密性は暗号化から生まれ、幾何学は暗号文の在りかを隠すだけです。",
    "source": "SANS SOURCE ; pt : traduction IA 2026-12-18, à relire (TODO-RELECTURE.md)"
   },
   {
@@ -259,6 +278,7 @@
    "hi": "<button type=\"button\" class=\"enc-btn\" id=\"btnRunDemo\">प्रदर्शन चलाएँ</button>",
    "de": "<button type=\"button\" class=\"enc-btn\" id=\"btnRunDemo\">Demonstration starten</button>",
    "it": "<button type=\"button\" class=\"enc-btn\" id=\"btnRunDemo\">Avvia la dimostrazione</button>",
+   "ja": "<button type=\"button\" class=\"enc-btn\" id=\"btnRunDemo\">デモを実行</button>",
    "source": "SANS SOURCE ; pt : traduction IA 2026-12-18, à relire (TODO-RELECTURE.md)"
   },
   {
@@ -272,6 +292,7 @@
    "hi": "कुंजी विनिमय — प्रमाणित X25519 (तिहरा DH)",
    "de": "Schlüsselaustausch — authentifiziertes X25519 (Dreifach-DH)",
    "it": "Scambio di chiavi — X25519 autenticato (triplo DH)",
+   "ja": "鍵交換 — 認証付き X25519（三重 DH）",
    "source": "SANS SOURCE ; pt : traduction IA 2026-12-18, à relire (TODO-RELECTURE.md)"
   },
   {
@@ -285,6 +306,7 @@
    "hi": "दो संवादी बिना कोई रहस्य भेजे एक ही सत्र व्युत्पन्न करते हैं। व्युत्पत्ति में तीन Diffie-Hellman आते हैं: forward secrecy के लिए अस्थायी × अस्थायी, फिर हर ओर से अस्थायी × पहचान, जो दीर्घकालिक पहचानों को सत्र से बाँधता है। जो रिले अपनी अस्थायी कुंजियाँ बदल दे उसके पास दोनों निजी पहचानों में से कोई नहीं होती: वह कुंजी की गणना नहीं कर सकता। Python CLI वाला ही प्रोटोकॉल — यहाँ व्युत्पन्न सत्र और <code>secu-box exchange</code> से व्युत्पन्न सत्र एक ही कुंजी पर पहुँचते हैं।",
    "de": "Zwei Gesprächspartner leiten dieselbe Sitzung ab, ohne ein Geheimnis zu übertragen. Drei Diffie-Hellman gehen in die Ableitung ein: flüchtig × flüchtig für die Forward Secrecy, dann flüchtig × Identität auf jeder Seite, was die langfristigen Identitäten an die Sitzung bindet. Ein Relais, das seine eigenen flüchtigen Schlüssel einschiebt, besitzt keine der beiden privaten Identitäten: Es kann den Schlüssel nicht berechnen. Dasselbe Protokoll wie die Python-CLI — eine hier abgeleitete Sitzung und eine durch <code>secu-box exchange</code> abgeleitete Sitzung führen zum selben Schlüssel.",
    "it": "Due interlocutori derivano la stessa sessione senza trasmettere alcun segreto. Tre Diffie-Hellman entrano nella derivazione: effimero × effimero per la forward secrecy, poi effimero × identità da ciascun lato, il che lega le identità a lungo termine alla sessione. Un relay che sostituisce le proprie chiavi effimere non possiede nessuna delle due identità private: non può calcolare la chiave. Stesso protocollo della CLI Python — una sessione derivata qui e una sessione derivata da <code>secu-box exchange</code> approdano alla stessa chiave.",
+   "ja": "二人の相手は、秘密を送ることなく同じセッションを導きます。三つの Diffie-Hellman が導出に入ります：前方秘匿性のための一時 × 一時、さらに各側の一時 × アイデンティティで、これが長期のアイデンティティをセッションに結びつけます。自らの一時鍵を差し込む中継者は、二つの秘密のアイデンティティのどちらも持たないため、鍵を計算できません。Python の CLI と同じプロトコル — ここで導いたセッションと <code>secu-box exchange</code> で導いたセッションは、同じ鍵に行き着きます。",
    "source": "SANS SOURCE ; pt : traduction IA 2026-12-18, à relire (TODO-RELECTURE.md)"
   },
   {
@@ -298,6 +320,7 @@
    "hi": "<b>आपकी रक्षा क्या करता है:</b> अलग माध्यम (वॉइस कॉल, भेंट) से उस पहचान-फ़िंगरप्रिंट का सत्यापन जिसे आपके संवादी का offer घोषित करता है। उसके बिना, आपके संवादी को ऐसे रिले से अलग करने वाला कुछ नहीं जो अपनी पहचान के साथ प्रस्तुत हो। व्युत्पत्ति के बाद दिखाई गई प्रमाणन-शृंखला, यदि फ़िंगरप्रिंट पहले नहीं मिलाया जा सका, तो सहायक के रूप में उपलब्ध रहती है।<br><br>\n              <b>आपकी पहचान के बारे में:</b> उसकी निजी कुंजी इस ब्राउज़र में उस रूप में रखी जाती है जिसे पृष्ठ का कोड पढ़ नहीं सकता — वह केवल उसका उपयोग व्युत्पत्ति के लिए कर सकता है। बदले में: उसका न बैकअप लिया जा सकता है, न किसी अन्य ब्राउज़र में ले जाया जा सकता है। साइट-डेटा मिटाने से वह, आपके संवादियों के जाने फ़िंगरप्रिंट सहित, सदा के लिए नष्ट हो जाती है। Python CLI की पहचान भी यहाँ आयात नहीं की जा सकती: हर पक्ष अपनी रखता है, जो दोनों के संवाद में बाधा नहीं।",
    "de": "<b>Was Sie schützt:</b> die Überprüfung des Identitäts-Fingerprints, den das Offer Ihres Gesprächspartners ankündigt, über einen getrennten Kanal (Sprachanruf, Treffen). Ohne sie unterscheidet nichts Ihren Gesprächspartner von einem Relais, das sich mit seiner eigenen Identität vorstellt. Die nach der Ableitung angezeigte Authentifizierungskette bleibt als Notbehelf verfügbar, falls der Fingerprint vorher nicht abgeglichen werden konnte.<br><br>\n              <b>Zu Ihrer Identität:</b> Ihr privater Schlüssel wird in diesem Browser in einer Form aufbewahrt, die der Code der Seite nicht lesen kann — er kann ihn nur zum Ableiten benutzen. Gegenleistung: Er kann weder gesichert noch in einen anderen Browser verschoben werden. Das Löschen der Websitedaten zerstört ihn endgültig, samt dem Fingerprint, den Ihre Gesprächspartner kennen. Auch eine Identität der Python-CLI lässt sich hier nicht importieren: Jede Seite behält ihre eigene, was die beiden nicht am Austausch hindert.",
    "it": "<b>Che cosa ti protegge:</b> la verifica, tramite un canale separato (chiamata vocale, incontro), del fingerprint di identità che l'offer del tuo interlocutore annuncia. Senza di essa, nulla distingue il tuo interlocutore da un relay che si presentasse con la propria identità. La stringa di autenticazione mostrata dopo la derivazione resta disponibile come ripiego, se il fingerprint non ha potuto essere confrontato prima.<br><br>\n              <b>Sulla tua identità:</b> la sua chiave privata è conservata in questo browser in una forma che il codice della pagina non può leggere — può solo servirsene per derivare. Contropartita: non può essere né salvata né spostata in un altro browser. Cancellare i dati del sito la distrugge definitivamente, insieme al fingerprint che i tuoi interlocutori conoscono. Anche un'identità della CLI Python non può essere importata qui: ciascun lato tiene la propria, il che non impedisce ai due di dialogare.",
+   "ja": "<b>あなたを守るもの：</b>相手の offer が告げるアイデンティティのフィンガープリントを、別の経路（音声通話、対面）で確認すること。それがなければ、相手と、自らのアイデンティティを名乗る中継者を区別するものは何もありません。導出後に表示される認証文字列は、フィンガープリントを事前に照合できなかった場合の予備として使えます。<br><br>\n              <b>あなたのアイデンティティについて：</b>その秘密鍵は、ページのコードが読めない形でこのブラウザに保存され、導出に使うことしかできません。その代償として、バックアップも別のブラウザへの移動もできません。サイトのデータを消去すると、相手が知っているフィンガープリントごと、完全に失われます。Python の CLI のアイデンティティもここにはインポートできません：各側が自分のものを保持しますが、それでも二人は対話できます。",
    "source": "SANS SOURCE ; pt : traduction IA 2026-12-18, à relire (TODO-RELECTURE.md)"
   },
   {
@@ -311,6 +334,7 @@
    "hi": "चरण 0 — आपकी पहचान",
    "de": "Schritt 0 — Ihre Identität",
    "it": "Passo 0 — La tua identità",
+   "ja": "手順 0 — あなたのアイデンティティ",
    "source": "SANS SOURCE ; pt : traduction IA 2026-12-18, à relire (TODO-RELECTURE.md)"
   },
   {
@@ -324,6 +348,7 @@
    "hi": "<div id=\"sc-identity-box\" class=\"enc-info-box\">लोड हो रहा है…</div>",
    "de": "<div id=\"sc-identity-box\" class=\"enc-info-box\">Wird geladen…</div>",
    "it": "<div id=\"sc-identity-box\" class=\"enc-info-box\">Caricamento…</div>",
+   "ja": "<div id=\"sc-identity-box\" class=\"enc-info-box\">読み込み中…</div>",
    "source": "SANS SOURCE ; pt : traduction IA 2026-12-18, à relire (TODO-RELECTURE.md)"
   },
   {
@@ -337,6 +362,7 @@
    "hi": "<button type=\"button\" class=\"enc-btn\" id=\"btnScCreateIdentity\" hidden>मेरी पहचान बनाएँ</button>",
    "de": "<button type=\"button\" class=\"enc-btn\" id=\"btnScCreateIdentity\" hidden>Meine Identität erstellen</button>",
    "it": "<button type=\"button\" class=\"enc-btn\" id=\"btnScCreateIdentity\" hidden>Crea la mia identità</button>",
+   "ja": "<button type=\"button\" class=\"enc-btn\" id=\"btnScCreateIdentity\" hidden>アイデンティティを作成</button>",
    "source": "SANS SOURCE ; pt : traduction IA 2026-12-18, à relire (TODO-RELECTURE.md)"
   },
   {
@@ -350,6 +376,7 @@
    "hi": "चरण 1 — आपका offer",
    "de": "Schritt 1 — Ihr Offer",
    "it": "Passo 1 — Il tuo offer",
+   "ja": "手順 1 — あなたの offer",
    "source": "SANS SOURCE ; pt : traduction IA 2026-12-18, à relire (TODO-RELECTURE.md)"
   },
   {
@@ -363,6 +390,7 @@
    "hi": "<button type=\"button\" class=\"enc-btn\" id=\"btnScGenerate\">मेरा offer बनाएँ</button>",
    "de": "<button type=\"button\" class=\"enc-btn\" id=\"btnScGenerate\">Mein Offer erzeugen</button>",
    "it": "<button type=\"button\" class=\"enc-btn\" id=\"btnScGenerate\">Genera il mio offer</button>",
+   "ja": "<button type=\"button\" class=\"enc-btn\" id=\"btnScGenerate\">offer を生成</button>",
    "source": "SANS SOURCE ; pt : traduction IA 2026-12-18, à relire (TODO-RELECTURE.md)"
   },
   {
@@ -376,6 +404,7 @@
    "hi": "मेरा offer — पहचान ‖ अस्थायी, 128 hex अक्षर (अपने संवादी को भेजें)",
    "de": "Mein Offer — Identität ‖ flüchtig, 128 Hex-Zeichen (an Ihren Gesprächspartner zu senden)",
    "it": "Il mio offer — identità ‖ effimera, 128 caratteri hex (da inviare al tuo interlocutore)",
+   "ja": "私の offer — アイデンティティ ‖ 一時、16 進 128 文字（相手に送る）",
    "source": "SANS SOURCE ; pt : traduction IA 2026-12-18, à relire (TODO-RELECTURE.md)"
   },
   {
@@ -389,6 +418,7 @@
    "hi": "<button type=\"button\" class=\"enc-btn secondary\" id=\"btnScCopyPub\">कॉपी करें</button>",
    "de": "<button type=\"button\" class=\"enc-btn secondary\" id=\"btnScCopyPub\">Kopieren</button>",
    "it": "<button type=\"button\" class=\"enc-btn secondary\" id=\"btnScCopyPub\">Copia</button>",
+   "ja": "<button type=\"button\" class=\"enc-btn secondary\" id=\"btnScCopyPub\">コピー</button>",
    "source": "SANS SOURCE ; pt : traduction IA 2026-12-18, à relire (TODO-RELECTURE.md)"
   },
   {
@@ -402,6 +432,7 @@
    "hi": "चरण 2 — आपके संवादी का offer",
    "de": "Schritt 2 — Offer Ihres Gesprächspartners",
    "it": "Passo 2 — Offer del tuo interlocutore",
+   "ja": "手順 2 — 相手の offer",
    "source": "SANS SOURCE ; pt : traduction IA 2026-12-18, à relire (TODO-RELECTURE.md)"
   },
   {
@@ -415,6 +446,7 @@
    "hi": "प्राप्त offer (128 hex अक्षर)",
    "de": "Empfangenes Offer (128 Hex-Zeichen)",
    "it": "Offer ricevuto (128 caratteri hex)",
+   "ja": "受け取った offer（16 進 128 文字）",
    "source": "SANS SOURCE ; pt : traduction IA 2026-12-18, à relire (TODO-RELECTURE.md)"
   },
   {
@@ -428,6 +460,7 @@
    "hi": "<button type=\"button\" class=\"enc-btn\" id=\"btnScDerive\">सत्र व्युत्पन्न करें</button>",
    "de": "<button type=\"button\" class=\"enc-btn\" id=\"btnScDerive\">Sitzung ableiten</button>",
    "it": "<button type=\"button\" class=\"enc-btn\" id=\"btnScDerive\">Deriva la sessione</button>",
+   "ja": "<button type=\"button\" class=\"enc-btn\" id=\"btnScDerive\">セッションを導出</button>",
    "source": "SANS SOURCE ; pt : traduction IA 2026-12-18, à relire (TODO-RELECTURE.md)"
   },
   {
@@ -441,6 +474,7 @@
    "hi": "सत्र-कुंजियाँ आपके ब्राउज़र (localStorage) में रखी जाती हैं। इतिहास मिटाना या निजी ब्राउज़िंग उन्हें हटा देता है। सर्वर को कोई डेटा नहीं भेजा जाता।",
    "de": "Die Sitzungsschlüssel werden in Ihrem Browser gespeichert (localStorage). Das Löschen des Verlaufs oder die Nutzung des privaten Modus entfernt sie. Es werden keine Daten an den Server gesendet.",
    "it": "Le chiavi di sessione sono memorizzate nel tuo browser (localStorage). Cancellare la cronologia o usare la navigazione privata le elimina. Nessun dato viene inviato al server.",
+   "ja": "セッション鍵はあなたのブラウザ（localStorage）に保存されます。履歴を消去するかプライベートブラウズを使うと削除されます。サーバーには何も送信されません。",
    "source": "SANS SOURCE ; pt : traduction IA 2026-12-18, à relire (TODO-RELECTURE.md)"
   },
   {
@@ -454,6 +488,7 @@
    "hi": "<h2>सक्रिय सत्र</h2>",
    "de": "<h2>Aktive Sitzung</h2>",
    "it": "<h2>Sessione attiva</h2>",
+   "ja": "<h2>有効なセッション</h2>",
    "source": "SANS SOURCE ; pt : traduction IA 2026-12-18, à relire (TODO-RELECTURE.md)"
   },
   {
@@ -467,6 +502,7 @@
    "hi": "कोई सक्रिय सत्र नहीं। ऊपर सत्र व्युत्पन्न करें, या स्वतंत्र रूप से बनी कुंजियों के साथ «संदेश/डिक्रिप्ट» टैब का उपयोग करें।",
    "de": "Keine aktive Sitzung. Leiten Sie oben eine Sitzung ab oder nutzen Sie die Reiter Nachricht/Entschlüsseln mit frei erzeugten Schlüsseln.",
    "it": "Nessuna sessione attiva. Deriva una sessione qui sopra, oppure usa le schede Messaggio/Decifra con chiavi generate liberamente.",
+   "ja": "有効なセッションはありません。上でセッションを導出するか、メッセージ／復号のタブで自由に生成した鍵を使ってください。",
    "source": "SANS SOURCE ; pt : traduction IA 2026-12-18, à relire (TODO-RELECTURE.md)"
   },
   {
@@ -480,6 +516,7 @@
    "hi": "<button type=\"button\" class=\"enc-btn secondary\" id=\"btnScClearSession\" hidden>सत्र मिटाएँ</button>",
    "de": "<button type=\"button\" class=\"enc-btn secondary\" id=\"btnScClearSession\" hidden>Sitzung löschen</button>",
    "it": "<button type=\"button\" class=\"enc-btn secondary\" id=\"btnScClearSession\" hidden>Cancella la sessione</button>",
+   "ja": "<button type=\"button\" class=\"enc-btn secondary\" id=\"btnScClearSession\" hidden>セッションを消去</button>",
    "source": "SANS SOURCE ; pt : traduction IA 2026-12-18, à relire (TODO-RELECTURE.md)"
   },
   {
@@ -493,6 +530,7 @@
    "hi": "सक्रिय सत्र के साथ भेजें",
    "de": "Mit der aktiven Sitzung senden",
    "it": "Invia con la sessione attiva",
+   "ja": "有効なセッションで送信",
    "source": "SANS SOURCE ; pt : traduction IA 2026-12-18, à relire (TODO-RELECTURE.md)"
   },
   {
@@ -506,6 +544,7 @@
    "hi": "कोई सक्रिय सत्र नहीं (Exchange टैब) — नीचे स्वतंत्र रूप से बनी कुंजियों के साथ एन्कोड करें।",
    "de": "Keine aktive Sitzung (Reiter Exchange) — unten wird mit frei erzeugten Schlüsseln kodiert.",
    "it": "Nessuna sessione attiva (scheda Exchange) — codifica qui sotto con chiavi generate liberamente.",
+   "ja": "有効なセッションはありません（Exchange タブ）— 下では自由に生成した鍵で符号化します。",
    "source": "SANS SOURCE ; pt : traduction IA 2026-12-18, à relire (TODO-RELECTURE.md)"
   },
   {
@@ -519,6 +558,7 @@
    "hi": "<label class=\"enc-label\" for=\"enc-session-message\">भेजने का संदेश</label>",
    "de": "<label class=\"enc-label\" for=\"enc-session-message\">Zu sendende Nachricht</label>",
    "it": "<label class=\"enc-label\" for=\"enc-session-message\">Messaggio da inviare</label>",
+   "ja": "<label class=\"enc-label\" for=\"enc-session-message\">送るメッセージ</label>",
    "source": "SANS SOURCE ; pt : traduction IA 2026-12-18, à relire (TODO-RELECTURE.md)"
   },
   {
@@ -532,6 +572,7 @@
    "hi": "ग्रिड एन्कोड करें और डाउनलोड करें",
    "de": "Das Raster kodieren und herunterladen",
    "it": "Codifica e scarica la griglia",
+   "ja": "格子を符号化してダウンロード",
    "source": "SANS SOURCE ; pt : traduction IA 2026-12-18, à relire (TODO-RELECTURE.md)"
   },
   {
@@ -545,6 +586,7 @@
    "hi": "संदेश एन्कोड करें (स्वतंत्र कुंजी)",
    "de": "Eine Nachricht kodieren (freier Schlüssel)",
    "it": "Codificare un messaggio (chiave libera)",
+   "ja": "メッセージを符号化（自由な鍵）",
    "source": "SANS SOURCE ; pt : traduction IA 2026-12-18, à relire (TODO-RELECTURE.md)"
   },
   {
@@ -558,6 +600,7 @@
    "hi": "<label class=\"enc-label\" for=\"enc-message\">एन्कोड करने का संदेश</label>",
    "de": "<label class=\"enc-label\" for=\"enc-message\">Zu kodierende Nachricht</label>",
    "it": "<label class=\"enc-label\" for=\"enc-message\">Messaggio da codificare</label>",
+   "ja": "<label class=\"enc-label\" for=\"enc-message\">符号化するメッセージ</label>",
    "source": "SANS SOURCE ; pt : traduction IA 2026-12-18, à relire (TODO-RELECTURE.md)"
   },
   {
@@ -571,6 +614,7 @@
    "hi": "<label class=\"enc-label\" for=\"enc-variant\">प्रकार</label>",
    "de": "<label class=\"enc-label\" for=\"enc-variant\">Variante</label>",
    "it": "<label class=\"enc-label\" for=\"enc-variant\">Variante</label>",
+   "ja": "<label class=\"enc-label\" for=\"enc-variant\">バリアント</label>",
    "source": "SANS SOURCE ; pt : traduction IA 2026-12-18, à relire (TODO-RELECTURE.md)"
   },
   {
@@ -584,6 +628,7 @@
    "hi": "<button type=\"button\" class=\"enc-btn\" id=\"btnEncode\">एन्कोड करें</button>",
    "de": "<button type=\"button\" class=\"enc-btn\" id=\"btnEncode\">Kodieren</button>",
    "it": "<button type=\"button\" class=\"enc-btn\" id=\"btnEncode\">Codifica</button>",
+   "ja": "<button type=\"button\" class=\"enc-btn\" id=\"btnEncode\">符号化</button>",
    "source": "SANS SOURCE ; pt : traduction IA 2026-12-18, à relire (TODO-RELECTURE.md)"
   },
   {
@@ -597,6 +642,7 @@
    "hi": "<label class=\"enc-label\" for=\"enc-key1\">Carter मास्टर कुंजी</label>",
    "de": "<label class=\"enc-label\" for=\"enc-key1\">Carter-Hauptschlüssel</label>",
    "it": "<label class=\"enc-label\" for=\"enc-key1\">Chiave maestra Carter</label>",
+   "ja": "<label class=\"enc-label\" for=\"enc-key1\">Carter マスター鍵</label>",
    "source": "SANS SOURCE ; pt : traduction IA 2026-12-18, à relire (TODO-RELECTURE.md)"
   },
   {
@@ -610,6 +656,7 @@
    "hi": "एन्कोड किया ग्रिड (CSV, पूर्वावलोकन)",
    "de": "Kodiertes Raster (CSV, Vorschau)",
    "it": "Griglia codificata (CSV, anteprima)",
+   "ja": "符号化された格子（CSV、プレビュー）",
    "source": "SANS SOURCE ; pt : traduction IA 2026-12-18, à relire (TODO-RELECTURE.md)"
   },
   {
@@ -623,6 +670,7 @@
    "hi": "⬇ CSV ग्रिड डाउनलोड करें",
    "de": "⬇ Das CSV-Raster herunterladen",
    "it": "⬇ Scarica la griglia CSV",
+   "ja": "⬇ CSV の格子をダウンロード",
    "source": "SANS SOURCE ; pt : traduction IA 2026-12-18, à relire (TODO-RELECTURE.md)"
   },
   {
@@ -636,6 +684,7 @@
    "hi": "Carter ग्रिड (कुंजी से व्युत्पन्न व्याकरण)",
    "de": "Carter-Raster (aus dem Schlüssel abgeleitete Grammatik)",
    "it": "Griglia Carter (grammatica derivata dalla chiave)",
+   "ja": "Carter の格子（鍵から導かれる文法）",
    "source": "SANS SOURCE ; pt : traduction IA 2026-12-18, à relire (TODO-RELECTURE.md)"
   },
   {
@@ -649,6 +698,7 @@
    "hi": "एक ही पासफ़्रेज़ HKDF-SHA256 से एन्क्रिप्शन-कुंजी और ग्रिड का व्याकरण (भूमिका — शुद्ध / संरचित / संदेश — और उसके हर ब्लॉक का रूप) व्युत्पन्न करता है — कुंजी के बाहर कोई स्थापन संग्रहीत नहीं होता। «संरचित» और «संदेश» ब्लॉक उसके बिना सांख्यिकीय रूप से अप्रभेद्य हैं। हर एन्कोडिंग एक यादृच्छिक <b>नमक</b> निकालती है, जो बाद में दिखाया जाता है: उसे पासफ़्रेज़ के साथ भेजें। वह रहस्य नहीं है और CSV में नहीं आता, पर उसके बिना ग्रिड बंद रहता है — और वही रोकता है कि सामान्य पासफ़्रेज़ों पर पहले से परिकलित तालिका सब उपयोगकर्ताओं के ग्रिड एक साथ खोल दे।",
    "de": "Eine einzige Passphrase leitet per HKDF-SHA256 den Verschlüsselungsschlüssel und die Grammatik des Rasters ab (Rolle — rein / strukturiert / Nachricht — und Form jedes seiner Blöcke) — außerhalb des Schlüssels wird keine Platzierung gespeichert. Die «strukturierten» und die «Nachrichten»-Blöcke sind ohne ihn statistisch ununterscheidbar. Jede Kodierung zieht ein zufälliges <b>Salz</b>, das hinterher angezeigt wird: Geben Sie es zusammen mit der Passphrase weiter. Es ist nicht geheim und steht nicht im CSV, aber ohne es bleibt das Raster verschlossen — und es verhindert, dass eine vorberechnete Tabelle gängiger Passphrasen die Raster aller Nutzer auf einmal öffnet.",
    "it": "Una sola passphrase deriva, tramite HKDF-SHA256, la chiave di cifratura e la grammatica della griglia (ruolo — puro / strutturato / messaggio — e forma di ciascuno dei suoi blocchi) — nessun posizionamento è memorizzato al di fuori della chiave. I blocchi «strutturati» e «messaggio» sono statisticamente indistinguibili senza di essa. Ogni codifica estrae un <b>sale</b> casuale, mostrato a posteriori: trasmettilo insieme alla passphrase. Non è segreto e non figura nel CSV, ma senza di esso la griglia resta chiusa — ed è lui che impedisce a una tabella precalcolata sulle passphrase comuni di aprire le griglie di tutti gli utenti in una volta.",
+   "ja": "一つのパスフレーズから、HKDF-SHA256 によって、暗号化鍵と格子の文法（各ブロックの役割 — 純粋 / 構造化 / メッセージ — と形）が導かれます — 鍵以外に配置は保存されません。「構造化」ブロックと「メッセージ」ブロックは、鍵がなければ統計的に区別できません。符号化のたびにランダムな<b>ソルト</b>が生成され、後から表示されます：パスフレーズと一緒に伝えてください。秘密ではなく、CSV にも含まれませんが、それがなければ格子は閉じたままです — そしてこれが、一般的なパスフレーズで事前計算した表が、全ユーザーの格子を一度に開けてしまうのを防ぎます。",
    "source": "SANS SOURCE ; pt : traduction IA 2026-12-18, à relire (TODO-RELECTURE.md)"
   },
   {
@@ -662,6 +712,7 @@
    "hi": "<label class=\"enc-label\" for=\"carter-passphrase\">Carter पासफ़्रेज़</label>",
    "de": "<label class=\"enc-label\" for=\"carter-passphrase\">Carter-Passphrase</label>",
    "it": "<label class=\"enc-label\" for=\"carter-passphrase\">Passphrase Carter</label>",
+   "ja": "<label class=\"enc-label\" for=\"carter-passphrase\">Carter パスフレーズ</label>",
    "source": "SANS SOURCE ; pt : traduction IA 2026-12-18, à relire (TODO-RELECTURE.md)"
   },
   {
@@ -675,6 +726,7 @@
    "hi": "<label class=\"enc-label\" for=\"carter-message\">एन्कोड करने का संदेश</label>",
    "de": "<label class=\"enc-label\" for=\"carter-message\">Zu kodierende Nachricht</label>",
    "it": "<label class=\"enc-label\" for=\"carter-message\">Messaggio da codificare</label>",
+   "ja": "<label class=\"enc-label\" for=\"carter-message\">符号化するメッセージ</label>",
    "source": "SANS SOURCE ; pt : traduction IA 2026-12-18, à relire (TODO-RELECTURE.md)"
   },
   {
@@ -688,6 +740,7 @@
    "hi": "<label class=\"enc-label\" for=\"carter-variant\">प्रकार</label>",
    "de": "<label class=\"enc-label\" for=\"carter-variant\">Variante</label>",
    "it": "<label class=\"enc-label\" for=\"carter-variant\">Variante</label>",
+   "ja": "<label class=\"enc-label\" for=\"carter-variant\">バリアント</label>",
    "source": "SANS SOURCE ; pt : traduction IA 2026-12-18, à relire (TODO-RELECTURE.md)"
   },
   {
@@ -701,6 +754,7 @@
    "hi": "एन्कोड करें और grille_carter.csv डाउनलोड करें",
    "de": "Kodieren und grille_carter.csv herunterladen",
    "it": "Codifica e scarica grille_carter.csv",
+   "ja": "符号化して grille_carter.csv をダウンロード",
    "source": "SANS SOURCE ; pt : traduction IA 2026-12-18, à relire (TODO-RELECTURE.md)"
   },
   {
@@ -714,6 +768,7 @@
    "hi": "सक्रिय सत्र से डिक्रिप्ट करें",
    "de": "Mit der aktiven Sitzung entschlüsseln",
    "it": "Decifra con la sessione attiva",
+   "ja": "有効なセッションで復号",
    "source": "SANS SOURCE ; pt : traduction IA 2026-12-18, à relire (TODO-RELECTURE.md)"
   },
   {
@@ -727,6 +782,7 @@
    "hi": "कोई सक्रिय सत्र नहीं (Exchange टैब)।",
    "de": "Keine aktive Sitzung (Reiter Exchange).",
    "it": "Nessuna sessione attiva (scheda Exchange).",
+   "ja": "有効なセッションはありません（Exchange タブ）。",
    "source": "SANS SOURCE ; pt : traduction IA 2026-12-18, à relire (TODO-RELECTURE.md)"
   },
   {
@@ -740,6 +796,7 @@
    "hi": "CSV ग्रिड (चिपकाएँ या लोड करें)",
    "de": "CSV-Raster (einfügen oder laden)",
    "it": "Griglia CSV (incolla o carica)",
+   "ja": "CSV の格子（貼り付けまたは読み込み）",
    "source": "SANS SOURCE ; pt : traduction IA 2026-12-18, à relire (TODO-RELECTURE.md)"
   },
   {
@@ -753,6 +810,7 @@
    "hi": "<button type=\"button\" class=\"enc-btn\" id=\"btnDecodeSession\">डिक्रिप्ट करें</button>",
    "de": "<button type=\"button\" class=\"enc-btn\" id=\"btnDecodeSession\">Entschlüsseln</button>",
    "it": "<button type=\"button\" class=\"enc-btn\" id=\"btnDecodeSession\">Decifra</button>",
+   "ja": "<button type=\"button\" class=\"enc-btn\" id=\"btnDecodeSession\">復号</button>",
    "source": "SANS SOURCE ; pt : traduction IA 2026-12-18, à relire (TODO-RELECTURE.md)"
   },
   {
@@ -766,6 +824,7 @@
    "hi": "मैन्युअल कुंजी से डिकोड करें",
    "de": "Mit einem manuellen Schlüssel dekodieren",
    "it": "Decodifica con una chiave manuale",
+   "ja": "手動の鍵で復号",
    "source": "SANS SOURCE ; pt : traduction IA 2026-12-18, à relire (TODO-RELECTURE.md)"
   },
   {
@@ -779,6 +838,7 @@
    "hi": "Carter मास्टर कुंजी (hex)",
    "de": "Carter-Hauptschlüssel (hex)",
    "it": "Chiave maestra Carter (hex)",
+   "ja": "Carter マスター鍵（16 進）",
    "source": "SANS SOURCE ; pt : traduction IA 2026-12-18, à relire (TODO-RELECTURE.md)"
   },
   {
@@ -792,6 +852,7 @@
    "hi": "<label class=\"enc-label\" for=\"dec-variant\">प्रकार</label>",
    "de": "<label class=\"enc-label\" for=\"dec-variant\">Variante</label>",
    "it": "<label class=\"enc-label\" for=\"dec-variant\">Variante</label>",
+   "ja": "<label class=\"enc-label\" for=\"dec-variant\">バリアント</label>",
    "source": "SANS SOURCE ; pt : traduction IA 2026-12-18, à relire (TODO-RELECTURE.md)"
   },
   {
@@ -805,6 +866,7 @@
    "hi": "<button type=\"button\" class=\"enc-btn\" id=\"btnDecode\">डिकोड करें</button>",
    "de": "<button type=\"button\" class=\"enc-btn\" id=\"btnDecode\">Dekodieren</button>",
    "it": "<button type=\"button\" class=\"enc-btn\" id=\"btnDecode\">Decodifica</button>",
+   "ja": "<button type=\"button\" class=\"enc-btn\" id=\"btnDecode\">復号</button>",
    "source": "SANS SOURCE ; pt : traduction IA 2026-12-18, à relire (TODO-RELECTURE.md)"
   },
   {
@@ -818,6 +880,7 @@
    "hi": "फ़ाइल से लोड करें",
    "de": "Aus einer Datei laden",
    "it": "Carica da un file",
+   "ja": "ファイルから読み込む",
    "source": "SANS SOURCE ; pt : traduction IA 2026-12-18, à relire (TODO-RELECTURE.md)"
   },
   {
@@ -831,6 +894,7 @@
    "hi": "<label class=\"enc-label\" for=\"dec-file-grid\">CSV ग्रिड फ़ाइल</label>",
    "de": "<label class=\"enc-label\" for=\"dec-file-grid\">CSV-Rasterdatei</label>",
    "it": "<label class=\"enc-label\" for=\"dec-file-grid\">File griglia CSV</label>",
+   "ja": "<label class=\"enc-label\" for=\"dec-file-grid\">CSV の格子ファイル</label>",
    "source": "SANS SOURCE ; pt : traduction IA 2026-12-18, à relire (TODO-RELECTURE.md)"
   },
   {
@@ -844,6 +908,7 @@
    "hi": "Carter ग्रिड डिकोड करें",
    "de": "Ein Carter-Raster dekodieren",
    "it": "Decodificare una griglia Carter",
+   "ja": "Carter の格子を復号",
    "source": "SANS SOURCE ; pt : traduction IA 2026-12-18, à relire (TODO-RELECTURE.md)"
   },
   {
@@ -857,6 +922,7 @@
    "hi": "<label class=\"enc-label\" for=\"carter-dec-passphrase\">Carter पासफ़्रेज़</label>",
    "de": "<label class=\"enc-label\" for=\"carter-dec-passphrase\">Carter-Passphrase</label>",
    "it": "<label class=\"enc-label\" for=\"carter-dec-passphrase\">Passphrase Carter</label>",
+   "ja": "<label class=\"enc-label\" for=\"carter-dec-passphrase\">Carter パスフレーズ</label>",
    "source": "SANS SOURCE ; pt : traduction IA 2026-12-18, à relire (TODO-RELECTURE.md)"
   },
   {
@@ -870,6 +936,7 @@
    "hi": "ग्रिड का नमक (32 hex अक्षर, पासफ़्रेज़ के साथ भेजा गया)",
    "de": "Salz des Rasters (32 Hex-Zeichen, zusammen mit der Passphrase übermittelt)",
    "it": "Sale della griglia (32 caratteri hex, trasmesso con la passphrase)",
+   "ja": "格子のソルト（16 進 32 文字、パスフレーズと一緒に伝えられたもの）",
    "source": "SANS SOURCE ; pt : traduction IA 2026-12-18, à relire (TODO-RELECTURE.md)"
   },
   {
@@ -883,6 +950,7 @@
    "hi": "<label class=\"enc-label\" for=\"carter-dec-variant\">प्रकार</label>",
    "de": "<label class=\"enc-label\" for=\"carter-dec-variant\">Variante</label>",
    "it": "<label class=\"enc-label\" for=\"carter-dec-variant\">Variante</label>",
+   "ja": "<label class=\"enc-label\" for=\"carter-dec-variant\">バリアント</label>",
    "source": "SANS SOURCE ; pt : traduction IA 2026-12-18, à relire (TODO-RELECTURE.md)"
   },
   {
@@ -896,6 +964,7 @@
    "hi": "<button type=\"button\" class=\"enc-btn\" id=\"btnCarterDecode\">डिकोड करें</button>",
    "de": "<button type=\"button\" class=\"enc-btn\" id=\"btnCarterDecode\">Dekodieren</button>",
    "it": "<button type=\"button\" class=\"enc-btn\" id=\"btnCarterDecode\">Decodifica</button>",
+   "ja": "<button type=\"button\" class=\"enc-btn\" id=\"btnCarterDecode\">復号</button>",
    "source": "SANS SOURCE ; pt : traduction IA 2026-12-18, à relire (TODO-RELECTURE.md)"
   },
   {
@@ -909,6 +978,7 @@
    "hi": "एन्क्रिप्टेड vault — फ़ाइलें",
    "de": "Verschlüsselter Vault — Dateien",
    "it": "Vault cifrato — file",
+   "ja": "暗号化 Vault — ファイル",
    "source": "SANS SOURCE ; pt : traduction IA 2026-12-18, à relire (TODO-RELECTURE.md)"
   },
   {
@@ -922,6 +992,7 @@
    "hi": "आपकी फ़ाइलें ब्राउज़र में एन्क्रिप्ट करता है (प्रति प्रविष्टि AES-256-GCM, एन्क्रिप्टेड मैनिफ़ेस्ट, वैश्विक HMAC-SHA256 — <code>vault_lib.py</code> से प्रेरित प्रारूप)। कोई फ़ाइल या पासफ़्रेज़ सर्वर को नहीं भेजा जाता।",
    "de": "Verschlüsselt Ihre Dateien im Browser (AES-256-GCM pro Eintrag, verschlüsseltes Manifest, globaler HMAC-SHA256 — Format angelehnt an <code>vault_lib.py</code>). Weder Dateien noch Passphrase werden an den Server übertragen.",
    "it": "Cifra i tuoi file nel browser (AES-256-GCM per voce, manifest cifrato, HMAC-SHA256 globale — formato ispirato a <code>vault_lib.py</code>). Nessun file né passphrase è trasmesso al server.",
+   "ja": "ファイルをブラウザ内で暗号化します（項目ごとに AES-256-GCM、暗号化されたマニフェスト、全体の HMAC-SHA256 — <code>vault_lib.py</code> に着想を得た形式）。ファイルもパスフレーズもサーバーには送られません。",
    "source": "SANS SOURCE ; pt : traduction IA 2026-12-18, à relire (TODO-RELECTURE.md)"
   },
   {
@@ -935,6 +1006,7 @@
    "hi": "<b>चेतावनी:</b> आपकी फ़ाइलें स्थानीय रूप से एन्क्रिप्ट होती हैं। अपना पासफ़्रेज़ सँभालकर रखें — उसके बिना फ़ाइलें अप्राप्य हैं। कुंजी-व्युत्पत्ति: PBKDF2-SHA256 (300 000 पुनरावृत्तियाँ), जो Python CLI के Argon2id से GPU/ASIC ब्रूट-फ़ोर्स के प्रति कम प्रतिरोधी है — उत्पादन में संवेदनशील उपयोग के लिए <code>secu-box vault</code> को प्राथमिकता दें (देखें परिचय)।",
    "de": "<b>Warnung:</b> Ihre Dateien werden lokal verschlüsselt. Bewahren Sie Ihre Passphrase auf — ohne sie sind die Dateien nicht wiederherstellbar. Schlüsselableitung: PBKDF2-SHA256 (300 000 Iterationen), gegen GPU/ASIC-Brute-Force weniger widerstandsfähig als das Argon2id der Python-CLI — für sensible Produktivnutzung ist <code>secu-box vault</code> vorzuziehen (siehe Über).",
    "it": "<b>Avvertenza:</b> i tuoi file sono cifrati localmente. Conserva la tua passphrase — senza di essa, i file sono irrecuperabili. Derivazione della chiave: PBKDF2-SHA256 (300 000 iterazioni), meno resistente al brute-force GPU/ASIC dell'Argon2id della CLI Python — per un uso sensibile in produzione, preferire <code>secu-box vault</code> (vedi Informazioni).",
+   "ja": "<b>注意：</b>ファイルはローカルで暗号化されます。パスフレーズを保管してください — なければファイルは復元できません。鍵導出：PBKDF2-SHA256（300 000 回の反復）で、Python の CLI の Argon2id より GPU/ASIC によるブルートフォースへの耐性が低いため、本番での機微な用途には <code>secu-box vault</code> を推奨します（概要を参照）。",
    "source": "SANS SOURCE ; pt : traduction IA 2026-12-18, à relire (TODO-RELECTURE.md)"
   },
   {
@@ -948,6 +1020,7 @@
    "hi": "<label class=\"enc-label\" for=\"vault-passphrase\">Vault का पासफ़्रेज़</label>",
    "de": "<label class=\"enc-label\" for=\"vault-passphrase\">Passphrase des Vault</label>",
    "it": "<label class=\"enc-label\" for=\"vault-passphrase\">Passphrase del vault</label>",
+   "ja": "<label class=\"enc-label\" for=\"vault-passphrase\">Vault のパスフレーズ</label>",
    "source": "SANS SOURCE ; pt : traduction IA 2026-12-18, à relire (TODO-RELECTURE.md)"
   },
   {
@@ -961,6 +1034,7 @@
    "hi": "नया vault बनाएँ",
    "de": "Einen neuen Vault erstellen",
    "it": "Crea un nuovo vault",
+   "ja": "新しい Vault を作成",
    "source": "SANS SOURCE ; pt : traduction IA 2026-12-18, à relire (TODO-RELECTURE.md)"
   },
   {
@@ -974,6 +1048,7 @@
    "hi": "एक .sbvault फ़ाइल खोलें",
    "de": "Eine .sbvault-Datei öffnen",
    "it": "Apri un file .sbvault",
+   "ja": ".sbvault ファイルを開く",
    "source": "SANS SOURCE ; pt : traduction IA 2026-12-18, à relire (TODO-RELECTURE.md)"
   },
   {
@@ -987,6 +1062,7 @@
    "hi": "<div id=\"vault-status\" class=\"enc-info-box\" style=\"margin-top:12px\">कोई vault खुला नहीं।</div>",
    "de": "<div id=\"vault-status\" class=\"enc-info-box\" style=\"margin-top:12px\">Kein Vault geöffnet.</div>",
    "it": "<div id=\"vault-status\" class=\"enc-info-box\" style=\"margin-top:12px\">Nessun vault aperto.</div>",
+   "ja": "<div id=\"vault-status\" class=\"enc-info-box\" style=\"margin-top:12px\">開いている Vault はありません。</div>",
    "source": "SANS SOURCE ; pt : traduction IA 2026-12-18, à relire (TODO-RELECTURE.md)"
   },
   {
@@ -1000,6 +1076,7 @@
    "hi": "<h2>फ़ाइल जोड़ें</h2>",
    "de": "<h2>Eine Datei hinzufügen</h2>",
    "it": "<h2>Aggiungi un file</h2>",
+   "ja": "<h2>ファイルを追加</h2>",
    "source": "SANS SOURCE ; pt : traduction IA 2026-12-18, à relire (TODO-RELECTURE.md)"
   },
   {
@@ -1013,6 +1090,7 @@
    "hi": "<button type=\"button\" class=\"enc-btn\" id=\"btnVaultAdd\">एन्क्रिप्ट करें और जोड़ें</button>",
    "de": "<button type=\"button\" class=\"enc-btn\" id=\"btnVaultAdd\">Verschlüsseln und hinzufügen</button>",
    "it": "<button type=\"button\" class=\"enc-btn\" id=\"btnVaultAdd\">Cifra e aggiungi</button>",
+   "ja": "<button type=\"button\" class=\"enc-btn\" id=\"btnVaultAdd\">暗号化して追加</button>",
    "source": "SANS SOURCE ; pt : traduction IA 2026-12-18, à relire (TODO-RELECTURE.md)"
   },
   {
@@ -1026,6 +1104,7 @@
    "hi": "<h2>Vault की सामग्री</h2>",
    "de": "<h2>Inhalt des Vault</h2>",
    "it": "<h2>Contenuto del vault</h2>",
+   "ja": "<h2>Vault の内容</h2>",
    "source": "SANS SOURCE ; pt : traduction IA 2026-12-18, à relire (TODO-RELECTURE.md)"
   },
   {
@@ -1039,6 +1118,7 @@
    "hi": "<h2>निर्यात</h2>",
    "de": "<h2>Exportieren</h2>",
    "it": "<h2>Esporta</h2>",
+   "ja": "<h2>書き出し</h2>",
    "source": "SANS SOURCE ; pt : traduction IA 2026-12-18, à relire (TODO-RELECTURE.md)"
   },
   {
@@ -1052,6 +1132,7 @@
    "hi": "<button type=\"button\" class=\"enc-btn\" id=\"btnVaultExport\">⬇ vault.sbvault डाउनलोड करें</button>",
    "de": "<button type=\"button\" class=\"enc-btn\" id=\"btnVaultExport\">⬇ vault.sbvault herunterladen</button>",
    "it": "<button type=\"button\" class=\"enc-btn\" id=\"btnVaultExport\">⬇ Scarica vault.sbvault</button>",
+   "ja": "<button type=\"button\" class=\"enc-btn\" id=\"btnVaultExport\">⬇ vault.sbvault をダウンロード</button>",
    "source": "SANS SOURCE ; pt : traduction IA 2026-12-18, à relire (TODO-RELECTURE.md)"
   },
   {
@@ -1065,6 +1146,7 @@
    "hi": "संदर्भ 256 — अंख क्रॉस की आकृतियों की तालिका",
    "de": "Referent 256 — Tabelle der Henkelkreuz-Formen",
    "it": "Referente 256 — Tabella delle forme della croce ansata",
+   "ja": "参照 256 — 取っ手付き十字の形の表",
    "source": "SANS SOURCE ; pt : traduction IA 2026-12-18, à relire (TODO-RELECTURE.md)"
   },
   {
@@ -1078,6 +1160,7 @@
    "hi": "256 भिन्न ज्यामितीय विन्यास: घूर्णन नहीं, बल्कि वे सभी रंगाइयाँ जो अंख क्रॉस की कसौटियाँ I से IV पूरी करती हैं (संपूर्ण गणना, हस्तता EGO/ALTER के अनुसार प्रति 128 — देखें लेख <i>The Ansate Cross</i>)। किसी खाने के स्थान देखने के लिए उस पर कर्सर ले जाएँ। ×2 रंग = 512 उपयोग-योग्य आकृतियाँ।",
    "de": "256 verschiedene geometrische Konfigurationen: keine Drehungen, sondern alle Färbungen, die die Kriterien I bis IV des Henkelkreuzes erfüllen (vollständige Aufzählung, 128 pro Chiralität EGO/ALTER — siehe den Artikel <i>The Ansate Cross</i>). Fahren Sie über eine Zelle, um ihre Positionen zu sehen. ×2 Farben = 512 verwendbare Formen.",
    "it": "256 configurazioni geometriche distinte: non rotazioni, ma tutte le colorazioni che soddisfano i criteri da I a IV della croce ansata (enumerazione esaustiva, 128 per chiralità EGO/ALTER — vedi l'articolo <i>The Ansate Cross</i>). Passa su una cella per vedere le sue posizioni. ×2 colori = 512 forme utilizzabili.",
+   "ja": "256 の異なる幾何学的配置：回転ではなく、取っ手付き十字の基準 I から IV を満たすすべての色づけです（網羅的な数え上げ、キラリティ EGO/ALTER ごとに 128 — 論文 <i>The Ansate Cross</i> を参照）。セルにカーソルを重ねると、その位置が表示されます。×2 色 = 使用可能な 512 の形。",
    "source": "SANS SOURCE ; pt : traduction IA 2026-12-18, à relire (TODO-RELECTURE.md)"
   },
   {
@@ -1091,6 +1174,7 @@
    "hi": "संदर्भ 360 — जैक्वार्ड परतें",
    "de": "Referent 360 — Jacquard-Schichten",
    "it": "Referente 360 — Strati Jacquard",
+   "ja": "参照 360 — Jacquard の層",
    "source": "SANS SOURCE ; pt : traduction IA 2026-12-18, à relire (TODO-RELECTURE.md)"
   },
   {
@@ -1104,6 +1188,7 @@
    "hi": "60 छवियाँ × 6 स्तर = 360 परतें (15 परिवार × 4 प्रकृतियाँ)। हर परत एक 12×12 ब्लॉक में 8 पठन-स्थान चुनती है। (स्रोत SVG फ़ाइलों से <span id=\"ref360-count\">—</span> आकृतियाँ निकाली गईं।)",
    "de": "60 Bilder × 6 Ebenen = 360 Schichten (15 Familien × 4 Naturen). Jede Schicht wählt 8 Lesepositionen in einem 12×12-Block. (<span id=\"ref360-count\">—</span> aus den SVG-Quelldateien extrahierte Formen.)",
    "it": "60 immagini × 6 livelli = 360 strati (15 famiglie × 4 nature). Ogni strato seleziona 8 posizioni di lettura in un blocco 12×12. (<span id=\"ref360-count\">—</span> forme estratte dai file SVG sorgente.)",
+   "ja": "60 の像 × 6 階層 = 360 の層（15 の族 × 4 つの性質）。各層は 12×12 のブロック内の 8 つの読み取り位置を選びます。（<span id=\"ref360-count\">—</span> の形が SVG の元ファイルから抽出されています。）",
    "source": "SANS SOURCE ; pt : traduction IA 2026-12-18, à relire (TODO-RELECTURE.md)"
   },
   {
@@ -1117,6 +1202,7 @@
    "hi": "ज्यामितीय स्टेग्नोग्राफ़ी — पहले एन्क्रिप्ट, फिर छिपाएँ",
    "de": "Geometrische Steganografie — verschlüsseln, dann verbergen",
    "it": "Steganografia geometrica — cifrare, poi dissimulare",
+   "ja": "幾何学的ステガノグラフィ — 暗号化し、そして隠す",
    "source": "SANS SOURCE ; pt : traduction IA 2026-12-18, à relire (TODO-RELECTURE.md)"
   },
   {
@@ -1130,6 +1216,7 @@
    "hi": "यह प्रणाली <i>La Livrée d'Hermès</i> (Anibal Edelberto Amiot, 2026) में विकसित अंकज्यामितीय रचनाओं का क्रिप्टोग्राफ़िक अनुप्रयोग है। बाह्य क्रिप्टोलॉजिकल ऑडिट (2026-09-10) के बाद वास्तुकला संशोधित की गई।",
    "de": "Dieses System ist eine kryptografische Anwendung der arithmogeometrischen Konstruktionen, die in <i>La Livrée d'Hermès</i> (Anibal Edelberto Amiot, 2026) entwickelt wurden. Architektur nach einem externen kryptologischen Audit (2026-09-10) überarbeitet.",
    "it": "Questo sistema è un'applicazione crittografica delle costruzioni aritmogeometriche sviluppate in <i>La Livrée d'Hermès</i> (Anibal Edelberto Amiot, 2026). Architettura rivista in seguito a un audit crittologico esterno (2026-09-10).",
+   "ja": "この方式は、<i>La Livrée d'Hermès</i>（Anibal Edelberto Amiot、2026）で展開された算術幾何の構成の暗号への応用です。外部の暗号学的監査（2026-09-10）を受けて設計を見直しました。",
    "source": "SANS SOURCE ; pt : traduction IA 2026-12-18, à relire (TODO-RELECTURE.md)"
   },
   {
@@ -1143,6 +1230,7 @@
    "hi": "<b>सिद्धांत:</b> संदेश पहले एन्क्रिप्ट होता है (XChaCha20-Poly1305), फिर सिफ़रटेक्स्ट संख्याओं के ग्रिड के ब्लॉकों में बाँटा जाता है — शेष एकसमान शोर है। गोपनीयता एन्क्रिप्शन से आती है; ज्यामिति केवल यह छिपाती है कि सिफ़रटेक्स्ट कहाँ है। कुंजी के बिना ग्रिड यादृच्छिक शोर से सांख्यिकीय रूप से अप्रभेद्य है: इसकी जाँच «डेमो» टैब में दिखाया χ² करता है, कोई दावा नहीं।<br><br>\n              <b>मास्टर कुंजी:</b> 256 बिट, यादृच्छिक रूप से बनी (या पासफ़्रेज़ या किसी Exchange सत्र से व्युत्पन्न)। एक ही कुंजी, HKDF-SHA256 से एन्क्रिप्शन-कुंजी और व्याकरण-कुंजी में व्युत्पन्न — ये दोनों उपयोग कभी एक ही कुंजी-सामग्री साझा नहीं करते।<br><br>\n              <b>व्याकरण:</b> व्याकरण-कुंजी ग्रिड के हर ब्लॉक को एक भूमिका (शुद्ध / संरचित / संदेश) और एक रूप देती है, जो संदर्भ 256 (अंख क्रॉस) या Carter-Random के लिए पुनः उत्पन्न 6×6 संदर्भ से लिए जाते हैं। «संरचित» और «संदेश» ब्लॉक कुंजी के बिना एक-दूसरे से सांख्यिकीय रूप से अप्रभेद्य हैं — वे ठीक इसी कारण से हैं, सामग्री ढोने के लिए नहीं।<br><br>\n              <b>प्रमाणन:</b> ग़लत कुंजी या डेटा प्रमाणन (Poly1305) पर स्पष्ट रूप से विफल होता है, कभी विश्वसनीय झूठे पठन के रूप में नहीं लौटाया जाता।<br><br>\n              <b>प्रकार:</b> Carter-256 (स्थिर अंख क्रॉस संदर्भ) और Carter-Random (कुंजी से पुनः उत्पन्न 6×6 संदर्भ) JavaScript में पोर्ट हैं और Python कोड के वेक्टरों के सामने सत्यापित हैं। उसी प्रणाली के अन्य प्रकार (Deniable, Carter-360, Carter-Mix, Carter-18, Carter-Hybrid) Python की ओर हैं पर अभी ब्राउज़र में पोर्ट नहीं हैं।",
    "de": "<b>Prinzip:</b> Die Nachricht wird zunächst verschlüsselt (XChaCha20-Poly1305), dann wird der Geheimtext auf die Blöcke eines Zahlenrasters verteilt — der Rest ist gleichförmiges Rauschen. Die Vertraulichkeit kommt von der Verschlüsselung, die Geometrie verbirgt nur, wo der Geheimtext liegt. Ohne den Schlüssel ist das Raster statistisch nicht von zufälligem Rauschen zu unterscheiden: Das im Reiter Demo angezeigte χ² ist die Kontrolle dafür, keine bloße Behauptung.<br><br>\n              <b>Hauptschlüssel:</b> 256 Bit, zufällig erzeugt (oder aus einer Passphrase oder einer Exchange-Sitzung abgeleitet). Ein einziger Schlüssel, per HKDF-SHA256 in einen Verschlüsselungsschlüssel und einen Grammatikschlüssel abgeleitet — diese beiden Verwendungen teilen nie dasselbe Schlüsselmaterial.<br><br>\n              <b>Grammatik:</b> Der Grammatikschlüssel weist jedem Block des Rasters eine Rolle (rein / strukturiert / Nachricht) und eine Form zu, gezogen aus dem Referenten 256 (Henkelkreuz) oder einem für Carter-Random neu erzeugten 6×6-Referenten. Die «strukturierten» und die «Nachrichten»-Blöcke sind ohne den Schlüssel statistisch nicht voneinander zu unterscheiden — sie existieren genau aus diesem Grund, nicht um Inhalt zu tragen.<br><br>\n              <b>Authentifizierung:</b> Ein falscher Schlüssel oder falsche Daten scheitern ausdrücklich an der Authentifizierung (Poly1305), nie als täuschend plausible Lesung wiedergegeben.<br><br>\n              <b>Varianten:</b> Carter-256 (fester Henkelkreuz-Referent) und Carter-Random (pro Schlüssel neu erzeugter 6×6-Referent) sind in JavaScript portiert und gegen die vom Python-Code erzeugten Vektoren geprüft. Die anderen Varianten desselben Systems (Deniable, Carter-360, Carter-Mix, Carter-18, Carter-Hybrid) gibt es auf der Python-Seite, sie sind aber noch nicht in den Browser portiert.",
    "it": "<b>Principio:</b> il messaggio è dapprima cifrato (XChaCha20-Poly1305), poi il testo cifrato è ripartito sui blocchi di una griglia di numeri — il resto è rumore uniforme. La riservatezza viene dalla cifratura, la geometria si limita a nascondere dove si trova il testo cifrato. Senza la chiave, la griglia è statisticamente indistinguibile dal rumore casuale: è il χ² mostrato nella scheda Demo a farne il controllo, non un'affermazione.<br><br>\n              <b>Chiave maestra:</b> 256 bit, generata casualmente (o derivata da una passphrase, o da una sessione Exchange). Una sola chiave, derivata tramite HKDF-SHA256 in una chiave di cifratura e una chiave di grammatica — questi due usi non condividono mai lo stesso materiale di chiave.<br><br>\n              <b>Grammatica:</b> la chiave di grammatica assegna a ogni blocco della griglia un ruolo (puro / strutturato / messaggio) e una forma, estratti dal Referente 256 (croce ansata) o da un referente 6×6 rigenerato per Carter-Random. I blocchi «strutturati» e «messaggio» sono statisticamente indistinguibili l'uno dall'altro senza la chiave — esistono precisamente per questa ragione, non per portare contenuto.<br><br>\n              <b>Autenticazione:</b> una chiave o dei dati errati falliscono esplicitamente all'autenticazione (Poly1305), mai resi come una falsa lettura plausibile.<br><br>\n              <b>Varianti:</b> Carter-256 (referente croce ansata fisso) e Carter-Random (referente 6×6 rigenerato per chiave) sono portate e verificate in JavaScript rispetto ai vettori prodotti dal codice Python. Le altre varianti dello stesso sistema (Deniable, Carter-360, Carter-Mix, Carter-18, Carter-Hybrid) esistono lato Python ma non sono ancora portate nel browser.",
+   "ja": "<b>原理：</b>メッセージはまず暗号化され（XChaCha20-Poly1305）、その暗号文が数の格子のブロックに分配されます — 残りは一様なノイズです。機密性は暗号化から生まれ、幾何学は暗号文の在りかを隠すだけです。鍵がなければ、格子はランダムなノイズと統計的に区別できません：デモのタブに表示される χ² がその検証であり、主張ではありません。<br><br>\n              <b>マスター鍵：</b>256 ビット、ランダムに生成（またはパスフレーズ、または Exchange のセッションから導出）。一つの鍵から、HKDF-SHA256 によって暗号化鍵と文法鍵が導かれます — この二つの用途が同じ鍵素材を共有することはありません。<br><br>\n              <b>文法：</b>文法鍵は、格子の各ブロックに、役割（純粋 / 構造化 / メッセージ）と形を割り当てます。形は参照 256（取っ手付き十字）、または Carter-Random のために再生成された 6×6 の参照から引かれます。「構造化」ブロックと「メッセージ」ブロックは、鍵がなければ互いに統計的に区別できません — まさにそのために存在するのであって、内容を運ぶためではありません。<br><br>\n              <b>認証：</b>誤った鍵や誤ったデータは、認証（Poly1305）で明示的に失敗し、もっともらしい偽の読み取りとして返されることはありません。<br><br>\n              <b>バリアント：</b>Carter-256（固定の取っ手付き十字の参照）と Carter-Random（鍵ごとに再生成される 6×6 の参照）は JavaScript に移植され、Python のコードが生成するベクトルと照合して検証されています。同じ方式のほかのバリアント（Deniable、Carter-360、Carter-Mix、Carter-18、Carter-Hybrid）は Python 側にありますが、まだブラウザには移植されていません。",
    "source": "SANS SOURCE ; pt : traduction IA 2026-12-18, à relire (TODO-RELECTURE.md)"
   },
   {
@@ -1156,6 +1244,7 @@
    "hi": "<b>Kerckhoffs:</b> प्रणाली Kerckhoffs के सिद्धांत (1883) का पालन करती है — एल्गोरिदम पूरी तरह सार्वजनिक है, रहस्य केवल कुंजियों पर और, वैकल्पिक रूप से, अनुकूलित संदर्भों पर टिका है।<br><br>\n              <b>पूर्ववर्ती पेटेंट:</b> <a href=\"https://patents.google.com/patent/FR2865054A1/fr\" target=\"_blank\" rel=\"noopener\">FR2865054</a> (2004) — गणितीय संबंध से प्रतीकात्मक पैटर्न की स्वचालित रचना।<br><br>\n              <b>संपर्क:</b> anibaledel@gmail.com · <a href=\"https://anibal-amiot.com\" target=\"_blank\" rel=\"noopener\">anibal-amiot.com</a> · Wikidata <a href=\"https://www.wikidata.org/wiki/Q141191562\" target=\"_blank\" rel=\"noopener\">Q141191562</a>",
    "de": "<b>Kerckhoffs:</b> Das System respektiert das Prinzip von Kerckhoffs (1883) — der Algorithmus ist vollständig öffentlich, das Geheimnis beruht allein auf den Schlüsseln und, optional, auf persönlich angepassten Referenten.<br><br>\n              <b>Vorausgehendes Patent:</b> <a href=\"https://patents.google.com/patent/FR2865054A1/fr\" target=\"_blank\" rel=\"noopener\">FR2865054</a> (2004) — automatisierte Komposition eines symbolischen Musters aus einer mathematischen Beziehung.<br><br>\n              <b>Kontakt:</b> anibaledel@gmail.com · <a href=\"https://anibal-amiot.com\" target=\"_blank\" rel=\"noopener\">anibal-amiot.com</a> · Wikidata <a href=\"https://www.wikidata.org/wiki/Q141191562\" target=\"_blank\" rel=\"noopener\">Q141191562</a>",
    "it": "<b>Kerckhoffs:</b> il sistema rispetta il principio di Kerckhoffs (1883) — l'algoritmo è interamente pubblico, il segreto poggia unicamente sulle chiavi e, facoltativamente, su referenti personalizzati.<br><br>\n              <b>Brevetto antecedente:</b> <a href=\"https://patents.google.com/patent/FR2865054A1/fr\" target=\"_blank\" rel=\"noopener\">FR2865054</a> (2004) — composizione automatizzata di un motivo simbolico a partire da una relazione matematica.<br><br>\n              <b>Contatto:</b> anibaledel@gmail.com · <a href=\"https://anibal-amiot.com\" target=\"_blank\" rel=\"noopener\">anibal-amiot.com</a> · Wikidata <a href=\"https://www.wikidata.org/wiki/Q141191562\" target=\"_blank\" rel=\"noopener\">Q141191562</a>",
+   "ja": "<b>ケルクホフス：</b>この方式はケルクホフスの原理（1883）を尊重しています — アルゴリズムは完全に公開で、秘密は鍵のみ、任意で個別設定の参照にのみ依拠します。<br><br>\n              <b>先行特許：</b><a href=\"https://patents.google.com/patent/FR2865054A1/fr\" target=\"_blank\" rel=\"noopener\">FR2865054</a>（2004）— 数学的関係から記号的紋様を自動構成する方法。<br><br>\n              <b>連絡先：</b>anibaledel@gmail.com · <a href=\"https://anibal-amiot.com\" target=\"_blank\" rel=\"noopener\">anibal-amiot.com</a> · Wikidata <a href=\"https://www.wikidata.org/wiki/Q141191562\" target=\"_blank\" rel=\"noopener\">Q141191562</a>",
    "source": "SANS SOURCE ; pt : traduction IA 2026-12-18, à relire (TODO-RELECTURE.md)"
   },
   {
@@ -1169,6 +1258,7 @@
    "hi": "<h2>SecuBox की वास्तुकला</h2>",
    "de": "<h2>Architektur von SecuBox</h2>",
    "it": "<h2>Architettura SecuBox</h2>",
+   "ja": "<h2>SecuBox のアーキテクチャ</h2>",
    "source": "SANS SOURCE ; pt : traduction IA 2026-12-18, à relire (TODO-RELECTURE.md)"
   },
   {
@@ -1182,6 +1272,7 @@
    "hi": "SecuBox पाँच स्वतंत्र घटकों को जोड़ता है, हर एक अपने टैबों में अलग से प्रलेखित और सत्यापित:",
    "de": "SecuBox setzt fünf unabhängige Komponenten zusammen, jede in ihren eigenen Reitern dokumentiert und gesondert überprüft:",
    "it": "SecuBox assembla cinque componenti indipendenti, ciascuno documentato e verificato separatamente nelle proprie schede:",
+   "ja": "SecuBox は五つの独立した構成要素を組み合わせ、それぞれが専用のタブで個別に文書化・検証されています：",
    "source": "SANS SOURCE ; pt : traduction IA 2026-12-18, à relire (TODO-RELECTURE.md)"
   },
   {
@@ -1195,6 +1286,7 @@
    "hi": "<b>1. Exchange (X25519)</b> — Curve25519 वक्र पर तिहरे Diffie-Hellman से प्रमाणित कुंजी-विनिमय (इस ब्राउज़र की Web Crypto API में मूल रूप से उपलब्ध): forward secrecy के लिए अस्थायी × अस्थायी, फिर हर ओर से अस्थायी × पहचान, जो दीर्घकालिक पहचानों को सत्र से बाँधता है। पूरी प्रतिलिपि — चारों सार्वजनिक कुंजियों — पर HKDF-SHA256 सत्र-कुंजी व्युत्पन्न करता है। जो रिले अपनी अस्थायी कुंजियाँ बदले उसके पास दोनों निजी पहचानों में से कोई नहीं होती, अतः वह कुंजी की गणना नहीं कर सकता; प्रमाणन offer द्वारा घोषित पहचान-फ़िंगरप्रिंट के बाह्य-बैंड सत्यापन पर टिका है। अस्थायी निजी कुंजी व्युत्पत्ति के बाद नष्ट होती है। <b>Python CLI वाला ही प्रोटोकॉल</b>: यहाँ व्युत्पन्न सत्र और <code>secu-box exchange</code> से व्युत्पन्न सत्र एक ही कुंजी पर पहुँचते हैं — दोनों कार्यान्वयनों की क्रॉस-व्युत्पत्ति से सत्यापित। केवल पहचान स्वयं एक ओर से दूसरी ओर ले जाने योग्य नहीं है: CLI अपनी पहचान Argon2id से बचाता है, जो Web Crypto में नहीं है, और ब्राउज़र की पहचान निर्माण से ही निष्कर्षण-रहित है। इसलिए हर पक्ष अपनी रखता है।<br><br>\n              <b>2. संदेश / डिक्रिप्ट</b> — Carter ज्यामितीय स्टेग्नोग्राफ़ी (ऊपर देखें), जो सक्रिय Exchange सत्र से व्युत्पन्न मास्टर कुंजी, पासफ़्रेज़, या सीधे भरी कुंजी का उपयोग करती है।<br><br>\n              <b>3. Vault</b> — स्थानीय फ़ाइल एन्क्रिप्शन, प्रति प्रविष्टि AES-256-GCM, एन्क्रिप्टेड मैनिफ़ेस्ट, वैश्विक HMAC-SHA256 (<code>vault_lib.py</code> से प्रेरित वास्तुकला)।<br><br>\n              <b>4. फ़ाइल एन्क्रिप्शन</b> — कुंजी-विविधीकरण परत के रूप में ज्यामितीय SPN (Ref256+Ref360), प्रमाणित एन्क्रिप्शन परत के रूप में AES-256-GCM (देखें एन्क्रिप्शन टैब)।<br><br>\n              <b>5. संदर्भ 256 और 360</b> — ज्यामितीय आकृतियों की तालिकाएँ (अंख क्रॉस, जैक्वार्ड) जो ऊपर के घटकों को पोषित करती हैं।<br><br>\n              <b>एन्क्रिप्शन प्रतिस्थापनों पर टिप्पणी:</b> संदेश/डिक्रिप्ट घटक (2) शुद्ध JavaScript में XChaCha20-Poly1305 का उपयोग करता है, जो Python संदर्भ (<code>stegano/carter.py</code>, <code>stegano/carter_random.py</code>) के समान है और उसके वेक्टरों के सामने सत्यापित है — यहाँ अब कोई प्रतिस्थापन नहीं। Vault (3) और फ़ाइल एन्क्रिप्शन (4) ब्राउज़र के मूल AES-256-GCM पर रहते हैं, क्योंकि इन दोनों घटकों के लिए Web Crypto API XChaCha20-Poly1305 नहीं देती; गारंटी की वही श्रेणी (AEAD, 256 बिट, परखा हुआ मानक)। X25519 मूल रूप से और दोनों ओर समान रूप से कार्यान्वित है।<br><br>\n              <b>ज्ञात अंतर — Vault की कुंजी-व्युत्पत्ति:</b> संस्करण 1.2 से <code>vault_lib.py</code> अपनी आंतरिक कुंजी-व्युत्पत्ति के लिए PBKDF2 की जगह Argon2id (मेमोरी-कठिन, GPU/ASIC-प्रतिरोधी) का उपयोग करता है। ब्राउज़रों में Argon2id या scrypt मूल रूप से नहीं हैं — ऊपर के मामलों के विपरीत, बाह्य निर्भरता जोड़े बिना बदलने योग्य कोई Web Crypto समतुल्य नहीं। इसलिए इस पृष्ठ का Vault PBKDF2 (300 000 पुनरावृत्तियाँ) पर रहता है और इस कारण अपने Python समकक्ष से GPU/ASIC ब्रूट-फ़ोर्स के प्रति कम प्रतिरोधी है। उत्पादन में संवेदनशील उपयोग के लिए Python CLI (<code>secu-box vault</code>) को प्राथमिकता दें।<br><br>\n              <b>सामान्य चेतावनी:</b> SecuBox मौलिक ज्यामितीय रचनाओं पर आधारित एक प्रायोगिक प्रणाली है। क्रिप्टोग्राफ़िक परत (AES-256-GCM, X25519, HKDF, PBKDF2) मानक और परखी हुई है। ज्यामितीय परत (La Livrée d'Hermès) औपचारिक मूल्यांकन में है — एन्क्रिप्शन और डिक्रिप्ट टैबों में उल्लिखित 2026-09-10 का बाह्य क्रिप्टोलॉजिकल ऑडिट देखें।",
    "de": "<b>1. Exchange (X25519)</b> — durch Dreifach-Diffie-Hellman auf der Kurve Curve25519 authentifizierter Schlüsselaustausch (nativ in der Web-Crypto-API dieses Browsers): flüchtig × flüchtig für die Forward Secrecy, dann flüchtig × Identität auf jeder Seite, was die langfristigen Identitäten an die Sitzung bindet. HKDF-SHA256 über das vollständige Transkript — die vier öffentlichen Schlüssel — leitet den Sitzungsschlüssel ab. Ein Relais, das seine flüchtigen Schlüssel einschiebt, besitzt keine der beiden privaten Identitäten und kann daher den Schlüssel nicht berechnen; die Authentifizierung beruht auf der Überprüfung des vom Offer angekündigten Identitäts-Fingerprints außerhalb des Kanals. Der private flüchtige Schlüssel wird nach der Ableitung zerstört. <b>Dasselbe Protokoll wie die Python-CLI</b>: Eine hier abgeleitete Sitzung und eine durch <code>secu-box exchange</code> abgeleitete Sitzung führen zum selben Schlüssel — durch Kreuzableitung der beiden Implementierungen geprüft. Nur die Identität selbst ist nicht von einer Seite zur anderen übertragbar: Die CLI schützt die ihre durch Argon2id, das in Web Crypto fehlt, und die des Browsers ist konstruktionsbedingt nicht extrahierbar. Jede Seite behält also die ihre.<br><br>\n              <b>2. Nachricht / Entschlüsseln</b> — geometrische Carter-Steganografie (siehe oben), mit dem Hauptschlüssel, der von der aktiven Exchange-Sitzung abgeleitet, aus einer Passphrase gewonnen oder direkt eingegeben wird.<br><br>\n              <b>3. Vault</b> — lokale Dateiverschlüsselung, AES-256-GCM pro Eintrag, verschlüsseltes Manifest, globaler HMAC-SHA256 (Architektur angelehnt an <code>vault_lib.py</code>).<br><br>\n              <b>4. Dateiverschlüsselung</b> — geometrisches SPN (Ref256+Ref360) als Schicht der Schlüsseldiversifizierung, AES-256-GCM als Schicht der authentifizierten Verschlüsselung (siehe Reiter Verschlüsselung).<br><br>\n              <b>5. Referenten 256 und 360</b> — die Tabellen geometrischer Formen (Henkelkreuz, Jacquard), die die obigen Komponenten speisen.<br><br>\n              <b>Hinweis zu den Verschlüsselungs-Ersetzungen:</b> Die Komponente Nachricht/Entschlüsseln (2) verwendet XChaCha20-Poly1305 in reinem JavaScript, identisch mit der Python-Referenz (<code>stegano/carter.py</code>, <code>stegano/carter_random.py</code>) und gegen deren Vektoren geprüft — hier gibt es keine Ersetzung mehr. Der Vault (3) und die Dateiverschlüsselung (4) bleiben bei dem nativen AES-256-GCM des Browsers, da XChaCha20-Poly1305 von der Web-Crypto-API für diese beiden Komponenten nicht angeboten wird; gleiche Garantieklasse (AEAD, 256 Bit, geprüfter Standard). X25519 ist nativ und auf beiden Seiten identisch implementiert.<br><br>\n              <b>Bekannte Abweichung — Schlüsselableitung des Vault:</b> Seit ihrer Version 1.2 verwendet <code>vault_lib.py</code> Argon2id (speicherhart, GPU/ASIC-resistent) statt PBKDF2 für ihre interne Schlüsselableitung. Browser haben weder Argon2id noch scrypt nativ — anders als in den obigen Fällen gibt es kein Web-Crypto-Äquivalent, das sich ohne eine externe Abhängigkeit einsetzen ließe. Der Vault dieser Seite bleibt daher bei PBKDF2 (300 000 Iterationen) und ist deshalb gegen GPU/ASIC-Brute-Force weniger widerstandsfähig als sein Python-Gegenstück. Für sensible Produktivnutzung ist die Python-CLI (<code>secu-box vault</code>) vorzuziehen.<br><br>\n              <b>Allgemeine Warnung:</b> SecuBox ist ein experimentelles System auf der Grundlage ursprünglicher geometrischer Konstruktionen. Die kryptografische Schicht (AES-256-GCM, X25519, HKDF, PBKDF2) ist Standard und geprüft. Die geometrische Schicht (La Livrée d'Hermès) befindet sich in formaler Bewertung — siehe das in den Reitern Verschlüsselung und Entschlüsseln erwähnte externe kryptologische Audit vom 2026-09-10.",
    "it": "<b>1. Exchange (X25519)</b> — scambio di chiavi autenticato da triplo Diffie-Hellman sulla curva Curve25519 (nativo nell'API Web Crypto di questo browser): effimero × effimero per la forward secrecy, poi effimero × identità da ciascun lato, il che lega le identità a lungo termine alla sessione. HKDF-SHA256 sull'intero transcript — le quattro chiavi pubbliche — deriva la chiave di sessione. Un relay che sostituisce le proprie chiavi effimere non possiede nessuna delle due identità private e non può quindi calcolare la chiave; l'autenticazione poggia sulla verifica fuori banda del fingerprint di identità annunciato dall'offer. La chiave privata effimera è distrutta dopo la derivazione. <b>Stesso protocollo della CLI Python</b>: una sessione derivata qui e una sessione derivata da <code>secu-box exchange</code> approdano alla stessa chiave — verificato tramite derivazione incrociata delle due implementazioni. Solo l'identità stessa non è trasportabile da un lato all'altro: la CLI protegge la propria con Argon2id, assente da Web Crypto, e quella del browser è non estraibile per costruzione. Ciascun lato tiene quindi la propria.<br><br>\n              <b>2. Messaggio / Decifra</b> — steganografia geometrica Carter (vedi sopra), che utilizza la chiave maestra derivata dalla sessione Exchange attiva, una passphrase, o inserita direttamente.<br><br>\n              <b>3. Vault</b> — cifratura di file in locale, AES-256-GCM per voce, manifest cifrato, HMAC-SHA256 globale (architettura ispirata a <code>vault_lib.py</code>).<br><br>\n              <b>4. Cifratura di file</b> — SPN geometrico (Ref256+Ref360) come strato di diversificazione della chiave, AES-256-GCM come strato di cifratura autenticata (vedi la scheda Cifratura).<br><br>\n              <b>5. Referenti 256 e 360</b> — le tabelle di forme geometriche (croce ansata, Jacquard) che alimentano i componenti qui sopra.<br><br>\n              <b>Nota sulle sostituzioni di cifratura:</b> il componente Messaggio/Decifra (2) usa XChaCha20-Poly1305 in JavaScript puro, identico al riferimento Python (<code>stegano/carter.py</code>, <code>stegano/carter_random.py</code>) e verificato rispetto ai suoi vettori — nessuna sostituzione qui. Il Vault (3) e la Cifratura di file (4) restano su AES-256-GCM nativo del browser, XChaCha20-Poly1305 non essendo esposto dall'API Web Crypto per questi due componenti; stessa classe di garanzia (AEAD, 256 bit, standard verificato). X25519 è implementato nativamente e in modo identico sui due lati.<br><br>\n              <b>Scarto noto — derivazione della chiave del Vault:</b> dalla sua versione 1.2, <code>vault_lib.py</code> usa Argon2id (memory-hard, resistente a GPU/ASIC) al posto di PBKDF2 per la propria derivazione di chiave interna. I browser non hanno né Argon2id né scrypt in nativo — a differenza dei casi qui sopra, non esiste un equivalente Web Crypto da sostituire senza aggiungere una dipendenza esterna. Il Vault di questa pagina resta quindi su PBKDF2 (300 000 iterazioni) e, di conseguenza, meno resistente al brute-force da GPU/ASIC del suo omologo Python. Per un uso sensibile in produzione, preferire la CLI Python (<code>secu-box vault</code>).<br><br>\n              <b>Avvertenza generale:</b> SecuBox è un sistema sperimentale basato su costruzioni geometriche originali. Lo strato crittografico (AES-256-GCM, X25519, HKDF, PBKDF2) è standard e verificato. Lo strato geometrico (La Livrée d'Hermès) è in corso di valutazione formale — vedi l'audit crittologico esterno del 2026-09-10 menzionato nelle schede Cifratura e Decifra.",
+   "ja": "<b>1. Exchange (X25519)</b> — Curve25519 曲線上の三重 Diffie-Hellman による認証付き鍵交換（このブラウザの Web Crypto API にネイティブ）：前方秘匿性のための一時 × 一時、さらに各側の一時 × アイデンティティで、長期のアイデンティティをセッションに結びつけます。全トランスクリプト — 四つの公開鍵 — に対する HKDF-SHA256 がセッション鍵を導きます。一時鍵を差し込む中継者は、二つの秘密のアイデンティティのどちらも持たないため、鍵を計算できません。認証は、offer が告げるアイデンティティのフィンガープリントを、帯域外で確認することにかかっています。一時の秘密鍵は導出後に破棄されます。<b>Python の CLI と同じプロトコル</b>：ここで導いたセッションと <code>secu-box exchange</code> で導いたセッションは同じ鍵に行き着きます — 二つの実装の相互導出で検証済みです。アイデンティティそのものだけは、一方から他方へ持ち運べません：CLI は自分のものを Web Crypto にない Argon2id で守り、ブラウザのものは構造上取り出せません。そのため、各側が自分のものを保持します。<br><br>\n              <b>2. メッセージ / 復号</b> — Carter の幾何学的ステガノグラフィ（上記を参照）。有効な Exchange セッションから導かれるマスター鍵、パスフレーズ、または直接入力した鍵を使います。<br><br>\n              <b>3. Vault</b> — ローカルでのファイル暗号化、項目ごとに AES-256-GCM、暗号化されたマニフェスト、全体の HMAC-SHA256（<code>vault_lib.py</code> に着想を得たアーキテクチャ）。<br><br>\n              <b>4. ファイル暗号化</b> — 鍵の多様化の層としての幾何学的 SPN（Ref256+Ref360）、認証付き暗号化の層としての AES-256-GCM（暗号化のタブを参照）。<br><br>\n              <b>5. 参照 256 と 360</b> — 上の構成要素に供給される幾何学的な形の表（取っ手付き十字、Jacquard）。<br><br>\n              <b>暗号の置き換えについての注記：</b>メッセージ/復号の構成要素（2）は、純粋な JavaScript の XChaCha20-Poly1305 を用い、Python の参照（<code>stegano/carter.py</code>、<code>stegano/carter_random.py</code>）と同一で、そのベクトルで検証済みです — ここでは置き換えはありません。Vault（3）とファイル暗号化（4）は、ブラウザのネイティブな AES-256-GCM のままです。Web Crypto API はこの二つの構成要素に XChaCha20-Poly1305 を公開していないためで、保証の水準は同じ（AEAD、256 ビット、監査された標準）です。X25519 は両側でネイティブに、同一に実装されています。<br><br>\n              <b>既知の差異 — Vault の鍵導出：</b>バージョン 1.2 以降、<code>vault_lib.py</code> は内部の鍵導出に PBKDF2 ではなく Argon2id（メモリハード、GPU/ASIC 耐性）を用いています。ブラウザには Argon2id も scrypt もネイティブにありません — 上記の場合と違い、外部の依存を加えずに置き換えられる Web Crypto の等価物はありません。そのためこのページの Vault は PBKDF2（300 000 回の反復）のままで、結果として Python の同等品よりも GPU/ASIC によるブルートフォースへの耐性が低くなります。本番での機微な用途には、Python の CLI（<code>secu-box vault</code>）を推奨します。<br><br>\n              <b>全般的な注意：</b>SecuBox は、独自の幾何学的構成に基づく実験的な方式です。暗号の層（AES-256-GCM、X25519、HKDF、PBKDF2）は標準で監査済みです。幾何学の層（La Livrée d'Hermès）は正式な評価の途上にあります — 暗号化と復号のタブで言及している 2026-09-10 の外部暗号学的監査を参照してください。",
    "source": "SANS SOURCE ; pt : traduction IA 2026-12-18, à relire (TODO-RELECTURE.md)"
   },
   {
@@ -1208,6 +1300,7 @@
    "hi": "SecuBox — स्रोत कोड: <a href=\"https://github.com/anibaledel/livreedhermes\" target=\"_blank\" rel=\"noopener\">AGPL v3, व्यावसायिक लाइसेंस अनुरोध पर</a> ·\n            व्यावसायिक उपयोग: <a href=\"mailto:anibaledel@gmail.com\">anibaledel@gmail.com</a> ·\n            एल्गोरिदम लेखक की एक तकनीकी टिप्पणी में वर्णित (पांडुलिपि, अप्रकाशित, DOI नहीं) ·\n            पेटेंट FR2865054 · Wikidata <a href=\"https://www.wikidata.org/wiki/Q141191562\" target=\"_blank\" rel=\"noopener\">Q141191562</a>",
    "de": "SecuBox — Quellcode: <a href=\"https://github.com/anibaledel/livreedhermes\" target=\"_blank\" rel=\"noopener\">AGPL v3, kommerzielle Lizenz auf Anfrage</a> ·\n            Kommerzielle Nutzung: <a href=\"mailto:anibaledel@gmail.com\">anibaledel@gmail.com</a> ·\n            Algorithmus in einer technischen Notiz des Autors beschrieben (Manuskript, unveröffentlicht, kein DOI) ·\n            Patent FR2865054 · Wikidata <a href=\"https://www.wikidata.org/wiki/Q141191562\" target=\"_blank\" rel=\"noopener\">Q141191562</a>",
    "it": "SecuBox — Codice sorgente: <a href=\"https://github.com/anibaledel/livreedhermes\" target=\"_blank\" rel=\"noopener\">AGPL v3, licenza commerciale su richiesta</a> ·\n            Uso commerciale: <a href=\"mailto:anibaledel@gmail.com\">anibaledel@gmail.com</a> ·\n            Algoritmo descritto in una nota tecnica dell'autore (manoscritto, non pubblicato, nessun DOI) ·\n            Brevetto FR2865054 · Wikidata <a href=\"https://www.wikidata.org/wiki/Q141191562\" target=\"_blank\" rel=\"noopener\">Q141191562</a>",
+   "ja": "SecuBox — ソースコード：<a href=\"https://github.com/anibaledel/livreedhermes\" target=\"_blank\" rel=\"noopener\">AGPL v3、商用ライセンスは要望に応じて</a> ·\n            商用利用：<a href=\"mailto:anibaledel@gmail.com\">anibaledel@gmail.com</a> ·\n            アルゴリズムは著者の技術ノートに記載（原稿、未発表、DOI なし） ·\n            特許 FR2865054 · Wikidata <a href=\"https://www.wikidata.org/wiki/Q141191562\" target=\"_blank\" rel=\"noopener\">Q141191562</a>",
    "source": "SANS SOURCE ; pt : traduction IA 2026-12-18, à relire (TODO-RELECTURE.md)"
   },
   {
@@ -1221,6 +1314,7 @@
    "hi": "क्रमचय-तालिका आरंभ हो रही है…",
    "de": "Initialisierung der Permutationstabelle…",
    "it": "Inizializzazione della tabella di permutazione…",
+   "ja": "置換表を初期化中…",
    "source": "SANS SOURCE ; pt : traduction IA 2026-12-18, à relire (TODO-RELECTURE.md)"
   },
   {
@@ -1234,6 +1328,7 @@
    "hi": "संकर एन्क्रिप्शन — ज्यामितीय + AES-256-GCM",
    "de": "Hybride Verschlüsselung — geometrisch + AES-256-GCM",
    "it": "Cifratura ibrida — geometrica + AES-256-GCM",
+   "ja": "ハイブリッド暗号化 — 幾何学 + AES-256-GCM",
    "source": "SANS SOURCE ; pt : traduction IA 2026-12-18, à relire (TODO-RELECTURE.md)"
   },
   {
@@ -1247,6 +1342,7 @@
    "hi": "बाह्य क्रिप्टोलॉजिकल ऑडिट के बाद दो परतों की वास्तुकला: एक ज्यामितीय परत (SPN Ref256+Ref360, GF(2⁸) S-बॉक्स, 4 चक्र) प्रति सेक्टर एक अद्वितीय सत्र-कुंजी व्युत्पन्न करती है — कुंजी-विविधीकरण, एन्क्रिप्शन स्वयं नहीं — फिर AES-256-GCM हर सेक्टर को अलग-अलग एन्क्रिप्ट और प्रमाणित करता है, और ऊपर से वैश्विक HMAC-SHA256 प्रमाणन। ग़लत पासफ़्रेज़ या बदली गई फ़ाइल पकड़ी जाती है, कभी मौन शोर के रूप में नहीं लौटाई जाती। ऊपर के स्टेग्नोग्राफ़ी उपकरण से भिन्न। पूरी तरह क्लाइंट-पक्ष में: पासफ़्रेज़ और फ़ाइलें ब्राउज़र से कभी बाहर नहीं जातीं।",
    "de": "Architektur mit zwei Schichten, nach einem externen kryptologischen Audit: Eine geometrische Schicht (SPN Ref256+Ref360, S-Box GF(2⁸), 4 Runden) leitet pro Sektor einen eigenen Sitzungsschlüssel ab — Schlüsseldiversifizierung, nicht die Verschlüsselung selbst —, dann verschlüsselt und authentifiziert AES-256-GCM jeden Sektor einzeln, mit einer globalen HMAC-SHA256-Authentifizierung obendrauf. Eine falsche Passphrase oder eine veränderte Datei werden erkannt, nie als stilles Rauschen wiedergegeben. Unterschieden vom oben stehenden Steganografie-Werkzeug. Vollständig clientseitig: Passphrase und Dateien verlassen den Browser nie.",
    "it": "Architettura a due strati, in seguito a un audit crittologico esterno: uno strato geometrico (SPN Ref256+Ref360, S-box GF(2⁸), 4 round) deriva una chiave di sessione unica per settore — diversificazione della chiave, non la cifratura in sé — poi AES-256-GCM cifra e autentica ogni settore singolarmente, con un'autenticazione HMAC-SHA256 globale sopra. Una passphrase errata o un file alterato sono rilevati, mai resi come rumore silenzioso. Distinto dallo strumento di steganografia qui sopra. Interamente lato client: la passphrase e i file non lasciano mai il browser.",
+   "ja": "外部の暗号学的監査を受けた二層のアーキテクチャ：幾何学の層（SPN Ref256+Ref360、S-box GF(2⁸)、4 ラウンド）がセクターごとに固有のセッション鍵を導き — これは暗号化そのものではなく鍵の多様化です — その後 AES-256-GCM が各セクターを個別に暗号化・認証し、その上に全体の HMAC-SHA256 認証がかかります。誤ったパスフレーズや改ざんされたファイルは検出され、静かなノイズとして返されることはありません。上のステガノグラフィの道具とは別物です。完全にクライアント側：パスフレーズとファイルがブラウザの外に出ることはありません。",
    "source": "SANS SOURCE ; pt : traduction IA 2026-12-18, à relire (TODO-RELECTURE.md)"
   },
   {
@@ -1260,6 +1356,7 @@
    "hi": "<label class=\"enc-label\" for=\"disk-passphrase\">पासफ़्रेज़</label>",
    "de": "<label class=\"enc-label\" for=\"disk-passphrase\">Passphrase</label>",
    "it": "<label class=\"enc-label\" for=\"disk-passphrase\">Passphrase</label>",
+   "ja": "<label class=\"enc-label\" for=\"disk-passphrase\">パスフレーズ</label>",
    "source": "SANS SOURCE ; pt : traduction IA 2026-12-18, à relire (TODO-RELECTURE.md)"
   },
   {
@@ -1273,6 +1370,7 @@
    "hi": "एक बार दर्ज करें, नीचे के एन्क्रिप्ट और डिक्रिप्ट बटन सीधे उसका उपयोग करते हैं।",
    "de": "Einmal eingegeben, wird sie von den Schaltflächen Verschlüsseln und Entschlüsseln unten direkt verwendet.",
    "it": "Inserita una sola volta, usata direttamente dai pulsanti Cifra e Decifra qui sotto.",
+   "ja": "一度入力すれば、下の暗号化・復号ボタンがそのまま使います。",
    "source": "SANS SOURCE ; pt : traduction IA 2026-12-18, à relire (TODO-RELECTURE.md)"
   },
   {
@@ -1286,6 +1384,7 @@
    "hi": "<h2>फ़ाइल एन्क्रिप्ट करें</h2>",
    "de": "<h2>Eine Datei verschlüsseln</h2>",
    "it": "<h2>Cifrare un file</h2>",
+   "ja": "<h2>ファイルを暗号化</h2>",
    "source": "SANS SOURCE ; pt : traduction IA 2026-12-18, à relire (TODO-RELECTURE.md)"
   },
   {
@@ -1299,6 +1398,7 @@
    "hi": "<label class=\"enc-label\" for=\"disk-file-encrypt\">एन्क्रिप्ट करने की फ़ाइल</label>",
    "de": "<label class=\"enc-label\" for=\"disk-file-encrypt\">Zu verschlüsselnde Datei</label>",
    "it": "<label class=\"enc-label\" for=\"disk-file-encrypt\">File da cifrare</label>",
+   "ja": "<label class=\"enc-label\" for=\"disk-file-encrypt\">暗号化するファイル</label>",
    "source": "SANS SOURCE ; pt : traduction IA 2026-12-18, à relire (TODO-RELECTURE.md)"
   },
   {
@@ -1312,6 +1412,7 @@
    "hi": "<button type=\"button\" class=\"enc-btn\" id=\"btnDiskEncrypt\">एन्क्रिप्ट करें →</button>",
    "de": "<button type=\"button\" class=\"enc-btn\" id=\"btnDiskEncrypt\">Verschlüsseln →</button>",
    "it": "<button type=\"button\" class=\"enc-btn\" id=\"btnDiskEncrypt\">Cifra →</button>",
+   "ja": "<button type=\"button\" class=\"enc-btn\" id=\"btnDiskEncrypt\">暗号化 →</button>",
    "source": "SANS SOURCE ; pt : traduction IA 2026-12-18, à relire (TODO-RELECTURE.md)"
   },
   {
@@ -1325,6 +1426,7 @@
    "hi": "<h2>फ़ाइल डिक्रिप्ट करें</h2>",
    "de": "<h2>Eine Datei entschlüsseln</h2>",
    "it": "<h2>Decifrare un file</h2>",
+   "ja": "<h2>ファイルを復号</h2>",
    "source": "SANS SOURCE ; pt : traduction IA 2026-12-18, à relire (TODO-RELECTURE.md)"
   },
   {
@@ -1338,6 +1440,7 @@
    "hi": "डिक्रिप्ट करने की .lldh फ़ाइल",
    "de": "Zu entschlüsselnde .lldh-Datei",
    "it": "File .lldh da decifrare",
+   "ja": "復号する .lldh ファイル",
    "source": "SANS SOURCE ; pt : traduction IA 2026-12-18, à relire (TODO-RELECTURE.md)"
   },
   {
@@ -1351,6 +1454,7 @@
    "hi": "<button type=\"button\" class=\"enc-btn\" id=\"btnDiskDecrypt\">डिक्रिप्ट करें →</button>",
    "de": "<button type=\"button\" class=\"enc-btn\" id=\"btnDiskDecrypt\">Entschlüsseln →</button>",
    "it": "<button type=\"button\" class=\"enc-btn\" id=\"btnDiskDecrypt\">Decifra →</button>",
+   "ja": "<button type=\"button\" class=\"enc-btn\" id=\"btnDiskDecrypt\">復号 →</button>",
    "source": "SANS SOURCE ; pt : traduction IA 2026-12-18, à relire (TODO-RELECTURE.md)"
   },
   {
@@ -1364,6 +1468,7 @@
    "hi": "ग़लत पासफ़्रेज़ या बदली गई फ़ाइल स्पष्ट त्रुटि (HMAC-SHA256 सत्यापन) उत्पन्न करती है, मौन शोर नहीं।",
    "de": "Eine falsche Passphrase oder eine veränderte Datei lösen einen ausdrücklichen Fehler aus (HMAC-SHA256-Prüfung), statt stilles Rauschen zu erzeugen.",
    "it": "Una passphrase errata o un file alterato provocano un errore esplicito (verifica HMAC-SHA256) invece di produrre rumore silenzioso.",
+   "ja": "誤ったパスフレーズや改ざんされたファイルは、静かなノイズを生む代わりに明示的なエラー（HMAC-SHA256 の検証）を引き起こします。",
    "source": "SANS SOURCE ; pt : traduction IA 2026-12-18, à relire (TODO-RELECTURE.md)"
   },
   {
@@ -1377,6 +1482,7 @@
    "hi": "<h2>सुरक्षा आँकड़े</h2>",
    "de": "<h2>Sicherheitsstatistik</h2>",
    "it": "<h2>Statistiche di sicurezza</h2>",
+   "ja": "<h2>安全性の統計</h2>",
    "source": "SANS SOURCE ; pt : traduction IA 2026-12-18, à relire (TODO-RELECTURE.md)"
   },
   {
@@ -1390,6 +1496,7 @@
    "hi": "<b>ज्यामितीय परत (कुंजी-विविधीकरण)</b>: SPN Ref256+Ref360 — GF(2⁸) S-बॉक्स (max_DDT ≤ 4 सिद्ध, Nyberg 1994), Ref256 क्रमचय (12 288 विन्यास), MixBlock MDS (AES का ShiftRows+MixColumns, branch number ≥4), Ref360 क्रमचय (342 विन्यास), 4 चक्र — प्रति सेक्टर 256-बिट सत्र-कुंजी व्युत्पन्न करती है, स्वतंत्र एन्क्रिप्शन के रूप में दावा नहीं किया गया",
    "de": "<b>Geometrische Schicht (Schlüsseldiversifizierung)</b>: SPN Ref256+Ref360 — S-Box GF(2⁸) (max_DDT ≤ 4 bewiesen, Nyberg 1994), Permutation Ref256 (12 288 Konfigurationen), MixBlock MDS (ShiftRows+MixColumns von AES, Branch Number ≥4), Permutation Ref360 (342 Konfigurationen), 4 Runden — leitet pro Sektor einen 256-Bit-Sitzungsschlüssel ab, nicht als eigenständige Verschlüsselung beansprucht",
    "it": "<b>Strato geometrico (diversificazione della chiave)</b>: SPN Ref256+Ref360 — S-box GF(2⁸) (max_DDT ≤ 4 provato, Nyberg 1994), permutazione Ref256 (12 288 configurazioni), MixBlock MDS (ShiftRows+MixColumns di AES, branch number ≥4), permutazione Ref360 (342 configurazioni), 4 round — deriva una chiave di sessione di 256 bit per settore, non rivendicata come cifratura autonoma",
+   "ja": "<b>幾何学の層（鍵の多様化）</b>：SPN Ref256+Ref360 — S-box GF(2⁸)（max_DDT ≤ 4 が証明済み、Nyberg 1994）、Ref256 の置換（12 288 通りの構成）、MixBlock MDS（AES の ShiftRows+MixColumns、分岐数 ≥4）、Ref360 の置換（342 通りの構成）、4 ラウンド — セクターごとに 256 ビットのセッション鍵を導きます。独立した暗号化としては主張しません",
    "source": "SANS SOURCE ; pt : traduction IA 2026-12-18, à relire (TODO-RELECTURE.md)"
   },
   {
@@ -1403,6 +1510,7 @@
    "hi": "<b>मानक परत (गोपनीयता + अखंडता)</b>: प्रति सेक्टर AES-256-GCM, 128-बिट प्रमाणन-टैग — Python संदर्भ XChaCha20-Poly1305 (ब्राउज़रों की Web Crypto API में अनुपस्थित) का उपयोग करता है; यहाँ उसके स्थान पर AES-256-GCM, ब्राउज़र के मूल और परखे कार्यान्वयन के माध्यम से गारंटी की वही श्रेणी",
    "de": "<b>Standardschicht (Vertraulichkeit + Integrität)</b>: AES-256-GCM pro Sektor, 128-Bit-Authentifizierungs-Tag — die Python-Referenz verwendet XChaCha20-Poly1305 (in der Web-Crypto-API der Browser nicht vorhanden); AES-256-GCM wird hier an dessen Stelle gesetzt, gleiche Garantieklasse durch die native, geprüfte Implementierung des Browsers",
    "it": "<b>Strato standard (riservatezza + integrità)</b>: AES-256-GCM per settore, tag di autenticazione di 128 bit — il riferimento Python usa XChaCha20-Poly1305 (assente dall'API Web Crypto dei browser); AES-256-GCM vi è sostituito qui, stessa classe di garanzia grazie all'implementazione nativa e verificata del browser",
+   "ja": "<b>標準の層（機密性 + 完全性）</b>：セクターごとの AES-256-GCM、128 ビットの認証タグ — Python の参照は XChaCha20-Poly1305（ブラウザの Web Crypto API にはありません）を使い、ここではそれに代えて AES-256-GCM を用います。ブラウザのネイティブで監査された実装により、保証の水準は同じです",
    "source": "SANS SOURCE ; pt : traduction IA 2026-12-18, à relire (TODO-RELECTURE.md)"
   },
   {
@@ -1416,6 +1524,7 @@
    "hi": "<b>कुंजी-व्युत्पत्ति</b>: PBKDF2-SHA256, 300 000 पुनरावृत्तियाँ — एक बार पासफ़्रेज़ → मास्टर कुंजी (पृष्ठ द्वारा प्रबंधित 128-बिट नमक), दूसरी बार मास्टर कुंजी → ज्यामितीय कुंजी (हर फ़ाइल का अपना 256-बिट नमक)",
    "de": "<b>Schlüsselableitung</b>: PBKDF2-SHA256, 300 000 Iterationen — einmal Passphrase → Hauptschlüssel (128-Bit-Salz, von der Seite verwaltet), ein zweites Mal Hauptschlüssel → geometrischer Schlüssel (256-Bit-Salz, eigen für jede Datei)",
    "it": "<b>Derivazione della chiave</b>: PBKDF2-SHA256, 300 000 iterazioni — una volta passphrase → chiave maestra (sale di 128 bit gestito dalla pagina), una seconda volta chiave maestra → chiave geometrica (sale di 256 bit proprio di ciascun file)",
+   "ja": "<b>鍵導出</b>：PBKDF2-SHA256、300 000 回の反復 — 一度目はパスフレーズ → マスター鍵（ページが管理する 128 ビットのソルト）、二度目はマスター鍵 → 幾何学の鍵（各ファイル固有の 256 ビットのソルト）",
    "source": "SANS SOURCE ; pt : traduction IA 2026-12-18, à relire (TODO-RELECTURE.md)"
   },
   {
@@ -1429,6 +1538,7 @@
    "hi": "<b>Nonce</b>: 192 बिट (प्रति फ़ाइल यादृच्छिक), HKDF-SHA256 से व्युत्पन्न प्रति सेक्टर भिन्न nonce",
    "de": "<b>Nonce</b>: 192 Bit (zufällig pro Datei), ein eigener Nonce pro Sektor, über HKDF-SHA256 abgeleitet",
    "it": "<b>Nonce</b>: 192 bit (casuale per file), un nonce distinto per settore derivato tramite HKDF-SHA256",
+   "ja": "<b>ナンス</b>：192 ビット（ファイルごとにランダム）、セクターごとに別のナンスを HKDF-SHA256 で導出",
    "source": "SANS SOURCE ; pt : traduction IA 2026-12-18, à relire (TODO-RELECTURE.md)"
   },
   {
@@ -1442,6 +1552,7 @@
    "hi": "<b>अखंडता</b>: प्रति सेक्टर AES-GCM टैग + वैश्विक HMAC-SHA256 (256 बिट) — किसी भी बदलाव या ग़लत पासफ़्रेज़ को पकड़ता है, कभी मौन शोर के रूप में नहीं लौटाता",
    "de": "<b>Integrität</b>: AES-GCM-Tag pro Sektor + globaler HMAC-SHA256 (256 Bit) — erkennt jede Veränderung oder falsche Passphrase, nie als stilles Rauschen wiedergegeben",
    "it": "<b>Integrità</b>: tag AES-GCM per settore + HMAC-SHA256 globale (256 bit) — rileva qualsiasi alterazione o passphrase errata, mai resa come rumore silenzioso",
+   "ja": "<b>完全性</b>：セクターごとの AES-GCM タグ + 全体の HMAC-SHA256（256 ビット）— 改ざんや誤ったパスフレーズを検出し、静かなノイズとして返しません",
    "source": "SANS SOURCE ; pt : traduction IA 2026-12-18, à relire (TODO-RELECTURE.md)"
   },
   {
@@ -1455,6 +1566,7 @@
    "hi": "<h4>लाइसेंस</h4>",
    "de": "<h4>Lizenz</h4>",
    "it": "<h4>Licenza</h4>",
+   "ja": "<h4>ライセンス</h4>",
    "source": "SANS SOURCE ; pt : traduction IA 2026-12-18, à relire (TODO-RELECTURE.md)"
   },
   {
@@ -1468,6 +1580,7 @@
    "hi": "यह सॉफ़्टवेयर <a href=\"https://github.com/anibaledel/livreedhermes/blob/main/LICENSE\" target=\"_blank\" rel=\"noopener\">GNU AGPL v3</a> के अंतर्गत वितरित है।",
    "de": "Diese Software wird unter der <a href=\"https://github.com/anibaledel/livreedhermes/blob/main/LICENSE\" target=\"_blank\" rel=\"noopener\">GNU AGPL v3</a> vertrieben.",
    "it": "Questo software è distribuito sotto <a href=\"https://github.com/anibaledel/livreedhermes/blob/main/LICENSE\" target=\"_blank\" rel=\"noopener\">GNU AGPL v3</a>.",
+   "ja": "このソフトウェアは <a href=\"https://github.com/anibaledel/livreedhermes/blob/main/LICENSE\" target=\"_blank\" rel=\"noopener\">GNU AGPL v3</a> のもとで配布されます。",
    "source": "SANS SOURCE ; pt : traduction IA 2026-12-18, à relire (TODO-RELECTURE.md)"
   },
   {
@@ -1481,6 +1594,7 @@
    "hi": "AGPL के दायित्वों के बिना उपयोग (उत्पाद में एकीकरण, रक्षा अनुप्रयोग, सशुल्क सेवा) के लिए व्यावसायिक लाइसेंस अनुरोध पर: <a href=\"mailto:anibaledel@gmail.com\">anibaledel@gmail.com</a> — <a href=\"https://github.com/anibaledel/livreedhermes/blob/main/LICENSE-COMMERCIAL\" target=\"_blank\" rel=\"noopener\">व्यावसायिक लाइसेंस</a> भी देखें।",
    "de": "Kommerzielle Lizenz auf Anfrage, für eine Nutzung ohne die Pflichten der AGPL (Produktintegration, Verteidigungsanwendung, kostenpflichtiger Dienst): <a href=\"mailto:anibaledel@gmail.com\">anibaledel@gmail.com</a> — siehe auch die <a href=\"https://github.com/anibaledel/livreedhermes/blob/main/LICENSE-COMMERCIAL\" target=\"_blank\" rel=\"noopener\">kommerzielle Lizenz</a>.",
    "it": "Licenza commerciale su richiesta, per un uso senza gli obblighi dell'AGPL (integrazione in prodotti, applicazione per la difesa, servizio a pagamento): <a href=\"mailto:anibaledel@gmail.com\">anibaledel@gmail.com</a> — vedi anche la <a href=\"https://github.com/anibaledel/livreedhermes/blob/main/LICENSE-COMMERCIAL\" target=\"_blank\" rel=\"noopener\">licenza commerciale</a>.",
+   "ja": "AGPL の義務なしに使うための商用ライセンスは、要望に応じて提供します（製品への組み込み、防衛用途のアプリケーション、有償サービス）：<a href=\"mailto:anibaledel@gmail.com\">anibaledel@gmail.com</a> — <a href=\"https://github.com/anibaledel/livreedhermes/blob/main/LICENSE-COMMERCIAL\" target=\"_blank\" rel=\"noopener\">商用ライセンス</a>も参照してください。",
    "source": "SANS SOURCE ; pt : traduction IA 2026-12-18, à relire (TODO-RELECTURE.md)"
   },
   {
@@ -1494,6 +1608,7 @@
    "hi": "एल्गोरिदम लेखक की एक तकनीकी टिप्पणी में वर्णित (पांडुलिपि, अप्रकाशित, DOI नहीं) · पूर्ववर्ती पेटेंट: <a href=\"https://patents.google.com/patent/FR2865054A1/fr\" target=\"_blank\" rel=\"noopener\">FR2865054</a> · Wikidata <a href=\"https://www.wikidata.org/wiki/Q141191562\" target=\"_blank\" rel=\"noopener\">Q141191562</a>",
    "de": "Algorithmus in einer technischen Notiz des Autors beschrieben (Manuskript, unveröffentlicht, kein DOI) · Vorausgehendes Patent: <a href=\"https://patents.google.com/patent/FR2865054A1/fr\" target=\"_blank\" rel=\"noopener\">FR2865054</a> · Wikidata <a href=\"https://www.wikidata.org/wiki/Q141191562\" target=\"_blank\" rel=\"noopener\">Q141191562</a>",
    "it": "Algoritmo descritto in una nota tecnica dell'autore (manoscritto, non pubblicato, nessun DOI) · Brevetto antecedente: <a href=\"https://patents.google.com/patent/FR2865054A1/fr\" target=\"_blank\" rel=\"noopener\">FR2865054</a> · Wikidata <a href=\"https://www.wikidata.org/wiki/Q141191562\" target=\"_blank\" rel=\"noopener\">Q141191562</a>",
+   "ja": "アルゴリズムは著者の技術ノートに記載（原稿、未発表、DOI なし） · 先行特許：<a href=\"https://patents.google.com/patent/FR2865054A1/fr\" target=\"_blank\" rel=\"noopener\">FR2865054</a> · Wikidata <a href=\"https://www.wikidata.org/wiki/Q141191562\" target=\"_blank\" rel=\"noopener\">Q141191562</a>",
    "source": "SANS SOURCE ; pt : traduction IA 2026-12-18, à relire (TODO-RELECTURE.md)"
   },
   {
@@ -1507,6 +1622,7 @@
    "hi": "<a href=\"https://anibal-amiot.com\" target=\"_blank\" rel=\"noopener\">anibal-amiot.com</a> · Wikidata <a href=\"https://www.wikidata.org/wiki/Q141191562\" target=\"_blank\" rel=\"noopener\">Q141191562</a> · पेटेंट FR2865054",
    "de": "<a href=\"https://anibal-amiot.com\" target=\"_blank\" rel=\"noopener\">anibal-amiot.com</a> · Wikidata <a href=\"https://www.wikidata.org/wiki/Q141191562\" target=\"_blank\" rel=\"noopener\">Q141191562</a> · Patent FR2865054",
    "it": "<a href=\"https://anibal-amiot.com\" target=\"_blank\" rel=\"noopener\">anibal-amiot.com</a> · Wikidata <a href=\"https://www.wikidata.org/wiki/Q141191562\" target=\"_blank\" rel=\"noopener\">Q141191562</a> · Brevetto FR2865054",
+   "ja": "<a href=\"https://anibal-amiot.com\" target=\"_blank\" rel=\"noopener\">anibal-amiot.com</a> · Wikidata <a href=\"https://www.wikidata.org/wiki/Q141191562\" target=\"_blank\" rel=\"noopener\">Q141191562</a> · 特許 FR2865054",
    "source": "SANS SOURCE ; pt : traduction IA 2026-12-18, à relire (TODO-RELECTURE.md)"
   },
   {
@@ -1520,6 +1636,7 @@
    "hi": "aria-label=\"एनकोडर के भाग\"",
    "de": "aria-label=\"Teile des Kodierers\"",
    "it": "aria-label=\"Parti del codificatore\"",
+   "ja": "aria-label=\"符号化器の各部\"",
    "source": "SANS SOURCE ; pt : traduction IA 2026-12-18, à relire (TODO-RELECTURE.md)"
   },
   {
@@ -1533,6 +1650,7 @@
    "hi": "aria-label=\"एन्कोडिंग ग्रिड\"",
    "de": "aria-label=\"Kodierungsraster\"",
    "it": "aria-label=\"Griglia di codifica\"",
+   "ja": "aria-label=\"符号化の格子\"",
    "source": "SANS SOURCE ; pt : traduction IA 2026-12-18, à relire (TODO-RELECTURE.md)"
   },
   {
@@ -1546,6 +1664,7 @@
    "hi": "placeholder=\"संवादी का offer चिपकाएँ\"",
    "de": "placeholder=\"Das Offer des Gesprächspartners einfügen\"",
    "it": "placeholder=\"Incolla l'offer dell'interlocutore\"",
+   "ja": "placeholder=\"相手の offer を貼り付け\"",
    "source": "SANS SOURCE ; pt : traduction IA 2026-12-18, à relire (TODO-RELECTURE.md)"
   },
   {
@@ -1559,6 +1678,7 @@
    "hi": "placeholder=\"आपका संदेश यहाँ\"",
    "de": "placeholder=\"IHRE NACHRICHT HIER\"",
    "it": "placeholder=\"IL TUO MESSAGGIO QUI\"",
+   "ja": "placeholder=\"ここにメッセージを\"",
    "source": "SANS SOURCE ; pt : traduction IA 2026-12-18, à relire (TODO-RELECTURE.md)"
   },
   {
@@ -1572,6 +1692,7 @@
    "hi": "placeholder=\"Carter पासफ़्रेज़\"",
    "de": "placeholder=\"Carter-Passphrase\"",
    "it": "placeholder=\"Passphrase Carter\"",
+   "ja": "placeholder=\"Carter パスフレーズ\"",
    "source": "SANS SOURCE ; pt : traduction IA 2026-12-18, à relire (TODO-RELECTURE.md)"
   },
   {
@@ -1585,6 +1706,7 @@
    "hi": "aria-label=\"फ़ाइल से CSV ग्रिड लोड करें\"",
    "de": "aria-label=\"Ein CSV-Raster aus einer Datei laden\"",
    "it": "aria-label=\"Carica una griglia CSV da un file\"",
+   "ja": "aria-label=\"ファイルから CSV の格子を読み込む\"",
    "source": "SANS SOURCE ; pt : traduction IA 2026-12-18, à relire (TODO-RELECTURE.md)"
   },
   {
@@ -1598,6 +1720,7 @@
    "hi": "placeholder=\"मास्टर कुंजी (hex, 64 अक्षर)\"",
    "de": "placeholder=\"Hauptschlüssel (hex, 64 Zeichen)\"",
    "it": "placeholder=\"Chiave maestra (hex, 64 caratteri)\"",
+   "ja": "placeholder=\"マスター鍵（16 進 64 文字）\"",
    "source": "SANS SOURCE ; pt : traduction IA 2026-12-18, à relire (TODO-RELECTURE.md)"
   },
   {
@@ -1611,6 +1734,7 @@
    "hi": "placeholder=\"सितंबर 2026 से पहले बने ग्रिड के लिए खाली छोड़ें\"",
    "de": "placeholder=\"leer lassen für ein vor September 2026 erzeugtes Raster\"",
    "it": "placeholder=\"lascia vuoto per una griglia prodotta prima di settembre 2026\"",
+   "ja": "placeholder=\"2026 年 9 月より前に作られた格子なら空欄のまま\"",
    "source": "SANS SOURCE ; pt : traduction IA 2026-12-18, à relire (TODO-RELECTURE.md)"
   },
   {
@@ -1624,6 +1748,7 @@
    "hi": "placeholder=\"Vault का पासफ़्रेज़\"",
    "de": "placeholder=\"Passphrase des Vault\"",
    "it": "placeholder=\"Passphrase del vault\"",
+   "ja": "placeholder=\"Vault のパスフレーズ\"",
    "source": "SANS SOURCE ; pt : traduction IA 2026-12-18, à relire (TODO-RELECTURE.md)"
   },
   {
@@ -1637,6 +1762,7 @@
    "hi": "aria-label=\"खोलने की .sbvault फ़ाइल\"",
    "de": "aria-label=\"Zu öffnende .sbvault-Datei\"",
    "it": "aria-label=\"File .sbvault da aprire\"",
+   "ja": "aria-label=\"開く .sbvault ファイル\"",
    "source": "SANS SOURCE ; pt : traduction IA 2026-12-18, à relire (TODO-RELECTURE.md)"
   },
   {
@@ -1650,6 +1776,7 @@
    "hi": "aria-label=\"vault में जोड़ने की फ़ाइल\"",
    "de": "aria-label=\"Zum Vault hinzuzufügende Datei\"",
    "it": "aria-label=\"File da aggiungere al vault\"",
+   "ja": "aria-label=\"Vault に追加するファイル\"",
    "source": "SANS SOURCE ; pt : traduction IA 2026-12-18, à relire (TODO-RELECTURE.md)"
   },
   {
@@ -1663,6 +1790,7 @@
    "hi": "placeholder=\"आपका पासफ़्रेज़\"",
    "de": "placeholder=\"Ihre Passphrase\"",
    "it": "placeholder=\"La tua passphrase\"",
+   "ja": "placeholder=\"あなたのパスフレーズ\"",
    "source": "SANS SOURCE ; pt : traduction IA 2026-12-18, à relire (TODO-RELECTURE.md)"
   },
   {
@@ -1676,6 +1804,7 @@
    "hi": "Carter-256 — अंख क्रॉस संदर्भ (डिफ़ॉल्ट)",
    "de": "Carter-256 — Henkelkreuz-Referent (Standard)",
    "it": "Carter-256 — referente croce ansata (predefinito)",
+   "ja": "Carter-256 — 取っ手付き十字の参照（既定）",
    "source": "SANS SOURCE ; pt : traduction IA 2026-12-18, à relire (TODO-RELECTURE.md)"
   },
   {
@@ -1689,6 +1818,7 @@
    "hi": "Carter-Random — कुंजी से व्युत्पन्न यादृच्छिक संदर्भ",
    "de": "Carter-Random — zufälliger, aus dem Schlüssel abgeleiteter Referent",
    "it": "Carter-Random — referente casuale derivato dalla chiave",
+   "ja": "Carter-Random — 鍵から導かれるランダムな参照",
    "source": "SANS SOURCE ; pt : traduction IA 2026-12-18, à relire (TODO-RELECTURE.md)"
   },
   {
@@ -1702,6 +1832,7 @@
    "hi": "ब्राउज़र में प्रकार उपलब्ध नहीं: ${variant}।",
    "de": "Variante im Browser nicht verfügbar: ${variant}.",
    "it": "Variante non disponibile nel browser: ${variant}.",
+   "ja": "ブラウザでは利用できないバリアント：${variant}。",
    "source": "SANS SOURCE ; pt : traduction IA 2026-12-18, à relire (TODO-RELECTURE.md)"
   },
   {
@@ -1715,6 +1846,7 @@
    "hi": "यह कुंजी मेटा (संकेंद्रित) मोड में व्याकरण व्युत्पन्न करती है, जो अभी JS में पोर्ट नहीं हुआ — दूसरी कुंजी से पुनः प्रयास करें।",
    "de": "Dieser Schlüssel leitet eine Grammatik im Metamodus (konzentrisch) ab, der noch nicht nach JS portiert ist — versuchen Sie es mit einem anderen Schlüssel.",
    "it": "Questa chiave deriva una grammatica in modalità meta (concentrica), non ancora portata in JS — riprova con un'altra chiave.",
+   "ja": "この鍵はメタ（同心）モードの文法を導きますが、これはまだ JS に移植されていません — 別の鍵でやり直してください。",
    "source": "SANS SOURCE ; pt : traduction IA 2026-12-18, à relire (TODO-RELECTURE.md)"
   },
   {
@@ -1728,6 +1860,7 @@
    "hi": "<div>एन्कोड किया संदेश: <span class=\"enc-msg\">${msg}</span></div>\n       <div style=\"margin-top:6px\">डिकोड: <span class=\"enc-msg\">${decoded}</span> — समान: ${decoded===msg}</div>",
    "de": "<div>Kodierte Nachricht: <span class=\"enc-msg\">${msg}</span></div>\n       <div style=\"margin-top:6px\">Dekodiert: <span class=\"enc-msg\">${decoded}</span> — identisch: ${decoded===msg}</div>",
    "it": "<div>Messaggio codificato: <span class=\"enc-msg\">${msg}</span></div>\n       <div style=\"margin-top:6px\">Decodificato: <span class=\"enc-msg\">${decoded}</span> — identico: ${decoded===msg}</div>",
+   "ja": "<div>符号化されたメッセージ：<span class=\"enc-msg\">${msg}</span></div>\n       <div style=\"margin-top:6px\">復号結果：<span class=\"enc-msg\">${decoded}</span> — 一致：${decoded===msg}</div>",
    "source": "SANS SOURCE ; pt : traduction IA 2026-12-18, à relire (TODO-RELECTURE.md)"
   },
   {
@@ -1741,6 +1874,7 @@
    "hi": "<b>Carter-256</b>, ग्रिड 90×90 (8 100 खाने) — एक ही 256-बिट मास्टर कुंजी एन्क्रिप्शन (XChaCha20-Poly1305) और ग्रिड का व्याकरण व्युत्पन्न करती है · 8 100 में से ${nMsgCells} खाने संदेश वहन करते हैं<br>\n       पूरे ग्रिड पर 44 प्रतीकों का χ²: <b>${chi2.toFixed(1)}</b> (${df} स्वातंत्र्य-कोटि) — एकसमान शोर से अप्रभेद्य ग्रिड ${df} के निकट χ² देता है।",
    "de": "<b>Carter-256</b>, Raster 90×90 (8 100 Zellen) — ein einziger 256-Bit-Hauptschlüssel leitet die Verschlüsselung (XChaCha20-Poly1305) und die Grammatik des Rasters ab · ${nMsgCells} von 8 100 Zellen tragen die Nachricht<br>\n       χ² der 44 Symbole auf dem gesamten Raster: <b>${chi2.toFixed(1)}</b> (${df} Freiheitsgrade) — ein von gleichförmigem Rauschen ununterscheidbares Raster ergibt ein χ² nahe ${df}.",
    "it": "<b>Carter-256</b>, griglia 90×90 (8 100 celle) — una sola chiave maestra di 256 bit deriva la cifratura (XChaCha20-Poly1305) e la grammatica della griglia · ${nMsgCells} celle su 8 100 portano il messaggio<br>\n       χ² dei 44 simboli sull'intera griglia: <b>${chi2.toFixed(1)}</b> (${df} gradi di libertà) — una griglia indistinguibile dal rumore uniforme dà un χ² vicino a ${df}.",
+   "ja": "<b>Carter-256</b>、格子 90×90（8 100 セル）— 一つの 256 ビットのマスター鍵が、暗号化（XChaCha20-Poly1305）と格子の文法を導きます · 8 100 のうち ${nMsgCells} のセルがメッセージを運びます<br>\n       格子全体での 44 個の記号の χ²：<b>${chi2.toFixed(1)}</b>（自由度 ${df}）— 一様なノイズと区別できない格子は、${df} に近い χ² を与えます。",
    "source": "SANS SOURCE ; pt : traduction IA 2026-12-18, à relire (TODO-RELECTURE.md)"
   },
   {
@@ -1754,6 +1888,7 @@
    "hi": "एक संदेश दर्ज करें।",
    "de": "Geben Sie eine Nachricht ein.",
    "it": "Inserisci un messaggio.",
+   "ja": "メッセージを入力してください。",
    "source": "SANS SOURCE ; pt : traduction IA 2026-12-18, à relire (TODO-RELECTURE.md)"
   },
   {
@@ -1767,6 +1902,7 @@
    "hi": "संदेश «${msg}» एन्कोड हुआ — ग्रिड 90×90, प्रकार ${variant}।",
    "de": "Nachricht «${msg}» kodiert — Raster 90×90, Variante ${variant}.",
    "it": "Messaggio «${msg}» codificato — griglia 90×90, variante ${variant}.",
+   "ja": "メッセージ「${msg}」を符号化しました — 格子 90×90、バリアント ${variant}。",
    "source": "SANS SOURCE ; pt : traduction IA 2026-12-18, à relire (TODO-RELECTURE.md)"
   },
   {
@@ -1780,6 +1916,7 @@
    "hi": "Carter मास्टर कुंजी (hex): ",
    "de": "Carter-Hauptschlüssel (hex): ",
    "it": "Chiave maestra Carter (hex): ",
+   "ja": "Carter マスター鍵（16 進）：",
    "source": "SANS SOURCE ; pt : traduction IA 2026-12-18, à relire (TODO-RELECTURE.md)"
   },
   {
@@ -1793,6 +1930,7 @@
    "hi": "ग्रिड और मास्टर कुंजी भरें।",
    "de": "Füllen Sie das Raster und den Hauptschlüssel aus.",
    "it": "Riempi la griglia e la chiave maestra.",
+   "ja": "格子とマスター鍵を入力してください。",
    "source": "SANS SOURCE ; pt : traduction IA 2026-12-18, à relire (TODO-RELECTURE.md)"
   },
   {
@@ -1806,6 +1944,7 @@
    "hi": "डिकोड किया संदेश: <span class=\"enc-msg\">${msg}</span>",
    "de": "Dekodierte Nachricht: <span class=\"enc-msg\">${msg}</span>",
    "it": "Messaggio decodificato: <span class=\"enc-msg\">${msg}</span>",
+   "ja": "復号されたメッセージ：<span class=\"enc-msg\">${msg}</span>",
    "source": "SANS SOURCE ; pt : traduction IA 2026-12-18, à relire (TODO-RELECTURE.md)"
   },
   {
@@ -1819,6 +1958,7 @@
    "hi": "अमान्य offer: ${raw.length} बाइट, ${SC_OFFER_SIZE} अपेक्षित (पहचान ‖ अस्थायी)।",
    "de": "Ungültiges Offer: ${raw.length} Bytes, ${SC_OFFER_SIZE} erwartet (Identität ‖ flüchtig).",
    "it": "Offer non valido: ${raw.length} byte, ${SC_OFFER_SIZE} attesi (identità ‖ effimera).",
+   "ja": "無効な offer：${raw.length} バイト、期待値 ${SC_OFFER_SIZE}（アイデンティティ ‖ 一時）。",
    "source": "SANS SOURCE ; pt : traduction IA 2026-12-18, à relire (TODO-RELECTURE.md)"
   },
   {
@@ -1832,6 +1972,7 @@
    "hi": "Offer आपकी अपनी पहचान घोषित करता है: संदेश का प्रतिबिंब, या संवादी का ग़लत चयन।",
    "de": "Das Offer kündigt Ihre eigene Identität an: Spiegelung der Nachricht oder falsch gewählter Gesprächspartner.",
    "it": "L'offer annuncia la tua stessa identità: riflessione del messaggio o interlocutore scelto male.",
+   "ja": "この offer はあなた自身のアイデンティティを告げています：メッセージの反射、または相手の選び間違いです。",
    "source": "SANS SOURCE ; pt : traduction IA 2026-12-18, à relire (TODO-RELECTURE.md)"
   },
   {
@@ -1845,6 +1986,7 @@
    "hi": "सक्रिय सत्र: <b>${scSession.sessionId}</b> (Carter-256, ग्रिड 90×90)",
    "de": "Aktive Sitzung: <b>${scSession.sessionId}</b> (Carter-256, Raster 90×90)",
    "it": "Sessione attiva: <b>${scSession.sessionId}</b> (Carter-256, griglia 90×90)",
+   "ja": "有効なセッション：<b>${scSession.sessionId}</b>（Carter-256、格子 90×90）",
    "source": "SANS SOURCE ; pt : traduction IA 2026-12-18, à relire (TODO-RELECTURE.md)"
   },
   {
@@ -1858,6 +2000,7 @@
    "hi": "सक्रिय सत्र: ${scSession.sessionId}",
    "de": "Aktive Sitzung: ${scSession.sessionId}",
    "it": "Sessione attiva: ${scSession.sessionId}",
+   "ja": "有効なセッション：${scSession.sessionId}",
    "source": "SANS SOURCE ; pt : traduction IA 2026-12-18, à relire (TODO-RELECTURE.md)"
   },
   {
@@ -1871,6 +2014,7 @@
    "hi": "सक्रिय सत्र: ${scSession.sessionId} (Carter-256, ग्रिड 90×90)",
    "de": "Aktive Sitzung: ${scSession.sessionId} (Carter-256, Raster 90×90)",
    "it": "Sessione attiva: ${scSession.sessionId} (Carter-256, griglia 90×90)",
+   "ja": "有効なセッション：${scSession.sessionId}（Carter-256、格子 90×90）",
    "source": "SANS SOURCE ; pt : traduction IA 2026-12-18, à relire (TODO-RELECTURE.md)"
   },
   {
@@ -1884,6 +2028,7 @@
    "hi": "पहले एक सत्र व्युत्पन्न करें (Exchange टैब)।",
    "de": "Leiten Sie zuerst eine Sitzung ab (Reiter Exchange).",
    "it": "Deriva prima una sessione (scheda Exchange).",
+   "ja": "まずセッションを導出してください（Exchange タブ）。",
    "source": "SANS SOURCE ; pt : traduction IA 2026-12-18, à relire (TODO-RELECTURE.md)"
   },
   {
@@ -1897,6 +2042,7 @@
    "hi": "एक संदेश दर्ज करें।",
    "de": "Geben Sie eine Nachricht ein.",
    "it": "Inserisci un messaggio.",
+   "ja": "メッセージを入力してください。",
    "source": "SANS SOURCE ; pt : traduction IA 2026-12-18, à relire (TODO-RELECTURE.md)"
   },
   {
@@ -1910,6 +2056,7 @@
    "hi": "«${msg}» एन्कोड और डाउनलोड हुआ — grille_${scSession.sessionId.slice(0,8)}.csv",
    "de": "«${msg}» kodiert und heruntergeladen — grille_${scSession.sessionId.slice(0,8)}.csv",
    "it": "«${msg}» codificato e scaricato — grille_${scSession.sessionId.slice(0,8)}.csv",
+   "ja": "「${msg}」を符号化してダウンロードしました — grille_${scSession.sessionId.slice(0,8)}.csv",
    "source": "SANS SOURCE ; pt : traduction IA 2026-12-18, à relire (TODO-RELECTURE.md)"
   },
   {
@@ -1923,6 +2070,7 @@
    "hi": "इस ब्राउज़र में कोई पहचान नहीं। किसी भी विनिमय से पहले एक बनाएँ: वही आपके सत्रों को प्रमाणित करती है।",
    "de": "Keine Identität in diesem Browser. Erstellen Sie vor jedem Austausch eine: Sie authentifiziert Ihre Sitzungen.",
    "it": "Nessuna identità in questo browser. Creane una prima di qualsiasi scambio: è lei che autentica le tue sessioni.",
+   "ja": "このブラウザにアイデンティティがありません。やり取りの前に作成してください：セッションを認証するのはそれです。",
    "source": "SANS SOURCE ; pt : traduction IA 2026-12-18, à relire (TODO-RELECTURE.md)"
   },
   {
@@ -1936,6 +2084,7 @@
    "hi": "आपकी पहचान का फ़िंगरप्रिंट: <b>${await scFingerprintOf(pub)}</b><br>",
    "de": "Fingerprint Ihrer Identität: <b>${await scFingerprintOf(pub)}</b><br>",
    "it": "Fingerprint della tua identità: <b>${await scFingerprintOf(pub)}</b><br>",
+   "ja": "あなたのアイデンティティのフィンガープリント：<b>${await scFingerprintOf(pub)}</b><br>",
    "source": "SANS SOURCE ; pt : traduction IA 2026-12-18, à relire (TODO-RELECTURE.md)"
   },
   {
@@ -1949,6 +2098,7 @@
    "hi": "सार्वजनिक कुंजी: <span style=\"word-break:break-all\">${scBytesToHex(pub)}</span><br>",
    "de": "Öffentlicher Schlüssel: <span style=\"word-break:break-all\">${scBytesToHex(pub)}</span><br>",
    "it": "Chiave pubblica: <span style=\"word-break:break-all\">${scBytesToHex(pub)}</span><br>",
+   "ja": "公開鍵：<span style=\"word-break:break-all\">${scBytesToHex(pub)}</span><br>",
    "source": "SANS SOURCE ; pt : traduction IA 2026-12-18, à relire (TODO-RELECTURE.md)"
   },
   {
@@ -1962,6 +2112,7 @@
    "hi": "इसे अपने संवादियों को सुरक्षित माध्यम से दें — वे इसे उस offer से मिलाएँगे जो आप उन्हें भेजेंगे।",
    "de": "Geben Sie ihn Ihren Gesprächspartnern über einen sicheren Kanal — sie gleichen ihn mit dem Offer ab, das Sie ihnen schicken.",
    "it": "Dallo ai tuoi interlocutori tramite un canale sicuro — è ciò che confronteranno con l'offer che invierai loro.",
+   "ja": "安全な経路で相手に渡してください — 相手が、あなたが送る offer と照合するのはこれです。",
    "source": "SANS SOURCE ; pt : traduction IA 2026-12-18, à relire (TODO-RELECTURE.md)"
   },
   {
@@ -1975,6 +2126,7 @@
    "hi": "पहले अपनी पहचान बनाएँ (चरण 0)।",
    "de": "Erstellen Sie zuerst Ihre Identität (Schritt 0).",
    "it": "Crea prima la tua identità (passo 0).",
+   "ja": "まずアイデンティティを作成してください（手順 0）。",
    "source": "SANS SOURCE ; pt : traduction IA 2026-12-18, à relire (TODO-RELECTURE.md)"
   },
   {
@@ -1988,6 +2140,7 @@
    "hi": "व्युत्पन्न करने से पहले अपना offer बनाएँ (चरण 1)।",
    "de": "Erzeugen Sie Ihr Offer (Schritt 1), bevor Sie ableiten.",
    "it": "Genera il tuo offer (passo 1) prima di derivare.",
+   "ja": "導出の前に、offer を生成してください（手順 1）。",
    "source": "SANS SOURCE ; pt : traduction IA 2026-12-18, à relire (TODO-RELECTURE.md)"
   },
   {
@@ -2001,6 +2154,7 @@
    "hi": "अमान्य offer: 128 हेक्साडेसिमल अक्षर अपेक्षित (पहचान ‖ अस्थायी)।",
    "de": "Ungültiges Offer: 128 hexadezimale Zeichen erwartet (Identität ‖ flüchtig).",
    "it": "Offer non valido: attesi 128 caratteri esadecimali (identità ‖ effimera).",
+   "ja": "無効な offer：16 進 128 文字が必要です（アイデンティティ ‖ 一時）。",
    "source": "SANS SOURCE ; pt : traduction IA 2026-12-18, à relire (TODO-RELECTURE.md)"
   },
   {
@@ -2014,6 +2168,7 @@
    "hi": "Offer फ़िंगरप्रिंट घोषित करता है:\\n\\n${fp}\\n\\nइसे उससे मिलाएँ जो आपके संवादी ने आपको दूसरे माध्यम से दिया। यदि भिन्न हों, तो कोई बीच में घुस रहा है।\\n\\nक्या मेल खाता है?",
    "de": "Das Offer kündigt den Fingerprint an:\\n\\n${fp}\\n\\nGleichen Sie ihn mit dem ab, den Ihr Gesprächspartner Ihnen über einen anderen Kanal gegeben hat. Weichen sie ab, schiebt sich jemand dazwischen.\\n\\nStimmt er überein?",
    "it": "L'offer annuncia il fingerprint:\\n\\n${fp}\\n\\nConfrontalo con quello che il tuo interlocutore ti ha dato tramite un altro canale. Se differiscono, qualcuno si interpone.\\n\\nCorrisponde?",
+   "ja": "この offer は次のフィンガープリントを告げています：\\n\\n${fp}\\n\\n相手が別の経路で伝えたものと照合してください。異なる場合、誰かが割り込んでいます。\\n\\n一致しますか？",
    "source": "SANS SOURCE ; pt : traduction IA 2026-12-18, à relire (TODO-RELECTURE.md)"
   },
   {
@@ -2027,6 +2182,7 @@
    "hi": "विनिमय बाधित — सत्र व्युत्पन्न नहीं हुआ।",
    "de": "Austausch abgebrochen — Sitzung nicht abgeleitet.",
    "it": "Scambio interrotto — sessione non derivata.",
+   "ja": "交換を中断しました — セッションは導出されていません。",
    "source": "SANS SOURCE ; pt : traduction IA 2026-12-18, à relire (TODO-RELECTURE.md)"
   },
   {
@@ -2040,6 +2196,7 @@
    "hi": "सत्र व्युत्पन्न ✓<br>सत्र ID: <b>${session.sessionId}</b><br>",
    "de": "Sitzung abgeleitet ✓<br>Sitzungs-ID: <b>${session.sessionId}</b><br>",
    "it": "Sessione derivata ✓<br>ID sessione: <b>${session.sessionId}</b><br>",
+   "ja": "セッションを導出しました ✓<br>セッション ID：<b>${session.sessionId}</b><br>",
    "source": "SANS SOURCE ; pt : traduction IA 2026-12-18, à relire (TODO-RELECTURE.md)"
   },
   {
@@ -2053,6 +2210,7 @@
    "hi": "तिहरे DH से प्रमाणित — पहचान <b>${fp}</b> इस सत्र से बँधी है।<br>",
    "de": "Durch Dreifach-DH authentifiziert — die Identität <b>${fp}</b> ist an diese Sitzung gebunden.<br>",
    "it": "Autenticata da triplo DH — l'identità <b>${fp}</b> è legata a questa sessione.<br>",
+   "ja": "三重 DH で認証済み — アイデンティティ <b>${fp}</b> はこのセッションに結びついています。<br>",
    "source": "SANS SOURCE ; pt : traduction IA 2026-12-18, à relire (TODO-RELECTURE.md)"
   },
   {
@@ -2066,6 +2224,7 @@
    "hi": "प्रमाणन-शृंखला (सहायक, यदि फ़िंगरप्रिंट पहले सत्यापित न हो सका):<br>",
    "de": "Authentifizierungskette (Notbehelf, falls der Fingerprint vorher nicht geprüft werden konnte):<br>",
    "it": "Stringa di autenticazione (ripiego, se il fingerprint non ha potuto essere verificato prima):<br>",
+   "ja": "認証文字列（フィンガープリントを事前に確認できなかった場合の予備）：<br>",
    "source": "SANS SOURCE ; pt : traduction IA 2026-12-18, à relire (TODO-RELECTURE.md)"
   },
   {
@@ -2079,6 +2238,7 @@
    "hi": "Forward secrecy: अस्थायी कुंजी नष्ट ✓",
    "de": "Forward Secrecy: flüchtiger Schlüssel zerstört ✓",
    "it": "Forward secrecy: chiave effimera distrutta ✓",
+   "ja": "前方秘匿性：一時鍵を破棄しました ✓",
    "source": "SANS SOURCE ; pt : traduction IA 2026-12-18, à relire (TODO-RELECTURE.md)"
   },
   {
@@ -2092,6 +2252,7 @@
    "hi": "CSV ग्रिड चिपकाएँ या लोड करें।",
    "de": "Fügen Sie ein CSV-Raster ein oder laden Sie es.",
    "it": "Incolla o carica una griglia CSV.",
+   "ja": "CSV の格子を貼り付けるか読み込んでください。",
    "source": "SANS SOURCE ; pt : traduction IA 2026-12-18, à relire (TODO-RELECTURE.md)"
   },
   {
@@ -2105,6 +2266,7 @@
    "hi": "ग़लत कुंजी या दूषित ग्रिड: ",
    "de": "Falscher Schlüssel oder beschädigtes Raster: ",
    "it": "Chiave errata o griglia danneggiata: ",
+   "ja": "鍵が誤っているか、格子が壊れています：",
    "source": "SANS SOURCE ; pt : traduction IA 2026-12-18, à relire (TODO-RELECTURE.md)"
   },
   {
@@ -2118,6 +2280,7 @@
    "hi": "अमान्य नमक: ${CARTER_SALT_BYTES*2} हेक्साडेसिमल अक्षर अपेक्षित।",
    "de": "Ungültiges Salz: ${CARTER_SALT_BYTES*2} hexadezimale Zeichen erwartet.",
    "it": "Sale non valido: attesi ${CARTER_SALT_BYTES*2} caratteri esadecimali.",
+   "ja": "無効なソルト：16 進 ${CARTER_SALT_BYTES*2} 文字が必要です。",
    "source": "SANS SOURCE ; pt : traduction IA 2026-12-18, à relire (TODO-RELECTURE.md)"
   },
   {
@@ -2131,6 +2294,7 @@
    "hi": "Carter पासफ़्रेज़ दर्ज करें।",
    "de": "Geben Sie eine Carter-Passphrase ein.",
    "it": "Inserisci una passphrase Carter.",
+   "ja": "Carter パスフレーズを入力してください。",
    "source": "SANS SOURCE ; pt : traduction IA 2026-12-18, à relire (TODO-RELECTURE.md)"
   },
   {
@@ -2144,6 +2308,7 @@
    "hi": "«${msg}» एन्कोड और डाउनलोड हुआ — grille_carter.csv (प्रकार ${variant})।<br><br><b>इस ग्रिड का नमक:</b><br><b style=\"word-break:break-all\">${saltHex}</b><br>इसे प्राप्तकर्ता को <b>पासफ़्रेज़ के साथ</b>, उसी बाह्य-बैंड माध्यम से भेजें। वह रहस्य नहीं है और CSV में नहीं आता — उसे वहाँ लिखना एन्क्रिप्टेड सामग्री का संकेत देगा। उसके बिना ग्रिड अपठनीय है; वह इसी ग्रिड का है और हर एन्कोडिंग पर बदलता है।",
    "de": "«${msg}» kodiert und heruntergeladen — grille_carter.csv (Variante ${variant}).<br><br><b>Salz dieses Rasters:</b><br><b style=\"word-break:break-all\">${saltHex}</b><br>Geben Sie es <b>zusammen mit der Passphrase</b> über denselben Kanal außerhalb des Systems an den Empfänger weiter. Es ist nicht geheim und steht nicht im CSV — es dort einzutragen würde auf einen verschlüsselten Inhalt hinweisen. Ohne es ist das Raster nicht entschlüsselbar; es gehört zu diesem Raster und ändert sich bei jeder Kodierung.",
    "it": "«${msg}» codificato e scaricato — grille_carter.csv (variante ${variant}).<br><br><b>Sale di questa griglia:</b><br><b style=\"word-break:break-all\">${saltHex}</b><br>Trasmettilo al destinatario <b>insieme alla passphrase</b>, tramite lo stesso canale fuori banda. Non è segreto e non figura nel CSV — scriverlo lì segnalerebbe un contenuto cifrato. Senza di esso, la griglia è indecifrabile; è proprio di questa griglia e cambia a ogni codifica.",
+   "ja": "「${msg}」を符号化してダウンロードしました — grille_carter.csv（バリアント ${variant}）。<br><br><b>この格子のソルト：</b><br><b style=\"word-break:break-all\">${saltHex}</b><br>同じ帯域外の経路で、<b>パスフレーズと一緒に</b>受信者に伝えてください。秘密ではなく、CSV にも含まれません — そこに書くと暗号化された内容だと分かってしまうためです。これがなければ格子は復号できません。この格子に固有で、符号化のたびに変わります。",
    "source": "SANS SOURCE ; pt : traduction IA 2026-12-18, à relire (TODO-RELECTURE.md)"
   },
   {
@@ -2157,6 +2322,7 @@
    "hi": "Carter पासफ़्रेज़ दर्ज करें।",
    "de": "Geben Sie die Carter-Passphrase ein.",
    "it": "Inserisci la passphrase Carter.",
+   "ja": "Carter パスフレーズを入力してください。",
    "source": "SANS SOURCE ; pt : traduction IA 2026-12-18, à relire (TODO-RELECTURE.md)"
   },
   {
@@ -2170,6 +2336,7 @@
    "hi": "अमान्य vault नमक।",
    "de": "Ungültiges Vault-Salz.",
    "it": "Sale del vault non valido.",
+   "ja": "無効な Vault のソルトです。",
    "source": "SANS SOURCE ; pt : traduction IA 2026-12-18, à relire (TODO-RELECTURE.md)"
   },
   {
@@ -2183,6 +2350,7 @@
    "hi": "Vault बहुत छोटा या दूषित।",
    "de": "Vault zu kurz oder beschädigt.",
    "it": "Vault troppo corto o danneggiato.",
+   "ja": "Vault が短すぎるか、壊れています。",
    "source": "SANS SOURCE ; pt : traduction IA 2026-12-18, à relire (TODO-RELECTURE.md)"
   },
   {
@@ -2196,6 +2364,7 @@
    "hi": "फ़ाइल पहचानी नहीं गई (अमान्य magic)।",
    "de": "Datei nicht erkannt (ungültige Magic-Kennung).",
    "it": "File non riconosciuto (magic non valido).",
+   "ja": "ファイルを認識できません（無効なマジック）。",
    "source": "SANS SOURCE ; pt : traduction IA 2026-12-18, à relire (TODO-RELECTURE.md)"
   },
   {
@@ -2209,6 +2378,7 @@
    "hi": "संस्करण ${version} समर्थित नहीं (अपेक्षित ${VAULT_VERSION_LEGACY} या ${VAULT_VERSION})।",
    "de": "Version ${version} nicht unterstützt (erwartet ${VAULT_VERSION_LEGACY} oder ${VAULT_VERSION}).",
    "it": "Versione ${version} non supportata (attesa ${VAULT_VERSION_LEGACY} o ${VAULT_VERSION}).",
+   "ja": "バージョン ${version} には対応していません（期待値 ${VAULT_VERSION_LEGACY} または ${VAULT_VERSION}）。",
    "source": "SANS SOURCE ; pt : traduction IA 2026-12-18, à relire (TODO-RELECTURE.md)"
   },
   {
@@ -2222,6 +2392,7 @@
    "hi": "एल्गोरिदम ${algo} इस पृष्ठ पर समर्थित नहीं (अपेक्षित AES-256-GCM)।",
    "de": "Algorithmus ${algo} wird von dieser Seite nicht unterstützt (erwartet AES-256-GCM).",
    "it": "Algoritmo ${algo} non supportato da questa pagina (atteso AES-256-GCM).",
+   "ja": "アルゴリズム ${algo} はこのページでは対応していません（期待値 AES-256-GCM）。",
    "source": "SANS SOURCE ; pt : traduction IA 2026-12-18, à relire (TODO-RELECTURE.md)"
   },
   {
@@ -2235,6 +2406,7 @@
    "hi": "Vault दूषित या पासफ़्रेज़ ग़लत।",
    "de": "Vault beschädigt oder falsche Passphrase.",
    "it": "Vault danneggiato o passphrase errata.",
+   "ja": "Vault が壊れているか、パスフレーズが誤っています。",
    "source": "SANS SOURCE ; pt : traduction IA 2026-12-18, à relire (TODO-RELECTURE.md)"
   },
   {
@@ -2248,6 +2420,7 @@
    "hi": "Vault कटा हुआ (मैनिफ़ेस्ट हेडर अनुपस्थित)।",
    "de": "Vault abgeschnitten (Manifest-Kopfzeile fehlt).",
    "it": "Vault troncato (intestazione del manifest mancante).",
+   "ja": "Vault が途中で切れています（マニフェストのヘッダがありません）。",
    "source": "SANS SOURCE ; pt : traduction IA 2026-12-18, à relire (TODO-RELECTURE.md)"
   },
   {
@@ -2261,6 +2434,7 @@
    "hi": "मैनिफ़ेस्ट बहुत बड़ा: ${manifestSize} > ${VAULT_MAX_MANIFEST_SIZE} — vault जाली या दूषित।",
    "de": "Manifest zu groß: ${manifestSize} > ${VAULT_MAX_MANIFEST_SIZE} — Vault gefälscht oder beschädigt.",
    "it": "Manifest troppo grande: ${manifestSize} > ${VAULT_MAX_MANIFEST_SIZE} — vault contraffatto o danneggiato.",
+   "ja": "マニフェストが大きすぎます：${manifestSize} > ${VAULT_MAX_MANIFEST_SIZE} — Vault が偽造または破損しています。",
    "source": "SANS SOURCE ; pt : traduction IA 2026-12-18, à relire (TODO-RELECTURE.md)"
   },
   {
@@ -2274,6 +2448,7 @@
    "hi": "मैनिफ़ेस्ट कटा हुआ।",
    "de": "Manifest abgeschnitten.",
    "it": "Manifest troncato.",
+   "ja": "マニフェストが途中で切れています。",
    "source": "SANS SOURCE ; pt : traduction IA 2026-12-18, à relire (TODO-RELECTURE.md)"
   },
   {
@@ -2287,6 +2462,7 @@
    "hi": "बहुत अधिक प्रविष्टियाँ: ${names.length} > ${VAULT_MAX_ENTRIES}।",
    "de": "Zu viele Einträge: ${names.length} > ${VAULT_MAX_ENTRIES}.",
    "it": "Troppe voci: ${names.length} > ${VAULT_MAX_ENTRIES}.",
+   "ja": "項目が多すぎます：${names.length} > ${VAULT_MAX_ENTRIES}。",
    "source": "SANS SOURCE ; pt : traduction IA 2026-12-18, à relire (TODO-RELECTURE.md)"
   },
   {
@@ -2300,6 +2476,7 @@
    "hi": "प्रविष्टि '${name}' कटी हुई (हेडर)।",
    "de": "Eintrag '${name}' abgeschnitten (Kopfzeile).",
    "it": "Voce '${name}' troncata (intestazione).",
+   "ja": "項目 '${name}' が途中で切れています（ヘッダ）。",
    "source": "SANS SOURCE ; pt : traduction IA 2026-12-18, à relire (TODO-RELECTURE.md)"
   },
   {
@@ -2313,6 +2490,7 @@
    "hi": "प्रविष्टि '${name}' बहुत बड़ी: ${entrySize} > ${VAULT_MAX_ENTRY_SIZE}।",
    "de": "Eintrag '${name}' zu groß: ${entrySize} > ${VAULT_MAX_ENTRY_SIZE}.",
    "it": "Voce '${name}' troppo grande: ${entrySize} > ${VAULT_MAX_ENTRY_SIZE}.",
+   "ja": "項目 '${name}' が大きすぎます：${entrySize} > ${VAULT_MAX_ENTRY_SIZE}。",
    "source": "SANS SOURCE ; pt : traduction IA 2026-12-18, à relire (TODO-RELECTURE.md)"
   },
   {
@@ -2326,6 +2504,7 @@
    "hi": "प्रविष्टि '${name}' कटी हुई (डेटा)।",
    "de": "Eintrag '${name}' abgeschnitten (Daten).",
    "it": "Voce '${name}' troncata (dati).",
+   "ja": "項目 '${name}' が途中で切れています（データ）。",
    "source": "SANS SOURCE ; pt : traduction IA 2026-12-18, à relire (TODO-RELECTURE.md)"
   },
   {
@@ -2339,6 +2518,7 @@
    "hi": "'${name}' के लिए अमान्य हैश।",
    "de": "Ungültiger Hash für '${name}'.",
    "it": "Hash non valido per '${name}'.",
+   "ja": "'${name}' のハッシュが無効です。",
    "source": "SANS SOURCE ; pt : traduction IA 2026-12-18, à relire (TODO-RELECTURE.md)"
   },
   {
@@ -2352,6 +2532,7 @@
    "hi": "'${name}' vault में नहीं है।",
    "de": "'${name}' im Vault nicht vorhanden.",
    "it": "'${name}' assente dal vault.",
+   "ja": "'${name}' は Vault にありません。",
    "source": "SANS SOURCE ; pt : traduction IA 2026-12-18, à relire (TODO-RELECTURE.md)"
   },
   {
@@ -2365,6 +2546,7 @@
    "hi": "<p class=\"ref-note\">Vault खाली है।</p>",
    "de": "<p class=\"ref-note\">Vault leer.</p>",
    "it": "<p class=\"ref-note\">Vault vuoto.</p>",
+   "ja": "<p class=\"ref-note\">Vault は空です。</p>",
    "source": "SANS SOURCE ; pt : traduction IA 2026-12-18, à relire (TODO-RELECTURE.md)"
   },
   {
@@ -2378,6 +2560,7 @@
    "hi": "एक पासफ़्रेज़ दर्ज करें।",
    "de": "Geben Sie eine Passphrase ein.",
    "it": "Inserisci una passphrase.",
+   "ja": "パスフレーズを入力してください。",
    "source": "SANS SOURCE ; pt : traduction IA 2026-12-18, à relire (TODO-RELECTURE.md)"
   },
   {
@@ -2391,6 +2574,7 @@
    "hi": "नया vault बना (खाली, मेमोरी में) — फ़ाइलें जोड़ें, फिर निर्यात करें।",
    "de": "Neuer Vault erstellt (leer, im Speicher) — fügen Sie Dateien hinzu und exportieren Sie dann.",
    "it": "Nuovo vault creato (vuoto, in memoria) — aggiungi file poi esporta.",
+   "ja": "新しい Vault を作成しました（空、メモリ上）— ファイルを追加してから書き出してください。",
    "source": "SANS SOURCE ; pt : traduction IA 2026-12-18, à relire (TODO-RELECTURE.md)"
   },
   {
@@ -2404,6 +2588,7 @@
    "hi": "Vault खोलने से पहले उसका पासफ़्रेज़ दर्ज करें।",
    "de": "Geben Sie die Passphrase des Vault ein, bevor Sie ihn öffnen.",
    "it": "Inserisci la passphrase del vault prima di aprirlo.",
+   "ja": "Vault を開く前に、そのパスフレーズを入力してください。",
    "source": "SANS SOURCE ; pt : traduction IA 2026-12-18, à relire (TODO-RELECTURE.md)"
   },
   {
@@ -2417,6 +2602,7 @@
    "hi": "Vault खुला: ${input.files[0].name} (${currentVault.list().length} फ़ाइल)।",
    "de": "Vault geöffnet: ${input.files[0].name} (${currentVault.list().length} Datei(en)).",
    "it": "Vault aperto: ${input.files[0].name} (${currentVault.list().length} file).",
+   "ja": "Vault を開きました：${input.files[0].name}（${currentVault.list().length} 個のファイル）。",
    "source": "SANS SOURCE ; pt : traduction IA 2026-12-18, à relire (TODO-RELECTURE.md)"
   },
   {
@@ -2430,6 +2616,7 @@
    "hi": "पहले एक vault बनाएँ या खोलें।",
    "de": "Erstellen oder öffnen Sie zuerst einen Vault.",
    "it": "Crea o apri prima un vault.",
+   "ja": "まず Vault を作成するか開いてください。",
    "source": "SANS SOURCE ; pt : traduction IA 2026-12-18, à relire (TODO-RELECTURE.md)"
   },
   {
@@ -2443,6 +2630,7 @@
    "hi": "एक फ़ाइल चुनें।",
    "de": "Wählen Sie eine Datei.",
    "it": "Scegli un file.",
+   "ja": "ファイルを選んでください。",
    "source": "SANS SOURCE ; pt : traduction IA 2026-12-18, à relire (TODO-RELECTURE.md)"
   },
   {
@@ -2456,6 +2644,7 @@
    "hi": "'${file.name}' जोड़ी गई (${data.length.toLocaleString('hi-IN')} बाइट) — सहेजने के लिए निर्यात करें।",
    "de": "'${file.name}' hinzugefügt (${data.length.toLocaleString('de-DE')} Bytes) — exportieren Sie, um zu sichern.",
    "it": "'${file.name}' aggiunto (${data.length.toLocaleString('it-IT')} byte) — esporta per salvare.",
+   "ja": "'${file.name}' を追加しました（${data.length.toLocaleString('ja-JP')} バイト）— 書き出して保存してください。",
    "source": "SANS SOURCE ; pt : traduction IA 2026-12-18, à relire (TODO-RELECTURE.md)"
   },
   {
@@ -2469,6 +2658,7 @@
    "hi": "संदर्भ लोड करने में त्रुटि — पृष्ठ फिर से लोड करके देखें।",
    "de": "Ladefehler der Referenten — versuchen Sie, die Seite neu zu laden.",
    "it": "Errore di caricamento dei referenti — prova a ricaricare la pagina.",
+   "ja": "参照の読み込みエラー — ページを再読み込みしてみてください。",
    "source": "SANS SOURCE ; pt : traduction IA 2026-12-18, à relire (TODO-RELECTURE.md)"
   },
   {
@@ -2482,6 +2672,7 @@
    "hi": "डेटा बहुत छोटा।",
    "de": "Daten zu kurz.",
    "it": "Dati troppo corti.",
+   "ja": "データが短すぎます。",
    "source": "SANS SOURCE ; pt : traduction IA 2026-12-18, à relire (TODO-RELECTURE.md)"
   },
   {
@@ -2495,6 +2686,7 @@
    "hi": "वैश्विक MAC अमान्य — फ़ाइल बदली गई या पासफ़्रेज़ ग़लत।",
    "de": "Ungültiger globaler MAC — Datei verändert oder falsche Passphrase.",
    "it": "MAC globale non valido — file alterato o passphrase errata.",
+   "ja": "全体の MAC が無効です — ファイルが改ざんされているか、パスフレーズが誤っています。",
    "source": "SANS SOURCE ; pt : traduction IA 2026-12-18, à relire (TODO-RELECTURE.md)"
   },
   {
@@ -2508,6 +2700,7 @@
    "hi": "एन्क्रिप्टेड लंबाई अमान्य।",
    "de": "Ungültige verschlüsselte Länge.",
    "it": "Lunghezza cifrata non valida.",
+   "ja": "暗号化された長さが無効です。",
    "source": "SANS SOURCE ; pt : traduction IA 2026-12-18, à relire (TODO-RELECTURE.md)"
   },
   {
@@ -2521,6 +2714,7 @@
    "hi": "सेक्टर ${s} में AES-GCM टैग अमान्य — फ़ाइल बदली गई या पासफ़्रेज़ ग़लत।",
    "de": "Ungültiger AES-GCM-Tag bei Sektor ${s} — Datei verändert oder falsche Passphrase.",
    "it": "Tag AES-GCM non valido al settore ${s} — file alterato o passphrase errata.",
+   "ja": "セクター ${s} の AES-GCM タグが無効です — ファイルが改ざんされているか、パスフレーズが誤っています。",
    "source": "SANS SOURCE ; pt : traduction IA 2026-12-18, à relire (TODO-RELECTURE.md)"
   },
   {
@@ -2534,6 +2728,7 @@
    "hi": "क्रमचय-तालिकाएँ आरंभ हो रही हैं, थोड़ी देर में फिर प्रयास करें।",
    "de": "Die Permutationstabellen werden gerade initialisiert, versuchen Sie es gleich noch einmal.",
    "it": "Le tabelle di permutazione sono in corso di inizializzazione, riprova tra un istante.",
+   "ja": "置換表を初期化中です。少し待ってからやり直してください。",
    "source": "SANS SOURCE ; pt : traduction IA 2026-12-18, à relire (TODO-RELECTURE.md)"
   },
   {
@@ -2547,6 +2742,7 @@
    "hi": "एक .lldh फ़ाइल चुनें।",
    "de": "Wählen Sie eine .lldh-Datei.",
    "it": "Scegli un file .lldh.",
+   "ja": ".lldh ファイルを選んでください。",
    "source": "SANS SOURCE ; pt : traduction IA 2026-12-18, à relire (TODO-RELECTURE.md)"
   },
   {
@@ -2560,6 +2756,7 @@
    "hi": "फ़ाइल बहुत छोटी।",
    "de": "Datei zu kurz.",
    "it": "File troppo corto.",
+   "ja": "ファイルが短すぎます。",
    "source": "SANS SOURCE ; pt : traduction IA 2026-12-18, à relire (TODO-RELECTURE.md)"
   },
   {
@@ -2573,6 +2770,7 @@
    "hi": "डिक्रिप्शन त्रुटि: ",
    "de": "Entschlüsselungsfehler: ",
    "it": "Errore di decifratura: ",
+   "ja": "復号エラー：",
    "source": "SANS SOURCE ; pt : traduction IA 2026-12-18, à relire (TODO-RELECTURE.md)"
   },
   {
@@ -2586,6 +2784,7 @@
    "hi": "'त्रुटि: '",
    "de": "'Fehler: '",
    "it": "'Errore: '",
+   "ja": "'エラー：'",
    "source": "SANS SOURCE ; pt : traduction IA 2026-12-18, à relire (TODO-RELECTURE.md)"
   },
   {
@@ -2599,6 +2798,7 @@
    "hi": "+' आकृतियाँ'",
    "de": "+' Formen'",
    "it": "+' forme'",
+   "ja": "+' の形'",
    "source": "SANS SOURCE ; pt : traduction IA 2026-12-18, à relire (TODO-RELECTURE.md)"
   },
   {
@@ -2612,6 +2812,7 @@
    "hi": "' बाइट — एन्क्रिप्टेड ✓'",
    "de": "' Bytes — verschlüsselt ✓'",
    "it": "' byte — cifrato ✓'",
+   "ja": "' バイト — 暗号化済み ✓'",
    "source": "SANS SOURCE ; pt : traduction IA 2026-12-18, à relire (TODO-RELECTURE.md)"
   },
   {
@@ -2625,6 +2826,7 @@
    "hi": "' बाइट — डिक्रिप्टेड ✓'",
    "de": "' Bytes — entschlüsselt ✓'",
    "it": "' byte — decifrato ✓'",
+   "ja": "' バイト — 復号済み ✓'",
    "source": "SANS SOURCE ; pt : traduction IA 2026-12-18, à relire (TODO-RELECTURE.md)"
   },
   {
@@ -2638,6 +2840,7 @@
    "hi": "+ ' बाइट')",
    "de": "+ ' Bytes')",
    "it": "+ ' byte')",
+   "ja": "+ ' バイト')",
    "source": "SANS SOURCE ; pt : traduction IA 2026-12-18, à relire (TODO-RELECTURE.md)"
   },
   {
@@ -2651,6 +2854,7 @@
    "hi": ")} बाइट — sha256:",
    "de": ")} Bytes — sha256:",
    "it": ")} byte — sha256:",
+   "ja": ")} バイト — sha256:",
    "source": "SANS SOURCE ; pt : traduction IA 2026-12-18, à relire (TODO-RELECTURE.md)"
   },
   {
@@ -2664,6 +2868,7 @@
    "hi": "toLocaleString('hi-IN')",
    "de": "toLocaleString('de-DE')",
    "it": "toLocaleString('it-IT')",
+   "ja": "toLocaleString('ja-JP')",
    "source": "SANS SOURCE ; pt : traduction IA 2026-12-18, à relire (TODO-RELECTURE.md)"
   },
   {
@@ -2677,6 +2882,7 @@
    "hi": "cell.title=`आकृति #",
    "de": "cell.title=`Form #",
    "it": "cell.title=`Forma #",
+   "ja": "cell.title=`形 #",
    "source": "SANS SOURCE ; pt : traduction IA 2026-12-18, à relire (TODO-RELECTURE.md)"
   },
   {
@@ -2690,6 +2896,7 @@
    "hi": "\\nनीला: ${",
    "de": "\\nBlau: ${",
    "it": "\\nBlu: ${",
+   "ja": "\\n青：${",
    "source": "SANS SOURCE ; pt : traduction IA 2026-12-18, à relire (TODO-RELECTURE.md)"
   },
   {
@@ -2703,6 +2910,7 @@
    "hi": "\\nलाल: ${",
    "de": "\\nRot: ${",
    "it": "\\nRosso: ${",
+   "ja": "\\n赤：${",
    "source": "SANS SOURCE ; pt : traduction IA 2026-12-18, à relire (TODO-RELECTURE.md)"
   },
   {
@@ -2716,6 +2924,7 @@
    "hi": "\\nरंग: ${",
    "de": "\\nFarben: ${",
    "it": "\\nColori: ${",
+   "ja": "\\n色：${",
    "source": "SANS SOURCE ; pt : traduction IA 2026-12-18, à relire (TODO-RELECTURE.md)"
   },
   {
@@ -2729,6 +2938,7 @@
    "hi": "// Hors ligne : encodeur-sw.js ne sert que la page française (encodeur.html, portée « ./encodeur »).",
    "de": "// Hors ligne : encodeur-sw.js ne sert que la page française (encodeur.html, portée « ./encodeur »).",
    "it": "// Hors ligne : encodeur-sw.js ne sert que la page française (encodeur.html, portée « ./encodeur »).",
+   "ja": "// Hors ligne : encodeur-sw.js ne sert que la page française (encodeur.html, portée « ./encodeur »).",
    "source": "technique : pas de service worker sur les pages traduites (voir _doc) ; pt : traduction IA 2026-12-18, à relire (TODO-RELECTURE.md)"
   }
  ]
