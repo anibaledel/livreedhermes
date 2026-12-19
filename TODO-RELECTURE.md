@@ -1542,3 +1542,13 @@ Textes nouveaux, traduction automatique du français, **à relire par un lecteur
 - Sources : `data/outils-langues/*.json` (clé `hi` de chaque texte, dont `paires-32.json`, `creation-motifs-yi-king-textes.json`, `telechargements.json` zone `hi`), `data/outils-langues.json` (entrées `hi`, blocs éditoriaux, fil d'Ariane `communs`), dictionnaires `UI.hi` de `chladni.html` et `360-calques.html`.
 - Glossaire retenu : जादुई वर्ग, अंकज्यामिति, अर्ध-विस्थापन, परत, पैटर्न, टाइलिंग, रंगत, स्तर, परिवार ; les noms d'applications sont ceux des tuiles de navigation (जुलूस, वॉलपेपर, आँकड़े और स्रोत, दस्तावेज़ी परिचय…).
 - Le courriel de l'auteur figure, comme dans les pages fr, en, es, th, pt, zh et ru, dans la page du Codificador : à retirer de toutes les langues à la fois si Anibal le décide.
+
+## 19 décembre 2026 : allemand, les 13 outils (lot 2e)
+
+Textes nouveaux, traduction automatique du français, **à relire par un lecteur natif** :
+
+- Les 13 outils à quatre langues, en allemand : `de/chladni/`, `de/360-layers/`, `de/two-colour-patterns/`, `de/three-colour-gallery/`, `de/two-colour-gallery/`, `de/wallpapers/`, `de/downloads/`, `de/encoder/`, `de/contact/`, `de/documentary-profile/`, `de/figures-and-sources/`, `de/unified-patterns/`, `de/create-a-pattern/`.
+- Sources : `data/outils-langues/*.json` (clé `de` de chaque texte, dont `paires-32.json`, `creation-motifs-yi-king-textes.json`, `telechargements.json` zone `de`), `data/outils-langues.json` (entrées `de`, blocs éditoriaux, fil d'Ariane `communs`), dictionnaires `UI.de` de `chladni.html` et `360-calques.html`.
+- Glossaire retenu : magisches Quadrat, Arithmogeometrie, Halbverschiebung, Schicht, Muster, Parkettierung, Farbton, Ebene, Familie, Henkelkreuz ; les noms d'applications sont ceux des tuiles de navigation (Umzug, Hintergrundbild, Zahlen und Quellen, Dokumentationsprofil…). La page tirage (lot 1) emploie « 360 Schablonen » pour le lien vers les 360 calques : à harmoniser en « 360 Schichten » à la relecture.
+- Le courriel de l'auteur figure, comme dans les pages fr, en, es, th, pt, zh, ru et hi, dans la page du Codificador : à retirer de toutes les langues à la fois si Anibal le décide.
+- **Correction** (balise manquante, découverte pendant ce lot) : dans `data/outils-langues/telechargements.json`, le premier texte (titre) des langues zh, ru et hi n'avait pas sa balise `<title>…</title>` ; les pages `zh/downloads/`, `ru/downloads/` et `hi/downloads/` n'avaient donc pas de balise `<title>`. Corrigé ici (les trois langues) ; pour zh, déjà fusionnée dans `main`, la correction arrive avec ce lot. Aucun contrôle ne l'avait signalé : à ajouter aux contrôles si Anibal le souhaite.
