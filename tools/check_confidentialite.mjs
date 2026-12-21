@@ -22,14 +22,16 @@ const lire = (f) => readFileSync(path.join(ROOT, f), 'utf8');
 const fichierDe = (u) => (u.endsWith('/') ? `${u}index.html` : u);
 const SITE = 'https://anibal-amiot.com';
 
-const PHRASE = { fr: 'Rien de ce que vous écoutez ne quitte votre appareil.', en: 'Nothing you listen to leaves your device.' };
+const PHRASE = { fr: 'Rien de ce que vous écoutez ne quitte votre appareil.', en: 'Nothing you listen to leaves your device.', pt: 'Nada do que ouve sai do seu dispositivo.' };
+// La valeur de <html lang> d'une langue : le code, sauf si la table des langues en déclare un autre (pt → pt-PT).
+const LANG_HTML = { pt: 'pt-PT' };
 for (const [l, A] of Object.entries(G.adresses)) {
   const f = fichierDe(A.page), h = lire(f), canon = `${SITE}/${A.page}`;
   ok(h.includes(`<link rel="canonical" href="${canon}">`), `${f} : canonique`);
   ok(h.includes(`hreflang="fr" href="${SITE}/${G.adresses.fr.page}"`) && h.includes(`hreflang="en" href="${SITE}/${G.adresses.en.page}"`), `${f} : hreflang fr et en`);
-  ok(new RegExp(`<html lang="${l}"`).test(h) && h.includes(PHRASE[l]), `${f} : langue et phrase centrale`);
+  ok(new RegExp(`<html lang="${LANG_HTML[l] || l}"`).test(h) && h.includes(PHRASE[l]), `${f} : langue et phrase centrale`);
   ok((h.match(/<h2>/g) || []).length === 8, `${f} : huit sections (${(h.match(/<h2>/g) || []).length})`);
-  ok(/22 (novembre|November) 2026/.test(h), `${f} : date de mise à jour`);
+  ok(/22 (novembre|November|de novembro de) 2026/.test(h), `${f} : date de mise à jour`);
   ok(h.includes(`mailto:${G.contact}`), `${f} : le contact est celui de la source`);
   ok(!/à ne pas publier|not to publish|Data safety|Play Billing/i.test(h), `${f} : aucune note interne`);
   ok(!/"@type"\s*:\s*"Dataset"/.test(h) && !/pavane/i.test(h), `${f} : ni Dataset ni « Pavane »`);

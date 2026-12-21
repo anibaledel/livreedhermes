@@ -198,7 +198,7 @@ const L = {
     title: (c, p, n, kw) => HT.titre('pt', c, p, n, kw),
     description: (c, p, n, kw) => [`${HT.enTete('pt', c, p, n, kw)}: julgamento, imagem, trigramas e quadrado mágico.`, `${HT.enTete('pt', c, p, n, kw)}: julgamento, imagem e quadrado mágico.`, `${HT.enTete('pt', c, p, n, kw)}: julgamento e quadrado mágico.`],
     sub: (c, kw, hz) => `Índice binário <b>${c}</b> (0 a 63; «n.º cronológico» do site, ordem por pesos binários) · n.º tradicional King Wen <b>${kw}</b> · ${hz}`,
-    by: (date) => `Por <a href="${SITE}/a-propos.html" hreflang="fr">Anibal Edelberto Amiot</a> — Atualizado em ${date}`,
+    by: (date) => `Por <a href="${SITE}/${adresseDans('a-propos.html', 'pt')}">Anibal Edelberto Amiot</a> — Atualizado em ${date}`,
     alt: (c, n, kw) => `Quadrado mágico / padrão associado ao hexagrama ${c} (n.º King Wen ${kw}, ${n})`,
     figcaption: "Padrão do quadrado mágico associado a este hexagrama, La Livrée d'Hermès.",
     upper: 'Trigrama superior', lower: 'Trigrama inferior', image: 'Imagem', judgement: 'Julgamento', sixLines: 'Os seis traços',

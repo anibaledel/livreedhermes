@@ -229,6 +229,13 @@ LANGUES.fr.pages['arithmogeometrie'] = 'arithmogeometrie.html';
 LANGUES.en.pages['arithmogeometrie'] = 'en/arithmogeometry/';
 LANGUES.es.pages['arithmogeometrie'] = 'es/que-es-la-aritmogeometria/';
 
+// Les petites pages en portugais (lot 3a, 2026-12-21) : à propos, comme les pages anglaises (mêmes slugs).
+LANGUES.pt.pages['a-propos'] = 'pt/about/';
+LANGUES.pt.pages['recherche'] = 'pt/search/';
+LANGUES.pt.pages['arithmogeometrie'] = 'pt/arithmogeometry/';
+LANGUES.pt.pages['carre-magique-ordre-6'] = 'pt/order-6-magic-square/';
+LANGUES.pt.pages['carres-magiques-ordre-pair'] = 'pt/even-order-magic-square-construction/';
+
 // La valeur hreflang (et <html lang>) d'un code de langue.
 const hreflangDeCode = (lang) => LANGUES[lang].hreflang || lang;
 

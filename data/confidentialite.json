@@ -2,7 +2,8 @@
   "_doc": "La politique de confidentialité de « Voir sa musique » (prompt 224) : la source de confidentialite-voir-sa-musique.html (français) et de en/privacy-see-your-music/index.html (anglais), écrites par scripts/build-confidentialite.js. Le français est le texte d'Anibal, mot pour mot ; l'anglais est une traduction faite par IA, à relire. Google Play exige une adresse publique. À mettre à jour si une facturation Play Billing ou un outil de mesure d'audience (includes/analytics.json, désactivé depuis le 18 novembre 2026) est ajouté.",
   "adresses": {
     "fr": { "page": "confidentialite-voir-sa-musique.html", "accueil": "https://anibal-amiot.com/" },
-    "en": { "page": "en/privacy-see-your-music/", "accueil": "https://anibal-amiot.com/en/" }
+    "en": { "page": "en/privacy-see-your-music/", "accueil": "https://anibal-amiot.com/en/" },
+    "pt": { "page": "pt/privacy-see-your-music/", "accueil": "https://anibal-amiot.com/pt/" }
   },
   "contact": "anibaledel@gmail.com",
   "textes": {
@@ -62,6 +63,26 @@
         { "h2": "Children", "p": ["The application collects no data, including from children. It contains a warning about high-contrast images (see the photosensitivity warning in the application)."] },
         { "h2": "Your rights", "p": ["Since no personal data is collected, there is nothing for you to access or for us to delete. For any question, write to {contact}."] },
         { "h2": "Changes", "p": ["If this policy changes, the date above is updated and the new version is published at the same address."] }
+      ]
+    },
+    "pt": {
+      "titre": "Privacidade de Ver a sua música — La Livrée d'Hermès",
+      "description": "Política de privacidade da aplicação «Ver a sua música»: nada do que ouve sai do seu dispositivo; sem conta, sem publicidade, sem rastreio.",
+      "ariane": "Navegação estrutural",
+      "accueil": "Início",
+      "miette": "Privacidade de Ver a sua música",
+      "h1": "Política de privacidade — Ver a sua música",
+      "maj": "Última atualização: 22 de novembro de 2026",
+      "editeur": "Editor: Anibal Edelberto Amiot, autor de La Livrée d'Hermès. Contacto: ",
+      "sections": [
+        { "h2": "Numa frase", "p": ["Nada do que ouve sai do seu dispositivo."]},
+        { "h2": "O que a aplicação utiliza", "ul": ["<b>O microfone</b>, se escolher a fonte «microfone»: o som é analisado em direto no seu dispositivo para desenhar os padrões. Não é gravado, nem enviado, nem conservado.", "<b>Um ficheiro de áudio</b> que escolher: é reproduzido apenas no seu dispositivo. Não é enviado.", "<b>O armazenamento local</b>: a aplicação pode memorizar as suas definições no dispositivo (fundo, ritmo, paleta, aviso já lido). Esta informação fica no dispositivo e pode apagá-la eliminando os dados da aplicação.", "<b>As imagens e os vídeos que gravar</b>: são criados no seu dispositivo e guardados onde decidir. Não temos acesso a eles."]},
+        { "h2": "O que a aplicação não faz", "ul": ["Sem conta, sem registo.", "Sem publicidade.", "Sem ferramenta de rastreio ou de análise de comportamento.", "Nenhum dado pessoal é recolhido, vendido ou partilhado com terceiros."]},
+        { "h2": "Rede", "p": ["A aplicação carrega os seus próprios ficheiros (padrões, fundos, traduções) a partir do sítio anibal-amiot.com. Como em qualquer sítio, o servidor pode conservar os registos técnicos habituais (endereço IP, data, ficheiro pedido) para a sua segurança e bom funcionamento. Não são utilizados para o identificar.", "Na página web «Ver a sua música», o bloco «La semaine» propõe vídeos do YouTube e do TikTok: nada é carregado a partir desses serviços enquanto não clicar em reproduzir; depois desse clique, o vídeo rege-se pela política do serviço em causa."]},
+        { "h2": "Compras", "p": ["Se for oferecida uma versão paga, a compra é tratada pela loja de aplicações (Google Play). Não recebemos nem os seus dados de pagamento nem a sua identidade: apenas a confirmação de que o desbloqueio foi comprado."]},
+        { "h2": "Crianças", "p": ["A aplicação não recolhe dados, incluindo de crianças. Contém um aviso sobre imagens de alto contraste (veja o aviso de fotossensibilidade na aplicação)."]},
+        { "h2": "Os seus direitos", "p": ["Como nenhum dado pessoal é recolhido, não há nada a que aceder nem que apagar. Para qualquer questão, escreva para {contact}."]},
+        { "h2": "Alterações", "p": ["Se esta política mudar, a data acima é atualizada e a nova versão é publicada no mesmo endereço."]}
       ]
     }
   }
