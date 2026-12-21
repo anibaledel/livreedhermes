@@ -34,7 +34,7 @@ for (const [l, A] of Object.entries(G.adresses)) {
   ok(meta(/<meta property="og:image" content="([^"]+)"/) === partage && meta(/<meta name="twitter:image" content="([^"]+)"/) === partage, `${f} : l'affiche « Six gammes » est l'image de partage (og et twitter)`);
   ok(meta(/<meta property="og:url" content="([^"]+)"/) === canon && /twitter:card" content="summary_large_image"/.test(h), `${f} : og:url et carte Twitter`);
   ok(!/"@type"\s*:\s*"Dataset"/.test(h), `${f} : aucun bloc Dataset`);
-  ok(new RegExp(`<html lang="${l}"`).test(h), `${f} : lang`);
+  ok(new RegExp(`<html lang="${T.lang || l}"`).test(h), `${f} : lang`);
   // les affiches
   const imgs = [...h.matchAll(/<img src="([^"]+)" width="(\d+)" height="(\d+)" loading="lazy" decoding="async" alt="([^"]+)">/g)];
   ok(imgs.length === 7, `${f} : sept affiches (${imgs.length})`);
