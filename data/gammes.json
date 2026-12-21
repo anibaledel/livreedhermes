@@ -3,7 +3,8 @@
   "images": { "base": "assets/gammes/", "largeur": 1000, "hauteur": 1500, "partage": "07-six-gammes.png" },
   "adresses": {
     "fr": { "page": "gammes.html", "accueil": "https://anibal-amiot.com/", "contact": "contact.html", "bicolore": "galerie-bicolore.html", "tricolore": "galerie-patterns-unifies.html" },
-    "en": { "page": "en/pattern-scales/", "accueil": "https://anibal-amiot.com/en/", "contact": "en/contact/", "bicolore": "en/two-colour-gallery/", "tricolore": "en/three-colour-gallery/" }
+    "en": { "page": "en/pattern-scales/", "accueil": "https://anibal-amiot.com/en/", "contact": "en/contact/", "bicolore": "en/two-colour-gallery/", "tricolore": "en/three-colour-gallery/" },
+    "pt": { "page": "pt/pattern-scales/", "accueil": "https://anibal-amiot.com/pt/", "contact": "pt/contacto/", "bicolore": "pt/galeria-bicolor/", "tricolore": "pt/galeria-tricolor/" }
   },
   "affiches": [
     { "id": "tricolore", "fichier": "01-tricolore.png", "galerie": "tricolore", "nom": "Tricolore" },
@@ -76,6 +77,42 @@
       "licence": "Images under the CC BY-NC 4.0 licence. The corpus of 256 grids is openly available: ",
       "licenceLien": "doi.org/10.5281/zenodo.24396534",
       "licenceSuite": " (concept DOI)."
+    },
+    "pt": {
+      "lang": "pt-PT",
+      "titre": "As gamas: 64 padrões, seis leituras — La Livrée d'Hermès",
+      "description": "Os 64 padrões de base de La Livrée d'Hermès, na ordem do rei Wen, lidos de seis maneiras: Tricolore, Ellipses, Chevrons, Trois bandes, Bande centrale, Bandes larges.",
+      "ariane": "Navegação estrutural",
+      "accueil": "Início",
+      "miette": "As gamas de padrões",
+      "h1": "As gamas de padrões",
+      "intro": "Sessenta e quatro padrões: o representante de cada uma das 64 classes do corpus de 256 grelhas de 12 × 12 células, dispostos na ordem do rei Wen. Cada cartaz lê-os de forma diferente: um em três tons, cinco em dois tons. Os nomes das gamas ficam em francês.",
+      "afficheAlt": "{nom}: os 64 padrões de base do corpus, em quadrados de 8 × 8, na ordem do rei Wen ({lecture}).",
+      "afficheSeptAlt": "Six gammes: os seis cartazes lado a lado, Tricolore, Ellipses, Chevrons, Trois bandes, Bande centrale e Bandes larges, cada um mostrando os 64 padrões.",
+      "lectureTri": "três tons: índigo, cinzento, creme",
+      "lectureBi": "dois tons",
+      "agrandir": "Ampliar o cartaz {nom}",
+      "legendes": {
+        "tricolore": "As três classes de células em três tons: índigo, cinzento, creme.",
+        "ellipses": "Cinco bandas a 45° em cada célula. Um dos dois fundos mantidos para a aplicação, onde se chama «Stripes».",
+        "chevrons": "Meia célula cortada pela diagonal. O outro fundo mantido para a aplicação, onde se chama «Triangles».",
+        "trois-bandes": "Bandas retas, para decoração.",
+        "bande-centrale": "Bandas retas, para decoração.",
+        "bandes-larges": "Bandas retas, para decoração.",
+        "six-gammes": "As seis gamas reunidas num único cartaz."
+      },
+      "versGalerie": {
+        "tricolore": "Ver a galeria tricolor",
+        "bicolore": "Ver a galeria bicolor"
+      },
+      "lireTitre": "Como ler um cartaz",
+      "lire": "Cada cartaz contém 8 × 8 quadrados, um por classe. Leia-os da esquerda para a direita e de cima para baixo, na ordem do rei Wen: o primeiro quadrado fica no canto superior esquerdo, o sexagésimo quarto no canto inferior direito.",
+      "bientotTitre": "Em breve",
+      "bientot": "Uma aplicação, «Ver a sua música», e um livro de bolso estão em preparação. Nada está ainda anunciado: nem data, nem preço, nem ligação de compra. Para ser informado de outra forma, escreva-me.",
+      "contact": "Contactar o autor",
+      "licence": "Imagens sob a licença CC BY-NC 4.0. O corpus de 256 grelhas está disponível em acesso livre: ",
+      "licenceLien": "doi.org/10.5281/zenodo.24396534",
+      "licenceSuite": " (DOI de conceito)."
     }
   }
 }
