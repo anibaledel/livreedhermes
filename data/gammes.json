@@ -8,7 +8,8 @@
     "zh": { "page": "zh/pattern-scales/", "accueil": "https://anibal-amiot.com/zh/", "contact": "zh/contact/", "bicolore": "zh/two-colour-gallery/", "tricolore": "zh/three-colour-gallery/" },
     "ru": { "page": "ru/pattern-scales/", "accueil": "https://anibal-amiot.com/ru/", "contact": "ru/contact/", "bicolore": "ru/two-colour-gallery/", "tricolore": "ru/three-colour-gallery/" },
     "hi": { "page": "hi/pattern-scales/", "accueil": "https://anibal-amiot.com/hi/", "contact": "hi/contact/", "bicolore": "hi/two-colour-gallery/", "tricolore": "hi/three-colour-gallery/" },
-    "de": { "page": "de/pattern-scales/", "accueil": "https://anibal-amiot.com/de/", "contact": "de/contact/", "bicolore": "de/two-colour-gallery/", "tricolore": "de/three-colour-gallery/" }
+    "de": { "page": "de/pattern-scales/", "accueil": "https://anibal-amiot.com/de/", "contact": "de/contact/", "bicolore": "de/two-colour-gallery/", "tricolore": "de/three-colour-gallery/" },
+    "it": { "page": "it/pattern-scales/", "accueil": "https://anibal-amiot.com/it/", "contact": "it/contact/", "bicolore": "it/two-colour-gallery/", "tricolore": "it/three-colour-gallery/" }
   },
   "affiches": [
     { "id": "tricolore", "fichier": "01-tricolore.png", "galerie": "tricolore", "nom": "Tricolore" },
@@ -261,6 +262,42 @@
       "licence": "Die Bilder stehen unter der Lizenz CC BY-NC 4.0. Das Korpus der 256 Raster ist frei zugänglich: ",
       "licenceLien": "doi.org/10.5281/zenodo.24396534",
       "licenceSuite": " (Konzept-DOI)."
+    },
+    "it": {
+      "lang": "it",
+      "titre": "Scale di motivi: 64 motivi, sei letture — La Livrée d'Hermès",
+      "description": "I 64 motivi di base di La Livrée d'Hermès, nell'ordine di King Wen, letti in sei modi: Tricolore, Ellipses, Chevrons, Trois bandes, Bande centrale, Bandes larges.",
+      "ariane": "Percorso di navigazione",
+      "accueil": "Pagina iniziale",
+      "miette": "Scale di motivi",
+      "h1": "Scale di motivi",
+      "intro": "Sessantaquattro motivi: un rappresentante per ciascuna delle 64 classi di un corpus di 256 griglie di 12 × 12 caselle, disposti nell'ordine di King Wen. Ogni poster li legge in modo diverso: uno in tre tinte, cinque in due tinte. I nomi delle scale restano in francese.",
+      "afficheAlt": "{nom}: i 64 motivi di base del corpus, in quadrati 8 × 8, nell'ordine di King Wen ({lecture}).",
+      "afficheSeptAlt": "Six gammes: sei poster affiancati — Tricolore, Ellipses, Chevrons, Trois bandes, Bande centrale e Bandes larges, ciascuno con 64 motivi.",
+      "lectureTri": "tre tinte: indaco, grigio, crema",
+      "lectureBi": "due tinte",
+      "agrandir": "Ingrandisci il poster {nom}",
+      "legendes": {
+        "tricolore": "Le tre classi di caselle in tre tinte: indaco, grigio, crema.",
+        "ellipses": "Cinque bande in ogni casella, inclinate di 45°. Uno dei due sfondi scelti per l'applicazione, dove si chiama «Stripes».",
+        "chevrons": "Mezza casella, tagliata in diagonale. L'altro sfondo scelto per l'applicazione, dove si chiama «Triangles».",
+        "trois-bandes": "Bande dritte, per decorare.",
+        "bande-centrale": "Bande dritte, per decorare.",
+        "bandes-larges": "Bande dritte, per decorare.",
+        "six-gammes": "Le sei scale su un unico poster."
+      },
+      "versGalerie": {
+        "tricolore": "Vedi la galleria tricolore",
+        "bicolore": "Vedi la galleria bicolore"
+      },
+      "lireTitre": "Come leggere i poster",
+      "lire": "Ogni poster contiene 8 × 8 quadrati, uno per classe. Si leggono nell'ordine di King Wen, da sinistra a destra e dall'alto in basso: il primo quadrato è in alto a sinistra, il sessantaquattresimo in basso a destra.",
+      "bientotTitre": "In arrivo",
+      "bientot": "Un'applicazione, «Guarda la tua musica», e un'edizione tascabile sono in preparazione. Nulla è ancora annunciato: né data, né prezzo, né link d'acquisto. Se desiderate essere informati in altro modo, scrivetemi.",
+      "contact": "Contattare l'autore",
+      "licence": "Le immagini sono sotto licenza CC BY-NC 4.0. Il corpus delle 256 griglie è liberamente accessibile: ",
+      "licenceLien": "doi.org/10.5281/zenodo.24396534",
+      "licenceSuite": " (DOI del concetto)."
     }
   }
 }

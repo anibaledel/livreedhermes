@@ -39,7 +39,7 @@ const CIBLES = {
   es: { hex: 'es/hexagramas/', livre: 'es/libro/', lexique: 'es/lexico/', apropos: 'a-propos.html' },
   th: { hex: 'th/hexagrams/', livre: 'th/book/', lexique: 'th/lexicon/', apropos: 'a-propos.html' },
   de: { hex: 'de/hexagramme/', livre: 'de/book/', lexique: 'de/lexicon/', apropos: 'de/about/' },
-  it: { hex: 'it/esagrammi/', livre: 'it/book/', lexique: 'it/lexicon/', apropos: 'a-propos.html' },
+  it: { hex: 'it/esagrammi/', livre: 'it/book/', lexique: 'it/lexicon/', apropos: 'it/about/' },
   ja: { hex: 'ja/hexagrams/', livre: 'ja/book/', lexique: 'ja/lexicon/', apropos: 'a-propos.html' },
   pt: { hex: 'pt/hexagramas/', livre: 'pt/book/', lexique: 'pt/lexicon/', apropos: 'pt/about/' },
   zh: { hex: 'zh/hexagrams/', livre: 'zh/book/', lexique: 'zh/lexicon/', apropos: 'zh/about/' },
