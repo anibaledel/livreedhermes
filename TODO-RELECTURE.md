@@ -1580,3 +1580,13 @@ Textes nouveaux, traduction automatique du français et de l'anglais, **à relir
 - Pas encore : la liste des articles (`articles.html`), faute d'article traduit en portugais.
 - Glossaire retenu : quadrado mágico, aritmogeometria, cruz ansata, camada, padrão, grelha, pavimentação, ordem. Les noms des classes (B, R, V, J) et des scripts restent en français.
 - La page de confidentialité affiche, comme ses versions fr et en, le courriel de l'auteur (champ `contact` de `data/confidentialite.json`) : à retirer de toutes les langues à la fois si Anibal le décide.
+
+## 22 décembre 2026 : chinois, les petites pages (lot 3b)
+
+Textes nouveaux, traduction automatique du français et de l'anglais, **à relire par un lecteur natif** :
+
+- Pages écrites à la main depuis les pages anglaises (mêmes adresses) : `zh/about/`, `zh/arithmogeometry/`, `zh/order-6-magic-square/`, `zh/even-order-magic-square-construction/`.
+- Pages engendrées depuis leurs données : `zh/pattern-scales/` (`data/gammes.json`, clé `zh`), `zh/privacy-see-your-music/` (`data/confidentialite.json`, clé `zh`) ; `zh/search/` (page de recherche, interface Pagefind).
+- Pas encore : la liste des articles (`articles.html`), faute d'article traduit en chinois.
+- Glossaire retenu (docs/terminologie-fr-en-es-th.md) : 数形学 (arithmogéométrie), 安卡十字 (croix ansée), 图案 (motif), 幻方, 太阳方阵 (carré solaire) ; le titre « La Livrée d'Hermès » reste en français. Les noms des classes (B, R, V, J) et des scripts restent en français.
+- La page de confidentialité affiche, comme ses versions fr, en et pt, le courriel de l'auteur (champ `contact` de `data/confidentialite.json`) : à retirer de toutes les langues à la fois si Anibal le décide.
