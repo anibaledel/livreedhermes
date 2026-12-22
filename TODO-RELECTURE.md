@@ -1632,3 +1632,16 @@ Textes nouveaux, traduction automatique du français et de l'anglais, **à relir
 - Pas encore : la liste des articles (`articles.html`), faute d'article traduit en italien.
 - Glossaire retenu : quadrato magico, croce ansata, aritmogeometria, strati, motivo, deposito ; le titre « La Livrée d'Hermès » reste en français.
 - La page de confidentialité affiche, comme ses versions fr, en, pt, zh, ru, hi et de, le courriel de l'auteur (champ `contact` de `data/confidentialite.json`) : à retirer de toutes les langues à la fois si Anibal le décide.
+
+## 22 décembre 2026 : japonais, les petites pages (lot 3g)
+
+Textes nouveaux, traduction automatique du français et de l'anglais, **à relire par un lecteur natif** :
+
+- Pages écrites à la main depuis les pages anglaises (mêmes adresses) : `ja/about/`, `ja/arithmogeometry/`, `ja/order-6-magic-square/`, `ja/even-order-magic-square-construction/`.
+- Pages engendrées depuis leurs données : `ja/pattern-scales/` (`data/gammes.json`, clé `ja`), `ja/privacy-see-your-music/` (`data/confidentialite.json`, clé `ja`) ; `ja/search/` (page de recherche).
+- `ja/arithmogeometry/` montre la planche 031 de l'édition **anglaise** (`book-viewer/pages/ja/031.webp` n'existe pas) ; légende et texte alternatif le disent.
+- La police japonaise du site (`assets/fonts/noto-sans-jp/noto-sans-jp-ldh.woff2`) a été régénérée avec `tools/police_ja.py` (Noto Sans JP 5.3.0) pour couvrir les kanji nouveaux : 1 495 caractères.
+- Pas encore : la liste des articles (`articles.html`), faute d'article traduit en japonais.
+- Glossaire retenu (docs/terminologie-fr-en-es-th.md) : 数形学, 取っ手付き十字, 魔方陣, 層, 紋様, 寄託 ; le titre « La Livrée d'Hermès » reste en français.
+- Le titre de la page de confidentialité a été allongé pour atteindre le plancher de 40 caractères de `tools/check_confidentialite.mjs` (même chose qu'en chinois).
+- La page de confidentialité affiche, comme ses versions fr, en, pt, zh, ru, hi, de et it, le courriel de l'auteur (champ `contact` de `data/confidentialite.json`) : à retirer de toutes les langues à la fois si Anibal le décide.

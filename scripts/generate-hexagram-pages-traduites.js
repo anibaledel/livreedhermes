@@ -333,7 +333,7 @@ const L = {
     title: (c, p, n, kw) => HT.titre('ja', c, p, n, kw),
     description: (c, p, n, kw) => [`${HT.enTete('ja', c, p, n, kw)}：卦辞、象、八卦、魔方陣。`, `${HT.enTete('ja', c, p, n, kw)}：卦辞、象、魔方陣。`, `${HT.enTete('ja', c, p, n, kw)}：卦辞、魔方陣。`],
     sub: (c, kw, hz) => `二進インデックス <b>${c}</b>（0〜63。サイトの「時系列番号」、二進の重みによる順序）· 伝統的な文王の順序 <b>${kw}</b> · ${hz}`,
-    by: (date) => `<a href="${SITE}/a-propos.html" hreflang="fr">Anibal Edelberto Amiot</a> 著 — ${date}更新`,
+    by: (date) => `<a href="${SITE}/${adresseDans('a-propos.html', 'ja')}">Anibal Edelberto Amiot</a> 著 — ${date}更新`,
     alt: (c, n, kw) => `卦 ${c}（文王の順序 ${kw}、${n}）に対応する魔方陣と敷き詰め`,
     figcaption: 'この卦に対応する魔方陣の敷き詰め。La Livrée d\'Hermès より。',
     upper: '上卦', lower: '下卦', image: '象', judgement: '卦辞', sixLines: '六つの爻',
