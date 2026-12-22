@@ -7,7 +7,8 @@
     "pt": { "page": "pt/pattern-scales/", "accueil": "https://anibal-amiot.com/pt/", "contact": "pt/contacto/", "bicolore": "pt/galeria-bicolor/", "tricolore": "pt/galeria-tricolor/" },
     "zh": { "page": "zh/pattern-scales/", "accueil": "https://anibal-amiot.com/zh/", "contact": "zh/contact/", "bicolore": "zh/two-colour-gallery/", "tricolore": "zh/three-colour-gallery/" },
     "ru": { "page": "ru/pattern-scales/", "accueil": "https://anibal-amiot.com/ru/", "contact": "ru/contact/", "bicolore": "ru/two-colour-gallery/", "tricolore": "ru/three-colour-gallery/" },
-    "hi": { "page": "hi/pattern-scales/", "accueil": "https://anibal-amiot.com/hi/", "contact": "hi/contact/", "bicolore": "hi/two-colour-gallery/", "tricolore": "hi/three-colour-gallery/" }
+    "hi": { "page": "hi/pattern-scales/", "accueil": "https://anibal-amiot.com/hi/", "contact": "hi/contact/", "bicolore": "hi/two-colour-gallery/", "tricolore": "hi/three-colour-gallery/" },
+    "de": { "page": "de/pattern-scales/", "accueil": "https://anibal-amiot.com/de/", "contact": "de/contact/", "bicolore": "de/two-colour-gallery/", "tricolore": "de/three-colour-gallery/" }
   },
   "affiches": [
     { "id": "tricolore", "fichier": "01-tricolore.png", "galerie": "tricolore", "nom": "Tricolore" },
@@ -224,6 +225,42 @@
       "licence": "चित्र CC BY-NC 4.0 लाइसेंस के अंतर्गत हैं। 256 ग्रिडों का संग्रह मुक्त रूप से उपलब्ध है: ",
       "licenceLien": "doi.org/10.5281/zenodo.24396534",
       "licenceSuite": " (अवधारणा DOI)।"
+    },
+    "de": {
+      "lang": "de",
+      "titre": "Muster-Tonleitern: 64 Muster, sechs Lesarten — La Livrée d'Hermès",
+      "description": "Die 64 Grundmuster von La Livrée d'Hermès in King-Wen-Reihenfolge, auf sechs Arten gelesen: Tricolore, Ellipses, Chevrons, Trois bandes, Bande centrale, Bandes larges.",
+      "ariane": "Brotkrumennavigation",
+      "accueil": "Startseite",
+      "miette": "Muster-Tonleitern",
+      "h1": "Muster-Tonleitern",
+      "intro": "Vierundsechzig Muster: je ein Vertreter der 64 Klassen eines Korpus von 256 Rastern aus 12 × 12 Feldern, in King-Wen-Reihenfolge angeordnet. Jedes Plakat liest sie anders: eines in drei Farbtönen, fünf in zwei Farbtönen. Die Namen der Tonleitern bleiben französisch.",
+      "afficheAlt": "{nom}: die 64 Grundmuster des Korpus, in 8 × 8 Quadraten, in King-Wen-Reihenfolge ({lecture}).",
+      "afficheSeptAlt": "Six gammes: sechs Plakate nebeneinander — Tricolore, Ellipses, Chevrons, Trois bandes, Bande centrale und Bandes larges, mit je 64 Mustern.",
+      "lectureTri": "drei Farbtöne: Indigo, Grau, Creme",
+      "lectureBi": "zwei Farbtöne",
+      "agrandir": "Plakat {nom} vergrößern",
+      "legendes": {
+        "tricolore": "Die drei Klassen von Feldern in drei Farbtönen: Indigo, Grau, Creme.",
+        "ellipses": "Fünf Streifen in jedem Feld, um 45° geneigt. Einer der beiden für die Anwendung gewählten Hintergründe, dort «Stripes» genannt.",
+        "chevrons": "Halbes Feld, diagonal geschnitten. Der andere für die Anwendung gewählte Hintergrund, dort «Triangles» genannt.",
+        "trois-bandes": "Gerade Streifen, zur Dekoration.",
+        "bande-centrale": "Gerade Streifen, zur Dekoration.",
+        "bandes-larges": "Gerade Streifen, zur Dekoration.",
+        "six-gammes": "Alle sechs Tonleitern auf einem einzigen Plakat."
+      },
+      "versGalerie": {
+        "tricolore": "Dreifarbige Galerie ansehen",
+        "bicolore": "Zweifarbige Galerie ansehen"
+      },
+      "lireTitre": "Wie man die Plakate liest",
+      "lire": "Jedes Plakat enthält 8 × 8 Quadrate, eines je Klasse. Man liest sie in King-Wen-Reihenfolge, von links nach rechts und von oben nach unten: Das erste Quadrat steht oben links, das vierundsechzigste unten rechts.",
+      "bientotTitre": "Demnächst",
+      "bientot": "Eine Anwendung, «Sieh deine Musik», und ein Taschenbuch sind in Vorbereitung. Noch ist nichts angekündigt: kein Datum, kein Preis, kein Kauflink. Wenn Sie auf anderem Weg informiert werden möchten, schreiben Sie mir.",
+      "contact": "Den Autor kontaktieren",
+      "licence": "Die Bilder stehen unter der Lizenz CC BY-NC 4.0. Das Korpus der 256 Raster ist frei zugänglich: ",
+      "licenceLien": "doi.org/10.5281/zenodo.24396534",
+      "licenceSuite": " (Konzept-DOI)."
     }
   }
 }

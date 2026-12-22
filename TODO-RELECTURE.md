@@ -1610,3 +1610,14 @@ Textes nouveaux, traduction automatique du français et de l'anglais, **à relir
 - Pas encore : la liste des articles (`articles.html`), faute d'article traduit en hindi.
 - Glossaire retenu (docs/terminologie-fr-en-es-th.md) : जादुई वर्ग, सौर वर्ग, अंख क्रॉस, पैटर्न, अंकज्यामिति, अर्ध-विस्थापन, परत, ई चिंग ; le titre « La Livrée d'Hermès » reste en français.
 - La page de confidentialité affiche, comme ses versions fr, en, pt, zh et ru, le courriel de l'auteur (champ `contact` de `data/confidentialite.json`) : à retirer de toutes les langues à la fois si Anibal le décide.
+
+## 22 décembre 2026 : allemand, les petites pages (lot 3e)
+
+Textes nouveaux, traduction automatique du français et de l'anglais, **à relire par un lecteur natif** :
+
+- Pages écrites à la main depuis les pages anglaises (mêmes adresses) : `de/about/`, `de/arithmogeometry/`, `de/order-6-magic-square/`, `de/even-order-magic-square-construction/`.
+- Pages engendrées depuis leurs données : `de/pattern-scales/` (`data/gammes.json`, clé `de`), `de/privacy-see-your-music/` (`data/confidentialite.json`, clé `de`) ; `de/search/` (page de recherche).
+- `de/arithmogeometry/` montre la planche 031 de l'édition **anglaise** (`book-viewer/pages/de/031.webp` n'existe pas) ; légende et texte alternatif le disent.
+- Pas encore : la liste des articles (`articles.html`), faute d'article traduit en allemand.
+- Glossaire retenu : magisches Quadrat, Sonnenquadrat, Henkelkreuz, Halbverschiebung, Arithmogeometrie, Schicht, Muster, Ablage ; le titre « La Livrée d'Hermès » reste en français.
+- La page de confidentialité affiche, comme ses versions fr, en, pt, zh, ru et hi, le courriel de l'auteur (champ `contact` de `data/confidentialite.json`) : à retirer de toutes les langues à la fois si Anibal le décide.
