@@ -1,0 +1,629 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Магический квадрат порядка 6: геометрическое построение, сумма 111 и крест с петлёй | Anibal Amiot</title>
+<meta name="description" content="Магический квадрат порядка 6 имеет сумму 111. Построение клетка за клеткой, полный пример, два креста с петлёй, 18 432 разметки, из которых 8 192 мостят плоскость.">
+<meta property="og:title" content="Магический квадрат порядка 6: геометрическое построение, сумма 111 и крест с петлёй | Anibal Amiot">
+<meta property="og:description" content="Магический квадрат порядка 6 имеет сумму 111. Построение клетка за клеткой, полный пример, два креста с петлёй, 18 432 разметки, из которых 8 192 мостят плоскость.">
+<meta property="og:image" content="https://anibal-amiot.com/assets/og_image_anibal_amiot.png">
+<meta property="og:url" content="https://anibal-amiot.com/ru/order-6-magic-square/">
+<meta property="og:type" content="website">
+<meta property="og:locale" content="ru_RU">
+<link rel="canonical" href="https://anibal-amiot.com/ru/order-6-magic-square/">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Магический квадрат порядка 6: геометрическое построение, сумма 111 и крест с петлёй | Anibal Amiot">
+<meta name="twitter:description" content="Магический квадрат порядка 6 имеет сумму 111. Построение клетка за клеткой, полный пример, два креста с петлёй, 18 432 разметки, из которых 8 192 мостят плоскость.">
+<meta name="twitter:image" content="https://anibal-amiot.com/assets/og_image_anibal_amiot.png">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "Article",
+      "@id": "https://anibal-amiot.com/ru/order-6-magic-square/#article",
+      "url": "https://anibal-amiot.com/ru/order-6-magic-square/",
+      "headline": "Магический квадрат порядка 6: геометрическое построение, сумма 111 и крест с петлёй",
+      "inLanguage": "ru",
+      "author": {
+        "@id": "https://anibal-amiot.com/a-propos.html#anibal-amiot"
+      },
+      "about": [
+        {
+          "@type": "Thing",
+          "name": "Магический квадрат порядка 6"
+        },
+        {
+          "@type": "Thing",
+          "name": "Магический квадрат"
+        },
+        {
+          "@type": "Thing",
+          "name": "Крест с петлёй"
+        }
+      ],
+      "isBasedOn": {
+        "@id": "https://doi.org/10.5281/zenodo.22722485"
+      },
+      "license": "https://creativecommons.org/licenses/by-nc/4.0/"
+    },
+    {
+      "@type": "Person",
+      "@id": "https://anibal-amiot.com/a-propos.html#anibal-amiot",
+      "name": "Anibal Edelberto Amiot",
+      "sameAs": [
+        "https://www.wikidata.org/wiki/Q141191562",
+        "https://orcid.org/0009-0002-6414-9448"
+      ]
+    },
+    {
+      "@type": "FAQPage",
+      "@id": "https://anibal-amiot.com/ru/order-6-magic-square/#faq",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "Почему магический квадрат порядка 6 имеет сумму 111?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Числа от 1 до 36 дают в сумме 36 x 37 / 2 = 666, и шесть строк с равной суммой делят её: 666 / 6 = 111. В общем случае M = n(n^2+1)/2."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Сколько фигур креста с петлёй существует при порядке 6?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Ровно две, и они дополняют друг друга: где у одной горизонтальный штрих, у другой вертикальный. Их несут 8 192 магические разметки, по 4 096 на каждую."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Чем метод отличается от LUX или Стрейчи?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "LUX и метод Стрейчи — процедуры: их нужно выполнять. Здесь значение клетки вычисляется по её координатам и классу, без остальных клеток."
+          }
+        }
+      ]
+    }
+  ]
+}
+</script>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "BreadcrumbList",
+  "itemListElement": [
+    { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://anibal-amiot.com/en/" },
+    { "@type": "ListItem", "position": 2, "name": "Research deposits", "item": "https://anibal-amiot.com/en/works/" }
+  ]
+}
+</script>
+<style>
+  *{box-sizing:border-box;}
+  html{ overflow-x:hidden; }
+  body{
+    margin:0; background:var(--bg); color:var(--white);
+    min-height:100vh;
+    overflow-x:hidden;
+  }
+  img, canvas, svg{ max-width:100%; }
+  .wrap{ max-width:1120px; margin:0 auto; padding:32px 24px 64px; }
+  header{ text-align:center; margin-bottom:28px; border-bottom:1px solid var(--line); padding-bottom:20px; }
+  header h1{ font-weight:400; font-size:28px; letter-spacing:.05em; margin:8px 0 4px; }
+  header p{ color:var(--dim); font-size:12px; margin:0 0 20px; }
+
+  /* ---------- contenu travaux ---------- */
+  .profile-body{ padding:24px 0 8px; }
+  .profile-intro{
+    max-width:64ch; margin:0 auto 34px; color:var(--dim);
+    font-size:15px; line-height:1.8; text-align:center;
+  }
+  .profile-section{ max-width:64ch; margin:0 auto 34px; }
+  .profile-section h2{
+    font-size:12px; letter-spacing:.14em; text-transform:uppercase; color:var(--gold);
+    font-weight:400; margin:0 0 16px; padding-bottom:8px; border-bottom:1px solid var(--line);
+  }
+  .travaux-list{ list-style:none; padding:0; margin:0; }
+  .travaux-list li{ padding:14px 0; border-top:1px solid var(--line); }
+  .travaux-list li:first-child{ border-top:none; }
+  .travaux-list cite{ font-style:normal; color:var(--white); display:block; margin-bottom:4px; font-size:14px; line-height:1.5; }
+  .travaux-list p.travaux-desc{ color:var(--dim); font-size:12.5px; line-height:1.6; margin:0 0 6px; }
+  .travaux-list a{ color:var(--gold); text-decoration:none; font-size:12.5px; }
+  .travaux-list a:hover{ text-decoration:underline; }
+  .travaux-list span.travaux-meta{ display:block; color:var(--dim); font-size:11px; margin-top:4px; letter-spacing:.02em; }
+  .travaux-list span.travaux-toutes{ color:var(--dim); font-size:11px; }
+  .profile-sources{ color:var(--dim); font-size:11px; margin-top:18px; text-align:center; }
+
+  /* ---------- pied de page (identique aux autres pages) ---------- */
+  .note{ margin-top:60px; padding-top:24px; border-top:1px solid var(--line); text-align:center; }
+  .credit-line{
+    display:flex; align-items:center; justify-content:center; gap:10px; flex-wrap:wrap;
+    font-size:10px; color:var(--dim); margin-top:10px;
+  }
+  .credit-line .credit-sep{ opacity:.5; }
+  .site-nav-row{
+    display:flex; align-items:center; justify-content:center; gap:10px; flex-wrap:wrap;
+    margin-top:6px; }
+  .site-nav-btn{
+    border:1px solid var(--line-strong); background:transparent; color:var(--dim);
+    font-size:10.5px; letter-spacing:.08em; text-transform:uppercase; padding:9px 16px;
+    cursor:pointer; text-decoration:none; transition:border-color .12s ease, color .12s ease;
+  }
+  .site-nav-btn:not(.disabled):hover{ border-color:var(--gold); color:var(--gold); }
+  .center-logo-slot{ display:flex; justify-content:center; margin:26px 0; }
+  .center-logo-slot img{ width:60px; height:60px; opacity:.9; }
+  .footer-title-logo{ display:flex; justify-content:center; margin:22px 0 4px; }
+  .footer-title-logo img{ width:220px; max-width:70%; height:auto; opacity:.85; }
+  .footer-caduceus{ display:flex; justify-content:center; margin:24px 0; }
+  .footer-caduceus img{ height:clamp(240px, 21vw + 78px, 355.56px); width:auto; opacity:.9; }
+  @media (max-width:768px){ .footer-caduceus img{ height:170px; } }
+
+  @media (max-width:768px){
+    .wrap{ padding:20px 16px 48px; }
+    header{ margin-bottom:20px; padding-bottom:16px; }
+    header h1{ font-size:22px; }
+    .site-nav-btn{ padding:11px 16px; }
+  }
+  @media (max-width:480px){
+    header h1{ font-size:19px; letter-spacing:.02em; }
+    header p{ font-size:14px; }
+    .profile-intro{ font-size:14.5px; }
+  }
+  /* ---------- ajouts : page carrés magiques d'ordre pair ---------- */
+  .profile-section h3{
+    font-size:13px; letter-spacing:.06em; color:var(--white);
+    font-weight:400; margin:22px 0 8px;
+  }
+  .profile-section p{ color:var(--dim); font-size:14px; line-height:1.8; margin:0 0 14px; }
+  .profile-section em{ font-style:italic; color:var(--white); }
+  .profile-section strong{ font-weight:400; color:var(--gold); }
+  p.formule{
+    text-align:center; color:var(--white); font-size:14px; line-height:2;
+    margin:18px 0; padding:14px 16px;
+    border-top:1px solid var(--line); border-bottom:1px solid var(--line);
+  }
+  .profile-section pre{
+    overflow-x:auto; margin:16px 0; padding:14px 16px;
+    border:1px solid var(--line); background:rgba(0,0,0,.18);
+  }
+  .profile-section pre code{
+    font-family:ui-monospace,SFMono-Regular,Menlo,Consolas,monospace;
+    font-size:12.5px; line-height:1.9; color:var(--dim); white-space:pre;
+  }
+  table.tableau-ordres{
+    width:100%; border-collapse:collapse; margin:18px 0; font-size:13px;
+  }
+  table.tableau-ordres caption{
+    caption-side:top; text-align:left; color:var(--gold);
+    font-size:11px; letter-spacing:.12em; text-transform:uppercase; padding-bottom:8px;
+  }
+  table.tableau-ordres th, table.tableau-ordres td{
+    border:1px solid var(--line); padding:7px 9px; text-align:center;
+    color:var(--dim); font-weight:400;
+  }
+  table.tableau-ordres thead th{ color:var(--white); }
+  table.tableau-ordres tbody th{ color:var(--gold); text-align:left; }
+
+  /* ---------- carré affiché et figures ---------- */
+  table.carre-magique{
+    border-collapse:collapse; margin:18px auto; font-size:13px;
+  }
+  table.carre-magique caption{
+    caption-side:top; text-align:center; color:var(--gold);
+    font-size:11px; letter-spacing:.12em; text-transform:uppercase; padding-bottom:10px;
+  }
+  table.carre-magique td{
+    border:1px solid var(--line); width:46px; height:46px; text-align:center;
+    vertical-align:middle; color:var(--white); position:relative; padding:0;
+  }
+  table.carre-magique td span{
+    display:block; font-size:9px; letter-spacing:.08em; color:var(--gold); margin-top:1px;
+  }
+  .deux-figures{
+    display:flex; flex-wrap:wrap; gap:24px; justify-content:center; margin:22px 0;
+  }
+  .deux-figures figure{ margin:0; text-align:center; }
+  .deux-figures figcaption{
+    color:var(--dim); font-size:11px; letter-spacing:.1em;
+    text-transform:uppercase; margin-top:8px;
+  }
+</style>
+<link rel="stylesheet" href="../../assets/fonts/barlow-semi-condensed/barlow-semi-condensed.css">
+<link rel="stylesheet" href="../../style.css">
+<link rel="stylesheet" href="../../assets/fonts.css">
+<link rel="stylesheet" href="../../assets/breadcrumb.css">
+<link rel="stylesheet" href="../../assets/atalanta-bg.css">
+<!-- @head-icons:start — engendré depuis includes/, ne pas éditer ici (voir scripts/build-header.js) -->
+<link rel="icon" href="../../favicon.ico" sizes="32x32">
+<link rel="icon" type="image/png" href="../../assets/favicon-32.png" sizes="32x32">
+<link rel="apple-touch-icon" href="../../assets/apple-touch-icon.png">
+<link rel="preload" href="../../assets/fonts/barlow-semi-condensed/barlow-semi-condensed-latin-300-normal.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="../../assets/fonts/barlow-semi-condensed/barlow-semi-condensed-latin-400-normal.woff2" as="font" type="font/woff2" crossorigin>
+<!-- @head-icons:end -->
+<!-- @hreflang:start — engendré depuis scripts/langues.js, ne pas éditer ici (voir scripts/build-header.js) -->
+<link rel="alternate" hreflang="fr" href="https://anibal-amiot.com/carre-magique-ordre-6.html">
+<link rel="alternate" hreflang="en" href="https://anibal-amiot.com/en/order-6-magic-square/">
+<link rel="alternate" hreflang="zh-Hans" href="https://anibal-amiot.com/zh/order-6-magic-square/">
+<link rel="alternate" hreflang="ru" href="https://anibal-amiot.com/ru/order-6-magic-square/">
+<link rel="alternate" hreflang="pt-PT" href="https://anibal-amiot.com/pt/order-6-magic-square/">
+<link rel="alternate" hreflang="x-default" href="https://anibal-amiot.com/en/order-6-magic-square/">
+<!-- @hreflang:end -->
+</head>
+<body>
+<div class="wrap">
+<!-- @header:start — engendré depuis includes/, ne pas éditer ici (voir scripts/build-header.js) -->
+<a class="skip-link" href="#contenu" style="position:absolute;left:-9999px;">Перейти к содержанию</a>
+<header class="site-header">
+  <img src="../../assets/title-logo-footer.png" alt="La Livrée d'Hermès" width="264" height="65" style="width:264px;max-width:80%;height:auto;display:block;margin:0 auto 10px;">
+</header>
+<p class="site-libre"><a href="../../licences.html" hreflang="fr">Свободный и полный доступ — на этом сайте ничего не продаётся — лицензия CC BY-NC 4.0 (на французском)</a></p>
+<p class="other-langs trad-auto" lang="ru">Машинный перевод, вычитка продолжается.</p>
+<!-- @header:end -->
+<!-- @main:start -->
+<main id="contenu">
+  <div class="atalanta-zone" style="--atalanta-plate:url(/assets/atalanta/plate-37-profil.avif);">
+  <header class="atalanta-block" style="padding:32px 24px;">
+    <span class="corner tl"></span><span class="corner tr"></span><span class="corner bl"></span><span class="corner br"></span>
+    <span class="corner2 tl2"></span><span class="corner2 tr2"></span><span class="corner2 bl2"></span><span class="corner2 br2"></span>
+    <nav class="breadcrumb" aria-label="Навигационная цепочка">
+      <a href="https://anibal-amiot.com/ru/">Главная</a><span class="sep">/</span><span aria-current="page">Магический квадрат порядка 6</span>
+    </nav>
+    <h1>Магический квадрат порядка 6</h1>
+    <p>Геометрическое построение, сумма 111 и крест с петлёй</p>
+<!-- @langues:start — engendré depuis scripts/langues.js, ne pas éditer ici (voir scripts/build-header.js) -->
+<link rel="preload" href="../../assets/fonts/libelles/libelles-zh.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="../../assets/fonts/libelles/libelles-ja.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="../../assets/fonts/libelles/libelles-th.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="../../assets/fonts/libelles/libelles-ru.woff2" as="font" type="font/woff2" crossorigin>
+<p class="other-langs">Другие языки: <a href="https://anibal-amiot.com/carre-magique-ordre-6.html" lang="fr">Français</a> · <a href="https://anibal-amiot.com/en/order-6-magic-square/" lang="en">English</a> · <a href="https://anibal-amiot.com/zh/order-6-magic-square/" lang="zh-Hans">简体中文</a> · <a href="https://anibal-amiot.com/pt/order-6-magic-square/" lang="pt-PT">Português</a></p>
+<!-- @langues:end -->
+  </header>
+  </div>
+
+  <div class="profile-body">
+    <p class="profile-intro">Магический квадрат порядка 6 располагает числа от 1 до 36 в сетке 6 × 6 так, что каждая строка, каждый столбец и обе диагонали дают в сумме <strong>111</strong>. Показанный здесь метод строит его <strong>клетка за клеткой</strong>: значение клетки вычисляется по её координатам, без заполнения остальных.</p>
+
+    <div class="profile-section">
+      <h2>Почему сумма равна 111</h2>
+      <p>Тридцать шесть чисел от 1 до 36 дают в сумме 36 × 37 / 2 = 666. Шесть строк с равной суммой делят этот итог, так что каждая строка даёт 666 / 6 = <strong>111</strong>. В общем случае магическая константа квадрата порядка <em>n</em> равна <em>M</em> = <em>n</em>(<em>n</em>²+1)/2: 15 при порядке 3, 34 при порядке 4, 65 при порядке 5, 111 при порядке 6, 505 при порядке 10.</p>
+    </div>
+
+    <div class="profile-section">
+      <h2>Полный пример</h2>
+      <p>Вот квадрат, полученный этим методом; класс каждой клетки набран мелким шрифтом. Шесть строк, шесть столбцов и обе диагонали дают 111.</p>
+      <table class="carre-magique">
+        <caption>Магический квадрат порядка 6 из протокола с его разметкой</caption>
+        <tbody>
+          <tr><td data-classe="R">36<span>R</span></td><td data-classe="B">2<span>B</span></td><td data-classe="B">3<span>B</span></td><td data-classe="J">34<span>J</span></td><td data-classe="B">5<span>B</span></td><td data-classe="R">31<span>R</span></td></tr>
+          <tr><td data-classe="B">7<span>B</span></td><td data-classe="R">29<span>R</span></td><td data-classe="B">9<span>B</span></td><td data-classe="B">10<span>B</span></td><td data-classe="R">26<span>R</span></td><td data-classe="J">30<span>J</span></td></tr>
+          <tr><td data-classe="B">13<span>B</span></td><td data-classe="B">14<span>B</span></td><td data-classe="R">22<span>R</span></td><td data-classe="R">21<span>R</span></td><td data-classe="J">23<span>J</span></td><td data-classe="B">18<span>B</span></td></tr>
+          <tr><td data-classe="V">24<span>V</span></td><td data-classe="B">20<span>B</span></td><td data-classe="R">16<span>R</span></td><td data-classe="R">15<span>R</span></td><td data-classe="J">17<span>J</span></td><td data-classe="V">19<span>V</span></td></tr>
+          <tr><td data-classe="B">25<span>B</span></td><td data-classe="R">11<span>R</span></td><td data-classe="V">28<span>V</span></td><td data-classe="V">27<span>V</span></td><td data-classe="R">8<span>R</span></td><td data-classe="J">12<span>J</span></td></tr>
+          <tr><td data-classe="R">6<span>R</span></td><td data-classe="V">35<span>V</span></td><td data-classe="B">33<span>B</span></td><td data-classe="J">4<span>J</span></td><td data-classe="V">32<span>V</span></td><td data-classe="R">1<span>R</span></td></tr>
+        </tbody>
+      </table>
+      <p>Он не <em>ассоциативен</em>: две клетки, противоположные относительно центра, не всегда дают в сумме 37. Ни один магический квадрат одинарно чётного порядка не ассоциативен, и это старая теорема, а не слабость метода.</p>
+    </div>
+
+    <div class="profile-section">
+      <h2>Поточечное построение</h2>
+      <p>Каждая клетка получает один из четырёх классов, а её значение следует из её координат (<em>r</em> — строка, <em>c</em> — столбец, нумерация от 0 до 5):</p>
+      <p class="formule"><em>B</em> = 6<em>r</em> + <em>c</em> + 1
+      &nbsp;·&nbsp; <em>V</em> = 6<em>r</em> + (5−<em>c</em>) + 1
+      &nbsp;·&nbsp; <em>R</em> = 37 − <em>B</em>
+      &nbsp;·&nbsp; <em>J</em> = 37 − <em>V</em></p>
+      <p><em>B</em> читает строку слева направо, <em>V</em> — в обратном порядке, а <em>R</em> и <em>J</em> — их дополнения до 37. Клетка (2, 3) таблицы выше принадлежит классу <em>R</em>: <em>B</em> было бы 6×2 + 3 + 1 = 16, значит <em>R</em> = 37 − 16 = 21, это и есть показанное значение. Ни одна другая клетка не понадобилась.</p>
+      <p>На разметку налагаются три условия. Первое, о положениях, необходимо и достаточно для того, чтобы все тридцать шесть чисел встретились по одному разу. Два других — равенства числа клеток каждого класса в строке и в столбце, и именно второе при порядке 6 отбирает как раз интересные разметки.</p>
+    </div>
+
+    <div class="profile-section">
+      <h2>Две фигуры креста с петлёй</h2>
+      <p>Клетки вне диагонали объединяются в пары: по горизонтали, когда два класса партнёры при <em>B</em> ↔ <em>J</em> или <em>R</em> ↔ <em>V</em>, по вертикали в остальных случаях. Проведённые так штрихи образуют фигуру, и при порядке 6 их <strong>только две</strong> — это доказано и перепроверено полным перебором.</p>
+      <div class="deux-figures">
+        <figure>
+          <svg viewBox="0 0 252 252" width="252" height="252" role="img" aria-label="Первая фигура креста с петлёй порядка 6" xmlns="http://www.w3.org/2000/svg">
+            <rect x="0" y="0" width="252" height="252" fill="none"/>
+            <line x1="18" y1="18" x2="234" y2="18" stroke="var(--line)" stroke-width="1"/>
+            <line x1="18" y1="18" x2="18" y2="234" stroke="var(--line)" stroke-width="1"/>
+            <line x1="18" y1="54" x2="234" y2="54" stroke="var(--line)" stroke-width="1"/>
+            <line x1="54" y1="18" x2="54" y2="234" stroke="var(--line)" stroke-width="1"/>
+            <line x1="18" y1="90" x2="234" y2="90" stroke="var(--line)" stroke-width="1"/>
+            <line x1="90" y1="18" x2="90" y2="234" stroke="var(--line)" stroke-width="1"/>
+            <line x1="18" y1="126" x2="234" y2="126" stroke="var(--line)" stroke-width="1"/>
+            <line x1="126" y1="18" x2="126" y2="234" stroke="var(--line)" stroke-width="1"/>
+            <line x1="18" y1="162" x2="234" y2="162" stroke="var(--line)" stroke-width="1"/>
+            <line x1="162" y1="18" x2="162" y2="234" stroke="var(--line)" stroke-width="1"/>
+            <line x1="18" y1="198" x2="234" y2="198" stroke="var(--line)" stroke-width="1"/>
+            <line x1="198" y1="18" x2="198" y2="234" stroke="var(--line)" stroke-width="1"/>
+            <line x1="18" y1="234" x2="234" y2="234" stroke="var(--line)" stroke-width="1"/>
+            <line x1="234" y1="18" x2="234" y2="234" stroke="var(--line)" stroke-width="1"/>
+            <circle cx="36" cy="36" r="2.5" fill="var(--dim)"/>
+            <circle cx="216" cy="36" r="2.5" fill="var(--dim)"/>
+            <circle cx="72" cy="72" r="2.5" fill="var(--dim)"/>
+            <circle cx="180" cy="72" r="2.5" fill="var(--dim)"/>
+            <circle cx="108" cy="108" r="2.5" fill="var(--dim)"/>
+            <circle cx="144" cy="108" r="2.5" fill="var(--dim)"/>
+            <circle cx="144" cy="144" r="2.5" fill="var(--dim)"/>
+            <circle cx="108" cy="144" r="2.5" fill="var(--dim)"/>
+            <circle cx="180" cy="180" r="2.5" fill="var(--dim)"/>
+            <circle cx="72" cy="180" r="2.5" fill="var(--dim)"/>
+            <circle cx="216" cy="216" r="2.5" fill="var(--dim)"/>
+            <circle cx="36" cy="216" r="2.5" fill="var(--dim)"/>
+            <line x1="108" y1="36" x2="144" y2="36" stroke="var(--gold)" stroke-width="2.5" stroke-linecap="round"/>
+            <circle cx="108" cy="36" r="4" fill="var(--gold)"/>
+            <circle cx="144" cy="36" r="4" fill="var(--gold)"/>
+            <line x1="36" y1="72" x2="216" y2="72" stroke="var(--gold)" stroke-width="2.5" stroke-linecap="round"/>
+            <circle cx="36" cy="72" r="4" fill="var(--gold)"/>
+            <circle cx="216" cy="72" r="4" fill="var(--gold)"/>
+            <line x1="72" y1="108" x2="180" y2="108" stroke="var(--gold)" stroke-width="2.5" stroke-linecap="round"/>
+            <circle cx="72" cy="108" r="4" fill="var(--gold)"/>
+            <circle cx="180" cy="108" r="4" fill="var(--gold)"/>
+            <line x1="72" y1="144" x2="180" y2="144" stroke="var(--gold)" stroke-width="2.5" stroke-linecap="round"/>
+            <circle cx="72" cy="144" r="4" fill="var(--gold)"/>
+            <circle cx="180" cy="144" r="4" fill="var(--gold)"/>
+            <line x1="36" y1="180" x2="216" y2="180" stroke="var(--gold)" stroke-width="2.5" stroke-linecap="round"/>
+            <circle cx="36" cy="180" r="4" fill="var(--gold)"/>
+            <circle cx="216" cy="180" r="4" fill="var(--gold)"/>
+            <line x1="108" y1="216" x2="144" y2="216" stroke="var(--gold)" stroke-width="2.5" stroke-linecap="round"/>
+            <circle cx="108" cy="216" r="4" fill="var(--gold)"/>
+            <circle cx="144" cy="216" r="4" fill="var(--gold)"/>
+            <line x1="72" y1="36" x2="72" y2="216" stroke="var(--gold)" stroke-width="2.5" stroke-linecap="round"/>
+            <circle cx="72" cy="36" r="4" fill="var(--gold)"/>
+            <circle cx="72" cy="216" r="4" fill="var(--gold)"/>
+            <line x1="180" y1="36" x2="180" y2="216" stroke="var(--gold)" stroke-width="2.5" stroke-linecap="round"/>
+            <circle cx="180" cy="36" r="4" fill="var(--gold)"/>
+            <circle cx="180" cy="216" r="4" fill="var(--gold)"/>
+            <line x1="108" y1="72" x2="108" y2="180" stroke="var(--gold)" stroke-width="2.5" stroke-linecap="round"/>
+            <circle cx="108" cy="72" r="4" fill="var(--gold)"/>
+            <circle cx="108" cy="180" r="4" fill="var(--gold)"/>
+            <line x1="144" y1="72" x2="144" y2="180" stroke="var(--gold)" stroke-width="2.5" stroke-linecap="round"/>
+            <circle cx="144" cy="72" r="4" fill="var(--gold)"/>
+            <circle cx="144" cy="180" r="4" fill="var(--gold)"/>
+            <line x1="36" y1="108" x2="36" y2="144" stroke="var(--gold)" stroke-width="2.5" stroke-linecap="round"/>
+            <circle cx="36" cy="108" r="4" fill="var(--gold)"/>
+            <circle cx="36" cy="144" r="4" fill="var(--gold)"/>
+            <line x1="216" y1="108" x2="216" y2="144" stroke="var(--gold)" stroke-width="2.5" stroke-linecap="round"/>
+            <circle cx="216" cy="108" r="4" fill="var(--gold)"/>
+            <circle cx="216" cy="144" r="4" fill="var(--gold)"/>
+          </svg>
+          <figcaption>Первая фигура</figcaption>
+        </figure>
+        <figure>
+          <svg viewBox="0 0 252 252" width="252" height="252" role="img" aria-label="Вторая фигура креста с петлёй порядка 6" xmlns="http://www.w3.org/2000/svg">
+            <rect x="0" y="0" width="252" height="252" fill="none"/>
+            <line x1="18" y1="18" x2="234" y2="18" stroke="var(--line)" stroke-width="1"/>
+            <line x1="18" y1="18" x2="18" y2="234" stroke="var(--line)" stroke-width="1"/>
+            <line x1="18" y1="54" x2="234" y2="54" stroke="var(--line)" stroke-width="1"/>
+            <line x1="54" y1="18" x2="54" y2="234" stroke="var(--line)" stroke-width="1"/>
+            <line x1="18" y1="90" x2="234" y2="90" stroke="var(--line)" stroke-width="1"/>
+            <line x1="90" y1="18" x2="90" y2="234" stroke="var(--line)" stroke-width="1"/>
+            <line x1="18" y1="126" x2="234" y2="126" stroke="var(--line)" stroke-width="1"/>
+            <line x1="126" y1="18" x2="126" y2="234" stroke="var(--line)" stroke-width="1"/>
+            <line x1="18" y1="162" x2="234" y2="162" stroke="var(--line)" stroke-width="1"/>
+            <line x1="162" y1="18" x2="162" y2="234" stroke="var(--line)" stroke-width="1"/>
+            <line x1="18" y1="198" x2="234" y2="198" stroke="var(--line)" stroke-width="1"/>
+            <line x1="198" y1="18" x2="198" y2="234" stroke="var(--line)" stroke-width="1"/>
+            <line x1="18" y1="234" x2="234" y2="234" stroke="var(--line)" stroke-width="1"/>
+            <line x1="234" y1="18" x2="234" y2="234" stroke="var(--line)" stroke-width="1"/>
+            <circle cx="36" cy="36" r="2.5" fill="var(--dim)"/>
+            <circle cx="216" cy="36" r="2.5" fill="var(--dim)"/>
+            <circle cx="72" cy="72" r="2.5" fill="var(--dim)"/>
+            <circle cx="180" cy="72" r="2.5" fill="var(--dim)"/>
+            <circle cx="108" cy="108" r="2.5" fill="var(--dim)"/>
+            <circle cx="144" cy="108" r="2.5" fill="var(--dim)"/>
+            <circle cx="144" cy="144" r="2.5" fill="var(--dim)"/>
+            <circle cx="108" cy="144" r="2.5" fill="var(--dim)"/>
+            <circle cx="180" cy="180" r="2.5" fill="var(--dim)"/>
+            <circle cx="72" cy="180" r="2.5" fill="var(--dim)"/>
+            <circle cx="216" cy="216" r="2.5" fill="var(--dim)"/>
+            <circle cx="36" cy="216" r="2.5" fill="var(--dim)"/>
+            <line x1="72" y1="36" x2="180" y2="36" stroke="var(--gold)" stroke-width="2.5" stroke-linecap="round"/>
+            <circle cx="72" cy="36" r="4" fill="var(--gold)"/>
+            <circle cx="180" cy="36" r="4" fill="var(--gold)"/>
+            <line x1="108" y1="72" x2="144" y2="72" stroke="var(--gold)" stroke-width="2.5" stroke-linecap="round"/>
+            <circle cx="108" cy="72" r="4" fill="var(--gold)"/>
+            <circle cx="144" cy="72" r="4" fill="var(--gold)"/>
+            <line x1="36" y1="108" x2="216" y2="108" stroke="var(--gold)" stroke-width="2.5" stroke-linecap="round"/>
+            <circle cx="36" cy="108" r="4" fill="var(--gold)"/>
+            <circle cx="216" cy="108" r="4" fill="var(--gold)"/>
+            <line x1="36" y1="144" x2="216" y2="144" stroke="var(--gold)" stroke-width="2.5" stroke-linecap="round"/>
+            <circle cx="36" cy="144" r="4" fill="var(--gold)"/>
+            <circle cx="216" cy="144" r="4" fill="var(--gold)"/>
+            <line x1="108" y1="180" x2="144" y2="180" stroke="var(--gold)" stroke-width="2.5" stroke-linecap="round"/>
+            <circle cx="108" cy="180" r="4" fill="var(--gold)"/>
+            <circle cx="144" cy="180" r="4" fill="var(--gold)"/>
+            <line x1="72" y1="216" x2="180" y2="216" stroke="var(--gold)" stroke-width="2.5" stroke-linecap="round"/>
+            <circle cx="72" cy="216" r="4" fill="var(--gold)"/>
+            <circle cx="180" cy="216" r="4" fill="var(--gold)"/>
+            <line x1="108" y1="36" x2="108" y2="216" stroke="var(--gold)" stroke-width="2.5" stroke-linecap="round"/>
+            <circle cx="108" cy="36" r="4" fill="var(--gold)"/>
+            <circle cx="108" cy="216" r="4" fill="var(--gold)"/>
+            <line x1="144" y1="36" x2="144" y2="216" stroke="var(--gold)" stroke-width="2.5" stroke-linecap="round"/>
+            <circle cx="144" cy="36" r="4" fill="var(--gold)"/>
+            <circle cx="144" cy="216" r="4" fill="var(--gold)"/>
+            <line x1="36" y1="72" x2="36" y2="180" stroke="var(--gold)" stroke-width="2.5" stroke-linecap="round"/>
+            <circle cx="36" cy="72" r="4" fill="var(--gold)"/>
+            <circle cx="36" cy="180" r="4" fill="var(--gold)"/>
+            <line x1="216" y1="72" x2="216" y2="180" stroke="var(--gold)" stroke-width="2.5" stroke-linecap="round"/>
+            <circle cx="216" cy="72" r="4" fill="var(--gold)"/>
+            <circle cx="216" cy="180" r="4" fill="var(--gold)"/>
+            <line x1="72" y1="108" x2="72" y2="144" stroke="var(--gold)" stroke-width="2.5" stroke-linecap="round"/>
+            <circle cx="72" cy="108" r="4" fill="var(--gold)"/>
+            <circle cx="72" cy="144" r="4" fill="var(--gold)"/>
+            <line x1="180" y1="108" x2="180" y2="144" stroke="var(--gold)" stroke-width="2.5" stroke-linecap="round"/>
+            <circle cx="180" cy="108" r="4" fill="var(--gold)"/>
+            <circle cx="180" cy="144" r="4" fill="var(--gold)"/>
+          </svg>
+          <figcaption>Вторая фигура</figcaption>
+        </figure>
+      </div>
+      <p>Они в точности дополняют друг друга: где у одной горизонтальный штрих, у другой вертикальный. Это не зеркальная симметрия, а антиномия — единственные два способа удовлетворить ограничениям, и они исключают друг друга клетка за клеткой. Серые точки отмечают двенадцать диагональных клеток, в которых нет штриха.</p>
+      <p>В каждой строке ровно один горизонтальный штрих, а в каждом столбце — ровно один вертикальный: нечётные числа, как требуют критерии. Именно эта нечётная чётность запрещает фигуру при порядках 8, 12, 16 — и допускает её при 6, 10, 14, 18. См. <a href="../even-order-magic-square-construction/" style="color:var(--gold);">страницу о чётных порядках в целом</a>.</p>
+    </div>
+
+    <div class="profile-section">
+      <h2>Сколько их</h2>
+      <p>Числа точные и получены полным перебором на Python без зависимостей.</p>
+      <table class="tableau-ordres">
+        <caption>При порядке 6, полным перебором</caption>
+        <tbody>
+          <tr><th>магические разметки протокола</th><td>18 432</td></tr>
+          <tr><th>из них удовлетворяющие равенству числа клеток по столбцам</th><td>8 192</td></tr>
+          <tr><th>из них мостящие плоскость чередованием чётности</th><td>8 192</td></tr>
+          <tr><th>из них несущие крест с петлёй</th><td>8 192</td></tr>
+          <tr><th>различные фигуры креста с петлёй</th><td>2</td></tr>
+        </tbody>
+      </table>
+      <p>Три множества по 8 192 элемента <strong>совпадают</strong>, что проверено поэлементно, а не только по мощности: при порядке 6 условие на столбцы в точности равно критерию мощения, а крест с петлёй — его нарисованная форма. При больших порядках эта эквивалентность не установлена. И 8 192 разметки несут лишь 2 фигуры: каждая фигура реализуется 4 096 разметками, ровно поровну.</p>
+      <p>Остальные 10 240 магических разметок магические, но креста не несут: они нарушают равенство числа клеток по столбцам, которое, следовательно, не является условием магичности.</p>
+    </div>
+
+    <div class="profile-section">
+      <h2>Что делают классические методы</h2>
+      <p>Порядок 6 — наименьший <em>одинарно чётный</em> порядок (чётный, но не делящийся на 4), и именно этот случай считается трудным. Известные методы — это процедуры:</p>
+      <h3>LUX (Conway)</h3>
+      <p>Строят нечётный квадрат порядка 3, затем заменяют каждую клетку блоком 2 × 2 типа L, U или X в зависимости от её положения. Это работает, но процедуру надо выполнять: ничто не даёт значение клетки по её координатам.</p>
+      <h3>Strachey</h3>
+      <p>Квадрат делят на четыре квадранта порядка 3, заполняют их методом нечётных порядков, затем обменивают некоторые столбцы между квадрантами. То же замечание: последовательность операций с особыми случаями в центральных строках.</p>
+      <h3>Метод узора</h3>
+      <p>С двумя классами он хорошо известен и хорошо формализован и действительно даёт настоящую поточечную формулу, но описан только для <em>дважды</em> чётных порядков: 4, 8, 12. Переход к четырём классам и открывает порядок 6.</p>
+      <p>Практическая разница: здесь, чтобы узнать клетку (4, 2), читают её класс и применяют формулу. Остальные тридцать пять не нужны.</p>
+    </div>
+
+    <div class="profile-section">
+      <h2>Код и данные</h2>
+      <p>Всё проверяется без установки чего-либо, на чистом Python:</p>
+      <pre tabindex="0"><code>python tools/compte_etiquetages.py --ordre 6   # 18 432
+python tools/enum6.py                          # 8 192, мостящие плоскость
+python tools/croix_auto.py --ordre 6           # тройная эквивалентность
+python tools/construction.py --toutes          # 2 фигуры, построенные</code></pre>
+      <p>Скрипты, данные и карта достоверности — каждое утверждение классифицировано по статусу — находятся в <a href="https://github.com/anibaledel/livreedhermes" style="color:var(--dim);">репозитории кода</a>. Корпус из 256 разметок порядка 6, из которого всё это исходит, указан на табл. 047 трактата, <a href="https://doi.org/10.5281/zenodo.22722485" style="color:var(--dim);">doi:10.5281/zenodo.22722485</a>.</p>
+    </div>
+
+    <p class="profile-sources">См. также: <a href="../even-order-magic-square-construction/" style="color:var(--gold);">магические квадраты чётных порядков в целом</a>, <a href="../works/" style="color:var(--gold);">публикации с отметкой времени</a>.</p>
+  </div>
+</main>
+<!-- @main:end -->
+</div>
+<script src="../../assets/share-widget.js"></script>
+<script src="../../assets/soutien-gate.js"></script>
+<!-- @navtiles:start — engendré depuis scripts/nav-tiles.js, ne pas éditer ici (voir scripts/build-header.js) -->
+<div class="note">
+    <div class="nav-tiles nav-tiles-accueil nav-fixes">
+      <a class="nav-tile" href="../../ru/"><img class="nav-tile-icon" src="../../assets/nav-icons/accueil.png" alt="" width="72" height="72" loading="lazy"><span class="nav-tile-body"><span class="nav-tile-label">Главная</span><span class="nav-tile-excerpt">Книга, её таблицы и все инструменты.</span></span></a>
+      <a class="nav-tile" href="../../articles.html" hreflang="fr"><img class="nav-tile-icon" src="../../assets/nav-icons/articles.png" alt="" width="72" height="72" loading="lazy"><span class="nav-tile-body"><span class="nav-tile-label">Статьи <span class="lien-langue">(на французском)</span></span><span class="nav-tile-excerpt">Размышления и исследования вокруг La Livrée d'Hermès.</span></span></a>
+    </div>
+
+    <div class="footer-caduceus">
+      <picture><source srcset="../../assets/logo-caducee-fixe.png" media="(prefers-reduced-motion: reduce)"><img src="../../assets/logo-caducee.gif" alt="La Livrée d'Hermès" width="420" height="594" loading="lazy"></picture>
+    </div>
+    <a class="site-nav-btn" href="https://anibal-amiot.com/ru/support/" style="display:inline-block; margin:14px 0;" title="Поддержите La Livrée d'Hermès по свободной цене: всё доступно бесплатно по лицензии CC BY-NC 4.0; ваша поддержка финансирует продолжение проекта.">Поддержать проект</a>
+
+    <nav class="nav-categories" aria-label="Страницы сайта">
+      <details class="nav-cat">
+        <summary><span class="nav-cat-titre">Галереи</span><span class="nav-cat-nombre">3</span></summary>
+        <ul>
+          <li><a href="../../ru/animations/"><span class="nav-cat-label">Галерея анимаций</span><span class="nav-cat-texte">Анимации коллекций фонов в шести группах: смотреть, просматривать и скачивать в MP4.</span></a></li>
+          <li><a href="../../ru/two-colour-gallery/"><span class="nav-cat-label">Двухцветная галерея</span><span class="nav-cat-texte">142 двухцветных узора, порождённые осями и замыкающиеся на кубе: зерно чтения, замощение, экспорт.</span></a></li>
+          <li><a href="../../ru/three-colour-gallery/"><span class="nav-cat-label">Трёхцветная галерея</span><span class="nav-cat-texte">Унифицированные узоры, порождённые смешением оттенков. Выберите узор, чтобы увидеть его замощение.</span></a></li>
+        </ul>
+      </details>
+      <details class="nav-cat">
+        <summary><span class="nav-cat-titre">Анимации</span><span class="nav-cat-nombre">3</span></summary>
+        <ul>
+          <li><a href="../../ru/animations/"><span class="nav-cat-label">Галерея анимаций</span><span class="nav-cat-texte">Анимации коллекций фонов в шести группах: смотреть, просматривать и скачивать в MP4.</span></a></li>
+          <li><a href="../../ru/wallpapers/"><span class="nav-cat-label">Шествие</span><span class="nav-cat-texte">Шествие последовательно показывает узоры на весь экран в ритме звука или по настраиваемому таймеру: выберите категорию и запустите.</span></a></li>
+          <li><a href="../../ru/see-your-music/"><span class="nav-cat-label">Увидеть свою музыку</span><span class="nav-cat-texte">Выберите композицию, файл или микрофон: страница найдёт узор La Livrée d’Hermès, спектр которого ближе всего к спектру звука.</span></a></li>
+        </ul>
+      </details>
+      <details class="nav-cat">
+        <summary><span class="nav-cat-titre">Гадание и печать</span><span class="nav-cat-nombre">4</span></summary>
+        <ul>
+          <li><a href="../../ru/yi-king-draw/"><span class="nav-cat-label">Гадание по И цзин</span><span class="nav-cat-texte">Вытяните гексаграмму наугад и откройте её квадрат или пройдите по доске 64 перемен.</span></a></li>
+          <li><a href="../../ru/360-layers/"><span class="nav-cat-label">360 слоёв</span><span class="nav-cat-texte">Создавайте и скачивайте слои для печати, готовые к выводу на принтер.</span></a></li>
+          <li><a href="../../ru/downloads/"><span class="nav-cat-label">Узоры SVG</span><span class="nav-cat-texte">Скачайте слои для печати в формате SVG, в 4 категориях сочетаний черт.</span></a></li>
+          <li><a href="../../ru/hexagrams/"><span class="nav-cat-label">Гексаграммы</span><span class="nav-cat-texte">64 гексаграммы И цзин: суждение, триграммы и магический квадрат для каждой.</span></a></li>
+        </ul>
+      </details>
+      <details class="nav-cat">
+        <summary><span class="nav-cat-titre">Творческие инструменты</span><span class="nav-cat-nombre">8</span></summary>
+        <ul>
+          <li><a href="../../ru/create-a-pattern/"><span class="nav-cat-label">Создать узор</span><span class="nav-cat-texte">Составляйте собственные текстильные узоры из 60 образов И цзин.</span></a></li>
+          <li><a href="../../ru/two-colour-patterns/"><span class="nav-cat-label">Двухцветные узоры</span><span class="nav-cat-texte">Составьте ячейку 12×12: шесть уровней, у каждого своё семейство и свой оттенок.</span></a></li>
+          <li><a href="../../creation-bicolore-v2.html" hreflang="fr"><span class="nav-cat-label">Двухцветные узоры v2 <span class="lien-langue">(на французском)</span></span><span class="nav-cat-texte">Второе разбиение диагоналей (YA/AY): словарь и статусы полусдвига — рядом с инструментом v1.</span></a></li>
+          <li><a href="../../ru/encoder/"><span class="nav-cat-label">Кодировщик</span><span class="nav-cat-texte">Геометрическое стеганографическое кодирование с двойным референтом, крестом с петлёй и жаккардом.</span></a></li>
+          <li><a href="../../carter-demo.html" hreflang="fr"><span class="nav-cat-label">Carter Random <span class="lien-langue">(на французском)</span></span><span class="nav-cat-texte">Интерактивная демонстрация: сетка и референты, выведенные из ключа.</span></a></li>
+          <li><a href="../../ru/unified-patterns/"><span class="nav-cat-label">Unified Patterns</span><span class="nav-cat-texte">64 узора гексаграмм: их можно настроить и скачать в высоком разрешении.</span></a></li>
+          <li><a href="../../ru/chladni/"><span class="nav-cat-label">Киматика</span><span class="nav-cat-texte">Замощение, пространственная частота которого ближе всего к звуку, который вы издаёте.</span></a></li>
+          <li><a href="../../ru/tools/"><span class="nav-cat-label">Инструменты</span><span class="nav-cat-texte">Все интерактивные инструменты сайта, собранные в одном месте.</span></a></li>
+        </ul>
+      </details>
+      <details class="nav-cat">
+        <summary><span class="nav-cat-titre">О проекте</span><span class="nav-cat-nombre">8</span></summary>
+        <ul>
+          <li><a href="../../ru/book/"><span class="nav-cat-label">Трактат</span><span class="nav-cat-texte">Трактат и его переводные издания, гексаграммы и глоссарий.</span></a></li>
+          <li><a href="../../ru/about/"><span class="nav-cat-label">Об авторе</span><span class="nav-cat-texte">Автор и его книга — на пересечении философии, математики и прикладных наук.</span></a></li>
+          <li><a href="../../ru/lexicon/"><span class="nav-cat-label">Глоссарий</span><span class="nav-cat-texte">Десять ключевых понятий для понимания La Livrée d'Hermès.</span></a></li>
+          <li><a href="../../ru/documentary-profile/"><span class="nav-cat-label">Документальный профиль</span><span class="nav-cat-texte">Патенты и 63 промышленных образца, зарегистрированные в INPI, охватывающие квадраты 12-го порядка.</span></a></li>
+          <li><a href="../../ru/contact/"><span class="nav-cat-label">Контакты</span><span class="nav-cat-texte">Свяжитесь с автором по поводу проекта или заказа узоров и текстильных отпечатков.</span></a></li>
+          <li><a href="../../ru/support/"><span class="nav-cat-label">Поддержать</span><span class="nav-cat-texte">Поддержите La Livrée d'Hermès по свободной цене: сайт и его содержание остаются бесплатными.</span></a></li>
+          <li><a href="../../ru/figures-and-sources/"><span class="nav-cat-label">Числа и источники</span><span class="nav-cat-texte">Каждое число сайта, скрипт, который его воспроизводит, и строка, которую он печатает.</span></a></li>
+          <li><a href="../../ru/works/"><span class="nav-cat-label">Работы</span><span class="nav-cat-texte">Публикации, код и поданные статьи — каждый с отметкой времени и в открытом доступе.</span></a></li>
+        </ul>
+      </details>
+    </nav>
+
+    <div class="center-logo-slot center-logo-slot-bottom">
+      <picture><source srcset="../../assets/logo-static-fixe.png" media="(prefers-reduced-motion: reduce)"><img src="../../assets/logo-static.gif" alt="La Livrée d'Hermès" width="176" height="176" loading="lazy"></picture>
+    </div>
+
+    <div class="credit-line">
+      <span>© <span id="credit-year">2026</span> Anibal Edelberto Amiot — CC BY-NC 4.0</span>
+      <span class="credit-sep">·</span>
+      <span>Создано в сотрудничестве с Claude</span>
+    </div>
+
+    <div class="footer-title-logo">
+      <img src="../../assets/title-logo-footer.png" alt="La Livrée d'Hermès" width="264" height="65" loading="lazy">
+    </div>
+  </div>
+<!-- @navtiles:end -->
+<!-- @footer:start — engendré depuis includes/, ne pas éditer ici (voir scripts/build-header.js) -->
+<footer class="site-footer">
+  <nav class="site-footer-nav" aria-label="Нижний колонтитул">
+    <a href="../../ru/">Главная</a>
+    <a href="../../ru/book/">Трактат</a>
+    <a href="../../ru/lexicon/">Глоссарий</a>
+    <a href="../../ru/works/">Научные публикации</a>
+    <a href="../../research/" hreflang="en">Состояние работ (на английском)</a>
+    <a href="../../ru/tools/">Инструменты</a>
+    <a href="../../ru/hexagrams/">Гексаграммы</a>
+    <a href="../../motifs/" hreflang="en">Узоры (на английском)</a>
+    <a href="../../ru/about/">Об авторе</a>
+    <a href="../../ru/documentary-profile/">Документальный профиль</a>
+    <a href="../../ru/contact/">Контакты</a>
+    <a href="../../ru/support/">Поддержать проект</a>
+    <a href="../../ru/search/">Поиск</a>
+  </nav>
+  <p class="site-footer-agents">
+    <a href="https://anibal-amiot.com/llms.txt">llms.txt</a>
+    · <a href="https://anibal-amiot.com/sitemap.xml">sitemap.xml</a>
+    · <a href="https://anibal-amiot.com/robots.txt">robots.txt</a>
+    · <a href="https://anibal-amiot.com/ru/figures-and-sources/">ru/figures-and-sources/</a>
+    · <a href="https://anibal-amiot.com/ru/works/">ru/works/</a>
+    · <a href="https://anibal-amiot.com/ru/lexicon/">ru/lexicon/</a>
+    · <a href="https://anibal-amiot.com/pour-les-agents.html" hreflang="fr">pour-les-agents.html</a> (FR)
+  </p>
+  <p class="site-footer-licence">
+    Содержимое — по лицензии <a href="https://creativecommons.org/licenses/by-nc/4.0/" rel="license noopener" target="_blank">CC BY-NC 4.0</a>
+    · код — AGPL v3, коммерческая лицензия по запросу
+    · <a href="https://doi.org/10.5281/zenodo.22722485" rel="noopener" target="_blank">DOI 10.5281/zenodo.22722485</a>
+    · Перевод выполнен ИИ — об исправлениях сообщайте через <a href="../../ru/contact/">страницу контактов</a> (на французском)
+    · <a href="../../licences.html" hreflang="fr">Лицензии (на французском)</a>
+  </p>
+</footer>
+<!-- @footer:end -->
+</body>
+</html>

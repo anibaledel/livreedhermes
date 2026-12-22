@@ -399,7 +399,7 @@ const L = {
     title: (c, p, n, kw) => HT.titre('ru', c, p, n, kw),
     description: (c, p, n, kw) => [`${HT.enTete('ru', c, p, n, kw)}: суждение, образ, триграммы и магический квадрат.`, `${HT.enTete('ru', c, p, n, kw)}: суждение, образ и магический квадрат.`, `${HT.enTete('ru', c, p, n, kw)}: суждение и магический квадрат.`],
     sub: (c, kw, hz) => `Двоичный индекс <b>${c}</b> (от 0 до 63; «хронологический номер» сайта, порядок по двоичным весам) · традиционный номер King Wen <b>${kw}</b> · ${hz}`,
-    by: (date) => `<a href="${SITE}/a-propos.html" hreflang="fr">Anibal Edelberto Amiot</a> — обновлено ${date}`,
+    by: (date) => `<a href="${SITE}/${adresseDans('a-propos.html', 'ru')}">Anibal Edelberto Amiot</a> — обновлено ${date}`,
     alt: (c, n, kw) => `Магический квадрат и замощение, соответствующие гексаграмме ${c} (номер King Wen ${kw}, ${n})`,
     figcaption: 'Замощение магического квадрата, соответствующее этой гексаграмме, из La Livrée d\'Hermès.',
     upper: 'Верхняя триграмма', lower: 'Нижняя триграмма', image: 'Образ', judgement: 'Суждение', sixLines: 'Шесть черт',

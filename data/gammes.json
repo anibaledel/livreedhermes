@@ -5,7 +5,8 @@
     "fr": { "page": "gammes.html", "accueil": "https://anibal-amiot.com/", "contact": "contact.html", "bicolore": "galerie-bicolore.html", "tricolore": "galerie-patterns-unifies.html" },
     "en": { "page": "en/pattern-scales/", "accueil": "https://anibal-amiot.com/en/", "contact": "en/contact/", "bicolore": "en/two-colour-gallery/", "tricolore": "en/three-colour-gallery/" },
     "pt": { "page": "pt/pattern-scales/", "accueil": "https://anibal-amiot.com/pt/", "contact": "pt/contacto/", "bicolore": "pt/galeria-bicolor/", "tricolore": "pt/galeria-tricolor/" },
-    "zh": { "page": "zh/pattern-scales/", "accueil": "https://anibal-amiot.com/zh/", "contact": "zh/contact/", "bicolore": "zh/two-colour-gallery/", "tricolore": "zh/three-colour-gallery/" }
+    "zh": { "page": "zh/pattern-scales/", "accueil": "https://anibal-amiot.com/zh/", "contact": "zh/contact/", "bicolore": "zh/two-colour-gallery/", "tricolore": "zh/three-colour-gallery/" },
+    "ru": { "page": "ru/pattern-scales/", "accueil": "https://anibal-amiot.com/ru/", "contact": "ru/contact/", "bicolore": "ru/two-colour-gallery/", "tricolore": "ru/three-colour-gallery/" }
   },
   "affiches": [
     { "id": "tricolore", "fichier": "01-tricolore.png", "galerie": "tricolore", "nom": "Tricolore" },
@@ -150,6 +151,42 @@
       "licence": "图像采用 CC BY-NC 4.0 许可。256 个网格的语料可公开获取：",
       "licenceLien": "doi.org/10.5281/zenodo.24396534",
       "licenceSuite": "（概念 DOI）。"
+    },
+    "ru": {
+      "lang": "ru",
+      "titre": "Гаммы узоров: 64 узора, шесть прочтений — La Livrée d'Hermès",
+      "description": "64 базовых узора La Livrée d'Hermès в порядке царя Вэня, прочитанных шестью способами: Tricolore, Ellipses, Chevrons, Trois bandes, Bande centrale, Bandes larges.",
+      "ariane": "Навигационная цепочка",
+      "accueil": "Главная",
+      "miette": "Гаммы узоров",
+      "h1": "Гаммы узоров",
+      "intro": "Шестьдесят четыре узора: представитель каждого из 64 классов корпуса из 256 сеток 12 × 12 клеток, расположенный в порядке царя Вэня. Каждый плакат читает их по-своему: один в трёх тонах, пять в двух тонах. Названия гамм остаются французскими.",
+      "afficheAlt": "{nom}: 64 базовых узора корпуса, квадраты 8 × 8 в порядке царя Вэня ({lecture}).",
+      "afficheSeptAlt": "Six gammes: шесть плакатов рядом — Tricolore, Ellipses, Chevrons, Trois bandes, Bande centrale и Bandes larges, на каждом по 64 узора.",
+      "lectureTri": "три тона: индиго, серый, кремовый",
+      "lectureBi": "два тона",
+      "agrandir": "Увеличить плакат {nom}",
+      "legendes": {
+        "tricolore": "Три класса клеток в трёх тонах: индиго, серый, кремовый.",
+        "ellipses": "Пять полос под углом 45° в каждой клетке. Один из двух фонов, отобранных для приложения, где он называется «Stripes».",
+        "chevrons": "Половина клетки, разрезанная диагональю. Другой фон, отобранный для приложения, где он называется «Triangles».",
+        "trois-bandes": "Прямые полосы, для оформления.",
+        "bande-centrale": "Прямые полосы, для оформления.",
+        "bandes-larges": "Прямые полосы, для оформления.",
+        "six-gammes": "Шесть гамм вместе на одном плакате."
+      },
+      "versGalerie": {
+        "tricolore": "Смотреть трёхцветную галерею",
+        "bicolore": "Смотреть двухцветную галерею"
+      },
+      "lireTitre": "Как читать плакат",
+      "lire": "На каждом плакате 8 × 8 квадратов, по одному на класс. Читайте их слева направо и сверху вниз в порядке царя Вэня: первый квадрат вверху слева, шестьдесят четвёртый внизу справа.",
+      "bientotTitre": "Скоро",
+      "bientot": "Готовятся приложение «Увидеть свою музыку» и книга в мягкой обложке. Пока ничего не объявлено: ни даты, ни цены, ни ссылки для покупки. Чтобы узнать об этом иным способом, напишите мне.",
+      "contact": "Связаться с автором",
+      "licence": "Изображения под лицензией CC BY-NC 4.0. Корпус из 256 сеток находится в открытом доступе: ",
+      "licenceLien": "doi.org/10.5281/zenodo.24396534",
+      "licenceSuite": " (DOI концепции)."
     }
   }
 }

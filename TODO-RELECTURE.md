@@ -1590,3 +1590,13 @@ Textes nouveaux, traduction automatique du français et de l'anglais, **à relir
 - Pas encore : la liste des articles (`articles.html`), faute d'article traduit en chinois.
 - Glossaire retenu (docs/terminologie-fr-en-es-th.md) : 数形学 (arithmogéométrie), 安卡十字 (croix ansée), 图案 (motif), 幻方, 太阳方阵 (carré solaire) ; le titre « La Livrée d'Hermès » reste en français. Les noms des classes (B, R, V, J) et des scripts restent en français.
 - La page de confidentialité affiche, comme ses versions fr, en et pt, le courriel de l'auteur (champ `contact` de `data/confidentialite.json`) : à retirer de toutes les langues à la fois si Anibal le décide.
+
+## 22 décembre 2026 : russe, les petites pages (lot 3c)
+
+Textes nouveaux, traduction automatique du français et de l'anglais, **à relire par un lecteur natif** :
+
+- Pages écrites à la main depuis les pages anglaises (mêmes adresses) : `ru/about/`, `ru/arithmogeometry/`, `ru/order-6-magic-square/`, `ru/even-order-magic-square-construction/`.
+- Pages engendrées depuis leurs données : `ru/pattern-scales/` (`data/gammes.json`, clé `ru`), `ru/privacy-see-your-music/` (`data/confidentialite.json`, clé `ru`) ; `ru/search/` (page de recherche, interface Pagefind).
+- Pas encore : la liste des articles (`articles.html`), faute d'article traduit en russe.
+- Glossaire retenu (docs/terminologie-fr-en-es-th.md) : магический квадрат, солнечный квадрат, крест с петлёй, арифмогеометрия, слой, узор, жаккардовый станок, И цзин ; le titre « La Livrée d'Hermès » reste en français. « Strachey » est rendu « Стрейчи » dans les questions du JSON-LD et reste « Strachey » dans les titres de section.
+- La page de confidentialité affiche, comme ses versions fr, en, pt et zh, le courriel de l'auteur (champ `contact` de `data/confidentialite.json`) : à retirer de toutes les langues à la fois si Anibal le décide.
