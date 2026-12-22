@@ -267,7 +267,7 @@ const L = {
     title: (c, p, n, kw) => HT.titre('de', c, p, n, kw),
     description: (c, p, n, kw) => [`${HT.enTete('de', c, p, n, kw)}: Urteil, Bild, Trigramme, magisches Quadrat.`, `${HT.enTete('de', c, p, n, kw)}: Urteil, Bild, magisches Quadrat.`, `${HT.enTete('de', c, p, n, kw)}: Urteil, magisches Quadrat.`],
     sub: (c, kw, hz) => `Binärindex <b>${c}</b> (0 bis 63; „chronologische Nr.“ der Website, Ordnung nach Binärgewichten) · traditionelle King-Wen-Nr. <b>${kw}</b> · ${hz}`,
-    by: (date) => `Von <a href="${SITE}/a-propos.html" hreflang="fr">Anibal Edelberto Amiot</a> — Aktualisiert am ${date}`,
+    by: (date) => `Von <a href="${SITE}/${adresseDans('a-propos.html', 'de')}">Anibal Edelberto Amiot</a> — Aktualisiert am ${date}`,
     alt: (c, n, kw) => `Magisches Quadrat / Parkettierung zu Hexagramm ${c} (King-Wen-Nr. ${kw}, ${n})`,
     figcaption: "Parkettierung des magischen Quadrats zu diesem Hexagramm, La Livrée d'Hermès.",
     upper: 'Oberes Trigramm', lower: 'Unteres Trigramm', image: 'Bild', judgement: 'Urteil', sixLines: 'Die sechs Linien',

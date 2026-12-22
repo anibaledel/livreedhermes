@@ -1,0 +1,449 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Magische Quadrate gerader Ordnung — eine Konstruktion für jede gerade Ordnung | Anibal Amiot</title>
+<meta name="description" content="Für jede gerade Ordnung n ≥ 4 liefert eine punktweise Konstruktion ein magisches Quadrat: zwei Klassen, wenn 4 die Zahl n teilt, ein Henkelkreuz, wenn n ≡ 2 (mod 4). Die Ordnung 2 ist unmöglich.">
+<meta property="og:title" content="Magische Quadrate gerader Ordnung — eine Konstruktion für jede gerade Ordnung | Anibal Amiot">
+<meta property="og:description" content="Für jede gerade Ordnung n ≥ 4 liefert eine punktweise Konstruktion ein magisches Quadrat: zwei Klassen, wenn 4 die Zahl n teilt, ein Henkelkreuz, wenn n ≡ 2 (mod 4). Die Ordnung 2 ist unmöglich.">
+<meta property="og:image" content="https://anibal-amiot.com/assets/og_image_anibal_amiot.png">
+<meta property="og:url" content="https://anibal-amiot.com/de/even-order-magic-square-construction/">
+<meta property="og:type" content="website">
+<meta property="og:locale" content="de_DE">
+<link rel="canonical" href="https://anibal-amiot.com/de/even-order-magic-square-construction/">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Magische Quadrate gerader Ordnung — eine Konstruktion für jede gerade Ordnung | Anibal Amiot">
+<meta name="twitter:description" content="Für jede gerade Ordnung n ≥ 4 liefert eine punktweise Konstruktion ein magisches Quadrat: zwei Klassen, wenn 4 die Zahl n teilt, ein Henkelkreuz, wenn n ≡ 2 (mod 4). Die Ordnung 2 ist unmöglich.">
+<meta name="twitter:image" content="https://anibal-amiot.com/assets/og_image_anibal_amiot.png">
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "BreadcrumbList",
+  "itemListElement": [
+    { "@type": "ListItem", "position": 1, "name": "Startseite", "item": "https://anibal-amiot.com/en/" },
+    { "@type": "ListItem", "position": 2, "name": "Forschungsablagen", "item": "https://anibal-amiot.com/en/works/" }
+  ]
+}
+</script>
+<style>
+  *{box-sizing:border-box;}
+  html{ overflow-x:hidden; }
+  body{
+    margin:0; background:var(--bg); color:var(--white);
+    min-height:100vh;
+    overflow-x:hidden;
+  }
+  img, canvas, svg{ max-width:100%; }
+  .wrap{ max-width:1120px; margin:0 auto; padding:32px 24px 64px; }
+  header{ text-align:center; margin-bottom:28px; border-bottom:1px solid var(--line); padding-bottom:20px; }
+  header h1{ font-weight:400; font-size:28px; letter-spacing:.05em; margin:8px 0 4px; }
+  header p{ color:var(--dim); font-size:12px; margin:0 0 20px; }
+
+  /* ---------- contenu travaux ---------- */
+  .profile-body{ padding:24px 0 8px; }
+  .profile-intro{
+    max-width:64ch; margin:0 auto 34px; color:var(--dim);
+    font-size:15px; line-height:1.8; text-align:center;
+  }
+  .profile-section{ max-width:64ch; margin:0 auto 34px; }
+  .profile-section h2{
+    font-size:12px; letter-spacing:.14em; text-transform:uppercase; color:var(--gold);
+    font-weight:400; margin:0 0 16px; padding-bottom:8px; border-bottom:1px solid var(--line);
+  }
+  .travaux-list{ list-style:none; padding:0; margin:0; }
+  .travaux-list li{ padding:14px 0; border-top:1px solid var(--line); }
+  .travaux-list li:first-child{ border-top:none; }
+  .travaux-list cite{ font-style:normal; color:var(--white); display:block; margin-bottom:4px; font-size:14px; line-height:1.5; }
+  .travaux-list p.travaux-desc{ color:var(--dim); font-size:12.5px; line-height:1.6; margin:0 0 6px; }
+  .travaux-list a{ color:var(--gold); text-decoration:none; font-size:12.5px; }
+  .travaux-list a:hover{ text-decoration:underline; }
+  .travaux-list span.travaux-meta{ display:block; color:var(--dim); font-size:11px; margin-top:4px; letter-spacing:.02em; }
+  .travaux-list span.travaux-toutes{ color:var(--dim); font-size:11px; }
+  .profile-sources{ color:var(--dim); font-size:11px; margin-top:18px; text-align:center; }
+
+  /* ---------- pied de page (identique aux autres pages) ---------- */
+  .note{ margin-top:60px; padding-top:24px; border-top:1px solid var(--line); text-align:center; }
+  .credit-line{
+    display:flex; align-items:center; justify-content:center; gap:10px; flex-wrap:wrap;
+    font-size:10px; color:var(--dim); margin-top:10px;
+  }
+  .credit-line .credit-sep{ opacity:.5; }
+  .site-nav-row{
+    display:flex; align-items:center; justify-content:center; gap:10px; flex-wrap:wrap;
+    margin-top:6px; }
+  .site-nav-btn{
+    border:1px solid var(--line-strong); background:transparent; color:var(--dim);
+    font-size:10.5px; letter-spacing:.08em; text-transform:uppercase; padding:9px 16px;
+    cursor:pointer; text-decoration:none; transition:border-color .12s ease, color .12s ease;
+  }
+  .site-nav-btn:not(.disabled):hover{ border-color:var(--gold); color:var(--gold); }
+  .center-logo-slot{ display:flex; justify-content:center; margin:26px 0; }
+  .center-logo-slot img{ width:60px; height:60px; opacity:.9; }
+  .footer-title-logo{ display:flex; justify-content:center; margin:22px 0 4px; }
+  .footer-title-logo img{ width:220px; max-width:70%; height:auto; opacity:.85; }
+  .footer-caduceus{ display:flex; justify-content:center; margin:24px 0; }
+  .footer-caduceus img{ height:clamp(240px, 21vw + 78px, 355.56px); width:auto; opacity:.9; }
+  @media (max-width:768px){ .footer-caduceus img{ height:170px; } }
+
+  @media (max-width:768px){
+    .wrap{ padding:20px 16px 48px; }
+    header{ margin-bottom:20px; padding-bottom:16px; }
+    header h1{ font-size:22px; }
+    .site-nav-btn{ padding:11px 16px; }
+  }
+  @media (max-width:480px){
+    header h1{ font-size:19px; letter-spacing:.02em; }
+    header p{ font-size:14px; }
+    .profile-intro{ font-size:14.5px; }
+  }
+  /* ---------- ajouts : page carrés magiques d'ordre pair ---------- */
+  .profile-section h3{
+    font-size:13px; letter-spacing:.06em; color:var(--white);
+    font-weight:400; margin:22px 0 8px;
+  }
+  .profile-section p{ color:var(--dim); font-size:14px; line-height:1.8; margin:0 0 14px; }
+  .profile-section em{ font-style:italic; color:var(--white); }
+  .profile-section strong{ font-weight:400; color:var(--gold); }
+  p.formule{
+    text-align:center; color:var(--white); font-size:14px; line-height:2;
+    margin:18px 0; padding:14px 16px;
+    border-top:1px solid var(--line); border-bottom:1px solid var(--line);
+  }
+  .profile-section pre{
+    overflow-x:auto; margin:16px 0; padding:14px 16px;
+    border:1px solid var(--line); background:rgba(0,0,0,.18);
+  }
+  .profile-section pre code{
+    font-family:ui-monospace,SFMono-Regular,Menlo,Consolas,monospace;
+    font-size:12.5px; line-height:1.9; color:var(--dim); white-space:pre;
+  }
+  table.tableau-ordres{
+    width:100%; border-collapse:collapse; margin:18px 0; font-size:13px;
+  }
+  table.tableau-ordres caption{
+    caption-side:top; text-align:left; color:var(--gold);
+    font-size:11px; letter-spacing:.12em; text-transform:uppercase; padding-bottom:8px;
+  }
+  table.tableau-ordres th, table.tableau-ordres td{
+    border:1px solid var(--line); padding:7px 9px; text-align:center;
+    color:var(--dim); font-weight:400;
+  }
+  table.tableau-ordres thead th{ color:var(--white); }
+  table.tableau-ordres tbody th{ color:var(--gold); text-align:left; }
+</style>
+<link rel="stylesheet" href="../../assets/fonts/barlow-semi-condensed/barlow-semi-condensed.css">
+<link rel="stylesheet" href="../../style.css">
+<link rel="stylesheet" href="../../assets/fonts.css">
+<link rel="stylesheet" href="../../assets/breadcrumb.css">
+<link rel="stylesheet" href="../../assets/atalanta-bg.css">
+<!-- @head-icons:start — engendré depuis includes/, ne pas éditer ici (voir scripts/build-header.js) -->
+<link rel="icon" href="../../favicon.ico" sizes="32x32">
+<link rel="icon" type="image/png" href="../../assets/favicon-32.png" sizes="32x32">
+<link rel="apple-touch-icon" href="../../assets/apple-touch-icon.png">
+<link rel="preload" href="../../assets/fonts/barlow-semi-condensed/barlow-semi-condensed-latin-300-normal.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="../../assets/fonts/barlow-semi-condensed/barlow-semi-condensed-latin-400-normal.woff2" as="font" type="font/woff2" crossorigin>
+<!-- @head-icons:end -->
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "Article",
+      "@id": "https://anibal-amiot.com/de/even-order-magic-square-construction/#article",
+      "url": "https://anibal-amiot.com/de/even-order-magic-square-construction/",
+      "headline": "Magische Quadrate gerader Ordnung: eine Konstruktion für jede gerade Ordnung",
+      "inLanguage": "de",
+      "author": {
+        "@id": "https://anibal-amiot.com/a-propos.html#anibal-amiot"
+      },
+      "about": [
+        {
+          "@type": "Thing",
+          "name": "Magisches Quadrat"
+        },
+        {
+          "@type": "Thing",
+          "name": "Magisches Quadrat gerader Ordnung"
+        },
+        {
+          "@type": "Thing",
+          "name": "Henkelkreuz"
+        }
+      ],
+      "isBasedOn": {
+        "@id": "https://doi.org/10.5281/zenodo.22722485"
+      },
+      "license": "https://creativecommons.org/licenses/by-nc/4.0/"
+    },
+    {
+      "@type": "Person",
+      "@id": "https://anibal-amiot.com/a-propos.html#anibal-amiot",
+      "name": "Anibal Edelberto Amiot",
+      "sameAs": [
+        "https://www.wikidata.org/wiki/Q141191562",
+        "https://orcid.org/0009-0002-6414-9448"
+      ]
+    },
+    {
+      "@type": "FAQPage",
+      "@id": "https://anibal-amiot.com/de/even-order-magic-square-construction/#faq",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "Wie groß ist die magische Summe eines Quadrats der Ordnung 6?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "111. Die Konstante ist M = n(n^2+1)/2, also 6 x 37 / 2 = 111 für n = 6."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Warum gilt die einfach gerade Ordnung als schwierig?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Weil die klassischen Methoden dort Verfahren sind, keine Formeln: LUX, Strachey, die Quadrantenteilung mit Vertauschungen. Sie liefern ein Quadrat, nicht eine Regel, die den Wert eines Feldes aus seinen Koordinaten gibt."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Erzeugt dieses Protokoll jedes magische Quadrat?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Nein. Die vier Klassen erreichen nur einen Teil davon: 0, 16, 18432 und 29368076800 bei den Ordnungen 2, 4, 6 und 8. Diese Beschriftungen bei jeder Ordnung zu charakterisieren und zu zählen, bleibt ein offenes Problem."
+          }
+        }
+      ]
+    }
+  ]
+}
+</script>
+<!-- @hreflang:start — engendré depuis scripts/langues.js, ne pas éditer ici (voir scripts/build-header.js) -->
+<link rel="alternate" hreflang="fr" href="https://anibal-amiot.com/carres-magiques-ordre-pair.html">
+<link rel="alternate" hreflang="en" href="https://anibal-amiot.com/en/even-order-magic-square-construction/">
+<link rel="alternate" hreflang="zh-Hans" href="https://anibal-amiot.com/zh/even-order-magic-square-construction/">
+<link rel="alternate" hreflang="ru" href="https://anibal-amiot.com/ru/even-order-magic-square-construction/">
+<link rel="alternate" hreflang="pt-PT" href="https://anibal-amiot.com/pt/even-order-magic-square-construction/">
+<link rel="alternate" hreflang="hi" href="https://anibal-amiot.com/hi/even-order-magic-square-construction/">
+<link rel="alternate" hreflang="de" href="https://anibal-amiot.com/de/even-order-magic-square-construction/">
+<link rel="alternate" hreflang="x-default" href="https://anibal-amiot.com/en/even-order-magic-square-construction/">
+<!-- @hreflang:end -->
+</head>
+<body>
+<div class="wrap">
+<!-- @header:start — engendré depuis includes/, ne pas éditer ici (voir scripts/build-header.js) -->
+<a class="skip-link" href="#contenu" style="position:absolute;left:-9999px;">Zum Inhalt springen</a>
+<header class="site-header">
+  <img src="../../assets/title-logo-footer.png" alt="La Livrée d'Hermès" width="264" height="65" style="width:264px;max-width:80%;height:auto;display:block;margin:0 auto 10px;">
+</header>
+<p class="site-libre"><a href="../../licences.html" hreflang="fr">Freier und vollständiger Zugang — auf dieser Seite wird nichts verkauft — Lizenz CC BY-NC 4.0 (auf Französisch)</a></p>
+<!-- @header:end -->
+<!-- @main:start -->
+<main id="contenu">
+  <div class="atalanta-zone" style="--atalanta-plate:url(/assets/atalanta/plate-37-profil.avif);">
+  <header class="atalanta-block" style="padding:32px 24px;">
+    <span class="corner tl"></span><span class="corner tr"></span><span class="corner bl"></span><span class="corner br"></span>
+    <span class="corner2 tl2"></span><span class="corner2 tr2"></span><span class="corner2 bl2"></span><span class="corner2 br2"></span>
+    <nav class="breadcrumb" aria-label="Brotkrumennavigation">
+      <a href="https://anibal-amiot.com/de/">Startseite</a><span class="sep">/</span><span aria-current="page">Magische Quadrate gerader Ordnung</span>
+    </nav>
+    <h1>Magische Quadrate gerader Ordnung</h1>
+    <p>Eine punktweise Konstruktion für jede gerade Ordnung n ≥ 4</p>
+<!-- @langues:start — engendré depuis scripts/langues.js, ne pas éditer ici (voir scripts/build-header.js) -->
+<link rel="preload" href="../../assets/fonts/libelles/libelles-zh.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="../../assets/fonts/libelles/libelles-ja.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="../../assets/fonts/libelles/libelles-th.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="../../assets/fonts/libelles/libelles-ru.woff2" as="font" type="font/woff2" crossorigin>
+<p class="other-langs">Andere Sprachen: <a href="https://anibal-amiot.com/carres-magiques-ordre-pair.html" lang="fr">Français</a> · <a href="https://anibal-amiot.com/en/even-order-magic-square-construction/" lang="en">English</a> · <a href="https://anibal-amiot.com/zh/even-order-magic-square-construction/" lang="zh-Hans">简体中文</a> · <a href="https://anibal-amiot.com/ru/even-order-magic-square-construction/" lang="ru">Русский</a> · <a href="https://anibal-amiot.com/pt/even-order-magic-square-construction/" lang="pt-PT">Português</a> · <a href="https://anibal-amiot.com/hi/even-order-magic-square-construction/" lang="hi">हिन्दी</a></p>
+<!-- @langues:end -->
+  </header>
+  </div>
+
+  <div class="profile-body">
+    <p class="profile-intro">Für jede gerade Ordnung <em>n</em> ≥ 4 gibt es eine magische Beschriftung des punktweisen Protokolls. Wenn 4 die Zahl <em>n</em> teilt, genügt eine klassische Konstruktion mit zwei Klassen. Wenn <em>n</em> ≡ 2 (mod 4) und <em>n</em> ≥ 6, gibt es eine Konstruktion mit vier Klassen, die ein Henkelkreuz trägt. Die Ordnung 2 ist unmöglich.</p>
+
+    <div class="profile-section">
+      <h2>Was das punktweise Protokoll ist</h2>
+      <p>Ein magisches Quadrat gerader Ordnung wird hier <strong>Feld für Feld</strong> konstruiert. Jedem Feld wird eine von vier Klassen gegeben — <em>B</em>, <em>R</em>, <em>V</em>, <em>J</em> — und sein Wert hängt dann nur noch von seinen Koordinaten und seiner Klasse ab:</p>
+      <p class="formule"><em>B</em>(<em>r</em>,<em>c</em>) = <em>n·r</em> + <em>c</em> + 1
+      &nbsp;·&nbsp; <em>V</em>(<em>r</em>,<em>c</em>) = <em>n·r</em> + (<em>n</em>−1−<em>c</em>) + 1
+      &nbsp;·&nbsp; <em>R</em> = <em>n</em>²+1−<em>B</em>
+      &nbsp;·&nbsp; <em>J</em> = <em>n</em>²+1−<em>V</em></p>
+      <p>Keine Folge von Operationen, keine Füllreihenfolge, kein Zurücksetzen: eine Formel, und ein Feld wird ohne die anderen berechnet. Die ganze Schwierigkeit verlagert sich in die Wahl der Beschriftung, und genau diese klärt das Ergebnis unten.</p>
+    </div>
+
+    <div class="profile-section">
+      <h2>Eine Konstruktion für jede gerade Ordnung</h2>
+      <p>Die Existenz ist geklärt, und zwar für alle geraden Ordnungen auf einmal. Zwei Zweige genügen, und beide sind explizit.</p>
+      <h3>Doppelt gerade Ordnungen: 4, 8, 12, 16, 20…</h3>
+      <p>Wenn 4 die Zahl <em>n</em> teilt, enthält das Protokoll als seinen Zwei-Klassen-Teilfall das klassische Muster der Mustermethode:</p>
+      <p class="formule"><em>L</em>(<em>r</em>,<em>c</em>) = <em>B</em>, wenn <em>r</em> mod 4 = <em>c</em> mod 4 oder (<em>r</em> mod 4) + (<em>c</em> mod 4) = 3, und sonst <em>R</em>.</p>
+      <p>In jedem Päckchen aus vier aufeinanderfolgenden Feldern einer Zeile haben die beiden <em>B</em>-Felder dieselbe Restsumme wie die beiden <em>R</em>-Felder, sodass das Päckchen die Summe 2(<em>n</em>²+1) ergibt. Es gibt <em>n</em>/4 davon, also eine Zeilensumme gleich der magischen Konstante <em>M</em> = (<em>n</em>/2)(<em>n</em>²+1), und dieselbe Rechnung gilt pro Spalte. Auf der Diagonale ist jedes Feld <em>B</em>; auf der Gegendiagonale ebenso.</p>
+      <h3>Einfach gerade Ordnungen: 6, 10, 14, 18, 22…</h3>
+      <p>Wenn <em>n</em> ≡ 2 (mod 4) und <em>n</em> ≥ 6, werden alle vier Klassen gebraucht, und die Konstruktion geht über das <strong>Henkelkreuz</strong>: die Figur, die von den Strichen gezeichnet wird, welche die Felder außerhalb der Diagonale paaren. Eine explizite Figur funktioniert bei jeder Ordnung — senkrecht, wenn <em>c</em> ≡ <em>r</em>+1 (mod <em>m</em>) mit <em>m</em> = <em>n</em>/2, sonst waagerecht. Jede Zeile und jede Spalte des Quotienten trägt dann genau einen senkrechten Strich, also <em>m</em>−2 waagerechte, eine ungerade Zahl: Die Figur ist zulässig, und eine Vorzeichenregel realisiert sie.</p>
+      <h3>Ordnung 2</h3>
+      <p>Unmöglich, aus einem Grund, der nichts mit dem Protokoll zu tun hat. Hätte ein normales 2 × 2-Quadrat mit den Zeilen (<em>a</em>, <em>b</em>) und (<em>c</em>, <em>d</em>) gleiche Zeilen- und Spaltensummen, dann wäre <em>a</em>+<em>b</em> = <em>c</em>+<em>d</em> und <em>a</em>+<em>c</em> = <em>b</em>+<em>d</em>; durch Subtraktion <em>b</em>−<em>c</em> = <em>c</em>−<em>b</em>, also <em>b</em> = <em>c</em>, was dem widerspricht, dass jeder Wert nur einmal vorkommt.</p>
+    </div>
+
+    <div class="profile-section">
+      <h2>Die Klassifikation der Henkelkreuze</h2>
+      <p>Eine <strong>Figur</strong> ist eine Ausrichtung — waagerecht oder senkrecht — jedes Feldes außerhalb der Diagonale des <em>m</em> × <em>m</em>-Quotientenrasters, wobei <em>m</em> = <em>n</em>/2. Sie ist ein <strong>Kandidat</strong>, wenn jede Zeile des Quotienten eine ungerade Zahl waagerechter und jede Spalte eine ungerade Zahl senkrechter Striche trägt. Die Frage war, welche davon durch eine magische Beschriftung realisiert werden. Sie ist in beiden Richtungen geklärt:</p>
+      <p class="formule">für <em>n</em> = 2<em>m</em> ≥ 6 ist eine Kandidatenfigur realisierbar, <strong>genau dann, wenn <em>m</em> ungerade ist</strong>.</p>
+      <p>Und die Zahl der Henkelkreuz-Figuren ist daher genau</p>
+      <p class="formule"><em>N</em>(<em>n</em>) = 2<sup><em>m</em>²−3<em>m</em>+1</sup> für ungerades <em>m</em>, 0 für gerades <em>m</em>.</p>
+      <table class="tableau-ordres">
+        <caption>Zahl der Henkelkreuz-Figuren je Ordnung</caption>
+        <thead><tr><th scope="col"><em>n</em></th><th scope="col">6</th><th scope="col">10</th><th scope="col">14</th><th scope="col">18</th><th scope="col">22</th><th scope="col">26</th><th scope="col">30</th><th scope="col">42</th></tr></thead>
+        <tbody><tr><th scope="row">Figuren</th><td>2</td><td>2,048</td><td>2²⁹</td><td>2⁵⁵</td><td>2⁸⁹</td><td>2¹³¹</td><td>2¹⁸¹</td><td>2³⁷⁹</td></tr></tbody>
+      </table>
+      <p>Bei doppelt geraden Ordnungen — 8, 12, 16, 20 — gibt es keine, und das ist kein Misserfolg der Suche: Ein Paritätshindernis, lokal an einem einzigen Zeilenpaar, verbietet es bei jeder doppelt geraden Ordnung. Ein magisches Quadrat existiert dort dennoch, über den Zwei-Klassen-Zweig: <strong>Die Existenz eines Quadrats und die Existenz eines Henkelkreuzes sind zwei verschiedene Fragen</strong>.</p>
+      <p>Auch sollte man sie nicht verwechseln: Die Zahl der <em>Figuren</em> ist nicht die Zahl der <em>Beschriftungen</em>, die eine tragen, und diese ist weit größer — 8.192 Beschriftungen für 2 Figuren bei Ordnung 6 und 583.454.127.292.416 für 2.048 Figuren bei Ordnung 10.</p>
+    </div>
+
+    <div class="profile-section">
+      <h2>Wie man es überprüft</h2>
+      <p>Nichts hier verlangt, dass Sie mir aufs Wort glauben. Das <a href="https://doi.org/10.5281/zenodo.23269974" style="color:var(--gold);">Ablagearchiv</a> enthält neunundzwanzig Skripte in reinem Python ohne Abhängigkeiten, und jede Aussage ist nach ihrem Status klassifiziert — bewiesen, erschöpfend überprüft, per Solver gewonnen, an einer Stichprobe überprüft. Drei Befehle reproduzieren den Kern:</p>
+      <pre><code>python tools/construction.py --existence
+python tools/construction.py --toutes
+python tools/parite.py</code></pre>
+      <p>Der erste konstruiert bei jeder geraden Ordnung von 4 bis 52 über den passenden Zweig ein magisches Quadrat und endet mit einem Fehler, wenn eines misslingt. Für die unmögliche Ordnung 2 konstruiert er nichts: Er zählt die 256 Beschriftungen der Ordnung 2 auf und findet keine magische, dann die 24 normalen 2 × 2-Quadrate und findet keines, dessen Zeilen und Spalten dieselbe Summe haben; auch er endet mit einem Fehler, wenn eine der beiden Prüfungen scheitert. Der zweite baut <strong>alle</strong> Kandidatenfiguren der Ordnungen 6 und 10 neu auf — 2 von 2, dann 2.048 von 2.048 — ohne Solver. Der dritte prüft das Paritätshindernis an den 279.616 Konfigurationen der Ordnungen 4 bis 10.</p>
+    </div>
+
+    <div class="profile-section">
+      <h2>Häufige Fragen</h2>
+      <h3>Wie groß ist die magische Summe eines Quadrats der Ordnung 6?</h3>
+      <p>111. Die Konstante ist <em>M</em> = <em>n</em>(<em>n</em>²+1)/2, also 6 × 37 / 2 = 111 für <em>n</em> = 6, 34 für <em>n</em> = 4 und 505 für <em>n</em> = 10.</p>
+      <h3>Warum gilt die einfach gerade Ordnung als schwierig?</h3>
+      <p>Weil die klassischen Methoden dort Verfahren sind, keine Formeln: LUX, Strachey, die Quadrantenteilung mit Vertauschungen. Sie liefern ein Quadrat, nicht eine Regel, die den Wert eines Feldes aus seinen Koordinaten gibt.</p>
+      <h3>Erzeugt dieses Protokoll jedes magische Quadrat?</h3>
+      <p>Nein, und das zu behaupten wäre falsch. Die vier Klassen erreichen nur einen Teil davon: 0, 16, 18.432 und 29.368.076.800 bei den Ordnungen 2, 4, 6 und 8. Diese Beschriftungen bei jeder Ordnung zu charakterisieren und zu zählen, bleibt ein offenes Problem.</p>
+      <h3>Ist die Methode neu?</h3>
+      <p>Nach unserem Wissen ist der Übergang von zwei zu vier Klassen neu, ebenso die Tatsache, dass er die einfach gerade Ordnung aufschließt. Die Zwei-Klassen-Version ist wohlbekannt — es ist die Mustertabellenmethode —, aber sie ist nur für doppelt gerade Ordnungen dokumentiert.</p>
+    </div>
+
+    <p class="profile-sources">Überprüfbare Quellen: <a href="../works/" style="color:var(--dim);">die zeitgestempelten Ablagen</a> und <a href="https://github.com/anibaledel/livreedhermes" style="color:var(--dim);">das Code-Repositorium</a>. Die Abhandlung, aus der all dies stammt: <a href="https://doi.org/10.5281/zenodo.22722485" style="color:var(--dim);">doi:10.5281/zenodo.22722485</a>.</p>
+  </div>
+</main>
+<!-- @main:end -->
+</div>
+<script src="../../assets/share-widget.js"></script>
+<script src="../../assets/soutien-gate.js"></script>
+<!-- @navtiles:start — engendré depuis scripts/nav-tiles.js, ne pas éditer ici (voir scripts/build-header.js) -->
+<div class="note">
+    <div class="nav-tiles nav-tiles-accueil nav-fixes">
+      <a class="nav-tile" href="../../de/"><img class="nav-tile-icon" src="../../assets/nav-icons/accueil.png" alt="" width="72" height="72" loading="lazy"><span class="nav-tile-body"><span class="nav-tile-label">Startseite</span><span class="nav-tile-excerpt">Das Buch, seine Tafeln und alle Werkzeuge.</span></span></a>
+      <a class="nav-tile" href="../../articles.html" hreflang="fr"><img class="nav-tile-icon" src="../../assets/nav-icons/articles.png" alt="" width="72" height="72" loading="lazy"><span class="nav-tile-body"><span class="nav-tile-label">Artikel <span class="lien-langue">(auf Französisch)</span></span><span class="nav-tile-excerpt">Überlegungen und Forschung rund um La Livrée d'Hermès.</span></span></a>
+    </div>
+
+    <div class="footer-caduceus">
+      <picture><source srcset="../../assets/logo-caducee-fixe.png" media="(prefers-reduced-motion: reduce)"><img src="../../assets/logo-caducee.gif" alt="La Livrée d'Hermès" width="420" height="594" loading="lazy"></picture>
+    </div>
+    <a class="site-nav-btn" href="https://anibal-amiot.com/de/support/" style="display:inline-block; margin:14px 0;" title="Unterstützen Sie La Livrée d'Hermès zu einem Preis Ihrer Wahl: Alles ist frei unter CC BY-NC 4.0; Ihre Unterstützung finanziert die Fortsetzung des Projekts.">Das Projekt unterstützen</a>
+
+    <nav class="nav-categories" aria-label="Seiten der Website">
+      <details class="nav-cat">
+        <summary><span class="nav-cat-titre">Galerien</span><span class="nav-cat-nombre">3</span></summary>
+        <ul>
+          <li><a href="../../de/animations/"><span class="nav-cat-label">Animationsgalerie</span><span class="nav-cat-texte">Die Animationen der Hintergrundkollektionen in sechs Gruppen: ansehen, in der Vorschau prüfen und als MP4 herunterladen.</span></a></li>
+          <li><a href="../../de/two-colour-gallery/"><span class="nav-cat-label">Zweifarbige Galerie</span><span class="nav-cat-texte">142 zweifarbige Muster, von den Achsen erzeugt und auf dem Würfel geschlossen — Lesekörnung, Parkettierung, Export.</span></a></li>
+          <li><a href="../../de/three-colour-gallery/"><span class="nav-cat-label">Dreifarbige Galerie</span><span class="nav-cat-texte">Vereinheitlichte Muster, durch Mischen von Tönen erzeugt — wählen Sie ein Motiv, um seine Parkettierung zu sehen.</span></a></li>
+        </ul>
+      </details>
+      <details class="nav-cat">
+        <summary><span class="nav-cat-titre">Animationen</span><span class="nav-cat-nombre">3</span></summary>
+        <ul>
+          <li><a href="../../de/animations/"><span class="nav-cat-label">Animationsgalerie</span><span class="nav-cat-texte">Die Animationen der Hintergrundkollektionen in sechs Gruppen: ansehen, in der Vorschau prüfen und als MP4 herunterladen.</span></a></li>
+          <li><a href="../../de/wallpapers/"><span class="nav-cat-label">Umzug</span><span class="nav-cat-texte">Der Umzug reiht die Muster im Vollbild aneinander, im Rhythmus des Klangs oder mit einstellbarem Timer: Kategorie wählen, dann starten.</span></a></li>
+          <li><a href="../../de/see-your-music/"><span class="nav-cat-label">Die eigene Musik sehen</span><span class="nav-cat-texte">Wählen Sie ein Stück, eine Datei oder das Mikrofon: Die Seite sucht das Muster von La Livrée d’Hermès, dessen Spektrum dem des Klangs am nächsten kommt.</span></a></li>
+        </ul>
+      </details>
+      <details class="nav-cat">
+        <summary><span class="nav-cat-titre">Ziehungen und Drucke</span><span class="nav-cat-nombre">4</span></summary>
+        <ul>
+          <li><a href="../../de/i-ging-orakel/"><span class="nav-cat-label">Yijing-Ziehung</span><span class="nav-cat-texte">Ziehen Sie zufällig ein Hexagramm und entdecken Sie sein Quadrat, oder durchstöbern Sie das Schachbrett der 64 Wandlungen.</span></a></li>
+          <li><a href="../../de/360-layers/"><span class="nav-cat-label">360 Schichten</span><span class="nav-cat-texte">Ziehen Sie druckfertige Schichten und laden Sie sie herunter.</span></a></li>
+          <li><a href="../../de/downloads/"><span class="nav-cat-label">SVG-Muster</span><span class="nav-cat-texte">Laden Sie die Druckschichten in 4 Kategorien von Strichkombinationen als SVG herunter.</span></a></li>
+          <li><a href="../../de/hexagramme/"><span class="nav-cat-label">Hexagramme</span><span class="nav-cat-texte">Die 64 Hexagramme des Yijing: Urteil, Trigramme und magisches Quadrat zu jedem.</span></a></li>
+        </ul>
+      </details>
+      <details class="nav-cat">
+        <summary><span class="nav-cat-titre">Kreativwerkzeuge</span><span class="nav-cat-nombre">8</span></summary>
+        <ul>
+          <li><a href="../../de/create-a-pattern/"><span class="nav-cat-label">Ein Muster erstellen</span><span class="nav-cat-texte">Setzen Sie Ihre eigenen Textilmuster aus den 60 Bildern des Yijing zusammen.</span></a></li>
+          <li><a href="../../de/two-colour-patterns/"><span class="nav-cat-label">Zweifarbige Muster</span><span class="nav-cat-texte">Setzen Sie eine 12×12-Zelle zusammen, sechs Ebenen, jede mit eigener Familie und Tönung.</span></a></li>
+          <li><a href="../../creation-bicolore-v2.html" hreflang="fr"><span class="nav-cat-label">Zweifarbige Muster v2 <span class="lien-langue">(auf Französisch)</span></span><span class="nav-cat-texte">Die zweite Diagonalteilung (YA/AY), Vokabular und Halbverschiebungsstatus — neben dem Werkzeug v1.</span></a></li>
+          <li><a href="../../de/encoder/"><span class="nav-cat-label">Kodierer</span><span class="nav-cat-texte">Geometrische steganographische Kodierung mit doppeltem Referenten, Henkelkreuz und Jacquard.</span></a></li>
+          <li><a href="../../carter-demo.html" hreflang="fr"><span class="nav-cat-label">Carter Random <span class="lien-langue">(auf Französisch)</span></span><span class="nav-cat-texte">Interaktive Demo: das Gitter und die aus dem Schlüssel abgeleiteten Referenten.</span></a></li>
+          <li><a href="../../de/unified-patterns/"><span class="nav-cat-label">Unified Patterns</span><span class="nav-cat-texte">Die 64 Hexagramm-Muster, anpassbar und in hoher Auflösung herunterladbar.</span></a></li>
+          <li><a href="../../de/chladni/"><span class="nav-cat-label">Kymatik</span><span class="nav-cat-texte">Die Parkettierung, deren Raumfrequenz dem Klang, den Sie erzeugen, am nächsten kommt.</span></a></li>
+          <li><a href="../../de/tools/"><span class="nav-cat-label">Werkzeuge</span><span class="nav-cat-texte">Alle interaktiven Werkzeuge der Website an einem Ort.</span></a></li>
+        </ul>
+      </details>
+      <details class="nav-cat">
+        <summary><span class="nav-cat-titre">Über das Projekt</span><span class="nav-cat-nombre">8</span></summary>
+        <ul>
+          <li><a href="../../de/book/"><span class="nav-cat-label">Die Abhandlung</span><span class="nav-cat-texte">Die Abhandlung und ihre übersetzten Ausgaben, die Hexagramme und das Lexikon.</span></a></li>
+          <li><a href="../../de/about/"><span class="nav-cat-label">Über uns</span><span class="nav-cat-texte">Der Autor und sein Buch, an der Kreuzung von Philosophie, Mathematik und angewandter Wissenschaft.</span></a></li>
+          <li><a href="../../de/lexicon/"><span class="nav-cat-label">Lexikon</span><span class="nav-cat-texte">Zehn Schlüsselbegriffe zum Verständnis von La Livrée d'Hermès.</span></a></li>
+          <li><a href="../../de/documentary-profile/"><span class="nav-cat-label">Dokumentationsprofil</span><span class="nav-cat-texte">Patente und 63 beim INPI eingetragene Geschmacksmuster, die die Quadrate der Ordnung 12 abdecken.</span></a></li>
+          <li><a href="../../de/contact/"><span class="nav-cat-label">Kontakt</span><span class="nav-cat-texte">Kontaktieren Sie den Autor für ein Projekt oder einen Auftrag für Muster und Textildrucke.</span></a></li>
+          <li><a href="../../de/support/"><span class="nav-cat-label">Unterstützen</span><span class="nav-cat-texte">Unterstützen Sie La Livrée d'Hermès zu einem Preis Ihrer Wahl: Die Website und ihre Inhalte bleiben frei.</span></a></li>
+          <li><a href="../../de/figures-and-sources/"><span class="nav-cat-label">Zahlen und Quellen</span><span class="nav-cat-texte">Jede Zahl der Website, das Skript, das sie reproduziert, und die Zeile, die es ausgibt.</span></a></li>
+          <li><a href="../../de/works/"><span class="nav-cat-label">Arbeiten</span><span class="nav-cat-texte">Hinterlegungen, Code und eingereichte Beiträge, jeweils mit Zeitstempel und offen zugänglich.</span></a></li>
+        </ul>
+      </details>
+    </nav>
+
+    <div class="center-logo-slot center-logo-slot-bottom">
+      <picture><source srcset="../../assets/logo-static-fixe.png" media="(prefers-reduced-motion: reduce)"><img src="../../assets/logo-static.gif" alt="La Livrée d'Hermès" width="176" height="176" loading="lazy"></picture>
+    </div>
+
+    <div class="credit-line">
+      <span>© <span id="credit-year">2026</span> Anibal Edelberto Amiot — CC BY-NC 4.0</span>
+      <span class="credit-sep">·</span>
+      <span>In Zusammenarbeit mit Claude entstanden</span>
+    </div>
+
+    <div class="footer-title-logo">
+      <img src="../../assets/title-logo-footer.png" alt="La Livrée d'Hermès" width="264" height="65" loading="lazy">
+    </div>
+  </div>
+<!-- @navtiles:end -->
+<!-- @footer:start — engendré depuis includes/, ne pas éditer ici (voir scripts/build-header.js) -->
+<footer class="site-footer">
+  <nav class="site-footer-nav" aria-label="Fußzeile">
+    <a href="../../de/">Startseite</a>
+    <a href="../../de/book/">Die Abhandlung</a>
+    <a href="../../de/lexicon/">Lexikon</a>
+    <a href="../../de/works/">Arbeiten</a>
+    <a href="../../research/" hreflang="en">Stand der Arbeiten (auf Englisch)</a>
+    <a href="../../de/tools/">Werkzeuge</a>
+    <a href="../../de/hexagramme/">Hexagramme</a>
+    <a href="../../motifs/" hreflang="en">Muster (auf Englisch)</a>
+    <a href="../../de/about/">Über den Autor</a>
+    <a href="../../de/documentary-profile/">Dokumentationsprofil</a>
+    <a href="../../de/contact/">Kontakt</a>
+    <a href="../../de/support/">Das Projekt unterstützen</a>
+    <a href="../../de/search/">Suche</a>
+  </nav>
+  <p class="site-footer-agents">
+    <a href="https://anibal-amiot.com/llms.txt">llms.txt</a>
+    · <a href="https://anibal-amiot.com/sitemap.xml">sitemap.xml</a>
+    · <a href="https://anibal-amiot.com/robots.txt">robots.txt</a>
+    · <a href="https://anibal-amiot.com/de/figures-and-sources/">de/figures-and-sources/</a>
+    · <a href="https://anibal-amiot.com/de/works/">de/works/</a>
+    · <a href="https://anibal-amiot.com/de/lexicon/">de/lexicon/</a>
+    · <a href="https://anibal-amiot.com/pour-les-agents.html" hreflang="fr">pour-les-agents.html</a> (FR)
+  </p>
+  <p class="site-footer-licence">
+    Inhalte unter <a href="https://creativecommons.org/licenses/by-nc/4.0/" rel="license noopener" target="_blank">CC BY-NC 4.0</a>
+    · Code unter AGPL v3, kommerzielle Lizenz auf Anfrage
+    · <a href="https://doi.org/10.5281/zenodo.22722485" rel="noopener" target="_blank">DOI 10.5281/zenodo.22722485</a>
+    · Übersetzung durch KI erstellt — Korrekturen bitte über die <a href="../../de/contact/">Kontaktseite</a> (auf Französisch) melden
+    · <a href="../../licences.html" hreflang="fr">Lizenzen (auf Französisch)</a>
+  </p>
+</footer>
+<!-- @footer:end -->
+</body>
+</html>

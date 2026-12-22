@@ -1,0 +1,630 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Magisches Quadrat der Ordnung 6: geometrische Konstruktion, die Summe 111 und das Henkelkreuz | Anibal Amiot</title>
+<meta name="description" content="Ein magisches Quadrat der Ordnung 6 hat die Summe 111. Konstruktion Feld für Feld, ein vollständiges Beispiel, die beiden Henkelkreuze, 18.432 Beschriftungen, von denen 8.192 parkettieren.">
+<meta property="og:title" content="Magisches Quadrat der Ordnung 6: geometrische Konstruktion, die Summe 111 und das Henkelkreuz | Anibal Amiot">
+<meta property="og:description" content="Ein magisches Quadrat der Ordnung 6 hat die Summe 111. Konstruktion Feld für Feld, ein vollständiges Beispiel, die beiden Henkelkreuze, 18.432 Beschriftungen, von denen 8.192 parkettieren.">
+<meta property="og:image" content="https://anibal-amiot.com/assets/og_image_anibal_amiot.png">
+<meta property="og:url" content="https://anibal-amiot.com/de/order-6-magic-square/">
+<meta property="og:type" content="website">
+<meta property="og:locale" content="de_DE">
+<link rel="canonical" href="https://anibal-amiot.com/de/order-6-magic-square/">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Magisches Quadrat der Ordnung 6: geometrische Konstruktion, die Summe 111 und das Henkelkreuz | Anibal Amiot">
+<meta name="twitter:description" content="Ein magisches Quadrat der Ordnung 6 hat die Summe 111. Konstruktion Feld für Feld, ein vollständiges Beispiel, die beiden Henkelkreuze, 18.432 Beschriftungen, von denen 8.192 parkettieren.">
+<meta name="twitter:image" content="https://anibal-amiot.com/assets/og_image_anibal_amiot.png">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "Article",
+      "@id": "https://anibal-amiot.com/de/order-6-magic-square/#article",
+      "url": "https://anibal-amiot.com/de/order-6-magic-square/",
+      "headline": "Magisches Quadrat der Ordnung 6: geometrische Konstruktion, die Summe 111 und das Henkelkreuz",
+      "inLanguage": "de",
+      "author": {
+        "@id": "https://anibal-amiot.com/a-propos.html#anibal-amiot"
+      },
+      "about": [
+        {
+          "@type": "Thing",
+          "name": "Magisches Quadrat der Ordnung 6"
+        },
+        {
+          "@type": "Thing",
+          "name": "Magisches Quadrat"
+        },
+        {
+          "@type": "Thing",
+          "name": "Henkelkreuz"
+        }
+      ],
+      "isBasedOn": {
+        "@id": "https://doi.org/10.5281/zenodo.22722485"
+      },
+      "license": "https://creativecommons.org/licenses/by-nc/4.0/"
+    },
+    {
+      "@type": "Person",
+      "@id": "https://anibal-amiot.com/a-propos.html#anibal-amiot",
+      "name": "Anibal Edelberto Amiot",
+      "sameAs": [
+        "https://www.wikidata.org/wiki/Q141191562",
+        "https://orcid.org/0009-0002-6414-9448"
+      ]
+    },
+    {
+      "@type": "FAQPage",
+      "@id": "https://anibal-amiot.com/de/order-6-magic-square/#faq",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "Warum hat ein magisches Quadrat der Ordnung 6 die Summe 111?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Die Zahlen von 1 bis 36 ergeben zusammen 36 x 37 / 2 = 666, und sechs Zeilen gleicher Summe teilen sie sich: 666 / 6 = 111. Allgemein gilt M = n(n^2+1)/2."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Wie viele Henkelkreuz-Figuren gibt es in der Ordnung 6?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Genau zwei, und sie sind komplementär: Wo die eine einen waagerechten Strich hat, hat die andere einen senkrechten. 8.192 magische Beschriftungen tragen sie, je 4.096 für jede."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Wie unterscheidet sich die Methode von LUX oder Strachey?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "LUX und Strachey sind Verfahren: Man muss sie ausführen. Hier wird der Wert eines Feldes aus seinen Koordinaten und seiner Klasse berechnet, ohne die anderen Felder."
+          }
+        }
+      ]
+    }
+  ]
+}
+</script>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "BreadcrumbList",
+  "itemListElement": [
+    { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://anibal-amiot.com/en/" },
+    { "@type": "ListItem", "position": 2, "name": "Research deposits", "item": "https://anibal-amiot.com/en/works/" }
+  ]
+}
+</script>
+<style>
+  *{box-sizing:border-box;}
+  html{ overflow-x:hidden; }
+  body{
+    margin:0; background:var(--bg); color:var(--white);
+    min-height:100vh;
+    overflow-x:hidden;
+  }
+  img, canvas, svg{ max-width:100%; }
+  .wrap{ max-width:1120px; margin:0 auto; padding:32px 24px 64px; }
+  header{ text-align:center; margin-bottom:28px; border-bottom:1px solid var(--line); padding-bottom:20px; }
+  header h1{ font-weight:400; font-size:28px; letter-spacing:.05em; margin:8px 0 4px; }
+  header p{ color:var(--dim); font-size:12px; margin:0 0 20px; }
+
+  /* ---------- contenu travaux ---------- */
+  .profile-body{ padding:24px 0 8px; }
+  .profile-intro{
+    max-width:64ch; margin:0 auto 34px; color:var(--dim);
+    font-size:15px; line-height:1.8; text-align:center;
+  }
+  .profile-section{ max-width:64ch; margin:0 auto 34px; }
+  .profile-section h2{
+    font-size:12px; letter-spacing:.14em; text-transform:uppercase; color:var(--gold);
+    font-weight:400; margin:0 0 16px; padding-bottom:8px; border-bottom:1px solid var(--line);
+  }
+  .travaux-list{ list-style:none; padding:0; margin:0; }
+  .travaux-list li{ padding:14px 0; border-top:1px solid var(--line); }
+  .travaux-list li:first-child{ border-top:none; }
+  .travaux-list cite{ font-style:normal; color:var(--white); display:block; margin-bottom:4px; font-size:14px; line-height:1.5; }
+  .travaux-list p.travaux-desc{ color:var(--dim); font-size:12.5px; line-height:1.6; margin:0 0 6px; }
+  .travaux-list a{ color:var(--gold); text-decoration:none; font-size:12.5px; }
+  .travaux-list a:hover{ text-decoration:underline; }
+  .travaux-list span.travaux-meta{ display:block; color:var(--dim); font-size:11px; margin-top:4px; letter-spacing:.02em; }
+  .travaux-list span.travaux-toutes{ color:var(--dim); font-size:11px; }
+  .profile-sources{ color:var(--dim); font-size:11px; margin-top:18px; text-align:center; }
+
+  /* ---------- pied de page (identique aux autres pages) ---------- */
+  .note{ margin-top:60px; padding-top:24px; border-top:1px solid var(--line); text-align:center; }
+  .credit-line{
+    display:flex; align-items:center; justify-content:center; gap:10px; flex-wrap:wrap;
+    font-size:10px; color:var(--dim); margin-top:10px;
+  }
+  .credit-line .credit-sep{ opacity:.5; }
+  .site-nav-row{
+    display:flex; align-items:center; justify-content:center; gap:10px; flex-wrap:wrap;
+    margin-top:6px; }
+  .site-nav-btn{
+    border:1px solid var(--line-strong); background:transparent; color:var(--dim);
+    font-size:10.5px; letter-spacing:.08em; text-transform:uppercase; padding:9px 16px;
+    cursor:pointer; text-decoration:none; transition:border-color .12s ease, color .12s ease;
+  }
+  .site-nav-btn:not(.disabled):hover{ border-color:var(--gold); color:var(--gold); }
+  .center-logo-slot{ display:flex; justify-content:center; margin:26px 0; }
+  .center-logo-slot img{ width:60px; height:60px; opacity:.9; }
+  .footer-title-logo{ display:flex; justify-content:center; margin:22px 0 4px; }
+  .footer-title-logo img{ width:220px; max-width:70%; height:auto; opacity:.85; }
+  .footer-caduceus{ display:flex; justify-content:center; margin:24px 0; }
+  .footer-caduceus img{ height:clamp(240px, 21vw + 78px, 355.56px); width:auto; opacity:.9; }
+  @media (max-width:768px){ .footer-caduceus img{ height:170px; } }
+
+  @media (max-width:768px){
+    .wrap{ padding:20px 16px 48px; }
+    header{ margin-bottom:20px; padding-bottom:16px; }
+    header h1{ font-size:22px; }
+    .site-nav-btn{ padding:11px 16px; }
+  }
+  @media (max-width:480px){
+    header h1{ font-size:19px; letter-spacing:.02em; }
+    header p{ font-size:14px; }
+    .profile-intro{ font-size:14.5px; }
+  }
+  /* ---------- ajouts : page carrés magiques d'ordre pair ---------- */
+  .profile-section h3{
+    font-size:13px; letter-spacing:.06em; color:var(--white);
+    font-weight:400; margin:22px 0 8px;
+  }
+  .profile-section p{ color:var(--dim); font-size:14px; line-height:1.8; margin:0 0 14px; }
+  .profile-section em{ font-style:italic; color:var(--white); }
+  .profile-section strong{ font-weight:400; color:var(--gold); }
+  p.formule{
+    text-align:center; color:var(--white); font-size:14px; line-height:2;
+    margin:18px 0; padding:14px 16px;
+    border-top:1px solid var(--line); border-bottom:1px solid var(--line);
+  }
+  .profile-section pre{
+    overflow-x:auto; margin:16px 0; padding:14px 16px;
+    border:1px solid var(--line); background:rgba(0,0,0,.18);
+  }
+  .profile-section pre code{
+    font-family:ui-monospace,SFMono-Regular,Menlo,Consolas,monospace;
+    font-size:12.5px; line-height:1.9; color:var(--dim); white-space:pre;
+  }
+  table.tableau-ordres{
+    width:100%; border-collapse:collapse; margin:18px 0; font-size:13px;
+  }
+  table.tableau-ordres caption{
+    caption-side:top; text-align:left; color:var(--gold);
+    font-size:11px; letter-spacing:.12em; text-transform:uppercase; padding-bottom:8px;
+  }
+  table.tableau-ordres th, table.tableau-ordres td{
+    border:1px solid var(--line); padding:7px 9px; text-align:center;
+    color:var(--dim); font-weight:400;
+  }
+  table.tableau-ordres thead th{ color:var(--white); }
+  table.tableau-ordres tbody th{ color:var(--gold); text-align:left; }
+
+  /* ---------- carré affiché et figures ---------- */
+  table.carre-magique{
+    border-collapse:collapse; margin:18px auto; font-size:13px;
+  }
+  table.carre-magique caption{
+    caption-side:top; text-align:center; color:var(--gold);
+    font-size:11px; letter-spacing:.12em; text-transform:uppercase; padding-bottom:10px;
+  }
+  table.carre-magique td{
+    border:1px solid var(--line); width:46px; height:46px; text-align:center;
+    vertical-align:middle; color:var(--white); position:relative; padding:0;
+  }
+  table.carre-magique td span{
+    display:block; font-size:9px; letter-spacing:.08em; color:var(--gold); margin-top:1px;
+  }
+  .deux-figures{
+    display:flex; flex-wrap:wrap; gap:24px; justify-content:center; margin:22px 0;
+  }
+  .deux-figures figure{ margin:0; text-align:center; }
+  .deux-figures figcaption{
+    color:var(--dim); font-size:11px; letter-spacing:.1em;
+    text-transform:uppercase; margin-top:8px;
+  }
+</style>
+<link rel="stylesheet" href="../../assets/fonts/barlow-semi-condensed/barlow-semi-condensed.css">
+<link rel="stylesheet" href="../../style.css">
+<link rel="stylesheet" href="../../assets/fonts.css">
+<link rel="stylesheet" href="../../assets/breadcrumb.css">
+<link rel="stylesheet" href="../../assets/atalanta-bg.css">
+<!-- @head-icons:start — engendré depuis includes/, ne pas éditer ici (voir scripts/build-header.js) -->
+<link rel="icon" href="../../favicon.ico" sizes="32x32">
+<link rel="icon" type="image/png" href="../../assets/favicon-32.png" sizes="32x32">
+<link rel="apple-touch-icon" href="../../assets/apple-touch-icon.png">
+<link rel="preload" href="../../assets/fonts/barlow-semi-condensed/barlow-semi-condensed-latin-300-normal.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="../../assets/fonts/barlow-semi-condensed/barlow-semi-condensed-latin-400-normal.woff2" as="font" type="font/woff2" crossorigin>
+<!-- @head-icons:end -->
+<!-- @hreflang:start — engendré depuis scripts/langues.js, ne pas éditer ici (voir scripts/build-header.js) -->
+<link rel="alternate" hreflang="fr" href="https://anibal-amiot.com/carre-magique-ordre-6.html">
+<link rel="alternate" hreflang="en" href="https://anibal-amiot.com/en/order-6-magic-square/">
+<link rel="alternate" hreflang="zh-Hans" href="https://anibal-amiot.com/zh/order-6-magic-square/">
+<link rel="alternate" hreflang="ru" href="https://anibal-amiot.com/ru/order-6-magic-square/">
+<link rel="alternate" hreflang="pt-PT" href="https://anibal-amiot.com/pt/order-6-magic-square/">
+<link rel="alternate" hreflang="hi" href="https://anibal-amiot.com/hi/order-6-magic-square/">
+<link rel="alternate" hreflang="de" href="https://anibal-amiot.com/de/order-6-magic-square/">
+<link rel="alternate" hreflang="x-default" href="https://anibal-amiot.com/en/order-6-magic-square/">
+<!-- @hreflang:end -->
+</head>
+<body>
+<div class="wrap">
+<!-- @header:start — engendré depuis includes/, ne pas éditer ici (voir scripts/build-header.js) -->
+<a class="skip-link" href="#contenu" style="position:absolute;left:-9999px;">Zum Inhalt springen</a>
+<header class="site-header">
+  <img src="../../assets/title-logo-footer.png" alt="La Livrée d'Hermès" width="264" height="65" style="width:264px;max-width:80%;height:auto;display:block;margin:0 auto 10px;">
+</header>
+<p class="site-libre"><a href="../../licences.html" hreflang="fr">Freier und vollständiger Zugang — auf dieser Seite wird nichts verkauft — Lizenz CC BY-NC 4.0 (auf Französisch)</a></p>
+<!-- @header:end -->
+<!-- @main:start -->
+<main id="contenu">
+  <div class="atalanta-zone" style="--atalanta-plate:url(/assets/atalanta/plate-37-profil.avif);">
+  <header class="atalanta-block" style="padding:32px 24px;">
+    <span class="corner tl"></span><span class="corner tr"></span><span class="corner bl"></span><span class="corner br"></span>
+    <span class="corner2 tl2"></span><span class="corner2 tr2"></span><span class="corner2 bl2"></span><span class="corner2 br2"></span>
+    <nav class="breadcrumb" aria-label="Brotkrumennavigation">
+      <a href="https://anibal-amiot.com/de/">Startseite</a><span class="sep">/</span><span aria-current="page">Magisches Quadrat der Ordnung 6</span>
+    </nav>
+    <h1>Magisches Quadrat der Ordnung 6</h1>
+    <p>Geometrische Konstruktion, die Summe 111 und das Henkelkreuz</p>
+<!-- @langues:start — engendré depuis scripts/langues.js, ne pas éditer ici (voir scripts/build-header.js) -->
+<link rel="preload" href="../../assets/fonts/libelles/libelles-zh.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="../../assets/fonts/libelles/libelles-ja.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="../../assets/fonts/libelles/libelles-th.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="../../assets/fonts/libelles/libelles-ru.woff2" as="font" type="font/woff2" crossorigin>
+<p class="other-langs">Andere Sprachen: <a href="https://anibal-amiot.com/carre-magique-ordre-6.html" lang="fr">Français</a> · <a href="https://anibal-amiot.com/en/order-6-magic-square/" lang="en">English</a> · <a href="https://anibal-amiot.com/zh/order-6-magic-square/" lang="zh-Hans">简体中文</a> · <a href="https://anibal-amiot.com/ru/order-6-magic-square/" lang="ru">Русский</a> · <a href="https://anibal-amiot.com/pt/order-6-magic-square/" lang="pt-PT">Português</a> · <a href="https://anibal-amiot.com/hi/order-6-magic-square/" lang="hi">हिन्दी</a></p>
+<!-- @langues:end -->
+  </header>
+  </div>
+
+  <div class="profile-body">
+    <p class="profile-intro">Ein magisches Quadrat der Ordnung 6 ordnet die Zahlen von 1 bis 36 so in einem 6 × 6-Raster an, dass jede Zeile, jede Spalte und beide Diagonalen die Summe <strong>111</strong> ergeben. Die hier gezeigte Methode konstruiert eines <strong>Feld für Feld</strong>: Der Wert eines Feldes wird aus seinen Koordinaten berechnet, ohne die anderen auszufüllen.</p>
+
+    <div class="profile-section">
+      <h2>Warum die Summe 111 ist</h2>
+      <p>Die sechsunddreißig Zahlen von 1 bis 36 ergeben zusammen 36 × 37 / 2 = 666. Sechs Zeilen gleicher Summe teilen sich diese Gesamtsumme, also ergibt jede Zeile 666 / 6 = <strong>111</strong>. Allgemein ist die magische Konstante eines Quadrats der Ordnung <em>n</em> gleich <em>M</em> = <em>n</em>(<em>n</em>²+1)/2: 15 bei Ordnung 3, 34 bei Ordnung 4, 65 bei Ordnung 5, 111 bei Ordnung 6, 505 bei Ordnung 10.</p>
+    </div>
+
+    <div class="profile-section">
+      <h2>Ein vollständiges Beispiel</h2>
+      <p>Hier ist ein mit der Methode erzeugtes Quadrat, mit der Klasse jedes Feldes in kleiner Schrift. Die sechs Zeilen, die sechs Spalten und beide Diagonalen ergeben 111.</p>
+      <table class="carre-magique">
+        <caption>Ein magisches Quadrat der Ordnung 6 des Protokolls, mit seiner Beschriftung</caption>
+        <tbody>
+          <tr><td data-classe="R">36<span>R</span></td><td data-classe="B">2<span>B</span></td><td data-classe="B">3<span>B</span></td><td data-classe="J">34<span>J</span></td><td data-classe="B">5<span>B</span></td><td data-classe="R">31<span>R</span></td></tr>
+          <tr><td data-classe="B">7<span>B</span></td><td data-classe="R">29<span>R</span></td><td data-classe="B">9<span>B</span></td><td data-classe="B">10<span>B</span></td><td data-classe="R">26<span>R</span></td><td data-classe="J">30<span>J</span></td></tr>
+          <tr><td data-classe="B">13<span>B</span></td><td data-classe="B">14<span>B</span></td><td data-classe="R">22<span>R</span></td><td data-classe="R">21<span>R</span></td><td data-classe="J">23<span>J</span></td><td data-classe="B">18<span>B</span></td></tr>
+          <tr><td data-classe="V">24<span>V</span></td><td data-classe="B">20<span>B</span></td><td data-classe="R">16<span>R</span></td><td data-classe="R">15<span>R</span></td><td data-classe="J">17<span>J</span></td><td data-classe="V">19<span>V</span></td></tr>
+          <tr><td data-classe="B">25<span>B</span></td><td data-classe="R">11<span>R</span></td><td data-classe="V">28<span>V</span></td><td data-classe="V">27<span>V</span></td><td data-classe="R">8<span>R</span></td><td data-classe="J">12<span>J</span></td></tr>
+          <tr><td data-classe="R">6<span>R</span></td><td data-classe="V">35<span>V</span></td><td data-classe="B">33<span>B</span></td><td data-classe="J">4<span>J</span></td><td data-classe="V">32<span>V</span></td><td data-classe="R">1<span>R</span></td></tr>
+        </tbody>
+      </table>
+      <p>Es ist nicht <em>assoziativ</em>: Zwei Felder, die einander durch den Mittelpunkt gegenüberliegen, ergeben nicht immer 37. Kein magisches Quadrat einfach gerader Ordnung ist es, und das ist ein alter Satz, keine Schwäche der Methode.</p>
+    </div>
+
+    <div class="profile-section">
+      <h2>Die punktweise Konstruktion</h2>
+      <p>Jedes Feld erhält eine von vier Klassen, und sein Wert folgt aus seinen Koordinaten (<em>r</em> für die Zeile, <em>c</em> für die Spalte, nummeriert von 0 bis 5):</p>
+      <p class="formule"><em>B</em> = 6<em>r</em> + <em>c</em> + 1
+      &nbsp;·&nbsp; <em>V</em> = 6<em>r</em> + (5−<em>c</em>) + 1
+      &nbsp;·&nbsp; <em>R</em> = 37 − <em>B</em>
+      &nbsp;·&nbsp; <em>J</em> = 37 − <em>V</em></p>
+      <p><em>B</em> liest die Zeile von links nach rechts, <em>V</em> liest sie rückwärts, und <em>R</em> und <em>J</em> sind ihre Ergänzungen zu 37. Das Feld (2, 3) der Tabelle oben gehört zur Klasse <em>R</em>: <em>B</em> wäre 6×2 + 3 + 1 = 16, also ist <em>R</em> = 37 − 16 = 21, der angezeigte Wert. Kein anderes Feld wurde gebraucht.</p>
+      <p>Drei Bedingungen betreffen die Beschriftung. Die erste, über die Positionen, ist notwendig und hinreichend dafür, dass alle sechsunddreißig Zahlen genau einmal vorkommen. Die beiden anderen sind Gleichheiten der Klassenzahlen pro Zeile und pro Spalte, und die zweite wählt bei Ordnung 6 genau die interessanten Beschriftungen aus.</p>
+    </div>
+
+    <div class="profile-section">
+      <h2>Die beiden Henkelkreuz-Figuren</h2>
+      <p>Die Felder außerhalb der Diagonale bilden Paare: waagerecht, wenn die beiden Klassen unter <em>B</em> ↔ <em>J</em> oder <em>R</em> ↔ <em>V</em> Partner sind, sonst senkrecht. Die so gezeichneten Striche bilden eine Figur, und bei Ordnung 6 gibt es <strong>nur zwei</strong> — bewiesen und durch vollständige Aufzählung erneut überprüft.</p>
+      <div class="deux-figures">
+        <figure>
+          <svg viewBox="0 0 252 252" width="252" height="252" role="img" aria-label="Erste Henkelkreuz-Figur der Ordnung 6" xmlns="http://www.w3.org/2000/svg">
+            <rect x="0" y="0" width="252" height="252" fill="none"/>
+            <line x1="18" y1="18" x2="234" y2="18" stroke="var(--line)" stroke-width="1"/>
+            <line x1="18" y1="18" x2="18" y2="234" stroke="var(--line)" stroke-width="1"/>
+            <line x1="18" y1="54" x2="234" y2="54" stroke="var(--line)" stroke-width="1"/>
+            <line x1="54" y1="18" x2="54" y2="234" stroke="var(--line)" stroke-width="1"/>
+            <line x1="18" y1="90" x2="234" y2="90" stroke="var(--line)" stroke-width="1"/>
+            <line x1="90" y1="18" x2="90" y2="234" stroke="var(--line)" stroke-width="1"/>
+            <line x1="18" y1="126" x2="234" y2="126" stroke="var(--line)" stroke-width="1"/>
+            <line x1="126" y1="18" x2="126" y2="234" stroke="var(--line)" stroke-width="1"/>
+            <line x1="18" y1="162" x2="234" y2="162" stroke="var(--line)" stroke-width="1"/>
+            <line x1="162" y1="18" x2="162" y2="234" stroke="var(--line)" stroke-width="1"/>
+            <line x1="18" y1="198" x2="234" y2="198" stroke="var(--line)" stroke-width="1"/>
+            <line x1="198" y1="18" x2="198" y2="234" stroke="var(--line)" stroke-width="1"/>
+            <line x1="18" y1="234" x2="234" y2="234" stroke="var(--line)" stroke-width="1"/>
+            <line x1="234" y1="18" x2="234" y2="234" stroke="var(--line)" stroke-width="1"/>
+            <circle cx="36" cy="36" r="2.5" fill="var(--dim)"/>
+            <circle cx="216" cy="36" r="2.5" fill="var(--dim)"/>
+            <circle cx="72" cy="72" r="2.5" fill="var(--dim)"/>
+            <circle cx="180" cy="72" r="2.5" fill="var(--dim)"/>
+            <circle cx="108" cy="108" r="2.5" fill="var(--dim)"/>
+            <circle cx="144" cy="108" r="2.5" fill="var(--dim)"/>
+            <circle cx="144" cy="144" r="2.5" fill="var(--dim)"/>
+            <circle cx="108" cy="144" r="2.5" fill="var(--dim)"/>
+            <circle cx="180" cy="180" r="2.5" fill="var(--dim)"/>
+            <circle cx="72" cy="180" r="2.5" fill="var(--dim)"/>
+            <circle cx="216" cy="216" r="2.5" fill="var(--dim)"/>
+            <circle cx="36" cy="216" r="2.5" fill="var(--dim)"/>
+            <line x1="108" y1="36" x2="144" y2="36" stroke="var(--gold)" stroke-width="2.5" stroke-linecap="round"/>
+            <circle cx="108" cy="36" r="4" fill="var(--gold)"/>
+            <circle cx="144" cy="36" r="4" fill="var(--gold)"/>
+            <line x1="36" y1="72" x2="216" y2="72" stroke="var(--gold)" stroke-width="2.5" stroke-linecap="round"/>
+            <circle cx="36" cy="72" r="4" fill="var(--gold)"/>
+            <circle cx="216" cy="72" r="4" fill="var(--gold)"/>
+            <line x1="72" y1="108" x2="180" y2="108" stroke="var(--gold)" stroke-width="2.5" stroke-linecap="round"/>
+            <circle cx="72" cy="108" r="4" fill="var(--gold)"/>
+            <circle cx="180" cy="108" r="4" fill="var(--gold)"/>
+            <line x1="72" y1="144" x2="180" y2="144" stroke="var(--gold)" stroke-width="2.5" stroke-linecap="round"/>
+            <circle cx="72" cy="144" r="4" fill="var(--gold)"/>
+            <circle cx="180" cy="144" r="4" fill="var(--gold)"/>
+            <line x1="36" y1="180" x2="216" y2="180" stroke="var(--gold)" stroke-width="2.5" stroke-linecap="round"/>
+            <circle cx="36" cy="180" r="4" fill="var(--gold)"/>
+            <circle cx="216" cy="180" r="4" fill="var(--gold)"/>
+            <line x1="108" y1="216" x2="144" y2="216" stroke="var(--gold)" stroke-width="2.5" stroke-linecap="round"/>
+            <circle cx="108" cy="216" r="4" fill="var(--gold)"/>
+            <circle cx="144" cy="216" r="4" fill="var(--gold)"/>
+            <line x1="72" y1="36" x2="72" y2="216" stroke="var(--gold)" stroke-width="2.5" stroke-linecap="round"/>
+            <circle cx="72" cy="36" r="4" fill="var(--gold)"/>
+            <circle cx="72" cy="216" r="4" fill="var(--gold)"/>
+            <line x1="180" y1="36" x2="180" y2="216" stroke="var(--gold)" stroke-width="2.5" stroke-linecap="round"/>
+            <circle cx="180" cy="36" r="4" fill="var(--gold)"/>
+            <circle cx="180" cy="216" r="4" fill="var(--gold)"/>
+            <line x1="108" y1="72" x2="108" y2="180" stroke="var(--gold)" stroke-width="2.5" stroke-linecap="round"/>
+            <circle cx="108" cy="72" r="4" fill="var(--gold)"/>
+            <circle cx="108" cy="180" r="4" fill="var(--gold)"/>
+            <line x1="144" y1="72" x2="144" y2="180" stroke="var(--gold)" stroke-width="2.5" stroke-linecap="round"/>
+            <circle cx="144" cy="72" r="4" fill="var(--gold)"/>
+            <circle cx="144" cy="180" r="4" fill="var(--gold)"/>
+            <line x1="36" y1="108" x2="36" y2="144" stroke="var(--gold)" stroke-width="2.5" stroke-linecap="round"/>
+            <circle cx="36" cy="108" r="4" fill="var(--gold)"/>
+            <circle cx="36" cy="144" r="4" fill="var(--gold)"/>
+            <line x1="216" y1="108" x2="216" y2="144" stroke="var(--gold)" stroke-width="2.5" stroke-linecap="round"/>
+            <circle cx="216" cy="108" r="4" fill="var(--gold)"/>
+            <circle cx="216" cy="144" r="4" fill="var(--gold)"/>
+          </svg>
+          <figcaption>Erste Figur</figcaption>
+        </figure>
+        <figure>
+          <svg viewBox="0 0 252 252" width="252" height="252" role="img" aria-label="Zweite Henkelkreuz-Figur der Ordnung 6" xmlns="http://www.w3.org/2000/svg">
+            <rect x="0" y="0" width="252" height="252" fill="none"/>
+            <line x1="18" y1="18" x2="234" y2="18" stroke="var(--line)" stroke-width="1"/>
+            <line x1="18" y1="18" x2="18" y2="234" stroke="var(--line)" stroke-width="1"/>
+            <line x1="18" y1="54" x2="234" y2="54" stroke="var(--line)" stroke-width="1"/>
+            <line x1="54" y1="18" x2="54" y2="234" stroke="var(--line)" stroke-width="1"/>
+            <line x1="18" y1="90" x2="234" y2="90" stroke="var(--line)" stroke-width="1"/>
+            <line x1="90" y1="18" x2="90" y2="234" stroke="var(--line)" stroke-width="1"/>
+            <line x1="18" y1="126" x2="234" y2="126" stroke="var(--line)" stroke-width="1"/>
+            <line x1="126" y1="18" x2="126" y2="234" stroke="var(--line)" stroke-width="1"/>
+            <line x1="18" y1="162" x2="234" y2="162" stroke="var(--line)" stroke-width="1"/>
+            <line x1="162" y1="18" x2="162" y2="234" stroke="var(--line)" stroke-width="1"/>
+            <line x1="18" y1="198" x2="234" y2="198" stroke="var(--line)" stroke-width="1"/>
+            <line x1="198" y1="18" x2="198" y2="234" stroke="var(--line)" stroke-width="1"/>
+            <line x1="18" y1="234" x2="234" y2="234" stroke="var(--line)" stroke-width="1"/>
+            <line x1="234" y1="18" x2="234" y2="234" stroke="var(--line)" stroke-width="1"/>
+            <circle cx="36" cy="36" r="2.5" fill="var(--dim)"/>
+            <circle cx="216" cy="36" r="2.5" fill="var(--dim)"/>
+            <circle cx="72" cy="72" r="2.5" fill="var(--dim)"/>
+            <circle cx="180" cy="72" r="2.5" fill="var(--dim)"/>
+            <circle cx="108" cy="108" r="2.5" fill="var(--dim)"/>
+            <circle cx="144" cy="108" r="2.5" fill="var(--dim)"/>
+            <circle cx="144" cy="144" r="2.5" fill="var(--dim)"/>
+            <circle cx="108" cy="144" r="2.5" fill="var(--dim)"/>
+            <circle cx="180" cy="180" r="2.5" fill="var(--dim)"/>
+            <circle cx="72" cy="180" r="2.5" fill="var(--dim)"/>
+            <circle cx="216" cy="216" r="2.5" fill="var(--dim)"/>
+            <circle cx="36" cy="216" r="2.5" fill="var(--dim)"/>
+            <line x1="72" y1="36" x2="180" y2="36" stroke="var(--gold)" stroke-width="2.5" stroke-linecap="round"/>
+            <circle cx="72" cy="36" r="4" fill="var(--gold)"/>
+            <circle cx="180" cy="36" r="4" fill="var(--gold)"/>
+            <line x1="108" y1="72" x2="144" y2="72" stroke="var(--gold)" stroke-width="2.5" stroke-linecap="round"/>
+            <circle cx="108" cy="72" r="4" fill="var(--gold)"/>
+            <circle cx="144" cy="72" r="4" fill="var(--gold)"/>
+            <line x1="36" y1="108" x2="216" y2="108" stroke="var(--gold)" stroke-width="2.5" stroke-linecap="round"/>
+            <circle cx="36" cy="108" r="4" fill="var(--gold)"/>
+            <circle cx="216" cy="108" r="4" fill="var(--gold)"/>
+            <line x1="36" y1="144" x2="216" y2="144" stroke="var(--gold)" stroke-width="2.5" stroke-linecap="round"/>
+            <circle cx="36" cy="144" r="4" fill="var(--gold)"/>
+            <circle cx="216" cy="144" r="4" fill="var(--gold)"/>
+            <line x1="108" y1="180" x2="144" y2="180" stroke="var(--gold)" stroke-width="2.5" stroke-linecap="round"/>
+            <circle cx="108" cy="180" r="4" fill="var(--gold)"/>
+            <circle cx="144" cy="180" r="4" fill="var(--gold)"/>
+            <line x1="72" y1="216" x2="180" y2="216" stroke="var(--gold)" stroke-width="2.5" stroke-linecap="round"/>
+            <circle cx="72" cy="216" r="4" fill="var(--gold)"/>
+            <circle cx="180" cy="216" r="4" fill="var(--gold)"/>
+            <line x1="108" y1="36" x2="108" y2="216" stroke="var(--gold)" stroke-width="2.5" stroke-linecap="round"/>
+            <circle cx="108" cy="36" r="4" fill="var(--gold)"/>
+            <circle cx="108" cy="216" r="4" fill="var(--gold)"/>
+            <line x1="144" y1="36" x2="144" y2="216" stroke="var(--gold)" stroke-width="2.5" stroke-linecap="round"/>
+            <circle cx="144" cy="36" r="4" fill="var(--gold)"/>
+            <circle cx="144" cy="216" r="4" fill="var(--gold)"/>
+            <line x1="36" y1="72" x2="36" y2="180" stroke="var(--gold)" stroke-width="2.5" stroke-linecap="round"/>
+            <circle cx="36" cy="72" r="4" fill="var(--gold)"/>
+            <circle cx="36" cy="180" r="4" fill="var(--gold)"/>
+            <line x1="216" y1="72" x2="216" y2="180" stroke="var(--gold)" stroke-width="2.5" stroke-linecap="round"/>
+            <circle cx="216" cy="72" r="4" fill="var(--gold)"/>
+            <circle cx="216" cy="180" r="4" fill="var(--gold)"/>
+            <line x1="72" y1="108" x2="72" y2="144" stroke="var(--gold)" stroke-width="2.5" stroke-linecap="round"/>
+            <circle cx="72" cy="108" r="4" fill="var(--gold)"/>
+            <circle cx="72" cy="144" r="4" fill="var(--gold)"/>
+            <line x1="180" y1="108" x2="180" y2="144" stroke="var(--gold)" stroke-width="2.5" stroke-linecap="round"/>
+            <circle cx="180" cy="108" r="4" fill="var(--gold)"/>
+            <circle cx="180" cy="144" r="4" fill="var(--gold)"/>
+          </svg>
+          <figcaption>Zweite Figur</figcaption>
+        </figure>
+      </div>
+      <p>Die beiden sind genau komplementär: Wo die eine einen waagerechten Strich hat, hat die andere einen senkrechten. Das ist keine Spiegelsymmetrie, sondern eine Antinomie — die einzigen zwei Arten, die Bedingungen zu erfüllen, und sie schließen einander Feld für Feld aus. Die grauen Punkte markieren die zwölf Diagonalfelder, die keinen Strich tragen.</p>
+      <p>Jede Zeile trägt genau einen waagerechten Strich und jede Spalte genau einen senkrechten: ungerade Zahlen, wie es die Kriterien verlangen. Genau diese ungerade Parität verbietet die Figur bei den Ordnungen 8, 12, 16 — und erlaubt sie bei 6, 10, 14, 18. Siehe <a href="../even-order-magic-square-construction/" style="color:var(--gold);">die Seite über gerade Ordnungen im Allgemeinen</a>.</p>
+    </div>
+
+    <div class="profile-section">
+      <h2>Wie viele es gibt</h2>
+      <p>Die Zahlen sind exakt und durch vollständige Aufzählung gewonnen, in Python ohne Abhängigkeiten.</p>
+      <table class="tableau-ordres">
+        <caption>Bei Ordnung 6, durch erschöpfende Aufzählung</caption>
+        <tbody>
+          <tr><th>magische Beschriftungen des Protokolls</th><td>18.432</td></tr>
+          <tr><th>davon diejenigen, die die Gleichheit der Zahlen pro Spalte erfüllen</th><td>8.192</td></tr>
+          <tr><th>davon diejenigen, die durch Paritätswechsel parkettieren</th><td>8.192</td></tr>
+          <tr><th>davon diejenigen, die ein Henkelkreuz tragen</th><td>8.192</td></tr>
+          <tr><th>verschiedene Henkelkreuz-Figuren</th><td>2</td></tr>
+        </tbody>
+      </table>
+      <p>Die drei Mengen mit je 8.192 Elementen <strong>stimmen überein</strong>, Element für Element überprüft und nicht bloß in der Mächtigkeit: Bei Ordnung 6 ist die Spaltenbedingung genau das Parkettierungskriterium, und das Henkelkreuz ist seine gezeichnete Form. Bei höheren Ordnungen ist diese Äquivalenz nicht bewiesen. Und 8.192 Beschriftungen tragen nur 2 Figuren: Jede Figur wird von 4.096 Beschriftungen realisiert, eine genau gleiche Aufteilung.</p>
+      <p>Die übrigen 10.240 magischen Beschriftungen sind magisch, ohne ein Kreuz zu tragen: Sie verletzen die Gleichheit der Zahlen pro Spalte, die somit keine Bedingung der Magie ist.</p>
+    </div>
+
+    <div class="profile-section">
+      <h2>Was die klassischen Methoden tun</h2>
+      <p>Die Ordnung 6 ist die kleinste <em>einfach gerade</em> Ordnung — gerade, aber nicht durch 4 teilbar — und gilt als der schwierige Fall. Die bekannten Methoden sind Verfahren:</p>
+      <h3>LUX (Conway)</h3>
+      <p>Man baut ein ungerades Quadrat der Ordnung 3 und ersetzt dann jedes Feld je nach seiner Lage durch einen 2 × 2-Block vom Typ L, U oder X. Das funktioniert, aber man muss es ausführen: Nichts gibt den Wert eines Feldes aus seinen Koordinaten.</p>
+      <h3>Strachey</h3>
+      <p>Man teilt das Quadrat in vier Quadranten der Ordnung 3, füllt sie nach der Methode der ungeraden Ordnung und vertauscht dann bestimmte Spalten zwischen den Quadranten. Dieselbe Bemerkung: eine Folge von Operationen, mit Sonderfällen in den mittleren Zeilen.</p>
+      <h3>Die Mustermethode</h3>
+      <p>Mit nur zwei Klassen ist sie wohlbekannt und gut formalisiert und liefert tatsächlich eine echte punktweise Formel — aber sie ist nur für <em>doppelt</em> gerade Ordnungen dokumentiert, 4, 8, 12. Der Übergang zu vier Klassen schließt die Ordnung 6 auf.</p>
+      <p>Der praktische Unterschied: Um hier das Feld (4, 2) zu kennen, liest man seine Klasse und wendet die Formel an. Die anderen fünfunddreißig werden nicht gebraucht.</p>
+    </div>
+
+    <div class="profile-section">
+      <h2>Code und Daten</h2>
+      <p>Alles lässt sich ohne Installation in reinem Python überprüfen:</p>
+      <pre tabindex="0"><code>python tools/compte_etiquetages.py --ordre 6   # die 18.432
+python tools/enum6.py                          # die 8.192, die parkettieren
+python tools/croix_auto.py --ordre 6           # die dreifache Äquivalenz
+python tools/construction.py --toutes          # die 2 Figuren, konstruiert</code></pre>
+      <p>Die Skripte, die Daten und die Vertrauenskarte — jede Aussage nach ihrem Status klassifiziert — liegen im <a href="https://github.com/anibaledel/livreedhermes" style="color:var(--dim);">Code-Repositorium</a>. Der Korpus aus 256 Beschriftungen der Ordnung 6, aus dem all dies stammt, ist auf Tafel 047 der Abhandlung angegeben, <a href="https://doi.org/10.5281/zenodo.22722485" style="color:var(--dim);">doi:10.5281/zenodo.22722485</a>.</p>
+    </div>
+
+    <p class="profile-sources">Siehe auch: <a href="../even-order-magic-square-construction/" style="color:var(--gold);">magische Quadrate gerader Ordnung im Allgemeinen</a>, <a href="../works/" style="color:var(--gold);">die zeitgestempelten Ablagen</a>.</p>
+  </div>
+</main>
+<!-- @main:end -->
+</div>
+<script src="../../assets/share-widget.js"></script>
+<script src="../../assets/soutien-gate.js"></script>
+<!-- @navtiles:start — engendré depuis scripts/nav-tiles.js, ne pas éditer ici (voir scripts/build-header.js) -->
+<div class="note">
+    <div class="nav-tiles nav-tiles-accueil nav-fixes">
+      <a class="nav-tile" href="../../de/"><img class="nav-tile-icon" src="../../assets/nav-icons/accueil.png" alt="" width="72" height="72" loading="lazy"><span class="nav-tile-body"><span class="nav-tile-label">Startseite</span><span class="nav-tile-excerpt">Das Buch, seine Tafeln und alle Werkzeuge.</span></span></a>
+      <a class="nav-tile" href="../../articles.html" hreflang="fr"><img class="nav-tile-icon" src="../../assets/nav-icons/articles.png" alt="" width="72" height="72" loading="lazy"><span class="nav-tile-body"><span class="nav-tile-label">Artikel <span class="lien-langue">(auf Französisch)</span></span><span class="nav-tile-excerpt">Überlegungen und Forschung rund um La Livrée d'Hermès.</span></span></a>
+    </div>
+
+    <div class="footer-caduceus">
+      <picture><source srcset="../../assets/logo-caducee-fixe.png" media="(prefers-reduced-motion: reduce)"><img src="../../assets/logo-caducee.gif" alt="La Livrée d'Hermès" width="420" height="594" loading="lazy"></picture>
+    </div>
+    <a class="site-nav-btn" href="https://anibal-amiot.com/de/support/" style="display:inline-block; margin:14px 0;" title="Unterstützen Sie La Livrée d'Hermès zu einem Preis Ihrer Wahl: Alles ist frei unter CC BY-NC 4.0; Ihre Unterstützung finanziert die Fortsetzung des Projekts.">Das Projekt unterstützen</a>
+
+    <nav class="nav-categories" aria-label="Seiten der Website">
+      <details class="nav-cat">
+        <summary><span class="nav-cat-titre">Galerien</span><span class="nav-cat-nombre">3</span></summary>
+        <ul>
+          <li><a href="../../de/animations/"><span class="nav-cat-label">Animationsgalerie</span><span class="nav-cat-texte">Die Animationen der Hintergrundkollektionen in sechs Gruppen: ansehen, in der Vorschau prüfen und als MP4 herunterladen.</span></a></li>
+          <li><a href="../../de/two-colour-gallery/"><span class="nav-cat-label">Zweifarbige Galerie</span><span class="nav-cat-texte">142 zweifarbige Muster, von den Achsen erzeugt und auf dem Würfel geschlossen — Lesekörnung, Parkettierung, Export.</span></a></li>
+          <li><a href="../../de/three-colour-gallery/"><span class="nav-cat-label">Dreifarbige Galerie</span><span class="nav-cat-texte">Vereinheitlichte Muster, durch Mischen von Tönen erzeugt — wählen Sie ein Motiv, um seine Parkettierung zu sehen.</span></a></li>
+        </ul>
+      </details>
+      <details class="nav-cat">
+        <summary><span class="nav-cat-titre">Animationen</span><span class="nav-cat-nombre">3</span></summary>
+        <ul>
+          <li><a href="../../de/animations/"><span class="nav-cat-label">Animationsgalerie</span><span class="nav-cat-texte">Die Animationen der Hintergrundkollektionen in sechs Gruppen: ansehen, in der Vorschau prüfen und als MP4 herunterladen.</span></a></li>
+          <li><a href="../../de/wallpapers/"><span class="nav-cat-label">Umzug</span><span class="nav-cat-texte">Der Umzug reiht die Muster im Vollbild aneinander, im Rhythmus des Klangs oder mit einstellbarem Timer: Kategorie wählen, dann starten.</span></a></li>
+          <li><a href="../../de/see-your-music/"><span class="nav-cat-label">Die eigene Musik sehen</span><span class="nav-cat-texte">Wählen Sie ein Stück, eine Datei oder das Mikrofon: Die Seite sucht das Muster von La Livrée d’Hermès, dessen Spektrum dem des Klangs am nächsten kommt.</span></a></li>
+        </ul>
+      </details>
+      <details class="nav-cat">
+        <summary><span class="nav-cat-titre">Ziehungen und Drucke</span><span class="nav-cat-nombre">4</span></summary>
+        <ul>
+          <li><a href="../../de/i-ging-orakel/"><span class="nav-cat-label">Yijing-Ziehung</span><span class="nav-cat-texte">Ziehen Sie zufällig ein Hexagramm und entdecken Sie sein Quadrat, oder durchstöbern Sie das Schachbrett der 64 Wandlungen.</span></a></li>
+          <li><a href="../../de/360-layers/"><span class="nav-cat-label">360 Schichten</span><span class="nav-cat-texte">Ziehen Sie druckfertige Schichten und laden Sie sie herunter.</span></a></li>
+          <li><a href="../../de/downloads/"><span class="nav-cat-label">SVG-Muster</span><span class="nav-cat-texte">Laden Sie die Druckschichten in 4 Kategorien von Strichkombinationen als SVG herunter.</span></a></li>
+          <li><a href="../../de/hexagramme/"><span class="nav-cat-label">Hexagramme</span><span class="nav-cat-texte">Die 64 Hexagramme des Yijing: Urteil, Trigramme und magisches Quadrat zu jedem.</span></a></li>
+        </ul>
+      </details>
+      <details class="nav-cat">
+        <summary><span class="nav-cat-titre">Kreativwerkzeuge</span><span class="nav-cat-nombre">8</span></summary>
+        <ul>
+          <li><a href="../../de/create-a-pattern/"><span class="nav-cat-label">Ein Muster erstellen</span><span class="nav-cat-texte">Setzen Sie Ihre eigenen Textilmuster aus den 60 Bildern des Yijing zusammen.</span></a></li>
+          <li><a href="../../de/two-colour-patterns/"><span class="nav-cat-label">Zweifarbige Muster</span><span class="nav-cat-texte">Setzen Sie eine 12×12-Zelle zusammen, sechs Ebenen, jede mit eigener Familie und Tönung.</span></a></li>
+          <li><a href="../../creation-bicolore-v2.html" hreflang="fr"><span class="nav-cat-label">Zweifarbige Muster v2 <span class="lien-langue">(auf Französisch)</span></span><span class="nav-cat-texte">Die zweite Diagonalteilung (YA/AY), Vokabular und Halbverschiebungsstatus — neben dem Werkzeug v1.</span></a></li>
+          <li><a href="../../de/encoder/"><span class="nav-cat-label">Kodierer</span><span class="nav-cat-texte">Geometrische steganographische Kodierung mit doppeltem Referenten, Henkelkreuz und Jacquard.</span></a></li>
+          <li><a href="../../carter-demo.html" hreflang="fr"><span class="nav-cat-label">Carter Random <span class="lien-langue">(auf Französisch)</span></span><span class="nav-cat-texte">Interaktive Demo: das Gitter und die aus dem Schlüssel abgeleiteten Referenten.</span></a></li>
+          <li><a href="../../de/unified-patterns/"><span class="nav-cat-label">Unified Patterns</span><span class="nav-cat-texte">Die 64 Hexagramm-Muster, anpassbar und in hoher Auflösung herunterladbar.</span></a></li>
+          <li><a href="../../de/chladni/"><span class="nav-cat-label">Kymatik</span><span class="nav-cat-texte">Die Parkettierung, deren Raumfrequenz dem Klang, den Sie erzeugen, am nächsten kommt.</span></a></li>
+          <li><a href="../../de/tools/"><span class="nav-cat-label">Werkzeuge</span><span class="nav-cat-texte">Alle interaktiven Werkzeuge der Website an einem Ort.</span></a></li>
+        </ul>
+      </details>
+      <details class="nav-cat">
+        <summary><span class="nav-cat-titre">Über das Projekt</span><span class="nav-cat-nombre">8</span></summary>
+        <ul>
+          <li><a href="../../de/book/"><span class="nav-cat-label">Die Abhandlung</span><span class="nav-cat-texte">Die Abhandlung und ihre übersetzten Ausgaben, die Hexagramme und das Lexikon.</span></a></li>
+          <li><a href="../../de/about/"><span class="nav-cat-label">Über uns</span><span class="nav-cat-texte">Der Autor und sein Buch, an der Kreuzung von Philosophie, Mathematik und angewandter Wissenschaft.</span></a></li>
+          <li><a href="../../de/lexicon/"><span class="nav-cat-label">Lexikon</span><span class="nav-cat-texte">Zehn Schlüsselbegriffe zum Verständnis von La Livrée d'Hermès.</span></a></li>
+          <li><a href="../../de/documentary-profile/"><span class="nav-cat-label">Dokumentationsprofil</span><span class="nav-cat-texte">Patente und 63 beim INPI eingetragene Geschmacksmuster, die die Quadrate der Ordnung 12 abdecken.</span></a></li>
+          <li><a href="../../de/contact/"><span class="nav-cat-label">Kontakt</span><span class="nav-cat-texte">Kontaktieren Sie den Autor für ein Projekt oder einen Auftrag für Muster und Textildrucke.</span></a></li>
+          <li><a href="../../de/support/"><span class="nav-cat-label">Unterstützen</span><span class="nav-cat-texte">Unterstützen Sie La Livrée d'Hermès zu einem Preis Ihrer Wahl: Die Website und ihre Inhalte bleiben frei.</span></a></li>
+          <li><a href="../../de/figures-and-sources/"><span class="nav-cat-label">Zahlen und Quellen</span><span class="nav-cat-texte">Jede Zahl der Website, das Skript, das sie reproduziert, und die Zeile, die es ausgibt.</span></a></li>
+          <li><a href="../../de/works/"><span class="nav-cat-label">Arbeiten</span><span class="nav-cat-texte">Hinterlegungen, Code und eingereichte Beiträge, jeweils mit Zeitstempel und offen zugänglich.</span></a></li>
+        </ul>
+      </details>
+    </nav>
+
+    <div class="center-logo-slot center-logo-slot-bottom">
+      <picture><source srcset="../../assets/logo-static-fixe.png" media="(prefers-reduced-motion: reduce)"><img src="../../assets/logo-static.gif" alt="La Livrée d'Hermès" width="176" height="176" loading="lazy"></picture>
+    </div>
+
+    <div class="credit-line">
+      <span>© <span id="credit-year">2026</span> Anibal Edelberto Amiot — CC BY-NC 4.0</span>
+      <span class="credit-sep">·</span>
+      <span>In Zusammenarbeit mit Claude entstanden</span>
+    </div>
+
+    <div class="footer-title-logo">
+      <img src="../../assets/title-logo-footer.png" alt="La Livrée d'Hermès" width="264" height="65" loading="lazy">
+    </div>
+  </div>
+<!-- @navtiles:end -->
+<!-- @footer:start — engendré depuis includes/, ne pas éditer ici (voir scripts/build-header.js) -->
+<footer class="site-footer">
+  <nav class="site-footer-nav" aria-label="Fußzeile">
+    <a href="../../de/">Startseite</a>
+    <a href="../../de/book/">Die Abhandlung</a>
+    <a href="../../de/lexicon/">Lexikon</a>
+    <a href="../../de/works/">Arbeiten</a>
+    <a href="../../research/" hreflang="en">Stand der Arbeiten (auf Englisch)</a>
+    <a href="../../de/tools/">Werkzeuge</a>
+    <a href="../../de/hexagramme/">Hexagramme</a>
+    <a href="../../motifs/" hreflang="en">Muster (auf Englisch)</a>
+    <a href="../../de/about/">Über den Autor</a>
+    <a href="../../de/documentary-profile/">Dokumentationsprofil</a>
+    <a href="../../de/contact/">Kontakt</a>
+    <a href="../../de/support/">Das Projekt unterstützen</a>
+    <a href="../../de/search/">Suche</a>
+  </nav>
+  <p class="site-footer-agents">
+    <a href="https://anibal-amiot.com/llms.txt">llms.txt</a>
+    · <a href="https://anibal-amiot.com/sitemap.xml">sitemap.xml</a>
+    · <a href="https://anibal-amiot.com/robots.txt">robots.txt</a>
+    · <a href="https://anibal-amiot.com/de/figures-and-sources/">de/figures-and-sources/</a>
+    · <a href="https://anibal-amiot.com/de/works/">de/works/</a>
+    · <a href="https://anibal-amiot.com/de/lexicon/">de/lexicon/</a>
+    · <a href="https://anibal-amiot.com/pour-les-agents.html" hreflang="fr">pour-les-agents.html</a> (FR)
+  </p>
+  <p class="site-footer-licence">
+    Inhalte unter <a href="https://creativecommons.org/licenses/by-nc/4.0/" rel="license noopener" target="_blank">CC BY-NC 4.0</a>
+    · Code unter AGPL v3, kommerzielle Lizenz auf Anfrage
+    · <a href="https://doi.org/10.5281/zenodo.22722485" rel="noopener" target="_blank">DOI 10.5281/zenodo.22722485</a>
+    · Übersetzung durch KI erstellt — Korrekturen bitte über die <a href="../../de/contact/">Kontaktseite</a> (auf Französisch) melden
+    · <a href="../../licences.html" hreflang="fr">Lizenzen (auf Französisch)</a>
+  </p>
+</footer>
+<!-- @footer:end -->
+</body>
+</html>

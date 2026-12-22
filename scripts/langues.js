@@ -257,6 +257,13 @@ LANGUES.hi.pages['arithmogeometrie'] = 'hi/arithmogeometry/';
 LANGUES.hi.pages['carre-magique-ordre-6'] = 'hi/order-6-magic-square/';
 LANGUES.hi.pages['carres-magiques-ordre-pair'] = 'hi/even-order-magic-square-construction/';
 
+// Les petites pages en allemand (lot 3e, 2026-12-22) : mêmes slugs que les pages anglaises.
+LANGUES.de.pages['a-propos'] = 'de/about/';
+LANGUES.de.pages['recherche'] = 'de/search/';
+LANGUES.de.pages['arithmogeometrie'] = 'de/arithmogeometry/';
+LANGUES.de.pages['carre-magique-ordre-6'] = 'de/order-6-magic-square/';
+LANGUES.de.pages['carres-magiques-ordre-pair'] = 'de/even-order-magic-square-construction/';
+
 // La valeur hreflang (et <html lang>) d'un code de langue.
 const hreflangDeCode = (lang) => LANGUES[lang].hreflang || lang;
 
