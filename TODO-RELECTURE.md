@@ -1600,3 +1600,13 @@ Textes nouveaux, traduction automatique du français et de l'anglais, **à relir
 - Pas encore : la liste des articles (`articles.html`), faute d'article traduit en russe.
 - Glossaire retenu (docs/terminologie-fr-en-es-th.md) : магический квадрат, солнечный квадрат, крест с петлёй, арифмогеометрия, слой, узор, жаккардовый станок, И цзин ; le titre « La Livrée d'Hermès » reste en français. « Strachey » est rendu « Стрейчи » dans les questions du JSON-LD et reste « Strachey » dans les titres de section.
 - La page de confidentialité affiche, comme ses versions fr, en, pt et zh, le courriel de l'auteur (champ `contact` de `data/confidentialite.json`) : à retirer de toutes les langues à la fois si Anibal le décide.
+
+## 22 décembre 2026 : hindi, les petites pages (lot 3d)
+
+Textes nouveaux, traduction automatique du français et de l'anglais, **à relire par un lecteur natif** :
+
+- Pages écrites à la main depuis les pages anglaises (mêmes adresses) : `hi/about/`, `hi/arithmogeometry/`, `hi/order-6-magic-square/`, `hi/even-order-magic-square-construction/`.
+- Pages engendrées depuis leurs données : `hi/pattern-scales/` (`data/gammes.json`, clé `hi`), `hi/privacy-see-your-music/` (`data/confidentialite.json`, clé `hi`) ; `hi/search/` (page de recherche, interface Pagefind).
+- Pas encore : la liste des articles (`articles.html`), faute d'article traduit en hindi.
+- Glossaire retenu (docs/terminologie-fr-en-es-th.md) : जादुई वर्ग, सौर वर्ग, अंख क्रॉस, पैटर्न, अंकज्यामिति, अर्ध-विस्थापन, परत, ई चिंग ; le titre « La Livrée d'Hermès » reste en français.
+- La page de confidentialité affiche, comme ses versions fr, en, pt, zh et ru, le courriel de l'auteur (champ `contact` de `data/confidentialite.json`) : à retirer de toutes les langues à la fois si Anibal le décide.

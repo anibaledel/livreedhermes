@@ -1,0 +1,630 @@
+<!DOCTYPE html>
+<html lang="hi">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>क्रम-6 का जादुई वर्ग: ज्यामितीय निर्माण, योग 111 और अंख क्रॉस | Anibal Amiot</title>
+<meta name="description" content="क्रम-6 के जादुई वर्ग का योग 111 होता है। खाना-दर-खाना निर्माण, एक पूर्ण उदाहरण, दो अंख क्रॉस, 18,432 अंकनों में से 8,192 जो टाइल करते हैं।">
+<meta property="og:title" content="क्रम-6 का जादुई वर्ग: ज्यामितीय निर्माण, योग 111 और अंख क्रॉस | Anibal Amiot">
+<meta property="og:description" content="क्रम-6 के जादुई वर्ग का योग 111 होता है। खाना-दर-खाना निर्माण, एक पूर्ण उदाहरण, दो अंख क्रॉस, 18,432 अंकनों में से 8,192 जो टाइल करते हैं।">
+<meta property="og:image" content="https://anibal-amiot.com/assets/og_image_anibal_amiot.png">
+<meta property="og:url" content="https://anibal-amiot.com/hi/order-6-magic-square/">
+<meta property="og:type" content="website">
+<meta property="og:locale" content="hi_IN">
+<link rel="canonical" href="https://anibal-amiot.com/hi/order-6-magic-square/">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="क्रम-6 का जादुई वर्ग: ज्यामितीय निर्माण, योग 111 और अंख क्रॉस | Anibal Amiot">
+<meta name="twitter:description" content="क्रम-6 के जादुई वर्ग का योग 111 होता है। खाना-दर-खाना निर्माण, एक पूर्ण उदाहरण, दो अंख क्रॉस, 18,432 अंकनों में से 8,192 जो टाइल करते हैं।">
+<meta name="twitter:image" content="https://anibal-amiot.com/assets/og_image_anibal_amiot.png">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "Article",
+      "@id": "https://anibal-amiot.com/hi/order-6-magic-square/#article",
+      "url": "https://anibal-amiot.com/hi/order-6-magic-square/",
+      "headline": "क्रम-6 का जादुई वर्ग: ज्यामितीय निर्माण, योग 111 और अंख क्रॉस",
+      "inLanguage": "hi",
+      "author": {
+        "@id": "https://anibal-amiot.com/a-propos.html#anibal-amiot"
+      },
+      "about": [
+        {
+          "@type": "Thing",
+          "name": "क्रम-6 का जादुई वर्ग"
+        },
+        {
+          "@type": "Thing",
+          "name": "जादुई वर्ग"
+        },
+        {
+          "@type": "Thing",
+          "name": "अंख क्रॉस"
+        }
+      ],
+      "isBasedOn": {
+        "@id": "https://doi.org/10.5281/zenodo.22722485"
+      },
+      "license": "https://creativecommons.org/licenses/by-nc/4.0/"
+    },
+    {
+      "@type": "Person",
+      "@id": "https://anibal-amiot.com/a-propos.html#anibal-amiot",
+      "name": "Anibal Edelberto Amiot",
+      "sameAs": [
+        "https://www.wikidata.org/wiki/Q141191562",
+        "https://orcid.org/0009-0002-6414-9448"
+      ]
+    },
+    {
+      "@type": "FAQPage",
+      "@id": "https://anibal-amiot.com/hi/order-6-magic-square/#faq",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "क्रम-6 के जादुई वर्ग का योग 111 क्यों होता है?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "1 से 36 तक की संख्याओं का कुल योग 36 x 37 / 2 = 666 है, और समान योग वाली छह पंक्तियाँ उसे बाँटती हैं: 666 / 6 = 111। सामान्यतः M = n(n^2+1)/2।"
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "क्रम 6 पर अंख क्रॉस की कितनी आकृतियाँ हैं?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "ठीक दो, और वे पूरक हैं: जहाँ एक में क्षैतिज रेखा है, वहाँ दूसरी में ऊर्ध्वाधर। 8,192 जादुई अंकन उन्हें वहन करते हैं, प्रत्येक के लिए 4,096।"
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "यह पद्धति LUX या Strachey से कैसे भिन्न है?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "LUX और Strachey प्रक्रियाएँ हैं: उन्हें चलाना पड़ता है। यहाँ किसी खाने का मान उसके निर्देशांक और उसके वर्ग से निकलता है, अन्य खानों के बिना।"
+          }
+        }
+      ]
+    }
+  ]
+}
+</script>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "BreadcrumbList",
+  "itemListElement": [
+    { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://anibal-amiot.com/en/" },
+    { "@type": "ListItem", "position": 2, "name": "Research deposits", "item": "https://anibal-amiot.com/en/works/" }
+  ]
+}
+</script>
+<style>
+  *{box-sizing:border-box;}
+  html{ overflow-x:hidden; }
+  body{
+    margin:0; background:var(--bg); color:var(--white);
+    min-height:100vh;
+    overflow-x:hidden;
+  }
+  img, canvas, svg{ max-width:100%; }
+  .wrap{ max-width:1120px; margin:0 auto; padding:32px 24px 64px; }
+  header{ text-align:center; margin-bottom:28px; border-bottom:1px solid var(--line); padding-bottom:20px; }
+  header h1{ font-weight:400; font-size:28px; letter-spacing:.05em; margin:8px 0 4px; }
+  header p{ color:var(--dim); font-size:12px; margin:0 0 20px; }
+
+  /* ---------- contenu travaux ---------- */
+  .profile-body{ padding:24px 0 8px; }
+  .profile-intro{
+    max-width:64ch; margin:0 auto 34px; color:var(--dim);
+    font-size:15px; line-height:1.8; text-align:center;
+  }
+  .profile-section{ max-width:64ch; margin:0 auto 34px; }
+  .profile-section h2{
+    font-size:12px; letter-spacing:.14em; text-transform:uppercase; color:var(--gold);
+    font-weight:400; margin:0 0 16px; padding-bottom:8px; border-bottom:1px solid var(--line);
+  }
+  .travaux-list{ list-style:none; padding:0; margin:0; }
+  .travaux-list li{ padding:14px 0; border-top:1px solid var(--line); }
+  .travaux-list li:first-child{ border-top:none; }
+  .travaux-list cite{ font-style:normal; color:var(--white); display:block; margin-bottom:4px; font-size:14px; line-height:1.5; }
+  .travaux-list p.travaux-desc{ color:var(--dim); font-size:12.5px; line-height:1.6; margin:0 0 6px; }
+  .travaux-list a{ color:var(--gold); text-decoration:none; font-size:12.5px; }
+  .travaux-list a:hover{ text-decoration:underline; }
+  .travaux-list span.travaux-meta{ display:block; color:var(--dim); font-size:11px; margin-top:4px; letter-spacing:.02em; }
+  .travaux-list span.travaux-toutes{ color:var(--dim); font-size:11px; }
+  .profile-sources{ color:var(--dim); font-size:11px; margin-top:18px; text-align:center; }
+
+  /* ---------- pied de page (identique aux autres pages) ---------- */
+  .note{ margin-top:60px; padding-top:24px; border-top:1px solid var(--line); text-align:center; }
+  .credit-line{
+    display:flex; align-items:center; justify-content:center; gap:10px; flex-wrap:wrap;
+    font-size:10px; color:var(--dim); margin-top:10px;
+  }
+  .credit-line .credit-sep{ opacity:.5; }
+  .site-nav-row{
+    display:flex; align-items:center; justify-content:center; gap:10px; flex-wrap:wrap;
+    margin-top:6px; }
+  .site-nav-btn{
+    border:1px solid var(--line-strong); background:transparent; color:var(--dim);
+    font-size:10.5px; letter-spacing:.08em; text-transform:uppercase; padding:9px 16px;
+    cursor:pointer; text-decoration:none; transition:border-color .12s ease, color .12s ease;
+  }
+  .site-nav-btn:not(.disabled):hover{ border-color:var(--gold); color:var(--gold); }
+  .center-logo-slot{ display:flex; justify-content:center; margin:26px 0; }
+  .center-logo-slot img{ width:60px; height:60px; opacity:.9; }
+  .footer-title-logo{ display:flex; justify-content:center; margin:22px 0 4px; }
+  .footer-title-logo img{ width:220px; max-width:70%; height:auto; opacity:.85; }
+  .footer-caduceus{ display:flex; justify-content:center; margin:24px 0; }
+  .footer-caduceus img{ height:clamp(240px, 21vw + 78px, 355.56px); width:auto; opacity:.9; }
+  @media (max-width:768px){ .footer-caduceus img{ height:170px; } }
+
+  @media (max-width:768px){
+    .wrap{ padding:20px 16px 48px; }
+    header{ margin-bottom:20px; padding-bottom:16px; }
+    header h1{ font-size:22px; }
+    .site-nav-btn{ padding:11px 16px; }
+  }
+  @media (max-width:480px){
+    header h1{ font-size:19px; letter-spacing:.02em; }
+    header p{ font-size:14px; }
+    .profile-intro{ font-size:14.5px; }
+  }
+  /* ---------- ajouts : page carrés magiques d'ordre pair ---------- */
+  .profile-section h3{
+    font-size:13px; letter-spacing:.06em; color:var(--white);
+    font-weight:400; margin:22px 0 8px;
+  }
+  .profile-section p{ color:var(--dim); font-size:14px; line-height:1.8; margin:0 0 14px; }
+  .profile-section em{ font-style:italic; color:var(--white); }
+  .profile-section strong{ font-weight:400; color:var(--gold); }
+  p.formule{
+    text-align:center; color:var(--white); font-size:14px; line-height:2;
+    margin:18px 0; padding:14px 16px;
+    border-top:1px solid var(--line); border-bottom:1px solid var(--line);
+  }
+  .profile-section pre{
+    overflow-x:auto; margin:16px 0; padding:14px 16px;
+    border:1px solid var(--line); background:rgba(0,0,0,.18);
+  }
+  .profile-section pre code{
+    font-family:ui-monospace,SFMono-Regular,Menlo,Consolas,monospace;
+    font-size:12.5px; line-height:1.9; color:var(--dim); white-space:pre;
+  }
+  table.tableau-ordres{
+    width:100%; border-collapse:collapse; margin:18px 0; font-size:13px;
+  }
+  table.tableau-ordres caption{
+    caption-side:top; text-align:left; color:var(--gold);
+    font-size:11px; letter-spacing:.12em; text-transform:uppercase; padding-bottom:8px;
+  }
+  table.tableau-ordres th, table.tableau-ordres td{
+    border:1px solid var(--line); padding:7px 9px; text-align:center;
+    color:var(--dim); font-weight:400;
+  }
+  table.tableau-ordres thead th{ color:var(--white); }
+  table.tableau-ordres tbody th{ color:var(--gold); text-align:left; }
+
+  /* ---------- carré affiché et figures ---------- */
+  table.carre-magique{
+    border-collapse:collapse; margin:18px auto; font-size:13px;
+  }
+  table.carre-magique caption{
+    caption-side:top; text-align:center; color:var(--gold);
+    font-size:11px; letter-spacing:.12em; text-transform:uppercase; padding-bottom:10px;
+  }
+  table.carre-magique td{
+    border:1px solid var(--line); width:46px; height:46px; text-align:center;
+    vertical-align:middle; color:var(--white); position:relative; padding:0;
+  }
+  table.carre-magique td span{
+    display:block; font-size:9px; letter-spacing:.08em; color:var(--gold); margin-top:1px;
+  }
+  .deux-figures{
+    display:flex; flex-wrap:wrap; gap:24px; justify-content:center; margin:22px 0;
+  }
+  .deux-figures figure{ margin:0; text-align:center; }
+  .deux-figures figcaption{
+    color:var(--dim); font-size:11px; letter-spacing:.1em;
+    text-transform:uppercase; margin-top:8px;
+  }
+</style>
+<link rel="stylesheet" href="../../assets/fonts/barlow-semi-condensed/barlow-semi-condensed.css">
+<link rel="stylesheet" href="../../style.css">
+<link rel="stylesheet" href="../../assets/fonts.css">
+<link rel="stylesheet" href="../../assets/breadcrumb.css">
+<link rel="stylesheet" href="../../assets/atalanta-bg.css">
+<!-- @head-icons:start — engendré depuis includes/, ne pas éditer ici (voir scripts/build-header.js) -->
+<link rel="icon" href="../../favicon.ico" sizes="32x32">
+<link rel="icon" type="image/png" href="../../assets/favicon-32.png" sizes="32x32">
+<link rel="apple-touch-icon" href="../../assets/apple-touch-icon.png">
+<link rel="preload" href="../../assets/fonts/barlow-semi-condensed/barlow-semi-condensed-latin-300-normal.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="../../assets/fonts/barlow-semi-condensed/barlow-semi-condensed-latin-400-normal.woff2" as="font" type="font/woff2" crossorigin>
+<!-- @head-icons:end -->
+<!-- @hreflang:start — engendré depuis scripts/langues.js, ne pas éditer ici (voir scripts/build-header.js) -->
+<link rel="alternate" hreflang="fr" href="https://anibal-amiot.com/carre-magique-ordre-6.html">
+<link rel="alternate" hreflang="en" href="https://anibal-amiot.com/en/order-6-magic-square/">
+<link rel="alternate" hreflang="zh-Hans" href="https://anibal-amiot.com/zh/order-6-magic-square/">
+<link rel="alternate" hreflang="ru" href="https://anibal-amiot.com/ru/order-6-magic-square/">
+<link rel="alternate" hreflang="pt-PT" href="https://anibal-amiot.com/pt/order-6-magic-square/">
+<link rel="alternate" hreflang="hi" href="https://anibal-amiot.com/hi/order-6-magic-square/">
+<link rel="alternate" hreflang="x-default" href="https://anibal-amiot.com/en/order-6-magic-square/">
+<!-- @hreflang:end -->
+</head>
+<body>
+<div class="wrap">
+<!-- @header:start — engendré depuis includes/, ne pas éditer ici (voir scripts/build-header.js) -->
+<a class="skip-link" href="#contenu" style="position:absolute;left:-9999px;">सामग्री पर जाएँ</a>
+<header class="site-header">
+  <img src="../../assets/title-logo-footer.png" alt="La Livrée d'Hermès" width="264" height="65" style="width:264px;max-width:80%;height:auto;display:block;margin:0 auto 10px;">
+</header>
+<p class="site-libre"><a href="../../licences.html" hreflang="fr">मुक्त और पूर्ण पहुँच — इस साइट पर कुछ भी बेचा नहीं जाता — लाइसेंस CC BY-NC 4.0 (फ़्रेंच में)</a></p>
+<p class="other-langs trad-auto" lang="hi">मशीनी अनुवाद, समीक्षा जारी है।</p>
+<!-- @header:end -->
+<!-- @main:start -->
+<main id="contenu">
+  <div class="atalanta-zone" style="--atalanta-plate:url(/assets/atalanta/plate-37-profil.avif);">
+  <header class="atalanta-block" style="padding:32px 24px;">
+    <span class="corner tl"></span><span class="corner tr"></span><span class="corner bl"></span><span class="corner br"></span>
+    <span class="corner2 tl2"></span><span class="corner2 tr2"></span><span class="corner2 bl2"></span><span class="corner2 br2"></span>
+    <nav class="breadcrumb" aria-label="नेविगेशन पथ">
+      <a href="https://anibal-amiot.com/hi/">मुखपृष्ठ</a><span class="sep">/</span><span aria-current="page">क्रम-6 का जादुई वर्ग</span>
+    </nav>
+    <h1>क्रम-6 का जादुई वर्ग</h1>
+    <p>ज्यामितीय निर्माण, योग 111 और अंख क्रॉस</p>
+<!-- @langues:start — engendré depuis scripts/langues.js, ne pas éditer ici (voir scripts/build-header.js) -->
+<link rel="preload" href="../../assets/fonts/libelles/libelles-zh.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="../../assets/fonts/libelles/libelles-ja.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="../../assets/fonts/libelles/libelles-th.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="../../assets/fonts/libelles/libelles-ru.woff2" as="font" type="font/woff2" crossorigin>
+<p class="other-langs">अन्य भाषाएँ: <a href="https://anibal-amiot.com/carre-magique-ordre-6.html" lang="fr">Français</a> · <a href="https://anibal-amiot.com/en/order-6-magic-square/" lang="en">English</a> · <a href="https://anibal-amiot.com/zh/order-6-magic-square/" lang="zh-Hans">简体中文</a> · <a href="https://anibal-amiot.com/ru/order-6-magic-square/" lang="ru">Русский</a> · <a href="https://anibal-amiot.com/pt/order-6-magic-square/" lang="pt-PT">Português</a></p>
+<!-- @langues:end -->
+  </header>
+  </div>
+
+  <div class="profile-body">
+    <p class="profile-intro">क्रम-6 का जादुई वर्ग 1 से 36 तक की संख्याओं को 6 × 6 के ग्रिड में इस तरह रखता है कि हर पंक्ति, हर स्तंभ और दोनों विकर्णों का योग <strong>111</strong> हो। यहाँ दिखाई गई पद्धति उसे <strong>खाना-दर-खाना</strong> बनाती है: किसी खाने का मान उसके निर्देशांक से निकलता है, बाक़ी को भरे बिना।</p>
+
+    <div class="profile-section">
+      <h2>योग 111 क्यों है</h2>
+      <p>1 से 36 तक की छत्तीस संख्याओं का कुल योग 36 × 37 / 2 = 666 है। समान योग वाली छह पंक्तियाँ इस कुल को बाँटती हैं, इसलिए हर पंक्ति 666 / 6 = <strong>111</strong> है। सामान्यतः क्रम-<em>n</em> के वर्ग का जादुई स्थिरांक <em>M</em> = <em>n</em>(<em>n</em>²+1)/2 है: क्रम 3 पर 15, क्रम 4 पर 34, क्रम 5 पर 65, क्रम 6 पर 111, क्रम 10 पर 505।</p>
+    </div>
+
+    <div class="profile-section">
+      <h2>एक पूर्ण उदाहरण</h2>
+      <p>यह पद्धति से बना एक वर्ग है, जिसमें हर खाने का वर्ग छोटे अक्षरों में दिया है। छह पंक्तियों, छह स्तंभों और दोनों विकर्णों का योग 111 है।</p>
+      <table class="carre-magique">
+        <caption>प्रोटोकॉल का एक क्रम-6 का जादुई वर्ग, उसके अंकन सहित</caption>
+        <tbody>
+          <tr><td data-classe="R">36<span>R</span></td><td data-classe="B">2<span>B</span></td><td data-classe="B">3<span>B</span></td><td data-classe="J">34<span>J</span></td><td data-classe="B">5<span>B</span></td><td data-classe="R">31<span>R</span></td></tr>
+          <tr><td data-classe="B">7<span>B</span></td><td data-classe="R">29<span>R</span></td><td data-classe="B">9<span>B</span></td><td data-classe="B">10<span>B</span></td><td data-classe="R">26<span>R</span></td><td data-classe="J">30<span>J</span></td></tr>
+          <tr><td data-classe="B">13<span>B</span></td><td data-classe="B">14<span>B</span></td><td data-classe="R">22<span>R</span></td><td data-classe="R">21<span>R</span></td><td data-classe="J">23<span>J</span></td><td data-classe="B">18<span>B</span></td></tr>
+          <tr><td data-classe="V">24<span>V</span></td><td data-classe="B">20<span>B</span></td><td data-classe="R">16<span>R</span></td><td data-classe="R">15<span>R</span></td><td data-classe="J">17<span>J</span></td><td data-classe="V">19<span>V</span></td></tr>
+          <tr><td data-classe="B">25<span>B</span></td><td data-classe="R">11<span>R</span></td><td data-classe="V">28<span>V</span></td><td data-classe="V">27<span>V</span></td><td data-classe="R">8<span>R</span></td><td data-classe="J">12<span>J</span></td></tr>
+          <tr><td data-classe="R">6<span>R</span></td><td data-classe="V">35<span>V</span></td><td data-classe="B">33<span>B</span></td><td data-classe="J">4<span>J</span></td><td data-classe="V">32<span>V</span></td><td data-classe="R">1<span>R</span></td></tr>
+        </tbody>
+      </table>
+      <p>यह <em>साहचर्य</em> (associative) नहीं है: केंद्र के आर-पार सामने के दो खानों का योग हमेशा 37 नहीं होता। कोई भी एकल-सम क्रम का जादुई वर्ग ऐसा नहीं होता, और यह एक पुराना प्रमेय है, पद्धति की कमज़ोरी नहीं।</p>
+    </div>
+
+    <div class="profile-section">
+      <h2>बिंदुवार निर्माण</h2>
+      <p>हर खाने को चार वर्गों में से एक मिलता है, और उसका मान उसके निर्देशांकों से निकलता है (<em>r</em> पंक्ति के लिए, <em>c</em> स्तंभ के लिए, 0 से 5 तक क्रमांकित):</p>
+      <p class="formule"><em>B</em> = 6<em>r</em> + <em>c</em> + 1
+      &nbsp;·&nbsp; <em>V</em> = 6<em>r</em> + (5−<em>c</em>) + 1
+      &nbsp;·&nbsp; <em>R</em> = 37 − <em>B</em>
+      &nbsp;·&nbsp; <em>J</em> = 37 − <em>V</em></p>
+      <p><em>B</em> पंक्ति को बाएँ से दाएँ पढ़ता है, <em>V</em> उसे उलटा पढ़ता है, और <em>R</em> तथा <em>J</em> उनके 37 तक के पूरक हैं। ऊपर की तालिका का खाना (2, 3) वर्ग <em>R</em> का है: <em>B</em> 6×2 + 3 + 1 = 16 होता, इसलिए <em>R</em> = 37 − 16 = 21, जो दिखाया गया मान है। किसी और खाने की ज़रूरत नहीं पड़ी।</p>
+      <p>अंकन पर तीन शर्तें लागू होती हैं। पहली, स्थितियों पर, इस बात की आवश्यक और पर्याप्त शर्त है कि छत्तीसों संख्याएँ एक-एक बार आएँ। अन्य दो प्रति पंक्ति और प्रति स्तंभ वर्गों की गिनती की समानताएँ हैं, और क्रम 6 पर दूसरी ही ठीक रोचक अंकनों को चुनती है।</p>
+    </div>
+
+    <div class="profile-section">
+      <h2>अंख क्रॉस की दो आकृतियाँ</h2>
+      <p>विकर्ण से बाहर के खाने दो-दो करके जोड़ बनाते हैं: क्षैतिज रूप से जब दोनों वर्ग <em>B</em> ↔ <em>J</em> या <em>R</em> ↔ <em>V</em> के अंतर्गत साथी हों, अन्यथा ऊर्ध्वाधर। इस तरह खींची रेखाएँ एक आकृति बनाती हैं, और क्रम 6 पर <strong>केवल दो</strong> हैं — सिद्ध, और पूर्ण गणना से पुनः जाँची हुई।</p>
+      <div class="deux-figures">
+        <figure>
+          <svg viewBox="0 0 252 252" width="252" height="252" role="img" aria-label="क्रम 6 की अंख क्रॉस की पहली आकृति" xmlns="http://www.w3.org/2000/svg">
+            <rect x="0" y="0" width="252" height="252" fill="none"/>
+            <line x1="18" y1="18" x2="234" y2="18" stroke="var(--line)" stroke-width="1"/>
+            <line x1="18" y1="18" x2="18" y2="234" stroke="var(--line)" stroke-width="1"/>
+            <line x1="18" y1="54" x2="234" y2="54" stroke="var(--line)" stroke-width="1"/>
+            <line x1="54" y1="18" x2="54" y2="234" stroke="var(--line)" stroke-width="1"/>
+            <line x1="18" y1="90" x2="234" y2="90" stroke="var(--line)" stroke-width="1"/>
+            <line x1="90" y1="18" x2="90" y2="234" stroke="var(--line)" stroke-width="1"/>
+            <line x1="18" y1="126" x2="234" y2="126" stroke="var(--line)" stroke-width="1"/>
+            <line x1="126" y1="18" x2="126" y2="234" stroke="var(--line)" stroke-width="1"/>
+            <line x1="18" y1="162" x2="234" y2="162" stroke="var(--line)" stroke-width="1"/>
+            <line x1="162" y1="18" x2="162" y2="234" stroke="var(--line)" stroke-width="1"/>
+            <line x1="18" y1="198" x2="234" y2="198" stroke="var(--line)" stroke-width="1"/>
+            <line x1="198" y1="18" x2="198" y2="234" stroke="var(--line)" stroke-width="1"/>
+            <line x1="18" y1="234" x2="234" y2="234" stroke="var(--line)" stroke-width="1"/>
+            <line x1="234" y1="18" x2="234" y2="234" stroke="var(--line)" stroke-width="1"/>
+            <circle cx="36" cy="36" r="2.5" fill="var(--dim)"/>
+            <circle cx="216" cy="36" r="2.5" fill="var(--dim)"/>
+            <circle cx="72" cy="72" r="2.5" fill="var(--dim)"/>
+            <circle cx="180" cy="72" r="2.5" fill="var(--dim)"/>
+            <circle cx="108" cy="108" r="2.5" fill="var(--dim)"/>
+            <circle cx="144" cy="108" r="2.5" fill="var(--dim)"/>
+            <circle cx="144" cy="144" r="2.5" fill="var(--dim)"/>
+            <circle cx="108" cy="144" r="2.5" fill="var(--dim)"/>
+            <circle cx="180" cy="180" r="2.5" fill="var(--dim)"/>
+            <circle cx="72" cy="180" r="2.5" fill="var(--dim)"/>
+            <circle cx="216" cy="216" r="2.5" fill="var(--dim)"/>
+            <circle cx="36" cy="216" r="2.5" fill="var(--dim)"/>
+            <line x1="108" y1="36" x2="144" y2="36" stroke="var(--gold)" stroke-width="2.5" stroke-linecap="round"/>
+            <circle cx="108" cy="36" r="4" fill="var(--gold)"/>
+            <circle cx="144" cy="36" r="4" fill="var(--gold)"/>
+            <line x1="36" y1="72" x2="216" y2="72" stroke="var(--gold)" stroke-width="2.5" stroke-linecap="round"/>
+            <circle cx="36" cy="72" r="4" fill="var(--gold)"/>
+            <circle cx="216" cy="72" r="4" fill="var(--gold)"/>
+            <line x1="72" y1="108" x2="180" y2="108" stroke="var(--gold)" stroke-width="2.5" stroke-linecap="round"/>
+            <circle cx="72" cy="108" r="4" fill="var(--gold)"/>
+            <circle cx="180" cy="108" r="4" fill="var(--gold)"/>
+            <line x1="72" y1="144" x2="180" y2="144" stroke="var(--gold)" stroke-width="2.5" stroke-linecap="round"/>
+            <circle cx="72" cy="144" r="4" fill="var(--gold)"/>
+            <circle cx="180" cy="144" r="4" fill="var(--gold)"/>
+            <line x1="36" y1="180" x2="216" y2="180" stroke="var(--gold)" stroke-width="2.5" stroke-linecap="round"/>
+            <circle cx="36" cy="180" r="4" fill="var(--gold)"/>
+            <circle cx="216" cy="180" r="4" fill="var(--gold)"/>
+            <line x1="108" y1="216" x2="144" y2="216" stroke="var(--gold)" stroke-width="2.5" stroke-linecap="round"/>
+            <circle cx="108" cy="216" r="4" fill="var(--gold)"/>
+            <circle cx="144" cy="216" r="4" fill="var(--gold)"/>
+            <line x1="72" y1="36" x2="72" y2="216" stroke="var(--gold)" stroke-width="2.5" stroke-linecap="round"/>
+            <circle cx="72" cy="36" r="4" fill="var(--gold)"/>
+            <circle cx="72" cy="216" r="4" fill="var(--gold)"/>
+            <line x1="180" y1="36" x2="180" y2="216" stroke="var(--gold)" stroke-width="2.5" stroke-linecap="round"/>
+            <circle cx="180" cy="36" r="4" fill="var(--gold)"/>
+            <circle cx="180" cy="216" r="4" fill="var(--gold)"/>
+            <line x1="108" y1="72" x2="108" y2="180" stroke="var(--gold)" stroke-width="2.5" stroke-linecap="round"/>
+            <circle cx="108" cy="72" r="4" fill="var(--gold)"/>
+            <circle cx="108" cy="180" r="4" fill="var(--gold)"/>
+            <line x1="144" y1="72" x2="144" y2="180" stroke="var(--gold)" stroke-width="2.5" stroke-linecap="round"/>
+            <circle cx="144" cy="72" r="4" fill="var(--gold)"/>
+            <circle cx="144" cy="180" r="4" fill="var(--gold)"/>
+            <line x1="36" y1="108" x2="36" y2="144" stroke="var(--gold)" stroke-width="2.5" stroke-linecap="round"/>
+            <circle cx="36" cy="108" r="4" fill="var(--gold)"/>
+            <circle cx="36" cy="144" r="4" fill="var(--gold)"/>
+            <line x1="216" y1="108" x2="216" y2="144" stroke="var(--gold)" stroke-width="2.5" stroke-linecap="round"/>
+            <circle cx="216" cy="108" r="4" fill="var(--gold)"/>
+            <circle cx="216" cy="144" r="4" fill="var(--gold)"/>
+          </svg>
+          <figcaption>पहली आकृति</figcaption>
+        </figure>
+        <figure>
+          <svg viewBox="0 0 252 252" width="252" height="252" role="img" aria-label="क्रम 6 की अंख क्रॉस की दूसरी आकृति" xmlns="http://www.w3.org/2000/svg">
+            <rect x="0" y="0" width="252" height="252" fill="none"/>
+            <line x1="18" y1="18" x2="234" y2="18" stroke="var(--line)" stroke-width="1"/>
+            <line x1="18" y1="18" x2="18" y2="234" stroke="var(--line)" stroke-width="1"/>
+            <line x1="18" y1="54" x2="234" y2="54" stroke="var(--line)" stroke-width="1"/>
+            <line x1="54" y1="18" x2="54" y2="234" stroke="var(--line)" stroke-width="1"/>
+            <line x1="18" y1="90" x2="234" y2="90" stroke="var(--line)" stroke-width="1"/>
+            <line x1="90" y1="18" x2="90" y2="234" stroke="var(--line)" stroke-width="1"/>
+            <line x1="18" y1="126" x2="234" y2="126" stroke="var(--line)" stroke-width="1"/>
+            <line x1="126" y1="18" x2="126" y2="234" stroke="var(--line)" stroke-width="1"/>
+            <line x1="18" y1="162" x2="234" y2="162" stroke="var(--line)" stroke-width="1"/>
+            <line x1="162" y1="18" x2="162" y2="234" stroke="var(--line)" stroke-width="1"/>
+            <line x1="18" y1="198" x2="234" y2="198" stroke="var(--line)" stroke-width="1"/>
+            <line x1="198" y1="18" x2="198" y2="234" stroke="var(--line)" stroke-width="1"/>
+            <line x1="18" y1="234" x2="234" y2="234" stroke="var(--line)" stroke-width="1"/>
+            <line x1="234" y1="18" x2="234" y2="234" stroke="var(--line)" stroke-width="1"/>
+            <circle cx="36" cy="36" r="2.5" fill="var(--dim)"/>
+            <circle cx="216" cy="36" r="2.5" fill="var(--dim)"/>
+            <circle cx="72" cy="72" r="2.5" fill="var(--dim)"/>
+            <circle cx="180" cy="72" r="2.5" fill="var(--dim)"/>
+            <circle cx="108" cy="108" r="2.5" fill="var(--dim)"/>
+            <circle cx="144" cy="108" r="2.5" fill="var(--dim)"/>
+            <circle cx="144" cy="144" r="2.5" fill="var(--dim)"/>
+            <circle cx="108" cy="144" r="2.5" fill="var(--dim)"/>
+            <circle cx="180" cy="180" r="2.5" fill="var(--dim)"/>
+            <circle cx="72" cy="180" r="2.5" fill="var(--dim)"/>
+            <circle cx="216" cy="216" r="2.5" fill="var(--dim)"/>
+            <circle cx="36" cy="216" r="2.5" fill="var(--dim)"/>
+            <line x1="72" y1="36" x2="180" y2="36" stroke="var(--gold)" stroke-width="2.5" stroke-linecap="round"/>
+            <circle cx="72" cy="36" r="4" fill="var(--gold)"/>
+            <circle cx="180" cy="36" r="4" fill="var(--gold)"/>
+            <line x1="108" y1="72" x2="144" y2="72" stroke="var(--gold)" stroke-width="2.5" stroke-linecap="round"/>
+            <circle cx="108" cy="72" r="4" fill="var(--gold)"/>
+            <circle cx="144" cy="72" r="4" fill="var(--gold)"/>
+            <line x1="36" y1="108" x2="216" y2="108" stroke="var(--gold)" stroke-width="2.5" stroke-linecap="round"/>
+            <circle cx="36" cy="108" r="4" fill="var(--gold)"/>
+            <circle cx="216" cy="108" r="4" fill="var(--gold)"/>
+            <line x1="36" y1="144" x2="216" y2="144" stroke="var(--gold)" stroke-width="2.5" stroke-linecap="round"/>
+            <circle cx="36" cy="144" r="4" fill="var(--gold)"/>
+            <circle cx="216" cy="144" r="4" fill="var(--gold)"/>
+            <line x1="108" y1="180" x2="144" y2="180" stroke="var(--gold)" stroke-width="2.5" stroke-linecap="round"/>
+            <circle cx="108" cy="180" r="4" fill="var(--gold)"/>
+            <circle cx="144" cy="180" r="4" fill="var(--gold)"/>
+            <line x1="72" y1="216" x2="180" y2="216" stroke="var(--gold)" stroke-width="2.5" stroke-linecap="round"/>
+            <circle cx="72" cy="216" r="4" fill="var(--gold)"/>
+            <circle cx="180" cy="216" r="4" fill="var(--gold)"/>
+            <line x1="108" y1="36" x2="108" y2="216" stroke="var(--gold)" stroke-width="2.5" stroke-linecap="round"/>
+            <circle cx="108" cy="36" r="4" fill="var(--gold)"/>
+            <circle cx="108" cy="216" r="4" fill="var(--gold)"/>
+            <line x1="144" y1="36" x2="144" y2="216" stroke="var(--gold)" stroke-width="2.5" stroke-linecap="round"/>
+            <circle cx="144" cy="36" r="4" fill="var(--gold)"/>
+            <circle cx="144" cy="216" r="4" fill="var(--gold)"/>
+            <line x1="36" y1="72" x2="36" y2="180" stroke="var(--gold)" stroke-width="2.5" stroke-linecap="round"/>
+            <circle cx="36" cy="72" r="4" fill="var(--gold)"/>
+            <circle cx="36" cy="180" r="4" fill="var(--gold)"/>
+            <line x1="216" y1="72" x2="216" y2="180" stroke="var(--gold)" stroke-width="2.5" stroke-linecap="round"/>
+            <circle cx="216" cy="72" r="4" fill="var(--gold)"/>
+            <circle cx="216" cy="180" r="4" fill="var(--gold)"/>
+            <line x1="72" y1="108" x2="72" y2="144" stroke="var(--gold)" stroke-width="2.5" stroke-linecap="round"/>
+            <circle cx="72" cy="108" r="4" fill="var(--gold)"/>
+            <circle cx="72" cy="144" r="4" fill="var(--gold)"/>
+            <line x1="180" y1="108" x2="180" y2="144" stroke="var(--gold)" stroke-width="2.5" stroke-linecap="round"/>
+            <circle cx="180" cy="108" r="4" fill="var(--gold)"/>
+            <circle cx="180" cy="144" r="4" fill="var(--gold)"/>
+          </svg>
+          <figcaption>दूसरी आकृति</figcaption>
+        </figure>
+      </div>
+      <p>दोनों ठीक पूरक हैं: जहाँ एक में क्षैतिज रेखा है, वहाँ दूसरी में ऊर्ध्वाधर। यह दर्पण-सममिति नहीं बल्कि विरोधाभास है — शर्तों को निभाने के केवल दो तरीक़े, जो खाना-दर-खाना एक-दूसरे को बाहर करते हैं। धूसर बिंदु बारह विकर्ण खानों को दर्शाते हैं, जिनमें कोई रेखा नहीं है।</p>
+      <p>हर पंक्ति में एक ही क्षैतिज रेखा है और हर स्तंभ में एक ही ऊर्ध्वाधर रेखा: विषम संख्याएँ, जैसा कि मानदंड माँगते हैं। यही विषम समता क्रम 8, 12, 16 पर आकृति को असंभव बनाती है — और 6, 10, 14, 18 पर संभव। देखें <a href="../even-order-magic-square-construction/" style="color:var(--gold);">सम क्रमों पर सामान्य पृष्ठ</a>।</p>
+    </div>
+
+    <div class="profile-section">
+      <h2>कितने हैं</h2>
+      <p>गिनतियाँ सटीक हैं और पूर्ण गणना से, बिना किसी निर्भरता के Python में, प्राप्त की गई हैं।</p>
+      <table class="tableau-ordres">
+        <caption>क्रम 6 पर, संपूर्ण गणना से</caption>
+        <tbody>
+          <tr><th>प्रोटोकॉल के जादुई अंकन</th><td>18,432</td></tr>
+          <tr><th>जिनमें से प्रति स्तंभ गिनती की समानता पूरी करने वाले</th><td>8,192</td></tr>
+          <tr><th>जिनमें से समता-क्रमांतरण से टाइल करने वाले</th><td>8,192</td></tr>
+          <tr><th>जिनमें से अंख क्रॉस वहन करने वाले</th><td>8,192</td></tr>
+          <tr><th>अंख क्रॉस की भिन्न आकृतियाँ</th><td>2</td></tr>
+        </tbody>
+      </table>
+      <p>8,192 के तीनों समुच्चय <strong>संपाती</strong> हैं, तत्व-दर-तत्व जाँचे हुए, केवल गणनांक में नहीं: क्रम 6 पर स्तंभ-शर्त ठीक टाइलिंग-मानदंड है, और अंख क्रॉस उसका खींचा हुआ रूप है। उच्च क्रमों पर यह तुल्यता स्थापित नहीं है। और 8,192 अंकन केवल 2 आकृतियाँ वहन करते हैं: प्रत्येक आकृति 4,096 अंकनों से साकार होती है, ठीक बराबर बँटवारा।</p>
+      <p>बाक़ी 10,240 जादुई अंकन बिना क्रॉस वहन किए जादुई हैं: वे प्रति स्तंभ गिनती की समानता का उल्लंघन करते हैं, जो इसलिए जादुई होने की शर्त नहीं है।</p>
+    </div>
+
+    <div class="profile-section">
+      <h2>शास्त्रीय पद्धतियाँ क्या करती हैं</h2>
+      <p>क्रम 6 सबसे छोटा <em>एकल-सम</em> क्रम है — सम पर 4 से विभाज्य नहीं — और इसी स्थिति को कठिन माना जाता है। ज्ञात पद्धतियाँ प्रक्रियाएँ हैं:</p>
+      <h3>LUX (Conway)</h3>
+      <p>क्रम 3 का एक विषम वर्ग बनाएँ, फिर हर खाने को उसकी स्थिति के अनुसार L, U या X प्रकार के 2 × 2 खंड से बदलें। यह काम करता है, पर इसे चलाना पड़ता है: कुछ भी निर्देशांक से खाने का मान नहीं देता।</p>
+      <h3>Strachey</h3>
+      <p>वर्ग को क्रम-3 के चार चतुर्थांशों में बाँटें, उन्हें विषम-क्रम की पद्धति से भरें, फिर चतुर्थांशों के बीच कुछ स्तंभ अदल-बदल करें। वही टिप्पणी: संक्रियाओं का क्रम, मध्य पंक्तियों पर विशेष स्थितियों के साथ।</p>
+      <h3>पैटर्न-पद्धति</h3>
+      <p>केवल दो वर्गों के साथ यह सुज्ञात और सुव्यवस्थित है, और सचमुच एक बिंदुवार सूत्र देती है — पर यह केवल <em>द्वि-सम</em> क्रमों 4, 8, 12 के लिए प्रलेखित है। चार वर्गों की ओर बढ़ना ही क्रम 6 को खोलता है।</p>
+      <p>व्यावहारिक अंतर: यहाँ खाना (4, 2) जानने के लिए उसका वर्ग पढ़कर सूत्र लगाया जाता है। बाक़ी पैंतीस की ज़रूरत नहीं।</p>
+    </div>
+
+    <div class="profile-section">
+      <h2>कोड और डेटा</h2>
+      <p>सब कुछ बिना कुछ स्थापित किए, सादे Python में जाँचा जा सकता है:</p>
+      <pre tabindex="0"><code>python tools/compte_etiquetages.py --ordre 6   # 18,432
+python tools/enum6.py                          # टाइल करने वाले 8,192
+python tools/croix_auto.py --ordre 6           # त्रिगुण तुल्यता
+python tools/construction.py --toutes          # 2 आकृतियाँ, निर्मित</code></pre>
+      <p>स्क्रिप्टें, डेटा और विश्वास-मानचित्र — हर कथन अपनी स्थिति से वर्गीकृत — <a href="https://github.com/anibaledel/livreedhermes" style="color:var(--dim);">कोड रिपॉज़िटरी</a> में हैं। क्रम-6 के 256 अंकनों का वह संग्रह जिससे यह सब आया, ग्रंथ के फलक 047 पर पहचाना गया है, <a href="https://doi.org/10.5281/zenodo.22722485" style="color:var(--dim);">doi:10.5281/zenodo.22722485</a>।</p>
+    </div>
+
+    <p class="profile-sources">यह भी देखें: <a href="../even-order-magic-square-construction/" style="color:var(--gold);">सम क्रम के जादुई वर्ग सामान्यतः</a>, <a href="../works/" style="color:var(--gold);">समय-मुद्रांकित जमा</a>।</p>
+  </div>
+</main>
+<!-- @main:end -->
+</div>
+<script src="../../assets/share-widget.js"></script>
+<script src="../../assets/soutien-gate.js"></script>
+<!-- @navtiles:start — engendré depuis scripts/nav-tiles.js, ne pas éditer ici (voir scripts/build-header.js) -->
+<div class="note">
+    <div class="nav-tiles nav-tiles-accueil nav-fixes">
+      <a class="nav-tile" href="../../hi/"><img class="nav-tile-icon" src="../../assets/nav-icons/accueil.png" alt="" width="72" height="72" loading="lazy"><span class="nav-tile-body"><span class="nav-tile-label">मुखपृष्ठ</span><span class="nav-tile-excerpt">पुस्तक, उसके चित्रफलक और सभी उपकरण।</span></span></a>
+      <a class="nav-tile" href="../../articles.html" hreflang="fr"><img class="nav-tile-icon" src="../../assets/nav-icons/articles.png" alt="" width="72" height="72" loading="lazy"><span class="nav-tile-body"><span class="nav-tile-label">लेख <span class="lien-langue">(फ़्रेंच में)</span></span><span class="nav-tile-excerpt">La Livrée d'Hermès से जुड़े चिंतन और शोध।</span></span></a>
+    </div>
+
+    <div class="footer-caduceus">
+      <picture><source srcset="../../assets/logo-caducee-fixe.png" media="(prefers-reduced-motion: reduce)"><img src="../../assets/logo-caducee.gif" alt="La Livrée d'Hermès" width="420" height="594" loading="lazy"></picture>
+    </div>
+    <a class="site-nav-btn" href="https://anibal-amiot.com/hi/support/" style="display:inline-block; margin:14px 0;" title="La Livrée d'Hermès को अपनी इच्छा से तय की गई राशि से सहयोग दें: सब कुछ निःशुल्क है, CC BY-NC 4.0 लाइसेंस के अंतर्गत; आपका सहयोग परियोजना को आगे बढ़ाता है।">परियोजना को सहयोग दें</a>
+
+    <nav class="nav-categories" aria-label="साइट के पृष्ठ">
+      <details class="nav-cat">
+        <summary><span class="nav-cat-titre">गैलरी</span><span class="nav-cat-nombre">3</span></summary>
+        <ul>
+          <li><a href="../../hi/animations/"><span class="nav-cat-label">एनिमेशन गैलरी</span><span class="nav-cat-texte">पृष्ठभूमि-संग्रहों के एनिमेशन, छह समूहों में: देखें, पूर्वावलोकन करें और MP4 में डाउनलोड करें।</span></a></li>
+          <li><a href="../../hi/two-colour-gallery/"><span class="nav-cat-label">द्विवर्णी दीर्घा</span><span class="nav-cat-texte">अक्षों से बने और घन पर बंद 142 द्विवर्णी पैटर्न: पठन-कण, टाइलिंग, निर्यात।</span></a></li>
+          <li><a href="../../hi/three-colour-gallery/"><span class="nav-cat-label">त्रिवर्णी दीर्घा</span><span class="nav-cat-texte">रंगों के मिश्रण से बने एकीकृत पैटर्न। उसकी टाइलिंग देखने के लिए एक पैटर्न चुनें।</span></a></li>
+        </ul>
+      </details>
+      <details class="nav-cat">
+        <summary><span class="nav-cat-titre">एनिमेशन</span><span class="nav-cat-nombre">3</span></summary>
+        <ul>
+          <li><a href="../../hi/animations/"><span class="nav-cat-label">एनिमेशन गैलरी</span><span class="nav-cat-texte">पृष्ठभूमि-संग्रहों के एनिमेशन, छह समूहों में: देखें, पूर्वावलोकन करें और MP4 में डाउनलोड करें।</span></a></li>
+          <li><a href="../../hi/wallpapers/"><span class="nav-cat-label">जुलूस</span><span class="nav-cat-texte">जुलूस पैटर्न को पूरी स्क्रीन पर क्रम से दिखाता है, ध्वनि की लय पर या समायोज्य टाइमर पर: एक श्रेणी चुनें, फिर शुरू करें।</span></a></li>
+          <li><a href="../../hi/see-your-music/"><span class="nav-cat-label">अपने संगीत को देखें</span><span class="nav-cat-texte">कोई रचना, फ़ाइल या माइक्रोफ़ोन चुनें: पृष्ठ La Livrée d’Hermès का वह पैटर्न खोजता है जिसका स्पेक्ट्रम ध्वनि के सबसे निकट हो।</span></a></li>
+        </ul>
+      </details>
+      <details class="nav-cat">
+        <summary><span class="nav-cat-titre">प्रश्न और मुद्रण</span><span class="nav-cat-nombre">4</span></summary>
+        <ul>
+          <li><a href="../../hi/yi-king-draw/"><span class="nav-cat-label">ई चिंग से प्रश्न</span><span class="nav-cat-texte">यादृच्छिक रूप से एक हेक्साग्राम निकालें और उसका वर्ग देखें, या 64 परिवर्तनों की बिसात देखें।</span></a></li>
+          <li><a href="../../hi/360-layers/"><span class="nav-cat-label">360 परतें</span><span class="nav-cat-texte">मुद्रण की परतें बनाएँ और डाउनलोड करें, छापने के लिए तैयार।</span></a></li>
+          <li><a href="../../hi/downloads/"><span class="nav-cat-label">SVG पैटर्न</span><span class="nav-cat-texte">रेखा-संयोजनों की 4 श्रेणियों में, मुद्रण की परतें SVG में डाउनलोड करें।</span></a></li>
+          <li><a href="../../hi/hexagrams/"><span class="nav-cat-label">हेक्साग्राम</span><span class="nav-cat-texte">ई चिंग के 64 हेक्साग्राम: प्रत्येक का निर्णय, त्रिग्राम और जादुई वर्ग।</span></a></li>
+        </ul>
+      </details>
+      <details class="nav-cat">
+        <summary><span class="nav-cat-titre">रचनात्मक उपकरण</span><span class="nav-cat-nombre">8</span></summary>
+        <ul>
+          <li><a href="../../hi/create-a-pattern/"><span class="nav-cat-label">पैटर्न बनाएँ</span><span class="nav-cat-texte">ई चिंग की 60 आकृतियों से अपने स्वयं के वस्त्र-पैटर्न रचें।</span></a></li>
+          <li><a href="../../hi/two-colour-patterns/"><span class="nav-cat-label">द्विवर्णी पैटर्न</span><span class="nav-cat-texte">एक 12×12 कोशिका रचें: छह स्तर, प्रत्येक का अपना परिवार और अपना रंग।</span></a></li>
+          <li><a href="../../creation-bicolore-v2.html" hreflang="fr"><span class="nav-cat-label">द्विवर्णी पैटर्न v2 <span class="lien-langue">(फ़्रेंच में)</span></span><span class="nav-cat-texte">विकर्णों का दूसरा विभाजन (YA/AY): शब्दावली और अर्ध-विस्थापन की अवस्थाएँ — उपकरण v1 के साथ।</span></a></li>
+          <li><a href="../../hi/encoder/"><span class="nav-cat-label">एनकोडर</span><span class="nav-cat-texte">दोहरे संदर्भ, अंख क्रॉस और जैक्वार्ड द्वारा ज्यामितीय स्टेग्नोग्राफ़िक एनकोडिंग।</span></a></li>
+          <li><a href="../../carter-demo.html" hreflang="fr"><span class="nav-cat-label">Carter Random <span class="lien-langue">(फ़्रेंच में)</span></span><span class="nav-cat-texte">संवादात्मक प्रदर्शन: ग्रिड और कुंजी से निकले संदर्भ।</span></a></li>
+          <li><a href="../../hi/unified-patterns/"><span class="nav-cat-label">Unified Patterns</span><span class="nav-cat-texte">हेक्साग्रामों के 64 पैटर्न, अनुकूलन योग्य और उच्च रिज़ॉल्यूशन में डाउनलोड योग्य।</span></a></li>
+          <li><a href="../../hi/chladni/"><span class="nav-cat-label">साइमैटिक्स</span><span class="nav-cat-texte">वह टाइलिंग जिसकी स्थानिक आवृत्ति उसकी उत्सर्जित ध्वनि के सबसे निकट है।</span></a></li>
+          <li><a href="../../hi/tools/"><span class="nav-cat-label">उपकरण</span><span class="nav-cat-texte">साइट के सभी संवादात्मक उपकरण, एक ही स्थान पर।</span></a></li>
+        </ul>
+      </details>
+      <details class="nav-cat">
+        <summary><span class="nav-cat-titre">परियोजना के बारे में</span><span class="nav-cat-nombre">8</span></summary>
+        <ul>
+          <li><a href="../../hi/book/"><span class="nav-cat-label">ग्रंथ</span><span class="nav-cat-texte">ग्रंथ और उसके अनूदित संस्करण, हेक्साग्राम और शब्दावली।</span></a></li>
+          <li><a href="../../hi/about/"><span class="nav-cat-label">लेखक के बारे में</span><span class="nav-cat-texte">लेखक और उनकी पुस्तक — दर्शन, गणित और अनुप्रयुक्त विज्ञान के संगम पर।</span></a></li>
+          <li><a href="../../hi/lexicon/"><span class="nav-cat-label">शब्दावली</span><span class="nav-cat-texte">La Livrée d'Hermès को समझने के लिए दस मुख्य अवधारणाएँ।</span></a></li>
+          <li><a href="../../hi/documentary-profile/"><span class="nav-cat-label">दस्तावेज़ी परिचय</span><span class="nav-cat-texte">INPI में पंजीकृत पेटेंट और 63 डिज़ाइन, जो कोटि 12 के वर्गों को समेटते हैं।</span></a></li>
+          <li><a href="../../hi/contact/"><span class="nav-cat-label">संपर्क</span><span class="nav-cat-texte">किसी परियोजना, या पैटर्न और वस्त्र-मुद्रण के ऑर्डर के लिए लेखक से संपर्क करें।</span></a></li>
+          <li><a href="../../hi/support/"><span class="nav-cat-label">सहयोग दें</span><span class="nav-cat-texte">अपनी चुनी राशि से La Livrée d'Hermès को सहयोग दें: साइट और उसकी सामग्री निःशुल्क रहती है।</span></a></li>
+          <li><a href="../../hi/figures-and-sources/"><span class="nav-cat-label">आँकड़े और स्रोत</span><span class="nav-cat-texte">साइट का हर आँकड़ा, उसे दोहराने वाली स्क्रिप्ट और उसकी छापी हुई पंक्ति।</span></a></li>
+          <li><a href="../../hi/works/"><span class="nav-cat-label">कार्य</span><span class="nav-cat-texte">जमा किए गए अभिलेख, कोड और प्रस्तुत लेख, हर एक समय-मुहर के साथ और खुला।</span></a></li>
+        </ul>
+      </details>
+    </nav>
+
+    <div class="center-logo-slot center-logo-slot-bottom">
+      <picture><source srcset="../../assets/logo-static-fixe.png" media="(prefers-reduced-motion: reduce)"><img src="../../assets/logo-static.gif" alt="La Livrée d'Hermès" width="176" height="176" loading="lazy"></picture>
+    </div>
+
+    <div class="credit-line">
+      <span>© <span id="credit-year">2026</span> Anibal Edelberto Amiot — CC BY-NC 4.0</span>
+      <span class="credit-sep">·</span>
+      <span>Claude के सहयोग से निर्मित</span>
+    </div>
+
+    <div class="footer-title-logo">
+      <img src="../../assets/title-logo-footer.png" alt="La Livrée d'Hermès" width="264" height="65" loading="lazy">
+    </div>
+  </div>
+<!-- @navtiles:end -->
+<!-- @footer:start — engendré depuis includes/, ne pas éditer ici (voir scripts/build-header.js) -->
+<footer class="site-footer">
+  <nav class="site-footer-nav" aria-label="पाद-सूची">
+    <a href="../../hi/">मुखपृष्ठ</a>
+    <a href="../../hi/book/">ग्रंथ</a>
+    <a href="../../hi/lexicon/">शब्दावली</a>
+    <a href="../../hi/works/">कृतियाँ</a>
+    <a href="../../research/" hreflang="en">Research state (अंग्रेज़ी में)</a>
+    <a href="../../hi/tools/">उपकरण</a>
+    <a href="../../hi/hexagrams/">हेक्साग्राम</a>
+    <a href="../../motifs/" hreflang="en">पैटर्न (अंग्रेज़ी में)</a>
+    <a href="../../hi/about/">लेखक के बारे में</a>
+    <a href="../../hi/documentary-profile/">दस्तावेज़ी परिचय</a>
+    <a href="../../hi/contact/">संपर्क</a>
+    <a href="../../hi/support/">परियोजना को सहयोग दें</a>
+    <a href="../../hi/search/">खोज</a>
+  </nav>
+  <p class="site-footer-agents">
+    <a href="https://anibal-amiot.com/llms.txt">llms.txt</a>
+    · <a href="https://anibal-amiot.com/sitemap.xml">sitemap.xml</a>
+    · <a href="https://anibal-amiot.com/robots.txt">robots.txt</a>
+    · <a href="https://anibal-amiot.com/hi/figures-and-sources/">hi/figures-and-sources/</a>
+    · <a href="https://anibal-amiot.com/hi/works/">hi/works/</a>
+    · <a href="https://anibal-amiot.com/hi/lexicon/">hi/lexicon/</a>
+    · <a href="https://anibal-amiot.com/pour-les-agents.html" hreflang="fr">pour-les-agents.html</a> (FR)
+  </p>
+  <p class="site-footer-licence">
+    सामग्री <a href="https://creativecommons.org/licenses/by-nc/4.0/" rel="license noopener" target="_blank">CC BY-NC 4.0</a> के अंतर्गत
+    · कोड AGPL v3 के अंतर्गत, व्यावसायिक लाइसेंस अनुरोध पर
+    · <a href="https://doi.org/10.5281/zenodo.22722485" rel="noopener" target="_blank">DOI 10.5281/zenodo.22722485</a>
+    · अनुवाद AI द्वारा किया गया है — सुधार बताने के लिए <a href="../../hi/contact/">संपर्क पृष्ठ</a> (फ़्रेंच में) का उपयोग करें
+    · <a href="../../licences.html" hreflang="fr">लाइसेंस (फ़्रेंच में)</a>
+  </p>
+</footer>
+<!-- @footer:end -->
+</body>
+</html>

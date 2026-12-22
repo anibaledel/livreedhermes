@@ -250,6 +250,13 @@ LANGUES.ru.pages['arithmogeometrie'] = 'ru/arithmogeometry/';
 LANGUES.ru.pages['carre-magique-ordre-6'] = 'ru/order-6-magic-square/';
 LANGUES.ru.pages['carres-magiques-ordre-pair'] = 'ru/even-order-magic-square-construction/';
 
+// Les petites pages en hindi (lot 3d, 2026-12-22) : mêmes slugs que les pages anglaises.
+LANGUES.hi.pages['a-propos'] = 'hi/about/';
+LANGUES.hi.pages['recherche'] = 'hi/search/';
+LANGUES.hi.pages['arithmogeometrie'] = 'hi/arithmogeometry/';
+LANGUES.hi.pages['carre-magique-ordre-6'] = 'hi/order-6-magic-square/';
+LANGUES.hi.pages['carres-magiques-ordre-pair'] = 'hi/even-order-magic-square-construction/';
+
 // La valeur hreflang (et <html lang>) d'un code de langue.
 const hreflangDeCode = (lang) => LANGUES[lang].hreflang || lang;
 

@@ -6,7 +6,8 @@
     "en": { "page": "en/pattern-scales/", "accueil": "https://anibal-amiot.com/en/", "contact": "en/contact/", "bicolore": "en/two-colour-gallery/", "tricolore": "en/three-colour-gallery/" },
     "pt": { "page": "pt/pattern-scales/", "accueil": "https://anibal-amiot.com/pt/", "contact": "pt/contacto/", "bicolore": "pt/galeria-bicolor/", "tricolore": "pt/galeria-tricolor/" },
     "zh": { "page": "zh/pattern-scales/", "accueil": "https://anibal-amiot.com/zh/", "contact": "zh/contact/", "bicolore": "zh/two-colour-gallery/", "tricolore": "zh/three-colour-gallery/" },
-    "ru": { "page": "ru/pattern-scales/", "accueil": "https://anibal-amiot.com/ru/", "contact": "ru/contact/", "bicolore": "ru/two-colour-gallery/", "tricolore": "ru/three-colour-gallery/" }
+    "ru": { "page": "ru/pattern-scales/", "accueil": "https://anibal-amiot.com/ru/", "contact": "ru/contact/", "bicolore": "ru/two-colour-gallery/", "tricolore": "ru/three-colour-gallery/" },
+    "hi": { "page": "hi/pattern-scales/", "accueil": "https://anibal-amiot.com/hi/", "contact": "hi/contact/", "bicolore": "hi/two-colour-gallery/", "tricolore": "hi/three-colour-gallery/" }
   },
   "affiches": [
     { "id": "tricolore", "fichier": "01-tricolore.png", "galerie": "tricolore", "nom": "Tricolore" },
@@ -187,6 +188,42 @@
       "licence": "Изображения под лицензией CC BY-NC 4.0. Корпус из 256 сеток находится в открытом доступе: ",
       "licenceLien": "doi.org/10.5281/zenodo.24396534",
       "licenceSuite": " (DOI концепции)."
+    },
+    "hi": {
+      "lang": "hi",
+      "titre": "पैटर्न-स्वरग्राम: 64 पैटर्न, छह पठन — La Livrée d'Hermès",
+      "description": "La Livrée d'Hermès के 64 आधार पैटर्न, King Wen क्रम में, छह तरीक़ों से पढ़े गए: Tricolore, Ellipses, Chevrons, Trois bandes, Bande centrale, Bandes larges।",
+      "ariane": "नेविगेशन पथ",
+      "accueil": "मुखपृष्ठ",
+      "miette": "पैटर्न-स्वरग्राम",
+      "h1": "पैटर्न-स्वरग्राम",
+      "intro": "चौंसठ पैटर्न: 12 × 12 खानों के 256 ग्रिडों के संग्रह की 64 श्रेणियों में से हर एक का प्रतिनिधि, King Wen क्रम में रखा गया। हर पोस्टर उन्हें अलग ढंग से पढ़ता है: एक तीन रंगतों में, पाँच दो रंगतों में। स्वरग्रामों के नाम फ़्रेंच में ही रहते हैं।",
+      "afficheAlt": "{nom}: संग्रह के 64 आधार पैटर्न, 8 × 8 वर्गों में, King Wen क्रम में ({lecture})।",
+      "afficheSeptAlt": "Six gammes: छह पोस्टर साथ-साथ — Tricolore, Ellipses, Chevrons, Trois bandes, Bande centrale और Bandes larges, हर एक पर 64 पैटर्न।",
+      "lectureTri": "तीन रंगतें: नील, धूसर, क्रीम",
+      "lectureBi": "दो रंगतें",
+      "agrandir": "पोस्टर {nom} को बड़ा करें",
+      "legendes": {
+        "tricolore": "खानों की तीन श्रेणियाँ तीन रंगतों में: नील, धूसर, क्रीम।",
+        "ellipses": "हर खाने में 45° पर पाँच पट्टियाँ। एप्लिकेशन के लिए चुनी गई दो पृष्ठभूमियों में से एक, जहाँ इसे «Stripes» कहा जाता है।",
+        "chevrons": "आधा खाना, विकर्ण से कटा हुआ। एप्लिकेशन के लिए चुनी गई दूसरी पृष्ठभूमि, जहाँ इसे «Triangles» कहा जाता है।",
+        "trois-bandes": "सीधी पट्टियाँ, सजावट के लिए।",
+        "bande-centrale": "सीधी पट्टियाँ, सजावट के लिए।",
+        "bandes-larges": "सीधी पट्टियाँ, सजावट के लिए।",
+        "six-gammes": "छहों स्वरग्राम एक ही पोस्टर पर।"
+      },
+      "versGalerie": {
+        "tricolore": "त्रिवर्णी दीर्घा देखें",
+        "bicolore": "द्विवर्णी दीर्घा देखें"
+      },
+      "lireTitre": "पोस्टर कैसे पढ़ें",
+      "lire": "हर पोस्टर में 8 × 8 वर्ग हैं, हर श्रेणी का एक। उन्हें King Wen क्रम में बाएँ से दाएँ और ऊपर से नीचे पढ़ें: पहला वर्ग ऊपर बाईं ओर है, चौंसठवाँ नीचे दाईं ओर।",
+      "bientotTitre": "शीघ्र आ रहा है",
+      "bientot": "एक एप्लिकेशन, «अपने संगीत को देखें», और एक पेपरबैक पुस्तक तैयार की जा रही हैं। अभी कुछ घोषित नहीं है: न तारीख़, न मूल्य, न ख़रीद का लिंक। किसी और तरीक़े से सूचित होना हो तो मुझे लिखें।",
+      "contact": "लेखक से संपर्क करें",
+      "licence": "चित्र CC BY-NC 4.0 लाइसेंस के अंतर्गत हैं। 256 ग्रिडों का संग्रह मुक्त रूप से उपलब्ध है: ",
+      "licenceLien": "doi.org/10.5281/zenodo.24396534",
+      "licenceSuite": " (अवधारणा DOI)।"
     }
   }
 }
