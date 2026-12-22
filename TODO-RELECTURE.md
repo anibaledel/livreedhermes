@@ -1621,3 +1621,14 @@ Textes nouveaux, traduction automatique du français et de l'anglais, **à relir
 - Pas encore : la liste des articles (`articles.html`), faute d'article traduit en allemand.
 - Glossaire retenu : magisches Quadrat, Sonnenquadrat, Henkelkreuz, Halbverschiebung, Arithmogeometrie, Schicht, Muster, Ablage ; le titre « La Livrée d'Hermès » reste en français.
 - La page de confidentialité affiche, comme ses versions fr, en, pt, zh, ru et hi, le courriel de l'auteur (champ `contact` de `data/confidentialite.json`) : à retirer de toutes les langues à la fois si Anibal le décide.
+
+## 22 décembre 2026 : italien, les petites pages (lot 3f)
+
+Textes nouveaux, traduction automatique du français et de l'anglais, **à relire par un lecteur natif** :
+
+- Pages écrites à la main depuis les pages anglaises (mêmes adresses) : `it/about/`, `it/arithmogeometry/`, `it/order-6-magic-square/`, `it/even-order-magic-square-construction/`.
+- Pages engendrées depuis leurs données : `it/pattern-scales/` (`data/gammes.json`, clé `it`), `it/privacy-see-your-music/` (`data/confidentialite.json`, clé `it`) ; `it/search/` (page de recherche).
+- `it/arithmogeometry/` montre la planche 031 de l'édition **anglaise** (`book-viewer/pages/it/031.webp` n'existe pas) ; légende et texte alternatif le disent.
+- Pas encore : la liste des articles (`articles.html`), faute d'article traduit en italien.
+- Glossaire retenu : quadrato magico, croce ansata, aritmogeometria, strati, motivo, deposito ; le titre « La Livrée d'Hermès » reste en français.
+- La page de confidentialité affiche, comme ses versions fr, en, pt, zh, ru, hi et de, le courriel de l'auteur (champ `contact` de `data/confidentialite.json`) : à retirer de toutes les langues à la fois si Anibal le décide.

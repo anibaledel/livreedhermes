@@ -22,7 +22,7 @@ const lire = (f) => readFileSync(path.join(ROOT, f), 'utf8');
 const fichierDe = (u) => (u.endsWith('/') ? `${u}index.html` : u);
 const SITE = 'https://anibal-amiot.com';
 
-const PHRASE = { fr: 'Rien de ce que vous écoutez ne quitte votre appareil.', en: 'Nothing you listen to leaves your device.', pt: 'Nada do que ouve sai do seu dispositivo.', zh: '您收听的内容不会离开您的设备。', ru: 'Ничто из того, что вы слушаете, не покидает ваше устройство.', hi: 'आप जो सुनते हैं वह आपके उपकरण से बाहर नहीं जाता।', de: 'Was Sie hören, verlässt Ihr Gerät nicht.' };
+const PHRASE = { fr: 'Rien de ce que vous écoutez ne quitte votre appareil.', en: 'Nothing you listen to leaves your device.', pt: 'Nada do que ouve sai do seu dispositivo.', zh: '您收听的内容不会离开您的设备。', ru: 'Ничто из того, что вы слушаете, не покидает ваше устройство.', hi: 'आप जो सुनते हैं वह आपके उपकरण से बाहर नहीं जाता।', de: 'Was Sie hören, verlässt Ihr Gerät nicht.', it: 'Ciò che ascolti non lascia il tuo dispositivo.' };
 // La valeur de <html lang> d'une langue : le code, sauf si la table des langues en déclare un autre (pt → pt-PT).
 const LANG_HTML = { pt: 'pt-PT', zh: 'zh-Hans' };
 for (const [l, A] of Object.entries(G.adresses)) {

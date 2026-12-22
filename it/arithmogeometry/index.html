@@ -1,0 +1,436 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Che cos'è l'aritmogeometria? Definizione ed esempio | Anibal Amiot</title>
+<meta name="description" content="L'aritmogeometria costruisce i quadrati magici in modo geometrico, dalla croce ansata alla tessitura Jacquard. Definizione, un esempio di ordine 12 e risultati verificati.">
+<meta property="og:title" content="Che cos'è l'aritmogeometria? Definizione ed esempio | Anibal Amiot">
+<meta property="og:description" content="L'aritmogeometria costruisce i quadrati magici in modo geometrico, dalla croce ansata alla tessitura Jacquard. Definizione, un esempio di ordine 12 e risultati verificati.">
+<meta property="og:image" content="https://anibal-amiot.com/assets/og_image_anibal_amiot.png">
+<meta property="og:url" content="https://anibal-amiot.com/it/arithmogeometry/">
+<meta property="og:type" content="website">
+<meta property="og:locale" content="it_IT">
+<link rel="canonical" href="https://anibal-amiot.com/it/arithmogeometry/">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Che cos'è l'aritmogeometria? Definizione ed esempio | Anibal Amiot">
+<meta name="twitter:description" content="L'aritmogeometria costruisce i quadrati magici in modo geometrico, dalla croce ansata alla tessitura Jacquard. Definizione, un esempio di ordine 12 e risultati verificati.">
+<meta name="twitter:image" content="https://anibal-amiot.com/assets/og_image_anibal_amiot.png">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "DefinedTerm",
+      "@id": "https://anibal-amiot.com/it/arithmogeometry/#terme",
+      "name": "Aritmogeometria",
+      "description": "La costruzione dei quadrati magici con un metodo geometrico anziché aritmetico: ogni numero è collocato come una figura derivata dalla croce ansata, e il tutto si trascrive direttamente in tessitura Jacquard.",
+      "inDefinedTermSet": "https://anibal-amiot.com/it/lexicon/",
+      "url": "https://anibal-amiot.com/it/arithmogeometry/",
+      "inLanguage": "it"
+    },
+    {
+      "@type": "WebPage",
+      "@id": "https://anibal-amiot.com/it/arithmogeometry/#page",
+      "url": "https://anibal-amiot.com/it/arithmogeometry/",
+      "name": "Che cos'è l'aritmogeometria?",
+      "inLanguage": "it",
+      "isPartOf": {
+        "@id": "https://anibal-amiot.com/#website"
+      },
+      "about": {
+        "@id": "https://anibal-amiot.com/it/arithmogeometry/#terme"
+      },
+      "author": {
+        "@id": "https://anibal-amiot.com/a-propos.html#anibal-amiot"
+      },
+      "datePublished": "2026-11-15",
+      "dateModified": "2026-11-15",
+      "license": "https://creativecommons.org/licenses/by-nc/4.0/"
+    },
+    {
+      "@type": "Person",
+      "@id": "https://anibal-amiot.com/a-propos.html#anibal-amiot",
+      "name": "Anibal Edelberto Amiot",
+      "sameAs": [
+        "https://www.wikidata.org/wiki/Q141191562",
+        "https://orcid.org/0009-0002-6414-9448"
+      ]
+    }
+  ]
+}
+</script>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "BreadcrumbList",
+  "itemListElement": [
+    {
+      "@type": "ListItem",
+      "position": 1,
+      "name": "Home",
+      "item": "https://anibal-amiot.com/en/"
+    },
+    {
+      "@type": "ListItem",
+      "position": 2,
+      "name": "Lexicon",
+      "item": "https://anibal-amiot.com/it/lexicon/"
+    },
+    {
+      "@type": "ListItem",
+      "position": 3,
+      "name": "Aritmogeometria",
+      "item": "https://anibal-amiot.com/it/arithmogeometry/"
+    }
+  ]
+}
+</script>
+<style>
+  *{box-sizing:border-box;}
+  html{ overflow-x:hidden; }
+  body{
+    margin:0; background:var(--bg); color:var(--white);
+    min-height:100vh;
+    overflow-x:hidden;
+  }
+  img, canvas, svg{ max-width:100%; }
+  .wrap{ max-width:1120px; margin:0 auto; padding:32px 24px 64px; }
+  header{ text-align:center; margin-bottom:28px; border-bottom:1px solid var(--line); padding-bottom:20px; }
+  header h1{ font-weight:400; font-size:28px; letter-spacing:.05em; margin:8px 0 4px; }
+  header p{ color:var(--dim); font-size:12px; margin:0 0 20px; }
+
+  /* ---------- contenu travaux ---------- */
+  .profile-body{ padding:24px 0 8px; }
+  .profile-intro{
+    max-width:64ch; margin:0 auto 34px; color:var(--dim);
+    font-size:15px; line-height:1.8; text-align:center;
+  }
+  .profile-section{ max-width:64ch; margin:0 auto 34px; }
+  .profile-section h2{
+    font-size:12px; letter-spacing:.14em; text-transform:uppercase; color:var(--gold);
+    font-weight:400; margin:0 0 16px; padding-bottom:8px; border-bottom:1px solid var(--line);
+  }
+  .travaux-list{ list-style:none; padding:0; margin:0; }
+  .travaux-list li{ padding:14px 0; border-top:1px solid var(--line); }
+  .travaux-list li:first-child{ border-top:none; }
+  .travaux-list cite{ font-style:normal; color:var(--white); display:block; margin-bottom:4px; font-size:14px; line-height:1.5; }
+  .travaux-list p.travaux-desc{ color:var(--dim); font-size:12.5px; line-height:1.6; margin:0 0 6px; }
+  .travaux-list a{ color:var(--gold); text-decoration:none; font-size:12.5px; }
+  .travaux-list a:hover{ text-decoration:underline; }
+  .travaux-list span.travaux-meta{ display:block; color:var(--dim); font-size:11px; margin-top:4px; letter-spacing:.02em; }
+  .travaux-list span.travaux-toutes{ color:var(--dim); font-size:11px; }
+  .profile-sources{ color:var(--dim); font-size:11px; margin-top:18px; text-align:center; }
+
+  /* ---------- pied de page (identique aux autres pages) ---------- */
+  .note{ margin-top:60px; padding-top:24px; border-top:1px solid var(--line); text-align:center; }
+  .credit-line{
+    display:flex; align-items:center; justify-content:center; gap:10px; flex-wrap:wrap;
+    font-size:10px; color:var(--dim); margin-top:10px;
+  }
+  .credit-line .credit-sep{ opacity:.5; }
+  .site-nav-row{
+    display:flex; align-items:center; justify-content:center; gap:10px; flex-wrap:wrap;
+    margin-top:6px; }
+  .site-nav-btn{
+    border:1px solid var(--line-strong); background:transparent; color:var(--dim);
+    font-size:10.5px; letter-spacing:.08em; text-transform:uppercase; padding:9px 16px;
+    cursor:pointer; text-decoration:none; transition:border-color .12s ease, color .12s ease;
+  }
+  .site-nav-btn:not(.disabled):hover{ border-color:var(--gold); color:var(--gold); }
+  .center-logo-slot{ display:flex; justify-content:center; margin:26px 0; }
+  .center-logo-slot img{ width:60px; height:60px; opacity:.9; }
+  .footer-title-logo{ display:flex; justify-content:center; margin:22px 0 4px; }
+  .footer-title-logo img{ width:220px; max-width:70%; height:auto; opacity:.85; }
+  .footer-caduceus{ display:flex; justify-content:center; margin:24px 0; }
+  .footer-caduceus img{ height:clamp(240px, 21vw + 78px, 355.56px); width:auto; opacity:.9; }
+  @media (max-width:768px){ .footer-caduceus img{ height:170px; } }
+
+  @media (max-width:768px){
+    .wrap{ padding:20px 16px 48px; }
+    header{ margin-bottom:20px; padding-bottom:16px; }
+    header h1{ font-size:22px; }
+    .site-nav-btn{ padding:11px 16px; }
+  }
+  @media (max-width:480px){
+    header h1{ font-size:19px; letter-spacing:.02em; }
+    header p{ font-size:14px; }
+    .profile-intro{ font-size:14.5px; }
+  }
+  /* ---------- ajouts : page carrés magiques d'ordre pair ---------- */
+  .profile-section h3{
+    font-size:13px; letter-spacing:.06em; color:var(--white);
+    font-weight:400; margin:22px 0 8px;
+  }
+  .profile-section p{ color:var(--dim); font-size:14px; line-height:1.8; margin:0 0 14px; }
+  .profile-section em{ font-style:italic; color:var(--white); }
+  .profile-section strong{ font-weight:400; color:var(--gold); }
+  p.formule{
+    text-align:center; color:var(--white); font-size:14px; line-height:2;
+    margin:18px 0; padding:14px 16px;
+    border-top:1px solid var(--line); border-bottom:1px solid var(--line);
+  }
+  .profile-section pre{
+    overflow-x:auto; margin:16px 0; padding:14px 16px;
+    border:1px solid var(--line); background:rgba(0,0,0,.18);
+  }
+  .profile-section pre code{
+    font-family:ui-monospace,SFMono-Regular,Menlo,Consolas,monospace;
+    font-size:12.5px; line-height:1.9; color:var(--dim); white-space:pre;
+  }
+  table.tableau-ordres{
+    width:100%; border-collapse:collapse; margin:18px 0; font-size:13px;
+  }
+  table.tableau-ordres caption{
+    caption-side:top; text-align:left; color:var(--gold);
+    font-size:11px; letter-spacing:.12em; text-transform:uppercase; padding-bottom:8px;
+  }
+  table.tableau-ordres th, table.tableau-ordres td{
+    border:1px solid var(--line); padding:7px 9px; text-align:center;
+    color:var(--dim); font-weight:400;
+  }
+  table.tableau-ordres thead th{ color:var(--white); }
+  table.tableau-ordres tbody th{ color:var(--gold); text-align:left; }
+
+  /* ---------- carré affiché et figures ---------- */
+  table.carre-magique{
+    border-collapse:collapse; margin:18px auto; font-size:13px;
+  }
+  table.carre-magique caption{
+    caption-side:top; text-align:center; color:var(--gold);
+    font-size:11px; letter-spacing:.12em; text-transform:uppercase; padding-bottom:10px;
+  }
+  table.carre-magique td{
+    border:1px solid var(--line); width:46px; height:46px; text-align:center;
+    vertical-align:middle; color:var(--white); position:relative; padding:0;
+  }
+  table.carre-magique td span{
+    display:block; font-size:9px; letter-spacing:.08em; color:var(--gold); margin-top:1px;
+  }
+  .deux-figures{
+    display:flex; flex-wrap:wrap; gap:24px; justify-content:center; margin:22px 0;
+  }
+  .deux-figures figure{ margin:0; text-align:center; }
+  .deux-figures figcaption{
+    color:var(--dim); font-size:11px; letter-spacing:.1em;
+    text-transform:uppercase; margin-top:8px;
+  }
+</style>
+<link rel="stylesheet" href="../../assets/fonts/barlow-semi-condensed/barlow-semi-condensed.css">
+<link rel="stylesheet" href="../../style.css">
+<link rel="stylesheet" href="../../assets/fonts.css">
+<link rel="stylesheet" href="../../assets/breadcrumb.css">
+<link rel="stylesheet" href="../../assets/atalanta-bg.css">
+<!-- @head-icons:start — engendré depuis includes/, ne pas éditer ici (voir scripts/build-header.js) -->
+<link rel="icon" href="../../favicon.ico" sizes="32x32">
+<link rel="icon" type="image/png" href="../../assets/favicon-32.png" sizes="32x32">
+<link rel="apple-touch-icon" href="../../assets/apple-touch-icon.png">
+<link rel="preload" href="../../assets/fonts/barlow-semi-condensed/barlow-semi-condensed-latin-300-normal.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="../../assets/fonts/barlow-semi-condensed/barlow-semi-condensed-latin-400-normal.woff2" as="font" type="font/woff2" crossorigin>
+<!-- @head-icons:end -->
+<!-- @hreflang:start — engendré depuis scripts/langues.js, ne pas éditer ici (voir scripts/build-header.js) -->
+<link rel="alternate" hreflang="fr" href="https://anibal-amiot.com/arithmogeometrie.html">
+<link rel="alternate" hreflang="en" href="https://anibal-amiot.com/en/arithmogeometry/">
+<link rel="alternate" hreflang="es" href="https://anibal-amiot.com/es/que-es-la-aritmogeometria/">
+<link rel="alternate" hreflang="zh-Hans" href="https://anibal-amiot.com/zh/arithmogeometry/">
+<link rel="alternate" hreflang="ru" href="https://anibal-amiot.com/ru/arithmogeometry/">
+<link rel="alternate" hreflang="pt-PT" href="https://anibal-amiot.com/pt/arithmogeometry/">
+<link rel="alternate" hreflang="hi" href="https://anibal-amiot.com/hi/arithmogeometry/">
+<link rel="alternate" hreflang="de" href="https://anibal-amiot.com/de/arithmogeometry/">
+<link rel="alternate" hreflang="it" href="https://anibal-amiot.com/it/arithmogeometry/">
+<link rel="alternate" hreflang="x-default" href="https://anibal-amiot.com/en/arithmogeometry/">
+<!-- @hreflang:end -->
+</head>
+<body>
+<div class="wrap">
+<!-- @header:start — engendré depuis includes/, ne pas éditer ici (voir scripts/build-header.js) -->
+<a class="skip-link" href="#contenu" style="position:absolute;left:-9999px;">Vai al contenuto</a>
+<header class="site-header">
+  <img src="../../assets/title-logo-footer.png" alt="La Livrée d'Hermès" width="264" height="65" style="width:264px;max-width:80%;height:auto;display:block;margin:0 auto 10px;">
+</header>
+<p class="site-libre"><a href="../../licences.html" hreflang="fr">Accesso libero e completo — su questo sito non si vende nulla — licenza CC BY-NC 4.0 (in francese)</a></p>
+<!-- @header:end -->
+<!-- @main:start -->
+<main id="contenu">
+  <div class="atalanta-zone" style="--atalanta-plate:url(/assets/atalanta/plate-37-profil.avif);">
+  <header class="atalanta-block" style="padding:32px 24px;">
+    <span class="corner tl"></span><span class="corner tr"></span><span class="corner bl"></span><span class="corner br"></span>
+    <span class="corner2 tl2"></span><span class="corner2 tr2"></span><span class="corner2 bl2"></span><span class="corner2 br2"></span>
+    <nav class="breadcrumb" aria-label="Percorso di navigazione">
+      <a href="https://anibal-amiot.com/it/">Pagina iniziale</a><span class="sep">/</span><span aria-current="page">Aritmogeometria</span>
+    </nav>
+    <h1>Aritmogeometria</h1>
+    <p>Che cos'è l'aritmogeometria?</p>
+<!-- @langues:start — engendré depuis scripts/langues.js, ne pas éditer ici (voir scripts/build-header.js) -->
+<link rel="preload" href="../../assets/fonts/libelles/libelles-zh.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="../../assets/fonts/libelles/libelles-ja.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="../../assets/fonts/libelles/libelles-th.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="../../assets/fonts/libelles/libelles-ru.woff2" as="font" type="font/woff2" crossorigin>
+<p class="other-langs">Altre lingue: <a href="https://anibal-amiot.com/arithmogeometrie.html" lang="fr">Français</a> · <a href="https://anibal-amiot.com/en/arithmogeometry/" lang="en">English</a> · <a href="https://anibal-amiot.com/es/que-es-la-aritmogeometria/" lang="es">Español</a> · <a href="https://anibal-amiot.com/zh/arithmogeometry/" lang="zh-Hans">简体中文</a> · <a href="https://anibal-amiot.com/ru/arithmogeometry/" lang="ru">Русский</a> · <a href="https://anibal-amiot.com/pt/arithmogeometry/" lang="pt-PT">Português</a> · <a href="https://anibal-amiot.com/hi/arithmogeometry/" lang="hi">हिन्दी</a> · <a href="https://anibal-amiot.com/de/arithmogeometry/" lang="de">Deutsch</a></p>
+<!-- @langues:end -->
+  </header>
+  </div>
+
+  <div class="profile-body">
+    <p class="profile-intro">L'aritmogeometria costruisce i quadrati magici con un <strong>metodo geometrico anziché
+    aritmetico</strong>: ogni numero è collocato come una figura derivata dalla croce ansata, e il tutto si trascrive
+    direttamente in tessitura Jacquard. Il termine è proposto da Anibal Edelberto Amiot in
+    <em>La Livrée d'Hermès</em> (2026).</p>
+
+    <div class="profile-section">
+      <h2>Un esempio: l'ordine 12 del libro</h2>
+      <p>La tavola 031 del trattato mostra otto quadrati di 12 × 12 caselle. Quattro sono quadrati di ordine 6 posti in una cornice, come copie
+      identiche o riflessi speculari; gli altri quattro invertono i loro colori. Il libro li chiama
+      «la ritrascrizione dei quadrati magici di ordine 12» (originale francese). Ogni casella è una figura colorata, e
+      questo disegno è tessuto così com'è sul telaio Jacquard.</p>
+      <figure class="figure-arith">
+        <img src="../../book-viewer/pages/en/031.webp" alt="Tavola 031 del libro: otto quadrati 12 × 12 composti come riflessi speculari e copie identiche di quadrati di ordine 6" width="1920" height="1080" loading="lazy" style="max-width:100%;height:auto;">
+        <figcaption>Tavola 031 di <em>La Livrée d'Hermès</em> (edizione inglese).</figcaption>
+      </figure>
+      <p>Un quadrato magico di ordine 12 ha costante 12 × 145 / 2 = <strong>870</strong>. Il libro ne conta 64 per
+      assemblaggio.</p>
+    </div>
+
+    <div class="profile-section">
+      <h2>Risultati principali, con il loro stato</h2>
+      <ul>
+        <li><strong>2 croci ansate</strong> di ordine 6 — verificato (registro del repository).</li>
+        <li><strong>256 quadrati solari</strong> di ordine 6, 128 per croce — verificato (registro del repository).</li>
+        <li><strong>64 quadrati magici di ordine 12</strong> per assemblaggio, costante 870 — verificato (registro del repository).</li>
+        <li><strong>360 strati</strong>: 15 famiglie di assi × 4 nature × 6 livelli — verificato (rieseguito in CI).</li>
+        <li>I 256 motivi che hanno una pagina propria disegnano solo <strong>224 griglie distinte</strong> — verificato (rieseguito in CI).</li>
+      </ul>
+      <p>Questi numeri non contano la stessa cosa. I 256 motivi con pagina propria (8 forme × 32 esagrammi) disegnano 224 griglie distinte, perché due forme su otto disegnano le stesse 32 griglie (script <a href="https://anibal-amiot.com/tools/verify_six_formes.mjs" style="color:var(--gold);">verify_six_formes.mjs</a>); tutte queste 224 griglie sono nel corpus di riferimento di 256 griglie, di cui 32 non hanno pagina propria (script <a href="https://anibal-amiot.com/tools/comparer_corpus_pages.mjs" style="color:var(--gold);">comparer_corpus_pages.mjs</a>). Le 512 griglie unificate del corpus scientifico sono queste 256 griglie del corpus di riferimento più 256 griglie della coppia YIN (script <a href="https://anibal-amiot.com/tools/cube_edges.py" style="color:var(--gold);">cube_edges.py</a>, riga «512 / 256 / 128» di <a href="../figures-and-sources/" style="color:var(--gold);">Cifre e fonti</a>).</p>
+      <p>Ogni riga si può rileggere in <a href="../figures-and-sources/" style="color:var(--gold);">Cifre e fonti</a> e in <a href="../../data/resultats-etablis.json" style="color:var(--gold);">resultats-etablis.json</a>,
+      con lo script che la riproduce e la riga che stampa.</p>
+    </div>
+
+    <p class="profile-sources">Per proseguire:
+    <a href="../book/" style="color:var(--gold);">il libro</a>,
+    <a href="../lexicon/" style="color:var(--gold);">il lessico</a>,
+    <a href="../works/" style="color:var(--gold);">i depositi</a>,
+    <a href="../order-6-magic-square/" style="color:var(--gold);">il quadrato magico di ordine 6</a>.</p>
+  </div>
+</main>
+<!-- @main:end -->
+</div>
+<script src="../../assets/share-widget.js"></script>
+<script src="../../assets/soutien-gate.js"></script>
+<!-- @navtiles:start — engendré depuis scripts/nav-tiles.js, ne pas éditer ici (voir scripts/build-header.js) -->
+<div class="note">
+    <div class="nav-tiles nav-tiles-accueil nav-fixes">
+      <a class="nav-tile" href="../../it/"><img class="nav-tile-icon" src="../../assets/nav-icons/accueil.png" alt="" width="72" height="72" loading="lazy"><span class="nav-tile-body"><span class="nav-tile-label">Pagina iniziale</span><span class="nav-tile-excerpt">Il libro, le sue tavole e l'insieme degli strumenti.</span></span></a>
+      <a class="nav-tile" href="../../articles.html" hreflang="fr"><img class="nav-tile-icon" src="../../assets/nav-icons/articles.png" alt="" width="72" height="72" loading="lazy"><span class="nav-tile-body"><span class="nav-tile-label">Articoli <span class="lien-langue">(in francese)</span></span><span class="nav-tile-excerpt">Riflessioni e ricerche intorno a La Livrée d'Hermès.</span></span></a>
+    </div>
+
+    <div class="footer-caduceus">
+      <picture><source srcset="../../assets/logo-caducee-fixe.png" media="(prefers-reduced-motion: reduce)"><img src="../../assets/logo-caducee.gif" alt="La Livrée d'Hermès" width="420" height="594" loading="lazy"></picture>
+    </div>
+    <a class="site-nav-btn" href="https://anibal-amiot.com/it/support/" style="display:inline-block; margin:14px 0;" title="Sostieni La Livrée d'Hermès a un prezzo a tua scelta: tutto è libero con licenza CC BY-NC 4.0; il tuo sostegno finanzia la prosecuzione del progetto.">Sostieni il progetto</a>
+
+    <nav class="nav-categories" aria-label="Pagine del sito">
+      <details class="nav-cat">
+        <summary><span class="nav-cat-titre">Gallerie</span><span class="nav-cat-nombre">3</span></summary>
+        <ul>
+          <li><a href="../../it/animations/"><span class="nav-cat-label">Galleria di animazioni</span><span class="nav-cat-texte">Le animazioni delle collezioni di fondi, in sei gruppi: da guardare, visualizzare in anteprima e scaricare in MP4.</span></a></li>
+          <li><a href="../../it/two-colour-gallery/"><span class="nav-cat-label">Galleria bicolore</span><span class="nav-cat-texte">142 motivi bicolori generati dagli assi e chiusi sul cubo — grana di lettura, pavimentazione, esportazione.</span></a></li>
+          <li><a href="../../it/three-colour-gallery/"><span class="nav-cat-label">Galleria tricolore</span><span class="nav-cat-texte">Motivi unificati, generati dalla miscela di tinte — seleziona un motivo per vedere la sua pavimentazione.</span></a></li>
+        </ul>
+      </details>
+      <details class="nav-cat">
+        <summary><span class="nav-cat-titre">Animazioni</span><span class="nav-cat-nombre">3</span></summary>
+        <ul>
+          <li><a href="../../it/animations/"><span class="nav-cat-label">Galleria di animazioni</span><span class="nav-cat-texte">Le animazioni delle collezioni di fondi, in sei gruppi: da guardare, visualizzare in anteprima e scaricare in MP4.</span></a></li>
+          <li><a href="../../it/wallpapers/"><span class="nav-cat-label">Sfilata</span><span class="nav-cat-texte">La Sfilata concatena i motivi a schermo intero, al ritmo del suono o di un timer regolabile: scegli una categoria, poi avvia.</span></a></li>
+          <li><a href="../../it/see-your-music/"><span class="nav-cat-label">Vedere la propria musica</span><span class="nav-cat-texte">Scegli un brano, un file o il microfono: la pagina cerca il motivo di La Livrée d’Hermès il cui spettro è più vicino a quello del suono.</span></a></li>
+        </ul>
+      </details>
+      <details class="nav-cat">
+        <summary><span class="nav-cat-titre">Estrazioni e stampe</span><span class="nav-cat-nombre">4</span></summary>
+        <ul>
+          <li><a href="../../it/estrazione-i-ching/"><span class="nav-cat-label">Estrazione dello Yi Jing</span><span class="nav-cat-texte">Estrai un esagramma a caso e scopri il suo quadrato, oppure sfoglia la scacchiera delle 64 mutazioni.</span></a></li>
+          <li><a href="../../it/360-layers/"><span class="nav-cat-label">360 strati</span><span class="nav-cat-texte">Estrai e scarica gli strati pronti per la stampa.</span></a></li>
+          <li><a href="../../it/downloads/"><span class="nav-cat-label">Motivi SVG</span><span class="nav-cat-texte">Scarica gli strati di stampa in 4 categorie di combinazioni di tratti, in SVG.</span></a></li>
+          <li><a href="../../it/esagrammi/"><span class="nav-cat-label">Esagrammi</span><span class="nav-cat-texte">I 64 esagrammi dello Yi Jing: giudizio, trigrammi e quadrato magico per ciascuno.</span></a></li>
+        </ul>
+      </details>
+      <details class="nav-cat">
+        <summary><span class="nav-cat-titre">Strumenti creativi</span><span class="nav-cat-nombre">8</span></summary>
+        <ul>
+          <li><a href="../../it/create-a-pattern/"><span class="nav-cat-label">Creare un motivo</span><span class="nav-cat-texte">Componi i tuoi motivi tessili a partire dalle 60 immagini dello Yi Jing.</span></a></li>
+          <li><a href="../../it/two-colour-patterns/"><span class="nav-cat-label">Motivi bicolori</span><span class="nav-cat-texte">Componi una cella 12×12, sei livelli, ciascuno con la propria famiglia e la propria tinta.</span></a></li>
+          <li><a href="../../creation-bicolore-v2.html" hreflang="fr"><span class="nav-cat-label">Motivi bicolori v2 <span class="lien-langue">(in francese)</span></span><span class="nav-cat-texte">La seconda divisione delle diagonali (YA/AY), vocabolario e stati del semi-spostamento — accanto allo strumento v1.</span></a></li>
+          <li><a href="../../it/encoder/"><span class="nav-cat-label">Codificatore</span><span class="nav-cat-texte">Codifica steganografica geometrica con doppio referente, croce ansata e Jacquard.</span></a></li>
+          <li><a href="../../carter-demo.html" hreflang="fr"><span class="nav-cat-label">Carter Random <span class="lien-langue">(in francese)</span></span><span class="nav-cat-texte">Demo interattiva: la griglia e i referenti derivati dalla chiave.</span></a></li>
+          <li><a href="../../it/unified-patterns/"><span class="nav-cat-label">Unified Patterns</span><span class="nav-cat-texte">I 64 motivi degli esagrammi, personalizzabili e scaricabili in alta risoluzione.</span></a></li>
+          <li><a href="../../it/chladni/"><span class="nav-cat-label">Cimatica</span><span class="nav-cat-texte">La pavimentazione la cui frequenza spaziale è più vicina al suono che emetti.</span></a></li>
+          <li><a href="../../it/tools/"><span class="nav-cat-label">Strumenti</span><span class="nav-cat-texte">Tutti gli strumenti interattivi del sito, riuniti in un solo luogo.</span></a></li>
+        </ul>
+      </details>
+      <details class="nav-cat">
+        <summary><span class="nav-cat-titre">Sul progetto</span><span class="nav-cat-nombre">8</span></summary>
+        <ul>
+          <li><a href="../../it/book/"><span class="nav-cat-label">Il trattato</span><span class="nav-cat-texte">Il trattato e le sue edizioni tradotte, gli esagrammi e il lessico.</span></a></li>
+          <li><a href="../../it/about/"><span class="nav-cat-label">Informazioni</span><span class="nav-cat-texte">L'autore e il suo libro, all'incrocio tra filosofia, matematica e scienza applicata.</span></a></li>
+          <li><a href="../../it/lexicon/"><span class="nav-cat-label">Lessico</span><span class="nav-cat-texte">Dieci nozioni chiave per capire La Livrée d'Hermès.</span></a></li>
+          <li><a href="../../it/documentary-profile/"><span class="nav-cat-label">Profilo documentale</span><span class="nav-cat-texte">Brevetti e 63 disegni e modelli registrati presso l'INPI, che coprono i quadrati di ordine 12.</span></a></li>
+          <li><a href="../../it/contact/"><span class="nav-cat-label">Contatto</span><span class="nav-cat-texte">Contatta l'autore per un progetto o una commissione di motivi e stampe tessili.</span></a></li>
+          <li><a href="../../it/support/"><span class="nav-cat-label">Sostieni</span><span class="nav-cat-texte">Sostieni La Livrée d'Hermès a un prezzo a tua scelta: il sito e i suoi contenuti restano liberi.</span></a></li>
+          <li><a href="../../it/figures-and-sources/"><span class="nav-cat-label">Cifre e fonti</span><span class="nav-cat-texte">Ogni cifra del sito, lo script che la riproduce e la riga che stampa.</span></a></li>
+          <li><a href="../../it/works/"><span class="nav-cat-label">Lavori</span><span class="nav-cat-texte">Depositi, codice e articoli sottomessi, ciascuno datato e aperto.</span></a></li>
+        </ul>
+      </details>
+    </nav>
+
+    <div class="center-logo-slot center-logo-slot-bottom">
+      <picture><source srcset="../../assets/logo-static-fixe.png" media="(prefers-reduced-motion: reduce)"><img src="../../assets/logo-static.gif" alt="La Livrée d'Hermès" width="176" height="176" loading="lazy"></picture>
+    </div>
+
+    <div class="credit-line">
+      <span>© <span id="credit-year">2026</span> Anibal Edelberto Amiot — CC BY-NC 4.0</span>
+      <span class="credit-sep">·</span>
+      <span>Realizzato in collaborazione con Claude</span>
+    </div>
+
+    <div class="footer-title-logo">
+      <img src="../../assets/title-logo-footer.png" alt="La Livrée d'Hermès" width="264" height="65" loading="lazy">
+    </div>
+  </div>
+<!-- @navtiles:end -->
+<!-- @footer:start — engendré depuis includes/, ne pas éditer ici (voir scripts/build-header.js) -->
+<footer class="site-footer">
+  <nav class="site-footer-nav" aria-label="Piè di pagina">
+    <a href="../../it/">Pagina iniziale</a>
+    <a href="../../it/book/">Il trattato</a>
+    <a href="../../it/lexicon/">Lessico</a>
+    <a href="../../it/works/">Lavori</a>
+    <a href="../../research/" hreflang="en">Stato dei lavori (in inglese)</a>
+    <a href="../../it/tools/">Strumenti</a>
+    <a href="../../it/esagrammi/">Esagrammi</a>
+    <a href="../../motifs/" hreflang="en">Motivi (in inglese)</a>
+    <a href="../../it/about/">Sull'autore</a>
+    <a href="../../it/documentary-profile/">Profilo documentario</a>
+    <a href="../../it/contact/">Contatto</a>
+    <a href="../../it/support/">Sostieni il progetto</a>
+    <a href="../../it/search/">Ricerca</a>
+  </nav>
+  <p class="site-footer-agents">
+    <a href="https://anibal-amiot.com/llms.txt">llms.txt</a>
+    · <a href="https://anibal-amiot.com/sitemap.xml">sitemap.xml</a>
+    · <a href="https://anibal-amiot.com/robots.txt">robots.txt</a>
+    · <a href="https://anibal-amiot.com/it/figures-and-sources/">it/figures-and-sources/</a>
+    · <a href="https://anibal-amiot.com/it/works/">it/works/</a>
+    · <a href="https://anibal-amiot.com/it/lexicon/">it/lexicon/</a>
+    · <a href="https://anibal-amiot.com/pour-les-agents.html" hreflang="fr">pour-les-agents.html</a> (FR)
+  </p>
+  <p class="site-footer-licence">
+    Contenuti sotto <a href="https://creativecommons.org/licenses/by-nc/4.0/" rel="license noopener" target="_blank">CC BY-NC 4.0</a>
+    · codice sotto AGPL v3, licenza commerciale su richiesta
+    · <a href="https://doi.org/10.5281/zenodo.22722485" rel="noopener" target="_blank">DOI 10.5281/zenodo.22722485</a>
+    · traduzione fatta con l'IA — per segnalare correzioni, usare la <a href="../../it/contact/">pagina di contatto</a> (in francese)
+    · <a href="../../licences.html" hreflang="fr">Licenze (in francese)</a>
+  </p>
+</footer>
+<!-- @footer:end -->
+</body>
+</html>

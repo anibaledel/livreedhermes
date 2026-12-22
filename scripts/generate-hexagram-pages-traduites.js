@@ -300,7 +300,7 @@ const L = {
     title: (c, p, n, kw) => HT.titre('it', c, p, n, kw),
     description: (c, p, n, kw) => [`${HT.enTete('it', c, p, n, kw)}: giudizio, immagine, trigrammi, quadrato magico.`, `${HT.enTete('it', c, p, n, kw)}: giudizio, immagine, quadrato magico.`, `${HT.enTete('it', c, p, n, kw)}: giudizio, quadrato magico.`],
     sub: (c, kw, hz) => `Indice binario <b>${c}</b> (da 0 a 63; «n. cronologico» del sito, ordine per pesi binari) · n. tradizionale King Wen <b>${kw}</b> · ${hz}`,
-    by: (date) => `Di <a href="${SITE}/a-propos.html" hreflang="fr">Anibal Edelberto Amiot</a> — Aggiornato il ${date}`,
+    by: (date) => `Di <a href="${SITE}/${adresseDans('a-propos.html', 'it')}">Anibal Edelberto Amiot</a> — Aggiornato il ${date}`,
     alt: (c, n, kw) => `Quadrato magico / pavimentazione associati all'esagramma ${c} (n. King Wen ${kw}, ${n})`,
     figcaption: "Pavimentazione del quadrato magico associato a questo esagramma, La Livrée d'Hermès.",
     upper: 'Trigramma superiore', lower: 'Trigramma inferiore', image: 'Immagine', judgement: 'Giudizio', sixLines: 'Le sei linee',
