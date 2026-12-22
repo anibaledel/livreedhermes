@@ -3,7 +3,8 @@
   "adresses": {
     "fr": { "page": "confidentialite-voir-sa-musique.html", "accueil": "https://anibal-amiot.com/" },
     "en": { "page": "en/privacy-see-your-music/", "accueil": "https://anibal-amiot.com/en/" },
-    "pt": { "page": "pt/privacy-see-your-music/", "accueil": "https://anibal-amiot.com/pt/" }
+    "pt": { "page": "pt/privacy-see-your-music/", "accueil": "https://anibal-amiot.com/pt/" },
+    "zh": { "page": "zh/privacy-see-your-music/", "accueil": "https://anibal-amiot.com/zh/" }
   },
   "contact": "anibaledel@gmail.com",
   "textes": {
@@ -83,6 +84,26 @@
         { "h2": "Crianças", "p": ["A aplicação não recolhe dados, incluindo de crianças. Contém um aviso sobre imagens de alto contraste (veja o aviso de fotossensibilidade na aplicação)."]},
         { "h2": "Os seus direitos", "p": ["Como nenhum dado pessoal é recolhido, não há nada a que aceder nem que apagar. Para qualquer questão, escreva para {contact}."]},
         { "h2": "Alterações", "p": ["Se esta política mudar, a data acima é atualizada e a nova versão é publicada no mesmo endereço."]}
+      ]
+    },
+    "zh": {
+      "titre": "“看见你的音乐”应用的隐私政策：您收听的内容不会离开设备 — La Livrée d'Hermès",
+      "description": "应用程序“看见你的音乐”的隐私政策：您收听的内容不会离开您的设备；无账户、无广告、无追踪。",
+      "ariane": "导航路径",
+      "accueil": "首页",
+      "miette": "“看见你的音乐”的隐私",
+      "h1": "隐私政策 — 看见你的音乐",
+      "maj": "最后更新：2026 年 11 月 22 日",
+      "editeur": "发布者：Anibal Edelberto Amiot，La Livrée d'Hermès的作者。联系方式：",
+      "sections": [
+        { "h2": "一句话", "p": ["您收听的内容不会离开您的设备。"]},
+        { "h2": "应用程序使用什么", "ul": ["<b>麦克风</b>，如果您选择“麦克风”来源：声音在您的设备上实时分析，用来绘制图案。它不会被录制、发送或保存。", "<b>您选择的音频文件</b>：只在您的设备上播放，不会上传。", "<b>本地存储</b>：应用程序可能在设备上记住您的设置（底纹、节奏、调色板、已读的警告）。这些信息留在设备上，您可以通过删除应用程序的数据来清除。", "<b>您录制的图像和视频</b>：它们在您的设备上生成，保存在您决定的位置。我们无法访问它们。"]},
+        { "h2": "应用程序不做什么", "ul": ["无账户，无需注册。", "无广告。", "无追踪或行为分析工具。", "不收集、出售或与第三方共享任何个人数据。"]},
+        { "h2": "网络", "p": ["应用程序从网站 anibal-amiot.com 加载自己的文件（图案、底纹、翻译）。与任何网站一样，服务器可能保留常规的技术日志（IP 地址、日期、请求的文件），用于安全和正常运行。它们不用于识别您。", "在网页“看见你的音乐”上，“La semaine”板块提供 YouTube 和 TikTok 视频：在您点击播放之前，不会从这些服务加载任何内容；点击之后，视频受相关服务的政策约束。"]},
+        { "h2": "购买", "p": ["如果提供付费版本，购买由应用商店（Google Play）处理。我们既不会收到您的支付信息，也不会收到您的身份：只会收到解锁已购买的确认。"]},
+        { "h2": "儿童", "p": ["应用程序不收集数据，包括儿童的数据。它含有关于高对比度图像的警告（见应用程序中的光敏性警告）。"]},
+        { "h2": "您的权利", "p": ["由于不收集任何个人数据，没有可供您访问或我们删除的内容。如有任何问题，请写信至 {contact}。"]},
+        { "h2": "变更", "p": ["如果本政策有变动，上方的日期会更新，新版本将发布在同一地址。"]}
       ]
     }
   }

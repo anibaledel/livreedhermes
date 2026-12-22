@@ -366,7 +366,7 @@ const L = {
     title: (c, p, n, kw) => HT.titre('zh', c, p, n, kw),
     description: (c, p, n, kw) => [`${HT.enTete('zh', c, p, n, kw)}：卦辞、象、八卦与幻方。`, `${HT.enTete('zh', c, p, n, kw)}：卦辞、象与幻方。`, `${HT.enTete('zh', c, p, n, kw)}：卦辞与幻方。`],
     sub: (c, kw, hz) => `二进制索引 <b>${c}</b>（0 至 63；本站的“时间序号”，按二进制权重排序）· 传统 King Wen 编号 <b>${kw}</b> · ${hz}`,
-    by: (date) => `<a href="${SITE}/a-propos.html" hreflang="fr">Anibal Edelberto Amiot</a> 著 — ${date}更新`,
+    by: (date) => `<a href="${SITE}/${adresseDans('a-propos.html', 'zh')}">Anibal Edelberto Amiot</a> 著 — ${date}更新`,
     alt: (c, n, kw) => `与第 ${c} 卦（King Wen 编号 ${kw}，${n}）对应的幻方与铺砌图案`,
     figcaption: '与此卦对应的幻方铺砌图案，出自 La Livrée d\'Hermès。',
     upper: '上卦', lower: '下卦', image: '象', judgement: '卦辞', sixLines: '六爻',

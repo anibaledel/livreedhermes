@@ -1,0 +1,628 @@
+<!DOCTYPE html>
+<html lang="zh-Hans">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>6 阶幻方：几何构造、和 111 与安卡十字 | Anibal Amiot</title>
+<meta name="description" content="6 阶幻方的和为 111。逐格构造、一个完整示例、两个安卡十字、18,432 种标注（其中 8,192 种可铺满平面）。">
+<meta property="og:title" content="6 阶幻方：几何构造、和 111 与安卡十字 | Anibal Amiot">
+<meta property="og:description" content="6 阶幻方的和为 111。逐格构造、一个完整示例、两个安卡十字、18,432 种标注（其中 8,192 种可铺满平面）。">
+<meta property="og:image" content="https://anibal-amiot.com/assets/og_image_anibal_amiot.png">
+<meta property="og:url" content="https://anibal-amiot.com/zh/order-6-magic-square/">
+<meta property="og:type" content="website">
+<meta property="og:locale" content="zh_CN">
+<link rel="canonical" href="https://anibal-amiot.com/zh/order-6-magic-square/">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="6 阶幻方：几何构造、和 111 与安卡十字 | Anibal Amiot">
+<meta name="twitter:description" content="6 阶幻方的和为 111。逐格构造、一个完整示例、两个安卡十字、18,432 种标注（其中 8,192 种可铺满平面）。">
+<meta name="twitter:image" content="https://anibal-amiot.com/assets/og_image_anibal_amiot.png">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "Article",
+      "@id": "https://anibal-amiot.com/zh/order-6-magic-square/#article",
+      "url": "https://anibal-amiot.com/zh/order-6-magic-square/",
+      "headline": "6 阶幻方：几何构造、和 111 与安卡十字",
+      "inLanguage": "zh-Hans",
+      "author": {
+        "@id": "https://anibal-amiot.com/a-propos.html#anibal-amiot"
+      },
+      "about": [
+        {
+          "@type": "Thing",
+          "name": "6 阶幻方"
+        },
+        {
+          "@type": "Thing",
+          "name": "幻方"
+        },
+        {
+          "@type": "Thing",
+          "name": "安卡十字"
+        }
+      ],
+      "isBasedOn": {
+        "@id": "https://doi.org/10.5281/zenodo.22722485"
+      },
+      "license": "https://creativecommons.org/licenses/by-nc/4.0/"
+    },
+    {
+      "@type": "Person",
+      "@id": "https://anibal-amiot.com/a-propos.html#anibal-amiot",
+      "name": "Anibal Edelberto Amiot",
+      "sameAs": [
+        "https://www.wikidata.org/wiki/Q141191562",
+        "https://orcid.org/0009-0002-6414-9448"
+      ]
+    },
+    {
+      "@type": "FAQPage",
+      "@id": "https://anibal-amiot.com/zh/order-6-magic-square/#faq",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "为什么 6 阶幻方的和是 111？",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "1 到 36 的总和为 36 x 37 / 2 = 666，由六行等和平分：666 / 6 = 111。一般地，M = n(n^2+1)/2。"
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "6 阶有多少个安卡十字图形？",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "恰好两个，且互补：一个有横画的地方，另一个有竖画。有 8,192 种幻方标注带有它们，每个 4,096 种。"
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "这个方法与 LUX 或 Strachey 有何不同？",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "LUX 和 Strachey 是流程：必须一步步执行。这里一个格子的值由它的坐标和类别算出，不需要其他格子。"
+          }
+        }
+      ]
+    }
+  ]
+}
+</script>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "BreadcrumbList",
+  "itemListElement": [
+    { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://anibal-amiot.com/en/" },
+    { "@type": "ListItem", "position": 2, "name": "Research deposits", "item": "https://anibal-amiot.com/en/works/" }
+  ]
+}
+</script>
+<style>
+  *{box-sizing:border-box;}
+  html{ overflow-x:hidden; }
+  body{
+    margin:0; background:var(--bg); color:var(--white);
+    min-height:100vh;
+    overflow-x:hidden;
+  }
+  img, canvas, svg{ max-width:100%; }
+  .wrap{ max-width:1120px; margin:0 auto; padding:32px 24px 64px; }
+  header{ text-align:center; margin-bottom:28px; border-bottom:1px solid var(--line); padding-bottom:20px; }
+  header h1{ font-weight:400; font-size:28px; letter-spacing:.05em; margin:8px 0 4px; }
+  header p{ color:var(--dim); font-size:12px; margin:0 0 20px; }
+
+  /* ---------- contenu travaux ---------- */
+  .profile-body{ padding:24px 0 8px; }
+  .profile-intro{
+    max-width:64ch; margin:0 auto 34px; color:var(--dim);
+    font-size:15px; line-height:1.8; text-align:center;
+  }
+  .profile-section{ max-width:64ch; margin:0 auto 34px; }
+  .profile-section h2{
+    font-size:12px; letter-spacing:.14em; text-transform:uppercase; color:var(--gold);
+    font-weight:400; margin:0 0 16px; padding-bottom:8px; border-bottom:1px solid var(--line);
+  }
+  .travaux-list{ list-style:none; padding:0; margin:0; }
+  .travaux-list li{ padding:14px 0; border-top:1px solid var(--line); }
+  .travaux-list li:first-child{ border-top:none; }
+  .travaux-list cite{ font-style:normal; color:var(--white); display:block; margin-bottom:4px; font-size:14px; line-height:1.5; }
+  .travaux-list p.travaux-desc{ color:var(--dim); font-size:12.5px; line-height:1.6; margin:0 0 6px; }
+  .travaux-list a{ color:var(--gold); text-decoration:none; font-size:12.5px; }
+  .travaux-list a:hover{ text-decoration:underline; }
+  .travaux-list span.travaux-meta{ display:block; color:var(--dim); font-size:11px; margin-top:4px; letter-spacing:.02em; }
+  .travaux-list span.travaux-toutes{ color:var(--dim); font-size:11px; }
+  .profile-sources{ color:var(--dim); font-size:11px; margin-top:18px; text-align:center; }
+
+  /* ---------- pied de page (identique aux autres pages) ---------- */
+  .note{ margin-top:60px; padding-top:24px; border-top:1px solid var(--line); text-align:center; }
+  .credit-line{
+    display:flex; align-items:center; justify-content:center; gap:10px; flex-wrap:wrap;
+    font-size:10px; color:var(--dim); margin-top:10px;
+  }
+  .credit-line .credit-sep{ opacity:.5; }
+  .site-nav-row{
+    display:flex; align-items:center; justify-content:center; gap:10px; flex-wrap:wrap;
+    margin-top:6px; }
+  .site-nav-btn{
+    border:1px solid var(--line-strong); background:transparent; color:var(--dim);
+    font-size:10.5px; letter-spacing:.08em; text-transform:uppercase; padding:9px 16px;
+    cursor:pointer; text-decoration:none; transition:border-color .12s ease, color .12s ease;
+  }
+  .site-nav-btn:not(.disabled):hover{ border-color:var(--gold); color:var(--gold); }
+  .center-logo-slot{ display:flex; justify-content:center; margin:26px 0; }
+  .center-logo-slot img{ width:60px; height:60px; opacity:.9; }
+  .footer-title-logo{ display:flex; justify-content:center; margin:22px 0 4px; }
+  .footer-title-logo img{ width:220px; max-width:70%; height:auto; opacity:.85; }
+  .footer-caduceus{ display:flex; justify-content:center; margin:24px 0; }
+  .footer-caduceus img{ height:clamp(240px, 21vw + 78px, 355.56px); width:auto; opacity:.9; }
+  @media (max-width:768px){ .footer-caduceus img{ height:170px; } }
+
+  @media (max-width:768px){
+    .wrap{ padding:20px 16px 48px; }
+    header{ margin-bottom:20px; padding-bottom:16px; }
+    header h1{ font-size:22px; }
+    .site-nav-btn{ padding:11px 16px; }
+  }
+  @media (max-width:480px){
+    header h1{ font-size:19px; letter-spacing:.02em; }
+    header p{ font-size:14px; }
+    .profile-intro{ font-size:14.5px; }
+  }
+  /* ---------- ajouts : page carrés magiques d'ordre pair ---------- */
+  .profile-section h3{
+    font-size:13px; letter-spacing:.06em; color:var(--white);
+    font-weight:400; margin:22px 0 8px;
+  }
+  .profile-section p{ color:var(--dim); font-size:14px; line-height:1.8; margin:0 0 14px; }
+  .profile-section em{ font-style:italic; color:var(--white); }
+  .profile-section strong{ font-weight:400; color:var(--gold); }
+  p.formule{
+    text-align:center; color:var(--white); font-size:14px; line-height:2;
+    margin:18px 0; padding:14px 16px;
+    border-top:1px solid var(--line); border-bottom:1px solid var(--line);
+  }
+  .profile-section pre{
+    overflow-x:auto; margin:16px 0; padding:14px 16px;
+    border:1px solid var(--line); background:rgba(0,0,0,.18);
+  }
+  .profile-section pre code{
+    font-family:ui-monospace,SFMono-Regular,Menlo,Consolas,monospace;
+    font-size:12.5px; line-height:1.9; color:var(--dim); white-space:pre;
+  }
+  table.tableau-ordres{
+    width:100%; border-collapse:collapse; margin:18px 0; font-size:13px;
+  }
+  table.tableau-ordres caption{
+    caption-side:top; text-align:left; color:var(--gold);
+    font-size:11px; letter-spacing:.12em; text-transform:uppercase; padding-bottom:8px;
+  }
+  table.tableau-ordres th, table.tableau-ordres td{
+    border:1px solid var(--line); padding:7px 9px; text-align:center;
+    color:var(--dim); font-weight:400;
+  }
+  table.tableau-ordres thead th{ color:var(--white); }
+  table.tableau-ordres tbody th{ color:var(--gold); text-align:left; }
+
+  /* ---------- carré affiché et figures ---------- */
+  table.carre-magique{
+    border-collapse:collapse; margin:18px auto; font-size:13px;
+  }
+  table.carre-magique caption{
+    caption-side:top; text-align:center; color:var(--gold);
+    font-size:11px; letter-spacing:.12em; text-transform:uppercase; padding-bottom:10px;
+  }
+  table.carre-magique td{
+    border:1px solid var(--line); width:46px; height:46px; text-align:center;
+    vertical-align:middle; color:var(--white); position:relative; padding:0;
+  }
+  table.carre-magique td span{
+    display:block; font-size:9px; letter-spacing:.08em; color:var(--gold); margin-top:1px;
+  }
+  .deux-figures{
+    display:flex; flex-wrap:wrap; gap:24px; justify-content:center; margin:22px 0;
+  }
+  .deux-figures figure{ margin:0; text-align:center; }
+  .deux-figures figcaption{
+    color:var(--dim); font-size:11px; letter-spacing:.1em;
+    text-transform:uppercase; margin-top:8px;
+  }
+</style>
+<link rel="stylesheet" href="../../assets/fonts/barlow-semi-condensed/barlow-semi-condensed.css">
+<link rel="stylesheet" href="../../style.css">
+<link rel="stylesheet" href="../../assets/fonts.css">
+<link rel="stylesheet" href="../../assets/breadcrumb.css">
+<link rel="stylesheet" href="../../assets/atalanta-bg.css">
+<!-- @head-icons:start — engendré depuis includes/, ne pas éditer ici (voir scripts/build-header.js) -->
+<link rel="icon" href="../../favicon.ico" sizes="32x32">
+<link rel="icon" type="image/png" href="../../assets/favicon-32.png" sizes="32x32">
+<link rel="apple-touch-icon" href="../../assets/apple-touch-icon.png">
+<link rel="preload" href="../../assets/fonts/barlow-semi-condensed/barlow-semi-condensed-latin-300-normal.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="../../assets/fonts/barlow-semi-condensed/barlow-semi-condensed-latin-400-normal.woff2" as="font" type="font/woff2" crossorigin>
+<!-- @head-icons:end -->
+<!-- @hreflang:start — engendré depuis scripts/langues.js, ne pas éditer ici (voir scripts/build-header.js) -->
+<link rel="alternate" hreflang="fr" href="https://anibal-amiot.com/carre-magique-ordre-6.html">
+<link rel="alternate" hreflang="en" href="https://anibal-amiot.com/en/order-6-magic-square/">
+<link rel="alternate" hreflang="zh-Hans" href="https://anibal-amiot.com/zh/order-6-magic-square/">
+<link rel="alternate" hreflang="pt-PT" href="https://anibal-amiot.com/pt/order-6-magic-square/">
+<link rel="alternate" hreflang="x-default" href="https://anibal-amiot.com/en/order-6-magic-square/">
+<!-- @hreflang:end -->
+</head>
+<body>
+<div class="wrap">
+<!-- @header:start — engendré depuis includes/, ne pas éditer ici (voir scripts/build-header.js) -->
+<a class="skip-link" href="#contenu" style="position:absolute;left:-9999px;">跳到正文</a>
+<header class="site-header">
+  <img src="../../assets/title-logo-footer.png" alt="La Livrée d'Hermès" width="264" height="65" style="width:264px;max-width:80%;height:auto;display:block;margin:0 auto 10px;">
+</header>
+<p class="site-libre"><a href="../../licences.html" hreflang="fr">免费完整访问 —— 本网站没有任何收费内容 —— 许可 CC BY-NC 4.0（法文）</a></p>
+<p class="other-langs trad-auto" lang="zh-Hans">机器翻译，校对进行中。</p>
+<!-- @header:end -->
+<!-- @main:start -->
+<main id="contenu">
+  <div class="atalanta-zone" style="--atalanta-plate:url(/assets/atalanta/plate-37-profil.avif);">
+  <header class="atalanta-block" style="padding:32px 24px;">
+    <span class="corner tl"></span><span class="corner tr"></span><span class="corner bl"></span><span class="corner br"></span>
+    <span class="corner2 tl2"></span><span class="corner2 tr2"></span><span class="corner2 bl2"></span><span class="corner2 br2"></span>
+    <nav class="breadcrumb" aria-label="导航路径">
+      <a href="https://anibal-amiot.com/zh/">首页</a><span class="sep">/</span><span aria-current="page">6 阶幻方</span>
+    </nav>
+    <h1>6 阶幻方</h1>
+    <p>几何构造、和 111 与安卡十字</p>
+<!-- @langues:start — engendré depuis scripts/langues.js, ne pas éditer ici (voir scripts/build-header.js) -->
+<link rel="preload" href="../../assets/fonts/libelles/libelles-zh.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="../../assets/fonts/libelles/libelles-ja.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="../../assets/fonts/libelles/libelles-th.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="../../assets/fonts/libelles/libelles-ru.woff2" as="font" type="font/woff2" crossorigin>
+<p class="other-langs">其他语言：<a href="https://anibal-amiot.com/carre-magique-ordre-6.html" lang="fr">Français</a> · <a href="https://anibal-amiot.com/en/order-6-magic-square/" lang="en">English</a> · <a href="https://anibal-amiot.com/pt/order-6-magic-square/" lang="pt-PT">Português</a></p>
+<!-- @langues:end -->
+  </header>
+  </div>
+
+  <div class="profile-body">
+    <p class="profile-intro">6 阶幻方把 1 到 36 的数字排在 6 × 6 的网格里，使每一行、每一列和两条对角线的和都是 <strong>111</strong>。这里展示的方法<strong>逐格</strong>构造它：一个格子的值由它的坐标算出，不必先填其他格子。</p>
+
+    <div class="profile-section">
+      <h2>为什么和是 111</h2>
+      <p>从 1 到 36 的三十六个数字总和为 36 × 37 / 2 = 666。六行等和平分这个总和，所以每行是 666 / 6 = <strong>111</strong>。一般地，<em>n</em> 阶方阵的幻方常数是 <em>M</em> = <em>n</em>(<em>n</em>²+1)/2：3 阶为 15，4 阶为 34，5 阶为 65，6 阶为 111，10 阶为 505。</p>
+    </div>
+
+    <div class="profile-section">
+      <h2>一个完整示例</h2>
+      <p>下面是用该方法得到的一个方阵，每个格子的类别用小字标出。六行、六列和两条对角线的和都是 111。</p>
+      <table class="carre-magique">
+        <caption>协议中的一个 6 阶幻方及其标注</caption>
+        <tbody>
+          <tr><td data-classe="R">36<span>R</span></td><td data-classe="B">2<span>B</span></td><td data-classe="B">3<span>B</span></td><td data-classe="J">34<span>J</span></td><td data-classe="B">5<span>B</span></td><td data-classe="R">31<span>R</span></td></tr>
+          <tr><td data-classe="B">7<span>B</span></td><td data-classe="R">29<span>R</span></td><td data-classe="B">9<span>B</span></td><td data-classe="B">10<span>B</span></td><td data-classe="R">26<span>R</span></td><td data-classe="J">30<span>J</span></td></tr>
+          <tr><td data-classe="B">13<span>B</span></td><td data-classe="B">14<span>B</span></td><td data-classe="R">22<span>R</span></td><td data-classe="R">21<span>R</span></td><td data-classe="J">23<span>J</span></td><td data-classe="B">18<span>B</span></td></tr>
+          <tr><td data-classe="V">24<span>V</span></td><td data-classe="B">20<span>B</span></td><td data-classe="R">16<span>R</span></td><td data-classe="R">15<span>R</span></td><td data-classe="J">17<span>J</span></td><td data-classe="V">19<span>V</span></td></tr>
+          <tr><td data-classe="B">25<span>B</span></td><td data-classe="R">11<span>R</span></td><td data-classe="V">28<span>V</span></td><td data-classe="V">27<span>V</span></td><td data-classe="R">8<span>R</span></td><td data-classe="J">12<span>J</span></td></tr>
+          <tr><td data-classe="R">6<span>R</span></td><td data-classe="V">35<span>V</span></td><td data-classe="B">33<span>B</span></td><td data-classe="J">4<span>J</span></td><td data-classe="V">32<span>V</span></td><td data-classe="R">1<span>R</span></td></tr>
+        </tbody>
+      </table>
+      <p>它不是<em>结合的</em>（associative）：关于中心相对的两个格子之和并不总是 37。没有任何单偶阶幻方是结合的，这是一条古老的定理，而不是该方法的缺陷。</p>
+    </div>
+
+    <div class="profile-section">
+      <h2>逐点构造</h2>
+      <p>每个格子属于四类之一，它的值由坐标决定（<em>r</em> 为行，<em>c</em> 为列，编号 0 到 5）：</p>
+      <p class="formule"><em>B</em> = 6<em>r</em> + <em>c</em> + 1
+      &nbsp;·&nbsp; <em>V</em> = 6<em>r</em> + (5−<em>c</em>) + 1
+      &nbsp;·&nbsp; <em>R</em> = 37 − <em>B</em>
+      &nbsp;·&nbsp; <em>J</em> = 37 − <em>V</em></p>
+      <p><em>B</em> 从左到右读这一行，<em>V</em> 倒着读，<em>R</em> 和 <em>J</em> 分别是它们对 37 的补数。上表的格子 (2, 3) 属于 <em>R</em> 类：<em>B</em> 为 6×2 + 3 + 1 = 16，所以 <em>R</em> = 37 − 16 = 21，正是表中所示的值。无需任何其他格子。</p>
+      <p>标注受三个条件约束。第一个关于位置，是三十六个数字各出现一次的充分必要条件。另外两个是每行、每列各类别数量的相等关系，在 6 阶，正是第二个条件选出了有意思的那些标注。</p>
+    </div>
+
+    <div class="profile-section">
+      <h2>两个安卡十字图形</h2>
+      <p>非对角线上的格子两两配对：当两个类别在 <em>B</em> ↔ <em>J</em> 或 <em>R</em> ↔ <em>V</em> 下互为搭档时横向配对，否则纵向配对。这样画出的线构成一个图形，6 阶<strong>只有两个</strong>——已证明，并经完整枚举复核。</p>
+      <div class="deux-figures">
+        <figure>
+          <svg viewBox="0 0 252 252" width="252" height="252" role="img" aria-label="6 阶第一个安卡十字图形" xmlns="http://www.w3.org/2000/svg">
+            <rect x="0" y="0" width="252" height="252" fill="none"/>
+            <line x1="18" y1="18" x2="234" y2="18" stroke="var(--line)" stroke-width="1"/>
+            <line x1="18" y1="18" x2="18" y2="234" stroke="var(--line)" stroke-width="1"/>
+            <line x1="18" y1="54" x2="234" y2="54" stroke="var(--line)" stroke-width="1"/>
+            <line x1="54" y1="18" x2="54" y2="234" stroke="var(--line)" stroke-width="1"/>
+            <line x1="18" y1="90" x2="234" y2="90" stroke="var(--line)" stroke-width="1"/>
+            <line x1="90" y1="18" x2="90" y2="234" stroke="var(--line)" stroke-width="1"/>
+            <line x1="18" y1="126" x2="234" y2="126" stroke="var(--line)" stroke-width="1"/>
+            <line x1="126" y1="18" x2="126" y2="234" stroke="var(--line)" stroke-width="1"/>
+            <line x1="18" y1="162" x2="234" y2="162" stroke="var(--line)" stroke-width="1"/>
+            <line x1="162" y1="18" x2="162" y2="234" stroke="var(--line)" stroke-width="1"/>
+            <line x1="18" y1="198" x2="234" y2="198" stroke="var(--line)" stroke-width="1"/>
+            <line x1="198" y1="18" x2="198" y2="234" stroke="var(--line)" stroke-width="1"/>
+            <line x1="18" y1="234" x2="234" y2="234" stroke="var(--line)" stroke-width="1"/>
+            <line x1="234" y1="18" x2="234" y2="234" stroke="var(--line)" stroke-width="1"/>
+            <circle cx="36" cy="36" r="2.5" fill="var(--dim)"/>
+            <circle cx="216" cy="36" r="2.5" fill="var(--dim)"/>
+            <circle cx="72" cy="72" r="2.5" fill="var(--dim)"/>
+            <circle cx="180" cy="72" r="2.5" fill="var(--dim)"/>
+            <circle cx="108" cy="108" r="2.5" fill="var(--dim)"/>
+            <circle cx="144" cy="108" r="2.5" fill="var(--dim)"/>
+            <circle cx="144" cy="144" r="2.5" fill="var(--dim)"/>
+            <circle cx="108" cy="144" r="2.5" fill="var(--dim)"/>
+            <circle cx="180" cy="180" r="2.5" fill="var(--dim)"/>
+            <circle cx="72" cy="180" r="2.5" fill="var(--dim)"/>
+            <circle cx="216" cy="216" r="2.5" fill="var(--dim)"/>
+            <circle cx="36" cy="216" r="2.5" fill="var(--dim)"/>
+            <line x1="108" y1="36" x2="144" y2="36" stroke="var(--gold)" stroke-width="2.5" stroke-linecap="round"/>
+            <circle cx="108" cy="36" r="4" fill="var(--gold)"/>
+            <circle cx="144" cy="36" r="4" fill="var(--gold)"/>
+            <line x1="36" y1="72" x2="216" y2="72" stroke="var(--gold)" stroke-width="2.5" stroke-linecap="round"/>
+            <circle cx="36" cy="72" r="4" fill="var(--gold)"/>
+            <circle cx="216" cy="72" r="4" fill="var(--gold)"/>
+            <line x1="72" y1="108" x2="180" y2="108" stroke="var(--gold)" stroke-width="2.5" stroke-linecap="round"/>
+            <circle cx="72" cy="108" r="4" fill="var(--gold)"/>
+            <circle cx="180" cy="108" r="4" fill="var(--gold)"/>
+            <line x1="72" y1="144" x2="180" y2="144" stroke="var(--gold)" stroke-width="2.5" stroke-linecap="round"/>
+            <circle cx="72" cy="144" r="4" fill="var(--gold)"/>
+            <circle cx="180" cy="144" r="4" fill="var(--gold)"/>
+            <line x1="36" y1="180" x2="216" y2="180" stroke="var(--gold)" stroke-width="2.5" stroke-linecap="round"/>
+            <circle cx="36" cy="180" r="4" fill="var(--gold)"/>
+            <circle cx="216" cy="180" r="4" fill="var(--gold)"/>
+            <line x1="108" y1="216" x2="144" y2="216" stroke="var(--gold)" stroke-width="2.5" stroke-linecap="round"/>
+            <circle cx="108" cy="216" r="4" fill="var(--gold)"/>
+            <circle cx="144" cy="216" r="4" fill="var(--gold)"/>
+            <line x1="72" y1="36" x2="72" y2="216" stroke="var(--gold)" stroke-width="2.5" stroke-linecap="round"/>
+            <circle cx="72" cy="36" r="4" fill="var(--gold)"/>
+            <circle cx="72" cy="216" r="4" fill="var(--gold)"/>
+            <line x1="180" y1="36" x2="180" y2="216" stroke="var(--gold)" stroke-width="2.5" stroke-linecap="round"/>
+            <circle cx="180" cy="36" r="4" fill="var(--gold)"/>
+            <circle cx="180" cy="216" r="4" fill="var(--gold)"/>
+            <line x1="108" y1="72" x2="108" y2="180" stroke="var(--gold)" stroke-width="2.5" stroke-linecap="round"/>
+            <circle cx="108" cy="72" r="4" fill="var(--gold)"/>
+            <circle cx="108" cy="180" r="4" fill="var(--gold)"/>
+            <line x1="144" y1="72" x2="144" y2="180" stroke="var(--gold)" stroke-width="2.5" stroke-linecap="round"/>
+            <circle cx="144" cy="72" r="4" fill="var(--gold)"/>
+            <circle cx="144" cy="180" r="4" fill="var(--gold)"/>
+            <line x1="36" y1="108" x2="36" y2="144" stroke="var(--gold)" stroke-width="2.5" stroke-linecap="round"/>
+            <circle cx="36" cy="108" r="4" fill="var(--gold)"/>
+            <circle cx="36" cy="144" r="4" fill="var(--gold)"/>
+            <line x1="216" y1="108" x2="216" y2="144" stroke="var(--gold)" stroke-width="2.5" stroke-linecap="round"/>
+            <circle cx="216" cy="108" r="4" fill="var(--gold)"/>
+            <circle cx="216" cy="144" r="4" fill="var(--gold)"/>
+          </svg>
+          <figcaption>第一个图形</figcaption>
+        </figure>
+        <figure>
+          <svg viewBox="0 0 252 252" width="252" height="252" role="img" aria-label="6 阶第二个安卡十字图形" xmlns="http://www.w3.org/2000/svg">
+            <rect x="0" y="0" width="252" height="252" fill="none"/>
+            <line x1="18" y1="18" x2="234" y2="18" stroke="var(--line)" stroke-width="1"/>
+            <line x1="18" y1="18" x2="18" y2="234" stroke="var(--line)" stroke-width="1"/>
+            <line x1="18" y1="54" x2="234" y2="54" stroke="var(--line)" stroke-width="1"/>
+            <line x1="54" y1="18" x2="54" y2="234" stroke="var(--line)" stroke-width="1"/>
+            <line x1="18" y1="90" x2="234" y2="90" stroke="var(--line)" stroke-width="1"/>
+            <line x1="90" y1="18" x2="90" y2="234" stroke="var(--line)" stroke-width="1"/>
+            <line x1="18" y1="126" x2="234" y2="126" stroke="var(--line)" stroke-width="1"/>
+            <line x1="126" y1="18" x2="126" y2="234" stroke="var(--line)" stroke-width="1"/>
+            <line x1="18" y1="162" x2="234" y2="162" stroke="var(--line)" stroke-width="1"/>
+            <line x1="162" y1="18" x2="162" y2="234" stroke="var(--line)" stroke-width="1"/>
+            <line x1="18" y1="198" x2="234" y2="198" stroke="var(--line)" stroke-width="1"/>
+            <line x1="198" y1="18" x2="198" y2="234" stroke="var(--line)" stroke-width="1"/>
+            <line x1="18" y1="234" x2="234" y2="234" stroke="var(--line)" stroke-width="1"/>
+            <line x1="234" y1="18" x2="234" y2="234" stroke="var(--line)" stroke-width="1"/>
+            <circle cx="36" cy="36" r="2.5" fill="var(--dim)"/>
+            <circle cx="216" cy="36" r="2.5" fill="var(--dim)"/>
+            <circle cx="72" cy="72" r="2.5" fill="var(--dim)"/>
+            <circle cx="180" cy="72" r="2.5" fill="var(--dim)"/>
+            <circle cx="108" cy="108" r="2.5" fill="var(--dim)"/>
+            <circle cx="144" cy="108" r="2.5" fill="var(--dim)"/>
+            <circle cx="144" cy="144" r="2.5" fill="var(--dim)"/>
+            <circle cx="108" cy="144" r="2.5" fill="var(--dim)"/>
+            <circle cx="180" cy="180" r="2.5" fill="var(--dim)"/>
+            <circle cx="72" cy="180" r="2.5" fill="var(--dim)"/>
+            <circle cx="216" cy="216" r="2.5" fill="var(--dim)"/>
+            <circle cx="36" cy="216" r="2.5" fill="var(--dim)"/>
+            <line x1="72" y1="36" x2="180" y2="36" stroke="var(--gold)" stroke-width="2.5" stroke-linecap="round"/>
+            <circle cx="72" cy="36" r="4" fill="var(--gold)"/>
+            <circle cx="180" cy="36" r="4" fill="var(--gold)"/>
+            <line x1="108" y1="72" x2="144" y2="72" stroke="var(--gold)" stroke-width="2.5" stroke-linecap="round"/>
+            <circle cx="108" cy="72" r="4" fill="var(--gold)"/>
+            <circle cx="144" cy="72" r="4" fill="var(--gold)"/>
+            <line x1="36" y1="108" x2="216" y2="108" stroke="var(--gold)" stroke-width="2.5" stroke-linecap="round"/>
+            <circle cx="36" cy="108" r="4" fill="var(--gold)"/>
+            <circle cx="216" cy="108" r="4" fill="var(--gold)"/>
+            <line x1="36" y1="144" x2="216" y2="144" stroke="var(--gold)" stroke-width="2.5" stroke-linecap="round"/>
+            <circle cx="36" cy="144" r="4" fill="var(--gold)"/>
+            <circle cx="216" cy="144" r="4" fill="var(--gold)"/>
+            <line x1="108" y1="180" x2="144" y2="180" stroke="var(--gold)" stroke-width="2.5" stroke-linecap="round"/>
+            <circle cx="108" cy="180" r="4" fill="var(--gold)"/>
+            <circle cx="144" cy="180" r="4" fill="var(--gold)"/>
+            <line x1="72" y1="216" x2="180" y2="216" stroke="var(--gold)" stroke-width="2.5" stroke-linecap="round"/>
+            <circle cx="72" cy="216" r="4" fill="var(--gold)"/>
+            <circle cx="180" cy="216" r="4" fill="var(--gold)"/>
+            <line x1="108" y1="36" x2="108" y2="216" stroke="var(--gold)" stroke-width="2.5" stroke-linecap="round"/>
+            <circle cx="108" cy="36" r="4" fill="var(--gold)"/>
+            <circle cx="108" cy="216" r="4" fill="var(--gold)"/>
+            <line x1="144" y1="36" x2="144" y2="216" stroke="var(--gold)" stroke-width="2.5" stroke-linecap="round"/>
+            <circle cx="144" cy="36" r="4" fill="var(--gold)"/>
+            <circle cx="144" cy="216" r="4" fill="var(--gold)"/>
+            <line x1="36" y1="72" x2="36" y2="180" stroke="var(--gold)" stroke-width="2.5" stroke-linecap="round"/>
+            <circle cx="36" cy="72" r="4" fill="var(--gold)"/>
+            <circle cx="36" cy="180" r="4" fill="var(--gold)"/>
+            <line x1="216" y1="72" x2="216" y2="180" stroke="var(--gold)" stroke-width="2.5" stroke-linecap="round"/>
+            <circle cx="216" cy="72" r="4" fill="var(--gold)"/>
+            <circle cx="216" cy="180" r="4" fill="var(--gold)"/>
+            <line x1="72" y1="108" x2="72" y2="144" stroke="var(--gold)" stroke-width="2.5" stroke-linecap="round"/>
+            <circle cx="72" cy="108" r="4" fill="var(--gold)"/>
+            <circle cx="72" cy="144" r="4" fill="var(--gold)"/>
+            <line x1="180" y1="108" x2="180" y2="144" stroke="var(--gold)" stroke-width="2.5" stroke-linecap="round"/>
+            <circle cx="180" cy="108" r="4" fill="var(--gold)"/>
+            <circle cx="180" cy="144" r="4" fill="var(--gold)"/>
+          </svg>
+          <figcaption>第二个图形</figcaption>
+        </figure>
+      </div>
+      <p>两者恰好互补：一个有横画的地方，另一个有竖画。这不是镜像对称，而是二律背反——满足约束的仅有两种方式，且逐格互相排斥。灰点标出十二个对角线格子，它们没有线。</p>
+      <p>每一行恰有一条横画，每一列恰有一条竖画：按准则的要求是奇数。正是这种奇偶性使该图形在 8、12、16 阶不可能出现，而在 6、10、14、18 阶可以出现。参见<a href="../even-order-magic-square-construction/" style="color:var(--gold);">关于一般偶数阶的页面</a>。</p>
+    </div>
+
+    <div class="profile-section">
+      <h2>共有多少个</h2>
+      <p>这些计数是精确的，由完整枚举得到，使用不依赖任何库的 Python。</p>
+      <table class="tableau-ordres">
+        <caption>6 阶，穷尽枚举</caption>
+        <tbody>
+          <tr><th>协议的幻方标注</th><td>18,432</td></tr>
+          <tr><th>其中满足每列计数相等的</th><td>8,192</td></tr>
+          <tr><th>其中按奇偶交替可铺满平面的</th><td>8,192</td></tr>
+          <tr><th>其中带有安卡十字的</th><td>8,192</td></tr>
+          <tr><th>不同的安卡十字图形</th><td>2</td></tr>
+        </tbody>
+      </table>
+      <p>三个含 8,192 个元素的集合<strong>重合</strong>，逐个元素核对，而不只是比较基数：在 6 阶，列条件恰好就是铺砌准则，安卡十字是它的图示形式。在更高阶，这一等价尚未确立。而 8,192 种标注只带有 2 个图形：每个图形由 4,096 种标注实现，恰好均分。</p>
+      <p>另外 10,240 种幻方标注是幻方却不带十字：它们违反每列计数相等的条件，因此该条件不是成为幻方的条件。</p>
+    </div>
+
+    <div class="profile-section">
+      <h2>经典方法如何做</h2>
+      <p>6 阶是最小的<em>单偶</em>阶——偶数但不能被 4 整除——也是公认较难的情形。已知的方法都是流程：</p>
+      <h3>LUX (Conway)</h3>
+      <p>先构造一个 3 阶奇数阶方阵，再按位置把每个格子换成 L、U 或 X 型的 2 × 2 块。它行得通，但必须一步步执行：没有任何办法由坐标直接给出格子的值。</p>
+      <h3>Strachey</h3>
+      <p>把方阵分成四个 3 阶象限，用奇数阶方法填充，再在象限之间交换某些列。同样的问题：一连串操作，并且中间几行还有特殊情形。</p>
+      <h3>图案法</h3>
+      <p>只用两个类别时它广为人知、形式化得很好，也确实给出真正的逐点公式——但只对<em>双偶</em>阶（4、8、12）有记载。换成四个类别，才打开了 6 阶。</p>
+      <p>实际的差别在于：在这里，要知道格子 (4, 2)，只需读出它的类别并套用公式，其余三十五个格子都不需要。</p>
+    </div>
+
+    <div class="profile-section">
+      <h2>代码与数据</h2>
+      <p>无需安装任何东西，用纯 Python 即可核查全部内容：</p>
+      <pre tabindex="0"><code>python tools/compte_etiquetages.py --ordre 6   # 18,432
+python tools/enum6.py                          # 可铺满平面的 8,192
+python tools/croix_auto.py --ordre 6           # 三重等价
+python tools/construction.py --toutes          # 构造出的 2 个图形</code></pre>
+      <p>脚本、数据和置信度图——每条陈述都按其状态分类——都在<a href="https://github.com/anibaledel/livreedhermes" style="color:var(--dim);">代码仓库</a>中。这一切所依据的 256 个 6 阶标注语料，在论著的第 047 版面中有说明，<a href="https://doi.org/10.5281/zenodo.22722485" style="color:var(--dim);">doi:10.5281/zenodo.22722485</a>。</p>
+    </div>
+
+    <p class="profile-sources">另见：<a href="../even-order-magic-square-construction/" style="color:var(--gold);">一般偶数阶幻方</a>、<a href="../works/" style="color:var(--gold);">有时间戳的存档</a>。</p>
+  </div>
+</main>
+<!-- @main:end -->
+</div>
+<script src="../../assets/share-widget.js"></script>
+<script src="../../assets/soutien-gate.js"></script>
+<!-- @navtiles:start — engendré depuis scripts/nav-tiles.js, ne pas éditer ici (voir scripts/build-header.js) -->
+<div class="note">
+    <div class="nav-tiles nav-tiles-accueil nav-fixes">
+      <a class="nav-tile" href="../../zh/"><img class="nav-tile-icon" src="../../assets/nav-icons/accueil.png" alt="" width="72" height="72" loading="lazy"><span class="nav-tile-body"><span class="nav-tile-label">首页</span><span class="nav-tile-excerpt">本书、书中图版与全部工具。</span></span></a>
+      <a class="nav-tile" href="../../articles.html" hreflang="fr"><img class="nav-tile-icon" src="../../assets/nav-icons/articles.png" alt="" width="72" height="72" loading="lazy"><span class="nav-tile-body"><span class="nav-tile-label">文章<span class="lien-langue">（法文）</span></span><span class="nav-tile-excerpt">围绕 La Livrée d'Hermès 的思考与研究。</span></span></a>
+    </div>
+
+    <div class="footer-caduceus">
+      <picture><source srcset="../../assets/logo-caducee-fixe.png" media="(prefers-reduced-motion: reduce)"><img src="../../assets/logo-caducee.gif" alt="La Livrée d'Hermès" width="420" height="594" loading="lazy"></picture>
+    </div>
+    <a class="site-nav-btn" href="https://anibal-amiot.com/zh/support/" style="display:inline-block; margin:14px 0;" title="以自定金额支持 La Livrée d'Hermès：一切内容均免费开放（CC BY-NC 4.0）；您的支持用于资助项目的后续发展。">支持本项目</a>
+
+    <nav class="nav-categories" aria-label="网站页面">
+      <details class="nav-cat">
+        <summary><span class="nav-cat-titre">图库</span><span class="nav-cat-nombre">3</span></summary>
+        <ul>
+          <li><a href="../../zh/animations/"><span class="nav-cat-label">动画图库</span><span class="nav-cat-texte">底纹系列的动画，分为六组：可观看、预览并下载为 MP4。</span></a></li>
+          <li><a href="../../zh/two-colour-gallery/"><span class="nav-cat-label">双色图库</span><span class="nav-cat-texte">由轴生成、能在立方体上闭合的 142 种双色图案——读取粒度、铺排、导出。</span></a></li>
+          <li><a href="../../zh/three-colour-gallery/"><span class="nav-cat-label">三色图库</span><span class="nav-cat-texte">由色调混合生成的统一图案——选中一个图案即可查看其铺排效果。</span></a></li>
+        </ul>
+      </details>
+      <details class="nav-cat">
+        <summary><span class="nav-cat-titre">动画</span><span class="nav-cat-nombre">3</span></summary>
+        <ul>
+          <li><a href="../../zh/animations/"><span class="nav-cat-label">动画图库</span><span class="nav-cat-texte">底纹系列的动画，分为六组：可观看、预览并下载为 MP4。</span></a></li>
+          <li><a href="../../zh/wallpapers/"><span class="nav-cat-label">游行</span><span class="nav-cat-texte">游行以全屏方式依次呈现图案，随声音节奏或可调计时器切换：先选类别，再开始。</span></a></li>
+          <li><a href="../../zh/see-your-music/"><span class="nav-cat-label">看见你的音乐</span><span class="nav-cat-texte">选择一首曲子、一个文件或麦克风：本页会找出频谱与声音最接近的 La Livrée d’Hermès 图案。</span></a></li>
+        </ul>
+      </details>
+      <details class="nav-cat">
+        <summary><span class="nav-cat-titre">起卦与印制</span><span class="nav-cat-nombre">4</span></summary>
+        <ul>
+          <li><a href="../../zh/yi-king-draw/"><span class="nav-cat-label">易经起卦</span><span class="nav-cat-texte">随机起一卦并查看其方阵，或浏览六十四变化的棋盘。</span></a></li>
+          <li><a href="../../zh/360-layers/"><span class="nav-cat-label">360 图层</span><span class="nav-cat-texte">抽取并下载可直接付印的打印图层。</span></a></li>
+          <li><a href="../../zh/downloads/"><span class="nav-cat-label">SVG 图案</span><span class="nav-cat-texte">下载 SVG 格式的打印图层，按笔画组合分为 4 类。</span></a></li>
+          <li><a href="../../zh/hexagrams/"><span class="nav-cat-label">六十四卦</span><span class="nav-cat-texte">易经 64 卦：每一卦的卦辞、三爻卦与幻方。</span></a></li>
+        </ul>
+      </details>
+      <details class="nav-cat">
+        <summary><span class="nav-cat-titre">创作工具</span><span class="nav-cat-nombre">8</span></summary>
+        <ul>
+          <li><a href="../../zh/create-a-pattern/"><span class="nav-cat-label">创作图案</span><span class="nav-cat-texte">以易经的 60 幅图像为基础，组合出属于您自己的织物图案。</span></a></li>
+          <li><a href="../../zh/two-colour-patterns/"><span class="nav-cat-label">双色图案</span><span class="nav-cat-texte">组合一个 12×12 单元：六个层级，各有其族与色调。</span></a></li>
+          <li><a href="../../creation-bicolore-v2.html" hreflang="fr"><span class="nav-cat-label">双色图案 v2<span class="lien-langue">（法文）</span></span><span class="nav-cat-texte">对角线的第二种切分（YA/AY）：术语与半周期平移的各种状态——与 v1 工具并列。</span></a></li>
+          <li><a href="../../zh/encoder/"><span class="nav-cat-label">编码器</span><span class="nav-cat-texte">基于双重参照、安卡十字与提花织机的几何隐写编码。</span></a></li>
+          <li><a href="../../carter-demo.html" hreflang="fr"><span class="nav-cat-label">Carter Random<span class="lien-langue">（法文）</span></span><span class="nav-cat-texte">交互演示：网格以及由密钥导出的参照。</span></a></li>
+          <li><a href="../../zh/unified-patterns/"><span class="nav-cat-label">Unified Patterns</span><span class="nav-cat-texte">64 卦对应的 64 种图案，可自定义，并可下载高分辨率文件。</span></a></li>
+          <li><a href="../../zh/chladni/"><span class="nav-cat-label">音流学</span><span class="nav-cat-texte">找出空间频率与您发出的声音最接近的那种铺排。</span></a></li>
+          <li><a href="../../zh/tools/"><span class="nav-cat-label">工具</span><span class="nav-cat-texte">网站的全部交互式工具，汇集于一处。</span></a></li>
+        </ul>
+      </details>
+      <details class="nav-cat">
+        <summary><span class="nav-cat-titre">关于本项目</span><span class="nav-cat-nombre">8</span></summary>
+        <ul>
+          <li><a href="../../zh/book/"><span class="nav-cat-label">论著</span><span class="nav-cat-texte">论著及其各语种译本、六十四卦与词汇表。</span></a></li>
+          <li><a href="../../zh/about/"><span class="nav-cat-label">关于</span><span class="nav-cat-texte">作者及其著作，处于哲学、数学与应用科学的交汇处。</span></a></li>
+          <li><a href="../../zh/lexicon/"><span class="nav-cat-label">词汇表</span><span class="nav-cat-texte">理解 La Livrée d'Hermès 的十个关键概念。</span></a></li>
+          <li><a href="../../zh/documentary-profile/"><span class="nav-cat-label">文献档案</span><span class="nav-cat-texte">在法国国家工业产权局（INPI）登记的专利与 63 项外观设计，涵盖十二阶方阵。</span></a></li>
+          <li><a href="../../zh/contact/"><span class="nav-cat-label">联系</span><span class="nav-cat-texte">如需合作项目，或订制图案与织物印制，请联系作者。</span></a></li>
+          <li><a href="../../zh/support/"><span class="nav-cat-label">支持</span><span class="nav-cat-texte">以自定金额支持 La Livrée d'Hermès：网站及其内容仍完全免费。</span></a></li>
+          <li><a href="../../zh/figures-and-sources/"><span class="nav-cat-label">数字与出处</span><span class="nav-cat-texte">网站上的每个数字、复现它的脚本以及脚本打印的那一行。</span></a></li>
+          <li><a href="../../zh/works/"><span class="nav-cat-label">成果</span><span class="nav-cat-texte">存档、代码与投稿论文，每一项都有时间戳并公开。</span></a></li>
+        </ul>
+      </details>
+    </nav>
+
+    <div class="center-logo-slot center-logo-slot-bottom">
+      <picture><source srcset="../../assets/logo-static-fixe.png" media="(prefers-reduced-motion: reduce)"><img src="../../assets/logo-static.gif" alt="La Livrée d'Hermès" width="176" height="176" loading="lazy"></picture>
+    </div>
+
+    <div class="credit-line">
+      <span>© <span id="credit-year">2026</span> Anibal Edelberto Amiot — CC BY-NC 4.0</span>
+      <span class="credit-sep">·</span>
+      <span>与 Claude 合作完成</span>
+    </div>
+
+    <div class="footer-title-logo">
+      <img src="../../assets/title-logo-footer.png" alt="La Livrée d'Hermès" width="264" height="65" loading="lazy">
+    </div>
+  </div>
+<!-- @navtiles:end -->
+<!-- @footer:start — engendré depuis includes/, ne pas éditer ici (voir scripts/build-header.js) -->
+<footer class="site-footer">
+  <nav class="site-footer-nav" aria-label="页脚">
+    <a href="../../zh/">首页</a>
+    <a href="../../zh/book/">论著</a>
+    <a href="../../zh/lexicon/">词汇表</a>
+    <a href="../../zh/works/">研究存档</a>
+    <a href="../../research/" hreflang="en">研究现状（英文）</a>
+    <a href="../../zh/tools/">工具</a>
+    <a href="../../zh/hexagrams/">六十四卦</a>
+    <a href="../../motifs/" hreflang="en">图案（英文）</a>
+    <a href="../../zh/about/">关于作者</a>
+    <a href="../../zh/documentary-profile/">文献档案</a>
+    <a href="../../zh/contact/">联系</a>
+    <a href="../../zh/support/">支持本项目</a>
+    <a href="../../zh/search/">搜索</a>
+  </nav>
+  <p class="site-footer-agents">
+    <a href="https://anibal-amiot.com/llms.txt">llms.txt</a>
+    · <a href="https://anibal-amiot.com/sitemap.xml">sitemap.xml</a>
+    · <a href="https://anibal-amiot.com/robots.txt">robots.txt</a>
+    · <a href="https://anibal-amiot.com/zh/figures-and-sources/">zh/figures-and-sources/</a>
+    · <a href="https://anibal-amiot.com/zh/works/">zh/works/</a>
+    · <a href="https://anibal-amiot.com/zh/lexicon/">zh/lexicon/</a>
+    · <a href="https://anibal-amiot.com/pour-les-agents.html" hreflang="fr">pour-les-agents.html</a> (FR)
+  </p>
+  <p class="site-footer-licence">
+    内容采用 <a href="https://creativecommons.org/licenses/by-nc/4.0/" rel="license noopener" target="_blank">CC BY-NC 4.0</a> 许可
+    · 代码采用 AGPL v3，商业许可可应要求提供
+    · <a href="https://doi.org/10.5281/zenodo.22722485" rel="noopener" target="_blank">DOI 10.5281/zenodo.22722485</a>
+    · 翻译由 AI 完成 — 如需反馈更正，请通过<a href="../../zh/contact/">联系页面</a>（法语）
+    · <a href="../../licences.html" hreflang="fr">许可（法文）</a>
+  </p>
+</footer>
+<!-- @footer:end -->
+</body>
+</html>

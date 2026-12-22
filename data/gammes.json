@@ -4,7 +4,8 @@
   "adresses": {
     "fr": { "page": "gammes.html", "accueil": "https://anibal-amiot.com/", "contact": "contact.html", "bicolore": "galerie-bicolore.html", "tricolore": "galerie-patterns-unifies.html" },
     "en": { "page": "en/pattern-scales/", "accueil": "https://anibal-amiot.com/en/", "contact": "en/contact/", "bicolore": "en/two-colour-gallery/", "tricolore": "en/three-colour-gallery/" },
-    "pt": { "page": "pt/pattern-scales/", "accueil": "https://anibal-amiot.com/pt/", "contact": "pt/contacto/", "bicolore": "pt/galeria-bicolor/", "tricolore": "pt/galeria-tricolor/" }
+    "pt": { "page": "pt/pattern-scales/", "accueil": "https://anibal-amiot.com/pt/", "contact": "pt/contacto/", "bicolore": "pt/galeria-bicolor/", "tricolore": "pt/galeria-tricolor/" },
+    "zh": { "page": "zh/pattern-scales/", "accueil": "https://anibal-amiot.com/zh/", "contact": "zh/contact/", "bicolore": "zh/two-colour-gallery/", "tricolore": "zh/three-colour-gallery/" }
   },
   "affiches": [
     { "id": "tricolore", "fichier": "01-tricolore.png", "galerie": "tricolore", "nom": "Tricolore" },
@@ -113,6 +114,42 @@
       "licence": "Imagens sob a licença CC BY-NC 4.0. O corpus de 256 grelhas está disponível em acesso livre: ",
       "licenceLien": "doi.org/10.5281/zenodo.24396534",
       "licenceSuite": " (DOI de conceito)."
+    },
+    "zh": {
+      "lang": "zh-Hans",
+      "titre": "图案音阶：64 个图案，六种读法 — La Livrée d'Hermès",
+      "description": "La Livrée d'Hermès的 64 个基础图案，按文王顺序排列，用六种方式读取：Tricolore、Ellipses、Chevrons、Trois bandes、Bande centrale、Bandes larges。",
+      "ariane": "导航路径",
+      "accueil": "首页",
+      "miette": "图案音阶",
+      "h1": "图案音阶",
+      "intro": "六十四个图案：由 12 × 12 格的 256 个网格语料的 64 个类中，每类取一个代表，按文王顺序排列。每张海报的读法不同：一张用三种色调，五张用两种色调。音阶的名称保持法文。",
+      "afficheAlt": "{nom}：语料的 64 个基础图案，排成 8 × 8 的方格，按文王顺序（{lecture}）。",
+      "afficheSeptAlt": "Six gammes：六张海报并排，Tricolore、Ellipses、Chevrons、Trois bandes、Bande centrale 和 Bandes larges，每张都展示 64 个图案。",
+      "lectureTri": "三种色调：靛蓝、灰、奶白",
+      "lectureBi": "两种色调",
+      "agrandir": "放大海报 {nom}",
+      "legendes": {
+        "tricolore": "三类格子用三种色调：靛蓝、灰、奶白。",
+        "ellipses": "每个格子里有五条 45° 的条带。应用程序采用的两种底纹之一，在应用中称为“Stripes”。",
+        "chevrons": "半个格子被对角线切开。应用程序采用的另一种底纹，在应用中称为“Triangles”。",
+        "trois-bandes": "直条带，用于装饰。",
+        "bande-centrale": "直条带，用于装饰。",
+        "bandes-larges": "直条带，用于装饰。",
+        "six-gammes": "六种音阶合在同一张海报上。"
+      },
+      "versGalerie": {
+        "tricolore": "查看三色图库",
+        "bicolore": "查看双色图库"
+      },
+      "lireTitre": "如何阅读一张海报",
+      "lire": "每张海报有 8 × 8 个方格，每类一格。按文王顺序从左到右、从上到下阅读：第一格在左上角，第六十四格在右下角。",
+      "bientotTitre": "即将推出",
+      "bientot": "一个应用程序“看见你的音乐”和一本平装书正在筹备中。目前尚未公布任何信息：没有日期，没有价格，没有购买链接。如果想以其他方式得到通知，请写信给我。",
+      "contact": "联系作者",
+      "licence": "图像采用 CC BY-NC 4.0 许可。256 个网格的语料可公开获取：",
+      "licenceLien": "doi.org/10.5281/zenodo.24396534",
+      "licenceSuite": "（概念 DOI）。"
     }
   }
 }
