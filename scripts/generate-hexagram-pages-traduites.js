@@ -432,7 +432,7 @@ const L = {
     title: (c, p, n, kw) => HT.titre('hi', c, p, n, kw),
     description: (c, p, n, kw) => [`${HT.enTete('hi', c, p, n, kw)}: निर्णय, छवि, त्रिग्राम और जादुई वर्ग।`, `${HT.enTete('hi', c, p, n, kw)}: निर्णय, छवि और जादुई वर्ग।`, `${HT.enTete('hi', c, p, n, kw)}: निर्णय और जादुई वर्ग।`],
     sub: (c, kw, hz) => `द्विआधारी सूचकांक <b>${c}</b> (0 से 63; साइट का “कालक्रमिक क्रमांक”, द्विआधारी भार के अनुसार क्रम) · परंपरागत King Wen क्रमांक <b>${kw}</b> · ${hz}`,
-    by: (date) => `<a href="${SITE}/a-propos.html" hreflang="fr">Anibal Edelberto Amiot</a> द्वारा — ${date} को अद्यतन`,
+    by: (date) => `<a href="${SITE}/${adresseDans('a-propos.html', 'hi')}">Anibal Edelberto Amiot</a> द्वारा — ${date} को अद्यतन`,
     alt: (c, n, kw) => `हेक्साग्राम ${c} (King Wen क्रमांक ${kw}, ${n}) से जुड़ा जादुई वर्ग और टाइलिंग`,
     figcaption: 'इस हेक्साग्राम से जुड़े जादुई वर्ग की टाइलिंग, La Livrée d\'Hermès से।',
     upper: 'ऊपरी त्रिग्राम', lower: 'निचला त्रिग्राम', image: 'छवि', judgement: 'निर्णय', sixLines: 'छह रेखाएँ',

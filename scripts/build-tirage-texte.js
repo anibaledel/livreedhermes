@@ -44,7 +44,7 @@ const CIBLES = {
   pt: { hex: 'pt/hexagramas/', livre: 'pt/book/', lexique: 'pt/lexicon/', apropos: 'pt/about/' },
   zh: { hex: 'zh/hexagrams/', livre: 'zh/book/', lexique: 'zh/lexicon/', apropos: 'zh/about/' },
   ru: { hex: 'ru/hexagrams/', livre: 'ru/book/', lexique: 'ru/lexicon/', apropos: 'ru/about/' },
-  hi: { hex: 'hi/hexagrams/', livre: 'hi/book/', lexique: 'hi/lexicon/', apropos: 'a-propos.html' },
+  hi: { hex: 'hi/hexagrams/', livre: 'hi/book/', lexique: 'hi/lexicon/', apropos: 'hi/about/' },
 };
 
 const ZONES = ['noscript', 'lire', 'webapp'];
