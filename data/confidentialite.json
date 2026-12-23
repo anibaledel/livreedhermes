@@ -8,7 +8,8 @@
     "ru": { "page": "ru/privacy-see-your-music/", "accueil": "https://anibal-amiot.com/ru/" },
     "hi": { "page": "hi/privacy-see-your-music/", "accueil": "https://anibal-amiot.com/hi/" },
     "de": { "page": "de/privacy-see-your-music/", "accueil": "https://anibal-amiot.com/de/" },
-    "it": { "page": "it/privacy-see-your-music/", "accueil": "https://anibal-amiot.com/it/" }
+    "it": { "page": "it/privacy-see-your-music/", "accueil": "https://anibal-amiot.com/it/" },
+    "ja": { "page": "ja/privacy-see-your-music/", "accueil": "https://anibal-amiot.com/ja/" }
   },
   "contact": "anibaledel@gmail.com",
   "textes": {
@@ -188,6 +189,26 @@
         { "h2": "Minori", "p": ["L'applicazione non raccoglie dati di nessuno, bambini compresi. Contiene un avviso sulle immagini ad alto contrasto (vedi l'avviso di fotosensibilità nell'applicazione)."]},
         { "h2": "I tuoi diritti", "p": ["Poiché non viene raccolto alcun dato personale, non c'è nulla da consultare né da cancellare. Per qualsiasi domanda scrivi a {contact}."]},
         { "h2": "Modifiche", "p": ["Se questa informativa cambia, la data qui sopra viene aggiornata e la nuova versione è pubblicata allo stesso indirizzo."]}
+      ]
+    },
+    "ja": {
+      "titre": "「あなたの音楽を見る」のプライバシーポリシー：聴いているものは端末の外に出ません — La Livrée d'Hermès",
+      "description": "アプリ「あなたの音楽を見る」のプライバシーポリシー：聴いているものは端末の外に出ません。アカウント、広告、追跡はありません。",
+      "ariane": "パンくずリスト",
+      "accueil": "トップ",
+      "miette": "「あなたの音楽を見る」のプライバシー",
+      "h1": "プライバシーポリシー — あなたの音楽を見る",
+      "maj": "最終更新：2026年11月22日",
+      "editeur": "発行者：Anibal Edelberto Amiot、La Livrée d'Hermès の著者。連絡先：",
+      "sections": [
+        { "h2": "ひとことで", "p": ["聴いているものは、あなたの端末の外に出ません。"]},
+        { "h2": "アプリが使うもの", "ul": ["<b>マイク</b>：音源として「マイク」を選んだ場合。音は紋様を作るために端末上ですぐに解析されます。録音も、送信も、保存もされません。", "<b>あなたが選んだ音声ファイル</b>：端末上でのみ再生されます。アップロードされません。", "<b>ローカルの保存領域</b>：アプリは設定（背景、リズム、パレット、既読の注意書き）を端末に記憶することがあります。この情報は端末にとどまり、アプリのデータを消去すれば削除できます。", "<b>あなたが録画する画像と動画</b>：端末上で作られ、あなたが決めた場所に保存されます。私たちはそれらにアクセスできません。"]},
+        { "h2": "アプリがしないこと", "ul": ["アカウントも登録もありません。", "広告はありません。", "追跡も行動分析のツールもありません。", "個人データは収集も販売も第三者との共有もされません。"]},
+        { "h2": "ネットワーク", "p": ["アプリは自身のファイル（紋様、背景、翻訳）をサイト anibal-amiot.com から読み込みます。どのウェブサイトとも同様に、サーバーは安全と正常な運用のために通常の技術ログ（IP アドレス、日時、要求されたファイル）を保持することがあります。これらはあなたを特定するためには使われません。", "ウェブページ「あなたの音楽を見る」の「La semaine」の欄は YouTube と TikTok の動画を紹介します。再生を押すまでは、これらのサービスから何も読み込まれません。クリックした後、動画は該当するサービスの方針に従います。"]},
+        { "h2": "購入", "p": ["有料版が提供される場合、購入はアプリストア（Google Play）が処理します。私たちは支払いの詳細もあなたの身元も受け取りません。受け取るのは、ロック解除が購入されたという確認だけです。"]},
+        { "h2": "子ども", "p": ["アプリは子どもを含め、誰のデータも収集しません。コントラストの強い画像についての注意書きがあります（アプリ内の光感受性に関する注意を参照）。"]},
+        { "h2": "あなたの権利", "p": ["個人データを収集していないため、閲覧するものも、私たちが削除するものもありません。ご質問は {contact} までご連絡ください。"]},
+        { "h2": "変更", "p": ["このポリシーが変わった場合は、上の日付を更新し、新しい版を同じアドレスで公開します。"]}
       ]
     }
   }

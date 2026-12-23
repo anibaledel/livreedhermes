@@ -1,0 +1,434 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>数形学とは？ 定義と例 | Anibal Amiot</title>
+<meta name="description" content="数形学は魔方陣を幾何学的に構成する。取っ手付き十字からジャカード織りまで。定義、位数12の例、検証された結果。">
+<meta property="og:title" content="数形学とは？ 定義と例 | Anibal Amiot">
+<meta property="og:description" content="数形学は魔方陣を幾何学的に構成する。取っ手付き十字からジャカード織りまで。定義、位数12の例、検証された結果。">
+<meta property="og:image" content="https://anibal-amiot.com/assets/og_image_anibal_amiot.png">
+<meta property="og:url" content="https://anibal-amiot.com/ja/arithmogeometry/">
+<meta property="og:type" content="website">
+<meta property="og:locale" content="ja_JP">
+<link rel="canonical" href="https://anibal-amiot.com/ja/arithmogeometry/">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="数形学とは？ 定義と例 | Anibal Amiot">
+<meta name="twitter:description" content="数形学は魔方陣を幾何学的に構成する。取っ手付き十字からジャカード織りまで。定義、位数12の例、検証された結果。">
+<meta name="twitter:image" content="https://anibal-amiot.com/assets/og_image_anibal_amiot.png">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "DefinedTerm",
+      "@id": "https://anibal-amiot.com/ja/arithmogeometry/#terme",
+      "name": "数形学",
+      "description": "算術的ではなく幾何学的な方法による魔方陣の構成。各数は取っ手付き十字から導かれる図形として置かれ、全体がそのままジャカード織りに転写される。",
+      "inDefinedTermSet": "https://anibal-amiot.com/ja/lexicon/",
+      "url": "https://anibal-amiot.com/ja/arithmogeometry/",
+      "inLanguage": "ja"
+    },
+    {
+      "@type": "WebPage",
+      "@id": "https://anibal-amiot.com/ja/arithmogeometry/#page",
+      "url": "https://anibal-amiot.com/ja/arithmogeometry/",
+      "name": "数形学とは？",
+      "inLanguage": "ja",
+      "isPartOf": {
+        "@id": "https://anibal-amiot.com/#website"
+      },
+      "about": {
+        "@id": "https://anibal-amiot.com/ja/arithmogeometry/#terme"
+      },
+      "author": {
+        "@id": "https://anibal-amiot.com/a-propos.html#anibal-amiot"
+      },
+      "datePublished": "2026-11-15",
+      "dateModified": "2026-11-15",
+      "license": "https://creativecommons.org/licenses/by-nc/4.0/"
+    },
+    {
+      "@type": "Person",
+      "@id": "https://anibal-amiot.com/a-propos.html#anibal-amiot",
+      "name": "Anibal Edelberto Amiot",
+      "sameAs": [
+        "https://www.wikidata.org/wiki/Q141191562",
+        "https://orcid.org/0009-0002-6414-9448"
+      ]
+    }
+  ]
+}
+</script>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "BreadcrumbList",
+  "itemListElement": [
+    {
+      "@type": "ListItem",
+      "position": 1,
+      "name": "Home",
+      "item": "https://anibal-amiot.com/en/"
+    },
+    {
+      "@type": "ListItem",
+      "position": 2,
+      "name": "Lexicon",
+      "item": "https://anibal-amiot.com/ja/lexicon/"
+    },
+    {
+      "@type": "ListItem",
+      "position": 3,
+      "name": "数形学",
+      "item": "https://anibal-amiot.com/ja/arithmogeometry/"
+    }
+  ]
+}
+</script>
+<style>
+  *{box-sizing:border-box;}
+  html{ overflow-x:hidden; }
+  body{
+    margin:0; background:var(--bg); color:var(--white);
+    min-height:100vh;
+    overflow-x:hidden;
+  }
+  img, canvas, svg{ max-width:100%; }
+  .wrap{ max-width:1120px; margin:0 auto; padding:32px 24px 64px; }
+  header{ text-align:center; margin-bottom:28px; border-bottom:1px solid var(--line); padding-bottom:20px; }
+  header h1{ font-weight:400; font-size:28px; letter-spacing:.05em; margin:8px 0 4px; }
+  header p{ color:var(--dim); font-size:12px; margin:0 0 20px; }
+
+  /* ---------- contenu travaux ---------- */
+  .profile-body{ padding:24px 0 8px; }
+  .profile-intro{
+    max-width:64ch; margin:0 auto 34px; color:var(--dim);
+    font-size:15px; line-height:1.8; text-align:center;
+  }
+  .profile-section{ max-width:64ch; margin:0 auto 34px; }
+  .profile-section h2{
+    font-size:12px; letter-spacing:.14em; text-transform:uppercase; color:var(--gold);
+    font-weight:400; margin:0 0 16px; padding-bottom:8px; border-bottom:1px solid var(--line);
+  }
+  .travaux-list{ list-style:none; padding:0; margin:0; }
+  .travaux-list li{ padding:14px 0; border-top:1px solid var(--line); }
+  .travaux-list li:first-child{ border-top:none; }
+  .travaux-list cite{ font-style:normal; color:var(--white); display:block; margin-bottom:4px; font-size:14px; line-height:1.5; }
+  .travaux-list p.travaux-desc{ color:var(--dim); font-size:12.5px; line-height:1.6; margin:0 0 6px; }
+  .travaux-list a{ color:var(--gold); text-decoration:none; font-size:12.5px; }
+  .travaux-list a:hover{ text-decoration:underline; }
+  .travaux-list span.travaux-meta{ display:block; color:var(--dim); font-size:11px; margin-top:4px; letter-spacing:.02em; }
+  .travaux-list span.travaux-toutes{ color:var(--dim); font-size:11px; }
+  .profile-sources{ color:var(--dim); font-size:11px; margin-top:18px; text-align:center; }
+
+  /* ---------- pied de page (identique aux autres pages) ---------- */
+  .note{ margin-top:60px; padding-top:24px; border-top:1px solid var(--line); text-align:center; }
+  .credit-line{
+    display:flex; align-items:center; justify-content:center; gap:10px; flex-wrap:wrap;
+    font-size:10px; color:var(--dim); margin-top:10px;
+  }
+  .credit-line .credit-sep{ opacity:.5; }
+  .site-nav-row{
+    display:flex; align-items:center; justify-content:center; gap:10px; flex-wrap:wrap;
+    margin-top:6px; }
+  .site-nav-btn{
+    border:1px solid var(--line-strong); background:transparent; color:var(--dim);
+    font-size:10.5px; letter-spacing:.08em; text-transform:uppercase; padding:9px 16px;
+    cursor:pointer; text-decoration:none; transition:border-color .12s ease, color .12s ease;
+  }
+  .site-nav-btn:not(.disabled):hover{ border-color:var(--gold); color:var(--gold); }
+  .center-logo-slot{ display:flex; justify-content:center; margin:26px 0; }
+  .center-logo-slot img{ width:60px; height:60px; opacity:.9; }
+  .footer-title-logo{ display:flex; justify-content:center; margin:22px 0 4px; }
+  .footer-title-logo img{ width:220px; max-width:70%; height:auto; opacity:.85; }
+  .footer-caduceus{ display:flex; justify-content:center; margin:24px 0; }
+  .footer-caduceus img{ height:clamp(240px, 21vw + 78px, 355.56px); width:auto; opacity:.9; }
+  @media (max-width:768px){ .footer-caduceus img{ height:170px; } }
+
+  @media (max-width:768px){
+    .wrap{ padding:20px 16px 48px; }
+    header{ margin-bottom:20px; padding-bottom:16px; }
+    header h1{ font-size:22px; }
+    .site-nav-btn{ padding:11px 16px; }
+  }
+  @media (max-width:480px){
+    header h1{ font-size:19px; letter-spacing:.02em; }
+    header p{ font-size:14px; }
+    .profile-intro{ font-size:14.5px; }
+  }
+  /* ---------- ajouts : page carrés magiques d'ordre pair ---------- */
+  .profile-section h3{
+    font-size:13px; letter-spacing:.06em; color:var(--white);
+    font-weight:400; margin:22px 0 8px;
+  }
+  .profile-section p{ color:var(--dim); font-size:14px; line-height:1.8; margin:0 0 14px; }
+  .profile-section em{ font-style:italic; color:var(--white); }
+  .profile-section strong{ font-weight:400; color:var(--gold); }
+  p.formule{
+    text-align:center; color:var(--white); font-size:14px; line-height:2;
+    margin:18px 0; padding:14px 16px;
+    border-top:1px solid var(--line); border-bottom:1px solid var(--line);
+  }
+  .profile-section pre{
+    overflow-x:auto; margin:16px 0; padding:14px 16px;
+    border:1px solid var(--line); background:rgba(0,0,0,.18);
+  }
+  .profile-section pre code{
+    font-family:ui-monospace,SFMono-Regular,Menlo,Consolas,monospace;
+    font-size:12.5px; line-height:1.9; color:var(--dim); white-space:pre;
+  }
+  table.tableau-ordres{
+    width:100%; border-collapse:collapse; margin:18px 0; font-size:13px;
+  }
+  table.tableau-ordres caption{
+    caption-side:top; text-align:left; color:var(--gold);
+    font-size:11px; letter-spacing:.12em; text-transform:uppercase; padding-bottom:8px;
+  }
+  table.tableau-ordres th, table.tableau-ordres td{
+    border:1px solid var(--line); padding:7px 9px; text-align:center;
+    color:var(--dim); font-weight:400;
+  }
+  table.tableau-ordres thead th{ color:var(--white); }
+  table.tableau-ordres tbody th{ color:var(--gold); text-align:left; }
+
+  /* ---------- carré affiché et figures ---------- */
+  table.carre-magique{
+    border-collapse:collapse; margin:18px auto; font-size:13px;
+  }
+  table.carre-magique caption{
+    caption-side:top; text-align:center; color:var(--gold);
+    font-size:11px; letter-spacing:.12em; text-transform:uppercase; padding-bottom:10px;
+  }
+  table.carre-magique td{
+    border:1px solid var(--line); width:46px; height:46px; text-align:center;
+    vertical-align:middle; color:var(--white); position:relative; padding:0;
+  }
+  table.carre-magique td span{
+    display:block; font-size:9px; letter-spacing:.08em; color:var(--gold); margin-top:1px;
+  }
+  .deux-figures{
+    display:flex; flex-wrap:wrap; gap:24px; justify-content:center; margin:22px 0;
+  }
+  .deux-figures figure{ margin:0; text-align:center; }
+  .deux-figures figcaption{
+    color:var(--dim); font-size:11px; letter-spacing:.1em;
+    text-transform:uppercase; margin-top:8px;
+  }
+</style>
+<link rel="stylesheet" href="../../assets/fonts/barlow-semi-condensed/barlow-semi-condensed.css">
+<link rel="stylesheet" href="../../style.css">
+<link rel="stylesheet" href="../../assets/fonts.css">
+<link rel="stylesheet" href="../../assets/breadcrumb.css">
+<link rel="stylesheet" href="../../assets/atalanta-bg.css">
+<!-- @head-icons:start — engendré depuis includes/, ne pas éditer ici (voir scripts/build-header.js) -->
+<link rel="icon" href="../../favicon.ico" sizes="32x32">
+<link rel="icon" type="image/png" href="../../assets/favicon-32.png" sizes="32x32">
+<link rel="apple-touch-icon" href="../../assets/apple-touch-icon.png">
+<link rel="preload" href="../../assets/fonts/barlow-semi-condensed/barlow-semi-condensed-latin-300-normal.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="../../assets/fonts/barlow-semi-condensed/barlow-semi-condensed-latin-400-normal.woff2" as="font" type="font/woff2" crossorigin>
+<!-- @head-icons:end -->
+<!-- @hreflang:start — engendré depuis scripts/langues.js, ne pas éditer ici (voir scripts/build-header.js) -->
+<link rel="alternate" hreflang="fr" href="https://anibal-amiot.com/arithmogeometrie.html">
+<link rel="alternate" hreflang="en" href="https://anibal-amiot.com/en/arithmogeometry/">
+<link rel="alternate" hreflang="es" href="https://anibal-amiot.com/es/que-es-la-aritmogeometria/">
+<link rel="alternate" hreflang="zh-Hans" href="https://anibal-amiot.com/zh/arithmogeometry/">
+<link rel="alternate" hreflang="ru" href="https://anibal-amiot.com/ru/arithmogeometry/">
+<link rel="alternate" hreflang="pt-PT" href="https://anibal-amiot.com/pt/arithmogeometry/">
+<link rel="alternate" hreflang="hi" href="https://anibal-amiot.com/hi/arithmogeometry/">
+<link rel="alternate" hreflang="de" href="https://anibal-amiot.com/de/arithmogeometry/">
+<link rel="alternate" hreflang="it" href="https://anibal-amiot.com/it/arithmogeometry/">
+<link rel="alternate" hreflang="ja" href="https://anibal-amiot.com/ja/arithmogeometry/">
+<link rel="alternate" hreflang="x-default" href="https://anibal-amiot.com/en/arithmogeometry/">
+<!-- @hreflang:end -->
+</head>
+<body>
+<div class="wrap">
+<!-- @header:start — engendré depuis includes/, ne pas éditer ici (voir scripts/build-header.js) -->
+<a class="skip-link" href="#contenu" style="position:absolute;left:-9999px;">本文へ移動</a>
+<header class="site-header">
+  <img src="../../assets/title-logo-footer.png" alt="La Livrée d'Hermès" width="264" height="65" style="width:264px;max-width:80%;height:auto;display:block;margin:0 auto 10px;">
+</header>
+<p class="site-libre"><a href="../../licences.html" hreflang="fr">自由で完全なアクセス — このサイトに有料のものはありません — ライセンス CC BY-NC 4.0（フランス語）</a></p>
+<!-- @header:end -->
+<!-- @main:start -->
+<main id="contenu">
+  <div class="atalanta-zone" style="--atalanta-plate:url(/assets/atalanta/plate-37-profil.avif);">
+  <header class="atalanta-block" style="padding:32px 24px;">
+    <span class="corner tl"></span><span class="corner tr"></span><span class="corner bl"></span><span class="corner br"></span>
+    <span class="corner2 tl2"></span><span class="corner2 tr2"></span><span class="corner2 bl2"></span><span class="corner2 br2"></span>
+    <nav class="breadcrumb" aria-label="パンくずリスト">
+      <a href="https://anibal-amiot.com/ja/">トップ</a><span class="sep">/</span><span aria-current="page">数形学</span>
+    </nav>
+    <h1>数形学</h1>
+    <p>数形学とは？</p>
+<!-- @langues:start — engendré depuis scripts/langues.js, ne pas éditer ici (voir scripts/build-header.js) -->
+<link rel="preload" href="../../assets/fonts/libelles/libelles-zh.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="../../assets/fonts/libelles/libelles-ja.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="../../assets/fonts/libelles/libelles-th.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="../../assets/fonts/libelles/libelles-ru.woff2" as="font" type="font/woff2" crossorigin>
+<p class="other-langs">他の言語：<a href="https://anibal-amiot.com/arithmogeometrie.html" lang="fr">Français</a> · <a href="https://anibal-amiot.com/en/arithmogeometry/" lang="en">English</a> · <a href="https://anibal-amiot.com/es/que-es-la-aritmogeometria/" lang="es">Español</a> · <a href="https://anibal-amiot.com/zh/arithmogeometry/" lang="zh-Hans">简体中文</a> · <a href="https://anibal-amiot.com/ru/arithmogeometry/" lang="ru">Русский</a> · <a href="https://anibal-amiot.com/pt/arithmogeometry/" lang="pt-PT">Português</a> · <a href="https://anibal-amiot.com/hi/arithmogeometry/" lang="hi">हिन्दी</a> · <a href="https://anibal-amiot.com/de/arithmogeometry/" lang="de">Deutsch</a> · <a href="https://anibal-amiot.com/it/arithmogeometry/" lang="it">Italiano</a></p>
+<!-- @langues:end -->
+  </header>
+  </div>
+
+  <div class="profile-body">
+    <p class="profile-intro">数形学は、魔方陣を<strong>算術的ではなく幾何学的な方法</strong>で構成する。各数は取っ手付き十字から導かれる
+    図形として置かれ、全体がそのままジャカード織りに転写される。この語は Anibal Edelberto Amiot が
+    <em>La Livrée d'Hermès</em>（2026）で提案したものである。</p>
+
+    <div class="profile-section">
+      <h2>例：本書の位数12</h2>
+      <p>論考の図版031には、12 × 12 マスの方陣が8つ示されている。4つは位数6の方陣を枠の中に置いたもので、同一の写しまたは鏡像として並ぶ。
+      残りの4つは色を反転させる。本書はこれを「位数12の魔方陣の再転写」と呼ぶ（フランス語原文）。各マスは色のついた図形であり、
+      この図柄がそのままジャカード織機で織られる。</p>
+      <figure class="figure-arith">
+        <img src="../../book-viewer/pages/en/031.webp" alt="本書の図版031：位数6の方陣の鏡像と同一の写しとして組み合わされた、12 × 12 の方陣8つ" width="1920" height="1080" loading="lazy" style="max-width:100%;height:auto;">
+        <figcaption><em>La Livrée d'Hermès</em> の図版031（英語版）。</figcaption>
+      </figure>
+      <p>位数12の魔方陣の定数は 12 × 145 / 2 = <strong>870</strong>。本書は組み合わせによってそのような方陣を64個数える。</p>
+    </div>
+
+    <div class="profile-section">
+      <h2>主な結果とその状態</h2>
+      <ul>
+        <li>位数6の<strong>取っ手付き十字2つ</strong> — 検証済み（リポジトリのログ）。</li>
+        <li>位数6の<strong>太陽方陣256個</strong>、十字ごとに128個 — 検証済み（リポジトリのログ）。</li>
+        <li>組み合わせによる<strong>位数12の魔方陣64個</strong>、定数870 — 検証済み（リポジトリのログ）。</li>
+        <li><strong>360の層</strong>：軸の15の族 × 4つの性質 × 6つの階層 — 検証済み（CI で再実行）。</li>
+        <li>専用ページを持つ256の紋様が描くのは<strong>224の異なる格子</strong>のみ — 検証済み（CI で再実行）。</li>
+      </ul>
+      <p>これらの数は同じものを数えているのではない。専用ページを持つ256の紋様（8つの形 × 32の卦）が描く格子は224種である。8つの形のうち2つが同じ32の格子を描くためである（スクリプト <a href="https://anibal-amiot.com/tools/verify_six_formes.mjs" style="color:var(--gold);">verify_six_formes.mjs</a>）。この224の格子はすべて、256格子の基準コーパスの中にあり、そのうち32格子には専用ページがない（スクリプト <a href="https://anibal-amiot.com/tools/comparer_corpus_pages.mjs" style="color:var(--gold);">comparer_corpus_pages.mjs</a>）。科学コーパスの統一された512格子は、基準コーパスのこの256格子に YIN の対の256格子を加えたものである（スクリプト <a href="https://anibal-amiot.com/tools/cube_edges.py" style="color:var(--gold);">cube_edges.py</a>、<a href="../figures-and-sources/" style="color:var(--gold);">数値と出典</a>の「512 / 256 / 128」の行）。</p>
+      <p>各行は<a href="../figures-and-sources/" style="color:var(--gold);">数値と出典</a>および <a href="../../data/resultats-etablis.json" style="color:var(--gold);">resultats-etablis.json</a> で読み直せる。
+      それを再現するスクリプトと、そのスクリプトが印字する行とともに。</p>
+    </div>
+
+    <p class="profile-sources">さらに読む：
+    <a href="../book/" style="color:var(--gold);">本書</a>、
+    <a href="../lexicon/" style="color:var(--gold);">用語集</a>、
+    <a href="../works/" style="color:var(--gold);">寄託</a>、
+    <a href="../order-6-magic-square/" style="color:var(--gold);">位数6の魔方陣</a>。</p>
+  </div>
+</main>
+<!-- @main:end -->
+</div>
+<script src="../../assets/share-widget.js"></script>
+<script src="../../assets/soutien-gate.js"></script>
+<!-- @navtiles:start — engendré depuis scripts/nav-tiles.js, ne pas éditer ici (voir scripts/build-header.js) -->
+<div class="note">
+    <div class="nav-tiles nav-tiles-accueil nav-fixes">
+      <a class="nav-tile" href="../../ja/"><img class="nav-tile-icon" src="../../assets/nav-icons/accueil.png" alt="" width="72" height="72" loading="lazy"><span class="nav-tile-body"><span class="nav-tile-label">トップ</span><span class="nav-tile-excerpt">本、その図版、すべてのツール。</span></span></a>
+      <a class="nav-tile" href="../../articles.html" hreflang="fr"><img class="nav-tile-icon" src="../../assets/nav-icons/articles.png" alt="" width="72" height="72" loading="lazy"><span class="nav-tile-body"><span class="nav-tile-label">記事<span class="lien-langue">（フランス語）</span></span><span class="nav-tile-excerpt">La Livrée d'Hermès をめぐる考察と研究。</span></span></a>
+    </div>
+
+    <div class="footer-caduceus">
+      <picture><source srcset="../../assets/logo-caducee-fixe.png" media="(prefers-reduced-motion: reduce)"><img src="../../assets/logo-caducee.gif" alt="La Livrée d'Hermès" width="420" height="594" loading="lazy"></picture>
+    </div>
+    <a class="site-nav-btn" href="https://anibal-amiot.com/ja/support/" style="display:inline-block; margin:14px 0;" title="La Livrée d'Hermès を好きな金額で支援できます。すべて CC BY-NC 4.0 で自由に使え、支援はプロジェクトの継続に充てられます。">プロジェクトを支援する</a>
+
+    <nav class="nav-categories" aria-label="サイトのページ">
+      <details class="nav-cat">
+        <summary><span class="nav-cat-titre">ギャラリー</span><span class="nav-cat-nombre">3</span></summary>
+        <ul>
+          <li><a href="../../ja/animations/"><span class="nav-cat-label">アニメーションギャラリー</span><span class="nav-cat-texte">背景コレクションのアニメーションを6つのグループで：視聴、プレビュー、MP4 でのダウンロードができます。</span></a></li>
+          <li><a href="../../ja/two-colour-gallery/"><span class="nav-cat-label">二色ギャラリー</span><span class="nav-cat-texte">軸から生まれ、立方体上で閉じる142の二色紋様。読み取り粒度、敷き詰め、書き出し。</span></a></li>
+          <li><a href="../../ja/three-colour-gallery/"><span class="nav-cat-label">三色ギャラリー</span><span class="nav-cat-texte">色合いの混合から生まれた統一紋様。紋様を選ぶと、その敷き詰めを見られます。</span></a></li>
+        </ul>
+      </details>
+      <details class="nav-cat">
+        <summary><span class="nav-cat-titre">アニメーション</span><span class="nav-cat-nombre">3</span></summary>
+        <ul>
+          <li><a href="../../ja/animations/"><span class="nav-cat-label">アニメーションギャラリー</span><span class="nav-cat-texte">背景コレクションのアニメーションを6つのグループで：視聴、プレビュー、MP4 でのダウンロードができます。</span></a></li>
+          <li><a href="../../ja/wallpapers/"><span class="nav-cat-label">パレード</span><span class="nav-cat-texte">パレードは紋様を全画面で次々に見せます。音のリズム、または調整できるタイマーで切り替わります。カテゴリーを選んで始めてください。</span></a></li>
+          <li><a href="../../ja/see-your-music/"><span class="nav-cat-label">自分の音楽を見る</span><span class="nav-cat-texte">曲、ファイル、またはマイクを選ぶと、スペクトルが音に最も近い La Livrée d’Hermès の紋様をページが探します。</span></a></li>
+        </ul>
+      </details>
+      <details class="nav-cat">
+        <summary><span class="nav-cat-titre">占いと印刷</span><span class="nav-cat-nombre">4</span></summary>
+        <ul>
+          <li><a href="../../ja/yi-king-draw/"><span class="nav-cat-label">易経の占い</span><span class="nav-cat-texte">卦をランダムに引いてその方陣を見るか、64の変化の盤を見て回れます。</span></a></li>
+          <li><a href="../../ja/360-layers/"><span class="nav-cat-label">360層</span><span class="nav-cat-texte">印刷用のレイヤーを抽出してダウンロードします。</span></a></li>
+          <li><a href="../../ja/downloads/"><span class="nav-cat-label">SVG 紋様</span><span class="nav-cat-texte">線の組み合わせ4分類の印刷用レイヤーを SVG でダウンロードします。</span></a></li>
+          <li><a href="../../ja/hexagrams/"><span class="nav-cat-label">六十四卦</span><span class="nav-cat-texte">易経の64卦：それぞれの卦辞、八卦、魔方陣。</span></a></li>
+        </ul>
+      </details>
+      <details class="nav-cat">
+        <summary><span class="nav-cat-titre">創作ツール</span><span class="nav-cat-nombre">8</span></summary>
+        <ul>
+          <li><a href="../../ja/create-a-pattern/"><span class="nav-cat-label">紋様をつくる</span><span class="nav-cat-texte">易経の60の像から、自分だけの織物紋様を組み立てます。</span></a></li>
+          <li><a href="../../ja/two-colour-patterns/"><span class="nav-cat-label">二色紋様</span><span class="nav-cat-texte">12×12 のセルを組み立てます。6つの階層に、それぞれの族と色合いがあります。</span></a></li>
+          <li><a href="../../creation-bicolore-v2.html" hreflang="fr"><span class="nav-cat-label">二色紋様 v2<span class="lien-langue">（フランス語）</span></span><span class="nav-cat-texte">対角線の第二の分割（YA/AY）、語彙、半周期ずらしの状態。v1 のツールと並びます。</span></a></li>
+          <li><a href="../../ja/encoder/"><span class="nav-cat-label">符号化器</span><span class="nav-cat-texte">二重の参照、取っ手付き十字、ジャカードによる幾何学的ステガノグラフィ符号化。</span></a></li>
+          <li><a href="../../carter-demo.html" hreflang="fr"><span class="nav-cat-label">Carter Random<span class="lien-langue">（フランス語）</span></span><span class="nav-cat-texte">インタラクティブなデモ：鍵から導かれるグリッドと参照。</span></a></li>
+          <li><a href="../../ja/unified-patterns/"><span class="nav-cat-label">Unified Patterns</span><span class="nav-cat-texte">64卦の紋様。カスタマイズでき、高解像度でダウンロードできます。</span></a></li>
+          <li><a href="../../ja/chladni/"><span class="nav-cat-label">キマティクス</span><span class="nav-cat-texte">空間周波数があなたの出す音に最も近い敷き詰め。</span></a></li>
+          <li><a href="../../ja/tools/"><span class="nav-cat-label">ツール</span><span class="nav-cat-texte">サイトのすべてのインタラクティブなツールを一か所に。</span></a></li>
+        </ul>
+      </details>
+      <details class="nav-cat">
+        <summary><span class="nav-cat-titre">プロジェクトについて</span><span class="nav-cat-nombre">8</span></summary>
+        <ul>
+          <li><a href="../../ja/book/"><span class="nav-cat-label">論考</span><span class="nav-cat-texte">論考と各言語の翻訳版、六十四卦、用語集。</span></a></li>
+          <li><a href="../../ja/about/"><span class="nav-cat-label">著者について</span><span class="nav-cat-texte">哲学・数学・応用科学の交点にある、著者とその本。</span></a></li>
+          <li><a href="../../ja/lexicon/"><span class="nav-cat-label">用語集</span><span class="nav-cat-texte">La Livrée d'Hermès を理解するための10の鍵となる概念。</span></a></li>
+          <li><a href="../../ja/documentary-profile/"><span class="nav-cat-label">資料プロフィール</span><span class="nav-cat-texte">INPI に登録された特許と63の意匠。12次方陣を対象としています。</span></a></li>
+          <li><a href="../../ja/contact/"><span class="nav-cat-label">連絡先</span><span class="nav-cat-texte">紋様や織物プリントのプロジェクト・ご依頼は著者までご連絡ください。</span></a></li>
+          <li><a href="../../ja/support/"><span class="nav-cat-label">支援する</span><span class="nav-cat-texte">La Livrée d'Hermès を好きな金額で支援できます。サイトと内容は引き続き無料です。</span></a></li>
+          <li><a href="../../ja/figures-and-sources/"><span class="nav-cat-label">数値と出典</span><span class="nav-cat-texte">サイトのすべての数値、それを再現するスクリプト、そして出力される行。</span></a></li>
+          <li><a href="../../ja/works/"><span class="nav-cat-label">研究成果</span><span class="nav-cat-texte">寄託、コード、投稿論文。いずれも日付入りで公開されています。</span></a></li>
+        </ul>
+      </details>
+    </nav>
+
+    <div class="center-logo-slot center-logo-slot-bottom">
+      <picture><source srcset="../../assets/logo-static-fixe.png" media="(prefers-reduced-motion: reduce)"><img src="../../assets/logo-static.gif" alt="La Livrée d'Hermès" width="176" height="176" loading="lazy"></picture>
+    </div>
+
+    <div class="credit-line">
+      <span>© <span id="credit-year">2026</span> Anibal Edelberto Amiot — CC BY-NC 4.0</span>
+      <span class="credit-sep">·</span>
+      <span>Claude との協働で制作</span>
+    </div>
+
+    <div class="footer-title-logo">
+      <img src="../../assets/title-logo-footer.png" alt="La Livrée d'Hermès" width="264" height="65" loading="lazy">
+    </div>
+  </div>
+<!-- @navtiles:end -->
+<!-- @footer:start — engendré depuis includes/, ne pas éditer ici (voir scripts/build-header.js) -->
+<footer class="site-footer">
+  <nav class="site-footer-nav" aria-label="フッター">
+    <a href="../../ja/">トップ</a>
+    <a href="../../ja/book/">論考</a>
+    <a href="../../ja/lexicon/">用語集</a>
+    <a href="../../ja/works/">研究成果</a>
+    <a href="../../research/" hreflang="en">研究の進捗（英語）</a>
+    <a href="../../ja/tools/">ツール</a>
+    <a href="../../ja/hexagrams/">六十四卦</a>
+    <a href="../../motifs/" hreflang="en">パターン（英語）</a>
+    <a href="../../ja/about/">著者について</a>
+    <a href="../../ja/documentary-profile/">文献プロフィール</a>
+    <a href="../../ja/contact/">連絡先</a>
+    <a href="../../ja/support/">プロジェクトを支援する</a>
+    <a href="../../ja/search/">検索</a>
+  </nav>
+  <p class="site-footer-agents">
+    <a href="https://anibal-amiot.com/llms.txt">llms.txt</a>
+    · <a href="https://anibal-amiot.com/sitemap.xml">sitemap.xml</a>
+    · <a href="https://anibal-amiot.com/robots.txt">robots.txt</a>
+    · <a href="https://anibal-amiot.com/ja/figures-and-sources/">ja/figures-and-sources/</a>
+    · <a href="https://anibal-amiot.com/ja/works/">ja/works/</a>
+    · <a href="https://anibal-amiot.com/ja/lexicon/">ja/lexicon/</a>
+    · <a href="https://anibal-amiot.com/pour-les-agents.html" hreflang="fr">pour-les-agents.html</a> (FR)
+  </p>
+  <p class="site-footer-licence">
+    内容は <a href="https://creativecommons.org/licenses/by-nc/4.0/" rel="license noopener" target="_blank">CC BY-NC 4.0</a> です
+    · コードは AGPL v3、商用ライセンスは要相談
+    · <a href="https://doi.org/10.5281/zenodo.22722485" rel="noopener" target="_blank">DOI 10.5281/zenodo.22722485</a>
+    · 翻訳は AI によるものです — 訂正の連絡は<a href="../../ja/contact/">連絡先ページ</a>（フランス語）から
+    · <a href="../../licences.html" hreflang="fr">ライセンス（フランス語）</a>
+  </p>
+</footer>
+<!-- @footer:end -->
+</body>
+</html>

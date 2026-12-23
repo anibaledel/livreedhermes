@@ -9,7 +9,8 @@
     "ru": { "page": "ru/pattern-scales/", "accueil": "https://anibal-amiot.com/ru/", "contact": "ru/contact/", "bicolore": "ru/two-colour-gallery/", "tricolore": "ru/three-colour-gallery/" },
     "hi": { "page": "hi/pattern-scales/", "accueil": "https://anibal-amiot.com/hi/", "contact": "hi/contact/", "bicolore": "hi/two-colour-gallery/", "tricolore": "hi/three-colour-gallery/" },
     "de": { "page": "de/pattern-scales/", "accueil": "https://anibal-amiot.com/de/", "contact": "de/contact/", "bicolore": "de/two-colour-gallery/", "tricolore": "de/three-colour-gallery/" },
-    "it": { "page": "it/pattern-scales/", "accueil": "https://anibal-amiot.com/it/", "contact": "it/contact/", "bicolore": "it/two-colour-gallery/", "tricolore": "it/three-colour-gallery/" }
+    "it": { "page": "it/pattern-scales/", "accueil": "https://anibal-amiot.com/it/", "contact": "it/contact/", "bicolore": "it/two-colour-gallery/", "tricolore": "it/three-colour-gallery/" },
+    "ja": { "page": "ja/pattern-scales/", "accueil": "https://anibal-amiot.com/ja/", "contact": "ja/contact/", "bicolore": "ja/two-colour-gallery/", "tricolore": "ja/three-colour-gallery/" }
   },
   "affiches": [
     { "id": "tricolore", "fichier": "01-tricolore.png", "galerie": "tricolore", "nom": "Tricolore" },
@@ -298,6 +299,42 @@
       "licence": "Le immagini sono sotto licenza CC BY-NC 4.0. Il corpus delle 256 griglie è liberamente accessibile: ",
       "licenceLien": "doi.org/10.5281/zenodo.24396534",
       "licenceSuite": " (DOI del concetto)."
+    },
+    "ja": {
+      "lang": "ja",
+      "titre": "紋様の音階：64の紋様、6つの読み方 — La Livrée d'Hermès",
+      "description": "La Livrée d'Hermès の64の基本紋様を文王の順に並べ、6つの読み方で示す：Tricolore、Ellipses、Chevrons、Trois bandes、Bande centrale、Bandes larges。",
+      "ariane": "パンくずリスト",
+      "accueil": "トップ",
+      "miette": "紋様の音階",
+      "h1": "紋様の音階",
+      "intro": "64の紋様：12 × 12 マスの256格子のコーパスの64の類それぞれの代表を、文王の順に並べたもの。ポスターごとに読み方が異なり、1枚は3つの色合い、5枚は2つの色合いである。音階の名前はフランス語のままとする。",
+      "afficheAlt": "{nom}：コーパスの64の基本紋様を、8 × 8 の正方形に、文王の順に並べたもの（{lecture}）。",
+      "afficheSeptAlt": "Six gammes：6枚のポスターを並べたもの — Tricolore、Ellipses、Chevrons、Trois bandes、Bande centrale、Bandes larges、それぞれ64の紋様。",
+      "lectureTri": "3つの色合い：藍、灰、クリーム",
+      "lectureBi": "2つの色合い",
+      "agrandir": "ポスター {nom} を拡大する",
+      "legendes": {
+        "tricolore": "マスの3つの類を3つの色合いで：藍、灰、クリーム。",
+        "ellipses": "各マスに45°に傾いた5本の帯。アプリ用に選んだ2つの背景の1つで、アプリでは「Stripes」と呼ぶ。",
+        "chevrons": "マスの半分を対角線で切ったもの。アプリ用に選んだもう1つの背景で、アプリでは「Triangles」と呼ぶ。",
+        "trois-bandes": "まっすぐな帯、装飾用。",
+        "bande-centrale": "まっすぐな帯、装飾用。",
+        "bandes-larges": "まっすぐな帯、装飾用。",
+        "six-gammes": "6つの音階を1枚のポスターに。"
+      },
+      "versGalerie": {
+        "tricolore": "三色のギャラリーを見る",
+        "bicolore": "二色のギャラリーを見る"
+      },
+      "lireTitre": "ポスターの読み方",
+      "lire": "各ポスターには 8 × 8 の正方形があり、類ごとに1つずつ。文王の順に、左から右、上から下へ読む。1つ目の正方形は左上、64個目は右下にある。",
+      "bientotTitre": "近日公開",
+      "bientot": "アプリ「あなたの音楽を見る」とペーパーバックを準備中です。日付、価格、購入リンクなど、まだ何も発表していません。別の方法で知らせを受けたい場合は、ご連絡ください。",
+      "contact": "著者に連絡する",
+      "licence": "画像はライセンス CC BY-NC 4.0 の下にある。256格子のコーパスは自由に利用できる：",
+      "licenceLien": "doi.org/10.5281/zenodo.24396534",
+      "licenceSuite": "（概念 DOI）。"
     }
   }
 }
