@@ -24,12 +24,12 @@ const esc = (s) => String(s).replace(/[&<>"]/g, (c) => ({ '&': '&amp;', '<': '&l
 const CATEGORIES = [
   { id: 'son-animations', tuiles: ['voir-sa-musique', 'cymatique', 'defile', 'galerie-animations'] },
   { id: 'creation', tuiles: ['creation-motifs', 'bicolore', 'bicolore-v2', 'impression'] },
-  { id: 'galeries', tuiles: ['quadricolore', 'galerie-tricolore', 'galerie-bicolore', 'motifs-svg'] },
+  { id: 'galeries', tuiles: ['quadricolore', 'galerie-1056-tri', 'galerie-1056-bi', 'motifs-svg'] },
   { id: 'encodage', tuiles: ['encodeur'] },
 ];
 const FICHIER_TUILE = { 'musique-chladni.html': 'voir-sa-musique', 'chladni.html': 'cymatique', 'fonds-ecran.html': 'defile', 'galerie-animations.html': 'galerie-animations',
   'creation-motifs-yi-king.html': 'creation-motifs', 'bicolore.html': 'bicolore', 'creation-bicolore-v2.html': 'bicolore-v2', '360-calques.html': 'impression',
-  'unified-patterns.html': 'quadricolore', 'galerie-patterns-unifies.html': 'galerie-tricolore', 'galerie-bicolore.html': 'galerie-bicolore', 'telechargements.html': 'motifs-svg', 'encodeur.html': 'encodeur' };
+  'unified-patterns.html': 'quadricolore', 'galerie-1056-tri.html': 'galerie-1056-tri', 'galerie-1056-bi.html': 'galerie-1056-bi', 'telechargements.html': 'motifs-svg', 'encodeur.html': 'encodeur' };
 const NOMS = {
   en: ['Sound and animation', 'Creation', 'Galleries and downloads', 'Encoding'],
   es: ['Sonido y animaciones', 'Creación', 'Galerías y descargas', 'Codificación'],
