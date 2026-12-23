@@ -1,0 +1,71 @@
+{
+ "_doc": "Les textes et métadonnées de la galerie du corpus de 1 056 (construction centrée, révision « Two Geomantic Phases » du manuscrit JMA 265236627). Lu par scripts/build-galerie-1056-tri.js et scripts/build-galerie-1056-bi.js. Les images et leur rangement par échiquier viennent de data/galerie-1056-images.json (engendré par tools/generate_galerie_1056.py depuis data/up1056-centre.json). Français seulement pour l'instant ; les autres langues viendront avec leur relecture.",
+ "adresses": {
+  "fr": {
+   "accueil": "https://anibal-amiot.com/",
+   "lexique": "https://anibal-amiot.com/lexique.html",
+   "tri": "galerie-1056-tri.html",
+   "bi": "galerie-1056-bi.html"
+  }
+ },
+ "zenodo": {
+  "doi_livree_hermes": "10.5281/zenodo.22722485",
+  "doi_corpus_256_animation": "10.5281/zenodo.24396535",
+  "doi_corpus_1056": null,
+  "_doc": "Le corpus de 1 056 n'a pas encore de DOI propre : son dépôt Zenodo n'est pas publié. Les deux DOI ci-dessus sont ceux des travaux antérieurs cités en source (le livre, et le corpus de 256 grilles/l'animation qui en dérive) ; ne jamais en inventer un troisième."
+ },
+ "auteur": "Anibal Edelberto Amiot",
+ "date_travaux": "23 décembre 2026",
+ "licence": "CC BY-NC 4.0",
+ "licence_code": "AGPL v3",
+ "textes": {
+  "fr": {
+   "lang": "fr",
+   "titreTri": "Galerie du corpus de 1 056 — lecture tricolore — La Livrée d'Hermès",
+   "titreBi": "Galerie du corpus de 1 056 — lecture bicolore — La Livrée d'Hermès",
+   "descriptionTri": "Les 1 056 motifs du corpus centré (seize échiquiers de 64 classes et 32 classes réservées), en lecture tricolore, avec leur numéro King Wen et leur hexagramme.",
+   "descriptionBi": "Les 1 056 motifs du corpus centré (seize échiquiers de 64 classes et 32 classes réservées), en lecture bicolore, avec leur numéro King Wen et leur hexagramme.",
+   "ariane": "Fil d'Ariane",
+   "accueil": "Accueil",
+   "mietteTri": "Galerie du corpus de 1 056 (tricolore)",
+   "mietteBi": "Galerie du corpus de 1 056 (bicolore)",
+   "h1Tri": "Galerie du corpus de 1 056 · lecture tricolore",
+   "h1Bi": "Galerie du corpus de 1 056 · lecture bicolore",
+   "intro1": "1 056 motifs unifiés 12 × 12, construits à partir de seize échiquiers centrés de 64 classes chacun (les positions 1 à 64 d'un échiquier portent les 64 hexagrammes du Yi King, numérotés selon leur poids binaire), plus 32 classes réservées qui ne relèvent d'aucun échiquier.",
+   "intro2": "Construction centrée (Board 1 recentré, 23 décembre 2026) : elle remplace la construction précédente, non centrée, utilisée jusque-là sur ce site dans les trois galeries antérieures (256, 142 et 314 classes). 895 des 1 056 classes sont identiques dans les deux constructions ; les 161 autres changent de fenêtre de lecture canonique — ce sont exactement les 32 classes réservées de chaque échiquier recentré.",
+   "intro3": "Révision « Two Geomantic Phases » : chaque motif se lit aussi comme une figure de géomancie. Les seize échiquiers se répartissent en deux phases de huit, chacune couplée à l'autre par un support commun exact (les cases où les deux phases portent la même teinte) ; ce couplage engendre quatre classes de support et huit calques, retrouvés par le script de vérification du manuscrit.",
+   "quiEstQuoi": "Deux pages jumelles : celle-ci montre la lecture {ici} de chaque motif ; chaque vignette renvoie à sa lecture {autre} sur l'autre page.",
+   "lectureTri": "tricolore",
+   "lectureBi": "bicolore",
+   "voirAutre": "Voir la lecture {lecture}",
+   "onglets": "Échiquiers et classes réservées",
+   "echiquier": "Échiquier {n}",
+   "echiquierIntro": "64 classes, positions 1 à 64 — numéro King Wen et hexagramme binaire (poids {poids}).",
+   "reservees": "Classes réservées",
+   "reserveesIntro": "32 classes qui ne relèvent d'aucun échiquier : la fenêtre de lecture canonique de la construction non centrée, conservée ici pour les 161 classes que le recentrage a déplacées de leur échiquier.",
+   "classeNom": "{id} · position {position}",
+   "kingWen": "King Wen {n}",
+   "hexagramme": "Hexagramme {bits}",
+   "altLieuBoard": "échiquier {board}, position {position}",
+   "altLieuReservee": "classe réservée, position {position}",
+   "alt": "{hex} — lecture {lecture}, {lieu} (hexagramme King Wen {kw}) : {mots}.",
+   "telechargerSvg": "Télécharger SVG",
+   "agrandir": "Agrandir {nom}",
+   "sourcesTitre": "Sources et provenance",
+   "sources": "Corpus construit et vérifié par Anibal Edelberto Amiot (23 décembre 2026), révision « Two Geomantic Phases » du manuscrit JMA 265236627, « From 64 Tricolour Repeats to 16 Geomantic Figures ». S'appuie sur le livre ",
+   "lienLivree": "La Livrée d'Hermès",
+   "sourcesSuite": " et sur le corpus antérieur de 256 grilles unifiées ",
+   "lienCorpus256": "(DOI 10.5281/zenodo.24396535)",
+   "sourcesFin": ". Le dépôt Zenodo propre à ce corpus de 1 056 n'est pas encore publié ; cette page sera mise à jour avec son DOI une fois déposé.",
+   "vocabTitre": "Vocabulaire",
+   "vocab": "Bicolore, tricolore et unifié sont définis dans le ",
+   "lienLexique": "lexique du site",
+   "vocabSuite": ".",
+   "ancienTitre": "Galeries antérieures",
+   "ancien": "Ce corpus de 1 056 classes remplace trois galeries antérieures du site, désormais des jalons dépassés mais toujours en ligne : la galerie tricolore (corpus de 256 classes), la galerie bicolore (142 classes) et la galerie bicolore UP (314 classes d'ordre 12). Le lexique du site détaille ce que chacune couvrait.",
+   "auteurLigne": "Anibal Edelberto Amiot, 23 décembre 2026 · CC BY-NC 4.0",
+   "licenceLigne": "Images et données : CC BY-NC 4.0. Code des scripts de cette page : AGPL v3. Auteur des travaux : Anibal Edelberto Amiot, 23 décembre 2026.",
+   "fermer": "Fermer"
+  }
+ }
+}

@@ -1,0 +1,28 @@
+name: Galerie du corpus de 1 056
+
+# Les deux pages du corpus de 1 056 (galerie-1056-tri.html, galerie-1056-bi.html), écrites depuis
+# data/galerie-1056.json et data/galerie-1056-images.json (engendré par tools/generate_galerie_1056.py depuis
+# data/up1056-centre.json) : seize échiquiers de 64 classes + 32 classes réservées, deux lectures jumelles reliées
+# l'une à l'autre, aucun DOI propre (le dépôt de ce corpus n'est pas encore publié).
+# Auteur des travaux : Anibal Edelberto Amiot, 23 décembre 2026.
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+
+permissions:
+  contents: read
+
+jobs:
+  check:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '20'
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.x'
+      - run: node tools/check_galerie_1056.mjs

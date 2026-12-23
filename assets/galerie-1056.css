@@ -1,0 +1,11 @@
+/* Les deux pages « Galerie du corpus de 1 056 » — scripts/build-galerie-1056-tri.js, scripts/build-galerie-1056-bi.js.
+   © Anibal Edelberto Amiot 2026. Complète assets/galerie-bicolore-up.css (classes .gb-*, réutilisées telles quelles) :
+   seize échiquiers + les classes réservées sont chacun un <details> natif, repliable sans JavaScript. */
+.gb-echiquier{ max-width:1120px; margin:24px auto 0; border:1px solid var(--line-strong); padding:4px 16px 16px; }
+.gb-echiquier summary{ cursor:pointer; color:var(--gold); font-size:15px; letter-spacing:.08em; text-transform:uppercase; padding:12px 0; list-style:none; }
+.gb-echiquier summary::-webkit-details-marker{ display:none; }
+.gb-echiquier summary::before{ content:'▸ '; }
+.gb-echiquier[open] summary::before{ content:'▾ '; }
+.gb-echiquier summary:focus-visible{ outline:3px solid var(--gold); outline-offset:2px; }
+.gb-fig figcaption span{ color:var(--dim); }
+.gb-fig figcaption .gb-autre{ margin-top:2px; }

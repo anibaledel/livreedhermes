@@ -522,34 +522,27 @@ const TUILES_I18N = {
     it: { label: "Galleria tricolore", excerpt: "Motivi unificati, generati dalla miscela di tinte — seleziona un motivo per vedere la sua pavimentazione." }, // SANS SOURCE (IA, à relire : docs/relecture-langues/)
     ja: { label: "三色ギャラリー", excerpt: "色合いの混合から生まれた統一紋様。紋様を選ぶと、その敷き詰めを見られます。" }, // SANS SOURCE (IA, à relire : docs/relecture-langues/)
   },
-  'galerie-bicolore': {
-    es: {
-      label: "Galería bicolor", // SANS SOURCE
-      excerpt: "142 motivos bicolores generados por los ejes y cerrados sobre el cubo — grano de lectura, teselado, exportación.", // SANS SOURCE ; « maille » = grain C8/C1 (cf. galerie-bicolore.html:7), terme du glossaire
-    },
-    th: {
-      label: "แกลเลอรีสองสี", // SANS SOURCE
-      excerpt: "ลวดลายสองสี 142 แบบที่สร้างจากแกนและปิดบนลูกบาศก์ — เกรนการอ่าน การปูลาย การส่งออก", // SANS SOURCE ; « maille » = grain C8/C1 (cf. galerie-bicolore.html:7), terme du glossaire
-    },
-    zh: {
-      label: "双色图库", // zh/tools/index.html:243
-      excerpt: "由轴生成、能在立方体上闭合的 142 种双色图案——读取粒度、铺排、导出。", // adapté de zh/tools/index.html:244 + glossaire (读取粒度) ; « 导出 » non sourcé
-    },
-    ru: {
-      label: "Двухцветная галерея", // ru/tools/index.html:190
-      excerpt: "142 двухцветных узора, порождённые осями и замыкающиеся на кубе: зерно чтения, замощение, экспорт.", // adapté de ru/tools/index.html:191 + glossaire (зерно чтения) ; « экспорт » non sourcé
-    },
-    pt: {
-      label: "Galeria bicolor", // pt/tools/index.html:190
-      excerpt: "142 padrões bicolores gerados pelos eixos e fechados sobre o cubo: grão de leitura, pavimentação, exportação.", // adapté de pt/tools/index.html:191 + glossaire (grão de leitura) ; « exportação » non sourcé
-    },
-    hi: {
-      label: "द्विवर्णी दीर्घा", // hi/tools/index.html:190
-      excerpt: "अक्षों से बने और घन पर बंद 142 द्विवर्णी पैटर्न: पठन-कण, टाइलिंग, निर्यात।", // adapté de hi/tools/index.html:191 + glossaire (पठन-कण) ; « निर्यात » non sourcé
-    },
-    de: { label: "Zweifarbige Galerie", excerpt: "142 zweifarbige Muster, von den Achsen erzeugt und auf dem Würfel geschlossen — Lesekörnung, Parkettierung, Export." }, // SANS SOURCE (IA, à relire : docs/relecture-langues/)
-    it: { label: "Galleria bicolore", excerpt: "142 motivi bicolori generati dagli assi e chiusi sul cubo — grana di lettura, pavimentazione, esportazione." }, // SANS SOURCE (IA, à relire : docs/relecture-langues/)
-    ja: { label: "二色ギャラリー", excerpt: "軸から生まれ、立方体上で閉じる142の二色紋様。読み取り粒度、敷き詰め、書き出し。" }, // SANS SOURCE (IA, à relire : docs/relecture-langues/)
+  'galerie-1056-tri': {
+    es: { label: "Galería del corpus de 1056 (tricolor)", excerpt: "1056 motivos del corpus centrado — dieciséis tableros de 64 clases y 32 clases reservadas, lectura tricolor." }, // SANS SOURCE (IA, à relire : docs/relecture-langues/)
+    th: { label: "แกลเลอรีชุดข้อมูล 1056 (สามสี)", excerpt: "ลวดลาย 1056 แบบของชุดข้อมูลที่ปรับให้เป็นศูนย์กลาง — กระดานสิบหกแผ่น แผ่นละ 64 คลาส และ 32 คลาสสำรอง อ่านแบบสามสี" }, // SANS SOURCE (IA, à relire : docs/relecture-langues/)
+    zh: { label: "1056 语料库图库（三色）", excerpt: "居中构造的语料库中的 1056 个图案——十六个棋盘，每个 64 类，另有 32 个保留类，三色读法。" }, // SANS SOURCE (IA, à relire : docs/relecture-langues/)
+    ru: { label: "Галерея корпуса из 1056 (трёхцветная)", excerpt: "1056 узоров центрированного корпуса — шестнадцать досок по 64 класса и 32 резервных класса, трёхцветное чтение." }, // SANS SOURCE (IA, à relire : docs/relecture-langues/)
+    pt: { label: "Galeria do corpus de 1056 (tricolor)", excerpt: "1056 padrões do corpus centrado — dezasseis tabuleiros de 64 classes e 32 classes reservadas, leitura tricolor." }, // SANS SOURCE (IA, à relire : docs/relecture-langues/)
+    hi: { label: "1056 के संग्रह की दीर्घा (त्रिवर्णी)", excerpt: "केंद्रित संग्रह के 1056 पैटर्न — सोलह बोर्ड, प्रत्येक में 64 वर्ग, और 32 सुरक्षित वर्ग, त्रिवर्णी पठन।" }, // SANS SOURCE (IA, à relire : docs/relecture-langues/)
+    de: { label: "Galerie des 1056er-Korpus (dreifarbig)", excerpt: "1056 Muster des zentrierten Korpus — sechzehn Tafeln zu je 64 Klassen und 32 reservierte Klassen, dreifarbige Lesart." }, // SANS SOURCE (IA, à relire : docs/relecture-langues/)
+    it: { label: "Galleria del corpus di 1056 (tricolore)", excerpt: "1056 motivi del corpus centrato — sedici scacchiere da 64 classi e 32 classi riservate, lettura tricolore." }, // SANS SOURCE (IA, à relire : docs/relecture-langues/)
+    ja: { label: "1056コーパスのギャラリー（三色）", excerpt: "中心化されたコーパスの1056の紋様 — 64クラスずつの16の盤面と32の予約クラス、三色の読み方。" }, // SANS SOURCE (IA, à relire : docs/relecture-langues/)
+  },
+  'galerie-1056-bi': {
+    es: { label: "Galería del corpus de 1056 (bicolor)", excerpt: "1056 motivos del corpus centrado — dieciséis tableros de 64 clases y 32 clases reservadas, lectura bicolor." }, // SANS SOURCE (IA, à relire : docs/relecture-langues/)
+    th: { label: "แกลเลอรีชุดข้อมูล 1056 (สองสี)", excerpt: "ลวดลาย 1056 แบบของชุดข้อมูลที่ปรับให้เป็นศูนย์กลาง — กระดานสิบหกแผ่น แผ่นละ 64 คลาส และ 32 คลาสสำรอง อ่านแบบสองสี" }, // SANS SOURCE (IA, à relire : docs/relecture-langues/)
+    zh: { label: "1056 语料库图库（双色）", excerpt: "居中构造的语料库中的 1056 个图案——十六个棋盘，每个 64 类，另有 32 个保留类，双色读法。" }, // SANS SOURCE (IA, à relire : docs/relecture-langues/)
+    ru: { label: "Галерея корпуса из 1056 (двухцветная)", excerpt: "1056 узоров центрированного корпуса — шестнадцать досок по 64 класса и 32 резервных класса, двухцветное чтение." }, // SANS SOURCE (IA, à relire : docs/relecture-langues/)
+    pt: { label: "Galeria do corpus de 1056 (bicolor)", excerpt: "1056 padrões do corpus centrado — dezasseis tabuleiros de 64 classes e 32 classes reservadas, leitura bicolor." }, // SANS SOURCE (IA, à relire : docs/relecture-langues/)
+    hi: { label: "1056 के संग्रह की दीर्घा (द्विवर्णी)", excerpt: "केंद्रित संग्रह के 1056 पैटर्न — सोलह बोर्ड, प्रत्येक में 64 वर्ग, और 32 सुरक्षित वर्ग, द्विवर्णी पठन।" }, // SANS SOURCE (IA, à relire : docs/relecture-langues/)
+    de: { label: "Galerie des 1056er-Korpus (zweifarbig)", excerpt: "1056 Muster des zentrierten Korpus — sechzehn Tafeln zu je 64 Klassen und 32 reservierte Klassen, zweifarbige Lesart." }, // SANS SOURCE (IA, à relire : docs/relecture-langues/)
+    it: { label: "Galleria del corpus di 1056 (bicolore)", excerpt: "1056 motivi del corpus centrato — sedici scacchiere da 64 classi e 32 classi riservate, lettura bicolore." }, // SANS SOURCE (IA, à relire : docs/relecture-langues/)
+    ja: { label: "1056コーパスのギャラリー（二色）", excerpt: "中心化されたコーパスの1056の紋様 — 64クラスずつの16の盤面と32の予約クラス、二色の読み方。" }, // SANS SOURCE (IA, à relire : docs/relecture-langues/)
   },
   'motifs-svg': {
     es: {

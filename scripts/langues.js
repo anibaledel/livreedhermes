@@ -354,6 +354,15 @@ GROUPES.push({
 });
 GROUPES.push({ nom: 'gammes', changefreq: 'monthly', priority: '0.7', rangee: true, pages: pagesDe('gammes') });
 GROUPES.push({ nom: 'galerie-bicolore-up', changefreq: 'monthly', priority: '0.7', rangee: true, pages: pagesDe('galerie-bicolore-up') });
+// La galerie du corpus de 1 056 (construction centrée, « Two Geomantic Phases », 23 décembre 2026) : deux pages
+// jumelles (tricolore, bicolore), français seulement pour l'instant ; remplace dans la navigation principale les
+// galeries bicolore (142), tricolore (256) et bicolore UP (314), qui restent en ligne par adresse directe.
+// Adresses : data/galerie-1056.json (scripts/build-galerie-1056-tri.js, scripts/build-galerie-1056-bi.js).
+const GALERIE_1056 = require('../data/galerie-1056.json');
+LANGUES.fr.pages['galerie-1056-tri'] = GALERIE_1056.adresses.fr.tri;
+LANGUES.fr.pages['galerie-1056-bi'] = GALERIE_1056.adresses.fr.bi;
+GROUPES.push({ nom: 'galerie-1056-tri', changefreq: 'monthly', priority: '0.7', rangee: true, xDefaut: 'fr', pages: pagesDe('galerie-1056-tri') });
+GROUPES.push({ nom: 'galerie-1056-bi', changefreq: 'monthly', priority: '0.7', rangee: true, xDefaut: 'fr', pages: pagesDe('galerie-1056-bi') });
 // La Galerie bicolore à demi-décalage (prompt 473, 15 déc. 2026) : brouillon en français, noindex, non liée, hors sitemap — sitemap: false.
 GROUPES.push({ nom: 'galerie-bicolore-demi-decalage', changefreq: 'monthly', priority: '0.5', rangee: true, sitemap: false, xDefaut: 'fr', pages: [['fr', `${SITE}/galerie-bicolore-demi-decalage.html`, 'galerie-bicolore-demi-decalage.html']] });
 GROUPES.push({ nom: 'confidentialite', changefreq: 'yearly', priority: '0.3', rangee: true, pages: pagesDe('confidentialite') });

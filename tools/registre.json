@@ -2,6 +2,18 @@
  "_doc": "Le registre des outils de tools/ (tools/registre_outils.mjs). Les champs role, lit, ecrit, appele_par, utilise_par et sait_echouer se RELISENT dans le dépôt à chaque contrôle (role : la première phrase de l'en-tête du script ; appele_par : .github/workflows/ ; sait_echouer : un workflow le lance avec --essai) ; etat (actif, ponctuel, obsolete, en_panne) et panne se décident à la main. --verifie échoue dès que le registre diverge du dépôt.",
  "outils": [
   {
+   "fichier": "tools/README.md",
+   "role": "",
+   "lit": [],
+   "ecrit": [],
+   "appele_par": [],
+   "utilise_par": [
+    "tools/zenodo_formes_quatre_axes_v13.py"
+   ],
+   "etat": "ponctuel",
+   "sait_echouer": false
+  },
+  {
    "fichier": "tools/_vichy_rasterize.mjs",
    "role": "Rasterise un SVG en PNG haute résolution — appelé en sous-processus par generate_referent_vichy.py.",
    "lit": [],
@@ -36,7 +48,7 @@
   },
   {
    "fichier": "tools/ajouter_termes_images.py",
-   "role": "ajoute à l'alt des images de carrés et de grilles écrites à la main (ou des planches du livre) la queue « carré magique, stéganographie, cryptologie » dans la langue de la page (prompt 332 ; décision de l'auteur, 2026-12-01 : toutes les …",
+   "role": "(INVERSÉ le 14 décembre 2026, décision de l'auteur : l'alt décrit l'image et rien d'autre ; l'outil RETIRE désormais la queue et --verifie échoue s'il en reste une) ; il ajoutait à l'alt des images de carrés et de grilles écrites à la ma…",
    "lit": [
     "data/synonymes.json"
    ],
@@ -218,6 +230,30 @@
    "panne": "via secubox/secu_box.py : module absent : argon2"
   },
   {
+   "fichier": "tools/captures_prompt_273.mjs",
+   "role": "les captures téléphone (390 px) et ordinateur (1280 px) de la nouvelle interface (Pavane) : le départ, Lignes nodales, Aplat (cases), « Plus d'options » ouvert.",
+   "lit": [
+    "docs/captures/prompt-273"
+   ],
+   "ecrit": [],
+   "appele_par": [],
+   "utilise_par": [],
+   "etat": "ponctuel",
+   "sait_echouer": false
+  },
+  {
+   "fichier": "tools/captures_prompt_277.mjs",
+   "role": "le départ sur le micro de la nouvelle interface (Pavane), téléphone (390 px) et ordinateur (1280 px) : l'écran de départ (aucun son), le micro absent (message d'une ligne et proposition de la musique d'essai), la musique d'essai en Signe…",
+   "lit": [
+    "docs/captures/prompt-277"
+   ],
+   "ecrit": [],
+   "appele_par": [],
+   "utilise_par": [],
+   "etat": "ponctuel",
+   "sait_echouer": false
+  },
+  {
    "fichier": "tools/cellule_c16.py",
    "role": "définition de la cellule C16 (16 triangles), contrat de cellule pour le bloc de 1 : à cette finesse de trame, les frontières diagonales tombent exactement sur les arêtes des triangles (voir \"pourquoi C16\" plus bas) — plus aucun triangle …",
    "lit": [],
@@ -332,6 +368,20 @@
    "sait_echouer": true
   },
   {
+   "fichier": "tools/check_aplat_demi_decalage.mjs",
+   "role": "la règle d'aplat `layer_nearest_offset_order` (assets/bicolore-aplat.js) sur les 256 grilles de data/corpus-256.json : - les bits sont EXACTEMENT ceux de data/aplat-demi-decalage-reference.json (extrait du rapport indépendant, Python), g…",
+   "lit": [
+    "data/aplat-demi-decalage-reference.json",
+    "data/corpus-256.json",
+    "data/referent_360_v3.json"
+   ],
+   "ecrit": [],
+   "appele_par": [],
+   "utilise_par": [],
+   "etat": "ponctuel",
+   "sait_echouer": false
+  },
+  {
    "fichier": "tools/check_article.mjs",
    "role": "un article du site, tel qu'un lecteur le reçoit : 1.",
    "lit": [],
@@ -371,6 +421,16 @@
    "utilise_par": [],
    "etat": "actif",
    "sait_echouer": true
+  },
+  {
+   "fichier": "tools/check_canonical_hreflang.mjs",
+   "role": "canonical et hreflang sur TOUT le site (prompt 456), lus dans le HTML des fichiers : 1.",
+   "lit": [],
+   "ecrit": [],
+   "appele_par": [],
+   "utilise_par": [],
+   "etat": "ponctuel",
+   "sait_echouer": false
   },
   {
    "fichier": "tools/check_confidentialite.mjs",
@@ -529,6 +589,8 @@
    "fichier": "tools/check_doi_licences.mjs",
    "role": "Test de non-régression écrit pour le lot « six langues » : ajouter deux - CC BY 4.0 ne figure QUE sur les listes des dépôts Zenodo (travaux.html et ses traductions, engendrées par scripts/build-travaux.js) : c'est la NE PAS « NORMALISER …",
    "lit": [
+    "data/resumes.json",
+    "data/scripts.json",
     "data/travaux.json"
    ],
    "ecrit": [],
@@ -595,9 +657,6 @@
    "fichier": "tools/check_epingles_images.mjs",
    "role": "les images des épingles encre et crème sont là, à leur taille, et sont bien celles de la liste.",
    "lit": [
-    "assets/motifs-pinterest/echantillon-encre-creme",
-    "assets/motifs-pinterest/echantillon-encre-creme/cellule-calee/bases-yang-h2.png",
-    "assets/motifs-pinterest/encre-creme",
     "data/fonds/epingles-encre-creme.csv",
     "data/fonds/epingles-images.json",
     "data/fonds/epingles-parcours.json"
@@ -746,6 +805,24 @@
    "utilise_par": [],
    "etat": "actif",
    "sait_echouer": true
+  },
+  {
+   "fichier": "tools/check_galerie_1056.mjs",
+   "role": "les deux pages du corpus de 1 056 (galerie-1056-tri.html, galerie-1056-bi.html) : engendrées depuis leurs sources (data/galerie-1056.json, data/galerie-1056-images.json), seize échiquiers de 64 classes + 32 chaque motif relié à sa lectur…",
+   "lit": [
+    "data/galerie-1056-images.json",
+    "data/galerie-1056.json",
+    "scripts/build-galerie-1056-bi.js",
+    "scripts/build-galerie-1056-tri.js",
+    "tools/generate_galerie_1056.py"
+   ],
+   "ecrit": [],
+   "appele_par": [
+    "check-galerie-1056.yml"
+   ],
+   "utilise_par": [],
+   "etat": "actif",
+   "sait_echouer": false
   },
   {
    "fichier": "tools/check_galerie_animations.mjs",
@@ -988,6 +1065,19 @@
    ],
    "utilise_par": [],
    "etat": "actif",
+   "sait_echouer": false
+  },
+  {
+   "fichier": "tools/check_liens_doi.py",
+   "role": "Copyright (C) 2026 Anibal Edelberto Amiot Date des travaux : 4 décembre 2026 check_liens_doi.py — tableau DOI ↔ page du site (prompt 375, phase 1 et phase 4).",
+   "lit": [
+    "data/resumes.json",
+    "data/travaux.json"
+   ],
+   "ecrit": [],
+   "appele_par": [],
+   "utilise_par": [],
+   "etat": "ponctuel",
    "sait_echouer": false
   },
   {
@@ -1566,7 +1656,6 @@
    "fichier": "tools/check_series_pinterest.py",
    "role": "Les quatre séries du corpus Pinterest (data/fonds/collections-pinterest.json, « series ») contre leurs images, assets/motifs-pinterest/<série>/*.png.",
    "lit": [
-    "assets/motifs-pinterest",
     "data/fonds/collections-pinterest.json",
     "data/motifs-index.csv",
     "tools/restaurer_archive.mjs"
@@ -1700,7 +1789,11 @@
     "data/tirage-lire-textes.json",
     "en/hexagrams",
     "es/hexagramas",
-    "th/hexagrams"
+    "hi/hexagrams",
+    "pt/hexagramas",
+    "ru/hexagrams",
+    "th/hexagrams",
+    "zh/hexagrams"
    ],
    "ecrit": [],
    "appele_par": [
@@ -1786,6 +1879,18 @@
    "sait_echouer": true
   },
   {
+   "fichier": "tools/check_zenodo_instantane.py",
+   "role": "tools/zenodo_instantane.py reconnaît-il une version antérieure reprise de l'instantané précédent ?",
+   "lit": [],
+   "ecrit": [],
+   "appele_par": [
+    "check-travaux.yml"
+   ],
+   "utilise_par": [],
+   "etat": "actif",
+   "sait_echouer": true
+  },
+  {
    "fichier": "tools/check_zenodo_registre.mjs",
    "role": "le registre des dépôts (data/travaux.json) dit-il ce que Zenodo enregistre ?",
    "lit": [
@@ -1803,6 +1908,33 @@
    "fichier": "tools/classes_translations.py",
    "role": "ce que comptent « 512 », « 256 » et « 128 » dans la note half-shift, avec les seules fonctions de cube_edges.py.",
    "lit": [],
+   "ecrit": [],
+   "appele_par": [],
+   "utilise_par": [],
+   "etat": "ponctuel",
+   "sait_echouer": false
+  },
+  {
+   "fichier": "tools/codage_six_traits_quatre_axes.py",
+   "role": "le codage à six traits des cubes des formes à quatre axes (prompt 276, suite de tools/fermeture_quatre_axes_cube.py et tools/orbites_produits_quatre_axes.py).",
+   "lit": [
+    "data/resultats-etablis.json"
+   ],
+   "ecrit": [],
+   "appele_par": [
+    "check-referents.yml"
+   ],
+   "utilise_par": [],
+   "etat": "actif",
+   "sait_echouer": true
+  },
+  {
+   "fichier": "tools/comparaison_depart_ancien_nouveau.mjs",
+   "role": "l'ancien départ de « Voir sa musique » (assets/musique-chladni-moteur.js : creerPilote, mode « image », lissage de 0,45 par image de 33 ms, hystérésis 0,07, tenue de 8 images) et le nouveau (assets/pavane-moteur.js : creerChef, mode « sp…",
+   "lit": [
+    "data/corpus-256.json",
+    "data/musique-chladni-12.json"
+   ],
    "ecrit": [],
    "appele_par": [],
    "utilise_par": [],
@@ -1944,7 +2076,8 @@
     "tools/check_animations_corpus.mjs",
     "tools/comparer_corpus_pages.mjs",
     "tools/couverture_son.mjs",
-    "tools/formes_quatre_axes_lecture.mjs"
+    "tools/formes_quatre_axes_lecture.mjs",
+    "tools/formes_quatre_axes_milieu_lecture.mjs"
    ],
    "etat": "actif",
    "sait_echouer": true
@@ -1978,6 +2111,25 @@
    "utilise_par": [],
    "etat": "actif",
    "sait_echouer": false
+  },
+  {
+   "fichier": "tools/couverture_quatre_axes.py",
+   "role": "la couverture spectrale des formes à quatre axes à la lecture binaire (prompt 271) : les 288 formes entre les cases, les 3 200 formes sur le milieu des cases, leur réunion (3 488).",
+   "lit": [
+    "data/formes-quatre-axes-288.json",
+    "tools/formes_quatre_axes_milieu_lecture.mjs"
+   ],
+   "ecrit": [],
+   "appele_par": [
+    "check-referents.yml"
+   ],
+   "utilise_par": [
+    "tools/grammaire_six_niveaux_quatre_axes.py",
+    "tools/spectre_d_abord.py",
+    "tools/zenodo_formes_quatre_axes_v11.py"
+   ],
+   "etat": "actif",
+   "sait_echouer": true
   },
   {
    "fichier": "tools/couverture_son.mjs",
@@ -2150,7 +2302,6 @@
    "fichier": "tools/epingles_echantillon.mjs",
    "role": "l'échantillon des nouvelles épingles Pinterest, à valider sur image avant toute production (consigne « épingles — les images d'abord », 2026-10-05).",
    "lit": [
-    "assets/motifs-pinterest/echantillon-encre-creme",
     "data/fonds/epingles-pinterest.csv",
     "tools/epingles_mesures.py"
    ],
@@ -2164,8 +2315,6 @@
    "fichier": "tools/epingles_encre_creme.mjs",
    "role": "le parcours des épingles encre et crème, et leurs images (décisions d'Anibal, 2026-10-05) : - deux épingles par motif : la CELLULE 1500 × 1500 et la MISE EN SITUATION en 2 × 3 DÉCALÉ d'un demi-carreau, 1000 × 1500 (décision d'Anibal, 7 o…",
    "lit": [
-    "assets/motifs-pinterest/echantillon-encre-creme",
-    "assets/motifs-pinterest/encre-creme",
     "data/fonds/epingles-encre-creme.csv",
     "data/fonds/epingles-images.json",
     "data/fonds/epingles-parcours.json",
@@ -2195,7 +2344,6 @@
    "fichier": "tools/epingles_pinterest.mjs",
    "role": "la liste des épingles de la campagne Pinterest, à reprogrammer, tirée du registre (data/fonds/collections-pinterest.json, « campagne ») : l'attribution page → série y est ENREGISTRÉE ; ce script ne la calcule pas, il la lit, la vérifie e…",
    "lit": [
-    "assets/motifs-pinterest",
     "data/fonds/collections-pinterest.json",
     "data/fonds/epingles-pinterest.csv",
     "data/motifs-index.csv"
@@ -2224,7 +2372,6 @@
    "fichier": "tools/export_pinterest_fonds.mjs",
    "role": "Une collection Pinterest : les 256 motifs du corpus, chacun dans un fond (et une superposition facultative), au format assets/motifs-pinterest/<code>/<fichier>.png, 1000 × 1500 (le 2:3 de Pinterest, le motif répété 6 × 9).",
    "lit": [
-    "assets/motifs-pinterest",
     "data/fonds/collections-pinterest.json"
    ],
    "ecrit": [],
@@ -2284,6 +2431,26 @@
    ],
    "etat": "ponctuel",
    "sait_echouer": false
+  },
+  {
+   "fichier": "tools/fermeture_quatre_axes_cube.py",
+   "role": "les 3 200 formes à quatre axes sur le milieu des cases se ferment-elles sur un cube, comme les 288 entre les cases ?",
+   "lit": [
+    "data/referent_360_v3.json",
+    "data/resultats-etablis.json",
+    "tools/formes_quatre_axes_milieu_lecture.mjs"
+   ],
+   "ecrit": [],
+   "appele_par": [
+    "check-referents.yml"
+   ],
+   "utilise_par": [
+    "tools/codage_six_traits_quatre_axes.py",
+    "tools/grammaire_six_niveaux_quatre_axes.py",
+    "tools/orbites_produits_quatre_axes.py"
+   ],
+   "etat": "actif",
+   "sait_echouer": true
   },
   {
    "fichier": "tools/fibres.py",
@@ -2383,6 +2550,29 @@
    "sait_echouer": false
   },
   {
+   "fichier": "tools/formes_quatre_axes_enum.py",
+   "role": "toutes les grilles 12 × 12 à trois teintes qui ont QUATRE axes de miroir, un seul motif (g∘σ = π∘g, σ = (6, 6)) et 48 / 48 / 48 cases (prompt 271).",
+   "lit": [
+    "data/couches-quatre-axes.json",
+    "data/resultats-etablis.json"
+   ],
+   "ecrit": [],
+   "appele_par": [
+    "check-referents.yml"
+   ],
+   "utilise_par": [
+    "tools/codage_six_traits_quatre_axes.py",
+    "tools/couverture_quatre_axes.py",
+    "tools/fermeture_quatre_axes_cube.py",
+    "tools/formes_quatre_axes_milieu_lecture.mjs",
+    "tools/grammaire_six_niveaux_quatre_axes.py",
+    "tools/orbites_produits_quatre_axes.py",
+    "tools/spectre_d_abord.py"
+   ],
+   "etat": "actif",
+   "sait_echouer": true
+  },
+  {
    "fichier": "tools/formes_quatre_axes_lecture.mjs",
    "role": "la lecture binaire du corpus (assets/lecture-binaire.js) appliquée aux couples de couches à quatre axes de data/couches-quatre-axes.json (tools/formes_quatre_axes.py).",
    "lit": [
@@ -2394,9 +2584,31 @@
    "appele_par": [
     "check-referents.yml"
    ],
-   "utilise_par": [],
+   "utilise_par": [
+    "tools/zenodo_formes_quatre_axes_v12.py"
+   ],
    "etat": "actif",
    "sait_echouer": false
+  },
+  {
+   "fichier": "tools/formes_quatre_axes_milieu_lecture.mjs",
+   "role": "la lecture binaire du corpus (assets/lecture-binaire.js, non modifiée) appliquée à TOUTES les grilles à quatre axes que tools/formes_quatre_axes_enum.py énumère (7 104 entre les cases, 69 888 sur le milieu des cases) : prompt 271.",
+   "lit": [
+    "data/resultats-etablis.json",
+    "tools/formes_quatre_axes_enum.py"
+   ],
+   "ecrit": [],
+   "appele_par": [
+    "check-referents.yml"
+   ],
+   "utilise_par": [
+    "tools/couverture_quatre_axes.py",
+    "tools/fermeture_quatre_axes_cube.py",
+    "tools/orbites_produits_quatre_axes.py",
+    "tools/spectre_d_abord.py"
+   ],
+   "etat": "actif",
+   "sait_echouer": true
   },
   {
    "fichier": "tools/generate_bicolore_c16.py",
@@ -2426,6 +2638,22 @@
    "appele_par": [],
    "utilise_par": [
     "tools/check_fonds_ecran_completude.py"
+   ],
+   "etat": "actif",
+   "sait_echouer": false
+  },
+  {
+   "fichier": "tools/generate_galerie_1056.py",
+   "role": "écrit data/galerie-1056-images.json, la liste des 1 056 motifs de la construction centrée (seize échiquiers de 64 + 32 classes réservées, révision « Two Geomantic Phases » du manuscrit JMA 265236627, 23 décembre 2026), lue par scripts/bu…",
+   "lit": [
+    "assets/galerie-1056",
+    "data/galerie-1056-images.json",
+    "data/up1056-centre.json"
+   ],
+   "ecrit": [],
+   "appele_par": [],
+   "utilise_par": [
+    "tools/check_galerie_1056.mjs"
    ],
    "etat": "actif",
    "sait_echouer": false
@@ -2555,6 +2783,16 @@
    "sait_echouer": false
   },
   {
+   "fichier": "tools/generate_variantes_chevrons.py",
+   "role": "Port Python, independant de Node/JS, des regles de generation des « fonds » de case (assets/bicolore-fonds.js), pour engendrer les variantes de bandes a partir de l'aplat P (le fond de reference) et classer leur raccord : franc, inverse …",
+   "lit": [],
+   "ecrit": [],
+   "appele_par": [],
+   "utilise_par": [],
+   "etat": "ponctuel",
+   "sait_echouer": false
+  },
+  {
    "fichier": "tools/generer_alt.py",
    "role": "l'état des textes alternatifs du site (prompt 332), en LECTURE SEULE : rien n'est écrit dans les pages.",
    "lit": [],
@@ -2589,6 +2827,20 @@
    ],
    "etat": "actif",
    "sait_echouer": false
+  },
+  {
+   "fichier": "tools/grammaire_six_niveaux_quatre_axes.py",
+   "role": "quels cubes portent la grammaire à six niveaux (prompt 281, suite de tools/codage_six_traits_quatre_axes.py).",
+   "lit": [
+    "data/resultats-etablis.json"
+   ],
+   "ecrit": [],
+   "appele_par": [
+    "check-referents.yml"
+   ],
+   "utilise_par": [],
+   "etat": "actif",
+   "sait_echouer": true
   },
   {
    "fichier": "tools/identite.py",
@@ -2838,6 +3090,8 @@
    "ecrit": [],
    "appele_par": [],
    "utilise_par": [
+    "tools/captures_prompt_273.mjs",
+    "tools/captures_prompt_277.mjs",
     "tools/check_article.mjs",
     "tools/check_bicolore_defaut.mjs",
     "tools/check_cymatique_outils.mjs",
@@ -2950,6 +3204,7 @@
     "tools/pavage_miroirs.py",
     "tools/protocole_general.py",
     "tools/transcription.py",
+    "tools/tri_vers_quadri.py",
     "tools/triskele_cubes.py",
     "tools/verify_cle_damier.py",
     "tools/verify_cle_pied.py",
@@ -3110,6 +3365,37 @@
    "sait_echouer": false
   },
   {
+   "fichier": "tools/orbites_produits_quatre_axes.py",
+   "role": "les orbites, la loi sur les niveaux et les produits des formes à quatre axes à la lecture binaire (28 novembre 2026, suite de tools/fermeture_quatre_axes_cube.py).",
+   "lit": [
+    "data/referent_360_v3.json",
+    "data/resultats-etablis.json",
+    "tools/formes_quatre_axes_milieu_lecture.mjs"
+   ],
+   "ecrit": [],
+   "appele_par": [
+    "check-referents.yml"
+   ],
+   "utilise_par": [
+    "tools/codage_six_traits_quatre_axes.py",
+    "tools/grammaire_six_niveaux_quatre_axes.py"
+   ],
+   "etat": "actif",
+   "sait_echouer": true
+  },
+  {
+   "fichier": "tools/pages_courtes.py",
+   "role": "Copyright (C) 2026 Anibal Edelberto Amiot Date des travaux : 4 décembre 2026 pages_courtes.py — pages du sitemap dont le texte propre (hors en-tête, navigation, pied, scripts, légendes) fait moins de 80 mots (prompt 376, 5.3).",
+   "lit": [
+    "data/pages-courtes-validees.json"
+   ],
+   "ecrit": [],
+   "appele_par": [],
+   "utilise_par": [],
+   "etat": "ponctuel",
+   "sait_echouer": false
+  },
+  {
    "fichier": "tools/pages_webp.py",
    "role": "Les pages du lecteur du livre (book-viewer/pages/<langue>/), produites depuis le PDF de la langue, selon la convention RELEVÉE sur les quatre langues existantes (fr, en, es, th), le 3 octobre 2026 : - 111 fichiers, un par code de PAGE_CO…",
    "lit": [
@@ -3158,22 +3444,6 @@
     "tools/temoins.py"
    ],
    "etat": "ponctuel",
-   "sait_echouer": false
-  },
-  {
-   "fichier": "tools/pavables6.json",
-   "role": "",
-   "lit": [],
-   "ecrit": [],
-   "appele_par": [],
-   "utilise_par": [
-    "tools/croix_auto.py",
-    "tools/enum6.py",
-    "tools/exhaustif6.py",
-    "tools/identite.py",
-    "tools/verifie_portee.py"
-   ],
-   "etat": "actif",
    "sait_echouer": false
   },
   {
@@ -3402,6 +3672,16 @@
    "sait_echouer": false
   },
   {
+   "fichier": "tools/poser_rangee_langues.py",
+   "role": "pose le marqueur @langues (vide) juste après le <h1> des pages qui doivent porter la rangée « Autres langues » (scripts/langues.js : toute page qui a une jumelle) et ne l'ont pas encore.",
+   "lit": [],
+   "ecrit": [],
+   "appele_par": [],
+   "utilise_par": [],
+   "etat": "ponctuel",
+   "sait_echouer": false
+  },
+  {
    "fichier": "tools/preparer_liens_entrants.py",
    "role": "PRÉPARE (prompt 331, C), sans rien déposer ni modifier ailleurs, les liens entrants depuis nos propres fiches : le tableau Zenodo (DOI / page du site / relation / texte), les déclarations Wikidata, les travaux ORCID, les lignes de pied d…",
    "lit": [
@@ -3576,6 +3856,19 @@
    "sait_echouer": false
   },
   {
+   "fichier": "tools/rendus_demi_periode.mjs",
+   "role": "la règle de la demi-période pour les rendus rétablis de l'interface (prompt 273) : « Signes » et « Lignes nodales » (assets/pavane-rendu.js, figure de assets/musique-chladni-moteur.js).",
+   "lit": [
+    "data/corpus-256.json",
+    "data/formes-quatre-axes-288.json"
+   ],
+   "ecrit": [],
+   "appele_par": [],
+   "utilise_par": [],
+   "etat": "ponctuel",
+   "sait_echouer": false
+  },
+  {
    "fichier": "tools/requirements.txt",
    "role": "les modules Python dont dépendent les scripts de tools/",
    "lit": [],
@@ -3621,7 +3914,6 @@
    "fichier": "tools/restaurer_collection.mjs",
    "role": "remet en place une exportation GARDÉE d'une collection Pinterest (assets/motifs-pinterest/anciennes/<code>-<c0>-<c1>/), au lieu de la refabriquer.",
    "lit": [
-    "assets/motifs-pinterest",
     "data/fonds/collections-pinterest.json"
    ],
    "ecrit": [],
@@ -3826,6 +4118,16 @@
    "sait_echouer": false
   },
   {
+   "fichier": "tools/tri_vers_quadri.py",
+   "role": "repasser du tricolore (corpus-256 : violet/magenta/orange, les 64 noyaux du livre d'art Unified Patterns) au quadricolore (rouge/bleu/vert/ jaune, croix ansée d'ordre 6).",
+   "lit": [],
+   "ecrit": [],
+   "appele_par": [],
+   "utilise_par": [],
+   "etat": "ponctuel",
+   "sait_echouer": false
+  },
+  {
    "fichier": "tools/triskele_cubes.py",
    "role": "test de l'intuition « triskèle de compléments aux angles » des cubes (prompt 322).",
    "lit": [],
@@ -3867,6 +4169,7 @@
    "appele_par": [],
    "utilise_par": [
     "tools/generate_referent_256.py",
+    "tools/tri_vers_quadri.py",
     "tools/verif_protocole.py",
     "tools/verify_cadres_ordre12.py"
    ],
@@ -4310,12 +4613,72 @@
    "sait_echouer": false
   },
   {
+   "fichier": "tools/zenodo_formes_quatre_axes_v11.py",
+   "role": "la version 1.1 du lot « les 288 formes à quatre axes » (prompt 285) : la v1.0 déposée (DOI 10.5281/zenodo.24594285) portait grilles_distinctes_sur_64 = 64 pour les 288 formes ; la bonne valeur est 32 pour les 192 formes des socles B, C e…",
+   "lit": [
+    "data/formes-quatre-axes-288.json",
+    "data/referent_360_v3.json",
+    "docs/zenodo/formes-quatre-axes-288-v1.0.zip",
+    "docs/zenodo/formes-quatre-axes-288-v1.1.zip"
+   ],
+   "ecrit": [],
+   "appele_par": [],
+   "utilise_par": [],
+   "etat": "ponctuel",
+   "sait_echouer": false
+  },
+  {
+   "fichier": "tools/zenodo_formes_quatre_axes_v12.py",
+   "role": "la version 1.2 du lot « les 288 formes à quatre axes » (prompt 286), à partir de la v1.1 (tools/zenodo_formes_quatre_axes_v11.py) : le script de reproduction de l'archive, repro/tools/formes_quatre_axes_lecture.mjs, était resté à l'octet…",
+   "lit": [
+    "data/formes-quatre-axes-288.json",
+    "docs/zenodo/formes-quatre-axes-288-v1.1.zip",
+    "docs/zenodo/formes-quatre-axes-288-v1.2.zip",
+    "tools/formes_quatre_axes_lecture.mjs"
+   ],
+   "ecrit": [
+    "data/formes-quatre-axes-288.json",
+    "scripts/extract-hexagram-data.js"
+   ],
+   "appele_par": [],
+   "utilise_par": [],
+   "etat": "ponctuel",
+   "sait_echouer": false
+  },
+  {
+   "fichier": "tools/zenodo_formes_quatre_axes_v13.py",
+   "role": "la version 1.3 du lot « les 288 formes à quatre axes » (prompt 317), à partir de la v1.2 (tools/zenodo_formes_quatre_axes_v12.py) : on AJOUTE les scripts de l'article « Four-Mirror Unified Grids on a 12×12 Torus… » (section 8 du brouillo…",
+   "lit": [
+    "assets/lecture-binaire.js",
+    "data/corpus-256.json",
+    "data/couches-quatre-axes.json",
+    "data/formes-quatre-axes-288.json",
+    "data/referent_360_v3.json",
+    "data/resultats-etablis.json",
+    "docs/zenodo/formes-quatre-axes-288-v1.2.zip",
+    "docs/zenodo/formes-quatre-axes-288-v1.3.zip",
+    "docs/zenodo/scripts-article-README.md",
+    "docs/zenodo/verif_article",
+    "scripts/extract-hexagram-data.js",
+    "tools/corpus_256.mjs",
+    "tools/formes_quatre_axes_enum.py",
+    "tools/formes_quatre_axes_milieu_lecture.mjs"
+   ],
+   "ecrit": [],
+   "appele_par": [],
+   "utilise_par": [],
+   "etat": "ponctuel",
+   "sait_echouer": false
+  },
+  {
    "fichier": "tools/zenodo_instantane.py",
    "role": "écrit data/zenodo/depots.json (la vue normalisée de l'instantané des fiches Zenodo) depuis les réponses brutes de l'API.",
    "lit": [],
    "ecrit": [],
    "appele_par": [],
-   "utilise_par": [],
+   "utilise_par": [
+    "tools/check_zenodo_instantane.py"
+   ],
    "etat": "ponctuel",
    "sait_echouer": false
   }
