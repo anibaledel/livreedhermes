@@ -1645,3 +1645,17 @@ Textes nouveaux, traduction automatique du français et de l'anglais, **à relir
 - Glossaire retenu (docs/terminologie-fr-en-es-th.md) : 数形学, 取っ手付き十字, 魔方陣, 層, 紋様, 寄託 ; le titre « La Livrée d'Hermès » reste en français.
 - Le titre de la page de confidentialité a été allongé pour atteindre le plancher de 40 caractères de `tools/check_confidentialite.mjs` (même chose qu'en chinois).
 - La page de confidentialité affiche, comme ses versions fr, en, pt, zh, ru, hi, de et it, le courriel de l'auteur (champ `contact` de `data/confidentialite.json`) : à retirer de toutes les langues à la fois si Anibal le décide.
+
+## 23 décembre 2026 : la galerie bicolore UP en sept langues (lot 4a)
+
+Point 4 de la demande 492, premier groupe traité : la galerie bicolore UP (`galerie-bicolore-up.html`), qui existait en fr, en, es, th, existe maintenant aussi en pt, zh, ru, hi, de, it, ja.
+
+- Textes nouveaux, traduction automatique du français et de l'anglais, **à relire par un lecteur natif** : `data/galerie-bicolore-up.json`, clé `textes.<langue>`, 54 champs par langue.
+- Pages engendrées par `scripts/build-galerie-bicolore-up.js` : `<langue>/bicolour-up-gallery/` (même slug que en et th). Aucune page écrite à la main.
+- Les liens « Les gammes » et « lexique » des nouvelles langues pointent vers leurs pages natives (`<langue>/pattern-scales/`, `<langue>/lexicon/`), contrairement à es et th qui renvoient au français pour les gammes.
+- Le texte de règle (`reglesCourt`) garde la forme « Titre : phrase » avec deux-points ASCII, car le générateur coupe sur « : » pour fabriquer le titre de section (donc aussi en chinois et en japonais).
+- Les noms de lecture « bicolore / tricolore / unifié » du lexique du dépôt restent en français, comme en es et th.
+- La police japonaise du site a été régénérée par `tools/police_ja.py` (1 496 caractères, un kanji de plus) ; les polices d'étiquettes `assets/fonts/libelles/libelles-{hi,ja,ru,th,zh}.woff2` ont été régénérées par la chaîne habituelle.
+- Reste du point 4 : la galerie bicolore demi-décalage (français seul), 9 articles, 8 chapitres, 14 pages de questions (avec l'anglais) et la liste des articles.
+
+Note sur le contrôle `tools/check_galerie_bicolore_up.mjs` (lot 4a) : il exigeait `<html lang="<code>">`, donc `pt` et `zh`, alors que toutes les pages portugaises et chinoises du site déclarent `pt-PT` et `zh-Hans`. Il lit maintenant la langue déclarée dans les textes (`T.lang || l`), comme `check_gammes` et `check_confidentialite` ; la page n'a pas été modifiée. Les cases de cette galerie en es et th n'en sont pas affectées.
