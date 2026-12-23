@@ -33,7 +33,7 @@ for (const [l, A] of Object.entries(G.adresses)) {
   const f = A.page.endsWith('/') ? `${A.page}index.html` : A.page; ok(existsSync(path.join(ROOT, f)), `${l} : ${f} absente`); if (!existsSync(path.join(ROOT, f))) continue;
   const h = lire(f), T = G.textes[l], zone = (h.match(/<!-- @galerie-up:start[\s\S]*?<!-- @galerie-up:end -->/) || [''])[0];
   ok(h.includes(`<link rel="canonical" href="https://anibal-amiot.com/${A.page}">`), `${l} : canonique`);
-  ok(new RegExp(`<html lang="${l}"`).test(h), `${l} : attribut lang`);
+  ok(new RegExp(`<html lang="${T.lang || l}"`).test(h), `${l} : attribut lang`);
   ok((h.match(/<figure class="gb-fig"/g) || []).length === 20 + 32 + 314, `${l} : 366 figures`);
   const figs = h.match(/<figure class="gb-fig"[\s\S]*?<\/figure>/g) || [];
   ok(figs.every((x) => (x.match(/ alt="[^"]{10,}/g) || []).length === 2), `${l} : chaque figure porte deux alt`);

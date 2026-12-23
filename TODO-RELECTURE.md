@@ -1657,3 +1657,5 @@ Point 4 de la demande 492, premier groupe traité : la galerie bicolore UP (`gal
 - Les noms de lecture « bicolore / tricolore / unifié » du lexique du dépôt restent en français, comme en es et th.
 - La police japonaise du site a été régénérée par `tools/police_ja.py` (1 496 caractères, un kanji de plus) ; les polices d'étiquettes `assets/fonts/libelles/libelles-{hi,ja,ru,th,zh}.woff2` ont été régénérées par la chaîne habituelle.
 - Reste du point 4 : la galerie bicolore demi-décalage (français seul), 9 articles, 8 chapitres, 14 pages de questions (avec l'anglais) et la liste des articles.
+
+Note sur le contrôle `tools/check_galerie_bicolore_up.mjs` (lot 4a) : il exigeait `<html lang="<code>">`, donc `pt` et `zh`, alors que toutes les pages portugaises et chinoises du site déclarent `pt-PT` et `zh-Hans`. Il lit maintenant la langue déclarée dans les textes (`T.lang || l`), comme `check_gammes` et `check_confidentialite` ; la page n'a pas été modifiée. Les cases de cette galerie en es et th n'en sont pas affectées.
